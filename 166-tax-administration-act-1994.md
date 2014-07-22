@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2014-07-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 22 July 2014
 
 **Assent:** 20 December 1994
 
@@ -38,7 +38,7 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 <details><summary>Amendment history</summary>
 
 - Section 1(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 1(3): added, on 10 April 1995, by section 2 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 1(3): inserted, on 10 April 1995, by section 2 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
 </details>
 
@@ -797,7 +797,7 @@ under the tax law
 - Section 3(1) **additional tax**: repealed, on 26 July 1997 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A), by[section 3(2)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **approved advisor group**: inserted, on 21 June 2005, by [section 120(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) **approved organisation**: inserted, on 1 October 2006, by [section 210(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 3(1) **arrangement**: substituted, on 26 March 2003, by [section 82(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 3(1) **arrangement**: replaced, on 26 March 2003, by [section 82(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **assessment**: inserted, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 82(5)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **assessment** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **assessment** paragraph (c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -809,7 +809,7 @@ under the tax law
 - Section 3(1) **benefit** paragraph (b): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 3(1) **bill of exchange**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(4)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **binding ruling**: inserted (with effect on 1 April 1995), on 10 April 1995, by section 3(2) of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 3(1) **binding ruling** paragraph (d): added, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(a)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 3(1) **binding ruling** paragraph (d): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(a)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **book and document** and **book or document**: repealed, on 29 August 2011, by [section 142(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) **business**: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(5)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **business group amnesty**: inserted, on 19 December 2007, by [section 188(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -818,11 +818,11 @@ under the tax law
 - Section 3(1) **challenge** paragraph (ab): inserted, on 29 August 2011, by [section 142(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) **challenge notice**: inserted, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by [section 142(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) **Charities Commission**: repealed, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
-- Section 3(1) **civil penalty**: substituted (with effect on 1 April 1997), on 23 September 1997, by [section 68(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 3(1) **civil penalty**: replaced (with effect on 1 April 1997), on 23 September 1997, by [section 68(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) **civil penalty** paragraph (c): amended, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(b)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) **civil penalty** paragraph (cb): inserted, on 26 March 2003, by [section 82(6)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 3(1) **civil penalty** paragraph (d): substituted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
-- Section 3(1) **civil penalty** paragraph (e): added, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
+- Section 3(1) **civil penalty** paragraph (d): replaced, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
+- Section 3(1) **civil penalty** paragraph (e): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 - Section 3(1) **civil penalty** paragraph (e): amended, on 1 April 2009, by [section 15](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107178) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 3(1) **combined tax and earner premium deduction** or **combined tax and earner levy deduction**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **combined tax and earner-related payment**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -842,13 +842,13 @@ under the tax law
 - Section 3(1) **co-operative company**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **correct tax position**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(10)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **date interest starts**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(10)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) **day of determination of final liability**: substituted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(11)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **day of determination of final liability**: replaced, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(11)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **day of determination of final liability** paragraph (a)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **day of determination of final liability** paragraph (a)(vi): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **day of determination of final liability** paragraph (b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **day of determination of final liability** paragraph (b)(ii): repealed, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 142(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) **decision**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(12)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) **deferrable tax**: substituted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(13)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **deferrable tax**: replaced, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(13)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **deferrable tax**: amended, on 1 April 2003, by [section 82(7)(a)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **deferrable tax**: amended, on 1 April 2003, by [section 82(7)(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **deferrable tax** paragraph (a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 189(3)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
@@ -863,12 +863,12 @@ under the tax law
 - Section 3(1) **discovery obligation**: inserted, on 6 October 2009, by [section 596(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) **discretion**: inserted (with effect on 1 April 1995), on 10 April 1995, by section 3(4) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) **District Commissioner of Inland Revenue**: repealed, on 10 April 1995, by section 3(3) of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 3(1) **disposition**: substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 3(1) **disposition**: replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **disposition**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **disputable decision**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A), by [section 3(16)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) **disputable decision** paragraph (b): substituted, on 20 May 1999 (applying on and after 20 May 1999), by[section 62(1)(c)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 3(1) **disputable decision** paragraph (b): replaced, on 20 May 1999 (applying on and after 20 May 1999), by[section 62(1)(c)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **disputable decision** paragraph (b)(iii): amended, on 1 April 2005, by [section 88(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 3(1) **disputable decision** paragraph (b)(iv): substituted, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by [section 142(7)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 3(1) **disputable decision** paragraph (b)(iv): replaced, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by [section 142(7)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) **disputant**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(16)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **disputant's statement of position**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(16)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **disqualifying offence**: inserted, on 21 December 2004, by [section 88(4)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -881,7 +881,7 @@ under the tax law
 - Section 3(1) **employer**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **employer**: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **employer**: amended, on 25 September 2000 (applying on and after 1 April 2001, for an employer who pays fringe benefit tax on an annual basis and to 2001–2002 and subsequent income years, for an employer who pays fringe benefit tax on an income year basis), by [section 34(1)](../2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md#DLM68328) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
-- Section 3(1) **encumbrance**: substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 3(1) **encumbrance**: replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **exceptional circumstance**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(20)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **excess tax**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(21)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **exploratory well**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -940,15 +940,15 @@ under the tax law
 - Section 3(1) **issuer**: repealed, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(i)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **issuing officer**: inserted, on 1 September 2013, by [section 302(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 3(1) **judicial officer**: repealed, on 1 September 2013, by [section 302(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 3(1) **late filing penalty**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 596(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 3(1) **late payment penalty**: substituted, on 20 May 1999 (applying on and after 1 April 1997), by [section 62(1)(d)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 3(1) **late filing penalty**: replaced (with effect on 1 April 2008), on 6 October 2009, by [section 596(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 3(1) **late payment penalty**: replaced, on 20 May 1999 (applying on and after 1 April 1997), by [section 62(1)(d)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **late payment penalty** paragraph (b): amended, on 27 March 2001 (applying on and after 1 April 2002), by [section 44(4)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86442) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 3(1) **late payment penalty** paragraph (b)(iv): repealed, on 21 December 2010, by [section 143(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123562) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3(1) **late payment penalty** paragraph (b)(viii): amended, on 21 December 2004, by[section 88(6)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) **life insurer**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **Maori**: repealed, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 82(8)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **Maori authority distribution penalty tax**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **new provisional taxpayer**: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **new provisional taxpayer**: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **new return date**: repealed (with effect on 1 April 2005), on 18 December 2006, by [section 169(3)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) **New Zealand tax**: repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by[section 189(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) **non-qualifying objection**: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(35)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -969,7 +969,7 @@ under the tax law
 - Section 3(1) **payment**: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(40)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **penal tax**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(41)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **penalty**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(42)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) **period of deferral**: substituted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(43)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **period of deferral**: replaced, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(43)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **period of deferral** paragraph (a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by[section 189(5)(a)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) **period of deferral** paragraph (b): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 189(5)(b)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) **permit area**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -993,7 +993,7 @@ under the tax law
 - Section 3(1) **proscribed question**: inserted, on 7 September 2010, by [section 126(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) **provisional tax paid**: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(47)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **provisional tax payable**: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(47)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) **provisional taxpayer**: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **provisional taxpayer**: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **qualifying person**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **qualifying resident foreign trustee**: inserted, on 1 October 2006, by [section 210(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **qualifying resident foreign trustee** paragraph (b)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -1012,14 +1012,14 @@ under the tax law
 - Section 3(1) **relinquishment**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **resident foreign trustee**: inserted, on 1 October 2006, by [section 210(11)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **resident foreign trustee** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **residual income tax**: substituted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(51)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **residual income tax**: replaced, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(51)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **residual income tax** paragraph (a): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 210(12)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **residual income tax** paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **residual income tax** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **response period**: substituted (with effect on 1 April 2008 and applying for 2008–09 and later income years), on 6 October 2009, by [section 596(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 3(1) **response period**: replaced (with effect on 1 April 2008 and applying for 2008–09 and later income years), on 6 October 2009, by [section 596(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) **responsible department**: inserted, on 21 December 2004, by [section 88(8)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) **return date**: repealed (with effect on 1 April 2005), on 18 December 2006, by [section 169(3)(c)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 3(1) **return period**: substituted, on 20 May 1999 (applying on and after 1 April 1999), by [section 62(1)(f)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 3(1) **return period**: replaced, on 20 May 1999 (applying on and after 1 April 1999), by [section 62(1)(f)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **RWT exemption certificate**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **RWT rate**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 126(6)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) **second instalment date**: repealed, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 210(14)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -1033,30 +1033,30 @@ under the tax law
 - Section 3(1) **shortfall penalty**: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(56)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **shortfall penalty**: amended (with effect on 1 April 2005), on 21 June 2005, by [section 120(4)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) **special account**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **special tax code certificate**: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **special tax code certificate**: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **specified dividends**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **specified rate of additional tax**: repealed, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(58)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **specified rate of interest**: repealed, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(59)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **standard-cost household service**: inserted, on 25 November 2003, by [section 103(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232668) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 3(1) **status ruling**: inserted, on 20 May 1999 (applying on or after 20 May 1999), by [section 62(1)(g)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **student allowance**: inserted, on 21 December 2004, by [section 88(9)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 3(1) **tax**: substituted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(60)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **tax**: replaced, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(60)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **tax** paragraph (a)(iii)(A): repealed (with effect on 30 June 2009 and applying for all income years beginning on or after 1 July 2009), on 6 October 2009, by [section 596(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 3(1) **tax** paragraph (a)(iii)(B): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(f) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 3(1) **tax** paragraph (a)(iii)(B): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(f) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 3(1) **tax** paragraph (a)(iii)(CB): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 - Section 3(1) **tax** paragraph (a)(iii)(CC): inserted, on 1 April 2008, by [section 14(a)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107177) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 3(1) **tax** paragraph (a)(iii)(CD): inserted, on 1 April 2008, by [section 14(a)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107177) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 3(1) **tax** paragraph (a)(iii)(D): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 3(1) **tax** paragraph (a)(v)(A): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(g) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 3(1) **tax** paragraph (a)(viii): substituted, on 1 April 2008, by [section 14(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107177) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 3(1) **tax** paragraph (a)(v)(A): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(g) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 3(1) **tax** paragraph (a)(viii): replaced, on 1 April 2008, by [section 14(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107177) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 3(1) **tax** paragraph (a)(x): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 3(1) **tax** paragraph (a)(x): amended (with effect on 1 April 2012), on 30 March 2013, by [section 52(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683029) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 3(1) **tax** paragraph (a)(xi): added, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(c)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 3(1) **tax** paragraph (a)(xi): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(c)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) **tax** paragraph (a)(xi): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **tax** paragraph (a)(xii): added, on 8 September 1999 (applying on or after 20 May 1999), by [section 58(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39075) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
-- Section 3(1) **tax** paragraph (a)(xiii): added, on 3 April 2006, by [section 210(15)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) **tax** paragraph (a)(xii): inserted, on 8 September 1999 (applying on or after 20 May 1999), by [section 58(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39075) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 3(1) **tax** paragraph (a)(xiii): inserted, on 3 April 2006, by [section 210(15)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **tax** paragraph (a)(xiii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **tax** paragraph (a)(xiv): added, on 29 August 2011, by [section 142(10)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 3(1) **tax** paragraph (a)(xiv): inserted, on 29 August 2011, by [section 142(10)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) **tax** paragraph (ab): inserted, on 21 December 2005, by [section 9](../2005/121-taxation-urgent-measures-act-2005.md#DLM363018) of the Taxation (Urgent Measures) Act 2005 (2005 No 121).
 - Section 3(1) **tax** paragraph (ab): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax** paragraph (c): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
@@ -1064,7 +1064,7 @@ under the tax law
 - Section 3(1) **tax** paragraph (ca)(ii): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 3(1) **tax** paragraph (ca)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax** paragraph (cb): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **tax** paragraph (d): added, on 10 October 2000 (applying to 2001–2002 and subsequent income years), by [section 60(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70818) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 3(1) **tax** paragraph (d): inserted, on 10 October 2000 (applying to 2001–2002 and subsequent income years), by [section 60(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70818) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 3(1) **tax** paragraph (d): amended, on 17 October 2002 (applying on or after 1 December 2002), by [section 73(7)(b)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149586) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) **tax** paragraph (d)(iii)(A): repealed (with effect on 30 June 2009 and applying for all income years beginning on or after 1 July 2009), on 6 October 2009, by [section 596(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) **tax** paragraph (d)(iii)(CB): inserted, on 1 April 2008, by [section 14(c)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107177) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -1076,7 +1076,7 @@ under the tax law
 - Section 3(1) **tax** paragraph (d)(ix): amended (with effect on 1 April 2012), on 30 March 2013, by [section 52(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683029) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 3(1) **tax advice document**: inserted, on 21 June 2005, by [section 120(5)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) **tax advisor**: inserted, on 21 June 2005, by [section 120(5)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 3(1) **tax agent**: substituted, on 19 December 2007, by [section 188(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 3(1) **tax agent**: replaced, on 19 December 2007, by [section 188(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 3(1) **tax code certificate**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax code notification**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax contextual information**: inserted, on 21 June 2005, by [section 120(6)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
@@ -1092,27 +1092,27 @@ under the tax law
 - Section 3(1) **tax position**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(61)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **tax position**: amended, on 26 March 2003 (applying to a tax position taken by a taxpayer on or after 1 April 2003), by [section 82(9)(a)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **tax position**: amended, on 26 March 2003 (applying to a tax position taken by a taxpayer on or after 1 April 2003), by [section 82(9)(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 3(1) **tax position** paragraph (f): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(h) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 3(1) **tax position** paragraph (f): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(h) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 3(1) **tax position** paragraph (f): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 3(1) **tax position** paragraph (g): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(h) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 3(1) **tax position** paragraph (g): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(h) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 3(1) **tax position** paragraph (g): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 3(1) **tax position** paragraph (h): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **tax position** paragraph (j): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **tax position** paragraph (k): added, on 23 September 1997 (applying to 1998–99 and subsequent income years), by [section 68(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 3(1) **tax position** paragraph (l): added, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(d)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 3(1) **tax position** paragraph (m): added, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(d)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 3(1) **tax position** paragraph (n): added, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(d)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 3(1) **tax position** paragraph (h): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **tax position** paragraph (j): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **tax position** paragraph (k): inserted, on 23 September 1997 (applying to 1998–99 and subsequent income years), by [section 68(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 3(1) **tax position** paragraph (l): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(d)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 3(1) **tax position** paragraph (m): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(d)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 3(1) **tax position** paragraph (n): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(d)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) **tax position** paragraph (n): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **tax position** paragraph (o): added, on 3 April 2006, by [section 210(16)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) **tax position** paragraph (o): inserted, on 3 April 2006, by [section 210(16)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **tax position** paragraph (o): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax recovery agreement**: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(b)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **tax return**: replaced, on 1 July 2014, by [section 151(6)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 3(1) **tax shortfall**: substituted (with effect on 1 April 1997), on 23 September 1997, by [section 68(4)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 3(1) **tax shortfall**: replaced (with effect on 1 April 1997), on 23 September 1997, by [section 68(4)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) **tax to pay**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(61)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **taxation law**: inserted (with effect on 1 April 1995), on 10 April 1995, by section 3(8) of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 3(1) **taxpayer**: substituted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(62)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **taxpayer**: replaced, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(62)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **taxpayer's paying rate**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(62)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) Act 1996 (1996 No 56).
-- Section 3(1) **taxpayer's tax position**: substituted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(e)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 3(1) **taxpayer's tax position**: replaced, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(e)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) **taxpayer's tax position** paragraph (a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 189(7)(a)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) **taxpayers tax position** paragraph (b): repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by [section 189(7)(b)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) **taxpayer's total tax figure**: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(62)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1201,11 +1201,11 @@ the relevant provision is to be read as if it referred with respect to both obje
 <details><summary>Amendment history</summary>
 
 - Section 4A: inserted, on 26 July 1996, by [section 4](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392956) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 4A(1)(b)(ii): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 4A(1)(b)(ii): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4A(1)(ca): inserted, on 7 October 1998 (applying on and after 1 April 1999), by [section 4(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431927) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 4A(2)(a): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 597(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401572) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 4A(2)(b): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 4A(2)(bb): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 4A(2)(b): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 4A(2)(bb): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4A(2)(c): amended (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 597(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401572) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4A(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4A(2)(c): amended, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
@@ -1215,7 +1215,7 @@ the relevant provision is to be read as if it referred with respect to both obje
 - Section 4A(2)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4A(2)(d): amended, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 - Section 4A(2)(d): amended (with effect from 1 April 1997), on 23 September 1997, by [section 69(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412688) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 4A(2)(e): added (with effect on 1 April 2008), on 6 October 2009, by [section 597(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401572) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 4A(2)(e): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 597(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401572) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4A(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4A(3)(a): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 4A(3)(aa): inserted, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
@@ -1223,7 +1223,7 @@ the relevant provision is to be read as if it referred with respect to both obje
 - Section 4A(3)(bb): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 - Section 4A(3)(bc): inserted, on 1 April 2008, by [section 16](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107179) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4A(3)(c): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 4A(4): substituted (with effect on 1 April 1997), on 23 September 1997, by [section 69(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412688) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 4A(4): replaced (with effect on 1 April 1997), on 23 September 1997, by [section 69(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412688) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 4A(4): amended (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 597(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401572) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4A(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
@@ -1278,7 +1278,7 @@ There shall continue to be a department of State, to be known as the Inland Reve
 
 <details><summary>Amendment history</summary>
 
-- Section 6: substituted, on 10 April 1995, by section 4 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 6: replaced, on 10 April 1995, by section 4 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
 </details>
 
@@ -1454,7 +1454,7 @@ There shall continue to be a department of State, to be known as the Inland Reve
 
 <details><summary>Amendment history</summary>
 
-- Section 13: substituted, on 10 April 1995, by section 7 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 13: replaced, on 10 April 1995, by section 7 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
 </details>
 
@@ -1494,9 +1494,9 @@ There shall continue to be a department of State, to be known as the Inland Reve
 
 <details><summary>Amendment history</summary>
 
-- Section 14: substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 14(7): substituted, on 8 December 2009, by [section 129](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226649) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 14(9): substituted (with effect on 1 April 2005), on 18 December 2006, by [section 170](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401586) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 14: replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 14(7): replaced, on 8 December 2009, by [section 129](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226649) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 14(9): replaced (with effect on 1 April 2005), on 18 December 2006, by [section 170](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401586) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 </details>
 
@@ -1531,7 +1531,7 @@ There shall continue to be a department of State, to be known as the Inland Reve
 <details><summary>Amendment history</summary>
 
 - Section 14B: inserted, 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 14B(8): substituted (with effect on 1 April 2005), on 18 December 2006, by [section 171](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401587) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 14B(8): replaced (with effect on 1 April 2005), on 18 December 2006, by [section 171](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401587) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 </details>
 
@@ -1568,7 +1568,7 @@ There shall continue to be a department of State, to be known as the Inland Reve
 
 - Section 14C: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 14C(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 14C(8): substituted (with effect on 1 April 2005), on 18 December 2006, by [section 172](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401588) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 14C(8): replaced (with effect on 1 April 2005), on 18 December 2006, by [section 172](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401588) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 </details>
 
@@ -1626,9 +1626,9 @@ A taxpayer must do the following:
 - Section 15B: inserted, on 26 July 1996, by [section 6](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392958) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 15B(aa): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 190(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116773) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 15B(a): amended, on 27 March 2001 (applying to 1999–2000 and subsequent income years), by [section 45(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86443) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 15B(h): added, on 7 October 1998 (applying on and after 1 April 1999), by [section 5(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431928) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 15B(h): inserted, on 7 October 1998 (applying on and after 1 April 1999), by [section 5(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431928) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 15B(h): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 15B(i): added, on 7 October 1998 (applying on and after 1 April 1999), by [section 5(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431928) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 15B(i): inserted, on 7 October 1998 (applying on and after 1 April 1999), by [section 5(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431928) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 
 </details>
 
@@ -1638,7 +1638,7 @@ A taxpayer must do the following:
 
 <details><summary>Amendment history</summary>
 
-- Part 2B: substituted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Part 2B: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -1646,7 +1646,7 @@ A taxpayer must do the following:
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Heading: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -1736,7 +1736,7 @@ A taxpayer must do the following:
 
 <details><summary>Amendment history</summary>
 
-- Section 15F: substituted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 15F: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -1760,7 +1760,7 @@ A taxpayer must do the following:
 
 <details><summary>Amendment history</summary>
 
-- Section 15G: substituted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 15G: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -1780,7 +1780,7 @@ The Commissioner may revoke the listing of a listed PAYE intermediary if—
 
 <details><summary>Amendment history</summary>
 
-- Section 15H: substituted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 15H: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -1800,7 +1800,7 @@ The Commissioner may revoke the listing of a listed PAYE intermediary if—
 
 <details><summary>Amendment history</summary>
 
-- Section 15I: substituted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 15I: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -1825,7 +1825,7 @@ The Commissioner may revoke the listing of a listed PAYE intermediary if—
 
 <details><summary>Amendment history</summary>
 
-- Section 15J: substituted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 15J: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -1839,7 +1839,7 @@ The PAYE intermediary must operate and maintain systems to protect the personal 
 
 <details><summary>Amendment history</summary>
 
-- Section 15K: substituted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 15K: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -1853,7 +1853,7 @@ The PAYE intermediary may make an amended monthly schedule relating to the emplo
 
 <details><summary>Amendment history</summary>
 
-- Section 15L: substituted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 15L: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -1873,7 +1873,7 @@ The PAYE intermediary may make an amended monthly schedule relating to the emplo
 
 <details><summary>Amendment history</summary>
 
-- Section 15M: substituted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 15M: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -1909,7 +1909,7 @@ The PAYE intermediary may make an amended monthly schedule relating to the emplo
 
 <details><summary>Amendment history</summary>
 
-- Section 15N: substituted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 15N: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -1931,7 +1931,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 
 <details><summary>Amendment history</summary>
 
-- Section 15O: substituted, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 15O: replaced, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -1951,7 +1951,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 
 <details><summary>Amendment history</summary>
 
-- Section 15P: substituted, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 15P: replaced, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -1971,7 +1971,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 
 <details><summary>Amendment history</summary>
 
-- Section 15Q: substituted, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 15Q: replaced, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -1995,7 +1995,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 
 <details><summary>Amendment history</summary>
 
-- Section 15R: substituted, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 15R: replaced, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -2025,7 +2025,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 
 <details><summary>Amendment history</summary>
 
-- Section 15S: substituted, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 15S: replaced, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -2055,7 +2055,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 
 <details><summary>Amendment history</summary>
 
-- Section 15T: substituted, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 15T: replaced, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -2145,10 +2145,10 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 
 <details><summary>Amendment history</summary>
 
-- Section 16 heading: substituted, on 26 March 2003, by [section 83(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186594) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 16 heading: replaced, on 26 March 2003, by [section 83(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186594) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 16(1): amended, on 29 August 2011, by [section 143(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388894) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 16(1): amended, on 29 August 2011, by [section 143(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388894) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 16(2): substituted, on 26 March 2003, by [section 83(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186579) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 16(2): replaced, on 26 March 2003, by [section 83(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186579) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 16(2): amended, on 1 September 2013, by [section 108(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166102) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 16(2): amended, on 1 September 2013, by [section 302(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 16(2A): inserted, on 26 March 2003, by [section 83(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186579) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
@@ -2272,12 +2272,12 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 <details><summary>Amendment history</summary>
 
 - Section 17(1): amended, on 29 August 2011, by [section 146(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 17(1B): substituted, on 25 November 2003, by [section 105(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232672) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 17(1B): replaced, on 25 November 2003, by [section 105(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232672) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 17(1B): amended, on 29 August 2011, by [section 146(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 17(1B)(b): amended, on 29 August 2011, by [section 146(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 17(1C): inserted, on 26 March 2003, by [section 85](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186597) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 17(1C): amended, on 25 November 2003, by [section 105(2)(a)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232672) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 17(1C)(a): substituted, on 1 April 2010, by [section 599(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401596) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 17(1C)(a): replaced, on 1 April 2010, by [section 599(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401596) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 17(1D): inserted, on 26 March 2003, by [section 85](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186597) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 17(1D): amended, on 29 August 2011, by [section 146(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 17(2): repealed (applying for the income year after the income year in which the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is repealed, and later income years), on 27 February 2014, by [section 133(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198430) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -2359,8 +2359,8 @@ the District Court may order the person named in the application to produce the 
 
 - Section 17A: inserted, on 1 October 1996, by [section 7(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392959) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 17A(7)(b)(ii): amended, on 21 June 2005, by [section 121](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356031) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 17A(7)(b)(iii): added, on 21 June 2005, by [section 121](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356031) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 17A(7)(b)(iv): added, on 21 June 2005, by [section 121](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356031) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 17A(7)(b)(iii): inserted, on 21 June 2005, by [section 121](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356031) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 17A(7)(b)(iv): inserted, on 21 June 2005, by [section 121](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356031) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 17A(15) **information**: amended, on 29 August 2011, by [section 147](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388898) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -2447,7 +2447,7 @@ provided that every person so summoned may be cross-examined by the Commissioner
 
 <details><summary>Amendment history</summary>
 
-- Section 20 heading: substituted (with effect on 1 April 1995), on 12 December 1995, by section 3 of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
+- Section 20 heading: replaced (with effect on 1 April 1995), on 12 December 1995, by section 3 of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
 - Section 20(1): amended, on 1 September 2013, by [section 302(10)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 20(1): amended, on 29 August 2011, by [section 149(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389001) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20(1): amended, on 26 July 1996, by [section 8](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392960) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -2460,7 +2460,7 @@ provided that every person so summoned may be cross-examined by the Commissioner
 - Section 20(5): amended, on 29 August 2011, by [section 149(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389001) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20(5): amended (with effect on 1 April 1995), on 12 December 1995, by section 3(1) of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
 - Section 20(6): amended, on 29 August 2011, by [section 149(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389001) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 20(7): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 20(7): replaced, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 
 </details>
 
@@ -2545,11 +2545,11 @@ provided that every person so summoned may be cross-examined by the Commissioner
 - Section 20C(1): amended, on 29 August 2011, by [section 151(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389003) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20C(1)(a): amended, on 6 October 2009, by [section 601(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401598) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20C(2): amended, on 29 August 2011, by [section 151(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389003) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 20C(2)(a): substituted, on 6 October 2009, by [section 601(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401598) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20C(2)(a): replaced, on 6 October 2009, by [section 601(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401598) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20C(2)(b)(i): amended, on 29 August 2011, by [section 151(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389003) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20C(2)(b)(ii): amended, on 29 August 2011, by [section 151(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389003) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20C(3): amended, on 29 August 2011, by [section 151(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389003) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 20C(3)(a): substituted, on 6 October 2009, by [section 601(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401598) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20C(3)(a): replaced, on 6 October 2009, by [section 601(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401598) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20C(3)(a): amended, on 29 August 2011, by [section 151(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389003) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20C(3)(b): amended, on 29 August 2011, by [section 151(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389003) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20C(3)(c): amended, on 29 August 2011, by [section 151(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389003) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -2609,7 +2609,7 @@ provided that every person so summoned may be cross-examined by the Commissioner
 - Section 20D(4): amended, on 29 August 2011, by [section 152(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389004) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20D(4)(a): amended, on 18 December 2006, by [section 174](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401591) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 20D(4)(d): amended, on 6 October 2009, by [section 602(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401599) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 20D(4)(e): added, on 6 October 2009, by [section 602(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401599) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20D(4)(e): inserted, on 6 October 2009, by [section 602(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401599) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20D(5): amended, on 29 August 2011, by [section 152(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389004) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -2626,7 +2626,7 @@ An information holder who is required to disclose information in relation to a p
 <details><summary>Amendment history</summary>
 
 - Section 20E: inserted, on 21 June 2005 (applying to a requirement to disclose information for which notice of the requirement is given after 21 June 2005), by [section 122(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356032) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 20E heading: substituted, on 29 August 2011, by [section 153(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389005) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 20E heading: replaced, on 29 August 2011, by [section 153(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389005) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20E: amended, on 29 August 2011, by [section 153(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389005) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20E(a): amended, on 29 August 2011, by [section 153(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389005) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
@@ -2682,9 +2682,9 @@ An information holder who is required to disclose information in relation to a p
 - Section 20F(2): amended, on 29 August 2011, by [section 154(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389006) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20F(2)(a): amended, on 18 December 2006, by [section 175](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401592) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 20F(2)(d): amended, on 6 October 2009, by [section 603(1)](#DLM1401600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 20F(2)(e): added, on 6 October 2009, by [section 603(1)](#DLM1401600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20F(2)(e): inserted, on 6 October 2009, by [section 603(1)](#DLM1401600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20F(5): amended, on 6 October 2009, by [section 603(2)](#DLM1401600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 20F(6): added, on 6 October 2009, by [section 603(3)](#DLM1401600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20F(6): inserted, on 6 October 2009, by [section 603(3)](#DLM1401600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -2713,10 +2713,10 @@ An information holder who is required to disclose information in relation to a p
 - Section 20G(1)(b): amended, on 29 August 2011, by [section 155(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389007) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20G(1)(c): amended, on 29 August 2011, by [section 155(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389007) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20G(1): amended, on 6 October 2009, by [section 604(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401601) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 20G(1)(b): substituted, on 6 October 2009, by [section 604(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401601) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20G(1)(b): replaced, on 6 October 2009, by [section 604(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401601) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20G(2): amended, on 29 August 2011, by [section 155(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389007) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20G(2): amended, on 6 October 2009, by [section 604(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401601) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 20G(4): added, on 6 October 2009, by [section 604(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401601) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20G(4): inserted, on 6 October 2009, by [section 604(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401601) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -2796,7 +2796,7 @@ shall be deemed to be given by the Commissioner to every partner in the partners
 - Section 21(2): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 431(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 21(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 21(4): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 431(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 21(6): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 431(4) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 21(6): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 431(4) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 21(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 21(8) **assessment**: repealed, on 1 October 1996, by [section 9(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392961) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 21(8) **information requisition**, or **requisition**: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -2963,14 +2963,14 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22(1): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 211(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(1)(aa): inserted, on 27 February 2014, by [section 135](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198434) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 22(1)(c)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 22(1)(c)(iii): added, on 26 November 1998, by [section 26](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433491) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 22(1)(c)(iii): inserted, on 26 November 1998, by [section 26](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433491) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 22(1)(c)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(1)(c)(iii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 22(1)(c)(iv): added, on 26 November 1998, by [section 26](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433491) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 22(1)(c)(iv): inserted, on 26 November 1998, by [section 26](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433491) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 22(1)(c)(iv): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(1)(c)(iv): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 211(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(1)(c)(iv): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 22(1)(c)(v): added, on 26 November 1998, by [section 26](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433491) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 22(1)(c)(v): inserted, on 26 November 1998, by [section 26](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433491) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 22(1)(c)(v): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(1)(c)(v): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(1)(e): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 211(1)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -2981,25 +2981,25 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22(2): amended (with effect on 1 April 2005), on 1 October 2006, by [section 211(2)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 211(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2) proviso: repealed, on 2 November 2012, by [section 171(1)(e)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 22(2)(b): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 22(2)(b): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 22(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(2)(c): amended (with effect on 1 April 2008), on 2 November 2012, by [section 171(1)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)(cb): inserted (with effect on 1 April 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 22(2)(d): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 22(2)(d): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 22(2)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(2)(eb): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)(ec): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)(ed): inserted (with effect on 6 January 2010), on 6 October 2009, by [section 605(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401602) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 22(2)(f): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 22(2)(f): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)(f): amended, on 1 July 2012 (applying for records relating to income years beginning on or after that date), by [section 140(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324215) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 22(2)(fb): inserted (with effect on 1 April 2005), on 1 October 2006, by [section 211(2)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(2)(g): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 22(2)(g): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 22(2)(g): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 22(2)(h): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 22(2)(h): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 22(2)(h): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(2)(j): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 605(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401602) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 22(2)(k): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 22(2)(k): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)(k): amended (with effect on 1 July 2011 and applying for records relating to income years beginning on or after that date), on 7 May 2012, by [section 140(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324215) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 22(2)(kb): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)(kc): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -3010,29 +3010,29 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22(2)(l): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)(lb): inserted (with effect on 1 April 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)(lc): inserted, on 1 July 2014, by [section 152](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736238) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 22(2)(m): added (with effect on 1 April 2005), on 1 October 2006, by [section 211(2)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2)(m): inserted (with effect on 1 April 2005), on 1 October 2006, by [section 211(2)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2BA): inserted, on 2 November 2012, by [section 171(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2B): inserted (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 211(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2C): inserted, on 1 October 2006, by [section 211(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2) proviso: repealed, on 2 November 2012, by [section 171(e)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 22(3): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 22(3): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 22(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(3): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 211(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(4)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(4)(b): amended, on 1 April 2008 (for a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, applying for income years starting on and after 1 April 2008), by [section 28(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185183) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section 22(4)(c): added, on 1 April 2008 (for a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, applying for income years starting on and after 1 April 2008), by [section 28(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185183) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section 22(4)(c): inserted, on 1 April 2008 (for a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, applying for income years starting on and after 1 April 2008), by [section 28(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185183) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section 22(5): amended (with effect on 1 April 2005), on 1 October 2006, by [section 211(7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(6): amended (with effect on 1 April 2005), on 1 October 2006, by [section 211(8)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(6): amended (with effect on 1 April 2005), on 1 October 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 211(8)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(6)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 22(7)(c): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 22(7)(c): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(7)(c): amended, on 1 July 2012 (applying for records relating to income years beginning on or after that date), by [section 140(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324215) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section 22(7)(d): added, on 1 October 2006, by [section 211(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(7)(d): inserted, on 1 October 2006, by [section 211(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(7)(d)(iii)(C): amended, on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 22(7)(e): added, on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(7)(e): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(8): inserted, on 2 November 2012, by [section 171(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(9): inserted, on 2 November 2012, by [section 171(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
@@ -3120,7 +3120,7 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 23(1): replaced, on 2 November 2012, by [section 172](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985978) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 23(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 23(2)(b): amended, on 7 October 1998 (applying on and after 1 April 1999), by [section 6(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431929) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 23(2)(c): added, on 7 October 1998 (applying on and after 1 April 1999), by [section 6(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431929) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 23(2)(c): inserted, on 7 October 1998 (applying on and after 1 April 1999), by [section 6(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431929) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 
 </details>
 
@@ -3146,7 +3146,7 @@ provided that this subsection shall not require retention of any records, pay sh
 <details><summary>Amendment history</summary>
 
 - Section 24 heading: amended, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 87(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186599) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 24(1): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 24(1): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 24(1): amended (with effect on 6 January 2010), on 6 October 2009, by [section 606](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401603) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 24(1B): inserted, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 87(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186599) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 24(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -3203,9 +3203,9 @@ provided that this subsection shall not require retention of any records, pay sh
 - Section 24B(3)(ab): inserted, on 1 April 2009, by [section 39(b)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764987) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 24B(3)(b): repealed, on 1 April 2013 (applying for the 2013–14 and later tax years), by [section 10(2)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482535) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 24B(3)(bb): inserted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 130(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226650) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 24B(3)(c): substituted, on 1 April 2009, by [section 16(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764944) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 24B(3)(d): substituted, on 1 April 2009, by [section 16(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764944) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 24B(3)(e): substituted, on 1 October 2008, by [section 18(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328046) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 24B(3)(c): replaced, on 1 April 2009, by [section 16(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764944) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 24B(3)(d): replaced, on 1 April 2009, by [section 16(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764944) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 24B(3)(e): replaced, on 1 October 2008, by [section 18(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328046) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 24B(3)(gb): inserted (with effect on 1 April 2009), on 6 October 2009 (applying for 2009–10 and later income years), by [section 607(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401604) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -3218,7 +3218,7 @@ An employee who receives a PAYE income payment of an income-tested benefit and a
 
 <details><summary>Amendment history</summary>
 
-- Section 24C: substituted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 131(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226651) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 24C: replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 131(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226651) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
 
@@ -3449,8 +3449,8 @@ SR 1979/259 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Section 24M: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 24M(5): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for 2008–09 and later income years), by [section 127(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546389) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 24M(6): added (with effect on 1 April 2008), on 7 September 2010 (applying for 2008–09 and later income years), by [section 127(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546389) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 24M(5): replaced (with effect on 1 April 2008), on 7 September 2010 (applying for 2008–09 and later income years), by [section 127(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546389) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 24M(6): inserted (with effect on 1 April 2008), on 7 September 2010 (applying for 2008–09 and later income years), by [section 127(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546389) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -3475,8 +3475,8 @@ SR 1979/259 [r 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Section 24N: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 24N(5): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for 2008–09 and later income years), by [section 128(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546390) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 24N(6): added (with effect on 1 April 2008), on 7 September 2010 (applying for 2008–09 and later income years), by [section 128(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546390) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 24N(5): replaced (with effect on 1 April 2008), on 7 September 2010 (applying for 2008–09 and later income years), by [section 128(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546390) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 24N(6): inserted (with effect on 1 April 2008), on 7 September 2010 (applying for 2008–09 and later income years), by [section 128(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546390) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -3573,7 +3573,7 @@ The Commissioner may vary the requirements set out in [sections RD 22](../2007/9
 <details><summary>Amendment history</summary>
 
 - Section 25A: inserted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 132(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517743) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 25A(1): substituted (with effect on 1 April 2010), on 7 September 2010 (applying for 2010–11 income year), by [section 129(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955214) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 25A(1): replaced (with effect on 1 April 2010), on 7 September 2010 (applying for 2010–11 income year), by [section 129(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955214) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -3649,8 +3649,8 @@ unless the person is requested, by notice, by the recipient of the interest for 
 
 <details><summary>Amendment history</summary>
 
-- Section 25 heading: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(1): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 25 heading: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 25(1): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(1B): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -3661,28 +3661,28 @@ unless the person is requested, by notice, by the recipient of the interest for 
 - Section 25(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(4)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(6): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 25(6): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(6)(a): amended (with effect on 1 April 2008), on 7 September 2010, by [section 130(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 25(6)(b): amended (with effect on 1 April 2008), on 7 September 2010, by [section 130(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 25(6)(c): amended (with effect on 1 April 2008), on 7 September 2010, by [section 130(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 25(6)(d): substituted (with effect on 1 April 2010), on 7 September 2010 (applying for 2010–11 and later tax years), by [section 130(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 25(6)(d): replaced (with effect on 1 April 2010), on 7 September 2010 (applying for 2010–11 and later tax years), by [section 130(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 25(6)(d)(iii): amended, on 30 June 2014, by [section 153](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736239) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 25(6)(e): inserted, on 30 June 2014, by [section 153](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736239) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 25(6A): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(6B): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(7): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 25(7)(a): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 64(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28936) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 25(7)(a): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 64(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28936) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 25(7)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(7)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 25(7)(a): amended, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 74(3)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149594) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 25(7)(b): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 25(7)(b): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(8): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(9): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(10): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(10)(d): amended, on 17 October 2002 (applying to resident withholding certificates provided on and after 1 April 2002 that relate to interest or specified dividends paid in 2001–02 and subsequent income years), by [section 74(4)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149594) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 25(10)(e): replaced (with effect on 17 October 2002), on 2 November 2012 (applying to RWT withholding certificates provided on or after 1 April 2002 that relate to interest or specified dividends paid in the 2001–02 and subsequent income years), by [section 173(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985979) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 25(11): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 25(11): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -3735,10 +3735,10 @@ unless the person is requested, by notice, by the recipient of the interest for 
 
 - Section 26 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 26(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 26(1)(a): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 26(1)(b): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 26(1)(c): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 26(1)(d): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26(1)(a): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26(1)(b): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26(1)(c): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26(1)(d): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 26(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 26(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 26(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -3785,7 +3785,7 @@ A person who receives from a payment of resident passive income, that is interes
 
 <details><summary>Amendment history</summary>
 
-- Section 28: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 28: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -3797,7 +3797,7 @@ A New Zealand resident who is an investor in a multi-rate PIE must provide their
 
 <details><summary>Amendment history</summary>
 
-- Section 28B: substituted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 611(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401610) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 28B: replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 611(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401610) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -3879,8 +3879,8 @@ A person who gives a notice that the retirement scheme prescribed rate for the p
 - Section 29(1): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 141(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324216) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 29(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 29(1): amended, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 213(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370279) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 29(1)(d): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 29(1)(e): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 29(1)(d): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 29(1)(e): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 29(1)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 29(1)(ia): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 141(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324216)of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 29(1)(ib): inserted (with effect on 1 April 2007), on 19 December 2007, by [section 193(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172152) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -4027,7 +4027,7 @@ A share user under a share-lending arrangement who pays a replacement payment to
 
 <details><summary>Amendment history</summary>
 
-- Section 31: substituted, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 88(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186700) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 31: replaced, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 88(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186700) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 31(1)(e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 31(1)(eb): inserted (with effect on 1 April 2007), on 19 December 2007, by [section 194(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172153) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 31(1)(ec): inserted (with effect on 1 April 2007), on 19 December 2007, by [section 194(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172153) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -4052,7 +4052,7 @@ A share user under a share-lending arrangement who pays a replacement payment to
 
 <details><summary>Amendment history</summary>
 
-- Section 31B: substituted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 613(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401613) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 31B: replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 613(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401613) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 31B(1): amended, on 29 August 2011, by [section 158(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819755) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 31B(1): amended, on 29 August 2011, by [section 158(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819755) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
@@ -4102,11 +4102,11 @@ A share user under a share-lending arrangement who pays a replacement payment to
 - Section 31C: inserted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 613(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401613) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 31C(2B): inserted, on 29 August 2011, by [section 159(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819756) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 31C(2C): inserted, on 29 August 2011, by [section 159(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819756) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 31C(3): substituted, on 1 April 2011, by [section 144](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425824) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 31C(4): substituted, on 1 April 2011, by [section 144](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425824) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 31C(3): replaced, on 1 April 2011, by [section 144](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425824) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 31C(4): replaced, on 1 April 2011, by [section 144](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425824) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 31C(5): amended, on 29 August 2011, by [section 159(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819756) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 31C(7): added, on 29 August 2011, by [section 159(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819756) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 31C(8): added, on 29 August 2011, by [section 159(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819756) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 31C(7): inserted, on 29 August 2011, by [section 159(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819756) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 31C(8): inserted, on 29 August 2011, by [section 159(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819756) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 31C(9): inserted, on 17 July 2013, by [section 111](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256415) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
@@ -4121,7 +4121,7 @@ A share user under a share-lending arrangement who pays a replacement payment to
 
 <details><summary>Amendment history</summary>
 
-- Section 32: substituted, on 2 September 1996 (applying to 1996–97 and subsequent income years), by [section 41](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407422) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 32: replaced, on 2 September 1996 (applying to 1996–97 and subsequent income years), by [section 41](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407422) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
 
 </details>
 
@@ -4249,7 +4249,7 @@ A share user under a share-lending arrangement who pays a replacement payment to
 - Section 32E(2)(d): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 32E(2)(ec): inserted, on 6 October 2009, by [section 616(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401616) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 32E(2)(ed): inserted, on 6 October 2009, by [section 616(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401616) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 32E(2)(i)(ii): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 616(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401616) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 32E(2)(i)(ii): replaced (with effect on 1 April 2008), on 6 October 2009, by [section 616(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401616) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 32E(2)(kb): inserted, on 1 July 2008, by [section 55](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328108) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 32E(2)(kc): inserted, on 1 July 2008, by [section 55](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328108) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
@@ -4479,8 +4479,8 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 <details><summary>Amendment history</summary>
 
 - Section 32M: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 32M(1): substituted (with effect on 1 August 2010), on 21 December 2010, by [section 145(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 32M(2): substituted (with effect on 1 August 2010), on 21 December 2010, by [section 145(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 32M(1): replaced (with effect on 1 August 2010), on 21 December 2010, by [section 145(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 32M(2): replaced (with effect on 1 August 2010), on 21 December 2010, by [section 145(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 32M(2B): inserted (with effect on 1 August 2010), on 21 December 2010, by [section 145(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 32M(4B): inserted (with effect on 1 August 2010), on 21 December 2010, by [section 145(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 32M(5): amended (with effect on 1 August 2010), on 21 December 2010, by [section 145(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -4527,16 +4527,16 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 
 <details><summary>Amendment history</summary>
 
-- Section 33: substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 192(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116776) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 33: replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 192(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116776) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 33 heading: amended (with effect on 1 October 2007), on 19 December 2007, by [section 196(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172155) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 33 heading: amended, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 89(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186702) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 33(1): substituted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 618(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401618) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 33(1): replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 618(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401618) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 33(1B): inserted, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 89(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186702) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 33(1B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 33(1B): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 33(1C): substituted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 618(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401618) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 33(3): added, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 89(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186702) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 33(4): added, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 33(1C): replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 618(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401618) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 33(3): inserted, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 89(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186702) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 33(4): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -4637,25 +4637,25 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 
 <details><summary>Amendment history</summary>
 
-- Section 33A: substituted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 9(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431932) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 33A: replaced, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 9(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431932) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 33A heading: amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 193(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116778) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 33A(1): substituted, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by [section 61(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39078) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 33A(1): replaced, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by [section 61(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39078) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 33A(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)(a): substituted, on 17 October 2002 (applying on and after 17 October 2002), by [section 75(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149595) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 33A(1)(a): replaced, on 17 October 2002 (applying on and after 17 October 2002), by [section 75(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149595) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 33A(1)(a): amended (with effect on 1 April 2005), on 18 December 2006, by [section 183](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401602) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 33A(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(1)(a)(iii): amended, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 75(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149595) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 33A(1)(a)(iiib): inserted (with effect on 26 March 2003), on 25 November 2003 (applying for 2004–05 and subsequent income years), by [section 107(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232674) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 33A(1)(a)(iiic): substituted, on 1 July 2008, by [section 197(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172156) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 33A(1)(a)(iiic): replaced, on 1 July 2008, by [section 197(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172156) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 33A(1)(a)(iiic): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 33A(1)(a)(iv): added, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 75(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149595) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 33A(1)(a)(iv): inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 75(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149595) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 33A(1)(a)(iv): amended, on 1 July 2008, by [section 197(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172156) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 33A(1)(a)(iv): amended (with effect on 26 March 2003), on 25 November 2003 (applying for 2004–05 and subsequent income years), by [section 107(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232674) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 33A(1)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(1)(b)(ii): repealed, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 33A(1)(b)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(1)(b)(iii): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 33A(1)(b)(iv): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 33A(1)(b)(iv): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(1)(b)(iv)(AA): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by [section 17(1)(a)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(iv)(AAA): inserted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 134(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 33A(1)(b)(iv)(A): amended, on 1 April 2010 (applying for 2010–11 and later income years), by [section 134(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -4665,7 +4665,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Section 33A(1)(b)(iv)(B): amended, on 1 April 2010 (applying for 2010–11 and later income years), by [section 134(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 33A(1)(b)(iv)(B): amended (with effect on 1 April 2008), on 29 May 2008 (applying for 2008–09 income year and later income years), by [section 10(1)(d)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(iv)(B): amended (with effect on 1 April 2008), on 29 May 2008, by [section 56(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328109) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section 33A(1)(b)(v): substituted, on 24 December 1999 (applying to 2000–2001 and subsequent income years), by [section 16(1)](../1999/143-taxation-tax-rate-increase-act-1999.md#DLM52552) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
+- Section 33A(1)(b)(v): replaced, on 24 December 1999 (applying to 2000–2001 and subsequent income years), by [section 16(1)](../1999/143-taxation-tax-rate-increase-act-1999.md#DLM52552) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
 - Section 33A(1)(b)(v)(AA): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by [section 17(1)(d)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(v)(AAA): inserted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 134(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 33A(1)(b)(v)(A): amended, on 1 April 2010 (applying for 2010–11 and later income years), by [section 134(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -4675,7 +4675,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Section 33A(1)(b)(v)(B): amended, on 1 April 2010 (applying for 2010–11 and later income years), by [section 134(6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 33A(1)(b)(v)(B): amended (with effect on 1 April 2008), on 29 May 2008 (applying for 2008–09 income year and later income years), by [section 10(1)(h)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(v)(B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(1)(b)(vi): substituted, on 24 December 1999 (applying to 2000–2001 and subsequent income years), by [section 16(1)](../1999/143-taxation-tax-rate-increase-act-1999.md#DLM52552) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
+- Section 33A(1)(b)(vi): replaced, on 24 December 1999 (applying to 2000–2001 and subsequent income years), by [section 16(1)](../1999/143-taxation-tax-rate-increase-act-1999.md#DLM52552) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
 - Section 33A(1)(b)(vi)(AA): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by [section 17(1)(g)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(vi)(AAA): inserted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 134(7)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 33A(1)(b)(vi)(A): amended, on 1 April 2009 (applying for 2009–10 income year and later income years), by [section 17(1)(h)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
@@ -4692,10 +4692,10 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Section 33A(1)(b)(ixa): inserted, on 10 October 2000 (applying on and after 1 April 1999), by [section 61(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70820) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 33A(1)(b)(ixb): repealed (with effect on 1 April 2009), on 21 December 2010 (applying for 2009–10 and later income years), by [section 146(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(1)(b)(ixc): repealed (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by [section 146(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 33A(1)(b)(x)(B): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(1)(b)(xi): added, on 1 October 2007, by [section 53](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408505) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 33A(1)(b)(x)(B): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 33A(1)(b)(xi): inserted, on 1 October 2007, by [section 53](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408505) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 33A(1)(b)(xi): amended (with effect on 1 April 2010), on 21 December 2010 (applying for 2010–11 and later income years), by [section 146(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 33A(1)(c): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 33A(1)(c): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(1)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(1)(e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -4710,18 +4710,18 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Section 33A(1)(i): repealed, on 7 March 2010, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 33A(1)(j): repealed (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by [section 146(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(1B): inserted (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by [section 146(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 33A(2): substituted, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by [section 61(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39078) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 33A(2): replaced, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by [section 61(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39078) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 33A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(2)(a): substituted (with effect on 1 April 2009), on 21 December 2010 (applying for 2009–10 and later income years), by [section 146(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 33A(2)(a): replaced (with effect on 1 April 2009), on 21 December 2010 (applying for 2009–10 and later income years), by [section 146(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(2)(cb): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(2)(d): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(2)(d)(i): substituted, on 1 July 2008, by [section 197(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172156) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 33A(2)(d): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 33A(2)(d)(i): replaced, on 1 July 2008, by [section 197(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172156) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 33A(2)(d)(i)(B): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(2)(db): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(2)(e): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(2)(f): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(2)(g): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(2)(h): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 33A(2)(e): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 33A(2)(f): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 33A(2)(g): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 33A(2)(h): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(2)(i): replaced, on 30 June 2014, by [section 154(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736240) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 33A(2)(j): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(2)(k): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -4903,7 +4903,7 @@ shall in all courts and in all proceedings (including proceedings before a Taxat
 
 <details><summary>Amendment history</summary>
 
-- Section 36: substituted, on 12 December 1995, by section 4(1) of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
+- Section 36: replaced, on 12 December 1995, by section 4(1) of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
 - Section 36(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 36(3)(a): replaced, on 2 November 2012, by [section 182](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985985) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 36(3)(b): replaced, on 2 November 2012, by [section 182](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985985) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -4948,7 +4948,7 @@ The Commissioner must prescribe 1 or more electronic formats in which a return r
 
 <details><summary>Amendment history</summary>
 
-- Section 36AB: substituted, on 1 April 2010 (applying for 2009–10 and later income years), by [section 621(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401621) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 36AB: replaced, on 1 April 2010 (applying for 2009–10 and later income years), by [section 621(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401621) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -5129,8 +5129,8 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Section 37(1)(a): repealed, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 14(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431943) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 37(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 37(3): amended, on 23 September 1997, by [section 70](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412689) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 37(4): substituted, on 27 March 1998 (applying to 1997–98 and subsequent income years), by [section 43(1)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424937) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
-- Section 37(4A): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 66(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28938) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 37(4): replaced, on 27 March 1998 (applying to 1997–98 and subsequent income years), by [section 43(1)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424937) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
+- Section 37(4A): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 66(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28938) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 37(4A): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 37(4A)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 37(4A)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -5155,8 +5155,8 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 <details><summary>Amendment history</summary>
 
-- Section 38(1): substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 38(1B): substituted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 622(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401623) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 38(1): replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 38(1B): replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 622(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401623) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 38(2): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
@@ -5184,12 +5184,12 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 <details><summary>Amendment history</summary>
 
-- Section 39: substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 39: replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 39(1): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 217(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370290) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 39(2): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 217(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370290) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 39(5): added, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 39(5) formula: substituted (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by [section 147(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123567) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 39(6): added, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 39(5): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 39(5) formula: replaced (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by [section 147(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123567) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 39(6): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -5252,7 +5252,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 <details><summary>Amendment history</summary>
 
-- Section 40: substituted, on 7 October 1998 (applying on and after 1 April 1999), by [section 16(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431945) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 40: replaced, on 7 October 1998 (applying on and after 1 April 1999), by [section 16(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431945) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 40(2)(a): amended (with effect on 1 October 2007), on 7 September 2010, by [section 135](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955217) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
@@ -5291,7 +5291,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 <details><summary>Amendment history</summary>
 
-- Section 41: substituted, on 24 May 1999 (applying on and after 1 October 1999), by [section 17](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30019) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
+- Section 41: replaced, on 24 May 1999 (applying on and after 1 October 1999), by [section 17](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30019) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
 - Section 41 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 41(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 41(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -5303,9 +5303,9 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Section 41(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 41(4)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 41(4)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 41(6): added, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 41(7): added, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 41(8): added, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 41(6): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 41(7): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 41(8): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -5355,19 +5355,19 @@ An employer that is not required to furnish an employer monthly schedule electro
 <details><summary>Amendment history</summary>
 
 - Section 41A heading: amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(1)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section 41A: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 41A(1): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 623(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 41A: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 41A(1): replaced (with effect on 1 April 2009), on 6 October 2009, by [section 623(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41A(1): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(2)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section 41A(3): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 623(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 41A(3): replaced (with effect on 1 April 2009), on 6 October 2009, by [section 623(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41A(3): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(3)(a)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 41A(3): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(3)(b)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 41A(4): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(4)(a)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 41A(4): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(4)(b)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 41A(4): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(4)(c)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 41A(5)(a): repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(5)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section 41A(5)(b): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 623(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 41A(5)(b): replaced (with effect on 1 April 2009), on 6 October 2009, by [section 623(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41A(6): replaced, on 1 April 2014 (applying to applications made in the 2014–15 and later tax years), by [section 112(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256416) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section 41A(10): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 623(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 41A(10): replaced (with effect on 1 April 2009), on 6 October 2009, by [section 623(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41A(10): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(6)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
 </details>
@@ -5404,10 +5404,10 @@ An employer that is not required to furnish an employer monthly schedule electro
 <details><summary>Amendment history</summary>
 
 - Section 41B: inserted, on 19 December 2007, by [section 203(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172166) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 41B heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 624(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401625) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 41B(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 624(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401625) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 41B heading: replaced (with effect on 1 April 2008), on 6 October 2009, by [section 624(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401625) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 41B(1): replaced (with effect on 1 April 2008), on 6 October 2009, by [section 624(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401625) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41B(2)(a)(i): amended, on 1 April 2008, by [section 203(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172166) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 41B(4): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 624(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401625) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 41B(4): replaced (with effect on 1 April 2008), on 6 October 2009, by [section 624(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401625) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -5431,7 +5431,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 <details><summary>Amendment history</summary>
 
-- Section 42: substituted, on 1 April 2008 (for a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, applying for income years starting on and after 1 April 2008), by [section 29(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185184) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section 42: replaced, on 1 April 2008 (for a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, applying for income years starting on and after 1 April 2008), by [section 29(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185184) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 </details>
 
@@ -5471,9 +5471,9 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 <details><summary>Amendment history</summary>
 
-- Section 43: substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 196(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116781) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 43(4): substituted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 77(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149597) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 43(5): added, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 77(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149597) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 43: replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 196(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116781) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 43(4): replaced, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 77(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149597) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 43(5): inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 77(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149597) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 
 </details>
 
@@ -5526,14 +5526,14 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Section 43A(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 43A(2)(a): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 43A(2)(a): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 43A(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 43A(2)(b): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 43A(2)(b): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 43A(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 43A(2)(c): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 43A(2)(d): added, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 43A(2)(c): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 43A(2)(d): inserted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 43A(2)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 43A(2)(d)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the  Income Tax Act 2004 (2004 No 35).
+- Section 43A(2)(d)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(2)(d)(iib): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by [section 26(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764964) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 43A(2)(d)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 43A(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -5578,15 +5578,15 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 <details><summary>Amendment history</summary>
 
-- Section 44(1)(d): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 442(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 44(1)(d): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 442(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 44(1)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 44(1)(e): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 442(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 44(2): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 442(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 44(1)(e): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 442(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 44(2): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 442(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 44(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 44(3): amended, on 1 October 1996, by [section 10](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392962) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 44(5): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 442(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 44(5): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 442(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 44(5): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 197(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116783) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 44(6): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 442(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 44(6): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 442(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 44(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 44(6): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 197(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116783) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 
@@ -5642,7 +5642,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Section 44B: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 67(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28939) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 44B(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 44B(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 44B(2): substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 198(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116784) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 44B(2): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 198(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116784) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 44B(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
@@ -5676,7 +5676,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 <details><summary>Amendment history</summary>
 
 - Section 44C: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 44C(1): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 44C(1): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 44C(2)(a): amended, on 1 April 2005, pursuant to [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 44C(2)(a): amended, on 1 April 2005, pursuant to [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 44C(3): amended (with effect on 1 April 2008), on 8 December 2009 (applying for 2008–09 and later income years), by [section 135(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517746) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -5755,11 +5755,11 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 <details><summary>Amendment history</summary>
 
-- Section 46(1): substituted, on 7 October 1998 (applying on and after 1 April 1999), by [section 19(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431950) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 46(2): substituted, on 7 October 1998 (applying on and after 1 April 1999), by [section 19(2)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431950) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 46(3): substituted, on 7 October 1998 (applying on and after 1 April 1999), by [section 19(2)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431950) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 46(4): substituted, on 7 October 1998 (applying on and after 1 April 1999), by [section 19(2)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431950) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 46(5): substituted, on 7 October 1998 (applying on and after 1 April 1999), by [section 19(2)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431950) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 46(1): replaced, on 7 October 1998 (applying on and after 1 April 1999), by [section 19(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431950) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 46(2): replaced, on 7 October 1998 (applying on and after 1 April 1999), by [section 19(2)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431950) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 46(3): replaced, on 7 October 1998 (applying on and after 1 April 1999), by [section 19(2)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431950) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 46(4): replaced, on 7 October 1998 (applying on and after 1 April 1999), by [section 19(2)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431950) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 46(5): replaced, on 7 October 1998 (applying on and after 1 April 1999), by [section 19(2)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431950) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(5)(da): inserted, on 20 May 1999 (applying on and after 1 July 1999), by [section 68(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28942) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 46(5)(db): inserted, on 20 May 1999 (applying on and after 1 July 1999), by [section 68(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28942) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 46(5)(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -5929,7 +5929,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 <details><summary>Amendment history</summary>
 
-- Section 47: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 47: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 47 heading: amended (with effect on 1 April 2008), on 2 November 2012, by [section 186(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985988) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 47(1): amended (with effect on 1 April 2008), on 2 November 2012, by [section 186(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985988) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
@@ -6093,16 +6093,16 @@ the person must furnish to the Commissioner any NRWT withholding certificates re
 
 <details><summary>Amendment history</summary>
 
-- Section 49: substituted, on 12 December 1995, by section 5(1) of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
-- Section 49 heading: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 49(1): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 49: replaced, on 12 December 1995, by section 5(1) of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
+- Section 49 heading: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 49(1): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 49(1B): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 49(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 49(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 49(2)(d): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 49(2)(e): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 49(2)(f): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 49(2)(g): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 49(2)(d): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 49(2)(e): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 49(2)(f): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 49(2)(g): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 49(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 49(4): amended, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 219(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370293) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 49(4)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -6125,7 +6125,7 @@ Every person who at any time is required to make a payment of RWT shall, at the 
 
 <details><summary>Amendment history</summary>
 
-- Section 50 heading: substituted (with effect on 21 December 2004), on 21 June 2005, by [section 129(a)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356050) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 50 heading: replaced (with effect on 21 December 2004), on 21 June 2005, by [section 129(a)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356050) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 50 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 50: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 50: amended (with effect on 21 December 2004), on 21 June 2005, by [section 129(b)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356050) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
@@ -6194,19 +6194,19 @@ that person shall provide to the Commissioner the information required to be pro
 
 <details><summary>Amendment history</summary>
 
-- Section 51 heading: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(1): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 51 heading: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(1): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 51(1B): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(2): substituted, on 17 October 2002 (applying to resident withholding certificates provided on and after 1 April 2002 that relate to interest or specified dividends paid in 2001–02 and subsequent income years), by [section 78(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149598) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 51(2): replaced, on 17 October 2002 (applying to resident withholding certificates provided on and after 1 April 2002 that relate to interest or specified dividends paid in 2001–02 and subsequent income years), by [section 78(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149598) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 51(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(2)(d): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(2)(e): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(2)(f): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(2)(d): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(2)(e): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(2)(f): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 51(2)(g): replaced, on 30 June 2014, by [section 156](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736242) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 51(2A): inserted, on 17 October 2002 (applying to resident withholding certificates provided on or after 1 April 2002 that relate to interest or specified dividends paid in 2001–02 and subsequent income years), by [section 78(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149598) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 51(2A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(2A)(b): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(2A)(c): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(2A)(b): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(2A)(c): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 51(2B): inserted, on 17 October 2002 (applying to resident withholding certificates provided on or after 1 April 2002 that relate to interest or specified dividends paid in 2001–02 and subsequent income years), by [section 78(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149598) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 51(3): amended, on 17 October 2002 (applying to resident withholding certificates provided on or after 1 April 2002 that relate to interest or specified dividends paid in 2001–02 and subsequent income years), by [section 78(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149598) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 51(4): amended, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 220(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370294) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -6217,7 +6217,7 @@ that person shall provide to the Commissioner the information required to be pro
 - Section 51(5B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 51(5C): inserted, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 220(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370294) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 51(5C)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(7): added (with effect on 21 December 2004), on 21 June 2005, by [section 130](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356051) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 51(7): inserted (with effect on 21 December 2004), on 21 June 2005, by [section 130](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356051) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 51(7): amended, on 2 November 2012, by [section 187](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505217) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 51(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
@@ -6246,12 +6246,12 @@ shall, in the return of income that the payer is required under this Act to furn
 
 <details><summary>Amendment history</summary>
 
-- Section 52 heading: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 52 heading: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 52: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 52(a): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 52(a): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 52(a): amended (with effect on 1 April 2008), on 7 September 2010 (applying for 2008–09 and later income years), by [section 138(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955218) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 52(b): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 52(c): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 52(b): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 52(c): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 52(e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 52(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
@@ -6296,7 +6296,7 @@ the exempt person shall, in the return of income which that person is required u
 <details><summary>Amendment history</summary>
 
 - Section 53(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 53(1)(b)(iii): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 69(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28943) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 53(1)(b)(iii): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 69(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28943) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 53(1)(b)(iv): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 53(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 53(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -6323,7 +6323,7 @@ the exempt person shall, in the return of income which that person is required u
 
 - Section 54 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 54(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 54(1)(b): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 54(1)(b): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -6369,7 +6369,7 @@ Every authorised savings institution shall, not later than 15 May in each year,�
 
 <details><summary>Amendment history</summary>
 
-- Section 57: substituted, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 97(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186711) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 57: replaced, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 97(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186711) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 
 </details>
 
@@ -6421,9 +6421,9 @@ Every authorised savings institution shall, not later than 15 May in each year,�
 
 <details><summary>Amendment history</summary>
 
-- Section 57B: substituted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 626(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 57B: replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 626(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 57(5B): inserted, on 2 November 2012, by [section 188](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505218) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 57B(7)(a): substituted, on 1 April 2011, by [section 149](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425827) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 57B(7)(a): replaced, on 1 April 2011, by [section 149](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425827) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 57B(7)(ab): inserted, on 1 April 2011, by [section 149](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425827) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
@@ -6468,7 +6468,7 @@ that person shall disclose to the Commissioner in the prescribed form and within
 - Section 59(2): amended (with effect on 1 April 2008), on 6 October 2009, by [section 627(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401629) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 59(2): amended (with effect on 1 April 2008), on 6 October 2009, by [section 627(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401629) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 59(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 59(3): substituted, on 17 October 2002 (applying to 1997–98 and subsequent income years), by [section 79(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149700) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 59(3): replaced, on 17 October 2002 (applying to 1997–98 and subsequent income years), by [section 79(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149700) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 59(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 59(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
@@ -6565,7 +6565,7 @@ provided that, unless the Commissioner requires, no person shall be required to 
 - Section 61(1) proviso: amended (with effect on 1 April 2008), on 6 October 2009, by [section 628(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401630) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 61(1) proviso: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 61(1B): inserted, on 1 October 2006, by [section 222](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370297) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 61(1C): substituted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 628(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401630) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 61(1C): replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 628(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401630) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -6779,7 +6779,7 @@ Where an FDPA company attaches an FDP credit to a dividend, the company shall in
 - Section 68C(2)(c): amended (with effect on 1 April 2008), on 6 October 2009, by [section 630(1)(c)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401632) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 68C(3)(a): amended (with effect on 1 July 2007), on 19 December 2007, by [section 18(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107181) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 68C(3)(b): repealed, on 6 October 2009, by [section 630(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401632) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 68C(4): substituted (with effect on 1 July 2007), on 19 December 2007, by [section 18(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107181) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 68C(4): replaced (with effect on 1 July 2007), on 19 December 2007, by [section 18(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107181) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 68C(4): amended, on 1 April 2008, by [section 18(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107181) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -6828,7 +6828,7 @@ Where an FDPA company attaches an FDP credit to a dividend, the company shall in
 
 <details><summary>Amendment history</summary>
 
-- Section 68E: substituted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 632(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401634) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 68E: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 632(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401634) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -6876,7 +6876,7 @@ Where an FDPA company attaches an FDP credit to a dividend, the company shall in
 
 <details><summary>Amendment history</summary>
 
-- Section 69: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 69: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 69(1)(e): repealed, on 1 July 2012 (applying for returns relating to income years beginning on or after that date), by [section 145(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324221) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 69(1)(f): repealed (with effect on 1 July 2011 and applying for returns relating to income years beginning on or after that date), on 7 May 2012, by [section 145(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324221) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
@@ -6933,7 +6933,7 @@ Where an FDPA company attaches an FDP credit to a dividend, the company shall in
 
 <details><summary>Amendment history</summary>
 
-- Section 70 heading: substituted, on 25 November 2003, by [section 113(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232681) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 70 heading: replaced, on 25 November 2003, by [section 113(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232681) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 70 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 70(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 70(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -6985,7 +6985,7 @@ A foreign dividend payment (FDPA) company must, not later than the time allowed 
 
 <details><summary>Amendment history</summary>
 
-- Section 71: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 71: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -7088,12 +7088,12 @@ The nominated company for a consolidated group shall, in respect of that consoli
 - Section 74(1): amended (with effect on 1 April 2003), on 25 November 2003, by [section 114(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232682) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 74(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 74(1)(b): amended (with effect on 1 April 2003), on 25 November 2003, by [section 114(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232682) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 74(1)(b)(i): added (with effect on 1 April 2003), on 25 November 2003, by [section 114(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232682) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 74(1)(b)(ii): added (with effect on 1 April 2003), on 25 November 2003, by [section 114(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232682) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 74(1)(b)(iii): added (with effect on 1 April 2003), on 25 November 2003, by [section 114(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232682) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 74(1)(b)(i): inserted (with effect on 1 April 2003), on 25 November 2003, by [section 114(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232682) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 74(1)(b)(ii): inserted (with effect on 1 April 2003), on 25 November 2003, by [section 114(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232682) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 74(1)(b)(iii): inserted (with effect on 1 April 2003), on 25 November 2003, by [section 114(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232682) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 74(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 74(1)(c): amended (with effect on 1 April 2003), on 25 November 2003, by [section 114(4)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232682) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 74(2): added (with effect on 1 April 2003), on 25 November 2003, by [section 114(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232682) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 74(2): inserted (with effect on 1 April 2003), on 25 November 2003, by [section 114(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232682) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 74(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -7350,7 +7350,7 @@ In addition to the returns mentioned in [sections 33](#DLM351027), [41 to 44](#D
 - Section 80B: inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 22(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431953) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 80B(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 80B(1): amended, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by [section 65(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39083) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
-- Section 80B(2): substituted, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 102(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186720) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 80B(2): replaced, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 102(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186720) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 80B(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 80B(3): repealed, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 102(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186720) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 
@@ -7364,7 +7364,7 @@ A person to whom [section 33A(1)](#DLM351039) applies may, at any time after the
 
 <details><summary>Amendment history</summary>
 
-- Section 80C: substituted, on 8 December 2009 (applying for 2009–10 and later income years), by [section 136(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517747) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 80C: replaced, on 8 December 2009 (applying for 2009–10 and later income years), by [section 136(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517747) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
 
@@ -7391,7 +7391,7 @@ A person to whom [section 33A(1)](#DLM351039) applies may, at any time after the
 <details><summary>Amendment history</summary>
 
 - Section 80D: inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 22(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431953) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 80D(1): substituted, on 25 November 2003 (applying for 2003–04 and subsequent income years), by [section 115(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232683) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 80D(1): replaced, on 25 November 2003 (applying for 2003–04 and subsequent income years), by [section 115(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232683) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 80D(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 80D(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 80D(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -7426,7 +7426,7 @@ A person to whom [section 33A(1)](#DLM351039) applies may, at any time after the
 <details><summary>Amendment history</summary>
 
 - Section 80E: inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 22(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431953) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 80E(1): substituted, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by [section 67(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39085) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 80E(1): replaced, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by [section 67(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39085) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 80E(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 80E(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 80E(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -7435,7 +7435,7 @@ A person to whom [section 33A(1)](#DLM351039) applies may, at any time after the
 - Section 80E(2)(ea): inserted, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by [section 66(2)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39084) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 80E(2)(ea): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 80E(2)(ea): amended (with effect on 1 April 2007), on 19 December 2007 (applying for 2007–08 and later income years), by [section 210(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172178) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 80E(3): added, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by [section 66(3)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39084) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 80E(3): inserted, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by [section 66(3)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39084) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 
 </details>
 
@@ -7470,7 +7470,7 @@ A person to whom [section 33A(1)](#DLM351039) applies may, at any time after the
 
 - Section 80F: inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 22(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431953) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 80F(1): amended, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 104(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186722) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 80F(2): substituted, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 104(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186722) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 80F(2): replaced, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 104(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186722) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 80F(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 80F(3): repealed, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 104(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186722) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 80F(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -7529,8 +7529,8 @@ A person to whom [section 33A(1)](#DLM351039) applies may, at any time after the
 <details><summary>Amendment history</summary>
 
 - Section 80H: inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 22(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431953) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 80H heading: substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 200(4)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116786) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 80H(1): substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 200(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116786) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 80H heading: replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 200(4)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116786) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 80H(1): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 200(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116786) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 80H(2): repealed, on 25 November 2003, by [section 116(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232684) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 80H(3): amended, on 25 November 2003 (applying to 2002–03 and subsequent income years), by[section 116(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232684) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 80H(3): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 200(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116786) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
@@ -7539,9 +7539,9 @@ A person to whom [section 33A(1)](#DLM351039) applies may, at any time after the
 - Section 80H(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 80H(3)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 80H(3)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 80H(4): substituted, on 26 March 2003 (applying to 2002–03 and subsequent income years), by [section 105(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186723) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 80H(4): replaced, on 26 March 2003 (applying to 2002–03 and subsequent income years), by [section 105(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186723) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 80H(5): repealed, on 26 March 2003 (applying to 2002–03 and subsequent income years), by [section 105(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186723) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 80H(6): added, on 10 October 2000 (applying to income statements issued for 1999–2000 and subsequent income years), by [section 67(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70826) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 80H(6): inserted, on 10 October 2000 (applying to income statements issued for 1999–2000 and subsequent income years), by [section 67(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70826) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 80H(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 80H(6): amended, on 26 March 2003 (applying to 2002–03 and subsequent income years), by [section 105(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186723) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 80H(6): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 200(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116786) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
@@ -7575,7 +7575,7 @@ is conclusive of whether an event referred to in this Part has occurred.
 
 - Section 80I: inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 22(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431953) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 80I(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 80I(2)(c): substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 201(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116787) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 80I(2)(c): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 201(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116787) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 
 </details>
 
@@ -8181,7 +8181,7 @@ In determining the amount of WFF tax credit that is payable under [section 80KN]
 <details><summary>Amendment history</summary>
 
 - Section 80KV: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 80KV(2): substituted, on 8 December 2009 (applying for 2009–10 and later income years), by [section 138(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517749) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 80KV(2): replaced, on 8 December 2009 (applying for 2009–10 and later income years), by [section 138(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517749) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
 
@@ -8236,17 +8236,17 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 
 - Section 80KW: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 80KW(1)(a): amended, on 1 April 2008, by [section 219(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172187) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 80KW(1)(b): substituted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 637(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178947) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 80KW(2)(b): substituted, on 1 April 2008, by [section 219(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172187) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KW(1)(b): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 637(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178947) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 80KW(2)(b): replaced, on 1 April 2008, by [section 219(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172187) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KW(2)(b): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 637(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178947) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 80KW(4)(a)(i): amended, on 1 April 2008, by [section 219(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172187) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KW(4)(a)(ii): amended, on 1 April 2008, by [section 219(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172187) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 80KW(5)(b): substituted, on 1 April 2008, by [section 219(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172187) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KW(5)(b): replaced, on 1 April 2008, by [section 219(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172187) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KW(5)(b): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 637(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178947) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 80KW(6) formula: substituted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 637(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178947) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 80KW(6) formula: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 637(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178947) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 80KW(7)(a)(i): amended, on 1 April 2008, by [section 219(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172187) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KW(7)(a)(ii): amended, on 1 April 2008, by [section 219(7)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172187) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 80KW(7)(b): substituted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 637(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178947) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 80KW(7)(b): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 637(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178947) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -8393,7 +8393,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 
 <details><summary>Amendment history</summary>
 
-- Section 81(1): substituted, on 29 August 2011, by [section 162(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81(1): replaced, on 29 August 2011, by [section 162(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 81(1B): inserted, on 29 August 2011, by [section 162(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 81(1C): inserted, on 29 August 2011, by [section 162(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 81(1D): inserted, on 29 August 2011, by [section 162(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -8428,23 +8428,23 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 81(4)(lb): inserted, on 26 March 2003, by [section 106](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186724) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 81(4)(lb): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 81(4)(lc): inserted, on 19 December 2007, by [section 220(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172188) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 81(4)(m): added, on 10 April 1995, by section 9(2) of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 81(4)(m): inserted, on 10 April 1995, by section 9(2) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 81(4)(mb): inserted, on 1 October 2006, by [section 230(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370405) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 81(4)(mc): inserted, on 1 April 2007, by [section 189](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401610) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 81(4)(n): added, on 1 November 1998, by [section 30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 81(4)(o): added, on 25 November 2003, by [section 117(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232685) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 81(4)(n): inserted, on 1 November 1998, by [section 30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 81(4)(o): inserted, on 25 November 2003, by [section 117(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232685) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 81(4)(o): amended, on 21 December 2004, by [section 91(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326263) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 81(4)(p): substituted, on 6 October 2009, by [section 638(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 81(4)(q): added, on 21 June 2005, by [section 133](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356054) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 81(4)(r): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 81(4)(s): added, on 26 September 2006, by [section 51(2)](../2006/42-child-support-amendment-act-2006.md#DLM381381) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 81(4)(p): replaced, on 6 October 2009, by [section 638(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 81(4)(q): inserted, on 21 June 2005, by [section 133](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356054) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 81(4)(r): replaced, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 81(4)(s): inserted, on 26 September 2006, by [section 51(2)](../2006/42-child-support-amendment-act-2006.md#DLM381381) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 81(4)(s): amended, on 1 October 2008, pursuant to [section 116(a)(iii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 81(4)(s)(ii): amended (with effect on 19 December 2007), on 6 October 2009, by [section 638(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 81(4)(t): added (with effect on 19 December 2007), on 6 October 2009, by [section 638(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 81(4)(u): added, on 21 December 2010, by [section 150](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123569) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 81(7): added (with effect on 1 April 1997), on 23 September 1997, by [section 71](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412690) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 81(4)(t): inserted (with effect on 19 December 2007), on 6 October 2009, by [section 638(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 81(4)(u): inserted, on 21 December 2010, by [section 150](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123569) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 81(7): inserted (with effect on 1 April 1997), on 23 September 1997, by [section 71](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412690) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 81(7): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 81(8): added, on 29 August 2011, by [section 162(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81(8): inserted, on 29 August 2011, by [section 162(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
 
@@ -8525,8 +8525,8 @@ Despite [section 81](#DLM352409), the Commissioner may supply personal informati
 <details><summary>Amendment history</summary>
 
 - Section 81B: inserted, on 21 June 2005, by [section 134](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356055) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 81B heading: substituted, on 19 December 2007, by [section 221(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172189) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 81B(2): added, on 19 December 2007, by [section 221(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172189) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 81B heading: replaced, on 19 December 2007, by [section 221(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172189) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 81B(2): inserted, on 19 December 2007, by [section 221(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172189) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -8619,9 +8619,9 @@ the Commissioner may take action under subsection (6).
 - Section 82(9) **authorised officer** paragraph (a): amended, on 21 December 2004, by [section 92(6)(a)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326264) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 82(9) **authorised officer** paragraph (a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(9) **authorised officer** paragraph (b): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 82(9) **beneficiary**: substituted, on 21 December 2004, by [section 92(6)(b)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326264) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 82(9) **beneficiary**: replaced, on 21 December 2004, by [section 92(6)(b)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326264) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 82(9) **benefit**: inserted, on 21 December 2004, by [section 92(6)(c)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326264) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 82(9) **earnings related compensation** paragraph (c): added, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 82(9) **earnings related compensation** paragraph (c): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 82(9) **earnings related compensation** paragraph (c): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 82(9) **earnings related compensation** paragraph (c): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 
@@ -8663,7 +8663,7 @@ the Commissioner may take action under subsection (6).
 - Section 82A: inserted, on 7 October 1998 (applying on 7 October 1998), by [section 24(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431965) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 82A(5): amended (with effect on 25 November 2003), on 3 April 2006, by [section 231](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370406) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 82A(8) **beneficiary information**: repealed, on 20 May 1999 (applying on and after 7 October 1998), by [section 71(1)(a)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28945) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 82A(8) **information about a beneficiary**: added, on 20 May 1999 (applying on and after 7 October 1998), by [section 71(1)(b)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28945) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 82A(8) **information about a beneficiary**: inserted, on 20 May 1999 (applying on and after 7 October 1998), by [section 71(1)(b)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28945) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -8717,11 +8717,11 @@ the Commissioner may take action under subsection (6).
 - Section 83(2): amended, on 1 April 2008, by [section 222](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172190) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 83(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 83(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 83(2)(e): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 447(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 83(2)(e): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 447(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 83(2)(e): amended, on 1 April 2014, by [section 137(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747977) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 83(2)(e): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 83(2)(e): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 83(2)(f): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 447(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 83(2)(f): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 447(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 83(2)(f): amended, on 1 April 2014, by [section 137(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747977) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 83(2)(f): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 83(2)(f): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
@@ -8730,12 +8730,12 @@ the Commissioner may take action under subsection (6).
 - Section 83(2)(h): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 83(2)(h): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 83(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 83(5): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 447(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 83(5): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 447(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 83(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 83(5): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 83(7) **authorised officer**: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 83(7) **income year**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 83(7) **qualifying person**: added, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 83(7) **qualifying person**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -8794,7 +8794,7 @@ the Commissioner may take action under subsection (6).
 - Section 84(2)(b): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 84(2)(c): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 84(2)(c): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 84(3): substituted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 84(3): replaced, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 84(3): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 84(3): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 84(4): amended, on 1 April 2008, by [section 223(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172191) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -8804,9 +8804,9 @@ the Commissioner may take action under subsection (6).
 - Section 84(6) **authorised officer**: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 84(6) **family assistance credit**: repealed (without coming into force), on 1 April 2008, by [section 223(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172191) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 84(6) **Part KD credit**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 84(6) **qualifying person**: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 84(6) **qualifying person**: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 84(6) **subpart KD credit**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 84(6) **WFF tax credit**: added, on 1 April 2008, by [section 223(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172191) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 84(6) **WFF tax credit**: inserted, on 1 April 2008, by [section 223(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172191) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -8844,7 +8844,7 @@ the Commissioner may take action under subsection (6).
 
 <details><summary>Amendment history</summary>
 
-- Section 85(1): substituted, on 21 December 2004, by [section 93(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326269) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 85(1): replaced, on 21 December 2004, by [section 93(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326269) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 85(2): amended, on 21 December 2004, by [section 93(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326269) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 85(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 85(3): amended, on 21 December 2004, by [section 93(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326269) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -8852,8 +8852,8 @@ the Commissioner may take action under subsection (6).
 - Section 85(6) **authorised officer**: amended, on 21 December 2004, by [section 93(4)(a)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326269) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 85(6) **authorised officer**: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 85(6) **debtor** paragraph (b): amended, on 17 September 1997, by [section 2(a)](../1997/70-tax-administration-amendment-act-1997.md#DLM412311) of the Tax Administration Amendment Act 1997 (1997 No 70).
-- Section 85(6) **debtor** paragraph (c): added, on 17 September 1997, by [section 2(b)](../1997/70-tax-administration-amendment-act-1997.md#DLM412311) of the Tax Administration Amendment Act 1997 (1997 No 70).
-- Section 85(6) **debtor** paragraph (d): added, on 21 December 2004, by [section 93(4)(b)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326269) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 85(6) **debtor** paragraph (c): inserted, on 17 September 1997, by [section 2(b)](../1997/70-tax-administration-amendment-act-1997.md#DLM412311) of the Tax Administration Amendment Act 1997 (1997 No 70).
+- Section 85(6) **debtor** paragraph (d): inserted, on 21 December 2004, by [section 93(4)(b)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326269) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -8907,14 +8907,14 @@ the Commissioner may take action under subsection (6).
 - Section 85A(2): amended, on 23 July 2011, by [section 4(2)(a)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(2): amended, on 23 July 2011, by [section 4(2)(b)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(3): amended, on 23 July 2011, by [section 4(3)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
-- Section 85A(4): substituted, on 23 July 2011, by [section 4(4)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
+- Section 85A(4): replaced, on 23 July 2011, by [section 4(4)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(4A): inserted, on 23 July 2011, by [section 4(4)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(6) **authorised officer**: amended, on 23 July 2011, by [section 4(5)(a)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(6) **authorised officer**: amended, on 23 July 2011, by [section 4(5)(b)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(6) **chief executive**: amended, on 23 July 2011, by [section 4(6)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(6) **fines defaulter**: replaced, on 13 February 2012, by [section 4(7)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(6) **fines defaulter** paragraph (d): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 85A(6) **fines defaulter information**: substituted, on 10 April 2006, by [section 4(2)](../2006/14-tax-administration-amendment-act-2006.md#DLM372716) of the Tax Administration Amendment Act 2006 (2006 No 14).
+- Section 85A(6) **fines defaulter information**: replaced, on 10 April 2006, by [section 4(2)](../2006/14-tax-administration-amendment-act-2006.md#DLM372716) of the Tax Administration Amendment Act 2006 (2006 No 14).
 
 </details>
 
@@ -9024,8 +9024,8 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 - Section 85E: inserted, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 85E(1): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 85E(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 85E(2)(g): added, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 85E(2)(h): added, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 85E(2)(g): inserted, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 85E(2)(h): inserted, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 85E(3) **earnings as a self-employed person**: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 85E(3) **earnings as a shareholder-employee**: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 85E(3) **earnings as an employee**, **employer**, **private domestic worker**, and **self-employed person**: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -9058,8 +9058,8 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 
 - Section 85F: inserted, on 25 November 2003 (applying on and after 25 November 2003), by [section 118(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232686) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 85F heading: amended, on 6 October 2009, by [section 639(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401639) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 85F(1): substituted, on 6 October 2009, by [section 639(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401639) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 85F(2): substituted, on 6 October 2009, by [section 639(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401639) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 85F(1): replaced, on 6 October 2009, by [section 639(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401639) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 85F(2): replaced, on 6 October 2009, by [section 639(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401639) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 85F(3) **company**: amended (with effect on 6 October 2009), on 21 December 2010, by [section 151](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123570) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 85F(3) **company**: amended, on 6 October 2009, by [section 639(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401639) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 85F(3) **company**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -9116,10 +9116,10 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 - Section 85G(4)(a): amended, on 1 April 2008 (applying for 2008–09 and later income years), by [section 224(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 85G(4)(b): amended, on 1 April 2008 (applying for 2008–09 and later income years), by [section 224(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 85G(6) **family assistance credit**: repealed (without coming into force), on 1 April 2008 (applying for 2008–09 and later income years), by [section 224(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 85G(6) **qualifying person**: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 85G(6) **qualifying person**: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 85G(6) **specified benefit**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 85G(6) **subpart KD credit**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 85G(6) **WFF tax credit**: added, on 1 April 2008 (applying for 2008–09 and later income years), by [section 224(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 85G(6) **WFF tax credit**: inserted, on 1 April 2008 (applying for 2008–09 and later income years), by [section 224(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -9401,10 +9401,10 @@ and who by reason of that membership, appointment, or employment, or in the cour
 - Section 87(5)(a)(i): amended, on 21 June 2005, by [section 136](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356068) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 87(5)(a)(i): amended, on 21 December 2004 (applying for secrecy certificates that are signed on or after 21 December 2004), by [section 94(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326270) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 87(5)(b): amended, on 26 March 2003, by [section 107(a)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186725) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 87(5)(c): added, on 26 March 2003, by [section 107(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186725) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 87(5)(c): inserted, on 26 March 2003, by [section 107(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186725) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 87(5)(c): amended, on 25 November 2003 (applying on and after 25 November 2003), by [section 119(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232696) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 87(5)(d): substituted, on 6 October 2009, by [section 641](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401643) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 87(5)(e): added, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
+- Section 87(5)(d): replaced, on 6 October 2009, by [section 641](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401643) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 87(5)(e): inserted, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
 - Section 87(5)(e): amended, on 1 February 2011, by [section 19](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431136) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 
 </details>
@@ -9417,7 +9417,7 @@ Notwithstanding any obligation of secrecy imposed by any enactment, the Commissi
 
 <details><summary>Amendment history</summary>
 
-- Section 88: substituted, on 23 September 1997, by [section 72](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412694) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 88: replaced, on 23 September 1997, by [section 72](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412694) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 88: amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 72(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28948) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
@@ -9460,7 +9460,7 @@ In any case where the Commissioner has reason to believe that the funds of any g
 <details><summary>Amendment history</summary>
 
 - Section 89A: inserted, on 1 October 1996, by [section 11](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392963) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 89A(3): added, on 20 May 1999 (applying on and after 20 May 1999), by [section 73(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28949) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 89A(3): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 73(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28949) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 89A(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
@@ -9567,15 +9567,15 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - Section 89C(eb): inserted, on 21 December 2004 (applying to assessments for which notices are issued on or after 1 April 2005), by [section 95(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326271) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89C(eb): amended, on 18 December 2006, by [section 190](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401611) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 89C(g): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 202(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116788) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 89C(i): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 89C(i): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 89C(k): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 202(3)(a)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116788) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89C(k): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 202(3)(b)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116788) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89C(k): amended, on 7 October 1998 (applying to assessments made or deemed to be made on or after 1 April 1999), by [section 25(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431974) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 89C(ka): inserted, on 1 April 2011, by [section 152](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425828) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 89C(l): added, on 7 October 1998 (applying to assessments made or deemed to be made on and after 1 April 1999), by [section 25(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431974) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 89C(l): inserted, on 7 October 1998 (applying to assessments made or deemed to be made on and after 1 April 1999), by [section 25(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431974) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 89C(l): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 202(4)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116788) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89C(lb): inserted, on 29 August 2011, by [section 166](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389017) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 89C(m): added, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 202(4)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116788) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 89C(m): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 202(4)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116788) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89C(m): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -9618,7 +9618,7 @@ the taxpayer, or any other person who has the standing under a tax law to do so 
 
 - Section 89D: inserted, on 1 October 1996, by [section 11](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392963) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 89D(1): amended, on 1 April 2011, by [section 153](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425829) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 89D(2): substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 203(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116789) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 89D(2): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 203(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116789) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89D(2A): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 203(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116789) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89D(2B): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 203(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116789) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89D(2C): inserted, on 21 December 2004 (applying for GST return periods that begin on or after 1 April 2005), by [section 96(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326272) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -9650,11 +9650,11 @@ the taxpayer, or any other person who has the standing under a tax law to do so 
 - Section 89DA(1): amended, on 1 April 2011, by [section 154(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425830) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 89DA(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 89DA(1): amended, on 21 December 2004 (applying to notices issued in relation to GST return periods that begin on or after 1 April 2005), by [section 97(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326273) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89DA(1)(a): added, on 1 April 2011, by [section 154(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425830) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 89DA(1)(b): added, on 1 April 2011, by [section 154(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425830) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 89DA(2): substituted, on 21 December 2004 (applying to notices issued in relation to GST return periods that begin on or after 1 April 2005), by [section 97(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326273) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89DA(3): added (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 644(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401647) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 89DA(4): added, on 1 April 2011, by [section 154(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425830) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 89DA(1)(a): inserted, on 1 April 2011, by [section 154(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425830) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 89DA(1)(b): inserted, on 1 April 2011, by [section 154(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425830) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 89DA(2): replaced, on 21 December 2004 (applying to notices issued in relation to GST return periods that begin on or after 1 April 2005), by [section 97(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326273) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89DA(3): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 644(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401647) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 89DA(4): inserted, on 1 April 2011, by [section 154(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425830) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -9694,7 +9694,7 @@ the taxpayer, or any other person who has the standing under a tax law to do so 
 
 <details><summary>Amendment history</summary>
 
-- Section 89F: substituted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 99(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326275) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89F: replaced, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 99(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326275) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -9715,7 +9715,7 @@ the taxpayer, or any other person who has the standing under a tax law to do so 
 <details><summary>Amendment history</summary>
 
 - Section 89G: inserted, on 1 October 1996, by [section 11](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392963) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 89G(2): substituted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 100(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326277) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89G(2): replaced, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 100(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326277) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -9742,7 +9742,7 @@ then, in those circumstances,—
 <details><summary>Amendment history</summary>
 
 - Section 89H: inserted, on 1 October 1996, by [section 11](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392963) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 89H(4): added, on 29 August 2011, (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011) by [section 168(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819758) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 89H(4): inserted, on 29 August 2011, (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011) by [section 168(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819758) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
 
@@ -9780,8 +9780,8 @@ then, in those circumstances,—
 <details><summary>Amendment history</summary>
 
 - Section 89J: inserted, on 1 October 1996, by [section 11](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392963) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 89J(1): substituted, on 19 December 2007, by [section 226](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172198) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 89J(2): added, on 19 December 2007, by [section 226](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172198) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 89J(1): replaced, on 19 December 2007, by [section 226](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172198) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 89J(2): inserted, on 19 December 2007, by [section 226](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172198) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 89J(2): amended, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by [section 169(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819759) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -9838,7 +9838,7 @@ is to be treated for all purposes under this Part as if it had been given within
 <details><summary>Amendment history</summary>
 
 - Section 89K: inserted, on 1 October 1996, by [section 11](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392963) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 89K(1)(a): substituted, on 29 August 2011, by [section 170(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389019) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 89K(1)(a): replaced, on 29 August 2011, by [section 170(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389019) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 89K(1)(b)(i)(A): amended, on 29 August 2011, by [section 170(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389019) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 89K(1)(b)(ii): amended, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 101(5)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326278) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89K(1)(b)(ii)(A): amended, on 29 August 2011, by [section 170(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389019) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -9846,13 +9846,13 @@ is to be treated for all purposes under this Part as if it had been given within
 - Section 89K(1)(b)(ii)(B): amended, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 101(5)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326278) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89K(1)(b)(iii): inserted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 101(5)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326278) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89K(1)(d): amended, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 101(6)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326278) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89K(1)(e): added, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 101(6)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326278) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89K(1)(e): inserted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 101(6)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326278) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89K(1B): inserted, on 29 August 2011, by [section 170(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389019) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 89K(3)(a): substituted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 101(7)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326278) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89K(3)(b): substituted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 101(7)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326278) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89K(4): added, on 29 August 2011, by [section 170(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389019) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 89K(5): added, on 29 August 2011, by [section 170(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389019) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 89K(6): added, on 29 August 2011, by [section 170(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389019) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 89K(3)(a): replaced, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 101(7)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326278) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89K(3)(b): replaced, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 101(7)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326278) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89K(4): inserted, on 29 August 2011, by [section 170(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389019) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 89K(5): inserted, on 29 August 2011, by [section 170(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389019) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 89K(6): inserted, on 29 August 2011, by [section 170(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389019) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
 
@@ -9974,7 +9974,7 @@ is to be treated for all purposes under this Part as if it had been given within
 - Section 89M(1): amended, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 102(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326280) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89M(6BA): inserted, on 29 August 2011, by [section 172](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389021) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 89M(6B): inserted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 102(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326280) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89M(7): substituted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 102(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326280) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89M(7): replaced, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 102(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326280) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -10016,12 +10016,12 @@ is to be treated for all purposes under this Part as if it had been given within
 <details><summary>Amendment history</summary>
 
 - Section 89N: inserted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 103(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326282) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89N(1)(c)(iii): substituted, on 1 April 2010, by [section 645(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401648) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 89N(1)(c)(v): substituted, on 1 April 2010, by [section 645(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401648) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 89N(1)(c)(iii): replaced, on 1 April 2010, by [section 645(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401648) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 89N(1)(c)(v): replaced, on 1 April 2010, by [section 645(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401648) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 89N(1)(c)(vi): amended, on 3 April 2006, by [section 235(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370410) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 89N(1)(c)(vi): amended, on 3 April 2006, by [section 235(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370410) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 89N(1)(c)(vii): repealed, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 173(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389022) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 89N(5): substituted, on 3 April 2006, by [section 235(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370410) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 89N(5): replaced, on 3 April 2006, by [section 235(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370410) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
 
@@ -10054,7 +10054,7 @@ is to be treated for all purposes under this Part as if it had been given within
 <details><summary>Amendment history</summary>
 
 - Section 89O: inserted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 103(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326282) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89O(5): substituted, on 3 April 2006, by [section 236](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370411) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 89O(5): replaced, on 3 April 2006, by [section 236](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370411) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
 
@@ -10149,11 +10149,11 @@ provided that the acceptance by the Commissioner of a method under the provisos 
 - Section 90(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 90(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 90(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 90(1)(c): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 449 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 90(1)(c): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 449 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 90(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 90(1)(c): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 237(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370412) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 90(1)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 90(1)(d): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 449 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 90(1)(d): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 449 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 90(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 90(1)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 90(1)(d): amended, on 10 October 2000 (applying on and after 20 May 1999), by [section 68(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70827) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -10167,14 +10167,14 @@ provided that the acceptance by the Commissioner of a method under the provisos 
 - Section 90(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 90(4): repealed, on 1 October 1996, by [section 12](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392964) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 90(5): repealed, on 1 October 1996, by [section 12](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392964) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 90(6): substituted, on 21 December 2004, by [section 104(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326285) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90(6): replaced, on 21 December 2004, by [section 104(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326285) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90(6B): inserted, on 21 December 2004, by [section 104(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326285) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90(7): amended, on 7 September 2010, by [section 139(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546392) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 90(7): amended, on 7 September 2010, by [section 139(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546392) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 90(7): amended, on 21 December 2004, by [section 104(2)(a)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326285) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90(8): amended, on 21 December 2004, by [section 104(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326285) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 90(9): substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 205(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116792) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 90(10): added, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 205(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116792) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 90(9): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 205(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116792) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 90(10): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 205(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116792) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 
 </details>
 
@@ -10275,7 +10275,7 @@ provided that the acceptance by the Commissioner of a method under the provisos 
 - Section 90AC(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 90AC(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 90AC(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 90AC(6): substituted, on 21 December 2004, by [section 105](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326286) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90AC(6): replaced, on 21 December 2004, by [section 105](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326286) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -10302,8 +10302,8 @@ provided that the acceptance by the Commissioner of a method under the provisos 
 - Section 90AD(1): amended, on 7 September 2010, by [section 140(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546393) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 90AD(1): amended, on 21 December 2004, by [section 106(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326287) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90AD(2): amended, on 21 December 2004, by [section 106(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326287) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 90AD(3): substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 206(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116793) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 90AD(4): added, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 206(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116793) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 90AD(3): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 206(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116793) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 90AD(4): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 206(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116793) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 
 </details>
 
@@ -10315,7 +10315,7 @@ A person who enters into a financial arrangement before the date of notification
 
 <details><summary>Amendment history</summary>
 
-- Section 90AE: substituted, on 21 December 2004, by [section 107](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326288) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90AE: replaced, on 21 December 2004, by [section 107](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326288) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -10406,12 +10406,12 @@ A person who enters into a financial arrangement before the date of notification
 <details><summary>Amendment history</summary>
 
 - Section 90A: inserted, on 12 December 1995 (applying with respect to the tax on income derived in the 1996–97 income year and subsequent years), by section 2(1) of the Tax Administration Amendment Act (No 2) 1995 (1995 No 72).
-- Section 90A(1): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 75(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28956) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 90A(1): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 75(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28956) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 90A(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 90A(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 90A(4): repealed (with effect on 1 October 1996), on 23 September 1997, by [section 73(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412696) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 90A(5): repealed (with effect on 1 October 1996), on 23 September 1997, by [section 73(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412696) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 90A(6): substituted, on 21 December 2004, by [section 108(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326290) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90A(6): replaced, on 21 December 2004, by [section 108(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326290) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90A(6B): inserted, on 21 December 2004, by [section 108(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326290) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90A(6B): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 90A(7): amended, on 7 September 2010, by [section 141(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546394) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -10419,8 +10419,8 @@ A person who enters into a financial arrangement before the date of notification
 - Section 90A(7): amended, on 21 December 2004, by [section 108(2)(a)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326290) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90A(8): amended, on 21 December 2004, by [section 108(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326290) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90A(8)(2)(b): amended, on 21 December 2004, by [section 108(2)(a)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326290) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 90A(9): substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 207(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116794) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 90A(10): added, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 207(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116794) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 90A(9): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 207(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116794) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 90A(10): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 207(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116794) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 
 </details>
 
@@ -10477,7 +10477,7 @@ that question shall be determined, for the purposes of ascertaining the income o
 - Section 91(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91(1): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 450 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 91(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 91(1)(b)(ii): substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91(1)(b)(ii): replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91(1)(b)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91(1B): inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -10722,10 +10722,10 @@ This subsection is overridden by subsection (4).
 - Section 91AAF: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91AAF(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAF(1B): inserted (with effect on 1 April 2005), on 6 October 2009 (applying for 2005–06 and later income years), by [section 646(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401649) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 91AAF(4)(b): substituted (with effect on 3 April 2006), on 6 October 2009 (applying for 2005–06 and later income years), by [section 646(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401649) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 91AAF(5): added, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 238(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370413) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 91AAF(4)(b): replaced (with effect on 3 April 2006), on 6 October 2009 (applying for 2005–06 and later income years), by [section 646(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401649) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAF(5): inserted, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 238(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370413) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 91AAF(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 91AAF(6): added (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 646(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401649) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAF(6): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 646(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401649) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -10772,20 +10772,20 @@ This subsection is overridden by subsection (4).
 <details><summary>Amendment history</summary>
 
 - Section 91AAG: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 91AAG(1)(b): substituted (with effect on 1 April 2005), on 6 October 2009 (applying for 2005–06 and later income years), by [section 647(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401650) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAG(1)(b): replaced (with effect on 1 April 2005), on 6 October 2009 (applying for 2005–06 and later income years), by [section 647(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401650) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAG(2): amended, on 1 October 2005 (applying for 2005–06 and subsequent income years), by [section 138(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356070) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 91AAG(2)(a): repealed, on 1 October 2005 (applying for 2005–06 and subsequent income years), by [section 138(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356070) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 91AAG(2)(b): repealed, on 1 October 2005 (applying for 2005–06 and subsequent income years), by [section 138(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356070) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 91AAG(3): substituted, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 239(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370414) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 91AAG(3): replaced, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 239(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370414) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 91AAG(3): amended (with effect on 1 October 2005), on 6 October 2009 (applying for 2005–06 and later income years), by [section 647(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401650) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAG(3)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAG(3)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAG(3)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAG(3)(cb): inserted (with effect on 1 April 2005), on 6 October 2009 (applying for 2005–06 and later income years), by [section 647(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401650) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 91AAG(4)(a): substituted (with effect on 3 April 2006), on 6 October 2009 (applying for 2005–06 and later income years), by [section 647(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401650) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAG(4)(a): replaced (with effect on 3 April 2006), on 6 October 2009 (applying for 2005–06 and later income years), by [section 647(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401650) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAG(4)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAG(5B): inserted, on 1 October 2005 (applying for 2005–06 and subsequent income years), by [section 138(3)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356070) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 91AAG(7): added (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 647(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401650) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAG(7): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 647(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401650) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -10820,9 +10820,9 @@ This subsection is overridden by subsection (4).
 <details><summary>Amendment history</summary>
 
 - Section 91AAH: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 91AAH(2)(a): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for 2008–09 and later income years), by [section 145(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546398) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91AAH(3)(a): substituted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 648(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401651) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 91AAH(3)(ab): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for 2008–09 and later income years), by [section 145(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546398) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91AAH(2)(a): replaced (with effect on 1 April 2008), on 7 September 2010 (applying for 2008–09 and later income years), by [section 145(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546398) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91AAH(3)(a): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 648(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401651) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAH(3)(ab): replaced (with effect on 1 April 2008), on 7 September 2010 (applying for 2008–09 and later income years), by [section 145(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546398) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -11069,14 +11069,14 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 - Section 91AAO: inserted, on 1 April 2007, by [section 193](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401614) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 91AAO(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 651(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401654) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 91AAO(2): substituted (with effect on 1 April 2007), on 19 December 2007, by [section 228(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 91AAO(2)(b)(i): substituted (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 651(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401654) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAO(2): replaced (with effect on 1 April 2007), on 19 December 2007, by [section 228(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91AAO(2)(b)(i): replaced (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 651(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401654) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAO(2)(b)(i): amended (with effect on 30 June 2009), on 7 September 2010, by [section 149(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546401) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91AAO(3): substituted (with effect on 1 April 2007), on 19 December 2007, by [section 228(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91AAO(3): replaced (with effect on 1 April 2007), on 19 December 2007, by [section 228(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91AAO(3B): inserted (with effect on 1 April 2007), on 19 December 2007, by [section 228(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 91AAO(3C): substituted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 651(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401654) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 91AAO(3D): substituted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 651(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401654) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 91AAO(5): substituted (with effect on 1 April 2007), on 19 December 2007, by [section 228(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91AAO(3C): replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 651(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401654) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAO(3D): replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 651(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401654) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAO(5): replaced (with effect on 1 April 2007), on 19 December 2007, by [section 228(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91AAO(5)(a): amended, on 7 September 2010, by [section 149(2)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546401) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91AAO(5)(a): amended, on 7 September 2010, by [section 149(2)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546401) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
@@ -11329,9 +11329,9 @@ In this Part—
 - Section 91C(1)(e): amended (with effect on 1 April 2008), on 8 December 2009, by [section 139(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226659) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 91C(1)(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91C(1)(e)(i): amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 76(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28957) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91C(1)(e)(ia): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 76(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28957) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91C(1)(e)(ia): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 76(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28957) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91C(1)(e)(v): amended, on 23 September 1997, by [section 74(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412697) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 91C(1)(e)(vi): added, on 23 September 1997, by [section 74(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412697) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 91C(1)(e)(vi): inserted, on 23 September 1997, by [section 74(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412697) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 91C(1)(eb): inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91C(1)(eb): amended (with effect on 1 April 2008), on 8 December 2009, by [section 139(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226659) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 91C(1)(eb): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -11342,7 +11342,7 @@ In this Part—
 - Section 91C(1)(f)(i): amended (with effect on 1 April 2005), on 19 December 2007 (applying for 2005–06 and later income years), by [section 230(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172204) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91C(1)(f)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1A): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 76(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28957) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91C(4): added, on 19 December 2007 (applying for 2008–09 income year and later income years), by [section 230(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172204) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91C(4): inserted, on 19 December 2007 (applying for 2008–09 income year and later income years), by [section 230(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172204) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -11391,12 +11391,12 @@ Anything that does not contain these statements is not a public ruling.
 <details><summary>Amendment history</summary>
 
 - Section 91DA: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91DA(1): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 77(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28958) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91DA(1)(e): substituted, on 17 October 2002 (applying on and after 17 October 2002), by [section 82(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149703) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 91DA(1): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 77(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28958) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DA(1)(e): replaced, on 17 October 2002 (applying on and after 17 October 2002), by [section 82(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149703) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 91DA(1)(e)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91DA(1)(e)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91DA(2): amended, on 7 September 2010, by [section 152](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546402) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91DA(4): added, on 20 May 1999 (applying on and after 20 May 1999), by [section 77(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28958) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DA(4): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 77(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28958) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -11439,12 +11439,12 @@ the Commissioner must apply the taxation law in relation to the person and the a
 
 <details><summary>Amendment history</summary>
 
-- Section 91DC: substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 79(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28960) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91DC(1)(b): substituted, on 17 October 2002 (applying on and after 17 October 2002), by [section 83(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149704) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 91DC(1)(c): substituted, on 17 October 2002 (applying on and after 17 October 2002), by [section 83(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149704) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 91DC: replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 79(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28960) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DC(1)(b): replaced, on 17 October 2002 (applying on and after 17 October 2002), by [section 83(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149704) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 91DC(1)(c): replaced, on 17 October 2002 (applying on and after 17 October 2002), by [section 83(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149704) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 91DC(1)(c)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91DC(1)(c)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 91DC(1)(d): added, on 17 October 2002 (applying on and after 17 October 2002), by [section 83(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149704) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 91DC(1)(d): inserted, on 17 October 2002 (applying on and after 17 October 2002), by [section 83(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149704) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 91DC(1)(d)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
@@ -11502,13 +11502,13 @@ Anything that does not contain these statements is not a notice of withdrawal of
 <details><summary>Amendment history</summary>
 
 - Section 91DE: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91DE(2): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 81(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28962) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DE(2): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 81(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28962) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91DE(2): amended, on 7 September 2010, by [section 153](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546403) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91DE(3): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 81(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28962) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91DE(4): substituted, on 17 October 2002 (applying on and after 17 October 2002), by [section 84(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149705) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 91DE(3): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 81(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28962) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DE(4): replaced, on 17 October 2002 (applying on and after 17 October 2002), by [section 84(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149705) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 91DE(4A): inserted, on 17 October 2002 (applying on and after 17 October 2002), by [section 84(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149705) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 91DE(4A)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 91DE(5)(c): substituted, on 17 October 2002 (applying on and after 17 October 2002), by [section 84(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149705) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 91DE(5)(c): replaced, on 17 October 2002 (applying on and after 17 October 2002), by [section 84(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149705) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 91DE(5)(c)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91DE(5)(c)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
@@ -11563,28 +11563,28 @@ Anything that does not contain these statements is not a notice of withdrawal of
 <details><summary>Amendment history</summary>
 
 - Section 91E: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91E(1): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(1): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(3)(b): amended, on 7 September 2010, by [section 154(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546404) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91E(3)(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(3)(b): amended (with effect on 1 October 1996), on 23 September 1997, by [section 75(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412698) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 91E(3)(c): added, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(3)(c): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(3B): inserted, on 2 November 2012, by [section 195](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985993) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 91E(4)(a): amended, on 7 September 2010, by [section 154(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546404) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91E(4)(b): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91E(4)(d)(i): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91E(4)(d)(ii): substituted, on 23 September 1997, by [section 75(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412698) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 91E(4)(b): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(d)(i): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(d)(ii): replaced, on 23 September 1997, by [section 75(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412698) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 91E(4)(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91E(4)(e): amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(5)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91E(4)(f): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(6)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(f): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(6)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)(f): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 91E(4)(g): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(7)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(g): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(7)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)(g): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 91E(4)(ga): substituted, on 7 September 2010, by [section 154(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546404) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91E(4)(ga): replaced, on 7 September 2010, by [section 154(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546404) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91E(4)(i): amended, on 26 November 1998, by [section 29](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433494) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
-- Section 91E(4)(j): added, on 26 November 1998, by [section 29](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433494) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 91E(4)(j): inserted, on 26 November 1998, by [section 29](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433494) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 91E(4)(j): amended, on 7 September 2010, by [section 154(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546404) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91E(4)(j): amended (with effect on 17 October 2002), on 25 November 2003, by [section 121](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232699) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 91E(4A): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(8)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4A): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(8)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91E(6): repealed, on 21 June 2005, by [section 141](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356075) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 
@@ -11636,11 +11636,11 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 
 - Section 91EB: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 91EB(1): amended, on 7 September 2010, by [section 156(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546406) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91EB(1)(b): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 84(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28965) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EB(1)(b): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 84(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28965) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EB(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91EB(2): amended, on 7 September 2010, by [section 156(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546406) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91EB(2)(c): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 84(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28965) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91EB(2)(d): added, on 20 May 1999 (applying on and after 20 May 1999), by [section 84(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28965) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EB(2)(c): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 84(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28965) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EB(2)(d): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 84(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28965) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -11670,8 +11670,8 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 <details><summary>Amendment history</summary>
 
 - Section 91EC: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91EC(1): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 85(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28966) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91EC(2): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 85(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28966) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EC(1): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 85(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28966) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EC(2): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 85(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28966) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -11730,7 +11730,7 @@ The Commissioner may at any time request, by notice, further relevant informatio
 <details><summary>Amendment history</summary>
 
 - Section 91EF: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91EF(3): added, on 7 September 2010, by [section 157](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546407) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91EF(3): inserted, on 7 September 2010, by [section 157](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546407) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -11768,7 +11768,7 @@ Anything that does not contain these statements is not a private ruling.
 <details><summary>Amendment history</summary>
 
 - Section 91EH: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91EH(1): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 86(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28967) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EH(1): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 86(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28967) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EH(1)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91EH(1B): inserted, on 7 September 2010, by [section 158](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546408) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
@@ -11797,7 +11797,7 @@ Anything that does not contain these statements is not a private ruling.
 - Section 91EI(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91EI(3)(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 87(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28968) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EI(3)(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 87(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28968) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91EI(3)(c): added, on 20 May 1999 (applying on and after 20 May 1999), by [section 87(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28968) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EI(3)(c): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 87(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28968) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EI(3)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
@@ -11815,7 +11815,7 @@ Anything that does not contain these statements is not a private ruling.
 
 <details><summary>Amendment history</summary>
 
-- Section 91EJ: substituted, on 7 September 2010, by [section 159](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546409) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91EJ: replaced, on 7 September 2010, by [section 159](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546409) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -11860,16 +11860,16 @@ Anything that does not contain these statements is not a private ruling.
 <details><summary>Amendment history</summary>
 
 - Section 91F: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91F(3)(b): substituted, on 7 September 2010, by [section 160(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546411) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91F(3)(b): replaced, on 7 September 2010, by [section 160(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546411) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91F(3)(bb): inserted, on 7 September 2010, by [section 160(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546411) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91F(3)(c): added, on 20 May 1999 (applying on and after 20 May 1999), by [section 89(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91F(3)(c): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 89(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91F(4)(a): amended, on 7 September 2010, by [section 160(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546411) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91F(4)(b): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 89(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91F(4)(d): substituted, on 23 September 1997, by [section 76(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412699) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 91F(4)(e): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 89(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91F(4)(b): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 89(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91F(4)(d): replaced, on 23 September 1997, by [section 76(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412699) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 91F(4)(e): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 89(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91F(4)(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91F(4)(g): amended, on 26 November 1998, by [section 30](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433495) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
-- Section 91F(4)(h): added, on 26 November 1998, by [section 30](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433495) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 91F(4)(h): inserted, on 26 November 1998, by [section 30](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433495) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 91F(4)(h): amended, on 7 September 2010, by [section 160(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546411) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91F(4)(h): amended (with effect on 17 October 2002), on 25 November 2003, by [section 122](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232900) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 
@@ -11921,11 +11921,11 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 
 - Section 91FB: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 91FB(1): amended, on 7 September 2010, by [section 162(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546413) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91FB(1)(b): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 91(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FB(1)(b): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 91(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FB(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91FB(2): amended, on 7 September 2010, by [section 162(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546413) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91FB(2)(c): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 91(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91FB(2)(d): added, on 20 May 1999 (applying on and after 20 May 1999), by [section 91(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FB(2)(c): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 91(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FB(2)(d): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 91(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -11952,7 +11952,7 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 <details><summary>Amendment history</summary>
 
 - Section 91FC: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91FC(1): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 92(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28973) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FC(1): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 92(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28973) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FC(1A): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 92(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28973) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FC(1A): amended, on 7 September 2010, by [section 163](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546414) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91FC(1B): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 92(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28973) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
@@ -12014,7 +12014,7 @@ The Commissioner may at any time request, by notice, further relevant informatio
 <details><summary>Amendment history</summary>
 
 - Section 91FF: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91FF(3): added, on 7 September 2010, by [section 165](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546416) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91FF(3): inserted, on 7 September 2010, by [section 165](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546416) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -12066,7 +12066,7 @@ Anything that does not contain these statements is not a product ruling.
 
 <details><summary>Amendment history</summary>
 
-- Section 91FH: substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 93(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28975) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FH: replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 93(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28975) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FH(1)(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91FH(1B): inserted, on 7 September 2010, by [section 166(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546417) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91FH(4)(a): amended, on 7 September 2010, by [section 166(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546417) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -12120,14 +12120,14 @@ Anything that does not contain these statements is not a notice of withdrawal of
 <details><summary>Amendment history</summary>
 
 - Section 91FJ: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91FJ(2): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 95(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(2): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 95(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(2): amended, on 7 September 2010, by [section 167](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546418) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91FJ(3): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 95(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(3): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 95(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(3A): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 95(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(4)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91FJ(4)(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 95(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(4)(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 95(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91FJ(4)(c): added, on 20 May 1999 (applying on and after 20 May 1999), by [section 95(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(4)(c): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 95(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(4)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91FJ(5)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91FJ(5)(c): amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 95(5)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
@@ -12170,7 +12170,7 @@ A binding ruling does not apply from the date a taxation law is repealed or amen
 
 <details><summary>Amendment history</summary>
 
-- Section 91G: substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91G: replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -12347,7 +12347,7 @@ The fact that there has been an application for a private ruling or a product ru
 - Section 91I: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 91I(1): amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 98(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28991) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91I(2)(c): amended, on 20 May 1999 (applying on and after 1 April 1995), by [section 98(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28991) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91I(2)(d): added, on 20 May 1999 (applying on and after 1 April 1995), by [section 98(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28991) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91I(2)(d): inserted, on 20 May 1999 (applying on and after 1 April 1995), by [section 98(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28991) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -12397,17 +12397,17 @@ The fact that there has been an application for a private ruling or a product ru
 
 <details><summary>Amendment history</summary>
 
-- Section 92: substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 208(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116795) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 92 heading: substituted, on 1 October 2004 (applying for 2004–05 and subsequent income years), by [section 112(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326295) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 92: replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 208(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116795) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 92 heading: replaced, on 1 October 2004 (applying for 2004–05 and subsequent income years), by [section 112(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326295) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 92(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 92(2): substituted, on 1 October 2004 (applying for 2004–05 and subsequent income years), by [section 112(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326295) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 92(2): replaced, on 1 October 2004 (applying for 2004–05 and subsequent income years), by [section 112(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326295) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 92(3): repealed, on 1 October 2004 (applying for 2004–05 and subsequent income years), by [section 112(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326295) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 92(4): repealed, on 1 October 2005 (applying for 2005–06 and later tax years), by [section 142(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356076) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 92(5)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 92(5)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 92(5)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 92(6)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 92(7): added, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 92(7): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -12438,7 +12438,7 @@ The Commissioner must make an income tax assessment for a tax year for a taxpaye
 
 <details><summary>Amendment history</summary>
 
-- Section 92AA: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 92AA: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -12592,15 +12592,15 @@ The Commissioner must make an income tax assessment for a tax year for a taxpaye
 
 <details><summary>Amendment history</summary>
 
-- Section 94(1): substituted, on 1 October 1996, by [section 16(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392968) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 94(1): replaced, on 1 October 1996, by [section 16(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392968) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 94(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 94(1): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 94(2)(a): amended, on 25 November 2003 (applying to late payment penalties that arise with respect to 1997–98 and subsequent income years), by [section 123(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232901) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 94(2)(b): amended (with effect on 1 October 1996), on 30 June 2014, by [section 160(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736247) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 94(2)(c): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 453 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 94(2)(c): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 453 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 94(2)(c): amended (with effect on 1 October 1996), on 30 June 2014, by [section 160(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736247) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 94(2)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 94(3): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 94(3): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -12796,10 +12796,10 @@ by the partnership or the other group of persons, as the case may be.
 <details><summary>Amendment history</summary>
 
 - Section 98B: inserted (with effect on 1 April 2007), on 19 December 2007, by [section 231(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172205) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 98B(1): substituted, on 1 April 2008, by [section 231(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172205) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 98B(3)(a): substituted, on 1 April 2008, by [section 231(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172205) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 98B(1): replaced, on 1 April 2008, by [section 231(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172205) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 98B(3)(a): replaced, on 1 April 2008, by [section 231(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172205) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 98B(3)(a): amended (with effect on 1 April 2007), on 30 June 2014, by [section 165](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736252) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 98B(3)(b): substituted, on 1 April 2008, by [section 231(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172205) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 98B(3)(b): replaced, on 1 April 2008, by [section 231(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172205) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 98B(4): amended, on 1 April 2008, by [section 231(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172205) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -12824,7 +12824,7 @@ by the partnership or the other group of persons, as the case may be.
 
 - Section 99 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 99(1): amended, on 1 October 1996, by [section 22(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392974) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 99(2)(a): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 456 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 99(2)(a): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 456 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 99(2)(a): amended (with effect on 1 October 1996), on 30 June 2014, by [section 166(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736253) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 99(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 99(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -12892,7 +12892,7 @@ by the partnership or the other group of persons, as the case may be.
 - Section 101(1): amended, on 1 October 1996, by [section 24(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392976) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 101(1): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 101(2)(a): amended (with effect on 1 October 1996), on 30 June 2014, by [section 168](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736255) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 101(3): substituted, on 23 September 1997, by [section 77](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412900) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 101(3): replaced, on 23 September 1997, by [section 77](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412900) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 101(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -13046,7 +13046,7 @@ Any assessment or determination made by the Commissioner for the purposes of any
 - Section 106(1): amended, on 1 October 1996, by [section 28](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392981) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 106(1): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 106(1A): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 27(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431976) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 106(1B): substituted, on 25 November 2003 (applying for 2002–03 and subsequent income years), by [section 125(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232903) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 106(1B): replaced, on 25 November 2003 (applying for 2002–03 and subsequent income years), by [section 125(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232903) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 106(1C): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 27(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431976) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 106(1D): inserted, on 21 December 2004 (applying for GST return periods beginning on or after 1 April 2005), by [section 114(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326298) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 106(1E): inserted, on 21 December 2004 (applying for GST return periods beginning on or after 1 April 2005), by [section 114(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326298) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -13066,7 +13066,7 @@ the validity of the amended assessment in respect of the income derived during a
 
 <details><summary>Amendment history</summary>
 
-- Section 107: substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 457 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 107: replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 457 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 107 heading: amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 212(3)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116801) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 107: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 107: amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 236(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116827) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
@@ -13136,22 +13136,22 @@ the Commissioner may amend the assessment at any time so as to increase its amou
 
 <details><summary>Amendment history</summary>
 
-- Section 108: substituted, on 1 October 1996, by [section 29](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392982) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 108 heading: substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 213(3)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116802) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 108: replaced, on 1 October 1996, by [section 29](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392982) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 108 heading: replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 213(3)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116802) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 108(1): amended (with effect on 24 October 2001 and applying for the 2002–03 and later income years), on 27 February 2014, by [section 139(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198437) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 108(1): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 236(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116827) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 108(1)(a): substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 213(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116802) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 108(1)(a): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 213(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116802) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 108(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 108(1A): inserted, on 7 October 1998 (applying to income statements issued in 1999–2000 and subsequent income years), by [section 28(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431977) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 108(1A): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 108(1B): substituted, on 19 December 2007 (applying for 2008–09 and 2009–10 income years), by [section 232(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172207) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 108(1B)(b): substituted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 659(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401665) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 108(1B)(c): substituted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 659(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401665) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 108(1B): replaced, on 19 December 2007 (applying for 2008–09 and 2009–10 income years), by [section 232(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172207) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 108(1B)(b): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 659(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401665) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 108(1B)(c): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 659(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401665) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 108(2): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 236(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116827) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 108(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 108(2)(b): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 108(2B): inserted, on 29 August 2011, by [section 175](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389023) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 108(3B): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 108(3B): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -13175,10 +13175,10 @@ the Commissioner may amend the assessment at any time so as to increase its amou
 <details><summary>Amendment history</summary>
 
 - Section 108A: inserted, on 1 October 1996, by [section 29](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392982) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 108A heading: substituted, on 1 April 2005 (applying for GST return periods beginning on or after 1 April 2005), by [section 115(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326299) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 108A(1): substituted, on 1 April 2005 (applying for GST return periods beginning on or after 1 April 2005), by [section 115(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326299) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 108A heading: replaced, on 1 April 2005 (applying for GST return periods beginning on or after 1 April 2005), by [section 115(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326299) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 108A(1): replaced, on 1 April 2005 (applying for GST return periods beginning on or after 1 April 2005), by [section 115(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326299) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 108A(2): repealed, on 1 April 2005 (applying for GST return periods beginning on or after 1 April 2005), by [section 115(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326299) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 108A(3): substituted, on 1 April 2005 (applying for GST return periods beginning on or after 1 April 2005), by [section 115(4)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326299) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 108A(3): replaced, on 1 April 2005 (applying for GST return periods beginning on or after 1 April 2005), by [section 115(4)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326299) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 108A(3B): inserted, on 29 August 2011, by [section 176](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389024) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -13210,8 +13210,8 @@ the Commissioner may amend the assessment at any time so as to increase its amou
 
 <details><summary>Amendment history</summary>
 
-- Section 108B: substituted, on 20 May 1999 (applying on and after 1 October 1996, but does not apply to a waiver made under this section if the waiver was signed and delivered to the Commissioner before 17 November 1998), by [section 101(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28995) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 108B(1): substituted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of this Act on or after 1 April 2005), by [section 116(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326400) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 108B: replaced, on 20 May 1999 (applying on and after 1 October 1996, but does not apply to a waiver made under this section if the waiver was signed and delivered to the Commissioner before 17 November 1998), by [section 101(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28995) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 108B(1): replaced, on 21 December 2004 (applying to disputes that are commenced under Part 4A of this Act on or after 1 April 2005), by [section 116(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326400) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 108B(1B): inserted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of this Act on or after 1 April 2005), by [section 116(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326400) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 108B(2): amended, on 18 December 2006, by [section 194(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401617) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 108B(2B): inserted, on 18 December 2006, by [section 194(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401617) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -13233,7 +13233,7 @@ Except in objection proceedings under [Part 8](#DLM355624) or a challenge under 
 
 <details><summary>Amendment history</summary>
 
-- Section 109: substituted, on 1 October 1996, by [section 30](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392983) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 109: replaced, on 1 October 1996, by [section 30](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392983) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 </details>
 
@@ -13311,10 +13311,10 @@ it shall not be necessary to set forth in the notice of the assessment any parti
 - Section 111(3): repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by [section 214(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116803) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 111(4): repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by [section 214(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116803) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 111(5): repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by [section 214(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116803) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 111(6): substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 214(3)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116803) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 111(7): added, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 30(2)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431979) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 111(6): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 214(3)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116803) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 111(7): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 30(2)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431979) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 111(7): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 214(4)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116803) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 111(8): added, on 21 December 2004 (applying to notices that are issued on or after 1 April 2005), by [section 117(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326401) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 111(8): inserted, on 21 December 2004 (applying to notices that are issued on or after 1 April 2005), by [section 117(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326401) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -13431,7 +13431,7 @@ it shall not be necessary to set forth in the notice of the assessment any parti
 <details><summary>Amendment history</summary>
 
 - Section 113D: inserted, on 19 December 2007 (applying for 2008–09 and later income years), by [section 235(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172210) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 113D(2): added (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 661(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401666) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 113D(2): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 661(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401666) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -13448,7 +13448,7 @@ An assessment made by the Commissioner is not invalidated—
 
 <details><summary>Amendment history</summary>
 
-- Section 114: substituted, on 21 December 2004, by [section 119](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326403) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 114: replaced, on 21 December 2004, by [section 119](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326403) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -13535,16 +13535,16 @@ An assessment made by the Commissioner is not invalidated—
 - Section 119(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 119(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 119(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 119(1)(d): substituted, on 23 September 1997 (applying to 1998–99 and subsequent income years), by [section 80(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412907) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 119(1)(d): replaced, on 23 September 1997 (applying to 1998–99 and subsequent income years), by [section 80(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412907) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 119(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 119(1)(d)(ii): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 241(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370416) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 119(1)(e): added, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 241(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370416) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 119(1)(e): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 241(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370416) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 119(1)(e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 119(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 119(2)(a): repealed, on 23 September 1997 (applying to 1998–99 and subsequent income years), by [section 80(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412907) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 119(2)(b): substituted, on 23 September 1997, by [section 81](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412908) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 119(2)(b): replaced, on 23 September 1997, by [section 81](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412908) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 119(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 119(3): substituted, on 23 September 1997 (applying to 1999–98 and subsequent income years), by [section 80(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412907) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 119(3): replaced, on 23 September 1997 (applying to 1999–98 and subsequent income years), by [section 80(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412907) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 119(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 119(5): amended, on 1 October 1996, by [section 34](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392987) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
@@ -13568,7 +13568,7 @@ An assessment made by the Commissioner is not invalidated—
 
 <details><summary>Amendment history</summary>
 
-- Part 7: substituted, on 26 July 1996, by [section 36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Part 7: replaced, on 26 July 1996, by [section 36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 </details>
 
@@ -13725,31 +13725,31 @@ Nothing in this Part applies to—
 <details><summary>Amendment history</summary>
 
 - Section 120C: inserted, on 26 July 1996, by [section 36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 120C(1) **date interest starts** paragraph (a)(iii): added, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 242(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370417) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 120C(1) **date interest starts** paragraph (a)(iii): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 242(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370417) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120C(1) **date interest starts** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120C(1) **date interest starts** paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 120C(1) **date interest starts** paragraph (b): amended, on 25 September 2000 (applying on and after 1 April 2000), by [section 37(1)](../2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md#DLM68334) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
 - Section 120C(1) **date interest starts** paragraph (b)(i): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 242(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370417) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 120C(1) **date interest starts** paragraph (b)(iii): added, on 7 October 1998, by [section 31(a)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431980) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 120C(1) **date interest starts** paragraph (b)(iv): added, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 242(1)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370417) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 120C(1) **date interest starts** paragraph (b)(v): added, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 242(1)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370417) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 120C(1) **date interest starts** paragraph (b)(iii): inserted, on 7 October 1998, by [section 31(a)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431980) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 120C(1) **date interest starts** paragraph (b)(iv): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 242(1)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370417) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 120C(1) **date interest starts** paragraph (b)(v): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 242(1)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370417) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120C(1) **date interest starts** paragraph (b)(v)(A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120C(1) **date interest starts** paragraph (c): amended, on 1 April 2014, by [section 114](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166107) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 120C(1) **date interest starts** paragraph (c)(iii): amended, on 25 September 2000 (applying on and after 1 April 2000), by [section 37(2)](../2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md#DLM68334) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
-- Section 120C(1) **date interest starts** paragraph (d): added, on 25 September 2000 (applying on and after 1 April 2000), by [section 37(2)](../2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md#DLM68334) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
+- Section 120C(1) **date interest starts** paragraph (d): inserted, on 25 September 2000 (applying on and after 1 April 2000), by [section 37(2)](../2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md#DLM68334) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
 - Section 120C(1) **date interest starts** paragraph (d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120C(1) **date interest starts** paragraph (d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 120C(1) **date interest starts** paragraph (d): amended, on 1 April 2003, by [section 109(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186728) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 120C(1) **date interest starts** paragraph (e): added, on 1 April 2003, by [section 109(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186728) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 120C(1) **date interest starts** paragraph (e): inserted, on 1 April 2003, by [section 109(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186728) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 120C(1) **date interest starts** paragraph (e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 120C(1) **date interest starts** paragraph (f): substituted (with effect on 21 June 2005), on 18 December 2006, by [section 195](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401618) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 120C(1) **date interest starts** paragraph (f): replaced (with effect on 21 June 2005), on 18 December 2006, by [section 195](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401618) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 120C(1) **date interest starts** paragraph (f)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120C(1) **date interest starts** paragraph (f)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120C(1) **interest period** paragraph (b)(ii): amended, on 7 October 1998, by [section 31(b)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431980) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 120C(1) **interest period** paragraph (b)(iii): repealed, on 21 June 2005 (applying for 2004–05 and later tax years), by [section 145(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356080) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 120C(1) **tax paid**: substituted, on 6 October 2009, by [section 662](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401667) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 120C(1) **tax paid**: replaced, on 6 October 2009, by [section 662](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401667) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 120C(1) **tax payable**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 120C(3): added, on 24 October 2001 (applying to income years from 1997–98 to 2001–02 (both income years inclusive)), by [section 220(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116809) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 120C(3): inserted, on 24 October 2001 (applying to income years from 1997–98 to 2001–02 (both income years inclusive)), by [section 220(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116809) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 120C(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 120C(3): amended, on 26 March 2003 (applying for income years beginning with 1997–98 income year and ending with 2001–02 income year), by [section 109(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186728) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 
@@ -13770,7 +13770,7 @@ Nothing in this Part applies to—
 <details><summary>Amendment history</summary>
 
 - Section 120D: inserted, on 26 July 1996, by [section 36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 120D(4): substituted, on 24 October 2001 (applying to the 2002–03 and subsequent income years), by [section 221(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116810) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 120D(4): replaced, on 24 October 2001 (applying to the 2002–03 and subsequent income years), by [section 221(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116810) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 120D(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120D(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
@@ -13807,7 +13807,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 120E: inserted, on 26 July 1996, by [section 36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 120E(4): added, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 461 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 120E(4): inserted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 461 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 
 </details>
 
@@ -13858,7 +13858,7 @@ as if the tax and the civil penalty were a single tax type.
 <details><summary>Amendment history</summary>
 
 - Section 120F: inserted, on 26 July 1996, by [section 36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 120F(2): substituted, on 27 March 2001 (applying on and after 1 April 1998), by [section 48(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86446) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 120F(2): replaced, on 27 March 2001 (applying on and after 1 April 1998), by [section 48(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86446) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 
 </details>
 
@@ -14013,11 +14013,11 @@ Three interest start dates apply: 16 January, 8 May, and 29 June (s 120KD(2)).
 
 - Section 120KC: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 243(1)](#DLM355166)of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120KC(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 120KC(1)(b): substituted (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 236(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172212) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 120KC(1)(b): replaced (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 236(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172212) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 120KC(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KC(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 120KC example: substituted, on 1 October 2007 (applying for 2008–09 and later income years), by [section 196(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401619) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 120KC example heading: substituted (with effect on 1 October 2007), on 19 December 2007, by [section 237](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172213) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 120KC example: replaced, on 1 October 2007 (applying for 2008–09 and later income years), by [section 196(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401619) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 120KC example heading: replaced (with effect on 1 October 2007), on 19 December 2007, by [section 237](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172213) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 120KC example: amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 664(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178951) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -14077,8 +14077,8 @@ Estimation instalments: interest calculated on unpaid tax of:
 - Section 120KD(1): amended (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 238(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172214) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 120KD(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KD(2): amended (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 238(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172214) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 120KD example: substituted, on 1 October 2007 (applying for 2008–09 and later income years), by [section 197(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401621) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 120KD example heading: substituted (with effect on 1 October 2007), on 19 December 2007, by [section 239](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172215) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 120KD example: replaced, on 1 October 2007 (applying for 2008–09 and later income years), by [section 197(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401621) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 120KD example heading: replaced (with effect on 1 October 2007), on 19 December 2007, by [section 239](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172215) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -14134,7 +14134,7 @@ Estimation instalments: interest calculated on unpaid tax of:
 - Section 120KE(1)(e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 120KE(6): substituted (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 240(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172216) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 120KE(6): replaced (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 240(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172216) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 120KE(8): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -14154,8 +14154,8 @@ Estimation instalments: interest calculated on unpaid tax of:
 - Section 120L: inserted, on 26 July 1996, by [section 36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 120L(1): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 244(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370430) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120L(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 120L(2): added, on 20 May 1999 (applying to 1998–99 and subsequent income years), by [section 103(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28999) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 120L(3): added, on 20 May 1999 (applying to 1998–99 and subsequent income years), by [section 103(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28999) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 120L(2): inserted, on 20 May 1999 (applying to 1998–99 and subsequent income years), by [section 103(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28999) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 120L(3): inserted, on 20 May 1999 (applying to 1998–99 and subsequent income years), by [section 103(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28999) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -14205,7 +14205,7 @@ The definition of **date interest starts** is to be construed as if the words �
 
 <details><summary>Amendment history</summary>
 
-- Section 120O: substituted (with effect on 1 April 1997), on 23 September 1997, by [section 84](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412914) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 120O: replaced (with effect on 1 April 1997), on 23 September 1997, by [section 84](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412914) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 120O(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120O(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120O(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -14323,7 +14323,7 @@ The definition of **date interest starts** is to be construed as if the words �
 <details><summary>Amendment history</summary>
 
 - Section 120OE: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 120OE(1): substituted, on 6 October 2009, by [section 667](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178952) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 120OE(1): replaced, on 6 October 2009, by [section 667](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178952) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -14347,7 +14347,7 @@ to the extent the election or apportionment alters the taxpayer's liability to t
 - Section 120P(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 120P(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 120P(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 120P(2): added, on 23 September 1997 (deemed to apply to 1997–98 and subsequent income years), by [section 144(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM413118) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 120P(2): inserted, on 23 September 1997 (deemed to apply to 1997–98 and subsequent income years), by [section 144(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM413118) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 120P(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
@@ -14539,8 +14539,8 @@ If the Commissioner is required to make a refund of overpaid RWT under [section 
 <details><summary>Amendment history</summary>
 
 - Section 124A: inserted, on 1 October 1996, by [section 37](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392990) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 124A(1): substituted, on 20 May 1999 (applying on and after 1 October 1996), by [section 104(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29300) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 124A(3): added, on 20 May 1999 (applying on and after 20 May 1999), by [section 104(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29300) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 124A(1): replaced, on 20 May 1999 (applying on and after 1 October 1996), by [section 104(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29300) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 124A(3): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 104(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29300) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 124A(3): amended, on 10 October 2000 (applying on and after 20 May 1999), by [section 71(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70836) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 
 </details>
@@ -14583,8 +14583,8 @@ Except so far as may be expressly provided to the contrary in this Act or the [I
 - Section 125: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 125(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 125(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 125(d): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 669](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401676) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 125(e): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 469 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 125(d): replaced (with effect on 1 April 2008), on 6 October 2009, by [section 669](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401676) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 125(e): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 469 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 125(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 125(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 125(f): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -14594,11 +14594,11 @@ Except so far as may be expressly provided to the contrary in this Act or the [I
 - Section 125(i): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 125(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 125(j)(i): amended, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 113(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186753) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 125(j)(iii): substituted (with effect on 1 April 1995), on 2 September 1996, by [section 42(b)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407424) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 125(j)(iii): replaced (with effect on 1 April 1995), on 2 September 1996, by [section 42(b)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407424) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
 - Section 125(j)(iii): amended (with effect on 1 April 2013), on 17 July 2013, by [section 115](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166109) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 125(j)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 125(j)(iii): amended, on 17 October 2002 (applying on and after 17 October 2002), by [section 86(1)(b)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149707) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 125(j)(iv): substituted, on 1 October 1996, by [section 38(a)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392991) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 125(j)(iv): replaced, on 1 October 1996, by [section 38(a)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392991) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 125(j)(iv): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 125(j)(iv): amended, on 1 April 2003, by [section 113(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186753) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 125(j)(iv): amended, on 17 October 2002 (applying on and after 1 December 2002), by [section 86(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149707) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
@@ -14674,16 +14674,16 @@ until the due date for payment of that deferrable tax.
 
 <details><summary>Amendment history</summary>
 
-- Section 128: substituted, on 1 October 1996, by [section 39](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392992) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 128 heading: substituted, on 1 April 2003, by [section 114(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186754) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 128: replaced, on 1 October 1996, by [section 39](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392992) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 128 heading: replaced, on 1 April 2003, by [section 114(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186754) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 128(1): repealed, on 1 April 2003, by [section 114(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186754) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 128(2B): inserted, on 1 April 2003, by [section 114(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186754) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 128(3)(a): substituted, on 1 April 2003, by [section 114(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186754) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 128(3)(b): substituted, on 1 April 2003, by [section 114(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186754) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 128(5): added, on 8 September 1999 (applying on and after 1 April 1997), by [section 72(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39091) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 128(3)(a): replaced, on 1 April 2003, by [section 114(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186754) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 128(3)(b): replaced, on 1 April 2003, by [section 114(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186754) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 128(5): inserted, on 8 September 1999 (applying on and after 1 April 1997), by [section 72(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39091) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 128(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 128(5): amended, on 1 April 2003, by [section 114(5)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186754) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 128(6): added, on 8 September 1999 (applying on and after 1 April 1997), by [section 72(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39091) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 128(6): inserted, on 8 September 1999 (applying on and after 1 April 1997), by [section 72(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39091) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 128(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 128(6): amended, on 1 April 2003, by [section 114(6)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186754) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 
@@ -14709,7 +14709,7 @@ The determination of an objection under this Part shall relate solely to the mat
 
 <details><summary>Amendment history</summary>
 
-- Section 129: substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 470 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 129: replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 470 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 
 </details>
 
@@ -14777,7 +14777,7 @@ A taxpayer may object to an assessment that is issued by the Commissioner in rel
 
 <details><summary>Amendment history</summary>
 
-- Section 133: substituted, on 1 October 1996, by [section 40](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392993) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 133: replaced, on 1 October 1996, by [section 40](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392993) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 133 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 133: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
@@ -15025,7 +15025,7 @@ and subsections (5) to (19) of [section 136](#DLM355905) shall apply in respect 
 <details><summary>Amendment history</summary>
 
 - Section 138(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 138(2): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 472 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 138(2): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 472 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 138(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
@@ -15054,7 +15054,7 @@ and subsections (5) to (19) of [section 136](#DLM355905) shall apply in respect 
 <details><summary>Amendment history</summary>
 
 - Section 138A: inserted, on 1 October 1996, by [section 42](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392995) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 138A(1): substituted, on 20 May 1999 (applying on and after 1 October 1996), by [section 108(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29306) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 138A(1): replaced, on 20 May 1999 (applying on and after 1 October 1996), by [section 108(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29306) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -15094,8 +15094,8 @@ and subsections (5) to (19) of [section 136](#DLM355905) shall apply in respect 
 <details><summary>Amendment history</summary>
 
 - Section 138B: inserted, on 1 October 1996, by [section 42](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392995) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 138B(3): substituted, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by [section 177(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389025) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 138B(4): added, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by [section 177(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389025) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 138B(3): replaced, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by [section 177(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389025) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 138B(4): inserted, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by [section 177(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389025) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
 
@@ -15169,11 +15169,11 @@ A disputant is entitled to challenge a disputable decision that is not an assess
 - Section 138E(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 138E(1)(d): amended, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 138E(1)(e)(i): amended, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 116(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186756) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 138E(1)(e)(iii): substituted, on 23 September 1997, by [section 87(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412919) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 138E(1)(e)(iii): replaced, on 23 September 1997, by [section 87(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412919) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 138E(1)(e)(iii): amended (with effect on 1 April 2013), on 17 July 2013, by [section 116](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166110) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 138E(1)(e)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 138E(1)(e)(iii): amended, on 17 October 2002 (applying on and after 17 October 2002), by [section 87(1)(b)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149709) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 138E(1)(e)(iv): substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 225(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116816) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 138E(1)(e)(iv): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 225(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116816) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 138E(1)(e)(iv): amended, on 29 August 2011, by [section 178](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389026) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 138E(1)(e)(iv): amended, on 8 December 2009, by [section 141](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226662) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 138E(1)(e)(iv): amended, on 6 October 2009, by [section 670](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178953) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -15183,7 +15183,7 @@ A disputant is entitled to challenge a disputable decision that is not an assess
 - Section 138E(1)(e)(iv): amended, on 17 October 2002 (applying on and after 1 December 2002), by [section 87(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149709) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 138E(1)(e)(iv): amended, on 24 October 2001 (applying on and after 1 April 2002), by [section 225(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116816) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 138E(1)(e)(ivb): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
-- Section 138E(1)(e)(v): added, on 21 December 2004, by [section 122](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326407) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 138E(1)(e)(v): inserted, on 21 December 2004, by [section 122](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326407) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 138E(1)(ea): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 110(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29309) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 138E(1)(eb): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 110(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29309) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
@@ -15226,7 +15226,7 @@ A disputant is entitled to challenge a disputable decision that is not an assess
 
 - Section 138G: inserted, on 1 October 1996, by [section 42](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392995) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 138G heading: amended, on 29 August 2011 (applying for a dispute or challenge, in relation to which a disclosure notice is issued on or after 29 August 2011), by [section 179(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389027) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 138G(1): substituted, on 29 August 2011 (applying for a dispute or challenge, in relation to which a disclosure notice is issued on or after 29 August 2011), by [section 179(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389027) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 138G(1): replaced, on 29 August 2011 (applying for a dispute or challenge, in relation to which a disclosure notice is issued on or after 29 August 2011), by [section 179(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389027) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 138G(2): amended, on 29 August 2011 (applying for a dispute or challenge, in relation to which a disclosure notice is issued on or after 29 August 2011), by [section 179(3)(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389027) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 138G(2)(a): amended, on 29 August 2011 (applying for a dispute or challenge, in relation to which a disclosure notice is issued on or after 29 August 2011), by [section 179(3)(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389027) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 138G(2)(b): amended, on 29 August 2011 (applying for a dispute or challenge, in relation to which a disclosure notice is issued on or after 29 August 2011), by [section 179(3)(c)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389027) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -15273,15 +15273,15 @@ until the due date for payment of that deferrable tax.
 <details><summary>Amendment history</summary>
 
 - Section 138I: inserted, on 1 October 1996, by [section 42](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392995) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 138I heading: substituted, on 1 April 2003, by [section 117(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186757) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 138I heading: replaced, on 1 April 2003, by [section 117(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186757) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 138I(1): repealed, on 1 April 2003, by [section 117(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186757) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 138I(2B): inserted, on 1 April 2003, by [section 117(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186757) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 138I(3)(a): substituted, on 1 April 2003, by [section 117(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186757) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 138I(3)(b): substituted, on 1 April 2003, by [section 117(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186757) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 138I(4): added, on 8 September 1999 (applying on and after 1 April 1997), by [section 73](../1999/98-taxation-remedial-matters-act-1999.md#DLM39092) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 138I(3)(a): replaced, on 1 April 2003, by [section 117(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186757) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 138I(3)(b): replaced, on 1 April 2003, by [section 117(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186757) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 138I(4): inserted, on 8 September 1999 (applying on and after 1 April 1997), by [section 73](../1999/98-taxation-remedial-matters-act-1999.md#DLM39092) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 138I(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 138I(4): amended, on 1 April 2003, by [section 117(5)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186757) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 138I(5): added, on 8 September 1999 (applying on and after 1 April 1997), by [section 73](../1999/98-taxation-remedial-matters-act-1999.md#DLM39092) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 138I(5): inserted, on 8 September 1999 (applying on and after 1 April 1997), by [section 73](../1999/98-taxation-remedial-matters-act-1999.md#DLM39092) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 138I(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 138I(5): amended, on 1 April 2003, by [section 117(6)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186757) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 
@@ -15310,7 +15310,7 @@ The determination of a challenge by a hearing authority under this Part—
 
 <details><summary>Amendment history</summary>
 
-- Section 138K: substituted (with effect on 1 October 1996), on 23 September 1997, by [section 143(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM413115) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 138K: replaced (with effect on 1 October 1996), on 23 September 1997, by [section 143(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM413115) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 
 </details>
 
@@ -15336,7 +15336,7 @@ The determination of a challenge by a hearing authority under this Part—
 - Section 138L: inserted, on 1 October 1996, by [section 42](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392995) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 138L(2)(ab): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 - Section 138L(2)(ab): amended, on 1 April 2009, by [section 20](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107183) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 138L(2)(b): substituted (with effect on 1 April 1997), on 23 September 1997, by [section 88](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412920) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 138L(2)(b): replaced (with effect on 1 April 1997), on 23 September 1997, by [section 88](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412920) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 
 </details>
 
@@ -15375,7 +15375,7 @@ that is issued by the Commissioner in relation to an amount of tax withheld on t
 <details><summary>Amendment history</summary>
 
 - Section 138N: inserted, on 1 October 1996, by [section 42](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392995) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 138N(2): substituted, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 180(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389028) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 138N(2): replaced, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 180(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389028) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
 
@@ -15510,7 +15510,7 @@ is to be commenced, heard, and finally determined by a Taxation Review Authority
 
 <details><summary>Amendment history</summary>
 
-- Part 9: substituted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Part 9: replaced, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 </details>
 
@@ -15526,7 +15526,7 @@ The purposes of this Part are—
 
 <details><summary>Amendment history</summary>
 
-- Section 139: substituted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 139: replaced, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 </details>
 
@@ -15578,22 +15578,22 @@ The purposes of this Part are—
 
 - Section 139A: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 139A heading: amended (with effect on 1 April 1999), on 19 December 2007 (applying for employer monthly schedules due on or after 1 April 1999), by [section 241(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172217) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 139A(1): substituted, on 7 October 1998 (applying to an employer monthly schedule and a reconciliation statement in relation to tax deductions from source deduction payments made on or after 1 April 1999 and annual tax returns for 1999–2000 and subsequent income years), by [section 32(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431981) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 139A(1): replaced, on 7 October 1998 (applying to an employer monthly schedule and a reconciliation statement in relation to tax deductions from source deduction payments made on or after 1 April 1999 and annual tax returns for 1999–2000 and subsequent income years), by [section 32(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431981) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 139A(1): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 139A(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 139A(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 139A(1): amended (with effect on 1 April 2003), on 25 November 2003, by [section 128(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232906) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 139A(1): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 139A(2)(a): substituted (with effect on 1 April 2003), on 25 November 2003, by [section 128(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232906) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 139A(2)(a): replaced (with effect on 1 April 2003), on 25 November 2003, by [section 128(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232906) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 139A(2)(a)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 139A(2)(a)(iiib): inserted, on 1 October 2007, by [section 198](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401623) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 139A(4): substituted, on 7 October 1998 (applying to an employer monthly schedule and a reconciliation statement in relation to tax deductions from source deduction payments made on or after 1 April 1999 and annual tax returns for 1999–2000 and subsequent income years), by [section 32(3)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431981) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 139A(4): replaced, on 7 October 1998 (applying to an employer monthly schedule and a reconciliation statement in relation to tax deductions from source deduction payments made on or after 1 April 1999 and annual tax returns for 1999–2000 and subsequent income years), by [section 32(3)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431981) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 139A(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 139A(4): amended (with effect on 1 April 2003), on 25 November 2003, by [section 128(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232906) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 139A(5): added, on 23 September 1997, by [section 89](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412921) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 139A(5): inserted, on 23 September 1997, by [section 89](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412921) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 139A(5): amended, on 1 April 2008 (applying for a tax return required to be furnished under sections 16–18 of the Goods and Services Tax Act 1985 and due on or after 1 April 2008), by [section 241(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172217) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139A(5)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 139A(6): added (with effect on 1 April 1999), on 19 December 2007 (applying for employer monthly schedules due on or after 1 April 1999), by [section 241(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172217) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139A(6): inserted (with effect on 1 April 1999), on 19 December 2007 (applying for employer monthly schedules due on or after 1 April 1999), by [section 241(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172217) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -15648,11 +15648,11 @@ The purposes of this Part are—
 <details><summary>Amendment history</summary>
 
 - Section 139AA: inserted, on 7 October 1998 (applying to employer monthly schedules required to be furnished on and after 1 April 1999), by [section 33(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431983) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 139AA(1): substituted, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 120(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186760) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 139AA(1): replaced, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 120(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186760) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 139AA(1)(a): amended, on 1 December 2010 (applying for 2008–09 and later income years), by [section 156(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123571) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 139AA(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 139AA(1)(ab): inserted, on 1 October 2007, by [section 199(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401624) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 139AA(2): substituted, on 1 October 2007, by [section 199(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401624) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 139AA(2): replaced, on 1 October 2007, by [section 199(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401624) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 </details>
 
@@ -15717,26 +15717,26 @@ The purposes of this Part are—
 <details><summary>Amendment history</summary>
 
 - Section 139B: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 139B(1): substituted, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139B(1): replaced, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(1)(b): amended (with effect on 1 October 2010), on 21 December 2010, by [section 157(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425832) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 139B(1)(b): amended, on 1 October 2010, by [section 55(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981098) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 139B(1)(c): amended (with effect on 1 October 2010), on 21 December 2010, by [section 157(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425832) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 139B(1)(c): amended, on 1 October 2010, by [section 55(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981098) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 139B(2): substituted, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139B(2): replaced, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(2A): repealed, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(2B): repealed, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 139B(3): substituted, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139B(3): replaced, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(3A): repealed, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 139B(3B): substituted, on 17 October 2002 (applying on and after 1 December 2002), by [section 88(4)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149711) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 139B(3B): replaced, on 17 October 2002 (applying on and after 1 December 2002), by [section 88(4)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149711) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 139B(3B): amended, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(2)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(3B): amended, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(2)(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(3B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 139B(5A): substituted, on 17 October 2002 (applying on and after 1 December 2002), by [section 88(6)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149711) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 139B(5A): replaced, on 17 October 2002 (applying on and after 1 December 2002), by [section 88(6)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149711) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 139B(5A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 139B(5B): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for unpaid tax that becomes due for payment on or after 1 April 2008), by [section 672(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178955) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 139B(5C): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for unpaid tax that becomes due for payment on or after 1 April 2008), by [section 672(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178955) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 139B(6): amended, on 17 October 2002 (applying on and after 1 December 2002), by [section 88(7)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149711) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 139B(6)(c): substituted (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by [section 672(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178955) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 139B(6)(c): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by [section 672(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178955) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -15764,7 +15764,7 @@ The purposes of this Part are—
 - Section 139BA: inserted, on 17 October 2002 (applying on and after 1 December 2002), by [section 89(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149713) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 139BA(1): amended, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 244(1)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172224) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139BA(1): amended, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 244(1)(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172224) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 139BA(3)(b): substituted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 673(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401677) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 139BA(3)(b): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 673(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401677) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -15815,7 +15815,7 @@ The purposes of this Part are—
 - Section 139C(1C): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 247(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370433) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 139C(2) **provisional tax paid** paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 139C(2) **provisional tax paid** paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 139C(2) **provisional tax payable** paragraph (a): substituted, on 10 October 2000 (applying to 1998–99 and subsequent income years), by [section 73(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70838) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 139C(2) **provisional tax payable** paragraph (a): replaced, on 10 October 2000 (applying to 1998–99 and subsequent income years), by [section 73(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70838) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 139C(2) **provisional tax payable** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 139C(2) **provisional tax payable** paragraph (a)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 139C(2) **provisional tax payable** paragraph (a)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -15847,7 +15847,7 @@ For the purposes of determining a person’s liability to pay a late payment pen
 
 <details><summary>Amendment history</summary>
 
-- Section 140: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 140: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -15882,9 +15882,9 @@ For the purposes of determining a person’s liability to pay a late payment pen
 - Section 140B(1): amended (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 674(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266400) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 140B(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 140B(1): amended (with effect on 16 November 2004), on 21 June 2005, by [section 146(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356081) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 140B(2): substituted (with effect on 16 November 2004), on 21 June 2005, by [section 146(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356081) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 140B(2): replaced (with effect on 16 November 2004), on 21 June 2005, by [section 146(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356081) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 140B(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 140B(3): added (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 246(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172226) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 140B(3): inserted (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 246(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172226) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -16057,13 +16057,13 @@ the tax shortfalls arising from the taxpayer's tax positions are to be aggregate
 
 <details><summary>Amendment history</summary>
 
-- Section 141: substituted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 141: replaced, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 141(2): amended, on 21 December 2004 (applying for withholding payments made on or after 1 April 2005), by [section 125(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326410) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 141(3): substituted (with effect on 1 April 1997), on 23 September 1997, by [section 92(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412924) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 141(5): substituted (with effect on 1 April 1997), on 23 September 1997, by [section 92(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412924) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 141(3): replaced (with effect on 1 April 1997), on 23 September 1997, by [section 92(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412924) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 141(5): replaced (with effect on 1 April 1997), on 23 September 1997, by [section 92(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412924) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 141(7): amended, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 250(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172232) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141(7)(b): amended, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 250(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172232) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 141(7)(c): substituted, on 1 April 2010, by [section 679(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401680) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 141(7)(c): replaced, on 1 April 2010, by [section 679(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401680) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 141(7B): inserted, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 250(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172232) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141(7C): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by [section 250(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172232) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141(7D): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by [section 250(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172232) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -16074,7 +16074,7 @@ the tax shortfalls arising from the taxpayer's tax positions are to be aggregate
 - Section 141(12A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 141(12A): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 141(12A): amended, on 26 March 2003 (applying to an arrangement that a taxpayer enters into on or after 26 March 2003), by [section 123(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186765) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 141(14): added (with effect on 1 April 1997), on 23 September 1997, by [section 92(4)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412924) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 141(14): inserted (with effect on 1 April 1997), on 23 September 1997, by [section 92(4)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412924) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 141(14)(a)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
@@ -16128,10 +16128,10 @@ the tax shortfalls arising from the taxpayer's tax positions are to be aggregate
 - Section 141A: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 141A(1): amended (with effect on 1 April 1997), on 23 September 1997, by [section 93(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412925) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 141A(2B): inserted, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 251(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172236) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 141A(3): substituted (with effect on 1 April 1997), on 23 September 1997, by [section 93(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412925) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 141A(3): replaced (with effect on 1 April 1997), on 23 September 1997, by [section 93(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412925) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 141A(3): amended, on 26 March 2003 (applying to a tax position that a taxpayer takes on or after 1 April 2003), by [section 124(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186766) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 141A(4): added, on 26 March 2003 (applying to a tax position that a taxpayer takes on or after 1 April 2003), by [section 124(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186766) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 141A(5): added, on 1 October 2007 (applying for a tax position taken by a taxpayer after 1 April 2003), by [section 250(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370437) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 141A(4): inserted, on 26 March 2003 (applying to a tax position that a taxpayer takes on or after 1 April 2003), by [section 124(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186766) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 141A(5): inserted, on 1 October 2007 (applying for a tax position taken by a taxpayer after 1 April 2003), by [section 250(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370437) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
 
@@ -16199,27 +16199,27 @@ that is shown as tax paid or payable, or as net losses of the taxpayer, or as a 
 <details><summary>Amendment history</summary>
 
 - Section 141B: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 141B heading: substituted, on 26 March 2003 (applying to a tax position that a taxpayer takes on or after 1 April 2003), by [section 125(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186767) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 141B(1): substituted, on 26 March 2003 (applying to a tax position that a taxpayer takes on or after 1 April 2003), by [section 125(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186767) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 141B heading: replaced, on 26 March 2003 (applying to a tax position that a taxpayer takes on or after 1 April 2003), by [section 125(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186767) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 141B(1): replaced, on 26 March 2003 (applying to a tax position that a taxpayer takes on or after 1 April 2003), by [section 125(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186767) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 141B(1B): inserted, on 26 March 2003 (applying to a tax position that a taxpayer takes on or after 1 April 2003), by [section 125(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186767) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 141B(1B): amended, on 1 April 2008, by [section 252(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141B(1C): inserted (with effect on 1 April 2007), on 19 December 2007, by [section 252(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141B(1D): inserted, on 7 September 2010 (applying if the relevant Commissioner's official opinion was given by the Commissioner on or after 7 September 2010), by [section 171(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546424) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 141B(2): substituted, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 252(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141B(2): replaced, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 252(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141B(2): amended (with effect on 1 April 2008 and applying for tax positions taken on or after 1 April 2008), on 30 June 2014, by [section 170(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736257) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 141B(3): amended (with effect on 1 April 1997), on 23 September 1997, by [section 94(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412926) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 141B(3): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 475(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 141B(3)(a): amended, on 23 September 1997, by [section 94(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412926) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 141B(3)(b): substituted, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 252(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141B(3)(b): replaced, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 252(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141B(5): amended, on 21 June 2005, by [section 147(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356082) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 141B(6): substituted, on 21 June 2005, by [section 147(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356082) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 141B(6): replaced, on 21 June 2005, by [section 147(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356082) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 141B(7): amended, on 26 March 2003 (applying to a tax position that a taxpayer takes on or after 1 April 2003), by [section 125(5)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186767) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 141B(8): amended (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by [section 680(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178959) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 141B(8)(a)(ib): inserted, on 1 April 2011, by [section 158(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425833) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 141B(8)(a) proviso: amended, on 1 April 2011, by [section 158(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425833) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 141B(8)(a)(ii): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 475(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 141B(8)(a)(ii): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 475(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 141B(8)(b): amended, on 1 April 2011, by [section 158(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425833) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 141B(8)(b): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 475(4) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 141B(8)(b): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 475(4) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 
 </details>
 
@@ -16239,7 +16239,7 @@ that is shown as tax paid or payable, or as net losses of the taxpayer, or as a 
 
 - Section 141C: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 141C(1): amended (with effect on 1 April 1997), on 23 September 1997, by [section 95(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412928) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 141C(4): added (with effect on 1 April 1997), on 23 September 1997, by [section 95(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412928) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 141C(4): inserted (with effect on 1 April 1997), on 23 September 1997, by [section 95(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412928) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 141C(4): amended, on 26 March 2003 (applying to a tax position that a taxpayer takes on or after 1 April 2003), by [section 126(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186768) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 
 </details>
@@ -16281,10 +16281,10 @@ that is shown as tax paid or payable, or as net losses of the taxpayer, or as a 
 - Section 141D: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 141D(1): amended, on 26 March 2003 (applying to a tax position that a taxpayer takes on or after 1 April 2003), by [section 127(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186769) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 141D(3B): inserted, on 26 March 2003 (applying to arrangements entered into on or after 26 March 2003), by [section 127(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186769) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 141D(3B)(b): substituted, on 1 April 2010, by [section 681](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401681) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 141D(4): substituted, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 253(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172238) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141D(3B)(b): replaced, on 1 April 2010, by [section 681](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401681) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 141D(4): replaced, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 253(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172238) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141D(7): amended, on 17 October 2002 (applying on and after 1 December 2002), by [section 90(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149715) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 141D(7)(a): substituted, on 26 March 2003 (applying to a tax position that a taxpayer takes on or after 1 April 2003), by [section 127(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186769) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 141D(7)(a): replaced, on 26 March 2003 (applying to a tax position that a taxpayer takes on or after 1 April 2003), by [section 127(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186769) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 
 </details>
 
@@ -16315,10 +16315,10 @@ that is shown as tax paid or payable, or as net losses of the taxpayer, or as a 
 <details><summary>Amendment history</summary>
 
 - Section 141E: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 141E(1)(c): substituted (with effect on 6 January 2010), on 6 October 2009, by [section 682](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401682) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 141E(1)(c): replaced (with effect on 6 January 2010), on 6 October 2009, by [section 682](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401682) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 141E(1)(da): inserted, on 27 March 2001, by [section 52(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86450) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 141E(1)(e): amended, on 27 March 2001, by [section 52(2)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86450) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 141E(1)(f): added, on 27 March 2001, by [section 52(2)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86450) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 141E(1)(f): inserted, on 27 March 2001, by [section 52(2)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86450) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 141E(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 141E(2B): inserted, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 254(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172239) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141E(3): amended, on 27 March 2001, by [section 52(3)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86450) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
@@ -16476,7 +16476,7 @@ Despite [sections 141A to 141E](#DLM356427), a provisional taxpayer who uses a G
 
 <details><summary>Amendment history</summary>
 
-- Section 141F: substituted (with effect on 1 April 1997), on 23 September 1997, by [section 96](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412929) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 141F: replaced (with effect on 1 April 1997), on 23 September 1997, by [section 96](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412929) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 
 </details>
 
@@ -16542,10 +16542,10 @@ Despite [sections 141A to 141E](#DLM356427), a provisional taxpayer who uses a G
 
 <details><summary>Amendment history</summary>
 
-- Section 141FB: substituted, on 21 December 2004, by [section 127](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326413) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 141FB(4)(a)(ii): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unlessn the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 141FB(4)(a)(iii): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 141FB(4)(a)(iv): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 141FB: replaced, on 21 December 2004, by [section 127](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326413) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 141FB(4)(a)(ii): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unlessn the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 141FB(4)(a)(iii): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 141FB(4)(a)(iv): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 141FB(5): amended (with effect on 21 December 2004), on 21 June 2005, by [section 148](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356083) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 
 </details>
@@ -16617,7 +16617,7 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 
 - Section 141G: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 141G(1): amended, on 26 March 2003 (applying to an arrangement that a taxpayer enters into on or after 26 March 2003), by [section 130(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186775) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 141G(3)(a): substituted (with effect on 17 May 2007), on 19 December 2007 (applying for voluntary disclosures made on or after 17 May 2007), by [section 256(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172247) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141G(3)(a): replaced (with effect on 17 May 2007), on 19 December 2007 (applying for voluntary disclosures made on or after 17 May 2007), by [section 256(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172247) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -16662,7 +16662,7 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 
 - Section 141I: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 141I(1): amended, on 26 March 2003 (applying to an arrangement that a taxpayer enters into on or after 26 March 2003), by [section 132(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186777) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 141I(3): substituted, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 257(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172248) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141I(3): replaced, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 257(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172248) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -16687,8 +16687,8 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 
 <details><summary>Amendment history</summary>
 
-- Section 141J(1): substituted (with effect on 17 May 2007), on 19 December 2007 (applying for voluntary disclosures made on or after 17 May 2007), by [section 258(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172249) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 141J(2): added (with effect on 17 May 2007), on 19 December 2007 (applying for voluntary disclosures made on or after 17 May 2007), by [section 258(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172249) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141J(1): replaced (with effect on 17 May 2007), on 19 December 2007 (applying for voluntary disclosures made on or after 17 May 2007), by [section 258(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172249) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141J(2): inserted (with effect on 17 May 2007), on 19 December 2007 (applying for voluntary disclosures made on or after 17 May 2007), by [section 258(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172249) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141J(3): repealed (with effect on 17 May 2007), on 6 October 2009 (applying for voluntary disclosures made on or after 17 May 2007), by [section 684(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178961) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -16819,17 +16819,17 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 
 <details><summary>Amendment history</summary>
 
-- Section 142: substituted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 142: replaced, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 142(1): amended, on 1 April 2008 (applying for a tax return required to be furnished under sections 16–18 of the Goods and Services Tax Act 1985 and due on or after 1 April 2008), by [section 260(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172251) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 142(1): amended, on 7 October 1998 (applying on and after 1 April 1999), by [section 34(1)(a)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431985) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 142(1)(a): substituted, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 137(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186784) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 142(1)(a): replaced, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 137(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186784) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 142(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 142(1)(b): repealed, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 137(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186784) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 142(1)(c): substituted, on 7 October 1998 (applying to an annual tax return and reconciliation statements required to be furnished for 1999–2000 and subsequent income years), by [section 34(1)(c)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431985) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 142(1)(c): replaced, on 7 October 1998 (applying to an annual tax return and reconciliation statements required to be furnished for 1999–2000 and subsequent income years), by [section 34(1)(c)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431985) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 142(1)(c): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 142(1)(c): amended (with effect on 1 April 2003), on 25 November 2003, by [section 132](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232913) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 142(1)(c): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 142(1)(d): substituted (with effect on 1 April 2003), on 25 November 2003, by [section 132](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232913) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 142(1)(d): replaced (with effect on 1 April 2003), on 25 November 2003, by [section 132](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232913) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 142(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 142(1)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 142(1)(e): repealed, on 7 October 1998 (applying to an annual tax return and reconciliation statements required to be furnished for 1999–2000 and subsequent income years), by [section 34(1)(c)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431985) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
@@ -16877,12 +16877,12 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 <details><summary>Amendment history</summary>
 
 - Section 142A: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 142A(1): substituted, on 1 April 2008, by [section 261(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172252) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 142A(1): replaced, on 1 April 2008, by [section 261(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172252) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 142A(1): amended (with effect on 6 October 2009), on 30 June 2014, by [section 173(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736261) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 142A(1)(a): replaced (with effect on 6 October 2009), on 30 June 2014, by [section 173(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736261) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 142A(1)(b)(ia): inserted (with effect on 6 October 2009), on 30 June 2014, by [section 173(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736261) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 142A(1B): repealed, on 1 April 2008, by [section 261(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172252) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 142A(2): substituted, on 1 April 2008, by [section 261(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172252) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 142A(2): replaced, on 1 April 2008, by [section 261(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172252) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 142A(3): amended, on 1 April 2008, by [section 261(2)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172252) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 142A(3)(ab): repealed (with effect on 6 October 2009), on 30 June 2014, by [section 173(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736261) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 142A(3)(b): amended, on 1 April 2008, by [section 261(2)(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172252) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -16906,7 +16906,7 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 <details><summary>Amendment history</summary>
 
 - Section 142B: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 142B(2): added, on 3 April 2006 (applying for a tax position taken by a taxpayer after 1 April 2003), by [section 253(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370442) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 142B(2): inserted, on 3 April 2006 (applying for a tax position taken by a taxpayer after 1 April 2003), by [section 253(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370442) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
 
@@ -16958,7 +16958,7 @@ tax is repayable to the Commissioner on the date specified by the Commissioner i
 <details><summary>Amendment history</summary>
 
 - Section 142E: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 142E heading: substituted (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 686(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401683) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 142E heading: replaced (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 686(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401683) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 142E(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 142E(2): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 686(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401683) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 142E(3): repealed, on 23 September 1997 (applying to the 1998–99 and subsequent income years), by [section 98](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412932) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
@@ -17036,16 +17036,16 @@ A non-electronic filing penalty under [section 139AA](#DLM356131) is due and pay
 
 <details><summary>Amendment history</summary>
 
-- Section 143: substituted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 143: replaced, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 143(1)(a): amended, on 29 August 2011, by [section 182(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389030) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 143(1)(ab): inserted, on 1 July 2014, by [section 174(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736262) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 143(1)(ba): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 75(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70840) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 143(1B): inserted, on 1 October 2006, by [section 254](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370443) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 143(1B): amended, on 29 August 2011, by [section 182(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389030) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 143(1C): inserted, on 1 October 2006, by [section 254](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370443) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 143(2): substituted, on 25 November 2003, by [section 133](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232914) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 143(2): replaced, on 25 November 2003, by [section 133](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232914) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 143(2B): inserted, on 1 July 2014, by [section 174(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736262) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 143(4): added, on 7 October 1998 (applying on and after 1 April 1999), by [section 36(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431988) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 143(4): inserted, on 7 October 1998 (applying on and after 1 April 1999), by [section 36(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431988) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 
 </details>
 
@@ -17112,17 +17112,17 @@ is liable on each occasion the person is convicted of that type of offence to—
 - Section 143A: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 143A(1)(a): amended, on 29 August 2011, by [section 183](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389031) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 143A(1)(ab): inserted, on 1 July 2014, by [section 175](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736263) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 143A(2): substituted, on 25 November 2003, by [section 134](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232915) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 143A(2): replaced, on 25 November 2003, by [section 134](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232915) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 143A(3): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 687(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401684) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 143A(5)(a): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 143A(5)(b): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 143A(5)(c): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 143A(5)(a): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 143A(5)(b): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 143A(5)(c): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)(c)(iii): amended (with effect on 1 April 2008), on 2 November 2012, by [section 202](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986007) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 143A(5)(d): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 143A(5)(d): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)(e): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 143A(5)(f): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 143A(5)(g): substituted, on 1 April 2008, by [section 262(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172254) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 143A(5)(h): added, on 1 April 2009, by [section 21](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107184) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 143A(5)(g): replaced, on 1 April 2008, by [section 262(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172254) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 143A(5)(h): inserted, on 1 April 2009, by [section 21](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107184) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 143A(6): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 687(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401684) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -17300,49 +17300,13 @@ an officer, employee, or agent of that employer or principal to acquire, have ac
 
 #### 144 Certain offences in relation to Stamp and Cheque Duties Act 1971
 
-(1) A person commits an offence against this Act if the person—
-
-- (a) *\[Repealed\]*
-- (b) *\[Repealed\]*
-- (c) *\[Repealed\]*
-- (d) being a bank licensed under [section 81](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400698) of the Stamp and Cheque Duties Act 1971, fails to comply with a provision of that section or of any licence granted under that section; or
-- (e) being a printer licensed under [section 82](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400800) of the Stamp and Cheque Duties Act 1971, fails to comply with a provision of that section or of a licence granted under that section; or
-- (f) *\[Repealed\]*
-- (g) *\[Repealed\]*
-- (h) *\[Repealed\]*
-- (i) *\[Repealed\]*
-- (j) *\[Repealed\]*
-
-(2) *\[Repealed\]*
-
-(3) *\[Repealed\]*
-
-(4) *\[Repealed\]*
-
-(5) A person who is convicted of an offence against subsection (1) is liable to a fine not exceeding $12,000.
-
-(6) *\[Repealed\]*
-
-(7) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 144: substituted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 144(1)(a): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 144(1)(b): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 144(1)(c): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 144(1)(f): repealed, on 1 July 2014, by [section 4(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110416) of the Cheque Duty Repeal Act 2014 (2014 No 29).
-- Section 144(1)(g): repealed, on 1 July 2014, by [section 4(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110416) of the Cheque Duty Repeal Act 2014 (2014 No 29).
-- Section 144(1)(h): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 144(1)(i): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 144(1)(j): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 144(2): repealed, on 1 July 2014, by [section 4(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110416) of the Cheque Duty Repeal Act 2014 (2014 No 29).
-- Section 144(3): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 144(4): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 144(6): repealed, on 1 July 2014, by [section 4(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110416) of the Cheque Duty Repeal Act 2014 (2014 No 29).
-- Section 144(7): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 144: repealed, on 22 July 2014, by [section 5(4)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110417) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM356918"></a>
 
@@ -17355,7 +17319,7 @@ A person who is convicted of an offence against this Act or any other Inland Rev
 
 <details><summary>Amendment history</summary>
 
-- Section 145: substituted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 145: replaced, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 </details>
 
@@ -17390,7 +17354,7 @@ A person who is convicted of an offence against this Act or any other Inland Rev
 
 <details><summary>Amendment history</summary>
 
-- Section 147: substituted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 147: replaced, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 147(2B): inserted, on 1 October 2006, by [section 255](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370444) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
@@ -17426,7 +17390,7 @@ A natural person who is resident in New Zealand commits an offence against this 
 
 <details><summary>Amendment history</summary>
 
-- Section 148: substituted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 148: replaced, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 </details>
 
@@ -17458,7 +17422,7 @@ A natural person who is resident in New Zealand commits an offence against this 
 
 <details><summary>Amendment history</summary>
 
-- Section 149: substituted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 149: replaced, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 149(2): amended, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 263(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172255) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 149(5): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
@@ -17522,7 +17486,7 @@ and references to [sections 143A(1)(b)](#DLM356691), [143H(1)](#DLM356911), and 
 
 <details><summary>Amendment history</summary>
 
-- Section 150: substituted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 150: replaced, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 150 heading: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 150(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 150(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -17571,7 +17535,7 @@ may be filed at any time within 4 years after the date on which the offence was 
 - Section 150B heading: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 150B(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 150B(1)(b): amended, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 150B(2): substituted, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 150B(2): replaced, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -17700,7 +17664,7 @@ In any proceedings against a person for refusing or failing to provide a tax ret
 
 <details><summary>Amendment history</summary>
 
-- Section 152: substituted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 152: replaced, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 152(11): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 152(13): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -17788,13 +17752,13 @@ In any proceedings against a person for refusing or failing to provide a tax ret
 <details><summary>Amendment history</summary>
 
 - Section 156A: inserted, on 26 July 1996, by [section 44](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392997) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 156A(1)(a): substituted, on 6 October 2009, by [section 689](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178963) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 156A(1)(b): substituted, on 6 October 2009, by [section 689](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178963) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 156A(1)(c): added, on 6 October 2009, by [section 689](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178963) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 156A(1)(a): replaced, on 6 October 2009, by [section 689](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178963) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 156A(1)(b): replaced, on 6 October 2009, by [section 689](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178963) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 156A(1)(c): inserted, on 6 October 2009, by [section 689](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178963) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 156A(2): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 156A(2): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 156A(2): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 156A(4): added, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 139(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186786) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 156A(4): inserted, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 139(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186786) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 
 </details>
 
@@ -17906,7 +17870,7 @@ but does not include money deposited in any account that is—
 
 <details><summary>Amendment history</summary>
 
-- Section 157(1): substituted (with effect on 1 April 1997), on 23 September 1997, by [section 99(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412933) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 157(1): replaced (with effect on 1 April 1997), on 23 September 1997, by [section 99(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412933) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 157(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 157(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 157(1A): inserted (with effect on 1 April 1997), on 23 September 1997, by [section 99(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412933) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
@@ -17916,7 +17880,7 @@ but does not include money deposited in any account that is—
 - Section 157(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 157(10) **amount payable** paragraph (c): amended, on 29 August 2011, by [section 186](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389034) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 157(10) **amount payable** paragraph (cb): inserted, on 29 August 2011, by [section 186](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389034) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 157(10) **income tax** paragraph (a): substituted (with effect on 1 April 1995), on 23 September 1997, by [section 99(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412933) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 157(10) **income tax** paragraph (a): replaced (with effect on 1 April 1995), on 23 September 1997, by [section 99(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412933) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 157(10) **income tax** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 157(10) **income tax** paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 157(10) **income tax** paragraph (b): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2001 (2001 No 130).
@@ -17931,14 +17895,14 @@ but does not include money deposited in any account that is—
 - Section 157(10) **income tax** paragraph (c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 157(10) **income tax** paragraph (e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 157(10) **income tax** paragraph (e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 157(10) **income tax** paragraph (f): added, on 20 May 1999 (applying on and after 20 May 1999), by [section 111(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29310) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 157(10) **income tax** paragraph (g): added, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
-- Section 157(10) **income tax** paragraph (h): added, on 1 April 2008, by [section 22](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107185) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 157(10) **income tax** paragraph (i): added, on 1 April 2008, by [section 22](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107185) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 157(10) **income tax** paragraph (f): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 111(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29310) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 157(10) **income tax** paragraph (g): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
+- Section 157(10) **income tax** paragraph (h): inserted, on 1 April 2008, by [section 22](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107185) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 157(10) **income tax** paragraph (i): inserted, on 1 April 2008, by [section 22](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107185) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 157(10) **penalty**: repealed, on 26 July 1996, by [section 45(2)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392998) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 157(10) **taxpayer**: substituted, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 140(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186787) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 157(11): added, on 21 December 2010, by [section 161](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123574) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 157(12): added, on 21 December 2010, by [section 161](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123574) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 157(10) **taxpayer**: replaced, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 140(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186787) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 157(11): inserted, on 21 December 2010, by [section 161](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123574) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 157(12): inserted, on 21 December 2010, by [section 161](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123574) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -18035,7 +17999,7 @@ No relief in respect of a claim for recovery of tax is barred or otherwise affec
 
 <details><summary>Amendment history</summary>
 
-- Section 163: substituted, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+- Section 163: replaced, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 
 </details>
 
@@ -18083,7 +18047,7 @@ Every person who under this Act pays any tax for or on behalf of any other perso
 
 <details><summary>Amendment history</summary>
 
-- Section 165A: substituted, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 141(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186790) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 165A: replaced, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 141(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186790) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 165A(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 165A(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
@@ -18236,10 +18200,10 @@ the Commissioner may, to the extent that in the Commissioner's opinion is equita
 - Section 168(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 168(1): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 168(1): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 168(4): added, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 143(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186793) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 168(4): inserted, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 143(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186793) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 168(4)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 168(4)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 168(5): added, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 143(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186793) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 168(5): inserted, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 143(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186793) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 
 </details>
 
@@ -18296,12 +18260,12 @@ the Commissioner may, to the extent that in the Commissioner's opinion is equita
 - Section 169(1B)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 169(1B)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 169(1C): inserted, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 144(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186794) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 169(3): substituted, on 25 November 2003, by [section 137(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232918) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 169(4): substituted, on 25 November 2003, by [section 137(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232918) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 169(3): replaced, on 25 November 2003, by [section 137(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232918) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 169(4): replaced, on 25 November 2003, by [section 137(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232918) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 169(4B): inserted, on 25 November 2003, by [section 137(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232918) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 169(5): substituted, on 25 November 2003, by [section 137(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232918) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 169(5): replaced, on 25 November 2003, by [section 137(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232918) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 169(9): amended, on 25 November 2003, by [section 137(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232918) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 169(11): substituted, on 25 November 2003, by [section 137(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232918) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 169(11): replaced, on 25 November 2003, by [section 137(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232918) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 
 </details>
 
@@ -18342,7 +18306,7 @@ the Commissioner may, to the extent that in the Commissioner's opinion is equita
 
 - Section 171 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 171(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 171(2): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 477 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 171(2): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 477 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 171(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 171(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 171(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -18454,7 +18418,7 @@ In this Part—
 <details><summary>Amendment history</summary>
 
 - Section 173D: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 112(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29311) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 173D(2): added (with effect on 1 April 2008), on 6 October 2009 (applying in relation to events and periods occurring before or after 1 April 2008), by [section 690(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401686) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 173D(2): inserted (with effect on 1 April 2008), on 6 October 2009 (applying in relation to events and periods occurring before or after 1 April 2008), by [section 690(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401686) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -18528,7 +18492,7 @@ In this Part—
 <details><summary>Amendment history</summary>
 
 - Section 173G: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 112(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29311) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 173G(1): substituted, on 8 December 2009, by [section 143](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517750) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 173G(1): replaced, on 8 December 2009, by [section 143](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517750) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 173G(1B): inserted, on 8 December 2009, by [section 143](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517750) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 173G(1C): inserted, on 8 December 2009, by [section 143](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517750) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
@@ -18645,7 +18609,7 @@ In this Part—
 - Section 173L(2)(a): amended, on 1 April 2005, by [section 134](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326428) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 173L(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 173L(2)(bb): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 691(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401687) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 173L(3): substituted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 691(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401687) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 173L(3): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 691(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401687) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -18698,11 +18662,11 @@ In this Part—
 
 - Section 173M: inserted, on 17 October 2002, by [section 91(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149716) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 173M(2)(fb): inserted, on 6 October 2009, by [section 692(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401688) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 173M(2)(g): substituted, on 6 October 2009, by [section 692(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401688) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 173M(2)(g): replaced, on 6 October 2009, by [section 692(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401688) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 173M(4)(ab): inserted, on 6 October 2009, by [section 692(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401688) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 173M(5) **family trust** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 173M(5) **relative**: amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 173M(6)(b): substituted, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
+- Section 173M(6)(b): replaced, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 173M(7): repealed, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
 
 </details>
@@ -18941,7 +18905,7 @@ Despite [sections 173L](#DLM357958) and [173M](#DLM357961), a taxpayer may not r
 
 <details><summary>Amendment history</summary>
 
-- Section 174: substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 113(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29331) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 174: replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 113(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29331) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 174 heading: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
@@ -19015,7 +18979,7 @@ even if other GST liabilities of the person in respect of the GST return period 
 
 <details><summary>Amendment history</summary>
 
-- Section 176: substituted, on 17 October 2002, by [section 92(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149747) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 176: replaced, on 17 October 2002, by [section 92(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149747) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 176(3): inserted, on 30 June 2014, by [section 177](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736266) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
@@ -19046,7 +19010,7 @@ even if other GST liabilities of the person in respect of the GST return period 
 
 <details><summary>Amendment history</summary>
 
-- Section 177: substituted, on 17 October 2002, by [section 92(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149747) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 177: replaced, on 17 October 2002, by [section 92(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149747) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 177(1)(a): amended, on 30 June 2014, by [section 178(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736267) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 177(1B): replaced, on 30 June 2014, by [section 178(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736267) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 177(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -19113,7 +19077,7 @@ even if other GST liabilities of the person in respect of the GST return period 
 
 - Section 177B: inserted, on 17 October 2002, by [section 92(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149747) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 177B(1): amended, on 30 June 2014, by [section 180](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736270) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 177B(7): added (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 693(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401689) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 177B(7): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 693(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401689) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -19180,9 +19144,9 @@ even if other GST liabilities of the person in respect of the GST return period 
 - Section 177C(1C): inserted (with effect on 1 April 2008), on 15 December 2008, by [section 40](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764988) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 177C(1D): inserted (with effect on 1 April 2010), on 20 May 2010, by [section 100](../2010/27-taxation-budget-measures-act-2010.md#DLM2981206) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 77C(5): replaced, on 2 November 2012, by [section 204](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986009) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 177C(5B): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 177C(5C): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 177C(6): substituted, on 21 December 2004 (applying to tax that is written off on and after 21 December 2004), by [section 135(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326429) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 177C(5B): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 177C(5C): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 177C(6): replaced, on 21 December 2004 (applying to tax that is written off on and after 21 December 2004), by [section 135(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326429) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 177C(6): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 177C(7)(a): amended, on 30 June 2014, by [section 181(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736271) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 177C(7)(b): amended, on 30 June 2014, by [section 181(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736271) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -19231,7 +19195,7 @@ even if other GST liabilities of the person in respect of the GST return period 
 - Section 177D(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 177D(3): amended, on 6 October 2009, by [section 694](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266401) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 177D(3): amended (with effect on 1 February 2004), on 21 December 2004 (applying for 2003–04 and subsequent income years), by [section 136(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326430) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 177D(3)(b): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 177D(3)(b): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -19282,7 +19246,7 @@ even if other GST liabilities of the person in respect of the GST return period 
 - Section 180(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 180(1)(b): amended(with effect on 17 August 1995), on 12 December 1995, by [section 11(1)](#DLM350150) of the Tax Administration Act (No 3) 1995 (1995 No 77).
 - Section 180(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 180(1)(c): added (with effect on 17 August 1995), on 12 December 1995, by [section 11(1)](#DLM350150) of the Tax Administration Act (No 3) 1995 (1995 No 77).
+- Section 180(1)(c): inserted (with effect on 17 August 1995), on 12 December 1995, by [section 11(1)](#DLM350150) of the Tax Administration Act (No 3) 1995 (1995 No 77).
 - Section 180(2): amended, on 26 July 1996, by [section 58(2)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM393211) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 180(3): amended, on 26 July 1996, by [section 58(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM393211) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
@@ -19444,13 +19408,13 @@ An amount that is interest under [section 120D](#DLM355139), or a late payment p
 
 <details><summary>Amendment history</summary>
 
-- Section 183A: substituted (with effect on 1 April 1997), on 23 September 1997, by [section 104(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412940) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 183A(1): substituted, on 1 April 2005, by [section 138](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326433) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 183A: replaced (with effect on 1 April 1997), on 23 September 1997, by [section 104(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412940) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 183A(1): replaced, on 1 April 2005, by [section 138](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326433) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 183A(1)(e): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 697(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401692) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 183A(1)(h): added, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
+- Section 183A(1)(h): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 - Section 183A(1)(h): amended, on 1 April 2009, by [section 23](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107186) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 183A(1)(h): amended, on 1 April 2008, by [section 264](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172256) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 183A(1)(i): added, on 1 April 2008, by [section 264](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172256) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 183A(1)(i): inserted, on 1 April 2008, by [section 264](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172256) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 183A(1A): inserted, on 7 October 1998 (applying to penalties that arise on and after 1 April 1999), by [section 39(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431992) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 
 </details>
@@ -19488,7 +19452,7 @@ An amount that is interest under [section 120D](#DLM355139), or a late payment p
 
 <details><summary>Amendment history</summary>
 
-- Section 183ABA: substituted, on 6 October 2009, by [section 698](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266402) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 183ABA: replaced, on 6 October 2009, by [section 698](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266402) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -19560,12 +19524,12 @@ the Commissioner shall cancel the taxpayer's liability to pay interest under [Pa
 
 <details><summary>Amendment history</summary>
 
-- Section 183C: substituted (with effect on 1 April 1997, except so far as it applies to subsection (4) and (5)), on 23 September 1997, by [section 104(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412940) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 183C: replaced (with effect on 1 April 1997, except so far as it applies to subsection (4) and (5)), on 23 September 1997, by [section 104(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412940) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 183C(2): repealed, on 1 April 2003, by [section 149](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187101) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 183C(4)(b): amended, on 10 October 2000 (applying to statements of account issued on or after 1 April 2001), by [section 79(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70845) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 183C(5): substituted, on 27 March 2001 (applying to interest cancellations made on and after 27 March 2001), by [section 55(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86454) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 183C(5): replaced, on 27 March 2001 (applying to interest cancellations made on and after 27 March 2001), by [section 55(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86454) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 183C(5): amended, on 10 October 2000 (applying to statements of account issued on or after 1 April 2001), by [section 79(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70845) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 183C(6): added, on 27 March 2001 (applying to interest cancellations made on and after 27 March 2001), by [section 55(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86454) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 183C(6): inserted, on 27 March 2001 (applying to interest cancellations made on and after 27 March 2001), by [section 55(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86454) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 
 </details>
 
@@ -19645,13 +19609,13 @@ payable by a taxpayer if the Commissioner is satisfied that the remission is con
 
 <details><summary>Amendment history</summary>
 
-- Section 183D: substituted (with effect on 1 April 1997), on 23 September 1997, by [section 104(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412940) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 183D: replaced (with effect on 1 April 1997), on 23 September 1997, by [section 104(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412940) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 183D(1)(aa): inserted, on 7 October 1998 (applying to penalties that arise on and after 1 April 1999), by [section 40(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431993) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 183D(1)(bb): inserted, on 1 April 2005, by [section 139](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326434) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 183D(1)(bc): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 - Section 183D(1)(bc): amended, on 1 April 2009, by [section 25](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107188) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 183D(1)(bd): inserted, on 1 April 2008, by [section 265](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172257) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 183D(2): substituted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
+- Section 183D(2): replaced, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 
 </details>
 
@@ -19686,7 +19650,7 @@ The Commissioner shall remit interest if—
 <details><summary>Amendment history</summary>
 
 - Section 183F: inserted, on 26 July 1996, by [section 62](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM393215) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 183F(1): substituted, on 6 October 2009, by [section 699](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178964) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 183F(1): replaced, on 6 October 2009, by [section 699](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178964) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -19726,10 +19690,10 @@ A taxpayer seeking the remission of an amount or of a liability to pay an amount
 
 <details><summary>Amendment history</summary>
 
-- Section 183H: substituted (with effect on 1 April 1997), on 23 September 1997, by [section 106](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412946) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 183H: replaced (with effect on 1 April 1997), on 23 September 1997, by [section 106](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412946) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 183H heading: amended, on 3 April 2006 (applying for requests made after 3 April 2006), by [section 262(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370453) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 183H: amended, on 27 March 1998, by [section 48](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424946) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
-- Section 183H(a): substituted, on 3 April 2006 (applying for requests made after 3 April 2006), by [section 262(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370453) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 183H(a): replaced, on 3 April 2006 (applying for requests made after 3 April 2006), by [section 262(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370453) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 183H(a)(ii): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 700(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401693) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -19756,7 +19720,7 @@ If a double tax agreement exempts from tax any income derived before the date of
 
 <details><summary>Amendment history</summary>
 
-- Section 184: substituted, on 23 September 1997, by [section 107](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412948) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 184: replaced, on 23 September 1997, by [section 107](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412948) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 184: amended (with effect on 1 April 2013), on 17 July 2013, by [section 118](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166112) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 184: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
@@ -19799,7 +19763,7 @@ If a double tax agreement exempts from tax any income derived before the date of
 - (a) an amount defined as tax in [section 3(1)(a)](#DLM348353):
 - (b) a refund allowed under [section 41A](#DLM351302):
 - (c) *\[Repealed\]*
-- (d) cheque duty, as provided for in [section 77](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400676) of the Stamp and Cheque Duties Act 1971:
+- (d) *\[Repealed\]*
 - (e) financial support, as defined in section 2 of the Child Support Act 1991:
 - (f) a repayment obligation, as defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011, if the borrower has chosen to receive a refund under [section 132](../2011/62-student-loan-scheme-act-2011.md#DLM3885563) of that Act.
 
@@ -19808,10 +19772,11 @@ If a double tax agreement exempts from tax any income derived before the date of
 <details><summary>Amendment history</summary>
 
 - Section 184A: inserted, on 7 October 1998 (applying on and after 1 April 2000), by [section 41(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431994) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 184A(5): substituted, on 10 October 2000 (applying to 1999–2000 and subsequent income years), by [section 80(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70846) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 184A(5): replaced, on 10 October 2000 (applying to 1999–2000 and subsequent income years), by [section 80(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70846) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 184A(5)(c): repealed, on 27 March 2001 (applying on 27 March 2001), by [section 56(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86455) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 184A(5)(d): repealed, on 22 July 2014, by [section 5(4)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110417) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 - Section 184A(5)(f): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 184A(6): added, on 8 September 1999 (applying on and after 8 September 1999), by [section 75(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39094) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 184A(6): inserted, on 8 September 1999 (applying on and after 8 September 1999), by [section 75(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39094) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 
 </details>
 
@@ -19853,13 +19818,13 @@ shall be paid out of a Crown Bank Account without further appropriation than thi
 - Section 185(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 185(1)(a): amended, on 21 December 2004, by [section 140](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326435) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 185(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 185(1)(c): substituted, on 26 July 1996, by [section 63](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM393216) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 185(1)(c): replaced, on 26 July 1996, by [section 63](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM393216) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 185(1)(d): repealed, on 26 July 1996, by [section 63](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM393216) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 185(1)(e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 185(1)(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 185(1)(g): added, on 3 April 2006, by [section 263](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370454) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 185(1)(g): inserted, on 3 April 2006, by [section 263](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370454) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 185(1)(g): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 185(2): added, on 20 May 1999 (applying on and after 20 May 1999), by [section 115(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29336) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 185(2): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 115(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29336) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 185(2): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989(1989 No 44).
 
 </details>
@@ -19908,7 +19873,7 @@ An account called the Listed PAYE Intermediary Bank Account is established by th
 <details><summary>Amendment history</summary>
 
 - Section 185D: inserted, on 3 April 2006, by [section 264](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370455) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 185D(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 701](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401694) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 185D(1): replaced (with effect on 1 April 2008), on 6 October 2009, by [section 701](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401694) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 185D(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 185D(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
@@ -20608,7 +20573,7 @@ If a person enters into an arrangement, and a main purpose of the person in ente
 
 <details><summary>Amendment history</summary>
 
-- Section 225 heading: substituted, on 21 December 2004, by [section 141(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326436) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 225 heading: replaced, on 21 December 2004, by [section 141(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326436) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 225(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 225(1): amended, on 21 December 2004, by [section 141(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326436) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 225(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -20678,7 +20643,7 @@ If a person enters into an arrangement, and a main purpose of the person in ente
 
 <details><summary>Amendment history</summary>
 
-- Section 225A: substituted, on 24 May 1999 (applying on and after 1 October 1999), by [section 21](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30028) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
+- Section 225A: replaced, on 24 May 1999 (applying on and after 1 October 1999), by [section 21](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30028) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
 - Section 225A heading: amended, on 1 April 2008, by [section 267(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172259) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 225A(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 225A(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -20881,7 +20846,7 @@ The person who, on 1 April 1995, holds office as Commissioner of Inland Revenue 
 
 <details><summary>Amendment history</summary>
 
-- Section 228: substituted (with effect on 1 April 1995), on 2 September 1996, by [section 43](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407425) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 228: replaced (with effect on 1 April 1995), on 2 September 1996, by [section 43](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407425) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
 
 </details>
 
@@ -21790,28 +21755,6 @@ This Part amends the Tax Administration Act 1994.
 
 (6) Subsection (3) applies for the 2008–09 and later income years.
 
-**Cheque Duty Repeal Act 2014**
-
-2014-05-19
-
-see section 2
-
-#### 1 Title
-
-This Act is the [Cheque Duty Repeal Act 2014](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110404).
-
-#### 2 Commencement
-
-(1) Sections 3 and 4 come into force on 1 July 2014.
-
-(2) Section 5 comes into force on 22 July 2014.
-
-#### 4 Tax Administration Act 1994 amended consequential to cheque duty repeal
-
-(1) *Amendment(s) incorporated in the Act(s)*.
-
-(2) For the purposes of section 144(1)(d) and (e) of the Tax Administration Act 1994, a bank or printer that has its licence cancelled under section 3(2) of this Act is treated as licensed under section 81, or section 82 (as the case may be) of the Stamp and Cheque Duties Act 1971 despite section 3 of this Act.
-
 **Reprints notes**
 
 ### 1 General
@@ -21830,7 +21773,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39): [sections 151–183](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227)
 
-Cheque Duty Repeal Act 2014 (2014 No 29): [section 4(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110416)
+Cheque Duty Repeal Act 2014 (2014 No 29): [section 5(4)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110417)
 
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [sections 133–139](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198430)
 
@@ -21848,7 +21791,7 @@ Student Loan Scheme Amendment Act 2013 (2013 No 10): [section 52](../2013/10-stu
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
-Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [sections 170(1)–(3), (5), (6)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985964), [171(1), (2), (4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977), [172–175](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985978), [178](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985982), [182](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985985), [186–188](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985988), [194–196](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691379), [199](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985998), [202–205](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986007)
+Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [Part 3](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985962)
 
 Charities Amendment Act (No 2) 2012 (2012 No 43): [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647)
 
@@ -21862,7 +21805,7 @@ Search and Surveillance Act 2012 (2012 No 24): [section 302](../2012/24-search-a
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
-Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 141–190](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388879)
+Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [Part 2](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388878)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
@@ -21874,11 +21817,11 @@ Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../2011/5-financ
 
 Public Records Amendment Act (No 2) 2010 (2010 No 133): [section 19](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431136)
 
-Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [sections 143–154](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123562), [156–162](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123571), [189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614)
+Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [Part 3](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123560), [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
-Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 126–130](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379), [132–169](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186457), [171–173](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546424)
+Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [Part 3](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546377)
 
 Taxation (Budget Measures) Act 2010 (2010 No 27): [sections 42](../2010/27-taxation-budget-measures-act-2010.md#DLM2981080), [43](../2010/27-taxation-budget-measures-act-2010.md#DLM2981081), [55](../2010/27-taxation-budget-measures-act-2010.md#DLM2981098), [56](../2010/27-taxation-budget-measures-act-2010.md#DLM2981099), [73](../2010/27-taxation-budget-measures-act-2010.md#DLM2981135), [100](../2010/27-taxation-budget-measures-act-2010.md#DLM2981206)
 
@@ -21886,13 +21829,13 @@ Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [sections 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701), [49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572)
 
-Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [sections 128–132](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226644), [134–143](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656)
+Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [Part 2](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226642)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42): [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002)
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 596–611](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564), [613–618](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401613), [620–624](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401620), [626–670](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401627), [672–674](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178955), [678–702](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401679)
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [Part 2](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401562)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
@@ -21910,7 +21853,7 @@ Taxation (Limited Partnerships) Act 2008 (2008 No 2): [sections 28](../2008/2-ta
 
 Taxation (KiwiSaver) Act 2007 (2007 No 110): [sections 14–23](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107177), [25](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107188)
 
-Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [sections 188](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141), [189](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146), [192–194](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172150), [196–200](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172155), [202](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172165), [203](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172166), [205](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172169), [206](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172171), [209–228](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172175), [230–232](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172204), [234–246](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172209), [250–265](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172232), [267](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172259), [268](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172260)
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [Part 2](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172139)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176)
 
@@ -21918,7 +21861,7 @@ Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): [sec
 
 Student Loan Scheme Amendment Act 2007 (2007 No 13): [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md)
 
-Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 169–175](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583), [178](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401596), [183](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401602), [189–191](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401610), [193–199](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401614)
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [Part 2](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401581)
 
 Child Support Amendment Act 2006 (2006 No 42): [sections 51](../2006/42-child-support-amendment-act-2006.md#DLM381381), [52](../2006/42-child-support-amendment-act-2006.md#DLM381382)
 
@@ -21926,13 +21869,13 @@ KiwiSaver Act 2006 (2006 No 40): [section 231](../2006/40-kiwisaver-act-2006.md#
 
 [Tax Administration Amendment Act 2006](../2006/14-tax-administration-amendment-act-2006.md#DLM372709) (2006 No 14)
 
-Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): [sections 210–214](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [217–224](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370290), [226](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370401), [229–244](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370404), [246](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370432), [247](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370433), [250](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370437), [251](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370438), [253–256](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370442), [259](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370450), [260](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370451), [262–264](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370453)
+Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): [Part 2](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370258)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
 
 Taxation (Urgent Measures) Act 2005 (2005 No 121): [sections 9–11](../2005/121-taxation-urgent-measures-act-2005.md#DLM363018)
 
-Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79): [sections 120–122](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020), [125](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356045), [127](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356047), [129](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356050), [130](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356051), [133–143](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356054), [145–150](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356080)
+Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79): [Part 3](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356018)
 
 Public Records Act 2005 (2005 No 40): [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105)
 
@@ -21940,31 +21883,31 @@ Charities Act 2005 (2005 No 39): [sections 70](../2005/39-charities-act-2005.md#
 
 [Tax Administration Amendment Act 2005](../2005/22-tax-administration-amendment-act-2005.md#DLM337728) (2005 No 22)
 
-Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111): [sections 88](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245), [90–110](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326262), [112–119](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326295), [121–123](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326406), [125–129](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326410), [134–142](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326428)
+Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111): [Part 2](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326242)
 
 Taxation (Working for Families) Act 2004 (2004 No 52): [section 27](../2004/52-taxation-working-for-families-act-2004.md#DLM299813)
 
 Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
-Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122): [sections 103](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232668), [105–107](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232672), [109](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232677), [111](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232679), [113–125](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232681), [128](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232906), [129](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232907), [132–134](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232913), [136–138](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232917)
+Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122): [Part 2](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232666)
 
 State Sector Amendment Act 2003 (2003 No 41): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
 
-Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5): [sections 82–85](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585), [87–92](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186599), [96–98](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186710), [100–102](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186716), [104–121](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186722), [123–128](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186765), [130–137](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186775), [139–147](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186786), [149](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187101), [150](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187102)
+Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5): [Part 2](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186583)
 
-Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32): [sections 73–75](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149586), [77–80](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149597), [82–84](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149703), [86–94](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149707)
+Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32): [Part 2](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149584)
 
-Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85): [sections 189–193](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772), [196–208](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116781), [210–215](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116799), [217–221](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116806), [223–225](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116814), [227](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116818), [229](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116820), [231](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116822), [236](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116827)
+Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85): [Part 2](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116770)
 
 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118)
 
-Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4): [sections 44](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86442), [45](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86443), [47–49](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86445), [52–56](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86450)
+Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4): [Part 2](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86440)
 
 Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88): [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md)
 
-Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39): [sections 60](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70818), [61](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70820), [65](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70824), [67–69](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70826), [71](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70836), [73](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70838), [75](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70840), [79](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70845), [80](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70846)
+Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39): [Part 2](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70816)
 
-Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34): [sections 34–38](../2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md#DLM68328)
+Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34): [Part 2](../2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md#DLM68326)
 
 Accident Insurance Amendment Act 2000 (2000 No 6): section 9(1)
 
@@ -21972,21 +21915,21 @@ Taxation (Tax Rate Increase) Act 1999 (1999 No 143): [section 16](../1999/143-ta
 
 Personal Property Securities Act 1999 (1999 No 126): [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639)
 
-Taxation (Remedial Matters) Act 1999 (1999 No 98): [sections 58–62](../1999/98-taxation-remedial-matters-act-1999.md#DLM39075), [65](../1999/98-taxation-remedial-matters-act-1999.md#DLM39083), [67–69](../1999/98-taxation-remedial-matters-act-1999.md#DLM39085), [71–73](../1999/98-taxation-remedial-matters-act-1999.md#DLM39089), [75](../1999/98-taxation-remedial-matters-act-1999.md#DLM39094), [76](../1999/98-taxation-remedial-matters-act-1999.md#DLM39095)
+Taxation (Remedial Matters) Act 1999 (1999 No 98): [Part 2](../1999/98-taxation-remedial-matters-act-1999.md#DLM39073)
 
 Estate Duty Repeal Act 1999 (1999 No 64): [section 17](../1999/64-estate-duty-repeal-act-1999.md#DLM30507)
 
-Taxation (Parental Tax Credit) Act 1999 (1999 No 62): [sections 15](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30017), [17](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30019), [18](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30021), [21](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30028)
+Taxation (Parental Tax Credit) Act 1999 (1999 No 62): [Part 2](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30015)
 
 Stamp Duty Abolition Act 1999 (1999 No 61): [sections 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377), [10](../1999/61-stamp-duty-abolition-act-1999.md#DLM29381)
 
-Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59): [sections 62–64](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917), [66–79](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28938), [81–87](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28962), [89–99](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970), [101–105](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28995), [107](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29305), [108](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29306), [110–115](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29309)
+Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59): [Part 2](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28915)
 
 Accident Insurance Act 1998 (1998 No 114): section 416
 
-Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107): [sections 25–27](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433490), [29](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433494), [30](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433495)
+Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107): [Part 2](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433488)
 
-Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101): [sections 3–6](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922), [9–14](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431932), [16](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431945), [19](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431950), [21–25](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431952), [27–36](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431976), [38–41](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431991)
+Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101): [Part 1](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431920)
 
 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md)
 
@@ -21998,15 +21941,15 @@ Taxation (Remedial Provisions) Act 1998 (1998 No 7): [sections 41](../1998/7-tax
 
 Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619)
 
-Taxation (Remedial Provisions) Act 1997 (1997 No 74): [sections 68–82](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679), [84](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412914), [86–89](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412917), [91–96](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412923), [98](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412932), [99](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412933), [102](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412938), [104](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412940), [106](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412946), [107](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412948), [143](../1997/74-taxation-remedial-provisions-act-1997.md#DLM413115), [144](../1997/74-taxation-remedial-provisions-act-1997.md#DLM413118)
+Taxation (Remedial Provisions) Act 1997 (1997 No 74): [Part 2](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412673), [sections 143](../1997/74-taxation-remedial-provisions-act-1997.md#DLM413115), [144](../1997/74-taxation-remedial-provisions-act-1997.md#DLM413118)
 
 [Tax Administration Amendment Act 1997](../1997/70-tax-administration-amendment-act-1997.md#DLM412305) (1997 No 70)
 
-Taxation (Superannuitant Surcharge Abolition) Act 1997 (1997 No 59): [sections 12](../1997/59-taxation-superannuitant-surcharge-abolition-act-1997.md#DLM410786), [14](../1997/59-taxation-superannuitant-surcharge-abolition-act-1997.md#DLM410788), [15](../1997/59-taxation-superannuitant-surcharge-abolition-act-1997.md#DLM410789)
+Taxation (Superannuitant Surcharge Abolition) Act 1997 (1997 No 59): [Part 2](../1997/59-taxation-superannuitant-surcharge-abolition-act-1997.md#DLM410784)
 
-Taxation (Remedial Provisions) Act 1996 (1996 No 159): [sections 41–44](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407422)
+Taxation (Remedial Provisions) Act 1996 (1996 No 159): [Part 3](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407419)
 
-Taxation (Core Provisions) Act 1996 (1996 No 67): sections 430–432, 441, 442, 447, 449, 450, 452–454, 456, 457, 461, 465, 469–472, 474(2), 475(3), (4), 477, 483(3)
+Taxation (Core Provisions) Act 1996 (1996 No 67): Part 2
 
 [Tax Administration Amendment Act (No 2) 1996](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392948) (1996 No 56)
 
