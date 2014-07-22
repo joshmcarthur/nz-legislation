@@ -9,9 +9,9 @@ assent: "1971-11-19"
 
 # Stamp and Cheque Duties Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/51/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/51/en/2014-07-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 22 July 2014
 
 **Assent:** 19 November 1971
 
@@ -49,51 +49,13 @@ An Act to consolidate and amend the law relating to stamp duties
 
 #### 2 Interpretation
 
-In this Act, unless the context otherwise requires,—
-
-**bill of exchange** means a bill of exchange within the meaning of the [Bills of Exchange Act 1908](../1908/15-bills-of-exchange-act-1908.md#DLM137810); and includes a promissory note within the meaning of that Act, other than a banknote
-
-**Commissioner** means the Commissioner of Inland Revenue as defined in the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
-
-**the Crown** means Her Majesty in respect of the Government of New Zealand and its dependencies; and includes any officer of the Government acting in his official capacity; and, in relation to any deed or bill of exchange, also includes any public authority
-
-**Taxation Review Authority**, or **Authority**, means a Taxation Review Authority constituted under the [Taxation Review Authorities Act 1994](../1994/165-taxation-review-authorities-act-1994.md#DLM347443).
-
-1952 No 51 [ss 129(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [129A(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1954 No 52 ss 2, 33A(1), 63, 78(2), (4), 87, 90(2), 94(1), (2), 99(1), 100(4), 105, 113(2), 120, 150(2), 152A; 1956 No 61 [s 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md); 1959 No 30 ss 67, 75(1); 1960 No 11 s 2(1); 1961 No 55 s 10; 1968 No 6 s 3
-
 <details><summary>Amendment history</summary>
 
-- Section 2 **adhesive stamp**: repealed, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
-- Section 2 **assessment**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 2 **Board of Review**: repealed, on 1 January 1975, pursuant to section 50(2) of the Inland Revenue Department Act 1974 (1974 No 133).
-- Section 2 **Commissioner**: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 2 **consideration**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 2 **contract note**: repealed, on 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
-- Section 2 **conveyance**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 2 **impressed stamp**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 2  **instrument of agreement to convey**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 2 **instrument of assignment for the benefit of creditors**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 2 **instrument of declaration of trust**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 2 **instrument of nomination of shares**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 2 **insurance**: repealed, on 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
-- Section 2 **land**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 2 **local authority**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 2 **mining right**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 2 **mortgage**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 2 **partnership**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 2 **penalty**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 2 **property**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 2  **public authority**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 2 **rent**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 2 **shares**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 2 **shares in a flat or office owning company**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 2 **stamp duty**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 2 **Taxation Review Authority**: inserted, on 1 January 1975, pursuant to section 50(2) of the Inland Revenue Department Act 1974 (1974 No 133).
-- Section 2 **Taxation Review Authority**: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 2 **Taxation Review Authority**: amended, on 28 September 1993, by section 2 of the Stamp and Cheque Duties Amendment Act 1993 (1993 No 133).
-- Section 2 **transferable certificate of deposit**: repealed, on 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Section 2: repealed, on 22 July 2014, by [section 5(2)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110417) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM400039"></a>
 
@@ -1243,40 +1205,25 @@ In this Act, unless the context otherwise requires,—
 
 #### 85 Refund of cheque duty
 
-(1) If the Commissioner is satisfied—
-
-- (a) that any bill of exchange forms for which cheque duty has been prepaid otherwise than under [section 81](#DLM400698) have not been used; or
-- (b) that any bill of exchange forms for which cheque duty has been prepaid under [section 83](#DLM400802) have not been printed; or
-- (c) that any bills of exchange for which cheque duty has been paid have been, before 1 July 2014, spoiled, defaced, lost, or destroyed after issue but before being further acted on,—
-
-the Commissioner may, on application made in writing before 22 July 2014 and within 8 years after the date of payment of the duty, and accompanied by the bill of exchange forms, or the licence and the authority to print, or the bills of exchange, or such evidence as the Commissioner thinks sufficient of their loss or destruction before 1 July 2014, refund the duty to the person entitled to it; but no refund shall be made if the duty amounts to less than $1.
-
-(2) A refund under subsection (1) must be made in accordance with the requirements of [section 184A](../1994/166-tax-administration-act-1994.md#DLM358789) of the Tax Administration Act 1994.
-
-1954 No 52 s 6
-
 <details><summary>Amendment history</summary>
 
-- Section 85(1): amended, on 1 July 2014, by [section 3(6)(b)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415) of the Cheque Duty Repeal Act 2014 (2014 No 29).
-- Section 85(1): amended, on 1 July 2014, by [section 3(6)(c)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415) of the Cheque Duty Repeal Act 2014 (2014 No 29).
-- Section 85(1): amended, on 1 July 2014, by [section 3(6)(d)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415) of the Cheque Duty Repeal Act 2014 (2014 No 29).
-- Section 85(1)(c): amended, on 1 July 2014, by [section 3(6)(a)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415) of the Cheque Duty Repeal Act 2014 (2014 No 29).
-- Section 85(2): inserted, on 7 October 1998 (applying to refunds of cheque duty arising on and after 1 April 2000), by [section 82(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM433077) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 85: repealed, on 22 July 2014, by [section 5(2)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110417) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM400815"></a>
 
 #### 86 Refunds payable out of Crown Bank Account
 
-All money payable by way of refunding any cheque duty shall be paid out of a Crown Bank Account without further appropriation than this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 86 heading: amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
-- Section 86: amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+- Section 86: repealed, on 22 July 2014, by [section 5(2)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110417) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM400817"></a>
 
@@ -1368,6 +1315,8 @@ In this Part, unless the context otherwise requires,—
 
 **approved issuer levy** means the levy referred to in [section 86J](#DLM400878)
 
+**Commissioner** means the Commissioner of Inland Revenue as defined in the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
+
 **interest** has the meaning assigned to that term by paragraphs (a) and (b) of the definition of interest in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 for the purposes of the NRWT rules of that Act
 
 **leviable value** means, in respect of any registered security at the time of any payment of interest in respect of that registered security, the amount of that payment of interest
@@ -1385,6 +1334,7 @@ In this Part, unless the context otherwise requires,—
 
 - Section 86F: inserted, on 1 August 1991, by section 2 of the Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
 - Section 86F **approved issuer**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 86F **Commissioner**: inserted, on 22 July 2014, by [section 5(3)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110417) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 - Section 86F **interest**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 86F **money lent**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 86F **paid** and **payment**: further amended (with effect on 1 April 2008), on 6 October 2009 (applying for the 2008–09 and later income years), by [section 858(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179055) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -2374,7 +2324,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Cheque Duty Repeal Act 2014 (2014 No 29): [section 3](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415)
+Cheque Duty Repeal Act 2014 (2014 No 29): [sections 3(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415), [5(2), (3)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110417)
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
 
@@ -2394,25 +2344,19 @@ Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial M
 
 Stamp Duty Abolition Act 1999 (1999 No 61): [sections 4–6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md)
 
-Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101): [sections 82(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM433077), [83(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM433078)
+Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101): [section 83(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM433078)
 
 Taxation (Remedial Provisions) Act 1998 (1998 No 7): [section 56(1)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424960)
-
-Postal Services Act 1998 (1998 No 2): section 62(1)
 
 Stamp and Cheque Duties Amendment Act 1996 (1996 No 60)
 
 Income Tax Act 1994 (1994 No 164): section YB 1
-
-Stamp and Cheque Duties Amendment Act 1993 (1993 No 133)
 
 Securities Transfer Act 1991 (1991 No 119): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md)
 
 Rehabilitation Act Repeal Act 1991 (1991 No 80): [section 2(1)](../1991/80-rehabilitation-act-repeal-act-1991.md#DLM248234)
 
 Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76)
-
-Public Finance Act 1989 (1989 No 44): [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167)
 
 Superannuation Schemes Act 1989 (1989 No 10): section 32(3)
 
@@ -2421,5 +2365,3 @@ Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16)
 Stamp and Cheque Duties Amendment Act 1981 (1981 No 7)
 
 Inland Revenue Department Amendment Act 1980 (1980 No 32): section 8(2)
-
-Inland Revenue Department Act 1974 (1974 No 133): section 50(2)
