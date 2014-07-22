@@ -9,11 +9,19 @@ assent: "2014-05-19"
 
 # Cheque Duty Repeal Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/29-cheque-duty-repeal-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/29-cheque-duty-repeal-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/29-cheque-duty-repeal-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/29/en/2014-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/29-cheque-duty-repeal-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/29-cheque-duty-repeal-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/29-cheque-duty-repeal-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/29/en/2014-07-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 22 July 2014
 
 **Assent:** 19 May 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -41,9 +49,9 @@ This Act is the Cheque Duty Repeal Act 2014.
 
 (3) All agreements under [section 80](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400688) of the Stamp and Cheque Duties Act 1971 are terminated on 1 July 2014.
 
-(4) A bank that has its licence cancelled under subsection (2) must comply with [section 81(3) and (4)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400698) of the Stamp and Cheque Duties Act 1971, treating those subsections as in force despite subsection (1) of this section.
+(4) *\[Repealed\]*
 
-(5) A printer that has its licence cancelled under subsection (2) must comply with [section 82(3)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400800) of the Stamp and Cheque Duties Act 1971, treating that subsection as in force despite subsection (1) of this section.
+(5) *\[Repealed\]*
 
 (6) In [section 85(1)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400813) of the Stamp and Cheque Duties Act 1971,––
 
@@ -56,17 +64,30 @@ This Act is the Cheque Duty Repeal Act 2014.
 
 [Stamp and Cheque Duties Act 1971](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728)
 
+<details><summary>Amendment history</summary>
+
+- Section 3(4): repealed, on 22 July 2014, by [section 5(1)](#DLM6110417).
+- Section 3(5): repealed, on 22 July 2014, by [section 5(1)](#DLM6110417).
+
+</details>
+
 <a id="DLM6110416"></a>
 
 #### 4 Tax Administration Act 1994 amended consequential to cheque duty repeal
 
 (1) Repeal [sections 144(1)(f) and (g), (2), and (6)](../1994/166-tax-administration-act-1994.md#DLM356913) of the Tax Administration Act 1994.
 
-(2) For the purposes of [section 144(1)(d) and (e)](../1994/166-tax-administration-act-1994.md#DLM356913) of the Tax Administration Act 1994, a bank or printer that has its licence cancelled under [section 3(2)](#DLM6110415) of this Act is treated as licensed under [section 81](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400698), or [section 82](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400800) (as the case may be) of the Stamp and Cheque Duties Act 1971 despite section 3 of this Act.
+(2) *\[Repealed\]*
 
 2014-07-01
 
 [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
+
+<details><summary>Amendment history</summary>
+
+- Section 4(2): repealed, on 22 July 2014, by [section 5(1)](#DLM6110417).
+
+</details>
 
 <a id="DLM6110417"></a>
 
@@ -88,10 +109,20 @@ This Act is the Cheque Duty Repeal Act 2014.
 
 [Cheque Duty Repeal Act 2014](#DLM6110404) [Stamp and Cheque Duties Act 1971](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728) [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
-**Legislative history**
+**Reprints notes**
 
-2014-05-15 Divided from Budget Measures (Miscellaneous Fiscal Matters) Bill as Bill 214–2A, third reading
+### 1 General
 
-2014-05-19 Royal assent
+This is a reprint of the Cheque Duty Repeal Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-This Act is administered by the Inland Revenue Department.
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Cheque Duty Repeal Act 2014 (2014 No 29): [section 5(1)](#DLM6110417)
