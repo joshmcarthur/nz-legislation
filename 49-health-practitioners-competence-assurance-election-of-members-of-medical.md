@@ -10,7 +10,9 @@ gazetted: "2009-03-19"
 
 # Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/49-health-practitioners-competence-assurance-election-of-members-of-medical.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/49-health-practitioners-competence-assurance-election-of-members-of-medical.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/49-health-practitioners-competence-assurance-election-of-members-of-medical.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/49/en/2009-03-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/49-health-practitioners-competence-assurance-election-of-members-of-medical.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/49-health-practitioners-competence-assurance-election-of-members-of-medical.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/49-health-practitioners-competence-assurance-election-of-members-of-medical.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/49/en/2014-07-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 July 2014
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 16th day of March 2009
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Health.
 
 Pursuant to [sections 120(4)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204337) and [170](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205003) of the Health Practitioners Competence Assurance Act 2003, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -42,9 +50,9 @@ These regulations come into force on 20 March 2009.
 
 In these regulations, unless the context otherwise requires,—
 
-**2009 election** means the prescribed election required to be held in 2009
-
 **Act** means the Health Practitioners Competence Assurance Act 2003
+
+**ballot paper** includes, if an electronic ballot is available at a prescribed election, an electronic document or message by which a voter records his or her vote and transmits it electronically for counting
 
 **chief executive** means the chief executive of the Council
 
@@ -56,7 +64,20 @@ In these regulations, unless the context otherwise requires,—
 
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Council as a practitioner of medicine
 
-**prescribed election** means an election held for the purposes of [regulation 4(1)](#DLM1855325).
+**nomination notice** has the meaning given by [regulation 12(1)](#DLM1855336)
+
+**prescribed election** means an election held for the purposes of [regulation 4(1)](#DLM1855325)
+
+**written notice** includes a written notice given in accordance with [regulation 8B](#DLM6214319).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **2009 election**: revoked, on 24 July 2014, by [regulation 4(1)](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127608) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+- Regulation 3 **ballot paper**: inserted, on 24 July 2014, by [regulation 4(2)](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127608) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+- Regulation 3 **nomination notice**: inserted, on 24 July 2014, by [regulation 4(2)](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127608) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+- Regulation 3 **written notice**: inserted, on 24 July 2014, by [regulation 4(2)](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127608) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+
+</details>
 
 <a id="DLM1855324"></a>
 
@@ -80,7 +101,13 @@ In these regulations, unless the context otherwise requires,—
 
 #### 5 Conduct of prescribed elections generally
 
-Except as provided in [Parts 2](#DLM1855327) and [3](#DLM1855355), the Council may conduct a prescribed election in any reasonable manner the Council thinks fit.
+Except as provided in [Part 2](#DLM1855327), the Council may conduct a prescribed election in any reasonable manner the Council thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: amended, on 24 July 2014, by [regulation 5](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127616) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+
+</details>
 
 <a id="DLM1855327"></a>
 
@@ -117,25 +144,104 @@ A prescribed election must be held—
 
 The chief executive is the returning officer for every prescribed election.
 
+<a id="DLM6214318"></a>
+
+#### 8A Returning officer must determine voting method
+
+The returning officer must determine the voting method to be used at a prescribed election by choosing—
+
+- (a) a postal ballot; or
+- (b) a combination of an electronic ballot (such as Internet voting) and a postal ballot.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8A: inserted, on 24 July 2014, by [regulation 6](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127617) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+
+</details>
+
+<a id="DLM6214319"></a>
+
+#### 8B Written notice by electronic means
+
+(1) A person may give a written notice under these regulations by email or other electronic means to a recipient who has provided the person with a suitable electronic address for notices.
+
+(2) However, the person must not do so if the recipient, by written notice to the person, objects to receiving written notices under these regulations in that way.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8B: inserted, on 24 July 2014, by [regulation 6](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127617) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+
+</details>
+
+<a id="DLM6214320"></a>
+
+#### 8C Written notice of election in March 2015
+
+(1) This regulation applies to the written notice of the election in March 2015 (the **2015 election notice**) that is required to be given by the chief executive under [regulation 9](#DLM1855333).
+
+(2) The 2015 election notice must be sent by post to the last known postal address of each recipient.
+
+(3) The 2015 election notice must be sent together with a written notice that—
+
+- (a) describes the effect of the provisions in these regulations that relate to giving notices by email or other electronic means and to electronic ballots and voting; and
+- (b) asks the recipient to provide an electronic address for the purposes of [regulation 8B](#DLM6214319), if he or she has not already provided one.
+
+(4) However, if a written notice that satisfies subclause (3)(a) and (b) has already been posted to the last known postal address of a recipient,—
+
+- (a) the written notice need not be given to the recipient again with the 2015 election notice; and
+- (b) the 2015 election notice may instead be given to the recipient by email or other electronic means if permitted by [regulation 8B](#DLM6214319).
+
+(5) This regulation is revoked on 1 February 2015.
+
+2015-02-01
+
+[Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Regulations 2009](#DLM1855300)
+
+Regulation 8C is revoked on 1 February 2015
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8C: inserted, on 24 July 2014, by [regulation 6](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127617) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+
+</details>
+
 ### Nominations, etc
 
 <a id="DLM1855333"></a>
 
 #### 9 Chief executive to notify medical practitioners of prescribed election
 
-At least 90 days before the day on which a prescribed election is to be held, the chief executive must take all reasonably practicable steps to ensure that there is posted to the last known postal address of every medical practitioner known to be residing in New Zealand written notice of—
+(1) The chief executive must, at least 90 days before the day on which a prescribed election is to be held, take all reasonably practicable steps to ensure that written notice of the election is given to every medical practitioner known to be residing in New Zealand.
 
-- (a) the day on which the election is to be held; and
-- (b) the hour at which the ballot for the election will close.
+(2) The written notice must—
+
+- (a) specify the day of the election; and
+- (b) specify the hour at which the ballot for the election will close; and
+- (c) describe the voting method to be used; and
+- (d) specify the criteria for eligibility to participate in the election.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: replaced, on 24 July 2014, by [regulation 7](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127622) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+
+</details>
 
 <a id="DLM1855334"></a>
 
-#### 10 Notice to be accompanied by sample nomination paper
+#### 10 Notice to invite nominations for candidates
 
-Every notice under regulation 9 must be accompanied by—
+A written notice given under [regulation 9](#DLM1855333) must also—
 
-- (a) a sample nomination paper; and
-- (b) a description of the format required by the Council for the sketch and statement required by [regulation 13(1)(b) and (d)](#DLM1855337).
+- (a) invite nominations of candidates for the election; and
+- (b) specify the closing date and time for nominations; and
+- (c) describe the process for nominating a candidate; and
+- (d) set out the form in which a nomination must be made, including for the biographical sketch and the statement required by [regulation 13(1)(b) and (d)](#DLM1855337).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10: replaced, on 24 July 2014, by [regulation 8](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127624) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+
+</details>
 
 <a id="DLM1855335"></a>
 
@@ -145,31 +251,56 @@ A person is eligible to participate in a prescribed election if (and only if) he
 
 <a id="DLM1855336"></a>
 
-#### 12 Form of nomination paper
+#### 12 Process for nominating candidate
 
-Every nomination of a candidate for a prescribed election—
+(1) A nomination of a candidate for a prescribed election must be made by giving written notice (the **nomination notice**) to the returning officer in the form required by the written notice given under [regulation 9](#DLM1855333).
 
-- (a) must be on a sample nomination paper under regulation 10, or in the form of that paper; and
-- (b) must be signed by the nominee, and 5 other medical practitioners who are eligible to participate in the election.
+(2) The nomination notice must be given by, or evidence the agreement of,—
+
+- (a) the candidate; and
+- (b) 5 other medical practitioners who are eligible to participate in the election.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12: replaced, on 24 July 2014, by [regulation 9](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127626) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+
+</details>
 
 <a id="DLM1855337"></a>
 
-#### 13 Contents of nomination paper
+#### 13 Contents of nomination notice
 
-(1) Every candidate for a prescribed election must give in his or her nomination paper—
+(1) Every candidate for a prescribed election must give in his or her nomination notice—
 
-- (a) his or her full name, postal or residential address, and registration number; and
+- (a) his or her full name, residential address, postal or electronic address, and registration number; and
 - (b) a biographical sketch (of no more than 100 words), stating his or her medical qualifications, experience, and current appointments or employment (or both); and
 - (c) details of any investigation of competence, complaint, or health or disciplinary matter, by virtue of which his or her membership of the Council might bring the medical profession into disrepute; and
 - (d) a brief statement to voters (of no more than 100 words) as to why he or she should be elected.
 
-(2) Every candidate for a prescribed election must give a recent photograph of himself or herself with his or her nomination paper.
+(2) Every candidate for a prescribed election must give a recent photograph of himself or herself with his or her nomination notice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13 heading: replaced, on 24 July 2014, by [regulation 10(1)](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127629) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+- Regulation 13(1): amended, on 24 July 2014, by [regulation 10(2)](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127629) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+- Regulation 13(1)(a): replaced, on 24 July 2014, by [regulation 10(3)](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127629) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+- Regulation 13(2): amended, on 24 July 2014, by [regulation 10(4)](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127629) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+
+</details>
 
 <a id="DLM1855338"></a>
 
-#### 14 Candidates may nominate scrutineers
+#### 14 Appointment of scrutineers
 
-A nomination paper may be accompanied by a written notice to the returning officer of the name of a person to act as scrutineer for the candidate.
+(1) A nomination notice may be accompanied by a written notice to the returning officer of the name of a person appointed to act as scrutineer for the candidate.
+
+(2) If no candidate has appointed a scrutineer, the returning officer must appoint a person to act as scrutineer on behalf of all candidates.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: replaced, on 24 July 2014, by [regulation 11](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127630) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+
+</details>
 
 <a id="DLM1855339"></a>
 
@@ -190,17 +321,24 @@ At any time before a prescribed election is held, a candidate may, by written no
 
 #### 17 Effect of withdrawal or death of candidate
 
-(1) If a candidate withdraws his or her nomination, or dies, before the ballot paper for the election concerned is printed,—
+(1) If a candidate withdraws his or her nomination, or dies, before the ballot paper for the election concerned is prepared,—
 
 - (a) his or her name must not appear on the ballot paper; and
 - (b) the election must take place as if the candidate had not been nominated.
 
-(2) If a candidate withdraws his or her nomination, or dies, after the ballot paper for the election concerned is printed,—
+(2) If a candidate withdraws his or her nomination, or dies, after the ballot paper for the election concerned is prepared,—
 
 - (a) votes may be cast for him or her, and must be counted; and
 - (b) if he or she receives enough votes, he or she must be treated as—
   - (i) having been elected; but
   - (ii) having vacated office immediately after having been elected.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(1): amended, on 24 July 2014, by [regulation 12](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127632) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+- Regulation 17(2): amended, on 24 July 2014, by [regulation 12](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127632) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+
+</details>
 
 ### Ballots
 
@@ -217,10 +355,17 @@ If fewer than 5 candidates are nominated for a prescribed election,—
 
 #### 19 Ballot if more than 4 candidates
 
-If more than 4 candidates are nominated for a prescribed election, a postal ballot must be held, in accordance with the following requirements:
+If more than 4 candidates are nominated for a prescribed election, a ballot must be held, in accordance with the following requirements:
 
 - (a) the register of medical practitioners at 5 pm on the day 60 days before the day on which the election is to be held, with each name distinctively numbered for the purposes of the ballot, must be used as the roll for the ballot:
-- (b) as soon as practicable after the day 60 days before the day on which the election is to be held, the returning officer must have ballot papers printed.
+- (b) as soon as practicable after the day 60 days before the day on which the election is to be held, the returning officer must have ballot papers prepared.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19: amended, on 24 July 2014, by [regulation 13(1)](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127633) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+- Regulation 19(b): amended, on 24 July 2014, by [regulation 13(2)](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127633) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+
+</details>
 
 <a id="DLM1855345"></a>
 
@@ -231,17 +376,31 @@ Each ballot paper for a prescribed election—
 - (a) must list the full names of all candidates—
   - (i) in an order determined by the returning officer in the presence of a member of the Council; and
   - (ii) with each candidate's family name appearing first; and
-- (b) must state the day on which and hour at which the ballot closes, and that for a vote to be valid, the paper must be returned to the returning officer before that hour on that day; and
+- (b) must state the day on which and hour at which the ballot closes, and that for a vote to be valid, the ballot paper must be received by the returning officer before that hour on that day; and
 - (c) except as provided in paragraphs (a) and (b), may be in any form the Council determines.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20(b): amended, on 24 July 2014, by [regulation 14](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127634) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+
+</details>
 
 <a id="DLM1855346"></a>
 
-#### 21 Ballot papers to be sent to voters
+#### 21 Ballot papers to be issued to voters
 
-As soon as practicable after the ballot papers for a prescribed election have been printed, and in any case no later than 30 days before the day on which the election is to be held, the returning officer must take all reasonably practicable steps to ensure that there is posted to the last known postal address of every medical practitioner on the electoral roll who is known to be residing in New Zealand—
+(1) The returning officer must take all reasonably practicable steps to ensure that, within the following time frame, a ballot paper is issued to every medical practitioner on the electoral roll who is known to be residing in New Zealand:
 
-- (a) a ballot paper; and
-- (b) an envelope, addressed to the returning officer, and marked “ballot paper”.
+- (a) as soon as practicable after the ballot papers have been prepared:
+- (b) in any case, no later than 30 days before the day on which the election is to be held.
+
+(2) If a printed ballot paper is issued to a recipient, it must be issued together with an envelope addressed to the returning officer and marked “ballot paper”.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21: replaced, on 24 July 2014, by [regulation 15](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127635) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+
+</details>
 
 <a id="DLM1855347"></a>
 
@@ -256,15 +415,22 @@ Voting must be by the single transferable vote system, under which each voter—
 
 #### 23 Counting and recording of votes
 
-(1) The returning officer must ensure that no envelope containing a ballot paper (being a envelope sent out to a voter with the ballot paper) is opened before the ballot has closed.
+(1) The returning officer must ensure that no ballot paper is reviewed, and no envelope containing a printed ballot paper is opened, before the ballot has closed.
 
 (2) Promptly after the ballot has closed, the returning officer must—
 
-- (a) open all envelopes containing a ballot paper received before the ballot closed; and
+- (a) review all ballot papers that were received before the ballot closed; and
 - (b) validate the voters against the electoral roll; and
 - (c) exclude all informal votes; and
 - (d) count and record the preferences expressed in the other ballot papers received before the ballot closed; and
 - (e) determine, in accordance with the rules in the [Schedule](#DLM1855358), which candidates have been elected.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(1): replaced, on 24 July 2014, by [regulation 16(1)](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127637) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+- Regulation 23(2)(a): replaced, on 24 July 2014, by [regulation 16(2)](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127637) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+
+</details>
 
 <a id="DLM1855349"></a>
 
@@ -285,22 +451,38 @@ For the purposes of these regulations, a ballot paper is informal if—
 
 The returning officer is the sole and final judge of—
 
-- (a) whether a ballot paper or envelope was posted to a voter:
-- (b) whether a ballot paper was returned to the returning officer:
-- (c) when a ballot paper was returned to the returning officer:
+- (a) whether a ballot paper or an envelope was issued to a voter:
+- (b) whether a ballot paper was received by the returning officer:
+- (c) when a ballot paper was received by the returning officer:
 - (d) whether a ballot paper is informal:
 - (e) whether any irregularity affecting the conduct of a prescribed election has occurred.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(a): replaced, on 24 July 2014, by [regulation 17](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127638) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+- Regulation 25(b): replaced, on 24 July 2014, by [regulation 17](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127638) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+- Regulation 25(c): replaced, on 24 July 2014, by [regulation 17](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127638) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+
+</details>
 
 <a id="DLM1855351"></a>
 
 #### 26 Scrutineers
 
-(1) Any scrutineer nominated for a prescribed election under [regulation 14](#DLM1855338) is entitled to be present during, and observe,—
+(1) Any scrutineer appointed for a prescribed election under [regulation 14](#DLM1855338) is entitled to be present during, and observe,—
 
-- (a) the opening of envelopes containing a ballot paper (being envelopes sent out to voters with ballot papers); and
+- (a) the review of ballot papers that were received before the ballot closed (including the opening of envelopes containing printed ballot papers); and
 - (b) the counting and recording of preferences.
 
-(2) If no candidate has nominated a scrutineer under [regulation 14](#DLM1855338), the returning officer must appoint a person to act as scrutineer on behalf of all candidates.
+(2) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(1): amended, on 24 July 2014, by [regulation 18(1)](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127639) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+- Regulation 26(1)(a): replaced, on 24 July 2014, by [regulation 18(2)](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127639) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+- Regulation 26(2): revoked, on 24 July 2014, by [regulation 18(3)](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127639) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+
+</details>
 
 ### Certain extraordinary vacancies
 
@@ -338,6 +520,14 @@ The returning officer is the sole and final judge of—
 
 (5) A single recount may be held to fill 2 or more vacancies to which subclause (1) applies; and in that case, subclauses (2) to (4) apply with any necessary modifications.
 
+(6) In subclause (2)(a)(i), **registered letter** includes any written letter for which a signature is required on delivery.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(6): inserted, on 24 July 2014, by [regulation 19](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127640) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+
+</details>
+
 <a id="DLM1855354"></a>
 
 #### 28 Ballot papers to be retained
@@ -350,21 +540,35 @@ The returning officer is the sole and final judge of—
 
 ## Part 3 Special provisions relating to 2009 election
 
+<details><summary>Amendment history</summary>
+
+- Part 3: revoked, on 24 July 2014, by [regulation 20](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127642) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+
+</details>
+
 <a id="DLM1855356"></a>
 
 #### 29 Day and closing of ballot for 2009 election
 
-(1) The 2009 election must be held on 20 March 2009.
+<details><summary>Amendment history</summary>
 
-(2) The ballot for the 2009 election must close at 12 noon on that day.
+- Regulation 29: revoked, on 24 July 2014, by [regulation 20](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127642) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
 
-(3) Subclauses (1) and (2) override [regulation 7](#DLM1855330).
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM1855357"></a>
 
 #### 30 Actions taken before commencement of regulations
 
-Every action taken at a time before commencement of these regulations in relation to the ballot for the 2009 election is as valid and effectual for the purposes of these regulations as it would have been if these regulations were then in force.
+<details><summary>Amendment history</summary>
+
+- Regulation 30: revoked, on 24 July 2014, by [regulation 20](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127642) of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014 (LI 2014/197).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM1855358"></a>
 
@@ -500,19 +704,24 @@ Where, after the elimination of a candidate under [rule 8](#DLM1855368), the num
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM1855373"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 20 March 2009,—
-
-- require 4 of the health practitioners appointed by the Minister of Health as members of the Medical Council of New Zealand under [section 120(1)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204337) of the Health Practitioners Competence Assurance Act 2003 to be medical practitioners who have been elected in an election conducted by the Council in accordance with these regulations; and
-- prescribe how the election must be conducted.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 19 March 2009.
 
-These regulations are administered by the Ministry of Health.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Regulations 2009 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Amendment Regulations 2014](../2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md#DLM6127600) (LI 2014/197)
