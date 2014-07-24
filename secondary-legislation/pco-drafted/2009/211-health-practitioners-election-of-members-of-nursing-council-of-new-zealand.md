@@ -10,7 +10,9 @@ gazetted: "2009-08-06"
 
 # Health Practitioners (Election of Members of Nursing Council of New Zealand) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/211-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/211-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/211-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/211/en/2009-08-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/211-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/211-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/211-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/211/en/2014-07-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 July 2014
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 3rd day of August 2009
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Health.
 
 Pursuant to [sections 120(4)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204337) and [170](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205003) of the Health Practitioners Competence Assurance Act 2003, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -42,9 +50,9 @@ These regulations come into force on 4 September 2009.
 
 In these regulations, unless the context otherwise requires,—
 
-**2009 election** means the prescribed election required to be held in 2009
-
 **Act** means the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311)
+
+**ballot paper** includes, if an electronic ballot is available at a prescribed election, an electronic document or message by which a voter records his or her vote and transmits it electronically for counting
 
 **chief executive** means the chief executive of the Council
 
@@ -58,11 +66,24 @@ In these regulations, unless the context otherwise requires,—
 
 **health practitioner** has the meaning given by [section 5(1)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Act
 
+**nomination notice** has the meaning given by [regulation 12(1)](#DLM2118639)
+
 **nurse** means a health practitioner who is, or is deemed to be, registered with the Council as a practitioner of nursing
 
 **practising certificate** has the meaning given by [section 5(1)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Act
 
-**prescribed election** means an election held for the purposes of [regulation 4(1)](#DLM2118623).
+**prescribed election** means an election held for the purposes of [regulation 4(1)](#DLM2118623)
+
+**written notice** includes a written notice given in accordance with [regulation 9B](#DLM6209814).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **2009 election**: revoked, on 24 July 2014, by [regulation 4(1)](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128108) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+- Regulation 3 **ballot paper**: inserted, on 24 July 2014, by [regulation 4(2)](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128108) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+- Regulation 3 **nomination notice**: inserted, on 24 July 2014, by [regulation 4(2)](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128108) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+- Regulation 3 **written notice**: inserted, on 24 July 2014, by [regulation 4(2)](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128108) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
 
 <a id="DLM2118622"></a>
 
@@ -86,7 +107,13 @@ In these regulations, unless the context otherwise requires,—
 
 #### 5 Conduct of prescribed elections generally
 
-Except as provided in [Parts 2](#DLM2118630) and [3](#DLM2118667), the Council may conduct a prescribed election in any reasonable manner the Council thinks fit.
+Except as provided in [Part 2](#DLM2118630), the Council may conduct a prescribed election in any reasonable manner the Council thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: amended, on 24 July 2014, by [regulation 5](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128116) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
 
 <a id="DLM2118630"></a>
 
@@ -132,57 +159,151 @@ The chief executive is the returning officer for every prescribed election.
 
 (2) Subject to any directions of the chief executive, a deputy returning officer has (in relation only to the prescribed election next required to be held after his or her appointment) all the powers that the chief executive has under these regulations as returning officer.
 
+<a id="DLM6209813"></a>
+
+#### 9A Returning officer must determine voting method
+
+The returning officer must determine the voting method to be used at a prescribed election by choosing—
+
+- (a) a postal ballot; or
+- (b) a combination of an electronic ballot (such as Internet voting) and a postal ballot.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9A: inserted, on 24 July 2014, by [regulation 6](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128117) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
+
+<a id="DLM6209814"></a>
+
+#### 9B Written notice by electronic means
+
+(1) A person may give a written notice under these regulations by email or other electronic means to a recipient who has provided the person with a suitable electronic address for notices.
+
+(2) However, the person must not do so if the recipient, by written notice to the person, objects to receiving written notices under these regulations in that way.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9B: inserted, on 24 July 2014, by [regulation 6](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128117) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
+
+<a id="DLM6209815"></a>
+
+#### 9C Written notices of election in September 2014 and about electronic notices and voting
+
+(1) The written notice of the election in September 2014 that is required to be given by the chief executive under [regulation 10](#DLM2118636) must be, or have been, sent by post to the last known postal address in New Zealand of each recipient.
+
+(2) The chief executive must send an additional written notice to the last known postal address in New Zealand of each of those recipients that—
+
+- (a) describes the effect of the provisions in these regulations that relate to giving notices by email or other electronic means and to electronic ballots and voting; and
+- (b) asks the recipient to provide an electronic address for the purposes of [regulation 9B](#DLM6209814), if he or she has not already provided one.
+
+(3) The additional written notice must be sent—
+
+- (a) as soon as practicable after the commencement of this regulation; but
+- (b) in any case, before the day of the election in September 2014.
+
+(4) This regulation is revoked on 1 October 2014.
+
+2014-10-01
+
+[Health Practitioners (Election of Members of Nursing Council of New Zealand) Regulations 2009](#DLM2221900)
+
+Regulation 9C is revoked on 1 October 2014
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9C: inserted, on 24 July 2014, by [regulation 6](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128117) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
+
 ### Nominations, etc
 
 <a id="DLM2118636"></a>
 
 #### 10 Chief executive to notify nurses of prescribed election
 
-At least 90 days before the day on which a prescribed election is to be held, the chief executive must take all reasonably practicable steps to ensure that there is posted to the last known postal address in New Zealand of every eligible nurse written notice of—
+(1) The chief executive must, at least 90 days before the day on which a prescribed election is to be held, take all reasonably practicable steps to ensure that written notice of the election is given to every eligible nurse.
 
-- (a) the day on which the election is to be held; and
-- (b) the hour at which the ballot for the election will close.
+(2) The written notice must—
+
+- (a) specify the day of the election; and
+- (b) specify the hour at which the ballot for the election will close; and
+- (c) describe the voting method to be used; and
+- (d) specify the criteria for eligibility to participate in the election.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10: replaced, on 24 July 2014, by [regulation 7](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128121) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
 
 <a id="DLM2118637"></a>
 
-#### 11 Notice to be accompanied by nomination paper
+#### 11 Notice to invite nominations for candidates
 
-Every notice under [regulation 10](#DLM2118636) must be accompanied by—
+A written notice given under [regulation 10](#DLM2118636) must also—
 
-- (a) a nomination paper; and
-- (b) a description of the format required by the Council for the sketch and statement required by [regulation 13(1)(b)](#DLM2118640) and (d).
+- (a) invite nominations of candidates for the election; and
+- (b) specify the closing date and time for nominations; and
+- (c) describe the process for nominating a candidate; and
+- (d) set out the form in which a nomination must be made, including for the biographical sketch and the statement required by [regulation 13(1)(b) and (d)](#DLM2118640).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: replaced, on 24 July 2014, by [regulation 8](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128123) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
 
 <a id="DLM2118639"></a>
 
-#### 12 Form of nomination paper
+#### 12 Process for nominating candidate
 
-Every nomination of a candidate for a prescribed election—
+(1) A nomination of a candidate for a prescribed election must be made by giving written notice (the **nomination notice**) to the returning officer in the form required by the written notice given under [regulation 10](#DLM2118636).
 
-- (a) must be on a nomination paper under [regulation 11](#DLM2118637), or in the form of that paper; and
-- (b) must be signed by the candidate, and 5 other eligible nurses.
+(2) The nomination notice must be given by, or evidence the agreement of,—
+
+- (a) the candidate; and
+- (b) 5 other eligible nurses.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12: replaced, on 24 July 2014, by [regulation 9](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128125) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
 
 <a id="DLM2118640"></a>
 
-#### 13 Contents of nomination paper
+#### 13 Contents of nomination notice
 
-(1) Every candidate for a prescribed election must give in his or her nomination paper—
+(1) Every candidate for a prescribed election must give in his or her nomination notice—
 
-- (a) his or her full name, postal or residential address, and registration number; and
+- (a) his or her full name, residential address, postal or electronic address, and registration number; and
 - (b) a biographical sketch (of no more than 100 words), stating his or her nursing qualifications, experience, and current appointments or employment (or both); and
 - (c) details of any investigation of competence, complaint, or health or disciplinary matter, by virtue of which his or her membership of the Council might bring the nursing profession into disrepute; and
 - (d) a brief statement to voters (of no more than 100 words) as to why he or she should be elected; and
 - (e) a statement that he or she is an eligible nurse; and
 - (f) a statement of any criminal convictions he or she has had.
 
-(2) Every candidate for a prescribed election must give a recent photograph of himself or herself with his or her nomination paper.
+(2) Every candidate for a prescribed election must give a recent photograph of himself or herself with his or her nomination notice.
 
 (3) Subclause (1)(f) is subject to the [Criminal Records (Clean Slate) Act 2004](../../../act/public/2004/36-criminal-records-clean-slate-act-2004.md#DLM280839).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13 heading: replaced, on 24 July 2014, by [regulation 10(1)](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128128) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+- Regulation 13(1): amended, on 24 July 2014, by [regulation 10(2)](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128128) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+- Regulation 13(1)(a): replaced, on 24 July 2014, by [regulation 10(3)](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128128) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+- Regulation 13(2): amended, on 24 July 2014, by [regulation 10(4)](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128128) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
 
 <a id="DLM2118641"></a>
 
 #### 14 Scrutineers
 
-(1) A nomination paper may be accompanied by a written notice to the returning officer of the name of a person appointed to act as scrutineer for the candidate, and the person's postal address.
+(1) A nomination notice may be accompanied by a written notice to the returning officer of the name of a person appointed to act as scrutineer for the candidate, and the person's postal or electronic address.
 
 (2) One person may act as scrutineer for 2 or more candidates.
 
@@ -191,7 +312,18 @@ Every nomination of a candidate for a prescribed election—
 - (a) may appoint a person to act as scrutineer for candidates who have not nominated a scrutineer; and
 - (b) must appoint a person to act as scrutineer for candidates who have not nominated a scrutineer, if no candidate has nominated a scrutineer.
 
-(4) The returning officer must send to every scrutineer whose name is given under subclause (1) (at the postal address given), and give to any scrutineer appointed under subclause (3), written notice of the place where, and the days and times at which, votes are to be counted.
+(4) The returning officer must give written notice to the following persons of the place where, and the days and times at which, votes are to be counted:
+
+- (a) a scrutineer whose name is given under subclause (1); and
+- (b) a scrutineer appointed under subclause (3).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(1): amended, on 24 July 2014, by [regulation 11(1)](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128129) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+- Regulation 14(1): amended, on 24 July 2014, by [regulation 11(2)](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128129) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+- Regulation 14(4): replaced, on 24 July 2014, by [regulation 11(3)](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128129) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
 
 <a id="DLM2118642"></a>
 
@@ -201,8 +333,14 @@ The nomination of a candidate for a prescribed election is invalid, and must be 
 
 - (a) the returning officer has received it after 5 pm on the day 60 days before the day on which the election is to be held; or
 - (b) the candidate is not an eligible nurse; or
-- (c) it is not signed by 5 eligible nurses (other than the candidate): or
+- (c) it is not given by, or does not evidence the agreement of, the candidate and 5 other eligible nurses; or
 - (d) it is incorrectly completed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(c): replaced, on 24 July 2014, by [regulation 12](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128130) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
 
 <a id="DLM2118643"></a>
 
@@ -214,17 +352,24 @@ At any time before a prescribed election is held, a candidate may, by written no
 
 #### 17 Effect of withdrawal or death of candidate
 
-(1) If a candidate withdraws his or her nomination, dies, or ceases to be an eligible nurse, before the ballot paper for the election concerned is printed,—
+(1) If a candidate withdraws his or her nomination, dies, or ceases to be an eligible nurse, before the ballot paper for the election concerned is prepared,—
 
 - (a) his or her name must not appear on the ballot paper; and
 - (b) the election must take place as if the candidate had not been nominated.
 
-(2) If a candidate withdraws his or her nomination, dies, or ceases to be an eligible nurse, after the ballot paper for the election concerned is printed,—
+(2) If a candidate withdraws his or her nomination, dies, or ceases to be an eligible nurse, after the ballot paper for the election concerned is prepared,—
 
 - (a) votes may be cast for him or her, and must be counted; and
 - (b) if he or she receives enough votes, he or she must be treated as—
   - (i) having been elected; but
   - (ii) having vacated office immediately after having been elected.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(1): amended, on 24 July 2014, by [regulation 13](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128131) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+- Regulation 17(2): amended, on 24 July 2014, by [regulation 13](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128131) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
 
 ### Ballots
 
@@ -241,10 +386,17 @@ If fewer than 4 candidates are nominated for a prescribed election,—
 
 #### 19 Ballot if more than 3 candidates
 
-If more than 3 candidates are nominated for a prescribed election, a postal ballot must be held, in accordance with the following requirements:
+If more than 3 candidates are nominated for a prescribed election, a ballot must be held, in accordance with the following requirements:
 
 - (a) the register of nurses at 5 pm on the day 60 days before the day on which the election is to be held, with each name distinctively numbered for the purposes of the ballot, must be used as the electoral roll for the ballot:
-- (b) as soon as practicable after the day 60 days before the day on which the election is to be held, the returning officer must have ballot papers printed.
+- (b) as soon as practicable after the day 60 days before the day on which the election is to be held, the returning officer must have ballot papers prepared.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19: amended, on 24 July 2014, by [regulation 14(1)](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128132) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+- Regulation 19(b): amended, on 24 July 2014, by [regulation 14(2)](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128132) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
 
 <a id="DLM2118648"></a>
 
@@ -255,18 +407,34 @@ Each ballot paper for a prescribed election—
 - (a) must list the full names of all candidates—
   - (i) in an order determined by the returning officer in the presence of a member of the Council; and
   - (ii) with each candidate's family name appearing first; and
-- (b) must state the day on which and hour at which the ballot closes, and that for a vote to be valid, the ballot paper must be returned to the returning officer before that hour on that day; and
+- (b) must state the day on which and hour at which the ballot closes, and that for a vote to be valid, the ballot paper must be received by the returning officer before that hour on that day; and
 - (c) except as provided in paragraphs (a) and (b), may be in any form the Council determines.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20(b): amended, on 24 July 2014, by [regulation 15](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128133) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
 
 <a id="DLM2118649"></a>
 
-#### 21 Ballot papers and voting instructions to be sent to voters
+#### 21 Ballot papers and voting instructions to be issued to voters
 
-As soon as practicable after the ballot papers for a prescribed election have been printed, and in any case no later than 30 days before the day on which the election is to be held, the returning officer must take all reasonably practicable steps to ensure that there is posted to the last known postal address in New Zealand of every person on the electoral roll (other than a person known not to be an eligible nurse)—
+(1) The returning officer must take all reasonably practicable steps to ensure that, within the following time frame, a ballot paper is issued to every person on the electoral roll (other than a person known not to be an eligible nurse):
 
-- (a) a ballot paper; and
-- (b) instructions on voting procedure (which may be on the ballot paper, or a separate document); and
-- (c) an envelope addressed to the returning officer.
+- (a) as soon as practicable after the ballot papers have been prepared:
+- (b) in any case, no later than 30 days before the day on which the election is to be held.
+
+(2) A ballot paper must be issued together with—
+
+- (a) instructions on voting procedure (which may be part of the ballot paper); and
+- (b) an envelope addressed to the returning officer, but only if a printed ballot paper is issued to the recipient.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21: replaced, on 24 July 2014, by [regulation 16](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128134) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
 
 <a id="DLM2118650"></a>
 
@@ -281,15 +449,22 @@ Voting must be by the single transferable vote system, under which each voter—
 
 #### 23 Counting and recording of votes
 
-(1) The returning officer must ensure that no envelope containing a ballot paper (being an envelope sent out to a voter with the ballot paper) is opened before the ballot has closed.
+(1) The returning officer must ensure that no ballot paper is reviewed, and no envelope containing a printed ballot paper is opened, before the ballot has closed.
 
 (2) Promptly after the ballot has closed, the returning officer must—
 
-- (a) open all envelopes containing a ballot paper received before the ballot closed; and
+- (a) review all ballot papers that were received before the ballot closed; and
 - (b) validate the voters against the electoral roll; and
 - (c) exclude all votes on an informal ballot paper; and
 - (d) count and record the preferences expressed in the other ballot papers received before the ballot closed; and
 - (e) determine, in accordance with the rules in the [Schedule](#DLM2118671), which candidates have been elected.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(1): replaced, on 24 July 2014, by [regulation 17(1)](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128136) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+- Regulation 23(2)(a): replaced, on 24 July 2014, by [regulation 17(2)](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128136) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
 
 <a id="DLM2118652"></a>
 
@@ -304,8 +479,15 @@ For the purposes of these regulations, a ballot paper is informal if—
 - (e) it contains any information (other than a code inserted by the returning officer) by which the identity of the voter may be ascertained; or
 - (f) the number “1” is marked against the name of more than one candidate; or
 - (g) the number “1” is not marked against the name of any candidate; or
-- (h) it is received in any envelope other than the one provided; or
-- (i) it has been sent to any address other than the one specified.
+- (h) in the case of a printed ballot paper, it is received in any envelope other than the one provided; or
+- (i) in the case of a printed ballot paper, it has been sent to any address other than the one specified.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(h): amended, on 24 July 2014, by [regulation 18](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128137) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+- Regulation 24(i): amended, on 24 July 2014, by [regulation 18](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128137) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
 
 <a id="DLM2118653"></a>
 
@@ -313,21 +495,29 @@ For the purposes of these regulations, a ballot paper is informal if—
 
 (1) The returning officer is the sole and final judge of—
 
-- (a) whether a ballot paper or envelope was posted to a voter:
-- (b) whether a ballot paper was returned to the returning officer:
-- (c) when a ballot paper was returned to the returning officer:
+- (a) whether a ballot paper or an envelope was issued to a voter:
+- (b) whether a ballot paper was received by the returning officer:
+- (c) when a ballot paper was received by the returning officer:
 - (d) whether a ballot paper is informal:
 - (e) whether any irregularity affecting the conduct of a prescribed election has occurred.
 
 (2) Subclause (1) is subject to [regulation 9(2)](#DLM2221910).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 25(1)(a): replaced, on 24 July 2014, by [regulation 19](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128138) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+- Regulation 25(1)(b): replaced, on 24 July 2014, by [regulation 19](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128138) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+- Regulation 25(1)(c): replaced, on 24 July 2014, by [regulation 19](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128138) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
+
 <a id="DLM2118654"></a>
 
 #### 26 Scrutiny
 
-(1) Any scrutineer nominated for a prescribed election under [regulation 14](#DLM2118641) is entitled to be present during, and observe,—
+(1) Any scrutineer appointed for a prescribed election under [regulation 14](#DLM2118641) is entitled to be present during, and observe,—
 
-- (a) the opening of envelopes containing a ballot paper (being envelopes sent out to voters with ballot papers); and
+- (a) the review of ballot papers that were received before the ballot closed (including the opening of envelopes containing printed ballot papers); and
 - (b) the counting and recording of preferences.
 
 (2) Neither the Council nor the returning officer is required—
@@ -336,6 +526,13 @@ For the purposes of these regulations, a ballot paper is informal if—
 - (b) to help any scrutineer undertake his or her duties otherwise than by—
   - (i) complying with [regulation 14(4)](#DLM2118641); and
   - (ii) allowing every scrutineer access to the place notified under that subclause during the hours on the days notified under that subclause.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(1): amended, on 24 July 2014, by [regulation 20(1)](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128139) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+- Regulation 26(1)(a): replaced, on 24 July 2014, by [regulation 20(2)](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128139) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
 
 <a id="DLM2249319"></a>
 
@@ -378,6 +575,14 @@ As soon as is practicable after the votes in a prescribed election have been cou
 
 (5) A single recount may be held to fill 2 or more vacancies to which subclause (1) applies; and in that case, subclauses (2) to (4) apply with any necessary modifications.
 
+(6) In subclause (2)(a)(i), **registered letter** includes any written letter for which a signature is required on delivery.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28(6): inserted, on 24 July 2014, by [regulation 21](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128140) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
+
 <a id="DLM2118657"></a>
 
 #### 29 Ballot papers to be retained
@@ -390,50 +595,59 @@ As soon as is practicable after the votes in a prescribed election have been cou
 
 ## Part 3 Special provisions relating to 2009 and 2011 elections
 
+<details><summary>Amendment history</summary>
+
+- Part 3: revoked, on 24 July 2014, by [regulation 22](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128142) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
+
 <a id="DLM2118668"></a>
 
 #### 30 Day and closing of ballot for 2009 election
 
-(1) The 2009 election must be held on 4 September 2009.
+<details><summary>Amendment history</summary>
 
-(2) The ballot for the 2009 election must close at 5 pm on that day.
+- Regulation 30: revoked, on 24 July 2014, by [regulation 22](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128142) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
 
-(3) Subclauses (1) and (2) override [regulation 7](#DLM2118633).
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM2221911"></a>
 
 #### 31 Only 2 members to be elected at 2009 election
 
-(1) Before the holding of the prescribed election to be held in 2011,—
+<details><summary>Amendment history</summary>
 
-- (a) only 2 of the health practitioners appointed as members of the Council under [section 120(1)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204337) of the Act must be nurses who have been elected in the most recent election conducted by the Council in accordance with these regulations; and
-- (b) these regulations must be read as if they had been amended as follows:
-  - (i) by omitting “the number of candidates nominated for election at a prescribed election is fewer than 3, only that number of health practitioners appointed as members of the Council under [section 120(1)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204337) of the Act must be nurses who have” from [regulation 4(3)](#DLM2118623) and substituting “only one candidate is nominated for election at a prescribed election, only one health practitioner appointed as a member of the Council under [section 120(1)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204337) of the Act must be a nurse who has”:
-  - (ii) by omitting “4” from regulation 18 and substituting “3”:
-  - (iii) by omitting “3” from regulation 19 and substituting “2”; and
-- (c) the [Schedule](#DLM2118671) must be read as if it had been amended as follows:
-  - (i) by omitting “4” from rule 3(b) and substituting “3”:
-  - (ii) by omitting “3” from rule 8(1) and substituting “2”:
-  - (iii) by omitting “than 3” from rule 9(1)(a) and substituting “than 2”:
-  - (iv) by omitting “3” from rule 10 and substituting “2”.
+- Regulation 31: revoked, on 24 July 2014, by [regulation 22](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128142) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
 
-(2) Subclause (1) overrides [regulations 4(3)](#DLM2118623), [19](#DLM2118647), and [27(1)(c)](#DLM2249319), and [rules 3(b)](#DLM2118675), [8(1)](#DLM2118681), [9(1)](#DLM2118682), and [10](#DLM2118683) of the Schedule.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM2239502"></a>
 
 #### 32 Day and closing of ballot for 2011 election
 
-(1) The 2009 election must be held on 2 September 2011.
+<details><summary>Amendment history</summary>
 
-(2) The ballot for the 2011 election must close at 5 pm on that day.
+- Regulation 32: revoked, on 24 July 2014, by [regulation 22](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128142) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
 
-(3) Subclauses (1) and (2) override [regulation 7](#DLM2118633).
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM2118669"></a>
 
 #### 33 Actions taken before commencement of regulations
 
-Every action taken at a time before commencement of these regulations in relation to the ballot for the 2009 election is as valid and effectual for the purposes of these regulations as it would have been if these regulations were then in force.
+<details><summary>Amendment history</summary>
+
+- Regulation 33: revoked, on 24 July 2014, by [regulation 22](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128142) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM2118671"></a>
 
@@ -569,21 +783,24 @@ Where, after the elimination of a candidate under [rule 8](#DLM2118681), the num
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM2221913"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 4 September 2009,—
-
-- require 3 of the health practitioners appointed by the Minister of Health as members of the Nursing Council of New Zealand under [section 120(1)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204337) of the Health Practitioners Competence Assurance Act 2003 to be nurses who have been elected in an election conducted by the Council in accordance with these regulations; and
-- prescribe how the election must be conducted.
-
-Of the health practitioners appointed after the election to be held in September 2009, however, only 2 must be nurses who have been elected in that election.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 6 August 2009.
 
-These regulations are administered by the Ministry of Health.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Regulations 2009 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128100) (LI 2014/198)
