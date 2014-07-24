@@ -10,9 +10,9 @@ gazetted: "2007-05-31"
 
 # Animal Products (Fees, Charges, and Levies) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2014-07-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2011
+**Version as at:** 24 July 2014
 
 Anand Satyanand, Governor-General
 
@@ -22,11 +22,11 @@ At Wellington this 28th day of May 2007
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the New Zealand Food Safety Authority.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 166](../../../act/public/1999/93-animal-products-act-1999.md#DLM36129) of the Animal Products Act 1999, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -154,11 +154,11 @@ The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) a
 | 9 | Annual listing fee under [section 65L](../../../act/public/1999/93-animal-products-act-1999.md#DLM34875) | $137.25<br>plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
 | 10 | Application under [section 75](../../../act/public/1999/93-animal-products-act-1999.md#DLM34897) for listing as homekill or recreational catch service provider | $137.25<br>plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
 | 11 | Annual listing fee under [section 77](../../../act/public/1999/93-animal-products-act-1999.md#DLM34899) | $137.25<br>plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
-| 12 | Application under [section 102](../../../act/public/1999/93-animal-products-act-1999.md#DLM35259) for recognition or accreditation | $137.25<br>plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
-| 13 | Annual recognition or accreditation fee under [section 108](../../../act/public/1999/93-animal-products-act-1999.md#DLM35291) | $137.25<br>plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
-| 14 | Application for provision under [section 111](../../../act/public/1999/93-animal-products-act-1999.md#DLM35708) of substituted notice of recognition or accreditation | $40 |
-| 15 | Issue of official assurance under [section 63](../../../act/public/1999/93-animal-products-act-1999.md#DLM34846) | $36 |
-| 16 | Reissue of official assurance under [section 64(2)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34848) if replacement insurance demanded by importing country | $412 per replacement certificate plus assessment charge on hourly basis specified in [Part 2](#DLM437413) for any hours exceeding 3 hours to a maximum of $1,000, plus disbursements at cost |
+| 12 | Application under [section 102](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715468) for recognition or accreditation | $137.25<br>plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
+| 13 | Annual recognition or accreditation fee under [section 108](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715475) | $137.25<br>plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
+| 14 | Application for provision under [section 111](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715478) of substituted notice of recognition or accreditation | $40 |
+| 15 | Issue of official assurance under [section 61](../../../act/public/1999/93-animal-products-act-1999.md#DLM34841) | $36 |
+| 16 | Reissue of official assurance under [section 64(2)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34848) if replacement assurance demanded by importing country | $412 per replacement certificate plus assessment charge on hourly basis specified in [Part 2](#DLM437413) for any hours exceeding 3 hours to a maximum of $1,000, plus disbursements at cost |
 | 17 | Issue, on request, of statement of New Zealand standard under [section 83](../../../act/public/1999/93-animal-products-act-1999.md#DLM35217) | $25 |
 | 18 | Registration of transport operator, vehicle docking facility operator, or wharf operator under notice issued under [section 40](../../../act/public/1999/93-animal-products-act-1999.md#DLM34394) | $137.25 per application plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
 | 19 | *\[Revoked\]* |  |
@@ -171,14 +171,16 @@ The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) a
 | 26 | Application to register a limited processing vessel | $137.25 per application plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
 | 27 | Annual limited processing vessel registering fee | $137.25 |
 | 28 | Application for approval of MAF Devices (brands/seals) made under Animal Products (Export Requirements for Branding, Marking and Security Devices) Notice 2006 made under [section 167](../../../act/public/1999/93-animal-products-act-1999.md#DLM36133) | $137.25 per application plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
-| 29 | Application for recognition or accreditation under [section 100](../../../act/public/1999/93-animal-products-act-1999.md#DLM35252) | $137.25 per application plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
+| 29 | Application for recognition or accreditation under [section 100](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715461) | $137.25 per application plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
 | 30 | Application to be certified as either a certified supplier (wild animals) or a certified game estate supplier under Animal Products (Specifications for Products Intended for Human Consumption) Notice 2004 | $137.25 per application plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
 | 31 | Application for listing as further (pet food) processor under Animal Products (Specifications for Products Intended for Animal Consumption) Notice 2006 | $137.25 per application plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
 | \*Fee exclusive of any applicable costs payable under [Parts 3](#DLM437415), [4](#DLM437416), and [5](#DLM437417). |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1 item 15: amended, on 24 July 2014, by [regulation 4(1)](../2014/207-animal-products-fees-charges-and-levies-amendment-regulations-2014.md#DLM6151432) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2014 (LI 2014/207).
 - Schedule 1 Part 1 item 16: substituted, on 1 July 2010, by [regulation 4(1)](../2010/172-animal-products-fees-charges-and-levies-amendment-regulations-2010.md#DLM3035331) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2010 (SR 2010/172).
+- Schedule 1 Part 1 item 16: amended, on 24 July 2014, by [regulation 4(2)](../2014/207-animal-products-fees-charges-and-levies-amendment-regulations-2014.md#DLM6151432) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2014 (LI 2014/207).
 - Schedule 1 Part 1 item 18: substituted, on 1 July 2010, by [regulation 4(2)](../2010/172-animal-products-fees-charges-and-levies-amendment-regulations-2010.md#DLM3035331) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2010 (SR 2010/172).
 - Schedule 1 Part 1 item 19: revoked, on 1 July 2010, by [regulation 4(3)](../2010/172-animal-products-fees-charges-and-levies-amendment-regulations-2010.md#DLM3035331) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2010 (SR 2010/172).
 - Schedule 1 Part 1 item 25: revoked, on 1 July 2010, by [regulation 4(3)](../2010/172-animal-products-fees-charges-and-levies-amendment-regulations-2010.md#DLM3035331) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2010 (SR 2010/172).
@@ -241,21 +243,24 @@ For industry users that access the Ministry's electronic certification system, c
 
 - where—
 
-  **cost per request** is the amount fixed from time to time by the Director-General by notice under [section 167(1)(ma)](../../../act/public/1999/93-animal-products-act-1999.md#DLM36133) of the Animal Products Act 1999 for each database request, having regard to clauses 2 and 4
+  **cost per request** is the amount fixed from time to time by the Director-General by notice under [section 167(1)(ma)](../../../act/public/1999/93-animal-products-act-1999.md#DLM36133) of the Animal Products Act 1999 for each database request, having regard to clause 4
 
-  **cost per second** is the amount fixed from time to time by the Director-General by notice under [section 167(1)(ma)](../../../act/public/1999/93-animal-products-act-1999.md#DLM36133) of that Act for each second of time on the server, having regard to clauses 3 and 4
+  **cost per second** is the amount fixed from time to time by the Director-General by notice under [section 167(1)(ma)](../../../act/public/1999/93-animal-products-act-1999.md#DLM36133) of that Act for each second of time on the server, having regard to clause 4
 
   **appropriate percentage** is—
 
   - (a) *\[Revoked\]*
-  - (b) for industry users of a class for which Ministry Verification Agency use of the electronic certification system is not required, 55%:
+  - (b) for industry users of a class for which recognised agency use of the electronic certification system is not required, 55%:
   - (c) *\[Revoked\]*
   - (d) for all other industry users, 100%.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 6 clause 1 **appropriate percentage** paragraph (a): revoked, on 1 July 2008, by [regulation 4(1)](../2008/137-animal-products-fees-charges-and-levies-amendment-regulations-2008.md#DLM1341207) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2008 (SR 2008/137).
+- Schedule 1 Part 6 clause 1 **appropriate percentage** paragraph (b): amended, on 24 July 2014, by [regulation 4(5)](../2014/207-animal-products-fees-charges-and-levies-amendment-regulations-2014.md#DLM6151432) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2014 (LI 2014/207).
 - Schedule 1 Part 6 clause 1 **appropriate percentage** paragraph (c): revoked, on 1 July 2008, by [regulation 4(1)](../2008/137-animal-products-fees-charges-and-levies-amendment-regulations-2008.md#DLM1341207) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2008 (SR 2008/137).
+- Schedule 1 Part 6 clause 1 **cost per request**: amended, on 24 July 2014, by [regulation 4(3)](../2014/207-animal-products-fees-charges-and-levies-amendment-regulations-2014.md#DLM6151432) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2014 (LI 2014/207).
+- Schedule 1 Part 6 clause 1 **cost per second**: amended, on 24 July 2014, by [regulation 4(4)](../2014/207-animal-products-fees-charges-and-levies-amendment-regulations-2014.md#DLM6151432) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2014 (LI 2014/207).
 
 </details>
 
@@ -263,13 +268,25 @@ For industry users that access the Ministry's electronic certification system, c
 
 #### 2
 
-For the purposes of [clause 1](#DLM1369000), the **cost per request** should generally be determined by dividing half the annual budget for the electronic certification system by the projected number of database requests for the year.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 6 clause 2: revoked, on 24 July 2014, by [regulation 4(6)](../2014/207-animal-products-fees-charges-and-levies-amendment-regulations-2014.md#DLM6151432) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2014 (LI 2014/207).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM1369002"></a>
 
 #### 3
 
-For the purposes of [clause 1](#DLM1369000), the **cost per second** should generally be determined by dividing half the annual budget for the electronic certification system by the projected length of time (in seconds) that the server will take to respond to all database requests in the relevant year.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 6 clause 3: revoked, on 24 July 2014, by [regulation 4(6)](../2014/207-animal-products-fees-charges-and-levies-amendment-regulations-2014.md#DLM6151432) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2014 (LI 2014/207).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM1369003"></a>
 
@@ -573,54 +590,27 @@ The levies per head set out in [clause 1](#DLM1369007) are exclusive of goods an
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 31 May 2007.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Animal Products (Fees, Charges, and Levies) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Animal Products (Fees, Charges, and Levies) Regulations 2007 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Animal Products (Fees, Charges, and Levies) Amendment Regulations 2014](../2014/207-animal-products-fees-charges-and-levies-amendment-regulations-2014.md#DLM6151425) (LI 2014/207)
 
 [Animal Products (Fees, Charges, and Levies) Amendment Regulations 2011](../2011/270-animal-products-fees-charges-and-levies-amendment-regulations-2011.md#DLM3921213) (SR 2011/270)
 
