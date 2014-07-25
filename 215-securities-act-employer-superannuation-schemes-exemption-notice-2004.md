@@ -10,15 +10,13 @@ gazetted: "2004-07-22"
 
 # Securities Act (Employer Superannuation Schemes) Exemption Notice 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/215-securities-act-employer-superannuation-schemes-exemption-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/215-securities-act-employer-superannuation-schemes-exemption-notice-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/215-securities-act-employer-superannuation-schemes-exemption-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/215/en/2009-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/215-securities-act-employer-superannuation-schemes-exemption-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/215-securities-act-employer-superannuation-schemes-exemption-notice-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/215-securities-act-employer-superannuation-schemes-exemption-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/215/en/2014-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 July 2009
+**Version as at:** 25 July 2014
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
-
-This notice is administered by the Securities Commission.
+This notice is administered by the Financial Markets Authority.
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -38,17 +36,17 @@ This notice comes into force on 23 July 2004.
 
 <a id="DLM273543"></a>
 
-#### 3 Expiry
+#### 3 Revocation
 
-This notice expires on the close of 31 July 2014.
+This notice is revoked on the close of 30 November 2016.
 
-2014-08-01
+2016-12-01
 
 [Securities Act (Employer Superannuation Schemes) Exemption Notice 2004](#DLM273537)
 
 <details><summary>Amendment history</summary>
 
-- Clause 3: substituted, on 23 July 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/201-securities-act-employer-superannuation-schemes-exemption-amendment-notice-2009.md) of the Securities Act (Employer Superannuation Schemes) Exemption Amendment Notice 2009 (SR 2009/201).
+- Clause 3: replaced, on 25 July 2014, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/241-securities-act-extension-of-term-exemption-notice-2014.md) of the Securities Act (Extension of Term) Exemption Notice 2014 (LI 2014/241).
 
 </details>
 
@@ -289,22 +287,22 @@ The Securities Commission (the **Commission**) considers that it is appropriate 
 - the Commission considers that the purpose of [section 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act is to grant an exemption from the requirement to have a registered prospectus to employer superannuation schemes where the costs of the scheme are met by the employer. Some schemes meet this policy purpose, but are unable to comply with the terms of the statutory exemption for various technical reasons. The Commission considers that it is consistent with the purpose of the Act to grant an exemption to extend the effect of the exemption in [section 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act to these schemes, and to schemes that previously enjoyed the benefit of the [section 5(2E)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) exemption for small employer superannuation schemes before the [Securities Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) came into force:
 - the Commission is of the view that it is appropriate to have a transitional period in which issuers of schemes that previously enjoyed the benefit of the exemption in the Regulations for small employer superannuation schemes can rely on the exemption from the requirement to have a registered prospectus while using their existing investment statements. The content of those existing investment statements is sufficiently similar to the content required under the new exemptions that the benefit of immediately preparing new investment statements is outweighed by the cost of doing so.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in Gazette: 22 July 2004.
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Securities Act (Employer Superannuation Schemes) Exemption Notice 2004. It incorporates all the amendments to the notice as at 23 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml.
+This is an eprint of the Securities Act (Employer Superannuation Schemes) Exemption Notice 2004 that incorporates all the amendments to that notice as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Securities Act (Extension of Term) Exemption Notice 2014 (LI 2014/241): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/241-securities-act-extension-of-term-exemption-notice-2014.md)
 
 [Securities Act (Employer Superannuation Schemes) Exemption Amendment Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/201-securities-act-employer-superannuation-schemes-exemption-amendment-notice-2009.md) (SR 2009/201)
