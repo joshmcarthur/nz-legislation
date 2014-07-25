@@ -10,7 +10,15 @@ gazetted: "2009-09-24"
 
 # Securities Act (New Zealand Greyhound Racing Association Incorporated) Exemption Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/266-securities-act-new-zealand-greyhound-racing-association-incorporated-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/266-securities-act-new-zealand-greyhound-racing-association-incorporated-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/266-securities-act-new-zealand-greyhound-racing-association-incorporated-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/266/en/2009-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/266-securities-act-new-zealand-greyhound-racing-association-incorporated-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/266-securities-act-new-zealand-greyhound-racing-association-incorporated-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/266-securities-act-new-zealand-greyhound-racing-association-incorporated-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/266/en/2014-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 July 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Financial Markets Authority.
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -30,13 +38,19 @@ This notice comes into force on the day after the date of its notification in th
 
 <a id="DLM2374206"></a>
 
-#### 3 Expiry
+#### 3 Revocation
 
-This notice expires on the close of 30 September 2014.
+This notice is revoked on the close of 30 November 2016.
 
-2014-10-01
+2016-12-01
 
 [Securities Act (New Zealand Greyhound Racing Association Incorporated) Exemption Notice 2009](#DLM2374200)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: replaced, on 25 July 2014, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/241-securities-act-extension-of-term-exemption-notice-2014.md) of the Securities Act (Extension of Term) Exemption Notice 2014 (LI 2014/241).
+
+</details>
 
 <a id="DLM2374207"></a>
 
@@ -125,6 +139,10 @@ J Diplock,<br>Chairperson.
 
 ## Statement of reasons
 
+**Note: the following statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
+
+- Securities Act (Extension of Term) Exemption Notice 2014
+
 This notice comes into force on the day after the date of its notification in the *Gazette* and expires on 30 September 2014.
 
 The [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (the **Act**) applies to offers to the public of shares in greyhounds, whether through a company or a syndicate (unless exempted under [section 5(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act).
@@ -140,8 +158,28 @@ The Securities Commission considers it is appropriate to grant the exemptions fo
 
 The operation of the exemptions will be monitored through annual reporting to the Securities Commission.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+**Note: the preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
+
+- Securities Act (Extension of Term) Exemption Notice 2014
+
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 24 September 2009.
 
-This notice is administered by the Securities Commission.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Securities Act (New Zealand Greyhound Racing Association Incorporated) Exemption Notice 2009 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Securities Act (Extension of Term) Exemption Notice 2014 (LI 2014/241): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/241-securities-act-extension-of-term-exemption-notice-2014.md)
