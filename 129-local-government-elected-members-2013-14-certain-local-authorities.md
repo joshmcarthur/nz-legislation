@@ -10,9 +10,9 @@ gazetted: "2014-04-17"
 
 # Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination (No 2) 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/129-local-government-elected-members-2013-14-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/129-local-government-elected-members-2013-14-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/129-local-government-elected-members-2013-14-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/129/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/129-local-government-elected-members-2013-14-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/129-local-government-elected-members-2013-14-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/129-local-government-elected-members-2013-14-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/129/en/2014-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 25 July 2014
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 <details><summary>Amendment history</summary>
 
-- Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination (No 2) 2014: expired, on 1 July 2014, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/401-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 (SR 2013/401).
+- Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination (No 2) 2014: revoked (with effect on 1 July 2014, after expiring on that date), on 25 July 2014, pursuant to [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/242-local-government-elected-members-2014-15-certain-local-authorities.md) of the Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 (LI 2014/242).
 
 </details>
 
@@ -293,5 +293,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 (LI 2014/242): [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/242-local-government-elected-members-2014-15-certain-local-authorities.md)
 
 Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 (SR 2013/401): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/401-local-government-elected-members-2013-14-certain-local-authorities.md)
