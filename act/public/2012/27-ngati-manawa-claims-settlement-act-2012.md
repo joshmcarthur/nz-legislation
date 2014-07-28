@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Ngāti Manawa Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/27/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/27/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 28 July 2014
 
 **Assent:** 5 April 2012
 
@@ -559,7 +559,7 @@ In this Act, unless the context requires otherwise,—
 
 - (a) a conservation management plan as defined in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987; or
 - (b) a conservation management strategy as defined in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987; or
-- (c) a management plan as defined in [section 2](../1980/66-national-parks-act-1980.md#DLM36968) of the National Parks Act 1980
+- (c) Te Urewera management plan, as defined in [section 7](../2014/51-te-urewera-act-2014.md#DLM6183614) of the Te Urewera Act 2014
 
 **Crown** has the meaning given to it in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
@@ -744,6 +744,7 @@ In this Act, unless the context requires otherwise,—
 <details><summary>Amendment history</summary>
 
 - Section 10 **business day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 10 **conservation document** paragraph (c): replaced, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
 - Section 10 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
@@ -945,6 +946,28 @@ On and from the settlement date, the chief executive of the Ministry of Justice 
 
 ### Ahikāroa
 
+<a id="DLM6219203"></a>
+
+#### 20AA Interpretation and transitional provision
+
+(1) In [sections 20 to 33](#DLM3276973),—
+
+**conservation management plan** has the meaning given in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987
+
+**conservation management strategy** has the meaning given in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987
+
+**Te Urewera Board** has the meaning given in [section 7](../2014/51-te-urewera-act-2014.md#DLM6183614) of the Te Urewera Act 2014
+
+**Te Urewera management plan** has the meaning given in [section 7](../2014/51-te-urewera-act-2014.md#DLM6183614) of the Te Urewera Act 2014.
+
+(2) Until the date when the management plan required by [section 44](../2014/51-te-urewera-act-2014.md#DLM6183771) of the Te Urewera Act 2014 is approved under that Act, Te Urewera National Park management plan approved in 2003 under [section 48](../1980/66-national-parks-act-1980.md#DLM38214) of the National Parks Act 1980 applies to Te Urewera (including Tāwhiuau Maunga), to the extent that it is not inconsistent with [sections 4](../2014/51-te-urewera-act-2014.md#DLM6183610) and [5](../2014/51-te-urewera-act-2014.md#DLM6183611) of the Te Urewera Act 2014, as if the plan were approved for Te Urewera (including Tāwhiuau Maunga).
+
+<details><summary>Amendment history</summary>
+
+- Section 20AA: inserted, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+
+</details>
+
 <a id="DLM3276973"></a>
 
 #### 20 Declaration and acknowledgement of Ahikāroa
@@ -961,17 +984,24 @@ On and from the settlement date, the chief executive of the Ministry of Justice 
 
 (1) The only purposes of the declaration and acknowledgement under [section 20](#DLM3276973) are to—
 
-- (a) require the New Zealand Conservation Authority and relevant Conservation Boards to have particular regard to Ngāti Manawa values and the protection principles, as provided for in [section 23(1) and (2)](#DLM3276976); and
-- (b) require the New Zealand Conservation Authority to give the trustees of Te Rūnanga o Ngāti Manawa an opportunity to make submissions, as provided for in [section 23(3)](#DLM3276976); and
+- (a) require the New Zealand Conservation Authority and relevant Conservation Boards, Te Urewera Board, and the Minister of Conservation to have particular regard to Ngāti Manawa values and the protection principles, as provided for in [section 23(1) and (2)](#DLM3276976); and
+- (b) require the New Zealand Conservation Authority and Te Urewera Board to give the trustees of Te Rūnanga o Ngāti Manawa an opportunity to make submissions, as provided for in [section 23(3)](#DLM3276976); and
 - (c) enable the taking of action under [sections 25 to 28](#DLM3276978).
 
 (2) This section does not limit [sections 31 to 33](#DLM3276984).
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1)(a): amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+- Section 21(1)(b): amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+
+</details>
 
 <a id="DLM3276975"></a>
 
 #### 22 Agreement on protection principles
 
-(1) The trustees of Te Rūnanga o Ngāti Manawa and the Crown may agree on, and publicise, protection principles that are directed at the Minister of Conservation—
+(1) The trustees of Te Rūnanga o Ngāti Manawa and the Crown may agree on, and publicise, protection principles that are directed at Te Urewera Board and the Minister of Conservation—
 
 - (a) avoiding harm to Ngāti Manawa values in relation to the area subject to Ahikāroa; or
 - (b) avoiding the diminishing of Ngāti Manawa values in relation to the area subject to Ahikāroa.
@@ -983,23 +1013,38 @@ On and from the settlement date, the chief executive of the Ministry of Justice 
 - (a) written agreement between the trustees of Te Rūnanga o Ngāti Manawa and the Crown; or
 - (b) the Minister of Conservation, after consulting with the trustees of Te Rūnanga o Ngāti Manawa, to give effect to a deed of settlement with another claimant group with an interest in the area subject to Ahikāroa.
 
+<details><summary>Amendment history</summary>
+
+- Section 22(1): amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+
+</details>
+
 <a id="DLM3276976"></a>
 
-#### 23 Duties of Conservation Authority and Conservation Boards towards Ahikāroa
+#### 23 Duties towards Ahikāroa
 
-(1) When the New Zealand Conservation Authority or a Conservation Board considers a conservation document (including a draft) or a proposal or recommendation for a change of status in relation to the area subject to Ahikāroa, it must have particular regard to—
+(1) When the New Zealand Conservation Authority or a Conservation Board, Te Urewera Board, or the Minister of Conservation considers a conservation document (including a draft) or a proposal or recommendation for a change of status in relation to the area subject to Ahikāroa, it must have particular regard to—
 
 - (a) Ngāti Manawa values; and
 - (b) the protection principles.
 
-(2) Before approving a conservation document or making a proposal or recommendation for a change of status in relation to the area subject to Ahikāroa, the New Zealand Conservation Authority or a Conservation Board must—
+(2) Before approving a conservation document or making or considering a proposal or recommendation for a change of status in relation to the area subject to Ahikāroa, the New Zealand Conservation Authority or a Conservation Board, Te Urewera Board, or the Minister of Conservation must—
 
 - (a) consult with the trustees of Te Rūnanga o Ngāti Manawa; and
-- (b) have particular regard to the views of the trustees of Te Rūnanga o Ngāti Manawa as to the effect of the conservation document or proposal or recommendation for the change of status on—
+- (b) have particular regard to the views of the trustees of Te Rūnanga o Ngāti Manawa as to the effect of Te Urewera management plan or the conservation document, proposal, or recommendation for the change of status on—
   - (i) Ngāti Manawa values; and
   - (ii) the protection principles.
 
 (3) If the trustees of Te Rūnanga o Ngāti Manawa advise the New Zealand Conservation Authority in writing that they have significant concerns about a draft conservation document in relation to the area subject to Ahikāroa, the New Zealand Conservation Authority must, before approving the conservation document, give the trustees of Te Rūnanga o Ngāti Manawa a reasonable opportunity to make submissions in relation to those concerns.
+
+<details><summary>Amendment history</summary>
+
+- Section 23 heading: amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+- Section 23(1): amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+- Section 23(2): amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+- Section 23(2)(b): amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+
+</details>
 
 <a id="DLM3276977"></a>
 
@@ -1010,7 +1055,13 @@ On and from the settlement date, the chief executive of the Ministry of Justice 
 (2) The noting of Ahikāroa under subsection (1) is—
 
 - (a) for the purpose of public notice only; and
-- (b) not an amendment to a conservation document for the purposes of [section 17I](../1987/65-conservation-act-1987.md#DLM104615) of the Conservation Act 1987 or [section 46](../1980/66-national-parks-act-1980.md#DLM38204) of the National Parks Act 1980, as the case may be.
+- (b) not an amendment to a conservation management plan or conservation management strategy for the purposes of [section 17I](../1987/65-conservation-act-1987.md#DLM104615) of the Conservation Act 1987, or to Te Urewera management plan for the purposes of [section 48](../2014/51-te-urewera-act-2014.md#DLM6183776) of the Te Urewera Act 2014.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(2)(b): replaced, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+
+</details>
 
 <a id="DLM3276978"></a>
 
@@ -1023,35 +1074,64 @@ On and from the settlement date, the chief executive of the Ministry of Justice 
 - (c) any amendments to the protection principles agreed under [section 22(3)](#DLM3276975) as soon as practicable after the amendment has been effected; and
 - (d) any action taken or intended to be taken under [section 26](#DLM3276979).
 
-(2) The Director-General may notify in the *Gazette* any action (including any action set out in paragraph 5 of Part 1 of the schedule of the deed of settlement) taken or intended to be taken under [section 26](#DLM3276979) or [27](#DLM3276980).
+(2) The Director-General or Te Urewera Board may notify in the *Gazette* any action (including any action set out in paragraph 5 of Part 1 of the schedule of the deed of settlement) taken or intended to be taken under [section 26](#DLM3276979) or [27](#DLM3276980).
+
+<details><summary>Amendment history</summary>
+
+- Section 25(2): amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+
+</details>
 
 <a id="DLM3276979"></a>
 
 #### 26 Actions by Director-General
 
-(1) The Director-General must take action in relation to the protection principles, including the actions set out in paragraph 5 in the Ahikāroa in Part 1 of the schedule of the deed of settlement.
+(1) The following persons must take action in relation to the protection principles:
 
-(2) The Director-General retains complete discretion to determine the method and extent of the action to be taken under subsection (1).
+- (a) the Director-General; or
+- (b) Te Urewera Board; or
+- (c) if relevant management functions are undertaken by the chief executive of Tūhoe Te Uru Taumatua, the chief executive.
 
-(3) The Director-General must notify the trustees of Te Rūnanga o Ngāti Manawa in writing of the intended action under subsection (1).
+(1A) The actions that must be taken include those set out in paragraph 5 in the Ahikāroa in Part 1 of the schedule of the deed of settlement, with the necessary modifications.
 
-(4) If requested in writing by the trustees of Te Rūnanga o Ngāti Manawa, the Director-General must not take action in respect of the protection principles to which the request relates.
+(2) The persons referred to in subsection (1) retain complete discretion to determine the method and extent of the action to be taken under subsection (1).
+
+(3) The persons referred to in subsection (1) must notify the trustees of Te Rūnanga o Ngāti Manawa in writing of the intended action under subsection (1).
+
+(4) If requested in writing by the trustees of Te Rūnanga o Ngāti Manawa, the persons referred to in subsection (1) must not take action in respect of the protection principles to which the request relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(1): replaced, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+- Section 26(1A): inserted, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+- Section 26(2): amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+- Section 26(3): amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+- Section 26(4): amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+
+</details>
 
 <a id="DLM3276980"></a>
 
 #### 27 Amendment to conservation documents
 
-(1) The Director-General may initiate an amendment to a conservation document to incorporate objectives relating to the protection principles (including a recommendation to make regulations or bylaws).
+(1) The Director-General or Te Urewera Board may initiate an amendment to a conservation document to incorporate objectives relating to the protection principles (including a recommendation to make regulations or bylaws).
 
 (2) The Director-General must consult with relevant Conservation Boards before initiating an amendment under subsection (1).
 
-(3) An amendment initiated under subsection (1) is an amendment for the purposes of [section 17I(1) to (3)](../1987/65-conservation-act-1987.md#DLM104615) of the Conservation Act 1987 or [section 46(1) to (4)](../1980/66-national-parks-act-1980.md#DLM38204) of the National Parks Act 1980, as the case may be.
+(3) An amendment initiated under subsection (1) is an amendment for the purposes of [section 17I(1) to (3)](../1987/65-conservation-act-1987.md#DLM104615) of the Conservation Act 1987 or [section 48](../2014/51-te-urewera-act-2014.md#DLM6183776) of the Te Urewera Act 2014, as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(1): amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+- Section 27(3): amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+
+</details>
 
 <a id="DLM3276981"></a>
 
 #### 28 Bylaws
 
-(1) The Minister of Conservation may make bylaws for the following purposes:
+(1) Te Urewera Board may make bylaws for the following purposes:
 
 - (a) implementing objectives included in a conservation document under [section 27(1)](#DLM3276980); and
 - (b) regulating or prohibiting activities or conduct by members of the public in relation to the area subject to Ahikāroa; and
@@ -1066,15 +1146,22 @@ On and from the settlement date, the chief executive of the Ministry of Justice 
 
 <details><summary>Amendment history</summary>
 
+- Section 28(1): amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
 - Section 28(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
 <a id="DLM3276982"></a>
 
-#### 29 Existing classification
+#### 29 Purpose of Ahikāroa
 
-The purpose of, or classification of an area as, a national park, conservation area, or reserve is not affected by the fact that the area is subject to Ahikāroa.
+The purpose of the [Te Urewera Act 2014](../2014/51-te-urewera-act-2014.md#DLM6183600) is not affected by the fact that part of Te Urewera is subject to Ahikāroa.
+
+<details><summary>Amendment history</summary>
+
+- Section 29: replaced, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+
+</details>
 
 <a id="DLM3276983"></a>
 
@@ -1085,17 +1172,28 @@ The purpose of, or classification of an area as, a national park, conservation a
 (2) The Minister of Conservation must not make a recommendation for the purposes of subsection (1) unless—
 
 - (a) the trustees of Te Rūnanga o Ngāti Manawa and the Minister of Conservation have agreed in writing that the status of Ahikāroa is no longer appropriate for the area concerned; or
-- (b) the area concerned is disposed of by the Crown; or
-- (c) the responsibility for managing the area concerned is transferred to a different Minister or department.
+- (b) the area concerned is removed from Te Urewera by legislation.
+- (c) *\[Repealed\]*
 
-(3) Subsection (4) applies if subsection (2)(b) or (c) applies.
+(3) Subsection (4) applies if subsection (2)(b) applies.
 
 (4) The Crown must give the trustees of Te Rūnanga o Ngāti Manawa at least 2 months' written notice of its intention to—
 
-- (a) dispose of an area subject to Ahikāroa; or
-- (b) transfer the responsibility for managing an area subject to Ahikāroa to a different Minister or department.
+- (a) introduce legislation for the disposal of an area subject to Ahikāroa; or
+- (b) transfer the Crown responsibility in relation to an area subject to Ahikāroa to a different Minister or department.
 
-(5) Before the Crown carries out an action under subsection (4)(a) or (b), it must take reasonable steps to provide for the trustees of Te Rūnanga o Ngāti Manawa to continue to have input into the management of Tāwhiuau by discussing the matter with the trustees of Te Rūnanga o Ngāti Manawa and the new owner, Minister, or department and ensuring that the trustees of Te Rūnanga o Ngāti Manawa's views are taken into account in the discussion.
+(5) Before the Crown carries out an action under subsection (4), it must take reasonable steps to provide for the trustees of Te Rūnanga o Ngāti Manawa to continue to have input into the management of the relevant part of Tāwhiuau by discussing the matter with the trustees of Te Rūnanga o Ngāti Manawa and the new owner, Minister, or department and ensuring that the trustees of Te Rūnanga o Ngāti Manawa's views are taken into account in the discussion.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(2)(b): replaced, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+- Section 30(2)(c): repealed, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+- Section 30(3): amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+- Section 30(4)(a): amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+- Section 30(4)(b): amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+- Section 30(5): amended, on 28 July 2014, by [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919) of the Te Urewera Act 2014 (2014 No 51).
+
+</details>
 
 <a id="DLM3276984"></a>
 
@@ -1179,7 +1277,7 @@ Protocols do not restrict—
 (2) The noting of the DOC protocol is—
 
 - (a) for the purpose of public notice only; and
-- (b) not an amendment to the conservation documents for the purposes of [section 171](../1987/65-conservation-act-1987.md#DLM104615) of the Conservation Act 1987 or [section 46](../1980/66-national-parks-act-1980.md#DLM38204) of the National Parks Act 1980.
+- (b) not an amendment to the conservation documents for the purposes of [section 17I](../1987/65-conservation-act-1987.md#DLM104615) of the Conservation Act 1987 or [section 46](../1980/66-national-parks-act-1980.md#DLM38204) of the National Parks Act 1980.
 
 (3) The DOC protocol does not have the effect of creating, granting, or providing evidence of an estate or interest in, or rights relating to, land held, managed, or administered, or flora or fauna managed or administered, under the—
 
@@ -2688,6 +2786,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Urewera Act 2014 (2014 No 51): [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
