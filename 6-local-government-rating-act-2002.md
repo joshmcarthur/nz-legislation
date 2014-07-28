@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 28 July 2014
 
 **Assent:** 30 March 2002
 
@@ -139,7 +139,7 @@ In this Act, unless the context otherwise requires,—
 **funding impact statement** means,—
 
 - (a) in relation to the first financial year to which a long-term plan relates, the funding impact statement included in the plan under [clause 15](84-local-government-act-2002.md#DLM3419224) of Schedule 10 of the Local Government Act 2002; and
-- (b) in relation to any other year, means the funding impact statement included, under [clause 20](84-local-government-act-2002.md#DLM3419230) of Schedule 10 of the Local Government Act 2002, in the annual plan adopted for that year under [section 95](84-local-government-act-2002.md#DLM172347) of that Act
+- (b) in relation to any other year, the funding impact statement included, under [clause 20](84-local-government-act-2002.md#DLM3419230) of Schedule 10 of the Local Government Act 2002, in the annual plan adopted for that year under [section 95](84-local-government-act-2002.md#DLM172347) of that Act
 
 **general rate** means a rate set under [section 13](#DLM132218)
 
@@ -212,6 +212,8 @@ In this Act, unless the context otherwise requires,—
 
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](84-local-government-act-2002.md#DLM170872)
 
+**Te Urewera Board** and **trustees** have the meanings given in [section 7](../2014/51-te-urewera-act-2014.md#DLM6183614) of the Te Urewera Act 2014
+
 **uniform annual general charge** means a rate set under [section 15](#DLM132223).
 
 1988 No 97 s 2
@@ -237,6 +239,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **special consultative procedure**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5 **structure**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 5 **territorial authority**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 5 **Te Urewera Board** and **trustees**: inserted, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
 
 </details>
 
@@ -3539,11 +3542,14 @@ The bed of Te Whaanga Lagoon in the Chatham Islands.
 Structures that are—
 
 - (a) fixed to, or under, or over any part of the common marine and coastal area; and
-- (b) owned, or deemed to be owned, by the Crown under [section 18](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213290) or [19](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213291) of the Marine and Coastal Area (Takutai Moana) Act 2011.
+- (b) owned, or deemed to be owned, by the Crown under [section 18](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213290) or [19](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213291) of the Marine and Coastal Area (Takutai Moana) Act 2011; or
+- (c) owned by the Crown, Te Urewera Board, or the trustees of Tūhoe Te Uru Taumatua under the [Te Urewera Act 2014](../2014/51-te-urewera-act-2014.md#DLM6183600), but subject to note 2.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 1 clause 25: added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Schedule 1 Part 1 clause 25(b): amended, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
+- Schedule 1 Part 1 clause 25(c): inserted, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
 
 </details>
 
@@ -4711,6 +4717,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Urewera Act 2014 (2014 No 51): [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
