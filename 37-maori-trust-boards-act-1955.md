@@ -9,9 +9,9 @@ assent: "1955-10-20"
 
 # Maori Trust Boards Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/37-maori-trust-boards-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/37/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/37-maori-trust-boards-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/37/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 28 July 2014
 
 **Assent:** 20 October 1955
 
@@ -242,39 +242,13 @@ An Act to make better provision for the administration of certain Maori Trust Bo
 
 #### 9A Tuhoe-Waikaremoana Maori Trust Board constituted
 
-Whereas the [Urewera Lands Act 1921–22](../1921/55-urewera-lands-act-192122.md#DLM193910) authorised the appointment of Commissioners for the purpose of carrying into effect a scheme of consolidation of the lands described in [Schedule 1](../1921/55-urewera-lands-act-192122.md#DLM193960) thereto:
-
-And whereas the Commissioners were authorised by the said Act to inquire into certain purchases theretofore made by the Crown and to allot lands to the Crown in accordance therewith under the said scheme and to fix the boundaries thereof and, after providing for the portion of land to be allotted to the Crown, to allot the balance in suitable areas to persons to be named in the Commissioners' orders as entitled thereto:
-
-And whereas the area so allotted to the Crown included land having a value of 20,000 pounds or thereabouts which represented the proportionate contribution which the Commissioners considered should be made to the Crown in respect of the cost of certain new roads which the Crown then proposed to construct:
-
-And whereas for various reasons the roads were not constructed and are not now likely to be constructed:
-
-And whereas claims have been made against the Crown for compensation in respect of the land allotted to the Crown in respect of the cost of the roading as aforesaid:
-
-And whereas negotiations for the settlement of the said claims have been concluded between representatives of the Crown and the Maori claimants and it is desirable to give effect to the terms of the settlement:
-
-Be it therefore enacted as follows:
-
-(1) There is hereby constituted a body corporate to be known as the Tuhoe-Waikaremoana Maori Trust Board (in this section referred to as the **Board**) which shall be a Maori Trust Board within the meaning and for the purposes of this Act.
-
-(2) The beneficiaries of the Board are hereby declared to be the persons to whom land was allotted under [section 7](../1921/55-urewera-lands-act-192122.md#DLM193930) of the Urewera Lands Act 1921–22 and their successors in title (being Maoris or the descendants of Maoris) and those persons comprised in the Tuhoe portion of the list of owners of Lake Waikaremoana, as certified by the Registrar of the Maori Land Court pursuant to subsection (3) of section 9 of the [Lake Waikaremoana Act 1971](../1971/152-lake-waikaremoana-act-1971.md#DLM405545) and the descendants of any persons hereinbefore declared to be beneficiaries.
-
-(3) There shall, without further appropriation than this section, be paid to the Board out of the Consolidated Fund the sum of 100,000 pounds together with interest thereon at the rate of 5% per annum from 6 November 1957 to 31 March 1958, and at the rate of 4.5% per annum from 1 April 1958 until the date of payment; and the said payments shall be deemed to be in full satisfaction and discharge of all claims and demands against the Crown in respect of the land allotted to the Crown in the manner and for the purposes hereinbefore referred to.
-
-(4) As soon as practicable after the commencement of this section there shall be appointed by the Governor-General not more than 12 persons to be the initial members of the Board for a term of 3 years.
-
-(5) All members, other than the initial members, shall be appointed in the manner prescribed by this Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 9A: inserted, on 25 September 1958, by [section 9](../1958/41-maori-purposes-act-1958.md#DLM320064) of the Maori Purposes Act 1958 (1958 No 41).
-- Section 9A heading: amended, on 17 December 1971, pursuant to [section 5(2)](../1971/152-lake-waikaremoana-act-1971.md#DLM405561) of the Lake Waikaremoana Act 1971 (1971 No 152).
-- Section 9A(1): amended, on 17 December 1971, by [section 5(2)](../1971/152-lake-waikaremoana-act-1971.md#DLM405561) of the Lake Waikaremoana Act 1971 (1971 No 152).
-- Section 9A(2): amended, on 17 December 1971, by [section 11(2)](../1971/152-lake-waikaremoana-act-1971.md#DLM405571) of the Lake Waikaremoana Act 1971 (1971 No 152).
-- Section 9A(2): amended, on 22 October 1959, by [section 34](../1959/90-maori-purposes-act-1959.md#DLM324004) of the Maori Purposes Act 1959 (1959 No 90).
+- Section 9A: repealed, on 28 July 2014, by [section 107](../2014/50-tuhoe-claims-settlement-act-2014.md#DLM5481541) of the Tūhoe Claims Settlement Act 2014 (2014 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 ### Tuwharetoa Maori Trust Board
 
@@ -1520,6 +1494,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Tūhoe Claims Settlement Act 2014 (2014 No 50): [section 107](../2014/50-tuhoe-claims-settlement-act-2014.md#DLM5481541)
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91): [section 101](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4326284)
@@ -1581,9 +1557,5 @@ Social Security Act 1964 (1964 No 136): [section 135(1)](https://github.com/josh
 Maori Trust Boards Amendment Act 1962 (1962 No 47)
 
 Maori Purposes Act 1961 (1961 No 129): [sections 19](../1961/129-maori-purposes-act-1961.md#DLM338482), [20(1)](../1961/129-maori-purposes-act-1961.md#DLM338485)
-
-Maori Purposes Act 1959 (1959 No 90): [section 34](../1959/90-maori-purposes-act-1959.md#DLM324004)
-
-Maori Purposes Act 1958 (1958 No 41): [section 9](../1958/41-maori-purposes-act-1958.md#DLM320064)
 
 Maori Purposes Act 1957 (1957 No 81): [section 14](../1957/81-maori-purposes-act-1957.md#DLM310740)
