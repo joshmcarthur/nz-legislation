@@ -10,9 +10,9 @@ gazetted: "1985-10-03"
 
 # Maori Trust Boards Regulations 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/258/en/2012-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/258/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 April 2012
+**Version as at:** 28 July 2014
 
 David Beattie, Governor-General
 
@@ -22,9 +22,9 @@ At the Government Buildings at Wellington this 30th day of September 1985
 
 Present:<br>The Hon K T Wetere presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by Te Puni Kōkiri.
 
@@ -333,7 +333,6 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 | Taranaki Maori Trust Board | 8 |
 | Tauranga Moana Maori Trust Board | 15 |
 | Te Runanga o Ngati Whatua | 11 |
-| Tuhoe-Waikaremoana Maori Trust Board | 15 |
 | Tuwharetoa Maori Trust Board | 10 |
 | Waikato Raupatu Trustee Company Limited | 15 |
 | Wairoa-Waikaremoana Maori Trust Board | 10 |
@@ -341,6 +340,7 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 28 July 2014, by [section 108(2)](../../../act/public/2014/50-tuhoe-claims-settlement-act-2014.md#DLM5481542) of the Tūhoe Claims Settlement Act 2014 (2014 No 50).
 - Schedule 1: amended, on 6 April 2012, by [section 156(2)](../../../act/public/2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3549167) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
 - Schedule 1: amended, on 26 September 2006, by [section 100(1)](../../../act/public/2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382170) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
 - Schedule 1: amended, on 25 March 2005, by [section 13(2)](../../../act/private/2005/1-te-runanga-o-ngati-awa-act-2005.md#DLM122742) of the Te Runanga o Ngati Awa Act 2005 (2005 No 1 (P)).
@@ -470,10 +470,6 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 |  | 3 | Otamatea Takiwa, comprising Ngati Whatua iwi, wherever residing, who belong to Te Kiri, Te Pounga, Oruawharo, Otamatea, Arapaoa, Pouto, Waiotea, Nga Tai Whakarongorua, Te Kowhai, and Parirau marae by direct descent |
 |  | 1 | Whangarei Takiwa, comprising Ngati Whatua iwi, wherever residing, who belong to Takahiwai, Toetoe, Korokota, and Tirarau marae by direct descent |
 |  | 4 | Northern Wairoa Takiwa, comprising Ngati Whatua iwi, wherever residing, who belong to Naumai, Kapehu, Ripia, Oturei, Te Houhanga, Taita, Ahikiwi, Waikaraka, Tama te Uaua, Waikara, Matatina, and Pahinui marae by direct descent |
-| Tuhoe-Waikaremoana Maori Trust Board | 4 | The Ruatahuna division |
-|  | 4 | The Maungapohatu division |
-|  | 4 | The Ruatoki division |
-|  | 3 | Those persons who are beneficiaries by virtue of [section 11](../../../act/public/1971/152-lake-waikaremoana-act-1971.md#DLM405571) of the Lake Waikaremoana Act 1971 |
 | Waikato Raupatu Trustee Company Limited | 1 | The Ngati Tipa and Ngati Amaru divisions principally located in Te Puaha district |
 |  | 1 | The Ngaitai, Ngati Tamaoho, and Ngati Koheriki divisions principally located in the Tamaki-Wairoa district |
 |  | 1 | The Ngaitai Te Akitai, and Ngati Paretaua divisions principally located in the Uenuku district |
@@ -507,6 +503,7 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 28 July 2014, by [section 108(3)](../../../act/public/2014/50-tuhoe-claims-settlement-act-2014.md#DLM5481542) of the Tūhoe Claims Settlement Act 2014 (2014 No 50).
 - Schedule 2: amended, on 6 April 2012, by [section 156(3)](../../../act/public/2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3549167) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
 - Schedule 2: amended, on 23 May 2008, by [section 7](../../../act/public/2008/33-maori-trust-boards-amendment-act-2008.md#DLM1297516) of the Maori Trust Boards Amendment Act 2008 (2008 No 33).
 - Schedule 2: amended, on 26 September 2006, by [section 100(1)](../../../act/public/2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382170) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
@@ -850,54 +847,27 @@ Scrutineers (if any):
 
 P G Millen,<br>Clerk of the Executive Council.
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 3 October 1985.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Maori Trust Boards Regulations 1985. The reprint incorporates all the amendments to the regulations as at 6 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maori Trust Boards Regulations 1985 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Tūhoe Claims Settlement Act 2014 (2014 No 50): [section 108](../../../act/public/2014/50-tuhoe-claims-settlement-act-2014.md#DLM5481542)
 
 Ngati Porou Claims Settlement Act 2012 (2012 No 31): [section 156](../../../act/public/2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3549167)
 
