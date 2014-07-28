@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 April 2014
+**Version as at:** 28 July 2014
 
 **Assent:** 10 October 1975
 
@@ -1014,7 +1014,9 @@ Her Majesty the Queen of England confirms and guarantees to the Chiefs and Tribe
 
 In consideration thereof Her Majesty the Queen of England extends to the Natives of New Zealand Her royal protection and imparts to them all the Rights and Privileges of British Subjects.
 
-W HOBSON<br>Lieutenant Governor.
+|  |
+| --- |
+| W HOBSON<br>Lieutenant Governor. |
 
 Now therefore We the Chiefs of the Confederation of the United Tribes of New Zealand being assembled in Congress at Victoria in Waitangi and We the Separate and Independent Chiefs of New Zealand claiming authority over the Tribes and Territories which are specified after our respective names, having been made fully to understand the Provisions of the foregoing Treaty, accept and enter into the same in the full spirit and meaning thereof: in witness of which we have attached our signatures or marks at the places and the dates respectively specified.
 
@@ -1521,6 +1523,8 @@ Te Roroa Claims Settlement Act 2008, [section 13(2) and (3)](../2008/100-te-roro
 
 Te Uri o Hau Claims Settlement Act 2002, [section 17(3) and (4)](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM155545)
 
+Tūhoe Claims Settlement Act 2014, [section 15(4) and (5)](../2014/50-tuhoe-claims-settlement-act-2014.md#DLM5481332)
+
 Waikato Raupatu Claims Settlement Act 1995, [section 9(2)](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370556)
 
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, [section 90(2)](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630166)
@@ -1529,6 +1533,7 @@ Waitaha Claims Settlement Act 2013, [section 12(4) and (5)](../2013/38-waitaha-c
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 28 July 2014, by [section 16](../2014/50-tuhoe-claims-settlement-act-2014.md#DLM5481334) of the Tūhoe Claims Settlement Act 2014 (2014 No 50).
 - Schedule 3: amended, on 23 April 2014, by [section 26](../2014/20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954840) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014 (2014 No 20).
 - Schedule 3: amended, on 23 April 2014, by [section 23](../2014/19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214603) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014 (2014 No 19).
 - Schedule 3: amended, on 23 April 2014, by [section 17](../2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953788) of the Ngati Toa Rangatira Claims Settlement Act 2014 (2014 No 17).
@@ -1573,6 +1578,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Tūhoe Claims Settlement Act 2014 (2014 No 50): [section 16](../2014/50-tuhoe-claims-settlement-act-2014.md#DLM5481334)
 
 Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014 (2014 No 20): [section 26](../2014/20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954840)
 
