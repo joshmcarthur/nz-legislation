@@ -9,15 +9,15 @@ assent: "1996-05-02"
 
 # Dog Control Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 28 July 2014
 
 **Assent:** 2 May 1996
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -80,7 +80,7 @@ In this Act, unless the context otherwise requires,—
   - (i) is the owner of the dog pursuant to paragraph (a) or paragraph (b); and
   - (ii) is a member of the parent or guardian's household living with and dependent on the parent or guardian;—
 
-but does not include any person who has seized or taken custody of the dog under this Act or the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663) or the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) or the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any order made under this Act or the Animal Welfare Act 1999
+but does not include any person who has seized or taken custody of the dog under this Act or the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663) or the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) or the [Te Urewera Act 2014](../2014/51-te-urewera-act-2014.md#DLM6183600) or the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any order made under this Act or the Animal Welfare Act 1999
 
 **poultry** means any live bird (including a domestic fowl, a duck, a goose, a turkey, a guinea-fowl, a pheasant, an emu, an ostrich, a quail, or a pigeon) that is kept or raised for the purpose of sale or of producing eggs, hatching eggs, or poultry products or for the purpose of rearing on behalf of another person
 
@@ -113,7 +113,7 @@ but does not include any person who has seized or taken custody of the dog under
   - (vii) the New Zealand Customs Service:
   - (viii) the New Zealand Defence Force:
   - (ix) the New Zealand Police; and
-- (b) includes the Director of Civil Defence and Emergency Management
+- (b) includes the Director of Civil Defence Emergency Management
 
 **stock** means—
 
@@ -150,6 +150,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2 **guide dog**: repealed, on 28 June 2006, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 2 **hearing ear dog**: repealed, on 28 June 2006, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 2 **Minister**: inserted, on 1 December 2003, by [section 3(1)](../2003/119-dog-control-amendment-act-2003.md#DLM229329) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 **owner**: amended, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
 - Section 2 **owner**: amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
 - Section 2 **register**: inserted, on 28 June 2006, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 2 **registration year**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -318,7 +319,8 @@ All money received and retained by a territorial authority under this Act shall 
 
 - (a) shall identify any land within the district that is included in—
   - (i) a controlled dog area or open dog area under [section 26ZS](../1987/65-conservation-act-1987.md#DLM106043) of the Conservation Act 1987; or
-  - (ii) a national park constituted under the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962); and
+  - (ii) a national park constituted under the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962); or
+  - (iii) Te Urewera, as defined in [section 7](../2014/51-te-urewera-act-2014.md#DLM6183614) of the Te Urewera Act 2014; and
 - (b) may contain such other information and advice in relation to dogs as the territorial authority thinks fit.
 
 (6) The territorial authority must give effect to a policy adopted under this section—
@@ -344,6 +346,8 @@ All money received and retained by a territorial authority under this Act shall 
 - Section 10(3)(ea): inserted, on 28 June 2006, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 10(3)(eb): inserted, on 28 June 2006, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 10(4): substituted, on 1 December 2003, by [section 5(1)](../2003/119-dog-control-amendment-act-2003.md#DLM229336) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 10(5)(a)(ii): amended, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
+- Section 10(5)(a)(iii): inserted, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
 - Section 10(6): substituted, on 1 December 2003, by [section 5(2)](../2003/119-dog-control-amendment-act-2003.md#DLM229336) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 10(6)(a): amended, on 28 June 2006, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 10(8A): inserted, on 1 December 2003, by [section 5(3)](../2003/119-dog-control-amendment-act-2003.md#DLM229336) of the Dog Control Amendment Act 2003 (2003 No 119).
@@ -626,7 +630,8 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 (3) No bylaw authorised by any of the provisions of paragraphs (a) to (d) of subsection (1) shall have effect in respect of any land for the time being included in—
 
 - (a) a controlled dog area or open dog area under [section 26ZS](../1987/65-conservation-act-1987.md#DLM106043) of the Conservation Act 1987; or
-- (b) a national park constituted under the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962).
+- (b) a national park constituted under the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962); or
+- (c) Te Urewera, as defined by [section 7](../2014/51-te-urewera-act-2014.md#DLM6183614) of the Te Urewera Act 2014.
 
 (4) Bylaws authorised by this section shall be made in accordance with the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) and shall be deemed to have been made under that Act.
 
@@ -641,6 +646,8 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 <details><summary>Amendment history</summary>
 
 - Section 20(1): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 20(3)(b): amended, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
+- Section 20(3)(c): inserted, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
 - Section 20(4): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 20(5): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 20(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -654,7 +661,7 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 
 #### 21 Classification of probationary owners
 
-(1) Where any person is convicted of any offence (not being an infringement offence) against this Act or any offence against [Part 1](../1999/142-animal-welfare-act-1999.md#DLM50295) or [Part 2](../1999/142-animal-welfare-act-1999.md#DLM50426) of the Animal Welfare Act 1999 in respect of a dog or any offence against [section 26ZZP](../1987/65-conservation-act-1987.md#DLM106092) of the Conservation Act 1987 or [section 56I](../1980/66-national-parks-act-1980.md#DLM38266) of the National Parks Act 1980, the territorial authority may classify that person as a probationary owner.
+(1) Where any person is convicted of any offence (not being an infringement offence) against this Act or any offence against [Part 1](../1999/142-animal-welfare-act-1999.md#DLM50295) or [Part 2](../1999/142-animal-welfare-act-1999.md#DLM50426) of the Animal Welfare Act 1999 in respect of a dog or any offence against [section 26ZZP](../1987/65-conservation-act-1987.md#DLM106092) of the Conservation Act 1987 or [section 56I](../1980/66-national-parks-act-1980.md#DLM38266) of the National Parks Act 1980 or [section 85](../2014/51-te-urewera-act-2014.md#DLM6183829) of the Te Urewera Act 2014, the territorial authority may classify that person as a probationary owner.
 
 (2) Where any person commits 3 or more infringement offences (not relating to a single incident or occasion) within a continuous period of 24 months, the territorial authority may classify that person as a probationary owner.
 
@@ -669,6 +676,7 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 
 <details><summary>Amendment history</summary>
 
+- Section 21(1): amended, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
 - Section 21(1): amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
 - Section 21(2): amended, on 1 December 2003, by [section 11](../2003/119-dog-control-amendment-act-2003.md#DLM229346) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 21(3)(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -891,7 +899,7 @@ Every classification as a probationary owner and every disqualification under th
 
 - (a) maintain a record of every order made under [section 375](../2011/81-criminal-procedure-act-2011.md#DLM3360592) of the Criminal Procedure Act 2011, and of every order deemed to have been made under [section 21(5)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, in respect of an infringement offence committed within the previous 30 months in respect of which—
   - (i) a charging document was filed in the name of the territorial authority pursuant to [section 65(2)(a)](#DLM375431); or
-  - (ii) an infringement notice was issued by the territorial authority:
+  - (ii) an infringement notice was issued by the territorial authority; and
 - (b) maintain a record of every infringement notice issued by the territorial authority under this Act in respect of an offence committed within the previous 30 months (whether or not the infringement fee has been paid); and
 - (c) maintain a full record of,—
   - (i) every decision of that territorial authority to classify a person as a probationary owner under subsection (1) or subsection (2) of [section 21](#DLM374839); and
@@ -1494,7 +1502,7 @@ requests, for any lawful purpose, the name and address of the registered owner o
 - (a) holds under [section 34(2)(i)](#DLM375130); and
 - (b) chooses to provide to the person or organisation.
 
-(2) Without limiting the information that the person or organisation reponsible for the database may include in the database under subsection (1), the person or organisation may include any information a territorial authority provides that relates to any of the following:
+(2) Without limiting the information that the person or organisation responsible for the database may include in the database under subsection (1), the person or organisation may include any information a territorial authority provides that relates to any of the following:
 
 - (a) any dog identifier used by the territorial authority:
 - (b) the year a dog is born:
@@ -2058,7 +2066,7 @@ a dog is likely to cause annoyance or distress to any person or animal or damage
 
 (7) Every person commits an offence and is liable on conviction to a fine not exceeding $1,500 who, having been served with a notice under this section,—
 
-- (a) fails or neglects to comply with that notice (not being a notice that as been suspended under subsection (6)) within 7 days of its receipt by that person:
+- (a) fails or neglects to comply with that notice (not being a notice that has been suspended under subsection (6)) within 7 days of its receipt by that person:
 - (b) fails or neglects to comply with any notice as modified or confirmed by a territorial authority under subsection (3) within the time specified by the territorial authority.
 
 1982 No 42 s 54
@@ -2719,7 +2727,7 @@ No constable, dog control officer, dog ranger, territorial authority, or warrant
 - (a) specify—
   - (i) the purpose of the notice; and
   - (ii) the rights of objection (if any) to the matters referred to in the notice; and
-  - (iii) the name and address of the dog control officer or other officer of the territorial authority to whom inquires in respect of the notice may be made; and
+  - (iii) the name and address of the dog control officer or other officer of the territorial authority to whom inquiries in respect of the notice may be made; and
   - (iv) if entry on land or premises is intended, the statutory authority for the entry; and
   - (v) in the case of notice that a dog has been impounded, a statement that the dog may be sold, destroyed, or otherwise disposed of unless the dog is claimed and all fees paid within 7 days after the receipt of the notice; and
 - (b) in the absence of proof to the contrary, be sufficiently authenticated if it bears the name of the person giving the notice or direction.
@@ -3118,13 +3126,15 @@ This is a reprint of the Dog Control Act 1996 that incorporates all the amendmen
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Urewera Act 2014 (2014 No 51): [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
