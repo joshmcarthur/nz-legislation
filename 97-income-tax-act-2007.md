@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 28 July 2014
 
 **Assent:** 1 November 2007
 
@@ -8719,6 +8719,24 @@ amount , charitable purpose , council-controlled organisation , exempt income , 
 <details><summary>Amendment history</summary>
 
 - Section CW 40 list of defined terms **associated person**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 47](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400191) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM6229701"></a>
+
+#### CW 40B Te Urewera Board
+
+**Exempt income**
+
+(1) To the extent to which it is applied for the purposes set out in the [Te Urewera Act 2014](../2014/51-te-urewera-act-2014.md#DLM6183600), income derived by Te Urewera Board is exempt income.
+
+**Definition**
+
+(2) In this section, **Te Urewera Board** has the meaning given in [section 7](../2014/51-te-urewera-act-2014.md#DLM6183614) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section CW 40B: inserted, on 28 July 2014, by [section 40(6)](../2014/51-te-urewera-act-2014.md#DLM6183763) of the Te Urewera Act 2014 (2014 No 51).
 
 </details>
 
@@ -121870,6 +121888,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Urewera Act 2014 (2014 No 51): [section 40(6)](../2014/51-te-urewera-act-2014.md#DLM6183763)
 
 Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39): [Part 2](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735812)
 
