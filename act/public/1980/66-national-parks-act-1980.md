@@ -9,9 +9,9 @@ assent: "1980-12-17"
 
 # National Parks Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 28 July 2014
 
 **Assent:** 17 December 1980
 
@@ -303,7 +303,7 @@ This Act shall bind the Crown.
 - (d) the Abel Tasman National Park:
 - (e) the Fiordland National Park:
 - (f) the Mount Cook National Park:
-- (g) the Urewera National Park:
+- (g) *\[Repealed\]*
 - (h) the Nelson Lakes National Park:
 - (i) the Westland National Park:
 - (j) the Mount Aspiring National Park.
@@ -312,14 +312,15 @@ This Act shall bind the Crown.
 
 (3) By virtue of [section 162](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429954) of the Ngāi Tahu Claims Settlement Act 1998, the Mount Cook National Park is now called the Aoraki/Mount Cook National Park.
 
-(4) By virtue of Order in Council dated 3 April 2000 (*Gazette* 1 June 2000, p 1281), Urewera National Park is now called Te Urewera National Park.
+(4) *\[Repealed\]*
 
 1952 No 54 s 9; 1974 No 69 s 4
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1)(g): repealed, on 28 July 2014, by [section 14](../2014/51-te-urewera-act-2014.md#DLM6183710) of the Te Urewera Act 2014 (2014 No 51).
 - Section 6(3): inserted, on 1 October 1998, by [section 162(3)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429954) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
-- Section 6(4): inserted, on 27 September 2001, by [section 3](../2001/73-national-parks-amendment-act-2001.md#DLM113306) of the National Parks Amendment Act 2001 (2001 No 73).
+- Section 6(4): repealed, on 28 July 2014, by [section 14](../2014/51-te-urewera-act-2014.md#DLM6183710) of the Te Urewera Act 2014 (2014 No 51).
 
 </details>
 
@@ -2462,6 +2463,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Te Urewera Act 2014 (2014 No 51): [section 14](../2014/51-te-urewera-act-2014.md#DLM6183710)
+
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Conservation (Natural Heritage Protection) Act 2013 (2013 No 89): [Part 2](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425519)
@@ -2491,8 +2494,6 @@ Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-governmen
 Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11): [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md)
 
 Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)): [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md)
-
-National Parks Amendment Act 2001 (2001 No 73)
 
 Forests (West Coast Accord) Act 2000 (2000 No 45):[section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md)
 
