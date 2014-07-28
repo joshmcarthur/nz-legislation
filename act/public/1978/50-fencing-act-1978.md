@@ -2,24 +2,24 @@
 title: "Fencing Act 1978"
 work: "act/public/1978/50"
 number: "1978 No 50"
-assent: "1978-10-16"
+assent: "1978-10-15"
 ---
 
 <a id="DLM21806"></a>
 
 # Fencing Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/50-fencing-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/50-fencing-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/50-fencing-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/50/en/2009-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/50-fencing-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/50-fencing-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/50-fencing-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/50/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2009
+**Version as at:** 28 July 2014
 
 **Assent:** 16 October 1978
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -97,6 +97,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) roads:
 - (b) land forming part of a national park under the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962):
+- (ba) land that is Te Urewera land, as defined by [section 7](../2014/51-te-urewera-act-2014.md#DLM6183614) of the Te Urewera Act 2014:
 - (c) land held for railway purposes other than for the accommodation of employees by the Crown, New Zealand Railways Corporation, or a railway operator that is a Crown transferee company (as those terms are defined in [section 2](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222636) of the New Zealand Railways Corporation Restructuring Act 1990):
 - (ca) land held or occupied for the operation of a railway by a railway operator, not being a Crown transferee company (as those terms are defined in [section 2](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222636) of the New Zealand Railways Corporation Restructuring Act 1990), other than land used principally for car parking, the storage of freight, materials, and ancillary equipment, or administration or residential purposes:
 - (d) land that is a marginal strip within the meaning of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609):
@@ -109,6 +110,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 3(1)(b): amended, on 1 April 1981, pursuant to [section 80(2)](../1980/66-national-parks-act-1980.md#DLM38526) of the National Parks Act 1980 (1980 No 66).
+- Section 3(1)(ba): inserted, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
 - Section 3(1)(c): substituted, on 28 August 1990, by [section 35](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223141) of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
 - Section 3(1)(ca): inserted, on 28 August 1990, by [section 35](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223141) of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
 - Section 3(1)(d): substituted, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
@@ -405,7 +407,7 @@ provided that, where a fence is supported by or formed about posts, the posts sh
 - (m) the value or cost of a fence, and the amount of the appropriate share payable by an occupier, for the purpose of any of the following sections, namely, [sections 18](#DLM21868), [19](#DLM21869), and [20](#DLM21870):
 - (n) the amount of the appropriate share under [section 19](#DLM21869):
 - (o) any other question or dispute arising out of this Act:
-- (p) the costs of any proceedings, (including such expenses of survey as the court thinks fit) and the parties by whom and to whom costs are to be paid.
+- (p) the costs of any proceedings (including such expenses of survey as the court thinks fit), and the parties by whom and to whom costs are to be paid.
 
 (2) In any case where the court has jurisdiction under subsection (1) it may—
 
@@ -579,7 +581,7 @@ Signature:
 
 ## Schedule 2 Specimen types of fence
 
-[s 12(2)](#DLM21859)
+[s 10(2)(b)](#DLM21859)
 
 <a id="DLM4111217"></a>
 
@@ -634,50 +636,23 @@ Signature:
 
 *Amendment(s) incorporated in the Act(s)*.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Fencing Act 1978. The reprint incorporates all the amendments to the Act as at 1 August 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fencing Act 1978 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Te Urewera Act 2014 (2014 No 51): [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949)
 
 Disputes Tribunals Amendment Act 2009 (2009 No 22): [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616)
 
