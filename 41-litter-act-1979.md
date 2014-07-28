@@ -9,19 +9,19 @@ assent: "1979-11-02"
 
 # Litter Act 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/41-litter-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/41-litter-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/41-litter-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/41/en/2013-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/41-litter-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/41-litter-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/41-litter-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/41/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 October 2013
+**Version as at:** 28 July 2014
 
 **Assent:** 2 November 1979
 
 **Commencement:** 2 November 1979
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Department of Internal Affairs.
+This Act is administered by the Ministry for the Environment.
 
 An Act to make better provision for the abatement and control of litter
 
@@ -155,11 +155,11 @@ Keep New Zealand Beautiful Incorporated shall be the body primarily responsible 
 - (b) every traffic officer while he is acting in the exercise of his powers or the discharge of his duties in any place where he is authorised to exercise his jurisdiction as a traffic officer:
 - (c) every warranted officer within the meaning of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609):
 - (d) every officer within the meaning of [section 93(5)](../1977/66-reserves-act-1977.md#DLM444968) of the Reserves Act 1977 while he is acting in the exercise of his powers or the discharge of his duties in any public, nature, or scientific reserve (being in each case a reserve to which this Act applies) in respect of which he is for the time being authorised to act:
-- (e) every harbourmaster appointed under Part 3A of the Maritime Transport Act 1994 or pursuant to the Lake Taupo Regulations 1976 while acting in the exercise of his powers or the discharge of his duties in the harbour in respect of which he was appointed:
+- (e) every harbourmaster appointed under [Part 3A](../1994/104-maritime-transport-act-1994.md#DLM5689750) of the Maritime Transport Act 1994 or pursuant to the Lake Taupo Regulations 1976 while acting in the exercise of his powers or the discharge of his duties in the harbour in respect of which he was appointed:
 - (f) every enforcement officer and honorary enforcement officer within the meaning of the [Walking Access Act 2008](../2008/101-walking-access-act-2008.md#DLM1244000) while that officer is acting in the exercise of his or her powers and the discharge of his or her duties on any walkway:
 - (g) any officer appointed pursuant to [section 196](../1996/88-fisheries-act-1996.md#DLM398601) or [section 197](../1996/88-fisheries-act-1996.md#DLM398602) of the Fisheries Act 1996, and any ranger appointed pursuant to [section 38](../1953/31-wildlife-act-1953.md#DLM277803) of the Wildlife Act 1953:
-- (h) every ranger appointed under [section 40](../1980/66-national-parks-act-1980.md#DLM37984) of the National Parks Act 1980 while he is acting in the exercise of his powers and the discharge of his duties in any national park in respect of which he is authorised to act.
-- (j) *\[Repealed\]*
+- (h) every ranger appointed under [section 40](../1980/66-national-parks-act-1980.md#DLM37984) of the National Parks Act 1980 while he is acting in the exercise of his powers and the discharge of his duties in any national park in respect of which he is authorised to act:
+- (i) every warranted officer and honorary warranted officer who is warranted for the purposes of the [Te Urewera Act 2014](../2014/51-te-urewera-act-2014.md#DLM6183600), while acting in the exercise and performance of powers and duties conferred and imposed by the Te Urewera Act 2014.
 
 (2) The production by any person of a warrant of appointment or other evidence that he holds an office mentioned in subsection (1) shall be sufficient evidence that he is an Officer for the purposes of this Act.
 
@@ -175,7 +175,7 @@ Keep New Zealand Beautiful Incorporated shall be the body primarily responsible 
 - Section 6(1)(f): substituted, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 - Section 6(1)(g): amended, on 1 October 2001, pursuant to [section 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 - Section 6(1)(h): substituted, on 1 April 1981, by [section 80(1)](../1980/66-national-parks-act-1980.md#DLM38526) of the National Parks Act 1980 (1980 No 66).
-- Section 6(1)(j): repealed, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 6(1)(i): inserted, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
 
 </details>
 
@@ -617,13 +617,15 @@ This is a reprint of the Litter Act 1979 that incorporates all the amendments to
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Urewera Act 2014 (2014 No 51): [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949)
 
 Maritime Transport Amendment Act 2013 (2013 No 84): [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973)
 
