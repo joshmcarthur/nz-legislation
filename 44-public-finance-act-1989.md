@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 28 July 2014
 
 **Assent:** 26 July 1989
 
@@ -160,7 +160,8 @@ Title
   - (iii) a State enterprise named in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986; or
   - (iv) a Schedule 4 organisation; or
   - (v) a Schedule 4A company; or
-  - (vi) a mixed ownership model company
+  - (vi) a mixed ownership model company; or
+  - (vii) an entity named or described in [Schedule 6](#DLM163731)
 
 **Crown Bank Account** means any of the bank accounts opened and maintained under [section 65R](#DLM162942)
 
@@ -383,6 +384,8 @@ Title
 - Section 2(1) **Crown** or **the Sovereign** paragraph (c)(iv): inserted, on 18 July 2013, by [section 5(4)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **Crown** or **the Sovereign** paragraph (c)(v): inserted, on 18 July 2013, by [section 5(4)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **Crown** or **the Sovereign** paragraph (c)(vi): inserted, on 18 July 2013, by [section 5(4)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **Crown** or **the Sovereign** paragraph (c)(vi): amended, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
+- Section 2(1) **Crown** or **the Sovereign** paragraph (c)(vii): inserted, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
 - Section 2(1) **Crown Bank Account**: substituted, on 25 January 2005, by [section 5(7)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Crown entity**: substituted, on 25 January 2005, by [section 5(8)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Crown entity group**: repealed, on 25 January 2005, by [section 5(8)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -558,6 +561,18 @@ The Governor-General may, by Order in Council, amend [Schedule 5](#DLM163652) to
 <details><summary>Amendment history</summary>
 
 - Section 3C: inserted, on 30 June 2012, by [section 6](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538217) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
+
+<a id="DLM6227004"></a>
+
+#### 3D Power to amend Schedule 6 to reflect name changes
+
+The Governor-General may, by Order in Council, on the recommendation of the Minister following consultation with the person with statutory responsibility for performing or exercising the rights, powers, and duties of the legal entity, amend [Schedule 6](#DLM163731) to replace the name of an entity in recognition of a change to its name.
+
+<details><summary>Amendment history</summary>
+
+- Section 3D: inserted, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
 
 </details>
 
@@ -2318,6 +2333,7 @@ The Minister may arrange for the following to be published in advance of their b
 - (ab) all Schedule 4 organisations:
 - (b) all Schedule 4A companies:
 - (ba) all mixed ownership model companies listed in [Schedule 5](#DLM163652):
+- (bb) all legal entities named or described in [Schedule 6](#DLM163731):
 - (c) all State enterprises named in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986:
 - (d) all Offices of Parliament:
 - (e) the Reserve Bank of New Zealand:
@@ -2333,6 +2349,7 @@ The Minister may arrange for the following to be published in advance of their b
 - Section 27(3)(ab): inserted, on 18 July 2013, by [section 16](../2013/50-public-finance-amendment-act-2013.md#DLM5326065) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 27(3)(b): replaced, on 18 July 2013, by [section 16](../2013/50-public-finance-amendment-act-2013.md#DLM5326065) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 27(3)(ba): inserted, on 30 June 2012, by [section 8](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538221) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section 27(3)(bb): inserted, on 28 July 2014, by [section 15(2)](../2014/51-te-urewera-act-2014.md#DLM6183711) of the Te Urewera Act 2014 (2014 No 51).
 
 </details>
 
@@ -5970,15 +5987,19 @@ Mighty River Power Limited
 
 <a id="DLM163731"></a>
 
-## Schedule 6 Crown entities required to prepare statements of intent
+## Schedule 6 Legal entities created by Treaty of Waitangi settlement Acts
 
-[ss 3A](#DLM161247), [41C](#DLM162434), [41D](#DLM162438), [41I](#DLM162455)
+[s 27(3)](#DLM162017)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6: repealed, on 25 January 2005, by [section 31](../2004/113-public-finance-amendment-act-2004.md#DLM328859) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Schedule 6: replaced, on 28 July 2014, by [section 15(3)](../2014/51-te-urewera-act-2014.md#DLM6183711) of the Te Urewera Act 2014 (2014 No 51).
 
 </details>
+
+|  |  |
+| --- | --- |
+| Te Urewera | [Te Urewera Act 2014](../2014/51-te-urewera-act-2014.md#DLM6183600) |
 
 <a id="DLM163806"></a>
 
@@ -6078,6 +6099,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Urewera Act 2014 (2014 No 51): [sections 15(1)–(3)](../2014/51-te-urewera-act-2014.md#DLM6183711), [138](../2014/51-te-urewera-act-2014.md#DLM6183949)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
