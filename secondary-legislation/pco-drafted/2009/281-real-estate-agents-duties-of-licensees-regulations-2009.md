@@ -10,7 +10,9 @@ gazetted: "2009-10-01"
 
 # Real Estate Agents (Duties of Licensees) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/281-real-estate-agents-duties-of-licensees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/281-real-estate-agents-duties-of-licensees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/281-real-estate-agents-duties-of-licensees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/281/en/2009-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/281-real-estate-agents-duties-of-licensees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/281-real-estate-agents-duties-of-licensees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/281-real-estate-agents-duties-of-licensees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/281/en/2014-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 July 2014
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Sir Peter Blanchard, Administrator of the Government
 At Wellington this 28th day of September 2009
 
 Present:<br>His Excellency the Administrator of the Government in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Justice.
 
 Pursuant to [section 156](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152166) of the Real Estate Agents Act 2008, His Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -157,7 +165,7 @@ A **related person** is defined in [section 137](../../../act/public/2008/66-rea
 - (e) the licensee's de facto partner:
 - (f) a child, grandchild, brother, sister, nephew, or niece of the licensee or of any person referred to in paragraph (d) or (e):
 - (g) any other child who is being, or is to be, cared for on a continuous basis by the licensee or any person referred to in paragraph (d) or (e):
-- (h) any parent of the licensee or of any person referred to in paragraph (d) or (e):
+- (h) a grandparent, parent, uncle, or aunt of the licensee or of any person referred to in paragraph (d) or (e):
 - (i) an entity that has an interest in the licensee or an entity (not being an entity listed on the New Zealand Stock Exchange) in which the licensee has an interest.
 
 ###### (Back page)
@@ -212,24 +220,32 @@ Signature(s):
 
 (client(s))
 
+<details><summary>Amendment history</summary>
+
+- Schedule form 2: amended, on 31 July 2014, by [regulation 4](../2014/195-real-estate-agents-duties-of-licensees-amendment-regulations-2014.md#DLM6152338) of the Real Estate Agents (Duties of Licensees) Amendment Regulations 2014 (LI 2014/195).
+
+</details>
+
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM2372580"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 17 November 2009, prescribe 2 forms for the purposes of the [Real Estate Agents Act 2008](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900) (the **Act**). An agent's statement of disclosure for the purposes of [section 128](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152121) of the Act must be in *[form 1](#DLM2372545)* of the *Schedule*. A client's consent for a licensee or related person to acquire the client's property must be in *[form 2](#DLM2372547)* of the *Schedule*.
-
-The Act, which also comes fully into force on 17 November 2009, replaces the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) and introduces a new regulatory regime for the real estate industry. In addition to these regulations, the following 3 instruments form part of that regulatory regime:
-
-- the Real Estate Agents (Audit) Regulations 2009:
-- the Real Estate Agents (Complaints and Discipline) Regulations 2009:
-- the Real Estate Agents (Licensing) Regulations 2009.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 1 October 2009.
 
-These regulations are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Real Estate Agents (Duties of Licensees) Regulations 2009 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Real Estate Agents (Duties of Licensees) Amendment Regulations 2014](../2014/195-real-estate-agents-duties-of-licensees-amendment-regulations-2014.md#DLM6152331) (LI 2014/195)
