@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Real Estate Agents (Licensing) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/282/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/282/en/2014-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 April 2014
+**Version as at:** 31 July 2014
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -60,7 +60,7 @@ These regulations are the Real Estate Agents (Licensing) Regulations 2009.
 
 (2) A reference to a numbered form in these regulations is a reference to that form in [Schedule 1](#DLM2375708) or [2](#DLM2375710).
 
-(3) Unless the context otherwise requires, terms used in these regulations have the same meaning as in the [Act](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900).
+(3) Unless the context otherwise requires, terms used in these regulations have the same meaning as in the Act.
 
 <details><summary>Amendment history</summary>
 
@@ -129,14 +129,27 @@ The forms in [Schedule 2](#DLM2375710) specified in the first column of the foll
 
 <a id="DLM2375756"></a>
 
-#### 7 Advertisement of application for licence
+#### 7 Manner of advertising of application for licence
 
-(1) Before making an application for a licence to the Registrar, every applicant must advertise the application twice at an interval of not more than 14 days in a newspaper or newspapers approved for the purpose by the Registrar.
+(1) For the purpose of [section 39](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152011) of the Act, an application for a licence must be advertised as follows:
 
-(2) The advertisement referred to in subclause (1) must,—
+- (a) the applicant must advertise the application for at least 14 consecutive days on an Internet site maintained by or on behalf of the Authority; and
+- (b) the advertising must state—
+  - (i) the applicant’s full name; and
+  - (ii) whether the applicant is an individual or a company; and
+  - (iii) if the applicant is an individual, the applicant’s full address; and
+  - (iv) if the applicant is a company, the full address of the principal place from which it intends to operate; and
+  - (v) whether the applicant intends to apply for a licence under [section 38](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152010) of the Act as an agent, a branch manager, or a salesperson.
 
-- (a) if the application is made by an individual, be in [form 11](#DLM2375749) of Schedule 2; or
-- (b) if the application is made by a company, be in [form 12](#DLM2375751) of Schedule 2.
+(2) The Authority must ensure that the Internet site displays the first date on which an application is advertised on the site.
+
+(3) Intermittent failure or unavailability of the Authority’s Internet site does not affect the validity of the advertising.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: replaced, on 31 July 2014, by [regulation 4](../2014/196-real-estate-agents-licensing-amendment-regulations-2014.md#DLM6152918) of the Real Estate Agents (Licensing) Amendment Regulations 2014 (LI 2014/196).
+
+</details>
 
 <a id="DLM2377632"></a>
 
@@ -146,10 +159,17 @@ The forms in [Schedule 2](#DLM2375710) specified in the first column of the foll
 
 - (a) the objector's name and contact details; and
 - (b) the name of the applicant to whom the objection relates; and
-- (c) the name of the newspaper and date of the advertisement notifying the applicant's application for a licence (if known); and
+- (c) *\[Revoked\]*
 - (d) the ground or grounds of objection, being 1 or more of the grounds specified in [section 40(2)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152012) of the Act.
 
-(2) A notice of objection must be made to the Registrar not later than 14 days after the date of the second advertisement of the licence application pursuant to [regulation 7](#DLM2375756).
+(2) A notice of objection must be made to the Registrar not later than 14 days after the first date on which the application is advertised on the Authority’s Internet site.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(1)(c): revoked, on 31 July 2014, by [regulation 5(1)](../2014/196-real-estate-agents-licensing-amendment-regulations-2014.md#DLM6152920) of the Real Estate Agents (Licensing) Amendment Regulations 2014 (LI 2014/196).
+- Regulation 8(2): replaced, on 31 July 2014, by [regulation 5(2)](../2014/196-real-estate-agents-licensing-amendment-regulations-2014.md#DLM6152920) of the Real Estate Agents (Licensing) Amendment Regulations 2014 (LI 2014/196).
+
+</details>
 
 <a id="DLM2377633"></a>
 
@@ -1060,47 +1080,25 @@ Signature:
 
 ### 11 Advertisement concerning application by individual for agent’s, branch manager’s, or salesperson’s licence
 
-[Section 39](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152011), Real Estate Agents Act 2008
+<details><summary>Amendment history</summary>
 
-###### **Real Estate Agents Authority**
+- Schedule 2 form 11: revoked, on 31 July 2014, by [regulation 6](../2014/196-real-estate-agents-licensing-amendment-regulations-2014.md#DLM6152921) of the Real Estate Agents (Licensing) Amendment Regulations 2014 (LI 2014/196).
 
-I, \[*full name, address*\], am applying to the Registrar of the Real Estate Agents Authority for an agent's/a branch manager's/a salesperson's\* licence under [section 38](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152010) of the Real Estate Agents Act 2008.
+</details>
 
-|  |
-| --- |
-| \*Select one. |
-
-Any person who wishes to object to the granting of a licence to the applicant must give notice of the objection to the Registrar not later than 14 days after the date of the second publication of this advertisement, which is \[*date*\].
-
-The notice of objection must include a statement of the grounds on which the objection relies. Further details on grounds and other requirements for making an objection can be found at \[*details of Real Estate Agents Authority Internet site and telephone number*\].
-
-###### \[*Name of applicant*\]
-
-###### Note
-
-Before lodging an application for a licence with the Registrar, an applicant must advertise the application in this form in a newspaper or newspapers approved for that purpose by the Registrar twice at an interval of not more than 14 days.
+*\[Revoked\]*
 
 <a id="DLM2375751"></a>
 
 ### 12 Advertisement concerning application by company for agent’s licence
 
-[Section 39](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152011), Real Estate Agents Act 2008
+<details><summary>Amendment history</summary>
 
-###### **Real Estate Agents Authority**
+- Schedule 2 form 12: revoked, on 31 July 2014, by [regulation 6](../2014/196-real-estate-agents-licensing-amendment-regulations-2014.md#DLM6152921) of the Real Estate Agents (Licensing) Amendment Regulations 2014 (LI 2014/196).
 
-\[*Full name of applicant company*\] is applying to the Registrar of the Real Estate Agents Authority for an agent’s licence under [section 38](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152010) of the Real Estate Agents Act 2008 and intends to operate from the following principal place of business:
+</details>
 
-Full address:
-
-Any person who wishes to object to the granting of a licence to the applicant must give notice of the objection to the Registrar not later than 14 days after the date of the second publication of this advertisement, which is \[*date*\].
-
-The notice of objection must include a statement of the grounds on which the objection relies. Further details on grounds and other requirements for making an objection can be found at \[*details of Real Estate Agents Authority Internet site and telephone number*\].
-
-###### \[*Name and position in company of director or principal officer of applicant company*\]
-
-###### Note
-
-Before lodging an application for a licence with the Registrar, an applicant must advertise the application in this form in a newspaper or newspapers approved for that purpose by the Registrar twice at an interval of not more than 14 days.
+*\[Revoked\]*
 
 <a id="DLM2375767"></a>
 
@@ -1143,6 +1141,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Real Estate Agents (Licensing) Amendment Regulations 2014](../2014/196-real-estate-agents-licensing-amendment-regulations-2014.md#DLM6152910) (LI 2014/196)
 
 Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md)
 
