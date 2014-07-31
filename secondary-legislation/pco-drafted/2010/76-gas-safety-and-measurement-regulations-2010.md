@@ -10,9 +10,9 @@ gazetted: "2010-04-01"
 
 # Gas (Safety and Measurement) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2014-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 31 July 2014
 
 Anand Satyanand, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 29th day of March 2010
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -248,8 +248,8 @@ In these regulations, unless the context otherwise requires,—
   - (ii) if there is no gas measurement system that exclusively supplies gas to the consumer or gas refueller, the point that is the outlet of the first upstream isolation valve on the gas line; or
   - (iii) if there is no such valve, the point at which gas enters the place; and
 - (b) in relation to a place to which non-reticulated liquefied petroleum gas is supplied to a consumer or gas refueller,—
-  - (i) the outlet of the outlet valve of the cylinder, if the gas is supplied from a cylinder:
-  - (ii) the first stage regulator of the tank, if the gas is supplied from a tank:
+  - (i) the outlet of the outlet valve of the cylinder, if the vapour phase gas is supplied from a cylinder:
+  - (ii) the outlet of the first stage vapour phase regulator in the supply system, if the gas is supplied from a tank or in the liquid phase from a cylinder:
   - (iii) the outlet of the fittings, if the gas is supplied from fittings; and
 - (c) in relation to a place to which biogas is supplied to a consumer or gas refueller,—
   - (i) the outlet of the gas measurement system that exclusively supplies biogas to the consumer or gas refueller; or
@@ -265,7 +265,19 @@ In these regulations, unless the context otherwise requires,—
   - (ii) that point is maintained as the point of supply by the gas distributor; and
   - (iii) records of that point are held at all times by the gas distributor.
 
-(4) In this regulation, **place** includes a ship, boat, caravan, vehicle, train, or relocatable building.
+(4) In this regulation,—
+
+**cylinder** means a refillable or non-refillable compressed gas container that is commonly used for storing and transporting LPG
+
+**place** includes a ship, boat, caravan, vehicle, train, or relocatable building.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(2)(b)(i): replaced, on 31 July 2014, by [regulation 4(1)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153556) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+- Regulation 5(2)(b)(ii): replaced, on 31 July 2014, by [regulation 4(1)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153556) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+- Regulation 5(4): replaced, on 31 July 2014, by [regulation 4(2)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153556) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+
+</details>
 
 <a id="DLM5387430"></a>
 
@@ -288,19 +300,20 @@ In these regulations, unless the context otherwise requires,—
 - (d) the setting, in connection with a gas installation, of safety devices, combustion conditions, and controls that are not designed to be adjusted by a consumer or gas refueller:
 - (e) gasfitting in a gas engineering workshop, manufacturing facility, gas test facility, laboratory, hospital, research project, or teaching institution, but only if—
   - (i) the work is the installation of temporary pipework between fittings (or between gas appliances, or between fittings and gas appliances), or the repair of fittings and gas appliances; and
-  - (ii) the fittings or appliances are used for experimental, testing, demonstration, teaching, or research purposes.
+  - (ii) the fittings or appliances are used for experimental, testing, demonstration, teaching, or research purposes:
+- (f) gasfitting for the purpose of testing in accordance with NZS 5255 or NZS 5256.
 
 (2) In these regulations, **high-risk gasfitting** means any of the following, unless it is low-risk gasfitting:
 
 - (a) gasfitting that comprises the alteration of, or addition to, an existing installation:
 - (b) any gasfitting, other than that described in paragraph (a), that—
   - (i) is not carried out in accordance with sections 3 to 6 of AS/NZS 5601.1 or sections 3 to 9 of AS/NZS 5601.2 (as appropriate):
-  - (ii) is on a gas installation that includes pressure-raising equipment:
+  - (ii) is on a gas installation that includes gas pressure-raising equipment:
   - (iii) is repair work following an accident that is notifiable under [section 17](../../../act/public/1992/124-gas-act-1992.md#DLM285763) of the Act:
   - (iv) is in domestic premises and where the installation is designed for a maximum operating pressure of greater than 7 kilopascals for natural gas or greater than 14 kilopascals for LPG:
   - (v) is in a building that has more than 3 storeys and contains 3 or more separate dwellings:
-  - (vi) is carried out in accordance with AS/NZS 5601.2 where the pressure at the point of supply is greater than 3 kilopascals:
-  - (vii) is carried out in accordance with AS/NZS 5201.1 where the pressure at the point of supply is greater than 200 kilopascals:
+  - (vi) is carried out in accordance with AS/NZS 5601.2 where the operating pressure is greater than 3 kilopascals:
+  - (vii) is carried out in accordance with AS/NZS 5601.1 where the operating pressure is greater than 200 kilopascals:
   - (viii) is within 20 metres of a hazardous area (as determined in accordance with AS/NZS 60079.10.1 or AS/NZS 60079.10.2, as appropriate):
   - (ix) is in a building where the air pressure within the building is intended to be controlled by a mechanical ventilation system:
   - (x) is in a place where the air for combustion may be varied by mechanical means:
@@ -311,6 +324,10 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 5A: inserted, on 1 July 2013, by [regulation 6](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751373) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 5A(1)(f): inserted, on 31 July 2014, by [regulation 5(1)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153559) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+- Regulation 5A(2)(b)(ii): amended, on 31 July 2014, by [regulation 5(2)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153559) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+- Regulation 5A(2)(b)(vi): amended, on 31 July 2014, by [regulation 5(3)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153559) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+- Regulation 5A(2)(b)(vii): replaced, on 31 July 2014, by [regulation 5(4)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153559) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 
 </details>
 
@@ -443,9 +460,15 @@ In these regulations, unless the context otherwise requires,—
 - (a) the owner or occupier of the property where the danger exists; and
 - (b) WorkSafe.
 
+(1A) The advice in subclause (1) must include—
+
+- (a) details of the nature of the danger; and
+- (b) how and why the gas installation or gas appliance presents an immediate danger to life or property; and
+- (c) any steps that have been taken, or that the person believes must be taken, to minimise or eliminate the danger.
+
 (2) A person giving advice under subclause (1)(a) must also advise the owner or occupier to inform the gas retailer or gas wholesaler of the danger.
 
-(3) A person commits an offence and is liable on conviction to a level 2 penalty if the person has reasonable grounds to believe that any gas installation or gas appliance presents an immediate danger to life or property and the person fails to comply with subclause (1).
+(3) A person commits an offence and is liable on conviction to a level 2 penalty if the person has reasonable grounds to believe that any gas installation or gas appliance presents an immediate danger to life or property and the person fails to comply with this regulation.
 
 SR 1997/60 [r 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
@@ -453,6 +476,8 @@ SR 1997/60 [r 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 - Regulation 10 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 10(1)(b): replaced, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 10(1A): inserted, on 31 July 2014, by [regulation 6(1)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153562) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+- Regulation 10(3): amended, on 31 July 2014, by [regulation 6(2)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153562) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 - Regulation 10(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 10(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -477,24 +502,32 @@ SR 1997/60 [r 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 (2) A distribution system, a gas installation, fitting, or a gas appliance is also deemed to be unsafe if—
 
 - (a) the safety-related characteristics of any fittings are impaired so that the safety function is not served; or
-- (b) a joint between pipes, or between pipes and fittings, is inadequate, incompatible, or unreliable; or
+- (b) any of the following are inadequate, incompatible, or unreliable:
+  - (i) a pipe:
+  - (ii) a joint between pipes:
+  - (iii) a joint between pipes and fittings; or
 - (ba) the fittings in any distribution system, gas installation, or gas appliance—
   - (i) have a gas leakage (other than a minute leakage that is permissible under relevant testing procedures); or
   - (ii) are capable of being operated in a manner that is hazardous when the fittings are exposed to any reasonably foreseeable torques, pressures, or chemical or physical conditions; or
 - (c) the fittings of any gas installation, distribution system, or gas measurement system are exposed to a pressure exceeding their maximum rated pressure, including as a result of the failure of any control or safety device; or
-- (d) a pipe (whether above or below ground) is inadequately protected against the risk of damage or corrosion; or
-- (e) a pipe is subject to forces beyond its design criteria; or
+- (d) a pipe or a fitting (whether above or below ground) is inadequately protected against the risk of damage or corrosion; or
+- (e) a pipe or a fitting is subject to forces beyond its design criteria; or
 - (f) there is insufficient space, access, lighting, ventilation, or facilities to operate, maintain, test, and inspect any fittings required to be operated, maintained, tested, or inspected; or
 - (g) any fittings that cause or are subject to high temperatures are placed in a position, or are unprotected, so as to create a risk of ignition of flammable materials or a risk of injury to persons or damage to property.
 
 (3) Subclauses (1) and (2) do not limit the rest of these regulations.
 
+(4) In this regulation, **pipe** includes tubes, hoses, and associated fittings.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 11(1): amended, on 1 July 2013, by [regulation 11(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751387) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 11(2): amended, on 1 July 2013, by [regulation 11(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751387) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
-- Regulation 11(2)(b): amended, on 10 November 2011, by [regulation 5(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM4078168) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 11(2)(b): replaced, on 31 July 2014, by [regulation 7(1)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153564) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 - Regulation 11(2)(ba): inserted, on 10 November 2011, by [regulation 5(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM4078168) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 11(2)(d): amended, on 31 July 2014, by [regulation 7(2)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153564) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+- Regulation 11(2)(e): amended, on 31 July 2014, by [regulation 7(3)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153564) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+- Regulation 11(4): inserted, on 31 July 2014, by [regulation 7(4)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153564) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 
 </details>
 
@@ -533,7 +566,13 @@ An installation is deemed to be unsafe if—
 
 #### 14 Additional rules for when gas supply deemed to be unsafe
 
-A supply of gas is deemed to be unsafe if it is at a pressure or has a characteristic that, in a properly functioning gas installation, results in a gas appliance becoming unsafe.
+A supply of gas is deemed to be unsafe if it is at a pressure or has a characteristic that, in a properly functioning gas installation, results in a gas appliance becoming unsafe within the meaning of [regulation 13(1)](#DLM2359580).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: amended, on 31 July 2014, by [regulation 8](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153566) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+
+</details>
 
 <a id="DLM5389962"></a>
 
@@ -1177,9 +1216,7 @@ SR 1993/76 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (5) For the purposes of subclauses (1) to (3),—
 
-- (a) despite anything to the contrary in AS/NZS 5601.1,—
-  - (i) a gas installation does not fail to be a gas installation to which AS/NZS 5601.1 applies by reason only that it receives gas at a supply pressure of more than 200 kilopascals; and
-  - (ii) a gas installation that has a design capacity to consume 60 000 megajoules or more of gas per hour need not meet the requirements of paragraph 8 of clause 2.6.2, or paragraph 7 of clause 2.6.6, of AS/NZS 5601.1; and
+- (a) despite anything to the contrary in AS/NZS 5601.1, a gas installation that has a design capacity to consume 60 000 megajoules or more of gas per hour need not meet the requirements of paragraph 8 of clause 2.6.2, or paragraph 7 of clause 2.6.6, of AS/NZS 5601.1; and
 - (b) despite anything to the contrary in AS/NZS 5601.2, a gas installation does not fail to be a gas installation to which AS/NZS 5601.2 applies by reason only that it receives gas at a supply pressure of more than 3 kilopascals.
 
 (6) Every person who breaches the requirements of subclause (1), (2), or (3) is liable on conviction to a level 2 penalty.
@@ -1187,6 +1224,7 @@ SR 1993/76 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 <details><summary>Amendment history</summary>
 
 - Regulation 44: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 44(5): replaced, on 31 July 2014, by [regulation 9](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153568) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 - Regulation 44(6): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
@@ -1208,13 +1246,14 @@ SR 1993/76 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - (a) for operational safety; and
 - (b) to ensure that the gas installation or part installation is not unsafe; and
 - (c) as required by [regulation 44](#DLM2359624); and
-- (d) in the case of a gas installation or part installation that does not comply with sections 3 to 6 of AS/NZS 5601 or sections 3 to 9 of AS/NZS 5601.2 (as applicable), in accordance with the verification or testing process set out in the certified design for the gas installation or part installation.
+- (d) in the case of a gas installation or part installation that does not comply with sections 3 to 6 of AS/NZS 5601.1 or sections 3 to 9 of AS/NZS 5601.2 (as applicable), in accordance with the verification or testing process set out in the certified design for the gas installation or part installation.
 
 (2) Every person who fails to test gasfitting work as required by this regulation commits an offence and is liable on conviction to a level 2 penalty.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 45: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 45(1)(d): amended, on 31 July 2014, by [regulation 10](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6154604) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 - Regulation 45(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
@@ -1367,7 +1406,7 @@ Every person commits an offence and is liable on conviction to a level 2 penalty
 
 #### 51 Connecting gas installations to gas supply
 
-(1) Before a person connects a gas installation or part installation on which gasfitting work has been done to a gas supply, the person doing the connection must—
+(1) Before a person connects a gas installation or part installation on which gasfitting work has been done to a gas supply, the person doing the connection or, if subclause (5) applies, the supervisor must—
 
 - (a) be satisfied that the installation or part installation is safe to connect; and
 - (b) be satisfied that the testing required by these regulations has been done; and
@@ -1377,15 +1416,26 @@ Every person commits an offence and is liable on conviction to a level 2 penalty
 - (f) ensure that any safety devices associated with the supply are correctly rated and operational; and
 - (g) if the gas installation or part installation is an imported gas installation or part installation, ensure that it complies with the requirements of section 2 of AS/NZS 5601.1 or section 2 of AS/NZS 5601.2 (as applicable).
 
-(2) Immediately after connecting a gas installation or part installation to a gas supply, the person doing the connection must ensure that the gas installation is operating in a safe manner.
+(2) Immediately after a gas installation or part installation has been connected to a gas supply, the person doing the connection or, if subclause (5) applies, the supervisor must ensure that the gas installation is operating in a safe manner.
 
-(3) If the person who connects a gas installation or part installation has not done the testing required by these regulations personally, the person must sight documentation, signed by the person who did the tests, that sets out what tests were carried out and what the results were.
+(3) If the person who connects a gas installation or part installation or, if subclause (5) applies, the supervisor has not done the testing required by these regulations personally, that person or the supervisor must sight documentation, signed by the person who did the tests, that sets out what tests were carried out and what the results were.
 
-(4) A person who undertakes the connection of a gas installation or part installation is entitled (if acting in good faith) to rely on the veracity of any certificates of compliance relating to gasfitting work done on the gas installation or part installation, and on the veracity of any equivalent certificate issued under these regulations before 1 July 2013.
+(4) A person who undertakes or, if subclause (5) applies, supervises the connection of a gas installation or part installation is entitled (if acting in good faith) to rely on the veracity of any certificates of compliance relating to gasfitting work done on the gas installation or part installation, and on the veracity of any equivalent certificate issued under these regulations before 1 July 2013.
+
+(5) This subclause applies if the connection is to be done on industrial premises that have a design capacity for energy consumption by gas installations of more than 60 000 megajoules per hour (*see* [section 22](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397097) of the Plumbers, Gasfitters, and Drainlayers Act 2006).
+
+(6) In this regulation, **supervisor** means a person who is authorised to supervise work on industrial premises described in subclause (5).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 51: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 51(1): amended, on 31 July 2014, by [regulation 11(1)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153570) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+- Regulation 51(2): replaced, on 31 July 2014, by [regulation 11(2)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153570) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+- Regulation 51(3): amended, on 31 July 2014, by [regulation 11(3)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153570) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+- Regulation 51(3): amended, on 31 July 2014, by [regulation 11(4)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153570) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+- Regulation 51(4): amended, on 31 July 2014, by [regulation 11(5)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153570) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+- Regulation 51(5): inserted, on 31 July 2014, by [regulation 11(6)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153570) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+- Regulation 51(6): inserted, on 31 July 2014, by [regulation 11(6)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153570) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 
 </details>
 
@@ -1503,7 +1553,7 @@ Every person who connects a gas installation or part installation to a gas suppl
 
 #### 52D Exception for operators with maintenance management systems
 
-If low-risk gasfitting work is done on a gas installation, then despite [clause 52B](#DLM5389971), a gas safety certificate does not need to be issued for the installation if—
+If low-risk, high-risk, or general gasfitting work is done on a gas installation, then despite [clause 52B](#DLM5389971), a gas safety certificate does not need to be issued for the installation if—
 
 - (a) the owner or operator of the installation has a maintenance management system in place for the installation; and
 - (b) the maintenance management system ensures that information equivalent to the information required by [clause 52B(3)](#DLM5389971) is recorded and kept.
@@ -1511,6 +1561,7 @@ If low-risk gasfitting work is done on a gas installation, then despite [clause 
 <details><summary>Amendment history</summary>
 
 - Regulation 52D: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 52D: amended, on 31 July 2014, by [regulation 12](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153572) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 
 </details>
 
@@ -1575,7 +1626,7 @@ Every person commits an offence and is liable on conviction to a level 2 penalty
 - (e) the person who contracted for the work to be done:
 - (f) the owner or occupier of the place or thing in which the gas installation or part installation is located.
 
-(5) The owner or operator of a gas installation to which [regulation 46(5)](#DLM2359625) applies must, on request by any of the following, provide a copy of that information, or specified parts of that information, to the requester within 10 working days after the request:
+(5) The owner or operator of a gas installation to which [regulation 46(5)](#DLM2359625) applies must, on request by any of the following, provide a copy of the information required under [regulation 48](#DLM2359626), or specified parts of that information, to the requester within 10 working days after the request:
 
 - (a) WorkSafe:
 - (b) the Board:
@@ -1588,6 +1639,7 @@ Every person commits an offence and is liable on conviction to a level 2 penalty
 
 - Regulation 52G: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 52G(4)(a): replaced, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 52G(5): amended, on 31 July 2014, by [regulation 13](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6154606) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 - Regulation 52G(5)(a): replaced, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
@@ -1628,7 +1680,7 @@ Every person commits an offence and is liable on conviction to a level 2 penalty
 - (e) the person who contracted for the work to be done:
 - (f) the owner or occupier of the place or thing in which the gas installation or part installation is located.
 
-(3) The owner or operator of a gas installation to which [regulation 52D](#DLM5389973) applies must, on request by any of the following, provide a copy of that information, or specified parts of that information, to the requester within 7 working days after the request:
+(3) The owner or operator of a gas installation to which [regulation 52D](#DLM5389973) applies must, on request by any of the following, provide a copy of the information required under [regulation 52B(3)](#DLM5389971), or specified parts of that information, to the requester within 7 working days after the request:
 
 - (a) WorkSafe:
 - (b) the Board:
@@ -1639,6 +1691,7 @@ Every person commits an offence and is liable on conviction to a level 2 penalty
 
 - Regulation 52I: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 52I(2)(a): replaced, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 52I(3): amended, on 31 July 2014, by [regulation 14](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6154607) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 - Regulation 52I(3)(a): replaced, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
@@ -1668,7 +1721,7 @@ Every person commits an offence and is liable on conviction to a level 2 penalty
 
 #### 52K Location of installations
 
-For the purpose of identifying on a certified design, certificate of compliance, or gas safety certificate the location of a gas installation or part installation, **location** means,—
+For the purpose of identifying on a certified design, certificate of compliance, gas safety certificate, or an endorsement under [regulation 57(4)](#DLM2659021) the location of a gas installation or part installation, **location** means,—
 
 - (a) for a gas installation or part installation in a permanent location,—
   - (i) if the location has a street address, the street address and, if applicable, the place at that street address where the gas installation or part installation is located; and
@@ -1679,6 +1732,7 @@ For the purpose of identifying on a certified design, certificate of compliance,
 <details><summary>Amendment history</summary>
 
 - Regulation 52K: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 52K: amended, on 31 July 2014, by [regulation 15](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6154608) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 
 </details>
 
@@ -1705,6 +1759,18 @@ For the purpose of identifying on a certified design, certificate of compliance,
 - Regulation 53: substituted, on 10 November 2011, by [regulation 14](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981426) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 53(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 53(4): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM6228466"></a>
+
+#### 53A Certain electric blankets deemed to be safe
+
+A fitting that is an electric blanket that is designed to heat LPG cylinders is deemed to be safe if it complies with UL 499, UL 130, or CSA 22.2.46:2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 53A: inserted, on 31 July 2014, by [regulation 16](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153574) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 
 </details>
 
@@ -1790,7 +1856,7 @@ A body specified in [clause 1](#DLM4169214) of Schedule 2A commits an offence an
 
 **small production appliance** means a gas appliance—
 
-- (a) of which there are 11 or fewer in New Zealand; or
+- (a) of which there are 21 or fewer supplied in New Zealand per year; or
 - (b) that is a new or used gas appliance that forms part of an imported new or used gas installation.
 
 (3) The importer or manufacturer of the small production appliance or specified fittings may, instead of complying with [regulation 54(3)](#DLM2816539), ensure that, before the appliance or fittings are sold or offered for sale in New Zealand, the appliance or fittings are endorsed by an approved practitioner.
@@ -1801,7 +1867,10 @@ A body specified in [clause 1](#DLM4169214) of Schedule 2A commits an offence an
 - (b) the full name of the approved practitioner giving the endorsement; and
 - (c) a statement identifying the appliance or fittings covered by the endorsement; and
 - (d) a statement that, in the opinion of the approved practitioner, the appliance or fittings comply with these regulations and NZS 5266; and
-- (e) where endorsed as part of a gas installation, the address of the installation; and
+- (e) if the appliance or fittings are endorsed as part of a gas installation,—
+  - (i) the street address of the installation; or
+  - (ii) if the location of the installation does not have a street address, a description of the place along with some form of specific identification of the location (such as its GPS co-ordinates); or
+  - (iii) if the installation is on a vehicle (including a boat or caravan), a unique identifier for that vehicle; and
 - (f) the type of gas that the appliance or fittings can safely use.
 
 (5) A copy of every endorsement—
@@ -1816,6 +1885,8 @@ A body specified in [clause 1](#DLM4169214) of Schedule 2A commits an offence an
 - Regulation 57: substituted, on 10 November 2011, by [regulation 14](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981426) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 57(1)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 57(2) **approved practitioner**: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 57(2) **small production appliance** paragraph (a): replaced, on 31 July 2014, by [regulation 17(1)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153576) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+- Regulation 57(4)(e): replaced, on 31 July 2014, by [regulation 17(2)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153576) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 - Regulation 57(5)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
@@ -2048,7 +2119,10 @@ SR 1993/76 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) specified fittings (*see* [regulation 64](#DLM2659027)); and
 - (c) any declared articles that WorkSafe has specified under [regulation 60](#DLM2659024) to be gas appliances or fittings that require a supplier declaration.
 
-(2) However, [regulations 66 to 70](#DLM2359602) do not apply to any gas appliances or specified fittings endorsed under [regulation 57](#DLM2659021).
+(2) However, [regulations 66 to 70](#DLM2359602) do not apply to—
+
+- (i) a gas appliance that has the design capacity to consume 60 000 megajoules or more of gas energy per hour; or
+- (ii) a gas appliance or specified fittings endorsed under [regulation 57](#DLM2659021).
 
 SR 1993/76 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
@@ -2056,6 +2130,7 @@ SR 1993/76 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 - Regulation 65: substituted, on 10 November 2011, by [regulation 18](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM4078181) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 65(1)(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 65(2): replaced, on 31 July 2014, by [regulation 18](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153578) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 
 </details>
 
@@ -2073,12 +2148,13 @@ SR 1993/76 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) make a supplier declaration that relates to the appliance or fittings; and
 - (b) publish the declaration on the Internet site.
 
-(3) Every person commits an offence and is liable on conviction to a level 2 penalty who, being a manufacturer or importer, supplies a gas appliance or fittings referred to in [regulation 65](#DLM2359600) without complying with this regulation.
+(3) Every person commits an offence and is liable on conviction to a level 2 penalty who, being a manufacturer or importer, supplies or offers for sale a gas appliance or fittings referred to in [regulation 65](#DLM2359600) without complying with this regulation.
 
 SR 1993/76 [r 15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 66(3): amended, on 31 July 2014, by [regulation 19](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6154611) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 - Regulation 66(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 66(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -2107,6 +2183,22 @@ SR 1993/76 [r 15B](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - Regulation 67(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 67(f): amended, on 10 November 2011, by [regulation 19(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981437) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 67(g): amended, on 10 November 2011, by [regulation 19(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981437) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+
+</details>
+
+<a id="DLM6228479"></a>
+
+#### 67A Validity of supplier declaration
+
+A supplier declaration made and published under [regulation 66](#DLM2359602) continues to be valid for the gas appliance or fittings to which it relates unless—
+
+- (a) there has been a material change to the gas appliance or fittings; or
+- (b) there has been a material modification in the product specification for the gas appliance or fittings; or
+- (c) the certification for the gas appliance or fittings has been withdrawn.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 67A: inserted, on 31 July 2014, by [regulation 20](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153580) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 
 </details>
 
@@ -2154,12 +2246,12 @@ SR 1993/76 [r 15C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) *\[Revoked\]*
 
-(2) Every person who installs a gas appliance or fittings in relation to which a supplier declaration is required to be published on the Internet site must, before installing the appliance or fittings,—
+(2) Every person who installs a gas appliance or fittings in relation to which a supplier declaration is required to be published on the Internet site must, before installing the appliance or fittings, verify that—
 
-- (a) ensure that the appliance or fittings are labelled in accordance with [regulation 72](#DLM2359610); and
-- (b) if they are not, ensure that a supplier declaration relating to the appliance or fittings is so published.
+- (a) the appliance or fittings are labelled in accordance with [regulation 72](#DLM2359610); or
+- (b) a supplier declaration relating to the appliance or fittings has been published on the Internet site.
 
-(3) *\[Revoked\]*
+(3) Subclause (2) applies to any gas appliance or fittings to which [regulation 54](#DLM2816539) applies.
 
 (4) Every person who installs a declared article in relation to which a supplier declaration is required to be published on the Internet site must, before installing the declared article, ensure that a supplier declaration relating to the declared article is published.
 
@@ -2171,7 +2263,8 @@ SR 1993/76 [r 15F](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - Regulation 70 heading: amended, on 10 November 2011, by [regulation 20(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981438) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 70(1): revoked, on 10 November 2011, by [regulation 20(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981438) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
-- Regulation 70(3): revoked, on 10 November 2011, by [regulation 20(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981438) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 70(2): replaced, on 31 July 2014, by [regulation 21(1)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153582) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+- Regulation 70(3): replaced, on 31 July 2014, by [regulation 21(2)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153582) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 - Regulation 70(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 70(5): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -2192,6 +2285,8 @@ SR 1993/76 [r 15F](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (e) a gas safety compliance label (if the gas appliance is required by [regulation 72](#DLM2359610) to have one); and
 - (f) the make and either the model or the model number of the gas appliance.
 
+(1A) However, used appliances other than imported used appliances do not have to be marked with the information required by subclause (1)(a), (e), and (f).
+
 (2) However, liquified petroleum gas appliances connected to disposable canisters and simple burners of less than 1 kilowatt rating (for example, Bunsen burners and ring burners) do not have to be marked with the information specified in subclause (1)(c) and (d).
 
 (3) Every person commits an offence and is liable on conviction to a level 2 penalty who sells or offers for sale a gas appliance that is not marked in accordance with this regulation.
@@ -2208,6 +2303,7 @@ SR 1993/76 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Regulation 71(1)(b): amended, on 10 November 2011, by [regulation 21(3)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981439) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 71(1)(e): substituted, on 10 November 2011, by [regulation 21(4)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981439) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 71(1)(f): substituted, on 10 November 2011, by [regulation 21(4)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981439) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 71(1A): inserted, on 31 July 2014, by [regulation 22](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153584) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 - Regulation 71(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 71(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -2217,7 +2313,12 @@ SR 1993/76 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 72 Gas safety compliance labels for gas appliances and specified fittings
 
-(1) Every person who supplies or installs a new gas appliance or new specified fittings to which [regulation 54](#DLM2816539) applies must ensure that the appliance or fittings are labelled with a gas safety compliance label before that person supplies or installs the gas appliance or specified fittings in New Zealand.
+(1) Every person who manufactures or imports new gas appliances or new specified fittings to which regulation 54 applies must ensure that they are each labelled with a gas safety compliance label before they are available for supply in New Zealand.
+
+(1A) Every person who supplies or installs a new gas appliance or new specified fittings to which [regulation 54](#DLM2816539) applies must, before supplying or installing the appliance or fittings, check that—
+
+- (a) it is labelled with a gas safety compliance label; or
+- (b) a supplier declaration relating to the appliance or fittings has been published on the Internet site.
 
 (2) A gas safety compliance label—
 
@@ -2242,7 +2343,8 @@ SR 1993/76 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
-- Regulation 72(1): amended, on 10 November 2011, by [regulation 22(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981440) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 72(1): replaced, on 31 July 2014, by [regulation 23](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6154613) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+- Regulation 72(1A): inserted, on 31 July 2014, by [regulation 23](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6154613) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 - Regulation 72(2)(a): substituted, on 10 November 2011, by [regulation 22(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981440) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 72(2)(b): revoked, on 10 November 2011, by [regulation 22(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981440) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 72(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
@@ -2289,6 +2391,8 @@ SR 1993/76 [r 15D](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) the appliance or fittings are safe in all reasonably foreseeable circumstances before the appliance or fittings are returned to service; and
 - (b) the appliance complies with the technical requirements of NZS 5266.
 
+(1A) For the purpose of subclause (1)(b), the technical requirements of section 4 of NZS 5266 apply to all appliances, despite anything to the contrary in NZS 5266.
+
 (2) Without limiting subclause (1), a gas appliance or fittings are unsafe if—
 
 - (a) they have a gas leakage; or
@@ -2303,6 +2407,7 @@ SR 1993/76 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Regulation 74(1)(b): amended, on 10 November 2011, by [regulation 23(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981441) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 74(1A): inserted, on 31 July 2014, by [regulation 24](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6154614) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 - Regulation 74(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 74(4): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 74(4): amended, on 10 November 2011, by [regulation 23(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981441) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
@@ -2311,23 +2416,47 @@ SR 1993/76 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM2359614"></a>
 
-#### 75 Responsibility of persons hiring or leasing gas appliances, fittings, and gas installations
+#### 75 Responsibilities of persons hiring or leasing out gas appliances, fittings, or gas installations or property or premises containing them
 
-(1) Every person who hires or leases out, or who offers to hire or lease out, any gas appliance, fittings, or gas installation must take all practicable steps to ensure that, before hiring, leasing, or offering to hire or lease them out,—
+(1) Every person who hires or leases out any gas appliance, fittings, or gas installation or any property or premises containing a gas appliance, fittings, or gas installation must—
 
-- (a) the appliance, fittings, or installation are in a safe condition and are complete with any safety accessory (for example, a fireguard); and
-- (b) any instructions to ensure the safe use of the appliance, fittings, or installation are provided and are practical and suitable for the safe use of the appliance, fittings, or installation.
+- (a) take all practicable steps to ensure that the gas appliance, fittings, or gas installation is safe at the commencement of the hire or lease; and
+- (b) ensure that the gas appliance, fittings, or gas installation is accompanied by instructions for its safe use, including information on any maintenance or ongoing safety inspections that are required.
 
-(2) Every person commits an offence and is liable on conviction to a level 2 penalty who hires or leases out, or offers to hire or lease out, any gas appliance, fittings, or gas installation knowing that this regulation has not been complied with, or being reckless as to that matter.
+(2) For the purpose of subclause (1)(a),—
 
-SR 1993/76 [r 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+- (a) a gas appliance, fittings, or gas installation is deemed safe for the purposes of hire or lease at the commencement of its hire or lease if it is assessed as not unsafe under NZS 5256:
+- (b) a gas appliance, fittings, or gas installation contained in property or premises for hire or lease is deemed safe for the purposes of hire or lease at the commencement of the hire or lease if it is assessed as not unsafe under NZS 5255.
+
+(3) Every person commits an offence and is liable on conviction to a level 2 penalty who hires or leases out, or offers to hire or lease out, any gas appliance, fittings, or gas installation or premises or property containing a gas appliance, fittings, or gas installation knowing that this regulation has not been complied with, or being reckless as to that matter.
+
+(4) This regulation does not apply to the hiring or leasing out by a landlord of residential premises containing a gas appliance, fittings, or gas installation.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 75(1): amended, on 10 November 2011, by [regulation 24(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981442) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
-- Regulation 75(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
-- Regulation 75(2): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
-- Regulation 75(2): amended, on 10 November 2011, by [regulation 24(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981442) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 75: replaced, on 31 July 2014, by [regulation 25](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153586) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+
+</details>
+
+<a id="DLM6228800"></a>
+
+#### 75A Responsibilities of landlords for gas appliances, fittings, and gas installations at rented residential premises
+
+(1) A landlord of residential premises must not provide any gas appliance, fittings, or gas installation under or in connection with a residential tenancy if the gas appliance, fittings, or gas installation is unsafe.
+
+(2) A landlord of residential premises must not allow any person to use a gas appliance, fittings, or gas installation provided by the landlord under or in connection with a residential tenancy if the gas appliance, fittings, or gas installation is unsafe.
+
+(3) For the purposes of subclauses (1) and (2), a gas appliance, fittings, or gas installation is deemed safe for the purposes of the residential tenancy at the commencement of the tenancy if it is assessed as not unsafe under NZS 5255.
+
+(4) A landlord of residential premises must provide the occupier with adequate instructions for the safe use of any gas appliance, fittings, or gas installation provided under or in connection with a residential tenancy.
+
+(5) A landlord commits an offence and is liable on conviction to a level 2 penalty who provides a gas appliance, fittings, or gas installation under or in connection with a residential tenancy, or allows another person to use a gas appliance, fittings, or gas installation that is provided under or in connection with a residential tenancy, knowing that, or being reckless as to whether, the gas appliance, fittings, or gas installation is unsafe.
+
+(6) In this regulation and [regulation 75](#DLM2359614), **landlord** has the meaning given to it in [section 2(1)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM94283) of the Residential Tenancies Act 1986.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 75A: inserted, on 31 July 2014, by [regulation 25](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153586) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 
 </details>
 
@@ -2956,6 +3085,20 @@ Gas Regulations 1993
 
 </details>
 
+<a id="DLM6228806"></a>
+
+#### 96A Transitional provision relating to gas installation standard AS/NZS 5601.2010
+
+(1) The New Zealand Standard known as AS/NZS 5601:2010 continues in force and has effect until 31 December 2015 despite the repeal of that standard by the [Gas (Safety and Measurement) Amendment Regulations 2014](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153592).
+
+(2) Until 31 December 2015, a gas installation does not fail to be a gas installation by reason only that it does not meet the requirement for double pole switching in clause 6.2.8(c) of AS/NZS 5261.1 2010 or clause 2.14(c) of AS/NZS 5601.2.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 96A: inserted, on 31 July 2014, by [regulation 26](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153588) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+
+</details>
+
 <a id="DLM2359680"></a>
 
 #### 97 Transitional provision about repair of gas appliances made and installed before 1985
@@ -3057,7 +3200,13 @@ The revocation of the Gas Regulations 1993 does not affect the validity of any c
 
 [r 3](#DLM2359507)
 
-<a id="DLM2359683"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 1: replaced, on 31 July 2014, by [regulation 27](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153546) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+
+</details>
+
+<a id="DLM6228810"></a>
 
 ### Gas codes of practice
 
@@ -3066,42 +3215,37 @@ The revocation of the Gas Regulations 1993 does not affect the validity of any c
 |  |  |
 | GCP 2 | New Zealand Gas Code of Practice for Maintenance and Safety of CNG Refuelling Stations (NZ GCP 2:1993) issued by the Secretary on 2 February 1993, and approved by the Minister of Energy on 18 March 1993 |
 
-<a id="DLM2359685"></a>
+<a id="DLM6228812"></a>
 
 ### Official standards
 
 | **Abbreviations used in regulations** | **Full title** |
 | --- | --- |
 | AS/NZS 4645 | New Zealand Standard known as AS/NZS 4645:2008 (Gas distribution networks Parts 1, 2, and 3) including Amendments 1, 2, and A |
-| AS/NZS 5601.2010 | New Zealand Standard known as AS/NZS 5601:2010 (Gas installations Parts 1 and 2) |
-| AS/NZS 60079.10.1:2009 | New Zealand Standard known as AS/NZS 60079.10.1:2009 (Explosive atmospheres—Classification of areas—Explosive gas atmospheres) |
+| AS/NZS 5601.1–2013 | New Zealand Standard known as AS/NZS 5601.1:2013 (Gas installations—Part 1: General installations) |
+| AS/NZS 5601.2–2013 | New Zealand Standard known as AS/NZS5601.2:2013 (Gas installations—Part 2: LP Gas installations in caravans and boats for non-propulsive purposes) |
+| AS/NZS 60079.10.1:2009 | New Zealand Standard known as AS/NZS 60079.10.1:2009 (Explosive atmospheres—Classification of areas—Explosive gas atmospheres) including amendment 1 |
 | AS/NZS 60079.10.2:2011 | New Zealand Standard known as AS/NZS 60079.10.2:2011 (Explosive atmospheres—Classification of areas—Combustible dust atmospheres) |
 | ISO/IEC Guide 67:2004 | International Organization for Standardization Standard known as ISO/IEC Guide 67:2004 (Conformity assessment—Fundamentals of product certification) |
-| ISO 17020 | International Organization for Standardization Standard known as ISO/IEC 17020:1998 (General criteria for the operation of various types of bodies performing inspection) |
-| ISO 17025 | International Organization for Standardization Standard known as ISO/IEC 17025:2005 (General requirements for the competence of testing and calibration laboratories) |
-| NZS 5255 | New Zealand Standard known as NZS 5255 (Int):2011 (Safety verification of existing gas installations) |
+| AS/NZS ISO/IEC 17020 | International Organization for Standardization Standard known as ISO/IEC 17020:2013 (Conformity assessment—Requirements for the operation of various types of bodies performing inspection) |
+| AS/NZS ISO/IEC 17025 | International Organization for Standardization Standard known as ISO/IEC 17025:2005 (General requirements for the competence of testing and calibration laboratories) |
+| NZS 5255 | New Zealand Standard known as NZS 5255:2014 (Safety verification of existing gas installations) |
+| NZS 5256 | New Zealand Standard known as NZS 5256:2014 (Verification of safety of gas appliances) |
 | NZS 5258 | New Zealand Standard known as NZS 5258:2003 (Gas distribution networks) subject to the variation that references in this standard to AS/NZS 1596:2002 (Storage and handling of LP gas) must be read as references to AS/NZS 1596:2008 (Storage and handling of LP gas) |
 | NZS 5259 | New Zealand Standard known as NZS 5259:2004 (Gas measurement) |
-| NZS 5261 | New Zealand Standard known as NZS 5261:2003 (Gas installation) |
-| NZS 5262 | New Zealand Standard known as NZS 5262:2003 (Gas appliance safety) |
 | NZS 5263 | New Zealand Standard known as NZS 5263:2003 (Gas detection and odorisation) |
-| NZS 5266 | New Zealand Standard known as NZS 5266 (Int):2011 (Safety of gas appliances) |
+| NZS 5266 | New Zealand Standard known as NZS 5266 (Int):2012 (Safety of gas appliances) |
 | NZS 5425.1 | New Zealand Standard known as NZS 5425.1:1994 (Code of practice for CNG compressor and refuelling stations—on site storage and location of equipment) |
 | NZS 5425.2 | New Zealand Standard known as NZS 5425.2:1996 (Code of practice for CNG compressor and refuelling stations—compressor equipment) |
 | NZS 5425.3 | New Zealand Standard known as NZS 5425.3 (Code of practice for CNG compressor and refuelling stations—metering devices) |
 | NZS 5425.4 | New Zealand Standard known as NZS 5425.4:1994 (Code of practice for CNG compressor and refuelling stations—CNG trickle-fill stations on commercial and industrial premises) |
-| NZS 5428 | New Zealand Standard known as NZS 5428:2006 (LPG installations for non-propulsive purposes in caravans and boats) |
 | NZS 5435 | New Zealand Standard known as NZS 5435:1996 (Specification for liquefied petroleum gas (LPG)) |
 | NZS 5442 | New Zealand Standard known as NZS 5442:2008 (Specification for reticulated natural gas) |
 | NZS 7901 | New Zealand Standard known as NZS 7901:2008 (Electricity and gas industries—safety management systems for public safety) |
-| NZS/AS 3645:2010 | New Zealand Standard known as NZS/AS 3645:2010 (Essential requirements for gas equipment Part 1 and Part 2) |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1: amended, on 1 July 2013, by [regulation 16](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751544) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
-- Schedule 1: amended, on 10 November 2011, by [regulation 32](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981450) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
-
-</details>
+| NZS/AS 3645 | New Zealand Standard known as NZS/AS 3645:2012 (Essential requirements for gas equipment Part 1 and Part 2) |
+| CSA 22.2.46:2013 | Canadian Standards Association standard known as CSA 22.2.46:2013 (Electric air heaters) |
+| UL 499 Ed.13 (2005) | UL Standard known as UL 499 Ed.13(2005)—Safety Electric Heating Appliances |
+| UL 130 Ed.13 (2011) | UL Standard known as UL 130 Ed.13 (2011)—Standard for Electric Heating Pads |
 
 <a id="DLM2359687"></a>
 
@@ -3339,91 +3483,107 @@ Further information about infringement offences and fees is contained in [sectio
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2A: inserted, on 10 November 2011, by [regulation 33](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981451) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Schedule 2A: replaced, on 31 July 2014, by [regulation 28](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153548) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 
 </details>
 
-<a id="DLM4169214"></a>
+<a id="DLM6228818"></a>
 
 #### 1 Bodies that may certify gas appliances and specified fittings
 
-The following bodies may certify gas appliances and specified fittings for the purposes of [regulation 54(3)](#DLM2816539):
+The following bodies may certify gas appliances and specified fittings for the purposes of regulation 54(3):
 
 - (a) a body that is working within either of the following certification regimes:
   - (i) EU Directive 2009/142/EC:
-  - (ii) until 1 July 2013, EU Directive 90/396/ECC:
+  - (ii) for appliances that are not overed by EU Directive 2009/142/EC, EU Directive 90/396/ECC:
 - (b) Canadian Standards Association:
 - (c) Underwriters Laboratories:
 - (d) SAI Global Certification Services Pty Ltd (trading as SAI Global):
 - (e) IAPMO R & T Oceana Pty Ltd:
 - (f) Australian Gas Association:
-- (g) a body accredited by the Joint Accreditation System of Australia and New Zealand (JAS-ANZ) and with a scope that includes NZS/AS 3645:2010 Part 2.
+- (g) Global-Mark Pty Ltd:
+- (h) a body accredited by the Joint Accreditation System of Australia and New Zealand (JAS-ANZ) and with a scope that includes NZS/AS 3645:2010 Part 2.
 
-<a id="DLM4169215"></a>
+<a id="DLM6228819"></a>
 
 #### 2 Standards and conditions applying to certification by bodies working within EU Directive 2009/142/EC or EU Directive 90/396/ECC
 
-(1) This clause applies to a gas appliance or specified fittings certified by a body that is working within either of the following certification regimes:
+(1) This clause applies to a gas appliance or specified fittings certified by a body that is working within the certification regime of—
 
-- (a) EU Directive 2009/142/EC:
-- (b) until 1 July 2013, EU Directive 90/396/ECC.
+- (a) EU Directive 2009/142/EC; or
+- (b) EU Directive 90/396/ECC, in the case of appliances not covered by EU Directive 2009/142/EC.
 
-(2) The appliance or fittings must be certified to the standard specified in subclause (4), subject to the following conditions:
+(2) The appliance or fittings must be certified to the standard specified in subclause (7), subject to the following conditions:
 
 - (a) an appliance incorporating electrical equipment with a low voltage external supply must be tested for gas safety compliance using a supply of 230 volts, 50 Hz (nominal):
-- (b) an LPG appliance, other than an appliance for use with non-refillable cartridges, must be certified to Group I<sub>3B/P</sub> 30 or I<sub>3B/P</sub> 28-30:
-- (c) a natural gas appliance must be certified to Group I<sub>2H</sub>:
+- (b) an LPG appliance, other than an appliance for use with non-refillable cartridges, must be certified to Category I<sub>3B/P</sub> 30 or I<sub>3B/P</sub> 28-30:
+- (c) a natural gas appliance must be certified to Category I<sub>2H</sub>:
 - (d) a cabinet heater must be fitted with a label and notice that complies with Appendices 1 and 2 of NZS/AS 3645.
 
-(3) In subclause (4),—
+(3) An appliance is deemed to have been certified to an EN standard specified in subclause (7) if the appliance has been certified to a published national standard.
 
-**standard A** means BS EN 30-1-1:2008 Domestic cooking appliances burning gas. Safety. General
+(4) In subclause (3), **published national standard** means a standard published by a national standardisation body that is a member of the Committee of European Standards (CEN) as being the national implementation of the relevant EN standard.
 
-**standard B** means BS EN 203-1:2005 + A1:2008 Gas heated catering equipment. General safety rules.
+(5) An appliance that is deemed to be certified to an EN standard specified in subclause (7) is subject to—
 
-(4) The applicable standards are as follows:
+- (a) the conditions set out in subclause (2); and
+- (b) the condition that the appliance include instructions in English for its installation and use.
 
-| **Appliance and/or fittings type** | **Applicable standard** |
-| --- | --- |
-| Absorption refrigerators | EN 732:1998 Specifications for dedicated liquefied petroleum gas appliances—Absorption refrigerators |
-| Appliances having a glass ceramic hotplate | Standard A in conjunction with BS EN 30-1-3:2003 Domestic cooking appliances burning gas. Safety. Appliances having a glass ceramic hotplate |
-| Appliances having forced-convection ovens and/or grills | Standard A in conjunction with BS EN 30-1-2:1999 Domestic cooking appliances burning gas. Safety. Appliances having forced-convection ovens and/or grills |
-| Appliances having 1 or more burners with an automatic burner control system | Standard A in conjunction with BS EN 30-1-4:2002 Domestic cooking appliances burning gas. Safety. Appliances having one or more burners with an automatic burner control system |
-| Gas-fired instantaneous water heaters | BS EN 26:1998 Gas fired instantaneous water heaters for the production of domestic hot water, fitted with atmospheric burners |
-| Gas-fired storage water heaters | BS EN 89:2000 Gas-fired storage water heaters for the production of domestic hot water |
-| Boiling pans | Standard B in conjunction with BS EN 203-2-3:2005 Gas heated catering equipment. Specific requirements. Boiling pans |
-| Brat pans and paella cookers | Standard B in conjunction with BS EN 203-2-8:2005 Gas heated catering equipment. Specific requirements. Brat pans and paella cookers |
-| Chargrills | Standard B in conjunction with BS EN 203-2-10:2007 Gas heated catering equipment. Specific requirements. Chargrills |
-| Decorative fuel-effect gas appliances | BS EN 509:2000 Decorative fuel-effect gas appliances |
-| Dedicated liquefied petroleum gas appliances | BS EN 497:1998 Specification for dedicated liquefied petroleum gas appliances. Multi-purpose boiling burners for outdoor use |
-| Domestic combination hot water and central heating boilers | BS EN 625:1995 Gas fired central heating boilers. Specific requirements for the domestic hot water operation of combination boilers of nominal heat input not exceeding 70 kW |
-| Domestic flueless space heaters, including cabinet heaters | BS EN 449:2002 + A1:2007 Specification for dedicated liquefied petroleum gas appliances. Domestic flueless space heaters (including diffusive catalytic combustion heaters) |
-| Fryers | Standard B in conjunction with BS EN 203-2-4:2005 Gas heated catering equipment. Specific requirements. Fryers |
-| Fuel cell gas heating appliances | BS EN 50465:2008 Gas appliances. Fuel cell gas heating appliance. Fuel cell gas heating appliance of nominal heat input inferior or equal to 70 kW |
-| Gas-fired absorption and adsorption air-conditioning and/or heat pump appliances | BS EN 12309-1:2000 Gas-fired absorption and adsorption air-conditioning and/or heat pump appliances with a net heat input not exceeding 70 kW. Safety |
-| Gas-fired central heating boilers of nominal heat input exceeding 70 kW, but not exceeding 300 kW | BS EN 656:2000 Gas-fired central heating boilers. Type B boilers of nominal heat input exceeding 70 kW, but not exceeding 300 kW |
-| Gas-fired central heating boilers of nominal heat input not exceeding 70 kW | BS EN 483:1999 + A4:2007 Gas-fired central heating boilers. Type C boilers of nominal heat input not exceeding 70 kW. |
-| Gas-fired central heating boilers with a nominal heat input not exceeding 70 kW | BS EN 677:1998 Gas-fired central heating boilers. Specific requirements for condensing boilers with a nominal heat input not exceeding 70 kW |
-| Gas-fired overhead luminous radiant heaters | BS EN 419-1:2009 Non-domestic gas-fired overhead luminous radiant heaters. Safety |
-| Gas-fired type B tumble dryers | BS EN 12752-1:1999 Gas-fired type B tumble dryers of nominal heat input not exceeding 20 kW. Safety |
-| Hot water heaters for beverage | Standard B in conjunction with BS EN 203-2-6:2005 Gas heated catering equipment. Specific requirements. Hot water heaters for beverage |
-| Independent gas-fired convection heaters | BS EN 1266:2002 Independent gas-fired convection heaters incorporating a fan to assist transportation of combustion air and/or flue gases |
-| Independent gas-fired flueless space heaters | BS EN 14829:2007 Independent gas-fired flueless space heaters for nominal heat input not exceeding 6 kW |
-| Independent hotplates, including those incorporating a grill for outdoor use | BS EN 484:1998 Specification for dedicated liquefied petroleum gas appliances. Independent hotplates, including those incorporating a grill for outdoor use |
-| Mobile and portable non-domestic forced convection direct fired air heaters | BS EN 1596:1998 Specification for dedicated liquefied petroleum gas appliances. Mobile and portable non-domestic forced convection direct fired air heaters |
-| Non-domestic direct gas-fired forced convection air heaters for space heating | BS EN 525:2009 Non-domestic direct gas-fired forced convection air heaters for space heating not exceeding a net heat input of 300 kW |
-| Open burners and wok burners | Standard B in conjunction with BS EN 203-2-1:2005 Gas heated catering equipment. Specific requirements. Open burners and wok burners |
-| Ovens | Standard B in conjunction with BS EN 203-2-2:2006 Gas heated catering equipment. Specific requirements. Ovens |
-| Parasol patio heaters. Flueless radiant heaters for outdoor or amply ventilated area use | BS EN 14543:2005 + A1:2007 Specification for dedicated liquefied petroleum gas appliances. Parasol patio heaters. Flueless radiant heaters for outdoor or amply ventilated area use |
-| Pasta cookers | Standard B in conjunction with BS EN 203-2-11:2006 Gas heated catering equipment. Specific requirements. Pasta cookers |
-| Portable vapour pressure liquefied petroleum gas appliances | BS EN 521:2006 Specifications for dedicated liquefied petroleum gas appliances. Portable vapour pressure liquefied petroleum gas appliances |
-| Room sealed LPG space heating equipment for installation in vehicles and boats | EN 624:2000 Specification for dedicated LPG appliances—Room sealed LPG space heating equipment for installation in vehicles and boats, including EN 624:2000/A2:2007 |
-| Room sealed storage water heaters for the production of sanitary hot water using LPG for vehicles and boats | EN 15033:2006 Room sealed storage water heaters for the production of sanitary hot water using LPG for vehicles and boat, including EN 15033:2006/AC:2008 |
-| Salamanders and rotisseries | Standard B in conjunction with BS EN 203-2-7:2007 Gas heated catering equipment. Specific requirements. Salamanders and rotisseries |
-| Single burner gas-fired overhead radiant tube heaters | BS EN 416-1:2009 Single burner gas-fired overhead radiant tube heaters for non-domestic use. Safety |
-| Solid tops, warming plates, and griddles | Standard B in conjunction with BS EN 203-2-9:2005 Gas heated catering equipment. Specific requirements. Solid tops, warming plates and griddles |
+(6) In subclause (7),—
 
-<a id="DLM4169221"></a>
+**standard A** means EN 30-1-1:2008 + A3:2013 Domestic cooking appliances burning gas. Safety. General
+
+**standard B** means EN 203-1:2005 + A1:2008 Gas heated catering equipment. General safety rules.
+
+(7) The applicable standards are as follows:
+
+| **Appliance and/or fittings type** |  | **Applicable standard** |
+| --- | --- | --- |
+| Absorption refrigerators |  | EN 732:1998 Specifications for dedicated liquefied petroleum gas appliances—Absorption refrigerators |
+| Appliances having a glass ceramic hotplate |  | Standard A in conjunction with EN 30-1-3:2003 Domestic cooking appliances burning gas. Safety. Appliances having a glass ceramic hotplate |
+|  | EN 30-1-3:2003 + A1:2006 Domestic cooking appliances burning gas—Part 1-3: Safety—Appliances having a glass ceramic hotplate |  |
+| Appliances having forced-convection ovens and/or grills |  | Standard A in conjunction with EN 30-1-2:2012 Domestic cooking appliances burning gas. Safety. Appliances having forced-convection ovens and/or grills |
+| Appliances having 1 or more burners with an automatic burner control system |  | Standard A in conjunction with EN 30-1-4:2012 Domestic cooking appliances burning gas. Safety. Appliances having one or more burners with an automatic burner control system |
+| Gas-fired instantaneous water heaters |  | EN 26:1997 Gas-fired instantaneous water heaters for the production of domestic hot water, fitted with atmospheric burners |
+| Gas-fired storage water heaters |  | EN 89:1999 Gas-fired storage water heaters for the production of domestic hot water |
+| Boiling pans |  | Standard B in conjunction with EN 203-2-3:2005 Gas heated catering equipment Part 2.3. Specific requirements–Boiling pans |
+| Brat pans and paella cookers |  | Standard B in conjunction with EN 203-2-8:2005 Gas heated catering equipment Part 2.8. Specific requirements–Brat pans and paella cookers |
+| Chargrills |  | Standard B in conjunction with EN 203-2-10:2007 Gas heated catering equipment Part 2.10. Specific requirements–Chargrills |
+| Decorative fuel-effect gas appliances |  | EN 509:1999 Decorative fuel-effect gas appliances |
+| Dedicated liquefied petroleum gas appliances |  | EN 497:1997 Specification for dedicated liquefied petroleum gas appliances. Multi-purpose boiling burners for outdoor use |
+| Domestic combination hot water and central heating boilers |  | EN 625:1995 Gas-fired central heating boilers. Specific requirements for the domestic hot water operation of combination boilers of nominal heat input not exceeding 70 kW |
+| Dedicated liquefied petroleum gas appliances |  | EN 498:2012 or, until 30 June 2016, the 1997 standard. Specification for dedicated liquefied petroleum gas appliances |
+| Domestic flueless space heaters, including cabinet heaters |  | EN 449:2002 + A1:2007 Specification for dedicated liquefied petroleum gas appliances. Domestic flueless space heaters (including diffusive catalytic combustion heaters) |
+| Fryers |  | Standard B in conjunction with EN 203-2-4:2005 Gas heated catering equipment. Specific requirements. Fryers |
+| Fuel cell gas heating appliances |  | EN 50465:2008 Gas appliances. Fuel cell gas heating appliance. Fuel cell gas heating appliance of nominal heat input inferior or equal to 70 kW |
+| Gas-fired absorption and adsorption air-conditioning and/or heat pump appliances |  | EN 12309-1:1999 Gas-fired absorption and adsorption air-conditioning and/or heat pump appliances with a net heat input not exceeding 70 kW. Safety |
+| Gas-fired central heating boilers of nominal heat input exceeding 70 kW, but not exceeding 300 kW |  | EN 656:1999 A1:2006 Gas-fired central heating boilers. Type B boilers of nominal heat input exceeding 70 kW, but not exceeding 300 kW |
+|  | EN 15502-2-1:2012 |  |
+| Gas-fired central heating boilers of nominal heat input not exceeding 70 kW |  | EN 483:1999 + A4:2007 Gas-fired central heating boilers. Type C boilers of nominal heat input not exceeding 70 kW |
+| Gas-fired central heating boilers with a nominal heat input not exceeding 70 kW |  | EN 677:1998 Gas-fired central heating boilers. Specific requirements for condensing boilers with a nominal heat input not exceeding 70 kW |
+| Gas-fired overhead luminous radiant heaters |  | EN 419-1:2009 Non-domestic gas-fired overhead luminous radiant heaters. Safety |
+| Gas-fired type B tumble dryers |  | EN 12752-1:1999 Gas-fired type B tumble dryers of nominal heat input not exceeding 20 kW. Safety |
+| General domestic cooking appliances |  | EN 30-1-1:2008 + A3:2013 Domestic cooking appliances burning gas—Part 1-1: Safety—General |
+| General gas heated catering equipment |  | EN 203-1:2005 + A1:2008 Gas heated catering equipment—Part 1: General safety rules |
+| Hot water heaters for beverage |  | Standard B in conjunction with EN 203-2-6:2005 Gas heated catering equipment. Specific requirements |
+| Independent gas-fired convection heaters |  | EN 1266:2002 Independent gas-fired convection heaters incorporating a fan to assist transportation of combustion air and/or flue gases |
+| Independent gas-fired flueless space heaters |  | EN 14829:2007 Independent gas-fired flueless space heaters for nominal heat input not exceeding 6 kW |
+| Independent gas-fired convection heaters |  | EN 613:2000 Independent gas-fired convection heaters |
+| Independent hotplates, including those incorporating a grill for outdoor use |  | EN 484:1997 Specification for dedicated liquefied petroleum gas appliances. Independent hotplates, including those incorporating a grill for outdoor use |
+| Mobile and portable non-domestic forced convection direct fired air heaters |  | EN 1596:1998 Specification for dedicated liquefied petroleum gas appliances. Mobile and portable non-domestic forced convection direct fired air heaters |
+| Non-domestic direct gas-fired forced convection air heaters for space heating |  | EN 525:2009 Non-domestic direct gas-fired forced convection air heaters for space heating not exceeding a net heat input of 300 kW |
+| Open burners and wok burners |  | Standard B in conjunction with EN 203-2-1:2005 Gas heated catering equipment. Specific requirements. Open burners and wok burners |
+| Ovens |  | Standard B in conjunction with EN 203-2-2:2006 Gas heated catering equipment. Specific requirements. Ovens |
+| Parasol patio heaters. Flueless radiant heaters for outdoor or amply ventilated area use |  | EN 14543:2005 + A1:2007 Specification for dedicated liquefied petroleum gas appliances. Parasol patio heaters. Flueless radiant heaters for outdoor or amply ventilated area use |
+| Pasta cookers |  | Standard B in conjunction with EN 203-2-11:2006 Gas heated catering equipment. Specific requirements. Pasta cookers |
+| Portable vapour pressure liquefied petroleum gas appliances |  | EN 521:2006 Specifications for dedicated liquefied petroleum gas appliances. Portable vapour pressure liquefied petroleum gas appliances |
+| Room sealed LPG space heating equipment for installation in vehicles and boats |  | EN 624:2011 Specification for dedicated LPG appliances—Room sealed LPG space heating equipment for installation in vehicles and boats |
+| Room sealed storage water heaters for the production of sanitary hot water using LPG for vehicles and boats |  | EN 15033:2006 Room sealed storage water heaters for the production of sanitary hot water using LPG for vehicles and boats |
+| Salamanders and rotisseries |  | Standard B in conjunction with EN 203-2-7:2007 Gas heated catering equipment. Specific requirements. Salamanders and rotisseries |
+| Single burner gas-fired overhead radiant tube heaters |  | EN 416-1:2009 Single burner gas-fired overhead radiant tube heaters for non-domestic use. Safety |
+| Solid tops, warming plates, and griddles |  | Standard B in conjunction with EN 203-2-9:2005 Gas heated catering equipment. Specific requirements. Solid tops, warming plates and griddles |
+
+<a id="DLM6228826"></a>
 
 #### 3 Standards and conditions applying to certification by Canadian Standards Association or Underwriters Laboratories
 
@@ -3443,104 +3603,153 @@ The following bodies may certify gas appliances and specified fittings for the p
 
 (3) The applicable standards are as follows:
 
-| **Appliance and/or fittings type** | **Applicable standard** |
-| --- | --- |
-| Gas clothes dryers | ANSI Z21.5.1-2006/CSA 7.1-2006 American National Standard/CSA Standard For Gas Clothes Dryers, Volume I Type 1 Clothes Dryers, including ANSI Z21.5.1a-2007/CSA 7.1a-2007 |
-| Gas-fired low-intensity infrared heaters | ANSI Z83.20-2008/CSA 2.34-2008 American National Standard/CSA Standard For Gas-Fired Low-Intensity Infrared Heaters, including ANSI Z83.20a-2010/CSA 2.34a-2010 |
-| Gas-fired low pressure steam and hot water boilers | ANSI Z21.13-2010/CSA 4.9-2010 American National Standard/CSA Standard For Gas-fired Low Pressure Steam And Hot Water Boilers, including ANSI Z21.13a-2010/CSA 4.9a-2010 |
-| Gas-fired outdoor infrared patio heaters | ANSI Z83.26-2007/CSA 2.37-2007 American National Standard/CSA Standard For Gas-Fired Outdoor Infrared Patio Heaters, including ANSI Z83.26a-2008/CSA 2.37a-2008 |
-| Gas storage water heaters with input ratings of 75,000 BTU per hour or less | ANSI Z21.10.1-2009/CSA 4.1-2009 American National Standard/CSA Standard for Gas Water Heaters, Volume I, Storage Water Heaters With Input Ratings Of 75,000 BTU Per Hour Or Less, including ANSI Z21.10.1a-2009/CSA 4.1a-2009 |
-| Gas-fired unvented room heaters | ANSI Z21.11.2-2007 American National Standard For Gas-Fired Room Heaters, Volume II, Unvented Room Heaters, including ANSI Z21.11.2a-2008 and ANSI Z21.11.2b-2010 |
-| Gas-fired waterless toilets | CGA 5.2–1971 Gas-Fired Waterless Toilets |
-| Gas food service equipment | ANSI Z83.11-2006/CSA 1.8-2006 American National Standard/CSA Standard For Gas Food Service Equipment, including ANSI Z83.11a-2007/CSA 1.8a-2007 and ANSI Z83.11b-2009/CSA 1.8b-2009 |
-| Household cooking gas appliances | ANSI Z21.1-2010 American National Standard For Household Cooking Gas Appliances, including ANSI Z21.1a-2011 |
-| Outdoor cooking gas appliances | ANSI Z21.58-2007/CSA 1.6-2007 American National Standard/CSA Standard For Outdoor Cooking Gas Appliances, including ANSI Z21.58a-2008/CSA 1.6a-2008 |
-| Outdoor cooking specialty gas appliances | ANSI Z21.89-2007/CSA 1.18-2007 American National Standard/CSA Standard For Outdoor Cooking Specialty Gas Appliances, including ANSI Z21.89a-2008/CSA 1.18a-2008 |
-| Portable type gas camp stoves | ANSI Z21.72-2000/CSA 11.2-2000 American National Standard/CSA Standard For Portable Type Gas Camp Stoves, including ANSI Z21.72a-2001/CSA 11.2a-2001 and ANSI Z21.72b-2002/CSA 11.2b-2002 |
-| Portable type gas camp lights | ANSI Z21.73-2000/CSA 11.1-2000 American National Standard/CSA Standard For Portable Type Gas Camp Lights, including ANSI Z21.73a-2001/CSA 11.1a-2001 and ANSI Z21.73b-2002/CSA 11.1b-2002 |
-| Storage water heaters with input ratings above 75,000 BTU per hour, circulating and instantaneous | ANSI Z21.10.3–2011/CSA 4.3–2011 Gas Water Heaters—Volume III, Storage Water Heaters With Input Ratings Above 75,000 BTU Per Hour, Circulating and Instantaneous |
-| Vented gas fireplaces | ANSI Z21.50-2007/CSA 2.22-2007 American National Standard/CSA Standard For Vented Gas Fireplaces, including ANSI Z21.50a-2008/CSA 2.22a-2008 and ANSI Z21.50b-2009/CSA 2.22b-2009 |
-| Vented gas-fired space heating appliances | ANSI Z21.86-2008/CSA 2.32-2008 American National Standard/CSA Standard For Vented Gas-Fired Space Heating Appliances |
+| **Appliance and/or fittings type** |  | **Applicable standard** |
+| --- | --- | --- |
+| Gas clothes dryers |  | ANSI Z21.5.1-2006/CSA 7.1-2006 American National Standard/CSA Standard For Gas Clothes Dryers, Volume I Type 1 Clothes Dryers, including ANSI Z21.5.1a-2007/CSA 7.1a-2007 |
+| Gas-fired low-intensity infrared heaters |  | ANSI Z83.20-2008/CSA 2.34-2008 American National Standard/CSA Standard For Gas-Fired Low-Intensity Infrared Heaters, including ANSI Z83.20a-2010/CSA 2.34a-2010 and ANSI Z83.20b-2011/CSA 2.34b-2011 Gas-fired low intensity infrared heaters |
+| Gas-fired low pressure steam and hot water boilers |  | ANSI Z21.13-2010/CSA 4.9-2010 American National Standard/CSA Standard For Gas-Fired Low Pressure Steam And Hot Water Boilers, including ANSI Z21.13a-2010/CSA 4.9a-2010, and ANSI Z83.20b-2011/CSA 2.34b-2011 |
+| Gas-fired outdoor infrared patio heaters |  | ANSI Z83.26-2007/CSA 2.37-2007 American National Standard/CSA Standard For Gas-Fired Outdoor Infrared Patio Heaters, including ANSI Z83.26a-2008/CSA 2.37a-2008 |
+| Gas storage water heaters with input ratings above 75,000 BTU per hour |  | ANSI Z21.10.3-2013/ CSA 4.3-2013 Gas Water Heaters—Volume III, Storage Water Heaters With Input Ratings Above 75,000 Btu Per Hour, Circulating and Instantaneous |
+| Gas storage water heaters with input ratings of 75,000 BTU per hour or less |  | ANSI Z21.10.1-2013/CSA 4.1-2013 American National Standard/CSA Standard for Gas Water Heaters With Input Ratings of 75,000 BTU Per Hour or Less |
+|  | Or, until 30 June 2016: ANSI Z21.10.1-2009/CSA 4.1-2009 American National Standard/CSA Standard for Gas Water Heaters, Volume I, Storage Water Heaters With Input Ratings Of 75,000 BTU Per Hour Or Less, including ANSI Z21.10.1a-2009/CSA 4.1a-2009 |  |
+| Gas-fired unvented room heaters |  | ANSI Z21.11.2-2011 American National Standard for Gas-Fired Room Heaters, Volume II, Unvented Room Heaters |
+|  | Or, until 30 June 2016: ANSI Z21.11.2-2007 American National Standard for Gas-fired Room Heaters, Volume II, Unvented Room Heaters, including ANSI Z21.11.2a-2008 and ANSI Z21.11.2b-2010 |  |
+| Gas-fired waterless toilets |  | CGA 5.2-1971 Gas-fired waterless toilets |
+| Gas food service equipment |  | ANSI Z83.11-2006/CSA 1.8-2006 American National Standard/CSA Standard For Gas Food Service Equipment, including ANSI Z83.11a-2007/CSA 1.8a-2007 and ANSI Z83.11b-2009/CSA 1.8b-2009 |
+| Household cooking gas appliances |  | ANSI Z21.1-2010 American National Standard For Household Cooking Gas Appliances, including ANSI Z21.1a-2011, and |
+|  | ANSI Z21.1b-2012 Household cooking gas appliances |  |
+| Outdoor cooking gas appliances |  | ANSI Z21.58-2007/CSA 1.6-2007 American National Standard/CSA Standard For Outdoor Cooking Gas Appliances, including ANSI Z21.58a-2008/CSA 1.6a-2008, and |
+|  | ANSI Z21.58b-2012/CSA 1.6b-2012 Outdoor cooking gas appliances |  |
+| Outdoor cooking specialty gas appliances |  | ANSI Z21.89-2007/CSA 1.18-2007 American National Standard/CSA Standard For Outdoor Cooking Specialty Gas Appliances, including ANSI Z21.89a-2008/CSA 1.18a-2008, and |
+|  | ANSI Z21.89b-2012/CSA 1.18b-2012 Outdoor cooking specialty gas appliances |  |
+| Outdoor decorative gas appliances |  | ANSI Z21.97-2010 Outdoor Decorative Gas Appliances |
+| Portable type gas camp stoves |  | ANSI Z21.72-2011/CSA 11.2-2011 American National Standard/CSA Standard For Portable Type Gas Camp Stoves |
+| Portable type gas camp heaters |  | ANSI Z21.63/CSA 11.3 2011 Portable Type Gas Camp Heaters |
+| Portable type gas camp lights |  | ANSI Z21.73-2011/CSA 11.1-2011 American National Standard/CSA Standard For Portable Type Gas Camp Lights |
+|  | ANSI Z21.73-2000/CSA 11.1-2000 |  |
+|  | Or, until 30 June 2016:<br>American National Standard/CSA Standard For Portable Type Gas Camp Lights, including ANSI Z21.73a-2001/CSA 11.1a-2001 and ANSI Z21.73b-2002/CSA 11.1b-2002 |  |
+| Vented gas fireplace heaters |  | ANSI Z21.88-2009/CSA 2.33-2009 Vented gas fireplace heaters |
+| Vented gas fireplaces |  | ANSI Z21.50-2012/CSA 2.22-2012 American National Standard/CSA Standard For Vented Gas Fireplaces |
+|  | Or, until 30 June 2016:<br>American National Standard/CSA Standard For Vented Gas Fireplaces, including ANSI Z21.50a-2008/CSA 2.22a-2008 and ANSI Z21.50b-2009/CSA 2.22b-2009 |  |
+|  | ANSI Z21.50-2007/CSA 2.22-2007 |  |
+| Vented gas-fired space heating appliances |  | ANSI Z21.86-2008/CSA 2.32-2008 American National Standard/CSA Standard For Vented Gas-Fired Space Heating Appliances |
 
-<a id="DLM4169223"></a>
+<a id="DLM6228828"></a>
 
-#### 4 Standards and conditions applying to certification by SAI Global, IAPMO R & T Oceana, or Australian Gas Association
+#### 4 Standards and conditions applying to certification by SAI Global, IAPMO R & T Oceana, or Australian Gas Association, or Global-Mark Pty Ltd
 
 (1) This clause applies to a gas appliance or specified fittings certified by any one of the following bodies:
 
 - (a) SAI Global Certification Services Pty Ltd (trading as SAI Global):
 - (b) IAPMO R & T Oceana Pty Ltd:
-- (c) Australian Gas Association.
+- (c) Australian Gas Association:
+- (d) Global-Mark Pty Ltd.
 
-(2) The appliance or fittings must be certified to the standard specified in subclause (3), subject to the condition that an LPG appliance, other than an appliance for use with a non-refillable cartridge, must be certified as a universal LPG appliance.
+(2) The appliance or fittings must be certified to the standard specified in subclause (3), subject to the condition that an LPG appliance, other than an appliance for use with a non-refillable cartridge, must be certified as a universal LPG appliance or a New Zealand LPG appliance.
 
 (3) The applicable standards are as follows:
 
-|  |  |
-| --- | --- |
-| **Appliance and/or fittings type** | **Applicable standard** |
-| Atmospheric steamers | AS 4563-2004 Commercial catering gas equipment |
-| Balanced flue convection heaters | AS 4553-2008 Gas space heating appliances |
-| Barbecues, charbroilers and rotisseries | AS 4563-2004 Commercial catering gas equipment |
-| Boilers (central heating and/or water heating) | AS 4552-2005 Gas-fired water heaters for hot water supply and/or central heating |
-| Boiling tables (open and closed top) | AS 4563-2004 Commercial catering gas equipment |
-| Boiling water units | AS 4563-2004 Commercial catering gas equipment |
-| Built-in cookers and ovens | AS 4551-2008 Domestic gas cooking appliances |
-| Camping lanterns | AS 2658-2008 LP Gas—Portable and mobile appliances |
-| Caravan and marine cookers | AS 4551-2008 Domestic gas cooking appliances |
-| Chinese cooking tables | AS 4563-2004 Commercial catering gas equipment |
-| Cookers and barbecues | AS 2658-2008 LP Gas—Portable and mobile appliances |
-| Counter top cookers | AS 4551-2008 Domestic gas cooking appliances |
-| Domestic gas refrigerators | AS 4555-2002 (AG-105-2002) Domestic gas refrigerators |
-| Domestic outdoor gas barbecues | AS 4557-2004 Domestic outdoor gas barbecues |
-| Ducted heaters | AS 4556-2000/AG 106-2000 Indirect gas-fired ducted air-heaters |
-| Duct and unit heaters | AS 4556-2000/AG 106-2000 Indirect gas-fired ducted air-heaters |
-| Elevated cookers | AS 4551-2008 Domestic gas cooking appliances |
-| Equipment for use with refillable cylinders | AS 2658-2008 LP Gas—Portable and mobile appliances |
-| Exterior gas lights | AS 4558-2000/AG 108-2000 Decorative gas log and other fuel effect appliances |
-| Flueless convection heaters | AS 4553-2008 Gas space heating appliances |
-| Flued radiant/convection heaters | AS 4553-2008 Gas space heating appliances |
-| Flueless radiant/convection heaters | AS 4553-2008 Gas space heating appliances |
-| Food warmers including bains marie | AS 4563-2004 Commercial catering gas equipment |
-| Freestanding cookers | AS 4551-2008 Domestic gas cooking appliances |
-| Fryers | AS 4563-2004 Commercial catering gas equipment |
-| Gas boosted solar water heaters | AS 4552-2005 Gas-fired water heaters for hot water supply and/or central heating |
-| Gas laundry dryers | AS 4554-2005 Gas laundry dryers |
-| Gas log fires | AS 4558-2000/AG 108-2000 Decorative gas log and other fuel effect appliances |
-| Gas pool heaters | AS 4560-2004 Gas pool heaters |
-| Hotplates | AS 4551-2008 Domestic gas cooking appliances |
-| Indoor gas lights | AS 4558-2000/AG 108-2000 Decorative gas log and other fuel effect appliances |
-| Industrial and commercial gas-fired appliances | AS 3814-2002/AG 501-2002 Industrial and commercial gas-fired appliances |
-| Instantaneous water heaters | AS 4552-2005 Gas-fired water heaters for hot water supply and/or central heating |
-| LPG mobile industrial direct-fired air heaters | AG 404-1998 Approval requirements for LPG mobile industrial direct fired air heaters |
-| Miscellaneous heaters | AS 4553-2008 Gas space heating appliances |
-| Ovens | AS 4563-2004 Commercial catering gas equipment |
-| Overhead radiant tube gas heaters | AS 4643-2007 Overhead radiant tube gas heaters |
-| Pasta cookers and rethermalizers | AS 4563-2004 Commercial catering gas equipment |
-| Radiant gas heaters for outdoor and non-residential indoor use | AS 4565-2004 Radiant gas heaters for outdoor and non-residential indoor use |
-| Ranges | AS 4563-2004 Commercial catering gas equipment |
-| Salamanders, grillers, and toasters | AS 4563-2004 Commercial catering gas equipment |
-| Solid grill plates and griddles | AS 4563-2004 Commercial catering gas equipment |
-| Space heaters | AS 2658-2008 LP Gas—Portable and mobile appliances |
-| Stockpots and brat pans | AS 4563-2004 Commercial catering gas equipment |
-| Storage water heaters | AS 4552-2005 Gas-fired water heaters for hot water supply and/or central heating |
-| Wall furnaces | AS 4553-2008 Gas space heating appliances |
-| Wall ovens | AS 4551-2008 Domestic gas cooking appliances |
-
-<a id="DLM4169225"></a>
-
-#### 5 Standards applying to certification by bodies accredited by JAS-ANZ (New Zealand regime)
-
-(1) This clause applies to a gas appliance or specified fittings certified by a certification body that is accredited by the Joint Accreditation System of Australia and New Zealand (JAS-ANZ) to certify appliances and fittings to the standards specified in NZS/AS 3645:2010 Part 2.
-
-(2) The appliance or fittings must be certified to the standards specified in NZS/AS 3645:2010 Part 2.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2A clause 2(4): amended, on 1 July 2013, by [regulation 17(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751545) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
-- Schedule 2A clause 3(3): amended, on 1 July 2013, by [regulation 17(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751545) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
-
-</details>
+| **Appliance and/or fittings type** |  | **Applicable standard** |
+| --- | --- | --- |
+| Atmospheric steamers |  | AS 4563-2004 Commercial catering gas equipment |
+|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
+| Balanced flue convection heaters |  | AS 4553-2008 Gas space heating appliances, including AS 4553-2008/Amdt 1-2011 Gas space heating appliances |
+|  | Or NZS/AS 4553(Int).1:2013 Gas space heating appliances—Part 1: Essential safety |  |
+|  | Or, until 30 June 2016: AS 4553-2000 Gas space heating appliances |  |
+| Barbecues, charbroilers and rotisseries |  | AS 4563-2004 Commercial catering gas equipment |
+|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
+| Boilers (central heating and/or water heating) |  | AS 4552-2005 Gas-fired water heaters for hot water supply and/or central heating |
+|  | Or, until 30 June 2016: AS 4552-2000 Gas-fired water heaters for hot water supply and/or central heating |  |
+| Boiling tables (open and closed top) |  | AS 4563-2004 Commercial catering gas equipment |
+|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
+| Boiling water units |  | AS 4563-2004 Commercial catering gas equipment |
+|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
+| Built-in cookers and ovens |  | AS 4551-2008 Domestic gas cooking appliances, including AS 4551-2008/Amdt 1-2009 and AS 4551-2008/Amdt 2-2012 |
+|  | Or, until 30 June 2016: AS 4551-2000 Domestic gas cooking appliances |  |
+| Camping lanterns |  | AS 2658-2008 LP Gas—portable and mobile appliances, including AS 2658-2008/Amdt 1-2009, AS 2658-2008/Amdt 2-2011, and AS 2658-2008/Amdt 3 |
+|  | Or, until 30 June 2016: AS 2658-2003 LP Gas—portable and mobile appliances |  |
+| Caravan and marine cookers |  | AS 4551-2008 Domestic gas cooking appliances |
+|  | Or, until 30 June 2016: AS 4551-2000 Domestic gas cooking appliances |  |
+| Chinese cooking tables |  | AS 4563-2004 Commercial catering gas equipment |
+|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
+| Cookers and barbecues |  | AS 2658-2008 LP Gas—portable and mobile appliances, including AS 2658-2008/Amdt 1-2009, AS 2658-2008/Amdt 2-2011, and AS 2658-2008/Amdt 3 |
+|  | Or, until 30 June 2016: AS 2658-2003 LP Gas—portable and mobile appliances |  |
+| Counter top cookers |  | AS 4551-2008 Domestic gas cooking appliances |
+|  | Or, until 30 June 2016: AS 4551-2000 Domestic gas cooking appliances |  |
+| Domestic gas refrigerators |  | AS 4555-2002 (AG-105-2002) Domestic gas refrigerators, including AS 4555-2002 (AG 105-2002)/Amdt 1-2011 |
+| Domestic outdoor gas barbecues |  | AS 4557-2004 Domestic outdoor gas barbecues, including AS 4557-2004/Amdt 1-2009 and AS 4557-2004/Amdt 2-2012 |
+|  | Or NZS/AS 4557(Int): 2013 Domestic outdoor gas barbecues |  |
+|  | Or, until 30 June 2016: AS 4557-2001 Domestic outdoor gas barbecues |  |
+| Ducted heaters |  | AS 4556-2011 Indirect gas-fired ducted air-heaters |
+|  | Or, until 30 June 2016: AS 4556-2000/AG 106-2000 Indirect gas-fired ducted air-heaters |  |
+| Duct and unit heaters |  | AS 4556-2011 Indirect gas-fired ducted air-heaters |
+|  | Or, until 30 June 2016: AS 4556-2000/ AG 106-2000 Indirect gas-fired ducted air-heaters |  |
+| Elevated cookers |  | AS 4551-2008 Domestic gas cooking appliances |
+|  | Or, until 30 June 2016: AS 4551-2000 Domestic gas cooking appliances |  |
+| Equipment for use with refillable cylinders |  | AS 2658-2008 LP Gas—portable and mobile appliances, including AS 2658-2008/Amdt 1-2009, AS 2658-2008/Amdt 2-2011, and AS 2658-2008/Amdt 3 |
+|  | Or, until 30 June 2016: AS 2658-2003 LP Gas—portable and mobile appliances |  |
+| Exterior gas lights |  | AS 4558-2011 Decorative gas log and other fuel effect fires |
+|  | Or NZS/AS 4558(Int):2013 Decorative gas log and other fuel effect fires |  |
+|  | Or, until 30 June 2016: AS 4558-2000/AG108-2000 Decorative gas log and other fuel effect fires |  |
+| Flueless convection heaters |  | AS 4553-2008 Gas space heating appliances |
+|  | Or NZS/AS 4553(Int).1:2013 Gas space heating appliances—Part 1: Essential safety |  |
+|  | Or, until 30 June 2016: AS 4553-2000 Gas space heating appliances |  |
+| Flued radiant/convection heaters |  | AS 4553-2008 Gas space heating appliances |
+|  | Or NZS/AS 4553(Int).1:2013 Gas space heating appliances—Part 1: Essential safety |  |
+|  | Or, until 30 June 2016: AS 4553-2000 Gas space heating appliances |  |
+| Flueless radiant/convection heaters |  | AS 4553-2008 Gas space heating appliances |
+|  | Or NZS/AS 4553(Int).1:2013 Gas space heating appliances—Part 1: Essential safety |  |
+|  | Or, until 30 June 2016: AS 4553-2000 Gas space heating appliances |  |
+| Food warmers including bains marie |  | AS 4563-2004 Commercial catering gas equipment |
+|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
+| Freestanding cookers |  | AS 4551-2008 Domestic gas cooking appliances |
+|  | Or, until 30 June 2016: AS 4551-2000 Domestic gas cooking appliances |  |
+| Fryers |  | AS 4563-2004 Commercial catering gas equipment |
+|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
+| Gas boosted solar water heaters |  | AS 4552-2005 Gas-fired water heaters for hot water supply and/or central heating |
+|  | Or, until 30 June 2016: AS 4552-2000 Gas-fired water heaters for hot water supply and/or central heating |  |
+| Gas laundry dryers |  | AS 4554-2005 Gas laundry dryers |
+|  | Or, until 30 June 2016: AS 4554-2002 Gas laundry dryers |  |
+| Gas log fires |  | AS 4558-2011 Decorative gas log and other fuel effect fires |
+|  | NZS/AS 4558(Int):2013 Decorative gas log and other fuel effect fires |  |
+|  | Or, until 30 June 2016: AS 4558-2000/AG108-2000 Decorative gas log and other fuel effect fires |  |
+| Gas pool heaters |  | AS 4560-2004 Gas pool heaters, including AS 4560-2004/Amdt 1-2009 Gas pool heaters |
+| Hotplates |  | AS 4551-2008 Domestic gas cooking appliances |
+|  | Or, until 30 June 2016: AS 4551-2000 Domestic gas cooking appliances |  |
+| Indoor gas lights |  | AS 4558-2011 Decorative gas log and other fuel effect fires |
+|  | Or NZS/AS 4558(Int):2013 Decorative gas log and other fuel effect fires |  |
+|  | Or, until 30 June 2016: AS 4558-2000/AG108-2000 Decorative gas log and other fuel effect fires |  |
+| Industrial and commercial gas-fired appliances |  | AS 3814-2009 Industrial and commercial gas-fired appliances |
+|  | Or, until 30 June 2016: AS 3814-2002/AG 108-2000 Industrial and commercial gas-fired appliances |  |
+| Instantaneous water heaters |  | AS 4552-2005 Gas-fired water heaters for hot water supply and/or central heating |
+|  | Or, until 30 June 2016: AS 4552-2000 Gas-fired water heaters for hot water supply and/or central heating |  |
+| LPG mobile industrial direct-fired air heaters |  | AS 5262-2011 LP Gas mobile industrial direct-fired air heaters |
+|  | Or, until 30 June 2016: AG 404-1998 Approval requirements for LPG mobile industrial direct-fired air heaters |  |
+| Miscellaneous heaters |  | AS 4553-2008 Gas space heating appliances |
+|  | Or NZS/AS 4553(Int).1:2013 Gas space heating appliances—Part 1: Essential safety |  |
+|  | Or, until 30 June 2016: AS 4553-2000 Gas space heating appliances |  |
+| Ovens |  | AS 4563-2004 Commercial catering gas equipment |
+|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
+| Overhead radiant tube gas heaters |  | AS 4643-2007 Overhead radiant tube gas heaters |
+| Pasta cookers and rethermalisers |  | AS 4563-2004 Commercial catering gas equipment |
+|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
+| Radiant gas heaters for outdoor and non-residential indoor use |  | AS 4565-2004 Radiant gas heaters for outdoor and non-residential indoor use, including AS 4565-2004/Amdt 1-2011 Radiant gas heaters for outdoor and non-residential indoor use |
+|  |  | Or, until 30 June 2016: AS 4565-2001 Outdoor radiant gas heaters |
+| Ranges |  | AS 4563-2004 Commercial catering gas equipment |
+|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
+| Salamanders, grillers and griddles |  | AS 4563-2004 Commercial catering gas equipment |
+|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
+| Space heaters |  | AS 2658-2008 LP Gas—portable and mobile appliances, including AS 2658-2008/Amdt 1-2009, AS 2658-2008/Amdt 2-2011, and AS 2658-2008/Amdt 3 |
+|  | Or, until 30 June 2016: AS 2658-2003 LP Gas—portable and mobile appliances |  |
+| Stockpots and brat pans |  | AS 4563-2004 Commercial catering gas equipment |
+|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
+| Storage water heaters |  | AS 4552-2005 Gas-fired water heaters for hot water supply and/or central heating |
+|  | Or, until 30 June 2016: AS 4552-2000 Gas-fired water heaters for hot water supply and/or central heating |  |
+| Wall furnaces |  | AS 4553-2008 Gas space heating appliances |
+|  | Or NZS/AS 4553(Int).1:2013 Gas space heating appliances—Part 1: Essential safety |  |
+|  | Or, until 30 June 2016: AS 4553-2000 Gas space heating appliances |  |
+| Wall ovens |  | AS 4551-2008 Domestic gas cooking appliances |
+|  | Or, until 30 June 2016: AS 4551-2000 Domestic gas cooking appliances |  |
 
 <a id="DLM2359690"></a>
 
@@ -3691,13 +3900,15 @@ This is a reprint of the Gas (Safety and Measurement) Regulations 2010 that inco
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Gas (Safety and Measurement) Amendment Regulations 2014](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153592) (LI 2014/205)
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
