@@ -10,9 +10,9 @@ gazetted: "2010-03-04"
 
 # Electricity (Safety) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2014-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 August 2014
 
 Anand Satyanand, Governor-General
 
@@ -3334,7 +3334,7 @@ SR 1997/60 [r 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (4) A person who sells, offers for sale, supplies, or offers for supply a new or used fitting or appliance, knowing that, or being reckless as to whether, the fitting or appliance is electrically unsafe, commits an offence and is liable on conviction to a level 2 penalty.
 
-1197/60 [r 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+1997/60 [r 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
@@ -4836,9 +4836,15 @@ The following work is not prescribed electrical work:
 | IEC/TS 60479-1 | IEC/TS 60479-1 Ed 4.0:2005: Effects of current on human beings and livestock—Part 1: General aspects |
 | IEEE 1222 | IEEE 1222-2011: IEEE standard for testing and performance for all-dielectric self-supporting (ADSS) fiber optic cable for use on electric utility power lines |
 | ISO/IEC 17050-1 | ISO/IEC 17050-1 Ed 1.0:2004: Conformity assessment—Supplier's declaration of conformity—Part 1: General requirements |
-| NZS 6115 | NZS 6115:2006: Electrical installations—Mobile medical facilities: including Amendment 1 |
+| NZS 6115 | NZS 6115:2006: Electrical installations—Mobile medical facilities: including Amendments 1 and 2 |
 | NZS 6116 | NZS 6116:2006: Safe application of electricity in the meat processing industry |
 | NZS 7901 | NZS 7901:2008: Electricity and gas industries—Safety management systems for public safety |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 1 August 2014, by [regulation 4](../2014/253-electricity-safety-amendment-regulations-2014.md#DLM6204608) of the Electricity (Safety) Amendment Regulations 2014 (LI 2014/253).
+
+</details>
 
 <a id="DLM2763787"></a>
 
@@ -5222,8 +5228,6 @@ Further information about infringement offences and fees is contained in [sectio
 | Warming plates and similar appliances | Standard A, or standard B, in conjunction with IEC 60335-2-12 Ed 5.1 |
 | Washing machines | Standard B, in conjunction with IEC 60335-2-7 Ed 7.1<br>***or***<br>Until 26/10/2014, standard A, or standard B, in conjunction with IEC 60335-2-7 Ed 7.0 |
 | Water-bed heaters | Standard B, in conjunction with IEC 60335-2-66 Ed 2.2<br>***or***<br>Until 26/10/2014, standard A, or standard B, in conjunction with IEC 60335-2-66 Ed 2.1 |
-|  |  |
-|  |  |
 | Wet and dry vacuum cleaners, including power brush, for commercial use | Standard B, in conjunction with IEC 60335-2-69 Ed 4.0 as modified by Annex ZZ of AS/NZS 60335.2.69:2012<br>***or***<br>Until 26/10/2015, standard A, or standard B, in conjunction with IEC 60335-2-69 Ed 3.2 as modified by Annex ZZ of AS/NZS 60335.2.69:2003, including Amendments 1 to 3 |
 | Whirlpool baths and whirlpool spas | Standard A, or standard B, in conjunction with IEC 60335-2-60 Ed 3.2 as modified by Annex ZZ of AS/NZS 60335.2.60:2006, including Amendment 1 |
 
@@ -5666,7 +5670,7 @@ The fee for arbitration (as referred to in [regulation 119](#DLM2763774)) is $80
 
 </details>
 
-![Image](36-electricity-safety-regulations-2010/esarsch7.jpg)
+![Authentication mark](36-electricity-safety-regulations-2010/esarsch7.jpg)
 
 <a id="DLM5879507"></a>
 
@@ -6461,6 +6465,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Electricity (Safety) Amendment Regulations 2014](../2014/253-electricity-safety-amendment-regulations-2014.md#DLM6204600) (LI 2014/253)
 
 [Electricity (Safety) Amendment Regulations 2013](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806000) (SR 2013/494)
 
