@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2014-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2014-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 July 2014
+**Version as at:** 1 August 2014
 
 **Assent:** 31 March 1987
 
@@ -818,7 +818,7 @@ As soon as practicable after 30 June in every year, every Board shall furnish th
 
 (1) Every Board shall consist of not more than 12 members.
 
-(2) Except as provided in subsections (5), (6), (7), and (7A), the Minister shall appoint every member of a Board after giving public notice in accordance with subsection (4), and after consultation with the Conservation Authority, and having regard to—
+(2) Except as provided in subsections (4A), (5), (6), (7), and (7A), the Minister shall appoint every member of a Board after giving public notice in accordance with subsection (4), and after consultation with the Conservation Authority, and having regard to—
 
 - (a) the particular features of land administered by the Department in the area of the Board's jurisdiction; and
 - (b) the interests of nature conservation, natural earth and marine sciences, recreation, tourism, and the local community including the tangata whenua of the area.
@@ -833,6 +833,15 @@ As soon as practicable after 30 June in every year, every Board shall furnish th
 - (d) be published—
   - (i) at least twice in a daily newspaper circulating in the area in which the Board will have jurisdiction; and
   - (ii) in such other communications media and on such occasions as the Minister may direct.
+
+(4A) The Board whose area of jurisdiction includes that part of Auckland and the islands of the Hauraki Gulf / Tīkapa Moana within the Ngā Mana Whenua o Tāmaki Makaurau Collective RFR area (as that area is defined in [section 117(1)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322651) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014) must comprise—
+
+- (a) no more than 9 members appointed under subsection (2); and
+- (b) 1 member appointed by the Minister on the recommendation of the Marutūāhu rōpū entity (as defined in [section 8(1)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322334) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014); and
+- (c) 1 member appointed by the Minister on the recommendation of the Ngāti Whātua rōpū entity (as defined in [section 8(1)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322334) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014); and
+- (d) 1 member appointed by the Minister on the recommendation of the Waiohua Tāmaki rōpū entity (as defined in [section 8(1)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322334) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014).
+
+(4B) Subsection (3) does not apply to the appointments made by the Minister to the Board whose jurisdiction is described in subsection (4A).
 
 (5) The Board whose area of jurisdiction includes the Tongariro National Park shall consist of—
 
@@ -875,8 +884,11 @@ As soon as practicable after 30 June in every year, every Board shall furnish th
 <details><summary>Amendment history</summary>
 
 - Section 6P: inserted, on 10 April 1990, by [section 5](../1990/31-conservation-law-reform-act-1990.md#DLM207990) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 6P(2): amended, on 1 August 2014, by [section 163(2)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322752) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
 - Section 6P(2): amended, on 1 September 1996, pursuant to [section 25(1)](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370581) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
 - Section 6P(4)(d): substituted, on 7 May 1999, by [section 4](../1999/30-conservation-amendment-act-1999.md#DLM23942) of the Conservation Amendment Act 1999 (1999 No 30).
+- Section 6P(4A): inserted, on 1 August 2014, by [section 163(3)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322752) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
+- Section 6P(4B): inserted, on 1 August 2014, by [section 163(3)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322752) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
 - Section 6P(7A): inserted, on 1 September 1996, by [section 25(2)](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370581) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
 - Section 6P(7B): inserted, on 22 October 1998, by [section 273(1)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430143) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 6P(7C): inserted, on 22 October 1998, by [section 273(1)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430143) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
@@ -1041,7 +1053,7 @@ The Boards shall be serviced by the Department in such manner as the Minister ma
 
 - (a) to make recommendations to the Minister on any matters arising from the environmental, ecological, and social effects of the operation of the Manapouri-Te Anau hydroelectric power scheme on the townships of Manapouri and Te Anau, Lakes Manapouri and Te Anau and their shorelines, and on the rivers flowing in and out of those lakes, having particular regard to the effects of the operation on social values, conservation, recreation, tourism, and related activities and amenities:
 - (b) to make recommendations to the Minister on any matters arising from the environmental, ecological, and social effects of the operation of the Monowai Power Scheme on Lake Monowai, its shoreline, and on the rivers flowing in and out of Lake Monowai, having particular regard to the effects of the operation on social values, conservation, recreation, tourism, and related activities and amenities:
-- (c) to make to the Minister, and to the Minister responsible for the administration of the [Manapouri – Te Anau Development Act 1963](../1963/23-manapouri-te-anau-development-act-1963.md#DLM348211), recommendations on the operating guidelines for the levels of Lakes Manapouri and Te Anau, for the purposes of [section 4A](../1963/23-manapouri-te-anau-development-act-1963.md#DLM348242) of that Act.
+- (c) to make to the Minister, and to the Minister responsible for the administration of the [Manapouri-Te Anau Development Act 1963](../1963/23-manapouri-te-anau-development-act-1963.md#DLM348211), recommendations on the operating guidelines for the levels of Lakes Manapouri and Te Anau, for the purposes of [section 4A](../1963/23-manapouri-te-anau-development-act-1963.md#DLM348242) of that Act.
 
 (3) The Guardians shall in each year make a report to the Minister on their meetings and recommendations.
 
@@ -1172,7 +1184,7 @@ The Boards shall be serviced by the Department in such manner as the Minister ma
 - (b) to the extent only that the conservation of any natural or historic resource of a conservation area for which there is no conservation management strategy or conservation management plan requires the closure of the area to public entry, close the area to public entry; and
 - (c) for reasons of public safety or emergency close any conservation area to public entry;—
 
-and during the closure no person not authorised to do so by the Director-General shall remain on or enter the area.
+and during the closure no person not authorised to do so by the Director-General shall remain in or enter the area.
 
 (2) For so long as a conservation area is closed under subsection (1), the Director-General shall take all reasonable steps to ensure that members of the public are made aware of the closure and the reasons for it.
 
@@ -1372,7 +1384,7 @@ Subject to this Act, the Department shall administer and manage all conservation
 
 #### 17D Conservation management strategies
 
-(1) The purpose of a conservation management strategy is to implement general policies and establish objectives for the integrated management of natural and historic resources, including any species, managed by the Department under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110), the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) [Hauraki Gulf Marine Park Act 2000](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM52557), or this Act, or any of them, and for recreation, tourism, and other conservation purposes.
+(1) The purpose of a conservation management strategy is to implement general policies and establish objectives for the integrated management of natural and historic resources, including any species, managed by the Department under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110), the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), the [Hauraki Gulf Marine Park Act 2000](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM52557), or this Act, or any of them, and for recreation, tourism, and other conservation purposes.
 
 (2) Within 5 years after the commencement of this section, such conservation management strategies as may be necessary to establish such objectives for all areas managed by the Department shall be prepared by the Director-General for approval by the Conservation Authority in accordance with [section 17F](#DLM104608).
 
@@ -1411,7 +1423,7 @@ Subject to this Act, the Department shall administer and manage all conservation
 
 (3) Where an area is not subject to a conservation management strategy, the Minister may require the preparation of a conservation management plan for that area after consultation with the Boards affected; and the Director-General shall prepare such a plan if so required by the Minister.
 
-(4) Any conservation management plan may relate to any area or areas managed by the Department under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110) [Hauraki Gulf Marine Park Act 2000](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM52557), or this Act.
+(4) Any conservation management plan may relate to any area or areas managed by the Department under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110), the [Hauraki Gulf Marine Park Act 2000](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM52557), or this Act.
 
 (5) Nothing in any conservation management plan shall derogate from—
 
@@ -3286,7 +3298,7 @@ No member of the New Zealand Fish and Game Council shall be personally liable fo
 
 (2) Without limiting the generality of subsection (1), the New Zealand Fish and Game Council may—
 
-- (a) makes rules for the conduct of its business and financial requirements:
+- (a) make rules for the conduct of its business and financial requirements:
 - (b) appoint a manager and other staff for the efficient and economic administration of the affairs of the Council:
 - (c) expend money received by it from any source arising under this Act for the purposes of carrying out its functions under this Act:
 - (d) enter into contracts to provide services and enter into contracts on behalf of, and subject to the authorisation of, any Fish and Game Council.
@@ -4378,7 +4390,7 @@ The Minister may, in any notice published under [section 26ZS](#DLM106043),—
 
 The Minister shall not publish a notice under [section 26ZS](#DLM106043) in respect of any land unless the Minister is satisfied—
 
-- (a) that the declaration of that land as a controlled dog area or an open dog control area is consistent with—
+- (a) that the declaration of that land as a controlled dog area or an open dog area is consistent with—
   - (i) the purposes for which the land is held; and
   - (ii) where the land is part of a conservation area, the management objectives of the conservation area as set out in the relevant conservation management strategy or conservation management plan; and
 - (b) that, in any case where the land is to be declared to be an open dog area, the declaration of the land as an open dog area, with or without conditions,—
@@ -4677,7 +4689,7 @@ seize the dog.
 - (c) the holder of the permit is in the immediate vicinity of the dog but the warranted officer has good cause to suspect that the holder of the permit is unwilling or unable to control the dog; or
 - (d) the dog has caused injury to any person or to any protected wildlife or has killed any protected wildlife.
 
-(3) Where a dog is at large in an open dog area and, a warranted officer or any other person, has good cause to suspect—
+(3) Where a dog is at large in an open dog area and a warranted officer or any other person has good cause to suspect—
 
 - (a) that any condition imposed under [section 26ZU(c)](#DLM106049) in relation to the open dog area is not being observed in relation to that dog; or
 - (b) that dog is likely to cause annoyance or distress to any person or animal; or
@@ -4962,7 +4974,7 @@ The Minister may enter into any agreement, contract, or arrangement of any kind 
 - (aa) in accordance with an access arrangement under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535); or
 - (b) in accordance with a lease or licence granted before the commencement of this Act; or
 - (c) *\[Repealed\]*
-- (ca) pursuant to subsection (5) or subsection (6) of [section 24H](#DLM104939); or
+- (ca) pursuant to subsection (5) or subsection (6) of [section 24H](#DLM104939).
 - (d) *\[Repealed\]*
 
 (2) The Director-General may authorise any person to take on or from a conservation area any plant intended to be used for traditional Maori purposes.
@@ -6936,7 +6948,7 @@ provided that any change in requirements as to any consent, renewal, amendment, 
 
 <a id="DLM2943560"></a>
 
-#### Wildlife Sanctuary (Aldermen Islands) Order 1965 (SR 1965/81)
+#### Wildlife Sanctuary (Aldermen Islands) Order 1965 (SR 1965/181)
 
 *Amendment(s) incorporated in the [order(s)](../../../secondary-legislation/pco-drafted/1965/181-wildlife-sanctuary-aldermen-islands-order-1965.md#DLM22334)*.
 
@@ -6984,7 +6996,7 @@ provided that any change in requirements as to any consent, renewal, amendment, 
 
 <a id="DLM2943568"></a>
 
-#### Wildlife Sanctuary/Sulphur Point, Lake Rotorua Order 1964 (SR 1964/201)
+#### Wildlife Sanctuary, Sulphur Point, Lake Rotorua Order 1964 (SR 1964/201)
 
 *Amendment(s) incorporated in the [order(s)](../../../secondary-legislation/pco-drafted/1964/201-wildlife-sanctuary-sulphur-point-lake-rotorua-order-1964.md#DLM20712)*.
 
@@ -6996,7 +7008,7 @@ provided that any change in requirements as to any consent, renewal, amendment, 
 
 <a id="DLM2943570"></a>
 
-#### Wildlife Sanctuary (Trio Islands) Order 1965 (SR 1965/1985)
+#### Wildlife Sanctuary (Trio Islands) Order 1965 (SR 1965/185)
 
 *Amendment(s) incorporated in the [order(s)](../../../secondary-legislation/pco-drafted/1965/185-wildlife-sanctuary-trio-islands-order-1965.md#DLM22844)*.
 
@@ -7145,6 +7157,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52): [section 163](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322752)
 
 West Coast Wind-blown Timber (Conservation Lands) Act 2014 (2014 No 48): [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/48-west-coast-wind-blown-timber-conservation-lands-act-2014.md)
 
