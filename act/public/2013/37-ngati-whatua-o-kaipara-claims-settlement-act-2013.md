@@ -9,9 +9,9 @@ assent: "2013-06-12"
 
 # Ngāti Whātua o Kaipara Claims Settlement Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/37/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/37/en/2014-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 1 August 2014
 
 **Assent:** 12 June 2013
 
@@ -491,7 +491,13 @@ In this Act, unless the context otherwise requires,—
   - (xiii) Wai 1146—Te Tao Ū Land and Resources claim; and
   - (xiv) Wai 1519—Ngāti Whātua (Josephs) claim; and
   - (xv) Wai 1825—Deborah Kapa and the descendants of Hetaraka Takapuna claim; and
-  - (xvi) Wai 2181—Ngā Uri o Maki-nui claim.
+  - (xvi) Wai 2181—Ngā Uri o Maki-nui claim; and
+- (c) every claim to the following, to the extent that the claim relates to Ngāti Whātua o Kaipara or a representative entity and subsection (2) applies to the claim:
+  - (i) the maunga as defined in [section 10](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322476) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014; and
+  - (ii) the motu as defined in [section 11(1)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322478) of that Act; and
+  - (iii) the Rangitoto Island properties as defined in [section 8(1)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322334) of that Act; and
+  - (iv) Māngere Mountain as defined in [section 8(1)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322334) of that Act; and
+  - (v) the Maungakiekie / One Tree Hill northern land as defined in [section 8(1)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322334) of that Act.
 
 (4) However, the historical claims do not include—
 
@@ -501,6 +507,13 @@ In this Act, unless the context otherwise requires,—
 
 (5) A claim may be a historical claim whether or not the claim has arisen or been considered, researched, registered, notified, or made on or before the settlement date.
 
+<details><summary>Amendment history</summary>
+
+- Section 13(3)(b)(xvi): amended, on 1 August 2014, by [section 166(2)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322755) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
+- Section 13(3)(c): inserted, on 1 August 2014, by [section 166(3)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322755) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
+
+</details>
+
 <a id="DLM4653150"></a>
 
 ### Subpart 3 Settlement of historical claims
@@ -509,7 +522,9 @@ In this Act, unless the context otherwise requires,—
 
 <a id="DLM4653152"></a>
 
-#### 14 Settlement of historical claims final
+#### 14 Settlement of section 13(2), (3)(a), and (3)(b) historical claims final
+
+(1AA) In this section, **historical claims** means the claims described in [section 13(2), (3)(a), and (3)(b)](#DLM4653148).
 
 (1) The historical claims are settled.
 
@@ -525,6 +540,46 @@ In this Act, unless the context otherwise requires,—
 - (d) the redress provided under the deed of settlement or this Act.
 
 (5) Subsection (4) does not exclude the jurisdiction of a court, tribunal, or other judicial body in respect of the interpretation or implementation of the deed of settlement or this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 14 heading: amended, on 1 August 2014, by [section 166(4)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322755) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
+- Section 14(1AA): inserted, on 1 August 2014, by [section 166(5)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322755) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
+
+</details>
+
+<a id="DLM6230616"></a>
+
+#### 14A Settlement of section 13(3)(c) historical claims
+
+(1) In this section,—
+
+**collective deed** has the same meaning as in [section 8(1)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322334) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014
+
+**effective date** has the same meaning as in [section 8(1)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322334) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014
+
+**historical claims** means the claims described in [section 13(3)(c)](#DLM4653148) of this Act.
+
+(2) The historical claims are settled.
+
+(3) The settlement of the historical claims is final and, on and from the effective date, the Crown is released and discharged from all obligations and liabilities in respect of those claims.
+
+(4) Subsections (1) and (2) do not limit the acknowledgements expressed in, or the provisions of, the collective deed.
+
+(5) Despite any other enactment or rule of law, on and from the effective date, no court, tribunal, or other judicial body has jurisdiction (including the jurisdiction to inquire or further inquire or to make a finding or recommendation) in respect of—
+
+- (a) the historical claims; or
+- (b) the collective deed; or
+- (c) the [Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322300); or
+- (d) the redress provided under the collective deed or that Act.
+
+(6) Subsection (4) does not exclude the jurisdiction of a court, tribunal, or other judicial body in respect of the interpretation or implementation of the collective deed of settlement or the [Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322300).
+
+<details><summary>Amendment history</summary>
+
+- Section 14A: inserted, on 1 August 2014, by [section 166(6)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322755) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
+
+</details>
 
 ### Amendment to Treaty of Waitangi Act 1975
 
@@ -1925,7 +1980,7 @@ In this subpart and [Schedule 4](#DLM4653497), unless the context otherwise requ
 
 **Marutūāhu settlement legislation** means legislation that settles the historical claims of Marutūāhu
 
-**non-exclusive RFR land** has the meaning given in [section 97(2)](#DLM4653425)
+**non-exclusive RFR land** has the meaning given in [section 97(1)](#DLM4653425)
 
 **notice** means a notice given in writing under this subpart
 
@@ -2771,5 +2826,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52): [section 166](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322755)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
