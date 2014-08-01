@@ -9,9 +9,9 @@ assent: "2000-02-27"
 
 # Hauraki Gulf Marine Park Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/1/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/1/en/2014-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 1 August 2014
 
 **Assent:** 27 February 2000
 
@@ -570,7 +570,10 @@ The purposes of the Hauraki Gulf Marine Park are—
 - (d) all seawater within the Hauraki Gulf:
 - (e) all land of the Crown in the Hauraki Gulf, within a wetland approved by the Minister of Foreign Affairs and notified to the Bureau of the Convention on Wetlands of International Importance done at Ramsar on 2 February 1971:
 - (f) all land included in the Park in accordance with [section 34](#DLM53175) or [section 35](#DLM53176):
-- (g) all mataitai reserves and taiapure-local fisheries included in the Park in accordance with [section 36](#DLM53177).
+- (g) all mataitai reserves and taiapure-local fisheries included in the Park in accordance with [section 36](#DLM53177):
+- (h) all land—
+  - (i) included in the Park to give effect to legislation settling historical claims of iwi and hapū under the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) (being claims relating to acts or omissions of the Crown before 21 September 1992); and
+  - (ii) described in [Schedule 5](#DLM6230002).
 
 (3) The inclusion of seawater in the Hauraki Gulf Marine Park is to give effect to the purposes of the Park and does not—
 
@@ -596,6 +599,7 @@ The purposes of the Hauraki Gulf Marine Park are—
 <details><summary>Amendment history</summary>
 
 - Section 33(2)(c): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 33(2)(h): inserted, on 1 August 2014, by [section 164(2)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322753) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
 
 </details>
 
@@ -960,6 +964,22 @@ All that land comprising 5.0024 hectares, more or less, being Section 2 SO 44886
 
 </details>
 
+<a id="DLM6230002"></a>
+
+## Schedule 5 Land included in Park to give effect to legislation settling historical Treaty of Waitangi claims
+
+[s 33(2)(h)](#DLM53174)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: inserted, on 1 August 2014, by [section 164(4)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322753) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
+
+</details>
+
+The land described as the Islington Bay Bach 80 property in [Part 2](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322764) of Schedule 3 of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014.
+
+The land described as the Islington Bay Hall property in [Part 2](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322764) of Schedule 3 of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014.
+
 **Reprints notes**
 
 ### 1 General
@@ -975,6 +995,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52): [section 164](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322753)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
