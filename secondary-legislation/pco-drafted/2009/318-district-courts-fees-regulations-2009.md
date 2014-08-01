@@ -10,9 +10,9 @@ gazetted: "2009-10-22"
 
 # District Courts Fees Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2014-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 August 2014
 
 Anand Satyanand, Governor-General
 
@@ -499,7 +499,7 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 |  |  |  |  | - (iii) for documents in electronic form | actual and reasonable costs |
 |  |  | 23 | Copying a judgment or order,— |  |  |
 |  |  |  | - (a) for the first copy provided to a party to the proceeding or that party's counsel |  | no fee |
-|  |  |  | - (b) where paragraph (a) does not apply |  | 10 |
+|  |  |  | - (b) where paragraph (a) does not apply |  | 3 |
 |  |  |  |  |  |  |
 | *Searching and accessing court records* |  | 24 | Searching or inspecting the formal court record kept in an office of a court ([DCR 3.3](../2014/179-district-courts-rules-2014.md#DLM4891493))— |  |  |
 |  |  |  | - (a) for the first name or case searched |  | 30 |
@@ -535,6 +535,7 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 - Schedule 1 item 16A: inserted, on 14 April 2014, by [regulation 11(7)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
 - Schedule 1 item 19A: inserted, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
 - Schedule 1 item 19B: inserted, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
+- Schedule 1 item 23(b): amended, on 1 August 2014, by [regulation 4](../2014/221-district-courts-fees-amendment-regulations-no-2-2014.md#DLM6150913) of the District Courts Fees Amendment Regulations (No 2) 2014 (LI 2014/221).
 - Schedule 1 item 24: amended, on 1 July 2014, by [regulation 9(6)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113753) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
 - Schedule 1 item 25: amended, on 1 July 2014, by [regulation 9(7)(a)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113753) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
 - Schedule 1 item 25: amended, on 1 July 2014, by [regulation 9(7)(b)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113753) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
@@ -582,6 +583,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[District Courts Fees Amendment Regulations (No 2) 2014](../2014/221-district-courts-fees-amendment-regulations-no-2-2014.md#DLM6150905) (LI 2014/221)
 
 [District Courts Fees Amendment Regulations 2014](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113733) (LI 2014/178)
 
