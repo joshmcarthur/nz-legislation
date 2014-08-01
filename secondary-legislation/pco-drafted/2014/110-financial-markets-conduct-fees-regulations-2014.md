@@ -10,7 +10,9 @@ gazetted: "2014-03-27"
 
 # Financial Markets Conduct (Fees) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/110/en/2014-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/110/en/2014-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2014
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 24th day of March 2014
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 67](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3637804) of the Financial Markets Authority Act 2011 and [sections 548(1)(o)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091810) and [552](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091813) of the Financial Markets Conduct Act 2013, His Excellency the Governor-General makes the following regulations, acting—
 
@@ -111,7 +119,7 @@ The fees prescribed by these regulations are inclusive of goods and services tax
 | --- | --- | --- |
 | 1 | Application under [section 395](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091573) of the Act for a market services licence to cover\*— |  |
 |  | • acting as a manager of a registered scheme | $3,565 plus fee charged on the hourly basis specified in [Part 2](#DLM6001512) for hours exceeding 25 |
-|  | • acting as a provider of a discretionary investment management service | $3,565 plus fee charged on the hourly basis specified in [Part 2](#DLM6001512) for hours exceeding 25 |
+|  | • acting as a provider of a discretionary investment management service | $2,139 plus fee charged on the hourly basis specified in [Part 2](#DLM6001512) for hours exceeding 15 |
 |  | • acting as an independent trustee of a restricted scheme | $2,139 plus fee charged on the hourly basis specified in [Part 2](#DLM6001512) for hours exceeding 15 |
 |  | • acting as a derivatives issuer in respect of a regulated offer of derivatives that is made by the derivatives issuer | $10,695 plus fee charged on the hourly basis specified in [Part 2](#DLM6001512) for hours exceeding 70 |
 |  | • acting as a provider of a crowd funding service | $6,238.75 plus fee charged on the hourly basis specified in [Part 2](#DLM6001512) for hours exceeding 40 |
@@ -151,34 +159,32 @@ The FMA is authorised to require payment of costs incurred by the FMA in relatio
 - (a) obtaining expert advice or assistance:
 - (b) printing and publishing in connection with the application, including in publishing notices in the *Gazette*.
 
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 1 August 2014, by [regulation 4](250-financial-markets-conduct-fees-amendment-regulations-2014.md#DLM6204308) of the Financial Markets Conduct (Fees) Amendment Regulations 2014 (LI 2014/250).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="DLM6001565"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 April 2014, provide for the Financial Markets Authority (the **FMA**) to charge fees and recover costs in relation to the licensing of market service providers (for which the FMA is responsible) under [Part 6](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091561) of the Financial Markets Conduct Act 2013 (the **Act**) and in relation to applications for exemptions from compliance with provisions of the Act or regulations made under it. These fees and costs include—
-
-- fees payable on an application for a market services licence, made up of—
-  - a specified amount (which differs according to the type of market service that the applicant wishes to provide) payable at the time of filing the application; and
-  - a fee charged at an hourly rate for work done on the application beyond the number of hours specified in the regulations for that type of application. However, the FMA may only require an applicant to pay this fee if it has already notified the applicant, in writing, that the fee will or may be payable and given the reasons why the number of hours spent on the application has, or is likely to, exceed the specified number. And it may only require the applicant to pay for hours (beyond the specified number) of work carried out on assessing the application after that notice was given. The hourly rates that may be charged are—
-    - $230.00 for work done by a member of the FMA; and
-    - $178.25 for work done by an employee of the FMA who is qualified in accountancy, auditing, business, commerce, economics, or law or an employee who the FMA is satisfied has a professional level of skills, training, or experience in financial markets matters of the kind to which the application relates:
-- fees payable on an application to change the conditions of a market services licence, made up of—
-  - $115.00, payable at the time of filing the application; and
-  - a fee charged at an hourly rate for each hour worked on the application. The hourly rates that may be charged are the same as set out above.
-- However, if the application is to change the conditions so that the licence covers 1 or more types of market service in addition to the types it already covers, these fees do not apply and the applicant must pay the same fees as would have been payable had that person applied for a market services licence for each additional type of market service:
-- fees payable on an application for an exemption from compliance with provisions of the Act or regulations. These are the same as the fees for an application to change the conditions of a market services licence:
-- the costs incurred by the FMA in obtaining expert advice or assistance and printing and publishing.
-
-The regulations require the FMA to take account of the reduced cost of work to it in considering multiple applications. When a person applies to be licensed for more than 1 type of market service within a 6-month period (whether under the same or a different market services licence), the FMA must therefore apply a discount to the fee payable in respect of each additional market service to which the application or applications relate. For the purpose of applying that discount, the regulations authorise the FMA to waive or refund, in respect of any person or class of persons, part of the fee that would otherwise be payable.
-
-All amounts of fees specified in the regulations are inclusive of goods and services tax.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 March 2014.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Markets Conduct (Fees) Regulations 2014 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Financial Markets Conduct (Fees) Amendment Regulations 2014](250-financial-markets-conduct-fees-amendment-regulations-2014.md#DLM6204300) (LI 2014/250)
