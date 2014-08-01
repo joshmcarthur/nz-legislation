@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Courts Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2014-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 August 2014
 
 Silvia Cartwright, Governor-General
 
@@ -9469,9 +9469,11 @@ In [rules 427 to 430](#DLM150144),—
 
 - (a) a party to the proceedings:
 - (b) a lawyer acting for a party to the proceedings:
+- (ba) a lawyer appointed to represent a child or young person in the proceedings:
+- (bb) a lawyer appointed to assist the court in the proceedings:
 - (c) any of the following persons in relation to proceedings under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
-  - (i) a lawyer representing a child or young person who is the subject of the proceedings:
-  - (ii) a lawyer appointed to assist the court in the proceedings:
+  - (i) *\[Revoked\]*
+  - (ii) *\[Revoked\]*
   - (iii) a lay advocate appointed to appear in support of a child or young person who is the subject of the proceedings:
   - (iv) a care and protection co-ordinator:
   - (v) a youth justice co-ordinator:
@@ -9486,6 +9488,10 @@ In [rules 427 to 430](#DLM150144),—
 <details><summary>Amendment history</summary>
 
 - Rule 427: replaced, on 1 March 2014, by [rule 21](../2014/3-family-courts-amendment-rules-2014.md#DLM5883705) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 427(2)(ba): inserted, on 1 August 2014, by [rule 17(1)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160132) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 427(2)(bb): inserted, on 1 August 2014, by [rule 17(1)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160132) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 427(2)(c)(i): revoked, on 1 August 2014, by [rule 17(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160132) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 427(2)(c)(ii): revoked, on 1 August 2014, by [rule 17(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160132) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Rule 427(3): amended, on 1 July 2014, by [rule 32](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095359) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
@@ -9516,31 +9522,65 @@ During the second access period—
 - (a) during the first access period; or
 - (b) during the second access period.
 
-(2) An application under this rule is made by letter to a Judge and must—
+(2) An application under this rule is made by letter to a Registrar and must—
 
 - (a) identify the document or court file that the applicant seeks access to; and
 - (b) state what access is sought to that document or court file by the applicant; and
 - (c) explain the purpose for which the applicant seeks that access to the document or court file.
 
-(3) If on receipt of an application under subclause (2) the Judge considers that the applicant has a genuine and proper interest, the Judge may—
+(3) On receipt of an application made under subclause (2), the Registrar may,—
 
-- (a) make an order permitting the applicant access to the document or court file; or
-- (b) direct that the application be treated as an interlocutory application on notice.
+- (a) if the Registrar considers that the applicant has a genuine and proper interest,—
+  - (i) make an order permitting the applicant access to the document or court file; or
+  - (ii) direct that the application be treated as an interlocutory application on notice; or
+- (b) if the Registrar is in doubt as to whether to make an order or direction under paragraph (a), refer the application to a Judge; or
+- (c) if the Registrar considers that the applicant does not have a genuine and proper interest, decline the application.
 
-(4) An order or direction made under subclause (3) may be made on such terms and conditions as the Judge thinks fit.
+(4) When an application is referred to a Judge under subclause (3)(b), the Judge may,—
+
+- (a) if the Judge considers that the applicant has a genuine and proper interest,—
+  - (i) make an order permitting the applicant access to the document or court file; or
+  - (ii) direct that the application be treated as an interlocutory application on notice; or
+- (b) if the Judge considers that the applicant does not have a genuine and proper interest, decline the application.
+
+(5) When making an order or direction under subclause (3)(a), a Registrar may decide to make that order or direction subject to such terms and conditions as the Registrar thinks fit.
+
+(6) When making an order or direction under subclause (4)(a), a Judge may decide to make that order or direction subject to such terms and conditions as the Judge thinks fit.
 
 <details><summary>Amendment history</summary>
 
 - Rule 429: replaced, on 1 March 2014, by [rule 21](../2014/3-family-courts-amendment-rules-2014.md#DLM5883705) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 429(1): replaced, on 1 July 2014, by [rule 34](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095362) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 429(2): amended, on 1 August 2014, by [rule 18(1)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160133) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 429(3): replaced, on 1 August 2014, by [rule 18(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160133) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 429(4): replaced, on 1 August 2014, by [rule 18(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160133) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 429(5): inserted, on 1 August 2014, by [rule 18(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160133) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 429(6): inserted, on 1 August 2014, by [rule 18(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160133) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+
+</details>
+
+<a id="DLM6229200"></a>
+
+#### 429A Review of Registrars’ decisions under rule 429
+
+(1) A Registrar must refer to a Judge a decision that the Registrar has made under [rule 429(3) or (5)](#DLM150147) if a person—
+
+- (a) disputes that decision; and
+- (b) asks the Registrar to refer the decision to a Judge.
+
+(2) The Judge may confirm, vary, or rescind the Registrar’s decision.
+
+<details><summary>Amendment history</summary>
+
+- Rule 429A: inserted, on 1 August 2014, by [rule 19](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160134) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 
 </details>
 
 <a id="DLM150148"></a>
 
-#### 430 Rules 426 to 429 are subject to other provisions
+#### 430 Rules 426 to 429A are subject to other provisions
 
-[Rules 426 to 429](#DLM150139) are subject to—
+[Rules 426 to 429A](#DLM150139) are subject to—
 
 - (a) [section 23](../../../act/public/1955/93-adoption-act-1955.md#DLM293315) of the Adoption Act 1955; and
 - (b) every other provision of any Act, or any other of these rules, relating to access to a document or court file.
@@ -9548,6 +9588,8 @@ During the second access period—
 <details><summary>Amendment history</summary>
 
 - Rule 430: replaced, on 1 March 2014, by [rule 21](../2014/3-family-courts-amendment-rules-2014.md#DLM5883705) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 430 heading: amended, on 1 August 2014, by [rule 20(1)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160136) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 430: amended, on 1 August 2014, by [rule 20(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160136) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 
 </details>
 
@@ -22220,6 +22262,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Family Courts Amendment Rules (No 5) 2014](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160100) (LI 2014/214)
 
 [Family Courts Amendment Rules (No 4) 2014](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095300) (LI 2014/180)
 
