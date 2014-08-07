@@ -9,7 +9,7 @@ assent: "2014-08-07"
 
 # Veterans' Support Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2014-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2014-08-07B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 7 August 2014
 
@@ -103,7 +103,7 @@ This Act is the Veterans' Support Act 2014.
 - (d) aids and appliances (subpart [5](#DLM5643935)); and
 - (e) motor vehicle grants (subpart [6](#DLM5618931)); and
 - (f) retirement lump sum (subpart 7); and
-- (g) funeral grants (subpart [8](#DLM5618936)).
+- (g) funeral expenses (subpart [8](#DLM5618936)).
 
 (10) Part [6](#DLM5537987) provides an entitlement to a veteran's pension to certain veterans and their spouses and partners who have reached the New Zealand superannuation qualification age.
 
@@ -839,9 +839,8 @@ This Part also applies to claims made before the commencement of Part [4](#DLM55
 - (a) travel costs associated with treatment and long-term hospital care (subpart [2](#DLM5618901)); and
 - (b) the disablement pension (subpart [3](#DLM5537949)); and
 - (c) weekly income compensation (subpart [4](#DLM5537962)); and
-- (d) retirement lump sum (subpart [5](#DLM5537973)); and
-- (e) entitlements for spouses, partners, children, and dependants of deceased veterans (subpart [5](#DLM5537973)); and
-- (f) children's bursaries (subpart [6](#DLM5537982)).
+- (d) entitlements for spouses, partners, children, and dependants of deceased veterans (subpart [5](#DLM5537973)); and
+- (e) children's bursaries (subpart [6](#DLM5537982)).
 
 <a id="DLM5957907"></a>
 
@@ -1452,8 +1451,7 @@ This Part—
 - (a) transport costs associated with treatment (subpart [2](#DLM5957909)); and
 - (b) vocational services for spouses or partners (subpart [3](#DLM5602241)); and
 - (c) payments for permanent impairment (subpart [4](#DLM5602244)); and
-- (d) weekly compensation (subpart [5](#DLM5602254)); and
-- (e) retirement lump sums (subpart [5](#DLM5602254)).
+- (d) weekly compensation (subpart [5](#DLM5602254)).
 
 <a id="DLM5957908"></a>
 
@@ -1741,7 +1739,7 @@ This Part applies to veterans to whom Part [3](#DLM5537946) or [4](#DLM5537985) 
 - (c) participation in the veterans' independence programme (subpart [4](#DLM5618923)); and
 - (d) aids and appliances (subpart [5](#DLM5643935)); and
 - (e) motor vehicle grants (subpart [6](#DLM5618931)); and
-- (f) funeral grants (subpart [8](#DLM5618936)).
+- (f) funeral expenses (subpart [8](#DLM5618936)).
 
 <a id="DLM5618917"></a>
 
@@ -2840,7 +2838,7 @@ A veteran’s pension commences on the later of—
 
 #### 171 Abatement of veteran's pension
 
-(1) The amount payable to a veteran who is entitled to a veteran’s pension under section [162](#DLM5538024) at the relationship (partner not receiving superannuation or pension) rate or the relationship (partner not receiving superannuation or pension) legacy rate is subject to abatement in accordance with Income Test 3.
+(1) The amount payable to a veteran who is entitled to a veteran’s pension under section [161](#DLM6209616) at the relationship (partner not receiving superannuation or pension) rate or the relationship (partner not receiving superannuation or pension) legacy rate is subject to abatement in accordance with Income Test 3.
 
 (2) The amount payable to a veteran who is entitled to a veteran’s pension under section [164](#DLM5537734) is subject to abatement in accordance with—
 
@@ -4313,40 +4311,39 @@ VANZ must provide the resources and administrative support necessary to enable t
 - (6) sections [30](#DLM5639033) and [31](#DLM5639034) (indexation of certain entitlements):
 - (7) section [46](#DLM5618913) (travel costs associated with medical treatment):
 - (8) section [56](#DLM5537958) (rates of disablement pension):
-- (9) section [57](#DLM5944333) (asset assessment):
-- (10) section [66](#DLM5537976) (rate of surviving spouse or partner pension):
-- (11) section [72](#DLM5537979) (rate of children's pension):
-- (12) section [76](#DLM5537980) (rate of dependant's pension):
-- (13) section [81](#DLM5537983) (rate of children's bursary):
-- (14) section [88](#DLM5957910) (transport costs associated with treatment):
-- (15) section [90](#DLM5602243) (vocational services and assistance for spouse or partner of veteran):
-- (16) section [96](#DLM5602247) (election to receive lump sum payment):
-- (17) section [98](#DLM5602250) (lump sum payments):
-- (18) section [98](#DLM5602250) (asset assessment):
-- (19) section [109](#DLM5959334) (cost of ancillary services related to treatment):
-- (20) section [140](#DLM5618927) (limits on scope of independence programme):
-- (21) section [144](#DLM5618930) (veterans' independence programme):
-- (22) section [145](#DLM5643936) (aids and appliances):
-- (23) section [148](#DLM5618935) (motor vehicle grants):
-- (24) section 151 (retirement lump sum):
-- (25) section [153](#DLM5618938) (funeral expenses if death due to qualifying service and maximum amount for transferring body):
-- (26) section [154](#DLM5618939) (funeral expenses if death not due to qualifying service):
-- (27) section [156](#DLM5944340) (provision of plaques and headstones):
-- (28) section [157](#DLM5944342) (provision of financial advice):
-- (29) section [169](#DLM5538031) (rates of veteran's pension):
-- (30) section [170](#DLM5538034) (annual adjustment of rates of veteran's pension):
-- (31) section [174](#DLM5538032) (lump sum payment on death):
-- (32) section [208](#DLM5639099) (payments to persons other than claimants):
-- (33) section [212](#DLM5587211) (fees and allowances of assessors):
-- (34) section [216](#DLM5640603) (procedure for reviews):
-- (35) section [221](#DLM5559115) (conduct of medical assessments):
-- (36) section [229](#DLM5559128) (procedure for appeals):
-- (37) section [235](#DLM5896603) (reimbursement of costs and travelling expenses of appellant, witnesses, and other participants):
-- (38) section [240](#DLM5559133) (procedure of appeal board):
-- (39) section [247](#DLM5538070) (procedure of advisory board):
-- (40) section [254](#DLM5538080) (procedure of advisory panel):
-- (41) Schedule [1](#DLM5546582) (application, savings, and transitional provisions):
-- (42) Schedule [2](#DLM5602265) (entitlements).
+- (9) section [66](#DLM5537976) (rate of surviving spouse or partner pension):
+- (10) section [72](#DLM5537979) (rate of children's pension):
+- (11) section [76](#DLM5537980) (rate of dependant's pension):
+- (12) section [81](#DLM5537983) (rate of children's bursary):
+- (13) section [88](#DLM5957910) (transport costs associated with treatment):
+- (14) section [90](#DLM5602243) (vocational services and assistance for spouse or partner of veteran):
+- (15) section [96](#DLM5602247) (election to receive lump sum payment):
+- (16) section [98](#DLM5602250) (lump sum payments):
+- (17) section [109](#DLM5959334) (cost of ancillary services related to treatment):
+- (18) section [140](#DLM5618927) (limits on scope of independence programme):
+- (19) section [144](#DLM5618930) (veterans' independence programme):
+- (20) section [145](#DLM5643936) (aids and appliances):
+- (21) section [148](#DLM5618935) (motor vehicle grants):
+- (22) section [150](#DLM6209610) (asset assessment):
+- (23) section 151 (retirement lump sum):
+- (24) section [153](#DLM5618938) (funeral expenses if death due to qualifying service and maximum amount for transferring body):
+- (25) section [154](#DLM5618939) (funeral expenses if death not due to qualifying service):
+- (26) section [156](#DLM5944340) (provision of plaques and headstones):
+- (27) section [157](#DLM5944342) (provision of financial advice):
+- (28) section [169](#DLM5538031) (rates of veteran's pension):
+- (29) section [170](#DLM5538034) (annual adjustment of rates of veteran's pension):
+- (30) section [174](#DLM5538032) (lump sum payment on death):
+- (31) section [208](#DLM5639099) (payments to persons other than claimants):
+- (32) section [212](#DLM5587211) (fees and allowances of assessors):
+- (33) section [216](#DLM5640603) (procedure for reviews):
+- (34) section [221](#DLM5559115) (conduct of medical assessments):
+- (35) section [229](#DLM5559128) (procedure for appeals):
+- (36) section [235](#DLM5896603) (reimbursement of costs and travelling expenses of appellant, witnesses, and other participants):
+- (37) section [240](#DLM5559133) (procedure of appeal board):
+- (38) section [247](#DLM5538070) (procedure of advisory board):
+- (39) section [254](#DLM5538080) (procedure of advisory panel):
+- (40) Schedule [1](#DLM5546582) (application, savings, and transitional provisions):
+- (41) Schedule [2](#DLM5602265) (entitlements).
 
 (2) The Governor-General may, by Order in Council, make regulations for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
@@ -4504,7 +4501,7 @@ VANZ must provide the resources and administrative support necessary to enable t
 - (b) weekly compensation:
 - (c) weekly income compensation:
 - (d) a veteran's pension under—
-  - (i) section [162](#DLM5538024) or [163](#DLM5650803) if the pension is subject to abatement under section [171](#DLM5537722)(1); or
+  - (i) section [161](#DLM6209616) if the pension is subject to abatement under section [171](#DLM5537722)(1); or
   - (ii) section [164](#DLM5537734):
 - (e) a dependant's pension.
 
@@ -4834,7 +4831,7 @@ A person who is receiving a veteran’s pension under the [War Pensions Act 1954
 
 ## Schedule 2 Entitlements
 
-[ss 2(3)(c)](#DLM5537778), [4(9)(b)](#DLM5537781), [30(1)](#DLM5639033), [31(1)(m), (n)](#DLM5639034), [41(2)](#DLM5957907), [86(2)](#DLM5957908), [106(2)(b)](#DLM5639097), [117(4)](#DLM5602216), [118(3)(a)](#DLM5602217), [121(2), (4)(b)](#DLM5602222), [139(2)](#DLM5618926), [154(2)(b)(ii)](#DLM5618939), [157(1)(a)(ii)](#DLM5944342), [212(1)](#DLM5587211), [265(1)(42)](#DLM5551225), [267(1)](#DLM5640609), [268(1)](#DLM5640611), [269(2)(e), (f), (h)](#DLM5600005)
+[ss 2(3)(c)](#DLM5537778), [4(9)(b)](#DLM5537781), [30(1)](#DLM5639033), [31(1)(m), (n)](#DLM5639034), [41(2)](#DLM5957907), [86(2)](#DLM5957908), [106(2)(b)](#DLM5639097), [117(4)](#DLM5602216), [118(3)(a)](#DLM5602217), [121(2), (4)(b)](#DLM5602222), [139(2)](#DLM5618926), [154(2)(b)(ii)](#DLM5618939), [157(1)(a)(ii)](#DLM5944342), [212(1)](#DLM5587211), [265(1)(41)](#DLM5551225), [267(1)](#DLM5640609), [268(1)](#DLM5640611), [269(2)(e), (f), (h)](#DLM5600005)
 
 <a id="DLM5959340"></a>
 
@@ -6502,7 +6499,7 @@ In [section 39D(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 #### Section 61DA
 
-In [section 61DA(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after “2001”, insert “or clause [58](#DLM5602416) of Schedule 2 of the Veterans' Support Act 2014”.
+In [section 61DA(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after “2001”, insert “or subpart [8](#DLM5618936) of Part 5 of the Veterans' Support Act 2014”.
 
 In [section 61DA(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), replace “section 74A of the War Pensions Act 1954” with “section [174](#DLM5538032) of the Veterans' Support Act 2014”.
 
@@ -6726,9 +6723,9 @@ In [section MC 6(a)](../2007/97-income-tax-act-2007.md#DLM1518484), replace “a
 
 In [section MC 6(b)(iii)](../2007/97-income-tax-act-2007.md#DLM1518484), after “a parent's allowance”, insert “or a children's pension”.
 
-Replace [section MD 8(a)](../2007/97-income-tax-act-2007.md#DLM1518530), with:
+Replace [section MD 8(c)](../2007/97-income-tax-act-2007.md#DLM1518530), with:
 
-> - (a) a parent's allowance continued by clause 3 of Schedule 1 of the Veterans' Support Act 2014 or a children's pension under section 72 or 75 of that Act; or
+> - (c) a parent's allowance continued by clause 3 of Schedule 1 of the Veterans' Support Act 2014 or a children's pension under section 72 or 75 of that Act.
 
 .
 
