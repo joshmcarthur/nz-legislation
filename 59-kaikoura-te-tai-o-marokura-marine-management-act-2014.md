@@ -9,7 +9,7 @@ assent: "2014-08-07"
 
 # Kaikōura (Te Tai o Marokura) Marine Management Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/59/en/2014-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/59/en/2014-08-07B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 7 August 2014
 
@@ -898,7 +898,7 @@ After [section 7(2)(g)](../2012/72-exclusive-economic-zone-and-continental-shelf
 
 In [regulation 7](../../../secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#DLM5270634), insert as subclause (2):
 
-> (2) Subclause (1) does not apply to seismic surveying within Te Rohe o Te Whānau Puha Whale Sanctuary established under section 12 of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014.
+> (2) Subclause (1) does not apply to seismic surveying within Te Rohe o Te Whānau Puha Whale Sanctuary established under section 11 of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014.
 
 **Legislative history**
 
