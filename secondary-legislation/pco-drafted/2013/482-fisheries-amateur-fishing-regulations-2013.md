@@ -10,9 +10,9 @@ gazetted: "2013-12-12"
 
 # Fisheries (Amateur Fishing) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 8 August 2014
 
 Jerry Mateparae, Governor-General
 
@@ -56,11 +56,18 @@ These regulations come into force on 1 February 2014.
 
 #### 3 Application
 
-(1) These regulations apply to a person taking or possessing any fish or aquatic life to which these regulations relate from, or in, New Zealand fisheries waters.
+(1) These regulations apply to a person taking or possessing any fish, aquatic life, or seaweed to which these regulations relate from, or in, New Zealand fisheries waters.
 
-(2) However, these regulations do not apply to a commercial fisher taking or possessing fish or aquatic life under a permit, licence, quota, or other authorisation issued or granted under the Act or any regulations made under the Act.
+(2) However, these regulations do not apply to a commercial fisher taking or possessing fish, aquatic life, or seaweed under a permit, licence, quota, or other authorisation issued or granted under the Act or any regulations made under the Act.
 
 SR 1986/221 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md); SR 1986/222 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md); SR 1986/223 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md); SR 1986/224 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md); SR 1991/57 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1): amended, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+- Regulation 3(2): amended, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+
+</details>
 
 <a id="DLM3630126"></a>
 
@@ -161,6 +168,8 @@ SR 1986/221 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 #### 8 Interpretation: fish species
 
 In these regulations, unless the context otherwise requires,—
+
+**albacore** means a fish of the species *Thunnus alalunga*
 
 **barracouta** means a fish of the species *Thyrsites atun*
 
@@ -396,6 +405,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 8 **albacore**: inserted, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
 - Regulation 8 **pilchard** or **sardine**: amended, on 21 February 2014, by [regulation 4(1)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907207) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
 - Regulation 8 **trevally**: amended, on 21 February 2014, by [regulation 4(2)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907207) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
 
@@ -589,7 +599,7 @@ SR 1986/221 [r 25(1A)–(1C)](https://github.com/joshmcarthur/nz-legislation/blo
 
 #### 14 Daily limit for dredge oysters or scallops if safety person on board vessel
 
-(1) If the circumstances in subclause (2) are met, a person may, on any day, take an additional number of dredge oysters or scallops up to the limit specified for those species in the table in Schedule 1.
+(1) If the circumstances in subclause (2) are met, a person may, on any day, take an additional number of dredge oysters or scallops up to the limit specified for those species in the table in [Schedule 1](#DLM5790113).
 
 (2) The circumstances are that—
 
@@ -606,7 +616,7 @@ SR 1986/221 [r 19A(1)–(2A), (3B)](https://github.com/joshmcarthur/nz-legislati
 
 #### 15 Daily limit for dredge oysters or scallops if 2 or more safety persons on board vessel
 
-(1) If the circumstances in subclause (2) are met, a person may, on any day, take an additional number of dredge oysters or scallops that is up to 2 times the daily limit specified for those species in the table in Schedule 1.
+(1) If the circumstances in subclause (2) are met, a person may, on any day, take an additional number of dredge oysters or scallops that is up to 2 times the daily limit specified for those species in the table in [Schedule 1](#DLM5790113).
 
 (2) The circumstances are that—
 
@@ -626,7 +636,7 @@ SR 1986/221 [r 19A(3)–(3B)](https://github.com/joshmcarthur/nz-legislation/blo
 (1) This regulation applies to a person if the person has—
 
 - (a) accumulated paua over a period of more than 1 day; and
-- (b) exceeded the daily limit specified for a species of paua in the table in Schedule 1; and
+- (b) exceeded the daily limit specified for a species of paua in the table in [Schedule 1](#DLM5790113); and
 - (c) established the defence set out in [regulation 157(1)](#DLM5790107).
 
 (2) The person may, on any day, possess the following daily limit or daily amount of paua (the **accumulation limit for paua**):
@@ -641,7 +651,7 @@ SR 1986/221 [r 19A(3)–(3B)](https://github.com/joshmcarthur/nz-legislation/blo
 (5) A person who contravenes—
 
 - (a) subclause (3) commits an offence and is liable on conviction to a fine not exceeding $10,000:
-- (b) subclause (4) commits a serious non-commerical offence and is liable on conviction to a fine not exceeding $20,000.
+- (b) subclause (4) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
 
 SR 1986/221 [r 19B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
 
@@ -674,7 +684,7 @@ SR 1986/221 [r 17(5)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 #### 18 Minimum length for fish
 
-(1) A person must not take or possess a species of fish specified in the first column of the table in Part 1 of Schedule 2 that is less than the minimum length for that species specified in the second column of that table.
+(1) A person must not take or possess a species of fish specified in the first column of the table in [Part 1](#DLM5790115) of Schedule 2 that is less than the minimum length for that species specified in the second column of that table.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
@@ -684,7 +694,7 @@ SR 1986/221 [r 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 #### 19 Minimum length for shellfish
 
-(1) A person must not take or possess a species of shellfish (whether entire, chipped, or broken) specified in the first column of the table in Part 2 of Schedule 2 that is less than the minimum length for that species specified in the second column of that table.
+(1) A person must not take or possess a species of shellfish (whether entire, chipped, or broken) specified in the first column of the table in [Part 2](#DLM5790116) of Schedule 2 that is less than the minimum length for that species specified in the second column of that table.
 
 (2) A person must not take or possess any dredge oyster that can be passed through a rigid circular metal ring having a clear inside diameter of 58 mm.
 
@@ -1564,7 +1574,7 @@ SR 1986/222 [r 3D](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 64 Minimum net mesh size
 
-(1) A person must not, on any day, use or possess a set net to take a species of fish specified in the first column of the table in Part 2 of Schedule 3 in the Auckland and Kermadec FMA unless the mesh of the net is at least the minimum size specified for that species in the second column of that table.
+(1) A person must not, on any day, use or possess a set net to take a species of fish specified in the first column of the table in [Part 2](#DLM5790119) of Schedule 3 in the Auckland and Kermadec FMA unless the mesh of the net is at least the minimum size specified for that species in the second column of that table.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
@@ -1952,7 +1962,7 @@ SR 1986/223 [r 4C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 84 Minimum net mesh size
 
-(1) A person must not, on any day, use or possess a set net to take a species of fish specified in the first column of the table in Part 3 of Schedule 3 in the Central FMA unless the mesh of the net is at least the minimum size specified for that species in the second column of that table.
+(1) A person must not, on any day, use or possess a set net to take a species of fish specified in the first column of the table in [Part 3](#DLM5790120) of Schedule 3 in the Central FMA unless the mesh of the net is at least the minimum size specified for that species in the second column of that table.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
@@ -2628,7 +2638,7 @@ SR 1986/225 [r 3AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) A person must not, on any day,—
 
-- (a) take more than the daily limit for a species of fish or shellfish specified in the table in Schedule 10 (the **daily limit for a species of fish or shellfish**) from the Akaroa Harbour taiapure; or
+- (a) take more than the daily limit for a species of fish or shellfish specified in the table in [Schedule 10](#DLM5790147) (the **daily limit for a species of fish or shellfish**) from the Akaroa Harbour taiapure; or
 - (b) possess more than the daily limit for a species of fish or shellfish in the Akaroa Harbour taiapure; or
 - (c) possess more than the daily limit for a species of fish or shellfish taken from within the Akaroa Harbour taiapure.
 
@@ -2653,6 +2663,101 @@ SR 1986/225 [r 3AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (6) This regulation overrides [regulation 117](#DLM5790052).
 
 SR 1986/225 [r 6C(1)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
+
+### Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+
+</details>
+
+<a id="DLM6241509"></a>
+
+#### 123A Daily limits (including individual species limits) in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area
+
+(1) A person must not, on any day,—
+
+- (a) take more than the daily limit for a species of fish or shellfish specified in the table in [Schedule 10A](#DLM6241564) (the **daily limit for a species of fish or shellfish**) from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
+- (b) possess more than the daily limit for a species of fish or shellfish in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
+- (c) possess more than the daily limit for a species of fish or shellfish taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area).
+
+(2) A person must not, on any day,—
+
+- (a) take more than a total quantity of 5 albacore, bluenose, hapuku/bass, kingfish, and ling (the **combined daily limit for albacore, bluenose, hapuku/bass, kingfish, and ling**) from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
+- (b) possess more than the combined daily limit for albacore, bluenose, hapuku/bass, kingfish, and ling in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
+- (c) possess more than the combined daily limit for albacore, bluenose, hapuku/bass, kingfish, and ling taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area.
+
+(3) A person must not, on any day,—
+
+- (a) take more than a total quantity of 1 blue shark, hammerhead shark, mako shark, porbeagle shark, seven gill shark, and thresher shark (the **combined daily limit for game sharks**) from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
+- (b) possess more than the combined daily limit for game sharks in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
+- (c) possess more than the combined daily limit for game sharks taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area.
+
+(4) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for a species of fish or shellfish or the combined daily limit for albacore, bluenose, hapuku/bass, kingfish, and ling or the combined daily limit for game sharks, but not more than 3 times that daily limit.
+
+(5) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times—
+
+- (a) the daily limit for a species of fish or shellfish; or
+- (b) the combined daily limit for albacore, bluenose, hapuku/bass, kingfish, and ling; or
+- (c) the combined daily limit for game sharks.
+
+(6) A person who contravenes—
+
+- (a) subclause (4) commits an offence and is liable on conviction to a fine not exceeding $10,000:
+- (b) subclause (5) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 123A: inserted, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+
+</details>
+
+<a id="DLM6241513"></a>
+
+#### 123B Daily limits and restrictions on taking bladder kelp and karengo in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area
+
+(1) A person must not, on any day,—
+
+- (a) take more than 5 litres of wet volume of bladder kelp (the **daily limit for bladder kelp**) from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
+- (b) possess more than the daily limit for bladder kelp in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
+- (c) possess more than the daily limit for bladder kelp taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area.
+
+(2) A person must not, on any day,—
+
+- (a) take more than 5 litres of wet volume of karengo (the **daily limit for karengo**) from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
+- (b) possess more than the daily limit for karengo in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
+- (c) possess more than the daily limit for karengo taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area.
+
+(3) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for bladder kelp or the daily limit for karengo, but not more than 3 times that daily limit.
+
+(4) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for bladder kelp or the daily limit for karengo.
+
+(5) A person must not take bladder kelp or karengo from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area by any method other than hand-gathering.
+
+(6) A person who contravenes—
+
+- (a) subclause (3) or (5) commits an offence and is liable on conviction to a fine not exceeding $10,000:
+- (b) subclause (4) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+
+(7) In this regulation,—
+
+**5 litres of wet volume** means the amount of fresh seaweed that fits into a 5-litre bucket
+
+**bladder kelp** means seaweed of the species *Macrocystis pyrifera*
+
+**hand-gathering** means the use of the hands to physically take seaweed
+
+**karengo** means seaweed of either of the following genera:
+
+- (a) *Porphyra*; or
+- (b) *Ulva*.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 123B: inserted, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+
+</details>
 
 <a id="DLM5790071"></a>
 
@@ -2686,13 +2791,35 @@ SR 1986/225 [r 3C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 1986/225 [r 6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
 
+<a id="DLM6241530"></a>
+
+#### 125A Minimum lengths for blue cod and sea perch taken from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area
+
+(1) A person must not—
+
+- (a) take any blue cod that is less than 33 cm in length from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
+- (b) possess any blue cod that is less than 33 cm in length taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area.
+
+(2) A person must not—
+
+- (a) take any sea perch that is less than 26 cm in length from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
+- (b) possess any sea perch that is less than 26 cm in length taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area.
+
+(3) A person who contravenes subclause (1) or (2) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 125A: inserted, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+
+</details>
+
 ### Net mesh size
 
 <a id="DLM5790075"></a>
 
 #### 126 Minimum net mesh size
 
-(1) A person must not, on any day, use or possess a set net to take a species of fish specified in the first column of the table in Part 5 of Schedule 3 in the South-East FMA unless the mesh size of the net is at least the minimum size specified for that species in the second column of that table.
+(1) A person must not, on any day, use or possess a set net to take a species of fish specified in the first column of the table in [Part 5](#DLM5790122) of Schedule 3 in the South-East FMA unless the mesh size of the net is at least the minimum size specified for that species in the second column of that table.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
@@ -2792,6 +2919,40 @@ SR 1986/225 [r 6F](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 SR 1986/225 [r 6D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
+
+<a id="DLM6241533"></a>
+
+#### 132A Prohibition on taking or possessing red moki from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area
+
+(1) A person must not—
+
+- (a) take any red moki from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
+- (b) possess any red moki in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
+- (c) possess any red moki taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area.
+
+(2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 132A: inserted, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+
+</details>
+
+<a id="DLM6241534"></a>
+
+#### 132B Requirement to mark spiny rock lobsters taken from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area
+
+(1) A person who takes any spiny rock lobster from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area must, on taking the spiny rock lobster, cut one-third of the telson off the tail fan of the spiny rock lobster.
+
+(2) A person must not possess any spiny rock lobster taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area if the spiny rock lobster has not had one-third of the telson cut off its tail fan.
+
+(3) A person who contravenes subclause (1) or (2) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 132B: inserted, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+
+</details>
 
 ### Restrictions and prohibitions relating to fishing gear
 
@@ -2931,18 +3092,18 @@ SR 1986/225 [r 6G](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) Subject to subclause (2), a person must not, on any day,—
 
-- (a) take more than a total quantity of 30 fish of those species specified in the table in Schedule 11 (the **combined daily limit for fish**) from the Southland and Sub-Antarctic FMA; or
+- (a) take more than a total quantity of 30 fish of those species specified in the table in [Schedule 11](#DLM5790149) (the **combined daily limit for fish**) from the Southland and Sub-Antarctic FMA; or
 - (b) possess more than the combined daily limit for fish in the Southland and Sub-Antarctic FMA; or
 - (c) possess more than the combined daily limit for fish taken from within the Southland and Sub-Antarctic FMA.
 
 (2) The total quantity specified in subclause (1) includes any hapuku/bass or any sea perch taken or possessed in accordance with—
 
-- (a) regulation 146 (which specifies daily limits for the Fiordland (Te Moana o Atawhenua) marine area:
-- (b) regulation 147 (which specifies daily limits for the internal waters of Fiordland).
+- (a) [regulation 146](#DLM3630410) (which specifies daily limits for the Fiordland (Te Moana o Atawhenua) marine area:
+- (b) [regulation 147](#DLM5790096) (which specifies daily limits for the internal waters of Fiordland).
 
 (3) A person must not, on any day,—
 
-- (a) take more than the individual limit for a species of fish specified in the table in Schedule 11 (the **daily limit for a species of fish**) from the Southland and Sub-Antarctic FMA; or
+- (a) take more than the individual limit for a species of fish specified in the table in [Schedule 11](#DLM5790149) (the **daily limit for a species of fish**) from the Southland and Sub-Antarctic FMA; or
 - (b) possess more than the daily limit for a species of fish in the Southland and Sub-Antarctic FMA; or
 - (c) possess more than the daily limit for a species of fish taken from within the Southland and Sub-Antarctic FMA.
 
@@ -3068,10 +3229,10 @@ SR 1991/57 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (1) A person must not, on any day,—
 
-- (a) take more than the limit for a species of fish or shellfish specified in the table in Schedule 12 (the **daily limit for a species of fish or shellfish**) from the Fiordland (Te Moana o Atawhenua) marine area; or
+- (a) take more than the limit for a species of fish or shellfish specified in the table in [Schedule 12](#DLM5790149) (the **daily limit for a species of fish or shellfish**) from the Fiordland (Te Moana o Atawhenua) marine area; or
 - (b) possess more than the daily limit for a species of fish or shellfish taken from within the Fiordland (Te Moana o Atawhenua) marine area.
 
-(2) The maximum daily limits specified in the table set out in Schedule 12 are subject to the following conditions:
+(2) The maximum daily limits specified in the table set out in [Schedule 12](#DLM5790150) are subject to the following conditions:
 
 - (a) the maximum daily limits specified in the second column of the table include any fish taken from the internal waters of Fiordland in accordance with [regulation 147](#DLM5790096):
 - (b) the maximum daily limit specified in the second column of the table in respect of blue cod is subject to the prohibition set out in [regulation 149](#DLM3630416).
@@ -3093,12 +3254,12 @@ SR 1991/57 [r 4AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A person must not, on any day,—
 
-- (a) take more than the limit for a species of fish or shellfish specified in the table in Schedule 13 (the **daily limit for a species of fish or shellfish**) from the internal waters of Fiordland; or
+- (a) take more than the limit for a species of fish or shellfish specified in the table in [Schedule 13](#DLM5790151) (the **daily limit for a species of fish or shellfish**) from the internal waters of Fiordland; or
 - (b) possess more than the daily limit for a species of fish or shellfish taken from within the internal waters of Fiordland.
 
 (1A) The maximum daily limit for rock lobster specified in the second column of [Schedule 13](#DLM5790151) does not apply within the waters of Milford Sound (as described in the definition of the internal waters of Fiordland in [Schedule 18](#DLM5790250)), where the maximum daily limit of rock lobsters that may be taken or possessed is 3.
 
-(2) The maximum daily limit for blue cod specified in the second column of the table in Schedule 13 is subject to the prohibition specified in [regulation 149](#DLM3630416).
+(2) The maximum daily limit for blue cod specified in the second column of the table in [Schedule 13](#DLM5790151) is subject to the prohibition specified in [regulation 149](#DLM3630416).
 
 (3) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for a species of fish or shellfish, but not more than 3 times that daily limit.
 
@@ -3127,7 +3288,7 @@ SR 1991/57 [r 4AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 148 Minimum net mesh size
 
-(1) A person must not, on any day, use or possess a set net to take a species of fish specified in the first column of the table in Part 6 of Schedule 3 in the Southland and Sub-Antarctic FMA unless the mesh size of the net used is at least the minimum size specified for that species in the second column of that table.
+(1) A person must not, on any day, use or possess a set net to take a species of fish specified in the first column of the table in [Part 6](#DLM5790123) of Schedule 3 in the Southland and Sub-Antarctic FMA unless the mesh size of the net used is at least the minimum size specified for that species in the second column of that table.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
@@ -3313,6 +3474,32 @@ The defence set out in [regulation 157(1)](#DLM5790107) does not apply to—
 - (b) a charge of possessing more than 2 blue cod in the Marlborough Sounds area in contravention of [regulation 92(4)(b) or (c)](#DLM5790017).
 
 SR 1986/224 [r 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
+
+<a id="DLM6241539"></a>
+
+#### 159A Limitation on defence in relation to possessing spiny rock lobsters taken from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area
+
+(1) The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a charge of possessing more than the daily limit for spiny rock lobsters if the spiny rock lobsters were taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area.
+
+(2) Despite subclause (1), it is a defence to a charge of possessing more than the daily limit for spiny rock lobsters taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area if the defendant satisfies the court that—
+
+- (a) the defendant possessed no more than 18 spiny rock lobsters; and
+- (b) the daily limit for spiny rock lobsters specified in [regulation 13(1)](#DLM3630149) was not exceeded; and
+- (c) in the case of spiny rock lobsters held on board or landed from a vessel, the spiny rock lobsters were held in containers or bags that comply with subclause (3).
+
+(3) For the purposes of subclause (2)(c), the containers or bags must—
+
+- (a) contain only spiny rock lobsters taken on a single day; and
+- (b) be clearly labelled with a record of—
+  - (i) the individual fisher's full name; and
+  - (ii) the date on which that fisher took the spiny rock lobsters; and
+  - (iii) the number of spiny rock lobsters held in the container or bag.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 159A: inserted, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+
+</details>
 
 <a id="DLM5790111"></a>
 
@@ -3924,6 +4111,40 @@ SR 1986/225 [r 3A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 | Trumpeter | 3 |
 
 SR 1986/225 [r 6C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
+
+<a id="DLM6241564"></a>
+
+## Schedule 10A South-East FMA: limits in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area
+
+[r 123A(1)](#DLM6241509)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10A: inserted, on 8 August 2014, by [section 29(3)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+
+</details>
+
+| **Species** | **Daily limit (per person)** |
+| --- | --- |
+| Cat's eye | 20 |
+| Cockle (whether of the species *Chione (Austrovenus) stutchburyi* or of the species *Protothaca crassicosta*) | 50 |
+| Kina | 20 |
+| Ordinary paua | 6 |
+| Yellowfoot paua | 6 |
+| Any other shellfish (whether of the same or different species) for which a specific limit is not specified in this schedule or in [Schedule 1](#DLM5790113) | 30 |
+| Albacore | 3 |
+| Blue cod | 6 |
+| Blue moki | 10 |
+| Bluenose | 3 |
+| Butterfish | 10 |
+| Hapuku/bass | 3 |
+| Kahawai | 10 |
+| Kingfish | 3 |
+| Ling | 3 |
+| Rig | 3 |
+| School shark | 3 |
+| Sea perch | 20 |
+| Tarakihi | 10 |
 
 <a id="DLM5790149"></a>
 
@@ -4641,7 +4862,7 @@ In [Part 6](#DLM5790050), unless the context otherwise requires,—
 
 **Chatham Islands rock lobster fishery** means the rock lobster fishery within all that area of New Zealand fisheries waters enclosed by a line—
 
-- (a) commencing at the point 40° 25'S and 178°W on the outer limits of the exclusive economic zone; then
+- (a) commencing at the point 40° 25′S and 178°W on the outer limits of the exclusive economic zone; then
 - (b) proceeding along the outer limits of the zone to the point 51°50′S and 174°35′E; then
 - (c) proceeding in a straight line to the point 50°55′S and 173°50′E; then
 - (d) proceeding along the outer limits of the zone to the point 48°15′S and 174°E; then
@@ -4717,6 +4938,14 @@ In [Part 6](#DLM5790050), unless the context otherwise requires,—
 - (e) proceeding in a south-easterly direction to Potato Point (at 45°44.42′S and 170°38.30′E); then
 - (f) proceeding west and north along the mean high-water mark to the point of commencement
 
+**Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area** means all those waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark at Clarence Point (at 42°09.809′S and 173°56.379′E); then
+- (b) proceeding in a straight line in a south-easterly direction to a point on the outer limit of the territorial sea (at 42°16.440′S and 174°09.855′E); then
+- (c) proceeding in a south-westerly direction following the outer limit of the territorial sea to a point at 42°40.715′S and 173°44.093′E; then
+- (d) proceeding in a straight line in a north-westerly direction to a point on the mean high-water mark approximately 300 m north of the mouth of the Conway River (at 42°36.909′S and 173°28.173′E); then
+- (e) proceeding in a generally north-easterly direction along the mean high-water mark to the point of commencement
+
 **Upper Otago Harbour** means all those waters of the upper harbour that lie to the north and west of a line—
 
 - (a) commencing at Burns Point (at 45°53.20′S and 170°31.60′E); then
@@ -4725,6 +4954,12 @@ In [Part 6](#DLM5790050), unless the context otherwise requires,—
 - (d) proceeding in a northerly direction to Kilgour Point (at 45°49.96′S and 170°36.15′E).
 
 SR 1986/225 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md), [3AB(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md), [3D(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md), [6A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md), [6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md), [6DE(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md), [6EA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 17 clause 1 **Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area**: inserted, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+
+</details>
 
 <a id="DLM5790248"></a>
 
@@ -5129,12 +5364,26 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 | [r 123(3)](#DLM5790068) | Taking or possessing more than 2 times daily limit for species of fish or shellfish in Akaroa Harbour taiapure, but not more than 3 times that daily limit | 500 |
 | [r 123(3)](#DLM5790068) | Taking or possessing more than the daily limit for finfish in Akaroa Harbour taiapure, but not more than 2 times that daily limit | 250 |
 | [r 123(3)](#DLM5790068) | Taking or possessing more than the daily limit for finfish in Akaroa Harbour taiapure, but not more than 3 times that daily limit | 500 |
+| [r 123A(4)](#DLM6241509) | Taking or possessing more than the daily limit for species of fish or shellfish in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area, but not more than 2 times that daily limit | 250 |
+| [r 123A(4)](#DLM6241509) | Taking or possessing more than 2 times the daily limit for species of fish or shellfish in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area, but not more than 3 times that daily limit | 500 |
+| [r 123A(4)](#DLM6241509) | Taking or possessing more than the combined daily limit for albacore, bluenose, hapuku/bass, kingfish, and ling in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area, but not more than 2 times that combined daily limit | 250 |
+| [r 123A(4)](#DLM6241509) | Taking or possessing more than 2 times the combined daily limit for albacore, bluenose, hapuku/bass, kingfish, and ling in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area, but not more than 3 times that combined daily limit | 500 |
+| [r 123A(4)](#DLM6241509) | Taking or possessing more than the combined daily limit for game sharks in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area, but not more than 2 times that combined daily limit | 250 |
+| [r 123A(4)](#DLM6241509) | Taking or possessing more than 2 times the combined daily limit for game sharks in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area, but not more than 3 times that combined daily limit | 500 |
+| [r 123B(3)](#DLM6241513) | Taking or possessing more than the daily limit for bladder kelp or karengo in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area, but not more than 2 times that daily limit | 250 |
+| [r 123B(3)](#DLM6241513) | Taking or possessing more than 2 times the daily limit for bladder kelp or karengo in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area, but not more than 3 times that daily limit | 500 |
+| [r 123B(5)](#DLM6241513) | Taking bladder kelp or karengo from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area except by hand | 250 |
 | [r 124(1)](#DLM5790073) | Taking or possessing undersize blue cod from or in South-East FMA | 250 |
 | [r 125(1)](#DLM3630378) | Taking or possessing undersize quinnat salmon from Otago Harbour | 250 |
+| [r 125A(1)](#DLM6241530) | Taking or possessing undersize blue cod from or in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area | 250 |
+| [r 125A(2)](#DLM6241530) | Taking or possessing undersize sea perch from or in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area | 250 |
 | [r 126(1)](#DLM5790075) | Using or possessing a set net with undersized net mesh | 250 |
 | [r 129](#DLM3630394) | Taking or possessing rock lobsters from Chatham Islands rock lobster fishery during closed season | 250 |
 | [r 130(1)](#DLM3630389) | Taking or possessing shellfish from Onawe Peninsula marine area | 250 |
 | [r 132(1)](#DLM3630388) | Taking or possessing sea horse from Akaroa Harbour taiapure | 250 |
+| [r 132A(1)](#DLM6241533) | Taking or possessing red moki from or in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area | 250 |
+| [r 132B(1)](#DLM6241534) | Failing to cut off one-third of telson from spiny rock lobster taken from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area | 250 |
+| [r 132B(2)](#DLM6241534) | Possessing spiny rock lobster without one-third of telson cut off taken from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area | 250 |
 | [r 133(1)](#DLM3630381) | Using net with an undersized mesh to take finfish from Lake Ellesmere (Te Waihora) | 250 |
 | [r 134(1)](#DLM3630384) | Leaving set net unattended in East Otago taiapure | 250 |
 | [r 135(1)](#DLM3630386) | Using net at or near Lake Ellesmere (Te Waihora) | 250 |
@@ -5143,6 +5392,12 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 | [r 138(1)(a), (c), (d)](#DLM3630383) | Using set net for fishing in specified waters | 250 |
 | [r 139](#DLM3630385) | Using net in specified waters of North Canterbury | 250 |
 | [r 140(1)](#DLM3630391) | Using drag net in Catlins Lake | 250 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 19 Part 5: amended, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+
+</details>
 
 <a id="DLM5790279"></a>
 
@@ -5450,5 +5705,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59): [section 29](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252)
 
 [Fisheries (Amateur Fishing) Amendment Regulations 2014](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907200) (LI 2014/16)
