@@ -9,15 +9,15 @@ assent: "2006-12-18"
 
 # Epidemic Preparedness Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/85-epidemic-preparedness-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/85/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/85-epidemic-preparedness-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/85/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 8 August 2014
 
 **Assent:** 18 December 2006
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -225,7 +225,7 @@ This Act comes into force on the day after the date on which it receives the Roy
   - (i) to release a person from custody or detention; or
   - (ii) to have any person’s detention reviewed by a court, Judge, or Registrar; or
 - (b) a modification of a restriction on keeping a person in custody or detention; or
-- (c) a modification of a requirement or restriction imposed by the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992), the [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203), the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md), or the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), or by this Act.
+- (c) a modification of a requirement or restriction imposed by the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992), the [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203), the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md), the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), or the [Parliamentary Privilege Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md), or by this Act.
 
 (4) Subsection (3) does not prevent the modification of a procedural requirement or restriction relating to a person in custody or detention, even if the effect (direct or indirect) of the modification is that the person stays in custody or detention longer than he or she otherwise would have stayed.
 
@@ -237,6 +237,12 @@ This Act comes into force on the day after the date on which it receives the Roy
   - (ii) by substituting a discretionary power for the requirement or restriction.
 
 (6) Subsection (5) does not limit subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 12(3)(c): amended, on 8 August 2014, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
+
+</details>
 
 <a id="DLM404492"></a>
 
@@ -293,7 +299,7 @@ A modification made by a prospective modification order—
   - (i) to release a person from custody or detention; or
   - (ii) to have any person’s detention reviewed by a court, Judge, or Registrar; or
 - (b) a modification of a restriction on keeping a person in custody or detention; or
-- (c) a modification of a requirement or restriction imposed by the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992), the [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203), the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md), or the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), or by this Act.
+- (c) a modification of a requirement or restriction imposed by the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992), the [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203), the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md), the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), or the [Parliamentary Privilege Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md), or by this Act.
 
 (4) Subsection (3) does not prevent the modification of a procedural requirement or restriction relating to a person in custody or detention, even if the effect (direct or indirect) of the modification is that the person stays in custody or detention longer than he or she otherwise would have.
 
@@ -305,6 +311,12 @@ A modification made by a prospective modification order—
   - (ii) by substituting a discretionary power for the requirement or restriction.
 
 (6) Subsection (5) does not limit subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 15(3)(c): amended, on 8 August 2014, by [section 35(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
+
+</details>
 
 ### Parliamentary scrutiny of immediate modifications
 
@@ -454,13 +466,15 @@ This is a reprint of the Epidemic Preparedness Act 2006 that incorporates all th
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Parliamentary Privilege Act 2014 (2014 No 58): [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
