@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2014-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2014
+**Version as at:** 8 August 2014
 
 **Assent:** 24 December 2002
 
@@ -78,8 +78,8 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **affected**,—
 
-- (a) in relation to a local authority, means a local authority whose district or region contains an affected area:
-- (b) in relation to a territorial authority, means a territorial authority whose district contains an affected area
+- (a) in relation to a local authority, means a local authority whose district or region is or contains an affected area:
+- (b) in relation to a territorial authority, means a territorial authority whose district is or contains an affected area
 
 **affected area** has the same meaning as in [clause 2](#DLM4926378) of Schedule 3
 
@@ -88,6 +88,8 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 **bylaw** means a bylaw made by a local authority under any enactment
 
 **capital project** has the meaning given to it in [section 5](6-local-government-rating-act-2002.md#DLM132004) of the Local Government (Rating) Act 2002
+
+**capital value** has the meaning set out in [section 2](../1998/69-rating-valuations-act-1998.md#DLM427402) of the Rating Valuations Act 1998
 
 **Commission**,—
 
@@ -106,8 +108,6 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 **community board** means a community board established under [section 49](#DLM171868)
 
 **community facilities** has the meaning set out in [section 197(2)](#DLM173499)
-
-**community infrastructure** has the meaning set out in [section 197(2)](#DLM173499)
 
 **community outcomes** means the outcomes that a local authority aims to achieve in meeting the current and future needs of communities for good-quality local infrastructure, local public services, and performance of regulatory functions
 
@@ -133,9 +133,41 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **good-quality**, in relation to local infrastructure, local public services, and performance of regulatory functions, has the meaning given in [section 10(2)](#DLM171803)
 
+**governing body**,—
+
+- (a) in the case of a regional council, means the body described in [section 41(1)](#DLM171858); and
+- (b) in the case of a territorial authority, means the body described in [section 41(2)](#DLM171858)
+
 **group of activities** means 1 or more related activities provided by, or on behalf of, a local authority or council-controlled organisation
 
+**land value** has the meaning set out in [section 2](../1998/69-rating-valuations-act-1998.md#DLM427402) of the Rating Valuations Act 1998
+
 **local authority** means a regional council or territorial authority
+
+**local board** means—
+
+- (a) a local board established by Order in Council under [section 25](#DLM171834); or
+- (b) a local board established under [section 10](../2009/32-local-government-auckland-council-act-2009.md#DLM2044938) of the Local Government (Auckland Council) Act 2009
+
+**local board agreement** means—
+
+- (a) an agreement referred to in [section 48O](#DLM6236405); or
+- (b) an agreement specified in [section 21](../2009/32-local-government-auckland-council-act-2009.md#DLM2322333) of the Local Government (Auckland Council) Act 2009
+
+**local board area** means—
+
+- (a) an area specified by Order in Council under [section 25](#DLM171834) as a local board area; or
+- (b) an area specified by Order in Council under [section 35](../2009/32-local-government-auckland-council-act-2009.md#DLM2044956) of the Local Government (Auckland Council) Act 2009 as a local board area
+
+**local board funding allocation** means the total funds in respect of which a local board has decision-making discretion allocated in accordance with—
+
+- (a) the unitary authority's local boards funding policy adopted under [section 48M](#DLM6236197); or
+- (b) the Auckland Council's local boards funding policy adopted under [section 19](../2009/32-local-government-auckland-council-act-2009.md#DLM2322326) of the Local Government (Auckland Council) Act 2009
+
+**local board plan** means the plan that each local board is required to adopt under—
+
+- (a) [section 48N](#DLM6236199); or
+- (b) [section 20](../2009/32-local-government-auckland-council-act-2009.md#DLM2322328) of the Local Government (Auckland Council) Act 2009
 
 **local government organisation** has the meaning set out in [section 124](#DLM172912)
 
@@ -150,6 +182,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - (a) in relation to a community board, means a member appointed to that board or elected to that board under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300):
 - (b) in relation to the Commission, means a member of the Local Government Commission:
 - (c) in relation to a local authority, means a member of the governing body of the local authority elected under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300):
+- (ca) in relation to a local board, means a member appointed to that board or elected to that board under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300), including the chairperson:
 - (d) in relation to a regional council, means a member of the governing body of the regional council elected under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300), including the chairperson:
 - (e) in relation to a territorial authority, means a member of the governing body of the territorial authority elected under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300), including the mayor
 
@@ -168,7 +201,9 @@ In order to recognise and respect the Crown's responsibility to take appropriate
   - (ii) 1 or more other newspapers that have at least an equivalent circulation in that region or district to the daily newspapers circulating in that region or district; and
 - (b) includes any other public notice that the local authority thinks desirable in the circumstances
 
-**publicly available**, in relation to a document, has the meaning set out in subsection (3)
+**publicly available**, in relation to a document or other information, has the meaning set out in subsection (3)
+
+**rating unit** means a rating unit for the purposes of the [Rating Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296)
 
 **region**—
 
@@ -180,6 +215,8 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 **remuneration and employment policy** means a policy adopted by a local authority under [clause 36A](#DLM4929936) of Schedule 7
 
 **reserve fund** means money set aside by a local authority for a specific purpose
+
+**resource consent** has the meaning set out in [section 197(2)](#DLM173499)
 
 **Secretary** means the Secretary for Local Government
 
@@ -193,9 +230,11 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **special consultative procedure** means the procedure set out in [section 83](#DLM172328)
 
+**statutory obligation** means any responsibility, duty, or legal obligation conferred by or under any Act, and includes any powers associated with that responsibility, duty, or legal obligation
+
 **strategic asset**, in relation to the assets held by a local authority, means an asset or group of assets that the local authority needs to retain if the local authority is to maintain the local authority's capacity to achieve or promote any outcome that the local authority determines to be important to the current or future well-being of the community; and includes—
 
-- (a) any asset or group of assets listed in accordance with [section 90(2)](#DLM172339) by the local authority; and
+- (a) any asset or group of assets listed in accordance with [section 76AA(3)](#DLM6236805) by the local authority; and
 - (b) any land or building owned by the local authority and required to maintain the local authority's capacity to provide affordable housing as part of its social policy; and
 - (c) any equity securities held by the local authority in—
   - (i) a port company within the meaning of the [Port Companies Act 1988](../1988/91-port-companies-act-1988.md#DLM131682):
@@ -248,41 +287,56 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - (d) any of the provisions of [Schedules 10](#DLM3418900) and [11](#DLM176082); or
 - (e) any other provisions of this Act in respect of which the context otherwise requires.
 
-(3) If a local authority or a council-controlled organisation is required under this Act to make a document publicly available, it must take reasonable steps to—
+(3) If a local authority or a council-controlled organisation is required under this Act to make a document or other information publicly available, it must take reasonable steps to—
 
-- (a) ensure that the document or a copy of the document is accessible to the general public; and
-- (b) publicise both the fact that the document is available and the manner in which copies of the document may be obtained.
+- (a) ensure that the document or other information or a copy of the document or other information is accessible to the general public in a manner appropriate to the purpose of the document or other information, including, where practicable, on an Internet site maintained by or on behalf of the local authority; and
+- (b) publicise, in a manner appropriate to the purpose and significance of the document or other information, both the fact that the document or other information is available and the manner in which the document or other information may be accessed.
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1) **affected**: inserted, on 5 December 2012, by [section 5(9)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 5(1) **affected**: replaced, on 8 August 2014, by [section 4(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **affected area**: inserted, on 5 December 2012, by [section 5(9)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **bylaw**: inserted, on 28 June 2006, by [section 4(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373916) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 5(1) **capital project**: inserted, on 28 June 2006, by [section 15(1)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374356) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 5(1) **capital value**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **Commission**: replaced, on 5 December 2012, by [section 5(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **community facilities**: substituted, on 28 June 2006, by [section 4(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373916) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 5(1) **community facilities**: amended, on 5 December 2012, by [section 5(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
-- Section 5(1) **community infrastructure**: amended, on 5 December 2012, by [section 5(3)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 5(1) **community infrastructure**: repealed, on 8 August 2014, by [section 4(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **community outcomes**: replaced, on 5 December 2012, by [section 5(4)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **development contribution**: amended, on 5 December 2012, by [section 5(5)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **development contribution policy**: amended, on 5 December 2012, by [section 5(6)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **equity security**: inserted, on 27 November 2010, by [section 4(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922414) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(1) **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5(1) **good-quality**: inserted, on 5 December 2012, by [section 5(9)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 5(1) **governing body**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 5(1) **land value**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 5(1) **local board**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 5(1) **local board agreement**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 5(1) **local board area**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 5(1) **local board funding allocation**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 5(1) **local board plan**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **long-term council community plan**: repealed, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(1) **long-term plan**: inserted, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(1) **lump sum contribution**: inserted, on 28 June 2006, by [section 15(1)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374356) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 5(1) **member** paragraph (ca): inserted, on 8 August 2014, by [section 4(4)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **natural hazard**: inserted, on 27 November 2010, by [section 4(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922414) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(1) **network assets of Watercare Services Limited**: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **network infrastructure**: amended, on 5 December 2012, by [section 5(7)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 5(1) **publicly available**: amended, on 8 August 2014, by [section 4(5)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 5(1) **rating unit**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **remuneration and employment policy**: inserted, on 5 December 2012, by [section 5(9)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **reorganisation proposal**: repealed, on 5 December 2012, by [section 5(10)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **reorganisation scheme**: repealed, on 5 December 2012, by [section 5(10)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **reserve fund**: inserted, on 27 November 2010, by [section 4(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922414) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 5(1) **resource consent**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **significance** paragraph (a): replaced, on 5 December 2012, by [section 5(8)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 5(1) **statutory obligation**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 5(1) **strategic asset** paragraph (a): amended, on 8 August 2014, by [section 4(6)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **waterworks**: substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 5(2)(b): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 5(3): replaced, on 8 August 2014, by [section 4(7)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -383,7 +437,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 (6) A local authority must review an exemption it has granted—
 
 - (a) within 3 years after it is granted; and
-- (b) after the first review, at intervals of not less than 3 years.
+- (b) after the first review, not more than 3 years following the last review under this section.
 
 (7) A local authority may, at any time, revoke an exemption it has granted.
 
@@ -391,6 +445,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 - Section 7(1): amended, on 28 June 2006, by [section 5(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373921) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 7(2): substituted, on 28 June 2006, by [section 5(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373921) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 7(6)(b): replaced, on 8 August 2014, by [section 5](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM6105101) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -415,6 +470,18 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 <details><summary>Amendment history</summary>
 
 - Section 8(2)(c): amended, on 5 December 2012, by [section 6](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499222) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM6236154"></a>
+
+#### 8A Provisions affecting application of amendments to this Act
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM6241709) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 8 August 2014, by [section 6](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706841) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -480,11 +547,12 @@ In performing its role, a local authority must have particular regard to the con
 - (b) public transport services:
 - (c) solid waste collection and disposal:
 - (d) the avoidance or mitigation of natural hazards:
-- (e) libraries, museums, reserves, recreational facilities, and other community infrastructure.
+- (e) libraries, museums, reserves, and other recreational facilities and community amenities.
 
 <details><summary>Amendment history</summary>
 
 - Section 11A: inserted, on 27 November 2010, by [section 5](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922424) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 11A(e): replaced, on 8 August 2014, by [section 7](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706843) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -545,12 +613,12 @@ In performing its role, a local authority must have particular regard to the con
   - (ii) the interests of future as well as current communities; and
   - (iii) the likely impact of any decision on the interests referred to in subparagraphs (i) and (ii):
 - (d) a local authority should provide opportunities for Māori to contribute to its decision-making processes:
-- (e) a local authority should collaborate and co-operate with other local authorities and bodies as it considers appropriate to promote or achieve its priorities and desired outcomes, and make efficient use of resources; and
+- (e) a local authority should actively seek to collaborate and co-operate with other local authorities and bodies to improve the effectiveness and efficiency with which it achieves its identified priorities and desired outcomes; and
 - (f) a local authority should undertake any commercial transactions in accordance with sound business practices; and
 - (fa) a local authority should periodically—
   - (i) assess the expected returns to the authority from investing in, or undertaking, a commercial activity; and
   - (ii) satisfy itself that the expected returns are likely to outweigh the risks inherent in the investment or activity; and
-- (g) a local authority should ensure prudent stewardship and the efficient and effective use of its resources in the interests of its district or region; and
+- (g) a local authority should ensure prudent stewardship and the efficient and effective use of its resources in the interests of its district or region, including by planning effectively for the future management of its assets; and
 - (h) in taking a sustainable development approach, a local authority should take into account—
   - (i) the social, economic, and cultural interests of people and communities; and
   - (ii) the need to maintain and enhance the quality of the environment; and
@@ -561,7 +629,9 @@ In performing its role, a local authority must have particular regard to the con
 <details><summary>Amendment history</summary>
 
 - Section 14(1)(c)(iii): replaced, on 5 December 2012, by [section 8(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499225) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 14(1)(e): replaced, on 8 August 2014, by [section 8(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706844) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 14(1)(fa): inserted, on 27 November 2010, by [section 6](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922426) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 14(1)(g): replaced, on 8 August 2014, by [section 8(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706844) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 14(1)(h)(i): amended, on 5 December 2012, by [section 8(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499225) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 14(2): amended, on 5 December 2012, by [section 8(3)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499225) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
@@ -575,13 +645,36 @@ In performing its role, a local authority must have particular regard to the con
 
 #### 15 Triennial agreements
 
-(1) Not later than 1 March after each triennial general election of members, all local authorities within each region must enter into an agreement containing protocols for communication and co-ordination among them during the period until the next triennial general election of members.
+(1) Not later than 1 March after each triennial general election of members, all local authorities within each region must enter into an agreement under this section covering the period until the next triennial general election of members.
 
-(2) Each agreement must include a statement of the process for consultation on proposals for new regional council activities.
+(2) An agreement under this section must include—
 
-(3) After the date specified in subsection (1), but before the next triennial general election of members, all local authorities within each region may meet and agree to amendments to the protocols.
+- (a) protocols for communication and co-ordination among the local authorities; and
+- (b) a statement of the process by which the local authorities will comply with [section 16](#DLM171813) in respect of proposals for new regional council activities; and
+- (c) processes and protocols through which all local authorities can participate in identifying, delivering, and funding facilities and services of significance to more than 1 district.
 
-(4) An agreement remains in force until replaced by another agreement.
+(3) An agreement under this section may also include—
+
+- (a) commitments by local authorities within the region to establish or continue 1 or more joint committees or other joint governance arrangements to give better effect to 1 or more of the matters referred to in subsection (2); and
+- (b) the matters to be included in the terms of reference for any such committees or arrangements, including any delegations.
+
+(4) An agreement under this section may be varied by agreement between all the local authorities within the region.
+
+(5) An agreement under this section remains in force until it is replaced by another agreement.
+
+(6) If a decision of a local authority is significantly inconsistent with, or is expected to have consequences that will be significantly inconsistent with, the agreement under this section that is currently in force within the region, the local authority must, when making the decision, clearly identify—
+
+- (a) the inconsistency; and
+- (b) the reasons for the inconsistency; and
+- (c) any intention of the local authority to seek an amendment to the agreement under subsection (4).
+
+(7) As soon as practicable after making any decision to which subsection (6) applies, the local authority must give to each of the other local authorities within the region notice of the decision and of the matters specified in that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 15: replaced, on 8 August 2014, by [section 9](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706845) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM171813"></a>
 
@@ -598,9 +691,9 @@ In performing its role, a local authority must have particular regard to the con
 (2) When this section applies, the regional council—
 
 - (a) must advise all the territorial authorities within its region and the Minister of the proposal and the reasons for it; and
-- (b) must include the proposal in its draft long-term plan.
+- (b) must include the proposal in the consultation document referred to in [section 93A](#DLM6236838).
 
-(3) A proposal included in a draft long-term plan must include—
+(3) A proposal included in the consultation document referred to in [section 93A](#DLM6236838) must include—
 
 - (a) the reasons for the proposal; and
 - (b) the expected effects of the proposal on the activities of the territorial authorities within the region; and
@@ -659,8 +752,8 @@ In performing its role, a local authority must have particular regard to the con
 <details><summary>Amendment history</summary>
 
 - Section 16(1)(c)(ii): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 16(2)(b): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 16(3): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 16(2)(b): replaced, on 8 August 2014, by [section 10(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706847) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 16(3): amended, on 8 August 2014, by [section 10(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706847) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 16(8)(d): amended, on 5 December 2012, by [section 9](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900710) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 16(9) **affected territorial authority** paragraph (b): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
@@ -670,36 +763,95 @@ In performing its role, a local authority must have particular regard to the con
 
 #### 17 Transfer of responsibilities
 
-(1) A regional council may transfer 1 or more of its responsibilities (other than a responsibility that may be transferred under [section 33](../1991/69-resource-management-act-1991.md#DLM232593) of the Resource Management Act 1991) to a territorial authority in accordance with this section.
+(1) A regional council may transfer 1 or more of its responsibilities to a territorial authority in accordance with this section.
 
-(2) A territorial authority may transfer 1 or more of its responsibilities (other than a responsibility that may be transferred under [section 33](../1991/69-resource-management-act-1991.md#DLM232593) of the Resource Management Act 1991) to a regional council in accordance with this section.
+(2) A territorial authority may transfer 1 or more of its responsibilities to a regional council in accordance with this section.
 
-(3) A transfer of responsibilities under this section—
+(3) A transfer of responsibilities under this section must be made by agreement between the local authorities concerned and may be on the terms and conditions that are agreed between them.
 
-- (a) must be made by agreement between the local authorities concerned and may be on the terms and conditions that are agreed; and
-- (b) may be, as agreed, either—
-  - (i) a substantive transfer of responsibilities; or
-  - (ii) a delegation of the undertaking of responsibilities with the transferring local authority remaining responsible for the exercise of those responsibilities.
+(4) A local authority may not agree to transfer a responsibility or agree to accept a transfer of a responsibility under this section unless it is satisfied, following consultation in accordance with [section 82](#DLM172327), that the benefits of the proposed transfer to its district or region will outweigh any negative impacts of the proposal.
 
-(4) A local authority may not transfer a responsibility, or accept a transfer of a responsibility, unless—
+(5) A local authority must notify the Minister of its intention to transfer a responsibility or accept a transfer of responsibility under this section.
 
-- (a) it has—
-  - (i) included the proposal in its annual plan or draft long-term plan; or
-  - (ii) used the special consultative procedure; and
-- (b) it has given prior notice to the Minister of the proposal.
+(6) From the time a transfer takes effect, the responsibilities and powers of the local authority receiving the transfer are extended as necessary to enable the local authority to undertake, exercise, and perform the transferred responsibilities.
 
-(5) From the time a transfer takes effect, the responsibilities and powers of the local authority receiving the transfer are extended as necessary to enable the local authority to undertake, exercise, and perform the transferred responsibilities.
-
-(6) If a transfer of responsibilities has been made, either local authority that was party to the transfer may, through the process set out in subsections (3) to (5), initiate—
+(7) If a transfer of responsibilities has been made, either local authority that was a party to the transfer may, through the process set out in subsections (3) to (6), initiate—
 
 - (a) a variation of the terms of the transfer; or
 - (b) the reversal of the transfer.
+
+(8) In this section, **responsibility** means any responsibility, duty, or legal obligation except a responsibility, duty, or legal obligation conferred by or under any other Act, and includes—
+
+- (a) a responsibility that has previously been transferred under this section; and
+- (b) any powers associated with the responsibility, duty, or legal obligation.
+
+(9) Nothing in this section limits the ability of a local authority to—
+
+- (a) delegate the exercise of any responsibility to another local authority; or
+- (b) enter into a contractual agreement with another local authority for the performance of any activity or function.
 
 1974 No 66 [ss 37SC](../1974/66-local-government-act-1974.md#DLM416606), [37SD](../1974/66-local-government-act-1974.md#DLM416609)
 
 <details><summary>Amendment history</summary>
 
-- Section 17(4)(a)(i): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 17: replaced, on 8 August 2014, by [section 11](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706848) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236168"></a>
+
+#### 17A Delivery of services
+
+(1) A local authority must review the cost-effectiveness of current arrangements for meeting the needs of communities within its district or region for good-quality local infrastructure, local public services, and performance of regulatory functions.
+
+(2) Subject to subsection (3), a review under subsection (1) must be undertaken—
+
+- (a) in conjunction with consideration of any significant change to relevant service levels; and
+- (b) within 2 years before the expiry of any contract or other binding agreement relating to the delivery of that infrastructure, service, or regulatory function; and
+- (c) at such other times as the local authority considers desirable, but not later than 6 years following the last review under subsection (1).
+
+(3) Despite subsection (2)(c), a local authority is not required to undertake a review under subsection (1) in relation to the governance, funding, and delivery of any infrastructure, service, or regulatory function—
+
+- (a) to the extent that the delivery of that infrastructure, service, or regulatory function is governed by legislation, contract, or other binding agreement such that it cannot reasonably be altered within the following 2 years; or
+- (b) if the local authority is satisfied that the potential benefits of undertaking a review in relation to that infrastructure, service, or regulatory function do not justify the costs of undertaking the review.
+
+(4) A review under subsection (1) must consider options for the governance, funding, and delivery of infrastructure, services, and regulatory functions, including, but not limited to, the following options:
+
+- (a) responsibility for governance, funding, and delivery is exercised by the local authority:
+- (b) responsibility for governance and funding is exercised by the local authority, and responsibility for delivery is exercised by—
+  - (i) a council-controlled organisation of the local authority; or
+  - (ii) a council-controlled organisation in which the local authority is one of several shareholders; or
+  - (iii) another local authority; or
+  - (iv) another person or agency:
+- (c) responsibility for governance and funding is delegated to a joint committee or other shared governance arrangement, and responsibility for delivery is exercised by an entity or a person listed in paragraph (b)(i) to (iv).
+
+(5) If responsibility for delivery of infrastructure, services, or regulatory functions is to be undertaken by a different entity from that responsible for governance, the entity that is responsible for governance must ensure that there is a contract or other binding agreement that clearly specifies—
+
+- (a) the required service levels; and
+- (b) the performance measures and targets to be used to assess compliance with the required service levels; and
+- (c) how performance is to be assessed and reported; and
+- (d) how the costs of delivery are to be met; and
+- (e) how any risks are to be managed; and
+- (f) what penalties for non-performance may be applied; and
+- (g) how accountability is to be enforced.
+
+(6) Subsection (5) does not apply to an arrangement to the extent that any of the matters specified in paragraphs (a) to (g) are—
+
+- (a) governed by any provision in an enactment; or
+- (b) specified in the constitution or statement of intent of a council-controlled organisation.
+
+(7) Subsection (5) does not apply to an arrangement if the entity that is responsible for governance is satisfied that—
+
+- (a) the entity responsible for delivery is a community group or a not-for-profit organisation; and
+- (b) the arrangement does not involve significant cost or risk to any local authority.
+
+(8) The entity that is responsible for governance must ensure that any agreement under subsection (5) is made publicly available.
+
+(9) Nothing in this section requires the entity that is responsible for governance to make publicly accessible any information that may be properly withheld if a request for that information were made under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241).
+
+<details><summary>Amendment history</summary>
+
+- Section 17A: inserted, on 8 August 2014, by [section 12](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706851) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -798,6 +950,8 @@ This Part—
 
 (4) A regional council must be described as the “\[*name of region*\] Regional Council”.
 
+(4A) A local board must be described as the “\[*name of local board area*\] Local Board”.
+
 (5) Despite subsection (1), the Auckland Council and the Chatham Islands Council are territorial authorities.
 
 1974 No 66 [s 37L(2), (3)](../1974/66-local-government-act-1974.md#DLM416459)
@@ -805,6 +959,7 @@ This Part—
 <details><summary>Amendment history</summary>
 
 - Section 23(3A): inserted, on 5 December 2012, by [section 10](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499226) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 23(4A): inserted, on 8 August 2014, by [section 13](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706853) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 23(5): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
@@ -839,13 +994,25 @@ The purpose of the local government reorganisation provisions of this Act is to 
 - (c) the abolition of a district or region, including the dissolution or abolition of the local authority for that district or region:
 - (d) the alteration of the boundaries of any district or region:
 - (e) the transfer of a statutory obligation from one local authority to another:
-- (f) the assumption by a territorial authority of the powers of a regional council.
+- (f) the assumption by a territorial authority of the powers of a regional council:
+- (g) the establishment of a local board area, including the establishment of a local board for that local board area:
+- (h) in relation to a local board, other than a local board established under the [Local Government (Auckland Council) Act 2009](../2009/32-local-government-auckland-council-act-2009.md#DLM2044900),—
+  - (i) the means by which the chairperson is elected; and
+  - (ii) whether the local board may include appointed members:
+- (i) the abolition of a local board area:
+- (j) the alteration of the boundaries of a local board area:
+- (k) the union of 2 or more local board areas.
 
 (2) [Schedule 3](#DLM174270) applies in relation to local government reorganisation.
 
 <details><summary>Amendment history</summary>
 
 - Section 24: replaced, on 5 December 2012, by [section 12](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900713) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 24(1)(g): inserted, on 8 August 2014, by [section 14](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706854) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 24(1)(h): inserted, on 8 August 2014, by [section 14](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706854) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 24(1)(i): inserted, on 8 August 2014, by [section 14](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706854) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 24(1)(j): inserted, on 8 August 2014, by [section 14](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706854) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 24(1)(k): inserted, on 8 August 2014, by [section 14](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706854) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -990,7 +1157,7 @@ The purpose of the local government reorganisation provisions of this Act is to 
 (2) The Commission may refer the application to the Minister for the preparation of an Order in Council to give effect to it, if the Commission considers that—
 
 - (a) the application should be approved; and
-- (b) in the case of a territorial authority wishing to be called a city council, the district of the territorial authority meets the criteria specified in [clause 7](#DLM4926398) of Schedule 3.
+- (b) in the case of a territorial authority wishing to be called a city council, the district of the territorial authority meets the criteria specified in [clause 16](#DLM4927110) of Schedule 3.
 
 (3) The Governor-General may, by Order in Council made on the recommendation of the Minister, give effect to the application.
 
@@ -999,6 +1166,7 @@ The purpose of the local government reorganisation provisions of this Act is to 
 <details><summary>Amendment history</summary>
 
 - Section 27(1): amended, on 5 December 2012, by [section 16](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900727) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 27(2)(b): amended, on 8 August 2014, by [section 15](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706846) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -1345,6 +1513,13 @@ A local authority must act in accordance with the following principles in relati
 - (g) employing, on behalf of the local authority, the staff of the local authority (in accordance with any remuneration and employment policy); and
 - (h) negotiating the terms of employment of the staff of the local authority (in accordance with any remuneration and employment policy).
 
+(2A) In the case of a unitary authority for a district that includes 1 or more local board areas, a chief executive appointed under subsection (1) is also responsible to the unitary authority for—
+
+- (a) implementing the decisions of each local board within the district of the unitary authority; and
+- (b) implementing each local board agreement; and
+- (c) providing advice to each local board and its members; and
+- (d) providing the administrative and other facilities for each local board that are necessary for the board to carry out its functions and perform its duties.
+
 (3) A chief executive appointed under subsection (1) is responsible to his or her local authority for ensuring, so far as is practicable, that the management structure of the local authority—
 
 - (a) reflects and reinforces the separation of regulatory responsibilities and decision-making processes from other responsibilities and decision-making processes; and
@@ -1358,6 +1533,7 @@ A local authority must act in accordance with the following principles in relati
 
 - Section 42(2)(g): amended, on 5 December 2012, by [section 22(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499242) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 42(2)(h): amended, on 5 December 2012, by [section 22(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499242) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 42(2A): inserted, on 8 August 2014, by [section 16](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706855) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -1484,6 +1660,491 @@ The following activities of local authorities must be carried out in accordance 
 
 </details>
 
+<a id="DLM6242020"></a>
+
+### Subpart 1A Local boards
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1A: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236182"></a>
+
+#### 48A Application
+
+(1) This subpart applies only to a unitary authority for a district that includes 1 or more local board areas established by Order in Council under [section 25](#DLM171834).
+
+(2) Nothing in this subpart applies to the Auckland Council established under [section 6](../2009/32-local-government-auckland-council-act-2009.md#DLM2044934) of the Local Government (Auckland Council) Act 2009 or to any local board of that council.
+
+<details><summary>Amendment history</summary>
+
+- Section 48A: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236183"></a>
+
+#### 48B Interpretation
+
+In this subpart, **local activities** means the non-regulatory activities of the unitary authority in respect of which a local board is allocated decision-making responsibility under [section 48L](#DLM6236195), including—
+
+- (a) providing services; and
+- (b) providing and operating facilities; and
+- (c) providing funding and other support to groups and organisations.
+
+<details><summary>Amendment history</summary>
+
+- Section 48B: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236185"></a>
+
+#### 48C Purpose of local boards
+
+The purpose of a local board, in relation to its local board area, is to—
+
+- (a) enable democratic decision making by, and on behalf of, communities within the local board area; and
+- (b) better enable the purpose of local government to be given effect to within the local board area.
+
+<details><summary>Amendment history</summary>
+
+- Section 48C: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236186"></a>
+
+#### 48D Unitary authority decision making shared between governing body and local boards
+
+(1) Despite [section 41(3)](#DLM171858), if a unitary authority has 1 or more local boards, the governing body and the local board or boards are each responsible and democratically accountable for the decision-making responsibilities of the unitary authority that are allocated to them in accordance with [sections 48J to 48L](#DLM6236193).
+
+(2) A governance statement prepared by the unitary authority for the purposes of [section 40](#DLM171856) must include a description and an explanation of the matters referred to in subsection (1) of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 48D: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236187"></a>
+
+#### 48E Membership of local boards
+
+The membership of a local board consists of—
+
+- (a) members elected in accordance with the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300); and
+- (b) if an Order in Council under [section 25](#DLM171834) so provides, members appointed by the governing body in accordance with [section 19EA(1)(c)](../2001/35-local-electoral-act-2001.md#DLM6236304) of the Local Electoral Act 2001; and
+- (c) a chairperson—
+  - (i) elected by the members of the local board from among themselves using one of the systems of voting set out in [clause 25(3) and (4)](#DLM175686) of Schedule 7; or
+  - (ii) if an Order in Council under [section 25](#DLM171834) so provides, directly elected to that office by the electors of the local board area in accordance with [section 19EB](../2001/35-local-electoral-act-2001.md#DLM6236305) of the Local Electoral Act 2001.
+
+<details><summary>Amendment history</summary>
+
+- Section 48E: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236188"></a>
+
+#### 48F Indemnification and liability of local board members
+
+(1) [Sections 43](#DLM171861), [46](#DLM171864), and [47](#DLM171865) apply to a member of a local board, with any necessary modifications, as if the member were a member of the governing body of the unitary authority.
+
+(2) However, a member of a local board can be liable under [section 46](#DLM171864) or [47](#DLM171865) only in respect of a matter that is the responsibility of the member's local board.
+
+<details><summary>Amendment history</summary>
+
+- Section 48F: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236189"></a>
+
+#### 48G Status of local boards
+
+(1) A local board is an unincorporated body.
+
+(2) A local board is not a local authority, a community board, or a committee of a governing body.
+
+(3) A local board does not have separate legal standing from the unitary authority and therefore, without limitation, may not—
+
+- (a) acquire, hold, or dispose of property; or
+- (b) enter into contracts; or
+- (c) appoint, suspend, or remove employees; or
+- (d) commence, or be a party to, or be heard in legal proceedings.
+
+(4) Nothing in this section limits the responsibility of a local board to make the decisions of the unitary authority that are allocated to it in accordance with [section 48K](#DLM6236194).
+
+<details><summary>Amendment history</summary>
+
+- Section 48G: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236190"></a>
+
+#### 48H Functions, duties, and powers of local boards
+
+(1) A local board has the functions, duties, and powers conferred on a local board by or under this Act or any other enactment.
+
+(2) Without limiting subsection (1), a local board—
+
+- (a) must exercise the responsibilities conferred on it by [section 48K(1)](#DLM6236194); and
+- (b) must monitor and report on the implementation of the local board agreement for its local board area (in accordance with [section 48O(6)](#DLM6236405) and [clause 34A](#DLM6242618) of Schedule 10); and
+- (c) must communicate with community organisations and special interest groups within its local board area; and
+- (d) must undertake any responsibilities or duties that are delegated to it by the governing body under [clause 36C](#DLM6242083) of Schedule 7; and
+- (e) may consider and report to the governing body on any matter of interest or concern to the local board, whether or not the matter is referred to it by the governing body; and
+- (f) may exercise any powers that are delegated to it by the governing body under [clause 36C](#DLM6242083) of Schedule 7.
+
+<details><summary>Amendment history</summary>
+
+- Section 48H: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+### Decision making
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236192"></a>
+
+#### 48I General scheme
+
+(1) This section sets out the general scheme of [sections 48J to 48O](#DLM6236193). These are the provisions of this Act that set out how a unitary authority with local boards makes its decisions. This section is by way of explanation only and does not limit or affect the other provisions of this Act or any other enactment.
+
+(2) Both the governing body and the local boards are responsible and democratically accountable for the decision making of the unitary authority. Whether responsibility for making any particular decision rests with the governing body or with 1 or more local boards depends on the nature of the decision being made.
+
+(3) [Section 48J](#DLM6236193) sets out the classes of decisions that the governing body must make. [Section 48K](#DLM6236194) sets out the classes of decisions that local boards must make. Both sections include a class of decisions in respect of non-regulatory activities of the unitary authority within a local board area. The governing body must allocate responsibility for decisions within this class to either itself or the local board for the area, in accordance with the principles in [section 48L(2)](#DLM6236195). The results of the allocation must then be set out in the long-term plan and the annual plans of the unitary authority so that people of each local board area, and any other persons, can easily determine whether the governing body or a local board is responsible for any particular decision of the unitary authority.
+
+(4) To determine local wishes and priorities in relation to the non-regulatory activities for which a local board is allocated responsibility, the board must consult its communities. The local board does this by preparing a local board plan under [section 48N](#DLM6236199). This plan is used as a basis for the board to develop an annual local board agreement with the governing body under [section 48O](#DLM6236405) in which the nature, levels, and funding of the activities are set out.
+
+<details><summary>Amendment history</summary>
+
+- Section 48I: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236193"></a>
+
+#### 48J Decision-making responsibilities of governing body
+
+(1) The governing body is responsible and democratically accountable for—
+
+- (a) the decision making of the unitary authority in relation to any regulatory responsibility, duty, or power conferred on, or applying to, the unitary authority under this Act or any other enactment (for example, the responsibilities, duties, or powers conferred on, or applying to, a local authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), and the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)); and
+- (b) the decision making of the unitary authority in relation to—
+  - (i) transport networks and infrastructure; and
+  - (ii) any non-regulatory activities of the unitary authority that are allocated to the governing body in accordance with [section 48L](#DLM6236195); and
+- (c) the decision making of the unitary authority in relation to the establishment and maintenance of capacity to provide, or to ensure the provision of, services and facilities (including local activities) by the unitary authority; and
+- (d) the decision making of the unitary authority in relation to the governance of its council-controlled organisations; and
+- (e) the decision making of the unitary authority in relation to compliance with [section 101](#DLM172358) (which relates to the financial management of a local authority); and
+- (f) reaching agreement with each local board (as set out in each local board agreement) in respect of local activities for the local board areas.
+
+(2) Before making a decision described in subsection (1)(a) to (d), the governing body must—
+
+- (a) comply with any requirement of this Act; and
+- (b) comply with any requirements of any other enactment; and
+- (c) consider any views and preferences expressed by a local board if the decision affects or may affect the responsibilities or operation of the local board or the well-being of communities within its local board area.
+
+<details><summary>Amendment history</summary>
+
+- Section 48J: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236194"></a>
+
+#### 48K Decision-making responsibilities of local boards
+
+(1) Despite section 41(3), each local board is responsible and democratically accountable for—
+
+- (a) the decision making of the unitary authority in relation to the non-regulatory activities of the unitary authority that are allocated to the local board in accordance with [section 48L](#DLM6236195); and
+- (b) identifying and communicating to the unitary authority the interests and preferences of the people in its local board area in relation to the content of the strategies, policies, plans, and bylaws of the unitary authority; and
+- (c) identifying and developing bylaws specifically for its local board area, and proposing them to the governing body under [section 150B](#DLM6239539); and
+- (d) reaching agreement with the governing body (as set out in the local board agreement) in respect of local activities for its local board area.
+
+(2) In carrying out the responsibilities described in this section, a local board must comply with the requirements of [sections 76 to 82](#DLM172319) as if every reference in those sections to a local authority were a reference to a local board.
+
+(3) In carrying out the responsibilities described in this section, a local board must collaborate and co-operate with 1 or more other local boards or any other body or entity if the local board is satisfied that the interests and preferences of communities within the local board area will be better served by doing so.
+
+<details><summary>Amendment history</summary>
+
+- Section 48K: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236195"></a>
+
+#### 48L Principles for allocation of decision-making responsibilities of unitary authority
+
+(1) Decision-making responsibility for any non-regulatory activity of the unitary authority within a local board area must be allocated by the governing body—
+
+- (a) to either the governing body or the local board for that area; and
+- (b) in accordance with the principles set out in subsection (2); and
+- (c) after considering the views and preferences expressed by the local board.
+
+(2) The principles are—
+
+- (a) decision-making responsibility for a non-regulatory activity of the unitary authority within a local board area should be exercised by the local board for that area unless paragraph (b) applies:
+- (b) decision-making responsibility for a non-regulatory activity of the unitary authority within a local board area should be exercised by its governing body if the nature of the activity is such that decision making on a district-wide basis will better promote the interests of the communities in the district because—
+  - (i) the impact of the decision will extend beyond the local board area; or
+  - (ii) effective decision making will require alignment or integration with other decisions that are the responsibility of the governing body; or
+  - (iii) the benefits of a consistent or co-ordinated approach in the district will outweigh the benefits of reflecting the particular needs and preferences of the communities within the local board area.
+
+(3) The long-term plan and each annual plan must identify the non-regulatory activities of the unitary authority for which decision-making responsibility is allocated to 1 or more local boards as set out in [clauses 17A](#DLM6242602) and [21A](#DLM6242609) of Schedule 10.
+
+<details><summary>Amendment history</summary>
+
+- Section 48L: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+### Local boards funding policy
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236197"></a>
+
+#### 48M Local boards funding policy
+
+(1) To provide for predictability and certainty about levels of funding for local boards, a unitary authority must adopt a local boards funding policy as part of its long-term plan.
+
+(2) The local boards funding policy must set—
+
+- (a) the basis on which the total funds to be allocated to meet the cost of all local activities within the district is to be determined; and
+- (b) the formula by which the total funds allocated by the unitary authority for meeting the cost of funding local activities are to be allocated to each local board; and
+- (c) the formula by which the total funds allocated by the unitary authority for meeting the cost of funding the administrative support to local boards are to be allocated to each local board.
+
+(3) The local boards funding policy must also identify any funding (except funding dedicated to particular purposes) that may be available to local boards for local activities and the criteria or process by which it may be allocated to them.
+
+(4) The formula referred to in subsection (2)(b) must allocate funds to each local board in a way that provides an equitable capacity for the local board to enhance the well-being of the communities in its local board area, having regard to the following factors:
+
+- (a) the level of dependence on local government services and facilities in each local board area and in other parts of the district (as informed by information available to the unitary authority by reasonable means, and relating to the socio-economic, population, age profile, and other demographic characteristics of each local board area and other part of the district); and
+- (b) the costs of achieving and maintaining the identified levels of service provision for local activities in each local board area; and
+- (c) the rates revenue and any other revenue derived from each local board area in relation to local activities; and
+- (d) any other factor identified by the unitary authority as significantly affecting the nature and level of services needed in any local board area or any other part of the district (for example, the geographic isolation of a particular local board area or part of the district).
+
+(5) The formula referred to in subsection (2)(c) must allocate funds to each local board in a way that provides equitable resources and support to that local board, having regard to the following factors:
+
+- (a) the number of elected members on the local board; and
+- (b) the size of the local board area; and
+- (c) any other factor identified by the unitary authority as significantly affecting the operational costs of the local board; and
+- (d) the funding amount allocated to the local board under subsection (4).
+
+(6) If the unitary authority amends its local boards funding policy under [section 93(4)](#DLM172344), only a significant amendment to the policy is required to be audited in accordance with [sections 93D(4)](#DLM6236841) and [94](#DLM172346).
+
+<details><summary>Amendment history</summary>
+
+- Section 48M: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+### Local board plans and agreements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236199"></a>
+
+#### 48N Local board plans
+
+(1) Each local board must adopt a local board plan—
+
+- (a) as soon as practicable after each triennial general election; but
+- (b) not later than 31 October in the year immediately after the year of that election.
+
+(2) The purpose of a local board plan is—
+
+- (a) to reflect the priorities and preferences of the communities within the local board area in respect of the level and nature of local activities to be provided by the unitary authority over the next 3 years; and
+- (b) to identify and describe the interests and preferences of the people within the local board area for the purpose of enabling the local board to communicate those interests and preferences for the purposes of [section 48K(1)(b)](#DLM6236194); and
+- (c) to provide a basis for developing the local board agreement for the next 3 years; and
+- (d) to inform the development of the next long-term plan, particularly in relation to the identification of the non-regulatory activities of the unitary authority for which decision-making responsibility should be allocated to the local board; and
+- (e) to provide a basis for accountability of the local board to the communities in the local board area; and
+- (f) to provide an opportunity for people to participate in decision-making processes on the nature and level of local activities to be provided by the unitary authority within the local board area.
+
+(3) A local board plan must include—
+
+- (a) a statement of the default levels of service for local activities; and
+- (b) an explanation of each variation from the default levels of services proposed for the local board area, if any; and
+- (c) an estimate of the additional cost or saving associated with each variation, if any; and
+- (d) an indicative local board budget, incorporating the estimates referred to in paragraph (c), that—
+  - (i) does not exceed the estimated funding allocation for the local board for the following year included in the long-term plan under [clause 17A(c)](#DLM6242602) of Schedule 10; or
+  - (ii) exceeds the estimated funding allocation referred to in subparagraph (i), but identifies how the expenses in excess of that allocation are proposed to be met from 1 or more local revenue sources.
+
+(4) In adopting a local board plan under subsection (1), a local board may follow whatever processes it considers appropriate to give effect to—
+
+- (a) the purpose of the plan; and
+- (b) the requirements in [section 82](#DLM172327).
+
+(5) In this section,—
+
+**default levels of service** means the levels of service provision for local activities in the district that are—
+
+- (a) funded in each local board funding allocation; and
+- (b) specified in the long-term plan (in accordance with [clause 4](#DLM3419213) of Schedule 10)
+
+**following year** means the year commencing on the next 1 July.
+
+(6) In subsection (3)(d)(ii), **local revenue sources** include—
+
+- (a) a targeted rate for all or part of the local board area; and
+- (b) a fee or charge relating to a local activity; and
+- (c) any other revenue connected with a local activity.
+
+<details><summary>Amendment history</summary>
+
+- Section 48N: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236405"></a>
+
+#### 48O Local board agreements
+
+(1) For each financial year, the unitary authority must have a local board agreement (as agreed between the governing body and the local board) for each local board area.
+
+(2) A local board agreement must set out how the unitary authority will, in the year to which the agreement relates, reflect the priorities and preferences in the local board's plan in respect of—
+
+- (a) the local activities to be provided in the local board area; and
+- (b) the responsibilities, duties, or powers delegated to the local board by the governing body under [clause 36C](#DLM6242083) of Schedule 7; and
+- (c) the implementation or enforcement of bylaws made by the unitary authority as a result of a proposal from the local board.
+
+(3) A local board agreement is not required to reflect the priorities and preferences in its local board plan in respect of the matters referred to in subsection (2) to the extent that 1 or more of the following apply:
+
+- (a) the local board determines that the priorities and preferences in the plan no longer reflect the priorities and preferences of the communities in the local board area; or
+- (b) the governing body determines that the indicative budget in the plan is, or has become, significantly inaccurate; or
+- (c) consistency with the plan would be contrary to any enactment.
+
+(4) A local board agreement must not be inconsistent with the adopted strategies, plans, policies, and objectives of the governing body.
+
+(5) For the purposes of subsection (2)(a), a local board agreement must, in respect of the local activities to be provided in the local board area in the year to which the agreement relates, include—
+
+- (a) a statement of the intended levels of service provision that specifies—
+  - (i) any performance measures specified in a rule made under [section 261B](#DLM3415420) for each activity described in [clause 2(2)](#DLM3419211) of Schedule 10; and
+  - (ii) the performance measures that the unitary authority considers will enable the public to assess the level of service for major aspects of an activity for which performance measures have not been specified as described in subparagraph (i); and
+  - (iii) the performance target or targets set by the unitary authority for each performance measure; and
+  - (iv) any intended changes to the level of service that was provided in the year before the year to which the agreement relates and the reasons for the change; and
+- (b) the funding impact statement in the form prescribed for inclusion in an annual plan under [clause 20(2)](#DLM3419230) of Schedule 10; and
+- (c) a statement of how any expenses in excess of the local board's estimated funding allocation under [clause 21A(b)](#DLM6242609) of Schedule 10 are to be met (including estimated revenue levels and the other sources of funding).
+
+(6) Each local board must monitor the implementation of the local board agreement for its local board area.
+
+<details><summary>Amendment history</summary>
+
+- Section 48O: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236406"></a>
+
+#### 48P Consultation required on proposed content of local board agreement
+
+(1) A unitary authority undertaking consultation on the proposed content of a long-term plan or an annual plan under this Act must undertake consultation on the proposed content of each local board agreement to be included in that long-term plan or annual plan in accordance with [sections 93A to 93G](#DLM6236838), or [section 95(2)](#DLM172347), as the case may require.
+
+(2) Subsection (1) does not prevent the unitary authority undertaking other consultation that may be desirable in relation to the proposed content of a local board agreement.”
+
+<details><summary>Amendment history</summary>
+
+- Section 48P: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236407"></a>
+
+#### 48Q Application of Schedule 7 to local boards and their members
+
+(1) [Part 1A](#DLM6242081) of Schedule 7 applies to a local board and its members.
+
+(2) [Part 1](#DLM175644) of Schedule 7 (excluding [clauses 15](#DLM175668) and [32AA to 36A](#DLM176004)) applies to a local board and its members, with any necessary modifications, as if the local board were a local authority and its members were members of the local authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 48Q: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+### Disputes between local boards and governing body
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236409"></a>
+
+#### 48R Disputes about allocation of decision-making responsibilities or proposed bylaws
+
+(1) Subsection (2) applies if—
+
+- (a) 1 or more local boards are dissatisfied with a decision of the governing body under [section 48L(1)](#DLM6236195); or
+- (b) a local board is dissatisfied with a decision of the governing body under [section 150B(3)(b)](#DLM6239539) or [150E(3)(b)](#DLM6239542).
+
+(2) The local board or boards concerned and the governing body must make reasonable efforts to reach a mutually acceptable and timely resolution of the dispute, having regard to—
+
+- (a) the requirements of this Act; and
+- (b) the current and future well-being of the communities of the district, and the interests and preferences of the communities within each affected local board area.
+
+(3) If, after acting under subsection (2), the dispute is still unresolved, 1 or more local boards may apply, in writing, to the Commission for a binding determination on the matter.
+
+(4) An application must be accompanied by copies of all reports, correspondence, and other information that are relevant to the matter and held by the local board or boards.
+
+<details><summary>Amendment history</summary>
+
+- Section 48R: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236410"></a>
+
+#### 48S Local Government Commission to determine disputes
+
+(1) Promptly after receiving an application under [section 48R(3)](#DLM6236409), the Local Government Commission must notify the mayor and the chief executive of the unitary authority of the application and request them to provide, within 7 days after receiving the notice, copies of all information held by the unitary authority that is relevant to the matter, including all reports and correspondence.
+
+(2) After receiving the information from the mayor and the chief executive, the Commission must—
+
+- (a) consider the information it has received from them, and from the local board or boards concerned under [section 48R(4)](#DLM6236409); and
+- (b) determine the matter, having regard to—
+  - (i) the requirements of this Act; and
+  - (ii) the current and future well-being of the communities of the district, and the interests and preferences of the communities within each affected local board area; and
+  - (iii) any other matter that the Commission considers on reasonable grounds to be relevant.
+
+(3) For the purposes of making a determination, the Commission—
+
+- (a) must treat the matter as urgent; and
+- (b) may make any inquiries that it considers appropriate; and
+- (c) may (but is not obliged to) hold meetings with the local board or boards, the governing body, or any other person.
+
+(4) The Commission may apportion the actual and reasonable costs incurred by it in making a determination between the local board or boards and the governing body as it thinks fit, having regard to the merits of the initial positions of the local board or boards and the governing body.
+
+(5) Any costs apportioned to a local board under subsection (4) must be paid from the local board's budget.
+
+(6) Subsection (7) applies if—
+
+- (a) the Commission is required to determine a matter that relates to the content of an adopted long-term plan; and
+- (b) the Commission determines that the long-term plan should be amended.
+
+(7) The unitary authority must amend the long-term plan to the extent necessary to give effect to the determination and may do so without further authority than this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 48S: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
 <a id="DLM171867"></a>
 
 ### Subpart 2 Community boards
@@ -1589,12 +2250,13 @@ This Part establishes—
 
 #### 56 Consultation required before council-controlled organisation established
 
-(1) A proposal to establish a council-controlled organisation must be adopted in accordance with the special consultative procedure before a local authority may establish or become a shareholder in the council-controlled organisation.
+(1) Before a local authority may establish or become a shareholder in a council-controlled organisation, the local authority must undertake consultation in accordance with [section 82](#DLM172327).
 
 (2) The consultation required in subsection (1) may be undertaken as part of another proposal or as part of a long-term plan.
 
 <details><summary>Amendment history</summary>
 
+- Section 56(1): replaced, on 8 August 2014, by [section 18](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706886) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 56(2): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
@@ -1650,9 +2312,15 @@ All decisions relating to the operation of a council-controlled organisation mus
 
 <a id="DLM171884"></a>
 
-#### 61 Certain goods and services to be supplied under purchase contracts
+#### 61 Activities undertaken on behalf of local authorities
 
-A local authority obtaining goods or services from a council-controlled organisation (whether for itself or any other person) must do so under a contract for the supply of the goods or services if the supply of the goods or services is an activity specified in the council-controlled organisation's statement of intent as an activity to be undertaken by the council-controlled organisation or any subsidiary of the council-controlled organisation.
+Nothing in this Part restricts or limits the application of [section 17A](#DLM6236168) to any arrangement or agreement under which a council-controlled organisation undertakes any responsibility on behalf of a local authority, irrespective of whether the local authority is a shareholder of the council-controlled organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 61: replaced, on 8 August 2014, by [section 19](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706887) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM171885"></a>
 
@@ -1892,6 +2560,47 @@ This Part—
 
 ### Subpart 1 Planning and decision-making
 
+### Significance and engagement policy
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 August 2014, by [section 20](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706889) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236805"></a>
+
+#### 76AA Significance and engagement policy
+
+(1) Every local authority must adopt a policy setting out—
+
+- (a) that local authority's general approach to determining the significance of proposals and decisions in relation to issues, assets, and other matters; and
+- (b) any criteria or procedures that are to be used by the local authority in assessing the extent to which issues, proposals, assets, decisions, or activities are significant or may have significant consequences; and
+- (c) how the local authority will respond to community preferences about engagement on decisions relating to specific issues, assets, or other matters, including the form of consultation that may be desirable; and
+- (d) how the local authority will engage with communities on other matters.
+
+(2) The purpose of the policy is—
+
+- (a) to enable the local authority and its communities to identify the degree of significance attached to particular issues, proposals, assets, decisions, and activities; and
+- (b) to provide clarity about how and when communities can expect to be engaged in decisions about different issues, assets, or other matters; and
+- (c) to inform the local authority from the beginning of a decision-making process about—
+  - (i) the extent of any public engagement that is expected before a particular decision is made; and
+  - (ii) the form or type of engagement required.
+
+(3) The policy adopted under subsection (1) must list the assets considered by the local authority to be strategic assets.
+
+(4) A policy adopted under subsection (1) may be amended from time to time.
+
+(5) When adopting or amending a policy under this section, the local authority must consult in accordance with [section 8](#DLM172327)2 unless it considers on reasonable grounds that it has sufficient information about community interests and preferences to enable the purpose of the policy to be achieved.
+
+(6) To avoid doubt, [section 80](#DLM172324) applies when a local authority deviates from this policy.
+
+<details><summary>Amendment history</summary>
+
+- Section 76AA: inserted, on 8 August 2014, by [section 20](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706889) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
 ### Decision-making
 
 <a id="DLM172319"></a>
@@ -1920,18 +2629,14 @@ This Part—
 (1) A local authority must, in the course of the decision-making process,—
 
 - (a) seek to identify all reasonably practicable options for the achievement of the objective of a decision; and
-- (b) assess those options by considering—
-  - (i) the benefits and costs of each option in terms of the present and future interests of the district or region; and
-  - (ii) the extent to which community outcomes would be promoted or achieved in an integrated and efficient manner by each option; and
-  - (iii) the impact of each option on the local authority's capacity to meet present and future needs in relation to any statutory responsibility of the local authority; and
-  - (iv) any other matters that, in the opinion of the local authority, are relevant; and
+- (b) assess the options in terms of their advantages and disadvantages; and
 - (c) if any of the options identified under paragraph (a) involves a significant decision in relation to land or a body of water, take into account the relationship of Māori and their culture and traditions with their ancestral land, water, sites, waahi tapu, valued flora and fauna, and other taonga.
 
 (2) This section is subject to [section 79](#DLM172322).
 
 <details><summary>Amendment history</summary>
 
-- Section 77(1)(b)(i): amended, on 5 December 2012, by [section 25](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499244) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 77(1)(b): replaced, on 8 August 2014, by [section 21](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706892) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -1959,7 +2664,7 @@ This Part—
 
 (1) It is the responsibility of a local authority to make, in its discretion, judgments—
 
-- (a) about how to achieve compliance with [sections 77](#DLM172320) and [78](#DLM172321) that is largely in proportion to the significance of the matters affected by the decision; and
+- (a) about how to achieve compliance with [sections 77](#DLM172320) and [78](#DLM172321) that is largely in proportion to the significance of the matters affected by the decision as determined in accordance with the policy under [section 76AA](#DLM6236805); and
 - (b) about, in particular,—
   - (i) the extent to which different options are to be identified and assessed; and
   - (ii) the degree to which benefits and costs are to be quantified; and
@@ -1978,6 +2683,7 @@ This Part—
 
 <details><summary>Amendment history</summary>
 
+- Section 79(1)(a): amended, on 8 August 2014, by [section 22](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706893) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 79(3): added, on 7 July 2004, by [section 9](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303906) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 - Section 79(4): added, on 7 July 2004, by [section 9](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303906) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
@@ -2023,7 +2729,7 @@ This Part—
 - (c) that persons who are invited or encouraged to present their views to the local authority should be given clear information by the local authority concerning the purpose of the consultation and the scope of the decisions to be taken following the consideration of views presented:
 - (d) that persons who wish to have their views on the decision or matter considered by the local authority should be provided by the local authority with a reasonable opportunity to present those views to the local authority in a manner and format that is appropriate to the preferences and needs of those persons:
 - (e) that the views presented to the local authority should be received by the local authority with an open mind and should be given by the local authority, in making a decision, due consideration:
-- (f) that persons who present views to the local authority should be provided by the local authority with information concerning both the relevant decisions and the reasons for those decisions.
+- (f) that persons who present views to the local authority should have access to a clear record or description of relevant decisions made by the local authority and explanatory material relating to the decisions, which may include, for example, reports relating to the matter that were considered before the decisions were made.
 
 (2) A local authority must ensure that it has in place processes for consulting with Māori in accordance with subsection (1).
 
@@ -2039,39 +2745,82 @@ This Part—
 
 (5) Where a local authority is authorised or required by this Act or any other enactment to undertake consultation in relation to any decision or matter and the procedure in respect of that consultation is prescribed by this Act or any other enactment, such of the provisions of the principles set out in subsection (1) as are inconsistent with specific requirements of the procedure so prescribed are not to be observed by the local authority in respect of that consultation.
 
+<details><summary>Amendment history</summary>
+
+- Section 82(1)(f): replaced, on 8 August 2014, by [section 23](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706894) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236814"></a>
+
+#### 82A Information requirements for consultation required under this Act
+
+(1) This section applies if this Act requires a local authority to consult in accordance with, or using a process or a manner that gives effect to, the requirements of [section 82](#DLM172327).
+
+(2) The local authority must, for the purposes of [section 82(1)(a) and (c)](#DLM172327), make the following publicly available:
+
+- (a) the proposal and the reasons for the proposal; and
+- (b) an analysis of the reasonably practicable options, including the proposal, identified under [section 77(1)](#DLM172320); and
+- (c) if a plan or policy or similar document is proposed to be adopted, a draft of the proposed plan, policy, or other document; and
+- (d) if a plan or policy or similar document is proposed to be amended, details of the proposed changes to the plan, policy, or other document.
+
+(3) In the case of consultation on an annual plan under [section 95(2)](#DLM172347), instead of complying with subsection (2), the local authority must prepare and adopt a consultation document that complies with [section 95A](#DLM6236886).
+
+(4) Nothing in this section applies where the special consultative procedure under [section 83](#DLM172328) is required to be used.
+
+(5) Nothing in this section limits the application of [section 82](#DLM172327).
+
+<details><summary>Amendment history</summary>
+
+- Section 82A: inserted, on 8 August 2014, by [section 24](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706895) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
 <a id="DLM172328"></a>
 
 #### 83 Special consultative procedure
 
 (1) Where this Act or any other enactment requires a local authority to use or adopt the special consultative procedure, that local authority must—
 
-- (a) prepare—
+- (a) prepare and adopt—
   - (i) a statement of proposal; and
-  - (ii) a summary of the information contained in the statement of proposal (which summary must comply with [section 89](#DLM172338)); and
-- (b) include the statement of proposal on the agenda for a meeting of the local authority; and
-- (c) make the statement of proposal available for public inspection at—
-  - (i) the principal public office of the local authority; and
-  - (ii) such other places as the local authority considers necessary in order to provide all ratepayers and residents of the district with reasonable access to that statement; and
-- (d) distribute in accordance with [section 89(c)](#DLM172338) the summary of the information contained in the statement of proposal; and
-- (e) give public notice, and such other notice as the local authority considers appropriate, of the proposal and the consultation being undertaken; and
-- (f) include in the public notice a statement about how persons interested in the proposal—
-  - (i) may obtain the summary of information about the proposal; and
-  - (ii) may inspect the full proposal; and
-- (g) include in the public notice a statement of the period within which submissions on the proposal may be made to the local authority; and
-- (h) ensure that any person who makes a submission on the proposal within that period—
-  - (i) is sent a written notice acknowledging receipt of that person's submission; and
-  - (ii) is given a reasonable opportunity to be heard by the local authority (if that person so requests); and
-- (i) ensure that the notice given to a person under paragraph (h)(i) contains information—
-  - (i) advising that person of that person's opportunity to be heard; and
-  - (ii) explaining how that person may exercise that person's opportunity to be heard; and
-- (j) ensure that, except as otherwise provided by [Part 7](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123071) of the Local Government Official Information and Meetings Act 1987, every meeting at which submissions are heard or at which the local authority, community board, or committee deliberates on the proposal is open to the public; and
-- (k) subject to the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), make all written submissions on the proposal available to the public.
+  - (ii) if the local authority considers on reasonable grounds that it is necessary to enable public understanding of the proposal, a summary of the information contained in the statement of proposal (which summary must comply with [section 83AA](#DLM6236822)); and
+- (b) ensure that the following is publicly available:
+  - (i) the statement of proposal; and
+  - (ii) a description of how the local authority will provide persons interested in the proposal with an opportunity to present their views to the local authority in accordance with [section 82(1)(d)](#DLM172327); and
+  - (iii) a statement of the period within which views on the proposal may be provided to the local authority (the period being not less than 1 month from the date the statement is issued); and
+- (c) make the summary of the information contained in the statement of proposal prepared in accordance with paragraph (a)(ii) (or the statement of proposal, if a summary is not prepared) as widely available as is reasonably practicable as a basis for consultation; and
+- (d) provide an opportunity for persons to present their views to the local authority in a manner that enables spoken (or New Zealand sign language) interaction between the person and the local authority, or any representatives to whom an appropriate delegation has been made in accordance with Schedule 7; and
+- (e) ensure that any person who wishes to present his or her views to the local authority or its representatives as described in paragraph (d)—
+  - (i) is given a reasonable opportunity to do so; and
+  - (ii) is informed about how and when he or she may take up that opportunity.
 
-(2) The period specified in the statement included under subsection (1)(g) must be a period of not less than 1 month beginning with the date of the first publication of the public notice.
+(2) For the purpose of, but without limiting, subsection (1)(d), a local authority may allow any person to present his or her views to the local authority by way of audio link or audiovisual link.
 
-(3) This section does not prevent a local authority from requesting or considering, before making a decision, comment or advice from an officer of the local authority or any other person in respect of the proposal or any submission or both.
+(3) This section does not prevent a local authority from requesting or considering, before making a decision, comment or advice from an officer of the local authority or any other person in respect of the proposal or any views on the proposal, or both.
 
-1974 No 66 [s 716A](../1974/66-local-government-act-1974.md#DLM425273)
+<details><summary>Amendment history</summary>
+
+- Section 83: replaced, on 8 August 2014, by [section 25](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706897) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236822"></a>
+
+#### 83AA Summary of information
+
+A summary of the information contained in a statement of proposal must—
+
+- (a) be a fair representation of the major matters in the statement of proposal; and
+- (b) be in a form determined by the local authority; and
+- (c) indicate where the statement of proposal is available; and
+- (d) state the period within which persons interested in the proposal may present their views to the local authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 83AA: inserted, on 8 August 2014, by [section 25](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706897) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM172329"></a>
 
@@ -2094,80 +2843,33 @@ This Part—
 
 #### 84 Special consultative procedure in relation to long-term plan
 
-(1) Where the special consultative procedure is used in relation to the adoption of a long-term plan under [section 93](#DLM172344), the statement of proposal referred to in [section 83(1)(a)](#DLM172328) must include a draft of the long-term plan.
-
-(2) Where the special consultative procedure is used in relation to the amendment of a long-term plan under [section 93](#DLM172344), the statement of proposal referred to in [section 83(1)(a)](#DLM172328)—
-
-- (a) must include a draft of the parts of the long-term plan that are proposed to be amended; and
-- (b) must be accompanied by a draft of any consequential amendments to the long-term plan that will be required if it is amended in the manner proposed.
-
-(3) Where a statement of proposal to which subsection (1) or subsection (2) applies relates to a proposal for the making of a decision to which [section 97](#DLM172350) applies, that statement of proposal must (unless the making of that decision was explicitly provided for in the long-term plan last adopted by the local authority) include—
-
-- (a) the details of the proposal; and
-- (b) the reasons for the proposal; and
-- (c) an analysis of the reasonably practicable options, including the proposal, identified under [section 77(1)](#DLM172320); and
-- (d) in respect of a proposal to transfer ownership or control of a strategic asset from the local authority to any other person,—
-  - (i) a description of any accountability or monitoring arrangements to be used to assess the performance of that person and any other person in regard to the asset; and
-  - (ii) an assessment of whether there are any conflicts of interest arising from the proposed transfer of the control or ownership of the asset, and, if so, what they are and how they will be managed; and
-- (e) in respect of a proposal that the local authority assume or cease responsibility for an activity,—
-  - (i) an assessment of the possible effects on other current providers of the activity; and
-  - (ii) an assessment of whether there are any conflicts of interest arising from the proposal, and, if so, what they are and how they will be managed.
-
-(4) A statement of proposal to which subsection (1) or subsection (2) applies must also contain a report from the Auditor-General on—
-
-- (a) the extent to which the statement complies with the requirements of this Act; and
-- (b) the quality of the information and assumptions underlying the forecast information provided in the statement.
-- (c) *\[Repealed\]*
-
-(5) For the avoidance of doubt, the report under subsection (4) must not comment on the merits of any policy content of the statement.
-
 <details><summary>Amendment history</summary>
 
-- Section 84 heading: amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 84(1): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 84(2): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 84(2)(a): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 84(2)(b): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 84(3): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 84(4): amended, on 5 December 2012, by [section 26](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900731) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
-- Section 84(4)(b): amended, on 27 November 2010, by [section 10(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922429) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 84(4)(c): repealed, on 27 November 2010, by [section 10(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922429) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 84: repealed, on 8 August 2014, by [section 26](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707200) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM172332"></a>
 
 #### 85 Use of special consultative procedure in relation to annual plan
 
-(1) Where the special consultative procedure is used in relation to the adoption of an annual plan under [section 95](#DLM172347), the statement of proposal referred to in [section 83(1)(a)](#DLM172328) must include a draft of the annual plan.
-
-(2) A statement of proposal to which subsection (1) applies must also include—
-
-- (a) the information that, under [clauses 3 to 5](#DLM3419212) of Schedule 10, is specified, in relation to the year to which the draft annual plan relates, in the long-term plan in relation to each group of activities; and
-- (b) the reasons why any information included in the draft annual plan departs from information specified, in relation to the year to which the draft annual plan relates, in the long-term plan; and
-- (c) if it is proposed that the making of an amendment to the long-term plan and the adoption of the annual plan should take place concurrently, the summary under [section 89](#DLM172338) in relation to the amendment.
-
 <details><summary>Amendment history</summary>
 
-- Section 85(2)(a): amended, on 27 November 2010, by [section 11](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922430) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 85(2)(a): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 85(2)(b): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 85(2)(c): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 85(2)(c): amended, on 7 July 2004, by [section 11](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303909) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Section 85: repealed, on 8 August 2014, by [section 27](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707201) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM172334"></a>
 
 #### 86 Use of special consultative procedure in relation to making, amending, or revoking bylaws
 
-(1) This section applies to the following:
+(1) This section applies if, in accordance with [section 156(1)(a)](#DLM173404), the special consultative procedure is required to be used in relation to the making, amending, or revoking of a bylaw.
 
-- (a) making a bylaw to which [section 156](#DLM173404) applies:
-- (b) amending a bylaw to which [section 156](#DLM173404) applies (other than under subsection (2) of that section):
-- (c) revoking a bylaw to which [section 156](#DLM173404) applies.
-
-(2) Where the special consultative procedure is used in relation to an activity described in subsection (1), the statement of proposal referred to in [section 83(1)(a)](#DLM172328) must include,—
+(2) The statement of proposal referred to in [section 83(1)(a)](#DLM172328) must include,—
 
 - (a) as the case may be,—
   - (i) a draft of the bylaw as proposed to be made or amended; or
@@ -2177,7 +2879,7 @@ This Part—
 
 <details><summary>Amendment history</summary>
 
-- Section 86: substituted, on 28 June 2006, by [section 9](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373925) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 86: replaced, on 8 August 2014, by [section 28](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707202) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -2187,7 +2889,7 @@ This Part—
 
 (1) This section applies in any case where—
 
-- (a) none of [sections 84 to 86](#DLM172331) apply but a local authority is required to use or adopt the special consultative procedure; or
+- (a) neither [section 86](#DLM172334) nor [93A](#DLM6236838) applies but a local authority is required to use or adopt the special consultative procedure; or
 - (b) a local authority chooses to use the special consultative procedure.
 
 (2) In any case to which this section applies, the statement of proposal referred to in [section 83(1)(a)](#DLM172328) is,—
@@ -2200,6 +2902,12 @@ This Part—
 - (a) a statement of the reasons for the proposal; and
 - (b) an analysis of the reasonably practicable options, including the proposal, identified under [section 77(1)](#DLM172320); and
 - (c) any other information that the local authority identifies as relevant.
+
+<details><summary>Amendment history</summary>
+
+- Section 87(1)(a): amended, on 8 August 2014, by [section 75](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM6150405) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM172337"></a>
 
@@ -2217,31 +2925,25 @@ This Part—
 
 #### 89 Summary of information
 
-A summary of the information contained in a statement of proposal must—
+<details><summary>Amendment history</summary>
 
-- (a) be a fair representation of the major matters in the statement of proposal; and
-- (b) be in a form determined by the local authority; and
-- (c) be distributed as widely as reasonably practicable (in such manner as is determined appropriate by the local authority, having regard to the matter to which the proposal relates) as a basis for general consultation; and
-- (d) indicate where the statement of proposal may be inspected, and how a copy may be obtained; and
-- (e) state the period within which submissions on the proposal may be made to the local authority.
+- Section 89: repealed, on 8 August 2014, by [section 29](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707204) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM172339"></a>
 
 #### 90 Policy on significance
 
-(1) Every local authority must adopt a policy setting out—
+<details><summary>Amendment history</summary>
 
-- (a) that local authority's general approach to determining the significance of proposals and decisions in relation to issues, assets, or other matters; and
-- (b) any thresholds, criteria, or procedures that are to be used by the local authority in assessing the extent to which issues, proposals, decisions, or other matters are significant.
+- Section 90: repealed, on 8 August 2014, by [section 29](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707204) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
-(2) The policy adopted under subsection (1) must list the assets considered by the local authority to be strategic assets.
+</details>
 
-(3) A policy adopted under subsection (1) may be amended from time to time.
-
-(4) A local authority must use the special consultative procedure both in relation to—
-
-- (a) the adoption of a policy under subsection (1); and
-- (b) the amendment, under subsection (3), of a policy adopted under subsection (1).
+*\[Repealed\]*
 
 ### Community outcomes
 
@@ -2297,8 +2999,8 @@ A summary of the information contained in a statement of proposal must—
 - (b) describe the community outcomes of the local authority's district or region; and
 - (c) provide integrated decision-making and co-ordination of the resources of the local authority; and
 - (d) provide a long-term focus for the decisions and activities of the local authority; and
-- (e) provide a basis for accountability of the local authority to the community; and
-- (f) provide an opportunity for participation by the public in decision-making processes on activities to be undertaken by the local authority.
+- (e) provide a basis for accountability of the local authority to the community.
+- (f) *\[Repealed\]*
 
 (7) A long-term plan adopted under this section must—
 
@@ -2330,11 +3032,173 @@ A summary of the information contained in a statement of proposal must—
 - Section 93(4): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 93(5): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 93(6): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 93(6)(e): amended, on 8 August 2014, by [section 30(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707205) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 93(6)(f): repealed, on 8 August 2014, by [section 30(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707205) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 93(7): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 93(8): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 93(9): amended, on 7 July 2004, by [section 12](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303910) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 - Section 93(10): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 93(10)(a): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+
+</details>
+
+<a id="DLM6236838"></a>
+
+#### 93A Use of special consultative procedure in relation to long-term plan
+
+(1) Where the special consultative procedure is used in relation to the adoption or amendment of a long-term plan under [section 93](#DLM172344)—
+
+- (a) for the purpose of [section 83(1)(a)](#DLM172328), instead of a statement of proposal and a summary of the information contained in the statement of proposal, a consultation document must be prepared and adopted in accordance with [sections 93B to 93G](#DLM6236839); and
+- (b) [section 83](#DLM172328) applies as if references to “the statement of proposal” or “the proposal” or a “summary” were references to the consultation document.
+
+(2) To avoid doubt, a draft long-term plan must not be used as an alternative to the consultation document.
+
+<details><summary>Amendment history</summary>
+
+- Section 93A: inserted, on 8 August 2014, by [section 31](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707206) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236839"></a>
+
+#### 93B Purpose of consultation document for long-term plan
+
+The purpose of the consultation document is to provide an effective basis for public participation in local authority decision-making processes relating to the content of a long-term plan by—
+
+- (a) providing a fair representation of the matters that are proposed for inclusion in the long-term plan, and presenting these in a way that—
+  - (i) explains the overall objectives of the proposals, and how rates, debt, and levels of service might be affected; and
+  - (ii) can be readily understood by interested or affected people; and
+- (b) identifying and explaining to the people of the district or region, significant and other important issues and choices facing the local authority and district or region, and the consequences of those choices; and
+- (c) informing discussions between the local authority and its communities about the matters in paragraphs (a) and (b).
+
+<details><summary>Amendment history</summary>
+
+- Section 93B: inserted, on 8 August 2014, by [section 31](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707206) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236840"></a>
+
+#### 93C Content of consultation document for adoption of long-term plan
+
+(1) The content of the consultation document for the adoption of a long-term plan must be such as the local authority considers on reasonable grounds will achieve the purpose set out in [section 93B](#DLM6236839).
+
+(2) Without limiting subsection (1), the consultation document must describe—
+
+- (a) each issue that the local authority determines should be included having had regard to—
+  - (i) the significance and engagement policy adopted under [section 76AA](#DLM6236805); and
+  - (ii) the importance of other matters to the district and its communities; and
+- (b) for each issue identified under paragraph (a),—
+  - (i) the principal options for addressing the issue and the implications (including financial implications) of each of those options; and
+  - (ii) the local authority's proposal, if any, for addressing the issue; and
+  - (iii) the likely consequences of proceeding with the proposal on the local authority's rates, debt, and levels of service; and
+- (c) other matters of public interest relating to—
+  - (i) the proposed content of the local authority’s financial strategy (under [section 101A](#DLM3414327)) including, without limitation, the quantified limits on rates, rates increases, and borrowing in that strategy; and
+  - (ii) the proposed content of the local authority’s infrastructure strategy (under [section 101B](#DLM6236897)); and
+- (d) any significant changes that are proposed to the way the local authority funds its operating and capital expenditure requirements, including changes to the rating system described in [clause 15(3) and (4)](#DLM3419224) of Schedule 10; and
+- (e) using graphs or charts, the direction and scale of changes to the local authority’s rates and debt levels that will result from the proposed content of the long-term plan; and
+- (f) using graphs or charts where practicable, the direction and nature of changes to the local authority’s levels of service associated with the proposed content of the long-term plan; and
+- (g) the impact of proposals on the rates assessed on different categories of rateable land with a range of property values, by the provision of examples as provided for in [clause 15(5)](#DLM3419224) of Schedule 10.
+
+(3) The consultation document—
+
+- (a) must be presented in as concise and simple a manner as is consistent with [section 93B](#DLM6236839) and this section; and
+- (b) without limiting paragraph (a), must not contain, or have attached to it,—
+  - (i) a draft of the long-term plan, as proposed to be adopted; or
+  - (ii) a full draft of any policy; or
+  - (iii) a full draft of the local authority’s financial strategy or infrastructure strategy; or
+  - (iv) any detailed information, whether described in [Part 1](#DLM3419209) of Schedule 10 or otherwise, that is not necessary or desirable for the purposes of subsections (1) and (2); and
+- (c) must state where members of the public may obtain information adopted by the local authority under [section 93G](#DLM6236844), which may include, for example, providing links or references to the relevant documents on an Internet site maintained by or on behalf of the local authority; and
+- (d) may be given the title of the local authority’s choice, provided that the title or subtitle make reference to this being a consultation document for the proposed long-term plan for the relevant years.
+
+(4) The consultation document must contain a report from the Auditor-General on—
+
+- (a) whether the consultation document gives effect to the purpose set out in [section 93B](#DLM6236839); and
+- (b) the quality of the information and assumptions underlying the information provided in the consultation document.
+
+(5) The report under subsection (4) must not comment on the merits of any policy content of the consultation document.
+
+<details><summary>Amendment history</summary>
+
+- Section 93C: inserted, on 8 August 2014, by [section 31](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707206) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236841"></a>
+
+#### 93D Content of consultation document for amendment of long-term plan
+
+(1) The content of the consultation document for the amendment of a long-term plan must be such as the local authority considers on reasonable grounds will achieve the purpose set out in [section 93B](#DLM6236839).
+
+(2) Without limiting subsection (1), the consultation document for an amendment to the long-term plan must include—
+
+- (a) a description of the proposed amendment:
+- (b) the reasons for the proposed amendment:
+- (c) the implications (including financial implications) of the proposed amendment:
+- (d) any alternatives to the proposed amendment that the local authority may wish to discuss with its communities.
+
+(3) The consultation document—
+
+- (a) may have attached to it a copy of the proposed amendment to the long-term plan, if the local authority considers that the full copy of that proposed amendment will assist people to understand the amendment; but
+- (b) in any other case, must state where a copy of the proposed amendment to the long-term plan may be obtained.
+
+(4) The consultation document must contain a report from the Auditor-General on—
+
+- (a) whether the consultation document gives effect to the purpose set out in [section 93B](#DLM6236839); and
+- (b) the quality of the information and assumptions underlying the information provided in the consultation document.
+
+(5) The report under subsection (4) must not comment on the merits of any policy content of the consultation document.
+
+<details><summary>Amendment history</summary>
+
+- Section 93D: inserted, on 8 August 2014, by [section 31](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707206) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236842"></a>
+
+#### 93E Additional content of consultation document for adoption or amendment of long-term plan where section 97 applies to proposed decision
+
+If a consultation document under [section 93C](#DLM6236840) or [93D](#DLM6236841) relates to a proposal to provide for the making of a decision to which [section 97](#DLM172350) applies, that consultation document must include—
+
+- (a) the details of the proposed decision:
+- (b) the reasons for the proposed decision:
+- (c) an analysis of the reasonably practicable options, including the proposal, identified under [section 77(1)](#DLM172320):
+- (d) in respect of a proposal to transfer ownership or control of a strategic asset from the local authority to any other person,—
+  - (i) a description of any accountability or monitoring arrangements to be used to assess the performance of that person and any other person in regard to the asset; and
+  - (ii) an assessment of whether there are any conflicts of interest arising from the proposed transfer of the control or ownership of the asset, and, if so, what they are and how they will be managed.
+
+<details><summary>Amendment history</summary>
+
+- Section 93E: inserted, on 8 August 2014, by [section 31](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707206) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236843"></a>
+
+#### 93F Form and manner of presentation of consultation document
+
+The local authority must ensure that the contents of the consultation document are presented in a form and manner that enables the consultation document to achieve its purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 93F: inserted, on 8 August 2014, by [section 31](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707206) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236844"></a>
+
+#### 93G Information to be adopted by local authority in relation to long-term plan and consultation document
+
+Before adopting a consultation document under [section 93A](#DLM6236844), the local authority must prepare and adopt the information that—
+
+- (a) is relied on by the content of the consultation document adopted under [section 93A](#DLM6236838); and
+- (b) is necessary to enable the Auditor-General to give the reports required by [sections 93C(4)](#DLM6236840) and [93D(4)](#DLM6236841); and
+- (c) provides the basis for the preparation or amendment of the long-term plan.
+
+<details><summary>Amendment history</summary>
+
+- Section 93G: inserted, on 8 August 2014, by [section 31](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707206) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -2344,22 +3208,24 @@ A summary of the information contained in a statement of proposal must—
 
 (1) The long-term plan must contain a report from the Auditor-General on—
 
-- (a) the extent to which the local authority has complied with the requirements of this Act in respect of the plan; and
+- (a) whether the plan gives effect to the purpose set out in [section 93(6)](#DLM172344); and
 - (b) the quality of the information and assumptions underlying the forecast information provided in the plan.
 - (c) *\[Repealed\]*
 
-(2) A report under subsection (1) may be in the form of confirmation or amendment of the report made by the Auditor-General under [section 84(4)](#DLM172331).
+(2) In the case of an amended long-term plan, the report under subsection (1) must contain a report by the Auditor-General confirming or amending the report made when the long-term plan was adopted.
 
-(3) For the avoidance of doubt, a report under subsection (1) must not comment on the merits of any policy content of the plan.
+(3) A report under subsection (1) must not comment on the merits of any policy content of the plan.
 
 <details><summary>Amendment history</summary>
 
 - Section 94 heading: amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 94(1): amended, on 5 December 2012, by [section 27(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900732) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 94(1): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 94(1)(a): replaced, on 8 August 2014, by [section 32(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707214) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 94(1)(b): amended, on 27 November 2010, by [section 14(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922433) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 94(1)(c): repealed, on 27 November 2010, by [section 14(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922433) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 94(2): amended, on 5 December 2012, by [section 27(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900732) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 94(2): replaced, on 8 August 2014, by [section 32(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707214) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 94(3): amended, on 8 August 2014, by [section 32(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707214) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -2369,7 +3235,9 @@ A summary of the information contained in a statement of proposal must—
 
 (1) A local authority must prepare and adopt an annual plan for each financial year.
 
-(2) A local authority must use the special consultative procedure in adopting an annual plan.
+(2) Subject to subsection (2A), a local authority must consult in a manner that gives effect to the requirements of [section 82](#DLM172327) before adopting an annual plan under this section.
+
+(2A) Subsection (2) does not apply if the proposed annual plan does not include significant or material differences from the content of the long-term plan for the financial year to which the proposed annual plan relates.
 
 (3) An annual plan must be adopted before the commencement of the year to which it relates.
 
@@ -2379,15 +3247,17 @@ A summary of the information contained in a statement of proposal must—
 
 - (a) contain the proposed annual budget and funding impact statement for the year to which the annual plan relates; and
 - (b) identify any variation from the financial statements and funding impact statement included in the local authority's long-term plan in respect of the year; and
-- (c) support the long-term plan in providing integrated decision-making and co-ordination of the resources of the local authority; and
-- (d) contribute to the accountability of the local authority to the community; and
-- (e) extend opportunities for participation by the public in decision-making processes relating to the costs and funding of activities to be undertaken by the local authority.
+- (c) provide integrated decision making and co-ordination of the resources of the local authority; and
+- (d) contribute to the accountability of the local authority to the community.
+- (e) *\[Repealed\]*
 
 (6) Each annual plan adopted under this section must—
 
 - (a) be prepared in accordance with the principles and procedures that apply to the preparation of the financial statements and funding impact statement included in the long-term plan; and
 - (b) contain appropriate references to the long-term plan in which the local authority's activities for the financial year covered by the annual plan are set out; and
 - (c) include the information required by [Part 2](#DLM3419227) of Schedule 10.
+
+(6A) Except where subsection (5) requires otherwise, the local authority must comply with subsection (6)(b) and (c) by means of reference to, rather than duplication of, the long-term plan.
 
 (7) A local authority must, within 1 month after the adoption of its annual plan,—
 
@@ -2401,11 +3271,69 @@ A summary of the information contained in a statement of proposal must—
 
 <details><summary>Amendment history</summary>
 
+- Section 95(2): replaced, on 8 August 2014, by [section 33(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707215) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 95(2A): inserted, on 8 August 2014, by [section 33(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707215) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 95(4): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 95(5)(b): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 95(5)(c): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 95(5)(c): replaced, on 8 August 2014, by [section 33(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707215) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 95(5)(d): amended, on 8 August 2014, by [section 33(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707215) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 95(5)(e): repealed, on 8 August 2014, by [section 33(4)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707215) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 95(6)(a): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 95(6)(b): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 95(6A): inserted, on 8 August 2014, by [section 33(5)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707215) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236886"></a>
+
+#### 95A Purpose and content of consultation document for annual plan
+
+(1) The purpose of the consultation document under [section 82A(3)](#DLM6236814) is to provide a basis for effective public participation in decision-making processes relating to the activities to be undertaken by the local authority in the coming year, and the effects of those activities on costs and funding, as proposed for inclusion in the annual plan, by—
+
+- (a) identifying significant or material differences between the proposed annual plan and the content of the long-term plan for the financial year to which the annual plan relates; and
+- (b) explaining the matters in paragraph (a) in a way that can be readily understood by interested or affected people; and
+- (c) informing discussions between the local authority and its communities about the matters in paragraph (a).
+
+(2) The content of the consultation document must be such as the local authority considers on reasonable grounds will achieve the purpose set out in subsection (1), and must—
+
+- (a) explain identified differences, if any, between the proposed annual plan and what is described in the long-term plan in relation to the financial year to which the annual plan relates, including (but not limited to)—
+  - (i) an explanation of any significant or material variations or departures from the financial statements or the funding impact statement; and
+  - (ii) a description of significant new spending proposals, the costs associated with those proposals, and how these costs will be met; and
+  - (iii) an explanation of any proposal to substantially delay, or not proceed with, a significant project, and the financial and service delivery implications of the proposal; and
+- (b) outline the expected consequences of proceeding with the matters referred to in paragraph (a), including the implications for the local authority’s financial strategy.
+
+(3) The consultation document—
+
+- (a) must be presented in as concise and simple a manner as is consistent with this section; and
+- (b) without limiting paragraph (a), must not contain, or have attached to it—
+  - (i) a draft of the annual plan as proposed to be adopted; or
+  - (ii) a full draft of any policy; or
+  - (iii) any detailed information, whether described in [Part 2](#DLM3419227) of Schedule 10 or otherwise, that is not necessary or desirable for the purposes of subsections (1) and (2); and
+- (c) must state where members of the public may obtain the information held by the local authority that is relied on by the content of the consultation document, including by providing links or references to the relevant information on an Internet site maintained by or on behalf of the local authority; and
+- (d) may be given the title of the local authority’s choice, provided that the title or subtitle make reference to this being a consultation document for the proposed annual plan for the relevant year.
+
+(4) The local authority must adopt the information that is relied on by the content of the consultation document, as referred to in subsection (3)(c), before it adopts the consultation document.
+
+(5) For the purposes of this section, a difference, variation, or departure is material if it could, itself or in conjunction with other differences, influence the decisions or assessments of those reading or responding to the consultation document.
+
+<details><summary>Amendment history</summary>
+
+- Section 95A: inserted, on 8 August 2014, by [section 34](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707216) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236887"></a>
+
+#### 95B Combined or concurrent consultation on long-term plan and annual plan
+
+If a local authority carries out consultation in relation to an amendment to a long-term plan at the same time as, or combined with, consultation on an annual plan,—
+
+- (a) the content of consultation documents required under any of [sections 93D](#DLM6236841), [93E](#DLM6236842), and [95A](#DLM6236886), as the case may be, for each consultation process must be combined into 1 consultation document; and
+- (b) the special consultative procedure must be used in relation to both matters.
+
+<details><summary>Amendment history</summary>
+
+- Section 95B: inserted, on 8 August 2014, by [section 34](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707216) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -2447,8 +3375,8 @@ A summary of the information contained in a statement of proposal must—
 
 (2) A local authority must not make a decision to which this section relates unless—
 
-- (a) the decision is explicitly provided for in its long-term plan; and
-- (b) the proposal to provide for the decision was included in a statement of proposal prepared under [section 84](#DLM172331).
+- (a) the decision is explicitly provided for in its long-term  plan; and
+- (b) the proposal to provide for the decision was included in a consultation document in accordance with [section 93E](#DLM6236842).
 
 (3) Nothing in this section applies to a decision of a local authority to fund a capital project by lump sum contributions if the local authority has complied with [section 117B(3)(c)(i)](6-local-government-rating-act-2002.md#DLM133131) of the Local Government (Rating) Act 2002.
 
@@ -2459,6 +3387,7 @@ A summary of the information contained in a statement of proposal must—
 - Section 97(1)(d): repealed, on 27 November 2010, by [section 15](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922434) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 97(2)(a): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 97(2)(a): amended, on 28 June 2006, by [section 10](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373927) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 97(2)(b): amended, on 8 August 2014, by [section 75](#DLM172316) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 97(3): added, on 28 June 2006, by [section 15(3)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374356) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 
 </details>
@@ -2602,12 +3531,12 @@ A summary of the information contained in a statement of proposal must—
 
 (1) A local authority must, as part of its long-term plan, prepare and adopt a financial strategy for all of the consecutive financial years covered by the long-term plan.
 
-(2) The purpose of the financial strategy is to facilitate—
+(2) The purpose of the financial strategy is to—
 
-- (a) prudent financial management by the local authority by providing a guide for the local authority to consider proposals for funding and expenditure against; and
-- (b) consultation on the local authority's proposals for funding and expenditure by making transparent the overall effects of those proposals on the local authority's services, rates, debt, and investments.
+- (a) facilitate prudent financial management by the local authority by providing a guide for the local authority to consider proposals for funding and expenditure against; and
+- (b) provide a context for consultation on the local authority's proposals for funding and expenditure by making transparent the overall effects of those proposals on the local authority's services, rates, debt, and investments.
 
-(3) The financial strategy adopted under this section must—
+(3) The financial strategy must—
 
 - (a) include a statement of the factors that are expected to have a significant impact on the local authority during the consecutive financial years covered by the strategy, including—
   - (i) the expected changes in population and the use of land in the district or region, and the capital and operating costs of providing for those changes; and
@@ -2622,6 +3551,63 @@ A summary of the information contained in a statement of proposal must—
 <details><summary>Amendment history</summary>
 
 - Section 101A: inserted, on 27 November 2010, by [section 18](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922438) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 101A(2): replaced, on 8 August 2014, by [section 35(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707219) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 101A(3): amended, on 8 August 2014, by [section 35(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707219) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6236897"></a>
+
+#### 101B Infrastructure strategy
+
+(1) A local authority must, as part of its long-term plan, prepare and adopt an infrastructure strategy for a period of at least 30 consecutive financial years.
+
+(2) The purpose of the infrastructure strategy is to—
+
+- (a) identify significant infrastructure issues for the local authority over the period covered by the strategy; and
+- (b) identify the principal options for managing those issues and the implications of those options.
+
+(3) The infrastructure strategy must outline how the local authority intends to manage its infrastructure assets, taking into account the need to—
+
+- (a) renew or replace existing assets; and
+- (b) respond to growth or decline in the demand for services reliant on those assets; and
+- (c) allow for planned increases or decreases in levels of service provided through those assets; and
+- (d) maintain or improve public health and environmental outcomes or mitigate adverse effects on them; and
+- (e) provide for the resilience of infrastructure assets by identifying and managing risks relating to natural hazards and by making appropriate financial provision for those risks.
+
+(4) The infrastructure strategy must outline the most likely scenario for the management of the local authority’s infrastructure assets over the period of the strategy and, in that context, must—
+
+- (a) show indicative estimates of the projected capital and operating expenditure associated with the management of those assets—
+  - (i) in each of the first 10 years covered by the strategy; and
+  - (ii) in each subsequent period of 5 years covered by the strategy; and
+- (b) identify—
+  - (i) the significant decisions about capital expenditure the local authority expects it will be required to make; and
+  - (ii) when the local authority expects those decisions will be required; and
+  - (iii) for each decision, the principal options the local authority expects to have to consider; and
+  - (iv) the approximate scale or extent of the costs associated with each decision; and
+- (c) include the following assumptions on which the scenario is based:
+  - (i) the assumptions of the local authority about the life cycle of significant infrastructure assets:
+  - (ii) the assumptions of the local authority about growth or decline in the demand for relevant services:
+  - (iii) the assumptions of the local authority about increases or decreases in relevant levels of service; and
+- (d) if assumptions referred to in paragraph (c) involve a high level of uncertainty,—
+  - (i) identify the nature of that uncertainty; and
+  - (ii) include an outline of the potential effects of that uncertainty.
+
+(5) A local authority may meet the requirements of [section 101A](#DLM3414327) and this section by adopting a single financial and infrastructure strategy document as part of its long-term plan.
+
+(6) In this section, **infrastructure assets** includes—
+
+- (a) existing or proposed assets to be used to provide services by or on behalf of the local authority in relation to the following groups of activities:
+  - (i) water supply:
+  - (ii) sewerage and the treatment and disposal of sewage:
+  - (iii) stormwater drainage:
+  - (iv) flood protection and control works:
+  - (v) the provision of roads and footpaths; and
+- (b) any other assets that the local authority, in its discretion, wishes to include in the strategy.
+
+<details><summary>Amendment history</summary>
+
+- Section 101B: inserted, on 8 August 2014, by [section 36](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707220) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -2637,7 +3623,8 @@ A summary of the information contained in a statement of proposal must—
 - (b) a liability management policy; and
 - (c) an investment policy; and
 - (d) a policy on development contributions or financial contributions; and
-- (e) a policy on the remission and postponement of rates on Māori freehold land.
+- (e) a policy on the remission and postponement of rates on Māori freehold land; and
+- (f) in the case of a unitary authority for a district that includes 1 or more local board areas, a local boards funding policy.
 
 (3) A local authority may adopt either or both of the following policies:
 
@@ -2646,8 +3633,8 @@ A summary of the information contained in a statement of proposal must—
 
 (4) A local authority—
 
-- (a) must use the special consultative procedure in adopting a policy under this section:
-- (b) may amend a policy adopted under this section at any time using the special consultative procedure.
+- (a) must consult on a draft policy in a manner that gives effect to the requirements of [section 82](#DLM172327) before adopting a policy under this section:
+- (b) may amend a policy adopted under this section at any time after consulting on the proposed amendments in a manner that gives effect to the requirements of [section 82](#DLM172327).
 
 (5) However, subsection (4) does not apply to—
 
@@ -2657,6 +3644,9 @@ A summary of the information contained in a statement of proposal must—
 <details><summary>Amendment history</summary>
 
 - Section 102: substituted, on 27 November 2010, by [section 19](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922440) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 102(2)(e): amended, on 8 August 2014, by [section 37(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707223) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 102(2)(f): inserted, on 8 August 2014, by [section 37(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707223) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 102(4): replaced, on 8 August 2014, by [section 37(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707223) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -2688,7 +3678,7 @@ A summary of the information contained in a statement of proposal must—
 
 (3) A policy adopted under [section 102(1)](#DLM172359) must also show how the local authority has, in relation to the sources of funding identified in the policy, complied with [section 101(3)](#DLM172358).
 
-(4) If a local authority amends its revenue and financing policy under [section 93(4)](#DLM172344), only a significant amendment to the policy is required to be audited in accordance with [sections 84(4)](#DLM172331) and [94(1)](#DLM172346).
+(4) If a local authority amends its revenue and financing policy under [section 93(4)](#DLM172344), only a significant amendment to the policy is required to be audited in accordance with [sections 93D(4)](#DLM6236841) and [94](#DLM172346).
 
 1974 No 66 [s 122O](../1974/66-local-government-act-1974.md#DLM418505)
 
@@ -2698,6 +3688,7 @@ A summary of the information contained in a statement of proposal must—
 - Section 103(2)(ba): inserted, on 28 June 2006, by [section 15(4)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374356) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 103(3): amended, on 27 November 2010, by [section 20(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922442) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 103(4): added, on 27 November 2010, by [section 20(3)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922442) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 103(4): amended, on 8 August 2014, by [section 75](#DLM172316) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -2754,15 +3745,31 @@ A policy adopted under [section 102(1)](#DLM172359) must state the local authori
 
 (2) A policy adopted under [section 102(1)](#DLM172359) must, in relation to the purposes for which development contributions or financial contributions may be required,—
 
-- (a) summarise and explain the capital expenditure identified in the long-term plan that the local authority expects to incur to meet the increased demand for community facilities resulting from growth; and
-- (b) state the proportion of that capital expenditure that will be funded by—
+- (a) summarise and explain the total cost of capital expenditure identified in the long-term plan, or identified under [clause 1(2)](#DLM176091) of Schedule 13 that the local authority expects to incur to meet the increased demand for community facilities resulting from growth; and
+- (b) state the proportion of that total cost of capital expenditure that will be funded by—
   - (i) development contributions:
   - (ii) financial contributions:
   - (iii) other sources of funding; and
-- (c) explain, in terms of the matters required to be considered under [section 101(3)](#DLM172358), why the local authority has determined to use these funding sources to meet the expected capital expenditure referred to in paragraph (a); and
+- (c) explain, in terms of the matters required to be considered under [section 101(3)](#DLM172358), why the local authority has determined to use these funding sources to meet the expected total cost of capital expenditure referred to in paragraph (a); and
 - (d) identify separately each activity or group of activities for which a development contribution or a financial contribution will be required and, in relation to each activity or group of activities, specify the total amount of funding to be sought by development contributions or financial contributions; and
-- (e) if development contributions will be required, comply with the requirements set out in [sections 201](#DLM173839) and [202](#DLM173840); and
+- (e) if development contributions will be required, comply with the requirements set out in [sections 201 to 202A](#DLM173839); and
 - (f) if financial contributions will be required, summarise the provisions that relate to financial contributions in the district plan or regional plan prepared under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+
+(2A) This section does not prevent a local authority from calculating development contributions over the capacity life of assets or groups of assets for which development contributions are required, so long as—
+
+- (a) the assets that have a capacity life extending beyond the period covered by the territorial authority’s long-term plan are identified in the development contributions policy; and
+- (b) development contributions per unit of demand do not exceed the maximum amount allowed by [section 203](#DLM173842).
+
+(2B) Subject to subsection (2C), a development contribution provided for in a development contributions policy may be increased under the authority of this subsection without consultation, formality, or a review of the development contributions policy.
+
+(2C) A development contribution may be increased under subsection (2B) only if—
+
+- (a) the increase does not exceed the result of multiplying together—
+  - (i) the rate of increase (if any), in the Producers Price Index Outputs for Construction provided by Statistics New Zealand since the development contribution was last set or increased; and
+  - (ii) the proportion of the total costs of capital expenditure to which the development contribution will be applied that does not relate to interest and other financing costs; and
+- (b) before any increase takes effect, the territorial authority makes publicly available information setting out—
+  - (i) the amount of the newly adjusted development contribution; and
+  - (ii) how the increase complies with the requirements of paragraph (a).
 
 (3) If development contributions are required, the local authority must keep available for public inspection the full methodology that demonstrates how the calculations for those contributions were made.
 
@@ -2773,13 +3780,21 @@ A policy adopted under [section 102(1)](#DLM172359) must state the local authori
 - (a) the principal public office of the local authority; and
 - (b) such other places within its district or region as the local authority considers necessary in order to provide members of the public with reasonable access to the methodology, provisions, or plan.
 
-(6) A policy adopted under section 102(1) must be reviewed at least once every 3 years using the special consultative procedure.
+(6) A policy adopted under [section 102(1)](#DLM172359) must be reviewed at least once every 3 years using a consultation process that gives effect to the requirements of [section 82](#DLM172327).
 
 <details><summary>Amendment history</summary>
 
 - Section 106(2): amended, on 27 November 2010, by [section 23(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922445) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 106(2)(a): amended, on 8 August 2014, by [section 38(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 106(2)(a): amended, on 8 August 2014, by [section 38(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 106(2)(a): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 106(6): added, on 27 November 2010, by [section 23(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922445) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 106(2)(b): amended, on 8 August 2014, by [section 38(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 106(2)(c): amended, on 8 August 2014, by [section 38(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 106(2)(e): amended, on 8 August 2014, by [section 38(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 106(2A): inserted, on 8 August 2014, by [section 38(4)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 106(2B): inserted, on 8 August 2014, by [section 38(4)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 106(2C): inserted, on 8 August 2014, by [section 38(4)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 106(6): replaced, on 8 August 2014, by [section 38(5)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -2813,7 +3828,7 @@ A policy adopted under [section 102(1)](#DLM172359) must state the local authori
 
 (4) In determining a policy under [section 102(1)](#DLM172359), the local authority must consider the matters set out in [Schedule 11](#DLM176082).
 
-(4A) A policy adopted under [section 102(1)](#DLM172359) must be reviewed at least once every 6 years using the special consultative procedure.
+(4A) A policy adopted under [section 102(1)](#DLM172359) must be reviewed at least once every 6 years using a consultation process that gives effect to the requirements of [section 82](#DLM172327).
 
 (5) For the purposes of this section, the term **rates** includes penalties payable on unpaid rates.
 
@@ -2823,7 +3838,7 @@ A policy adopted under [section 102(1)](#DLM172359) must state the local authori
 - Section 108(2): amended, on 27 November 2010, by [section 25(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922447) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 108(3): amended, on 27 November 2010, by [section 25(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922447) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 108(4): amended, on 27 November 2010, by [section 25(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922447) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 108(4A): inserted, on 27 November 2010, by [section 25(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922447) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 108(4A): replaced, on 8 August 2014, by [section 39](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707225) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -2840,7 +3855,7 @@ A policy adopted under [section 102(1)](#DLM172359) must state the local authori
 
 (2A) If a policy is adopted under [section 102(3)(a)](#DLM172359), the policy—
 
-- (a) must be reviewed at least once every 6 years using the special consultative procedure; and
+- (a) must be reviewed at least once every 6 years using a consultation process that gives effect to the requirements of [section 82](#DLM172327); and
 - (b) may be revoked following the review under paragraph (a).
 
 (3) For the purposes of this section, the term **rates** includes penalties payable on unpaid rates.
@@ -2850,6 +3865,7 @@ A policy adopted under [section 102(1)](#DLM172359) must state the local authori
 - Section 109(1): amended, on 27 November 2010, by [section 26(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922448) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 109(2): amended, on 27 November 2010, by [section 26(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922448) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 109(2A): inserted, on 27 November 2010, by [section 26(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922448) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 109(2A)(a): replaced, on 8 August 2014, by [section 40](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707226) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -2866,7 +3882,7 @@ A policy adopted under [section 102(1)](#DLM172359) must state the local authori
 
 (2A) If a policy is adopted under [section 102(3)(b)](#DLM172359), the policy—
 
-- (a) must be reviewed at least once every 6 years using the special consultative procedure; and
+- (a) must be reviewed at least once every 6 years using a consultation process that gives effect to the requirements of [section 82](#DLM172327); and
 - (b) may be revoked following the review under paragraph (a).
 
 (3) For the purposes of this section, the term **rates** includes penalties payable on unpaid rates.
@@ -2876,6 +3892,7 @@ A policy adopted under [section 102(1)](#DLM172359) must state the local authori
 - Section 110(1): amended, on 27 November 2010, by [section 27(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922449) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 110(2): amended, on 27 November 2010, by [section 27(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922449) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 110(2A): inserted, on 27 November 2010, by [section 27(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922449) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 110(2A)(a): replaced, on 8 August 2014, by [section 41](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707227) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -3103,10 +4120,16 @@ Nothing in [sections 117 to 119](#DLM172900) affects the ability of any person t
 
 This Part contains provisions that set out specific obligations and restrictions on local authorities and other persons as follows:
 
-- (a) the obligation to assess water and sanitary services, the scope of those assessments, and the process to be followed:
+- (a) the obligation to assess water and sanitary services and the purpose of those assessments:
 - (b) the obligations and restrictions on local authorities and other persons in relation to the delivery of water services:
 - (c) specific restrictions on disposal of parks, reserves, and endowment properties, including provision for the protection of parks and reserves from disposal:
 - (d) a requirement that, if a public library is provided, the residents of the district must be entitled to free membership.
+
+<details><summary>Amendment history</summary>
+
+- Section 123(a): amended, on 8 August 2014, by [section 42](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707228) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM172911"></a>
 
@@ -3150,26 +4173,32 @@ In this Part,—
 
 (2) One type of service may be assessed in conjunction with another type of service.
 
-(3) An assessment may be included in the territorial authority's long-term plan, but, if it is not, the territorial authority must adopt the assessment using the special consultative procedure.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 125(1): amended, on 27 November 2010, by [section 29](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922451) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 125(3): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 125(3): repealed, on 8 August 2014, by [section 43](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707229) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
 <a id="DLM172926"></a>
 
-#### 126 Information required in assessment of water services
+#### 126 Purpose of assessments
+
+The purpose of an assessment under [section 125](#DLM172925) is to assess, from a public health perspective, the adequacy of water and other sanitary services available to communities within a territorial authority's district, in light of—
+
+- (a) the health risks to communities arising from any absence of, or deficiency in, water or other sanitary services; and
+- (b) the quality of services currently available to communities within the district; and
+- (c) the current and estimated future demands for such services; and
+- (d) the extent to which drinking water provided by water supply services meets applicable regulatory standards; and
+- (e) the actual or potential consequences of stormwater and sewage discharges within the district.
 
 <details><summary>Amendment history</summary>
 
-- Section 126: repealed, on 27 November 2010, by [section 30](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922452) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 126: replaced, on 8 August 2014, by [section 44](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707230) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM172928"></a>
 
@@ -3443,7 +4472,7 @@ A local government organisation may only transfer a water service under [section
 (5) However, subsection (4) applies only if—
 
 - (a) the retention of the land would not materially enhance the conservation or recreational value of the park; and
-- (b) the regional council has used the special consultative procedure in the process of determining whether to dispose of the land.
+- (b) the regional council has consulted in a manner that gives effect to the requirements of [section 82](#DLM172327) in determining whether to dispose of the land.
 
 (6) Any land within the meaning of subsection (1)(b) that is included in an Order in Council—
 
@@ -3459,6 +4488,7 @@ A local government organisation may only transfer a water service under [section
 <details><summary>Amendment history</summary>
 
 - Section 139: substituted, on 28 June 2006, by [section 14](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373936) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 139(5)(b): replaced, on 8 August 2014, by [section 45](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707232) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -3777,7 +4807,7 @@ Regulations under [section 259](#DLM174083) may do any or all of the following:
 (3) Fees provided for in subsection (1) must be prescribed either—
 
 - (a) in bylaws; or
-- (b) using the special consultative procedure set out in [section 83](#DLM172328).
+- (b) following consultation in a manner that gives effect to the requirements of [section 82](#DLM172327).
 
 (4) The fees prescribed under subsection (1) must not provide for the local authority to recover more than the reasonable costs incurred by the local authority for the matter for which the fee is charged.
 
@@ -3786,6 +4816,148 @@ Regulations under [section 259](#DLM174083) may do any or all of the following:
 (6) This section does not apply to charges for goods, services, or amenities provided by the local authority in reliance on the general power under [section 12](#DLM171806).
 
 1974 No 66 [s 690A](../1974/66-local-government-act-1974.md#DLM423864)
+
+<details><summary>Amendment history</summary>
+
+- Section 150(3)(b): replaced, on 8 August 2014, by [section 46](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707233) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6239537"></a>
+
+#### 150A Costs of development contribution objections
+
+(1) If a person objects to a territorial authority's requirement that a development contribution be made, the territorial authority may recover from the person its actual and reasonable costs in respect of the objection.
+
+(2) The costs that the territorial authority may recover under this section are the costs incurred by it in respect of—
+
+- (a) the selection, engagement, and employment of the development contributions commissioners; and
+- (b) the secretarial and administrative support of the objection process; and
+- (c) preparing for, organising, and holding the hearing.
+
+(3) A territorial authority may, in any particular case and in its absolute discretion, waive or remit the whole or any part of any costs that would otherwise be payable under this section.
+
+(4) A territorial authority's actual and reasonable costs in respect of objections are recoverable under [section 252](#DLM174072).
+
+<details><summary>Amendment history</summary>
+
+- Section 150A: inserted, on 8 August 2014, by [section 47](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707234) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+### Bylaws proposed by local boards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 August 2014, by [section 47](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707234) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6239539"></a>
+
+#### 150B Local boards may propose bylaw
+
+(1) A local board may propose to the governing body, in writing, the making of a bylaw to apply only in, or only in any part of, its local board area.
+
+(2) As soon as is practicable after receiving a proposal under subsection (1), the governing body must decide whether the proposed bylaw meets the following requirements:
+
+- (a) the enactment under which the proposed bylaw is to be made authorises the making of the bylaw; and
+- (b) the proposed bylaw complies with the applicable statutory requirements of that enactment and any other relevant enactment; and
+- (c) the proposed bylaw is not inconsistent with any strategy, policy, plan, or bylaw of the unitary authority; and
+- (d) the proposed bylaw can be implemented and enforced within the local board's budget; and
+- (e) the proposed bylaw will not have any significant effect outside the local board's area.
+
+(3) If the governing body decides that a proposed bylaw—
+
+- (a) meets the requirements of subsection (2), it must give written notice of its decision to the local board:
+- (b) does not meet the requirements of subsection (2), it must give written notice of its decision (with reasons) to the local board.
+
+(4) In this section and [sections 150C to 150F](#DLM172990),—
+
+- (a) a reference to the governing body in relation to a local board means the governing body of the unitary authority for the district that includes the local board area of that local board; and
+- (b) a reference to the unitary authority in relation to a local board means the unitary authority for the district that includes the local board area of that local board.
+
+<details><summary>Amendment history</summary>
+
+- Section 150B: inserted, on 8 August 2014, by [section 47](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707234) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6239540"></a>
+
+#### 150C Local board must consult on proposed bylaw
+
+(1) This section applies if a local board has received notice under [section 150B(3)(a)](#DLM6239539) from a governing body in respect of a bylaw that the local board has proposed.
+
+(2) The local board must consult the public within the local board area on the proposed bylaw and, for that purpose, [section 156(1)](#DLM173404) applies, with any necessary modifications, as if the local board were a local authority.
+
+(3) If, after acting under subsection (2), the local board confirms the proposed bylaw, it must give written notice of its decision to the governing body, and the governing body must adopt the bylaw by resolution.
+
+(4) If, after acting under subsection (2), the local board modifies the proposed bylaw, it must given written notice of its decision to the governing body, and the governing body must,—
+
+- (a) if satisfied that the proposed bylaw meets the requirements of [section 150B(2)](#DLM6239539), adopt the bylaw by resolution; or
+- (b) if not satisfied that the proposed bylaw meets the requirements of [section 150B(2)](#DLM6239539), give notice to the local board under section 150B(3)(b).
+
+(5) Where the unitary authority adopts under subsection (3) or (4)(a) a bylaw that is made under this Act, the requirements of [sections 86](#DLM172334), [155](#DLM173401), and [156](#DLM173404) are deemed to be satisfied in respect of that bylaw.
+
+<details><summary>Amendment history</summary>
+
+- Section 150C: inserted, on 8 August 2014, by [section 47](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707234) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6239541"></a>
+
+#### 150D Local board may propose amendment to bylaw
+
+(1) A local board may propose to the governing body, in writing, that a bylaw that applies only in, or only in any part of, its local board area be amended.
+
+(2) For the purposes of subsection (1), [sections 150B](#DLM6239539) and [150C](#DLM6239540) apply with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 150D: inserted, on 8 August 2014, by [section 47](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707234) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6239542"></a>
+
+#### 150E Local board may propose revocation of bylaw
+
+(1) A local board may propose to the governing body, in writing, that a bylaw that applies only in, or only in any part of, its local board area be revoked.
+
+(2) As soon as practicable after receiving a proposal under subsection (1), the governing body must decide whether the proposed revocation—
+
+- (a) complies with the applicable statutory requirements; and
+- (b) is not inconsistent with any strategy, policy, or plan of the unitary authority; and
+- (c) will not have any significant effect outside the local board's area.
+
+(3) If the governing body decides that a proposed revocation—
+
+- (a) meets the requirements of subsection (2), it must give written notice of its decision to the local board:
+- (b) does not meet the requirements of subsection (2), it must give written notice of its decision (with reasons) to the local board.
+
+(4) If the local board receives notice under subsection (3)(a), [section 150C(2), (3), and (5)](#DLM6239539) applies, with any necessary modifications, as if the proposed revocation were a proposed bylaw.
+
+<details><summary>Amendment history</summary>
+
+- Section 150E: inserted, on 8 August 2014, by [section 47](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707234) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6239543"></a>
+
+#### 150F Joint bylaw proposals
+
+(1) Two or more local boards may propose to the governing body, in writing, the making of a bylaw to apply only in, or only in any part of, the local boards' areas.
+
+(2) For the purposes of subsection (1), [sections 150B to 150D](#DLM6239539) apply with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 150F: inserted, on 8 August 2014, by [section 47](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707234) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 ### General provisions applying to bylaws made by a local authority
 
@@ -3886,15 +5058,16 @@ Regulations under [section 259](#DLM174083) may do any or all of the following:
 
 <a id="DLM173404"></a>
 
-#### 156 Special consultative procedure must be used in making, amending, or revoking bylaw made under this Act
+#### 156 Consultation requirements when making, amending, or revoking bylaws made under this Act
 
-(1) A local authority must use the special consultative procedure (as modified by [section 86](#DLM172334)) in—
+(1) When making a bylaw under this Act or amending or revoking a bylaw made under this Act, a local authority must—
 
-- (a) making a bylaw under this Act or the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659):
-- (b) amending a bylaw made under this Act or the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659):
-- (c) revoking a bylaw made under this Act or the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659).
+- (a) use the special consultative procedure (as modified by [section 86](#DLM172334)) if—
+  - (i) the bylaw concerns a matter identified in the local authority's policy under [section 76AA](#DLM6236805) as being of significant interest to the public; or
+  - (ii) the local authority considers that there is, or is likely to be, a significant impact on the public due to the proposed bylaw or changes to, or revocation of, the bylaw; and
+- (b) in any case in which paragraph (a) does not apply, consult in a manner that gives effect to the requirements of [section 82](#DLM172327).
 
-(2) Despite subsection (1)(b), a local authority may, by resolution publicly notified,—
+(2) Despite subsection (1), a local authority may, by resolution publicly notified,—
 
 - (a) make minor changes to, or correct errors in, a bylaw, but only if the changes or corrections do not affect—
   - (i) an existing right, interest, title, immunity, or duty of any person to whom the bylaw applies; or
@@ -3904,9 +5077,9 @@ Regulations under [section 259](#DLM174083) may do any or all of the following:
 <details><summary>Amendment history</summary>
 
 - Section 156: substituted, on 28 June 2006, by [section 17](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373941) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
-- Section 156(1)(a): amended, on 23 October 2013, by [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 156(1)(b): amended, on 23 October 2013, by [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 156(1)(c): amended, on 23 October 2013, by [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 156 heading: replaced, on 8 August 2014, by [section 48(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707242) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 156(1): replaced, on 8 August 2014, by [section 48(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707242) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 156(2): amended, on 8 August 2014, by [section 48(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707242) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -3977,9 +5150,13 @@ A local authority must review a bylaw made by it under this Act, the [Maritime T
 (3) If, after the review, the local authority considers that the bylaw—
 
 - (a) should be amended, revoked, or revoked and replaced, it must act under [section 156](#DLM173404):
-- (b) should continue without amendment, it must use the special consultative procedure.
+- (b) should continue without amendment, it must—
+  - (i) consult on the proposal using the special consultative procedure if—
+    - (A) the bylaw concerns a matter identified in the local authority’s policy under [section 76AA](#DLM6236805) as being of significant interest to the public; or
+    - (B) the local authority considers that there is, or is likely to be, a significant impact on the public due to the proposed continuation of the bylaw; and
+  - (ii) in any other case, consult on the proposed continuation of the bylaw in a manner that gives effect to the requirements of [section 82](#DLM172327).
 
-(4) For the purposes of subsection (3)(b), the statement of proposal referred to in [section 83(1)(a)](#DLM172328) must include—
+(4) For the purpose of the consultation required under subsection (3)(b), the local authority must make available—
 
 - (a) a copy of the bylaw to be continued; and
 - (b) the reasons for the proposal; and
@@ -3990,6 +5167,8 @@ A local authority must review a bylaw made by it under this Act, the [Maritime T
 <details><summary>Amendment history</summary>
 
 - Section 160: substituted, on 28 June 2006, by [section 19](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373944) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 160(3)(b): replaced, on 8 August 2014, by [section 49(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707243) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 160(4): amended, on 8 August 2014, by [section 49(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707243) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -4783,6 +5962,42 @@ A person who is supplied with reticulated water by, or on behalf of, a local aut
 
 ### Subpart 5 Development contributions
 
+<a id="DLM6240116"></a>
+
+#### 197AA Purpose of development contributions
+
+The purpose of the development contributions provisions in this Act is to enable territorial authorities to recover from those persons undertaking development a fair, equitable, and proportionate portion of the total cost of capital expenditure necessary to service growth over the long term.
+
+<details><summary>Amendment history</summary>
+
+- Section 197AA: inserted, on 8 August 2014, by [section 50](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707244) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6240117"></a>
+
+#### 197AB Development contributions principles
+
+All persons exercising duties and functions under this subpart must take into account the following principles when preparing a development contributions policy under [section 106](#DLM172364) or requiring development contributions under [section 198](#DLM173823):
+
+- (a) development contributions should only be required if the effects or cumulative effects of developments will create or have created a requirement for the territorial authority to provide or to have provided new or additional assets or assets of increased capacity:
+- (b) development contributions should be determined in a manner that is generally consistent with the capacity life of the assets for which they are intended to be used and in a way that avoids over-recovery of costs allocated to development contribution funding:
+- (c) cost allocations used to establish development contributions should be determined according to, and be proportional to, the persons who will benefit from the assets to be provided (including the community as a whole) as well as those who create the need for those assets:
+- (d) development contributions must be used—
+  - (i) for or towards the purpose of the activity or the group of activities for which the contributions were required; and
+  - (ii) for the benefit of the district or the part of the district that is identified in the development contributions policy in which the development contributions were required:
+- (e) territorial authorities should make sufficient information available to demonstrate what development contributions are being used for and why they are being used:
+- (f) development contributions should be predictable and be consistent with the methodology and schedules of the territorial authority’s development contributions policy under [sections 106](#DLM172364), [201](#DLM173839), and [202](#DLM173840):
+- (g) when calculating and requiring development contributions, territorial authorities may group together certain developments by geographic area or categories of land use, provided that—
+  - (i) the grouping is done in a manner that balances practical and administrative efficiencies with considerations of fairness and equity; and
+  - (ii) grouping by geographic area avoids grouping across an entire district wherever practical.
+
+<details><summary>Amendment history</summary>
+
+- Section 197AB: inserted, on 8 August 2014, by [section 50](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707244) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
 <a id="DLM173499"></a>
 
 #### 197 Interpretation
@@ -4793,7 +6008,7 @@ A person who is supplied with reticulated water by, or on behalf of, a local aut
 
 **development** means—
 
-- (a) any subdivision or other development that generates a demand for reserves, network infrastructure, or community infrastructure; but
+- (a) any subdivision, building (as defined in [section 8](../2004/72-building-act-2004.md#DLM306318) of the Building Act 2004), land use, or work that generates a demand for reserves, network infrastructure, or community infrastructure; but
 - (b) does not include the pipes or lines of a network utility operator
 
 **methodology** means the methodology for calculating development contributions set out in [Schedule 13](#DLM176090)
@@ -4802,12 +6017,17 @@ A person who is supplied with reticulated water by, or on behalf of, a local aut
 
 (2) In this Act, unless the context otherwise requires,—
 
+**accommodation units** means units, apartments, rooms in 1 or more buildings, or cabins or sites in camping grounds and holiday parks, for the purpose of providing overnight, temporary, or rental accommodation
+
 **community facilities** means reserves, network infrastructure, or community infrastructure for which development contributions may be required in accordance with [section 199](#DLM173834)
 
-**community infrastructure** means—
+**community infrastructure** means the following assets when owned, operated, or controlled by a territorial authority:
 
-- (a) land, or development assets on land, owned or controlled by the territorial authority to provide public amenities; and
-- (b) includes land that the territorial authority will acquire for that purpose
+- (a) community centres or halls for the use of a local community or neighbourhood, and the land on which they are or will be situated:
+- (b) play equipment that is located on a neighbourhood reserve:
+- (c) toilets for use by the public
+
+**development agreement** means a voluntary contractual agreement made under [sections 207A to 207F](#DLM6240725) between 1 or more developers and 1 or more territorial authorities for the provision, supply, or exchange of infrastructure, land, or money to provide network infrastructure, community infrastructure, or reserves in 1 or more districts or a part of a district
 
 **development contribution** means a contribution—
 
@@ -4818,9 +6038,17 @@ A person who is supplied with reticulated water by, or on behalf of, a local aut
   - (ii) land, including a reserve or esplanade reserve (other than in relation to a subdivision consent), but excluding Māori land within the meaning of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881), unless that Act provides otherwise; or
   - (iii) both
 
+**development contribution objection** means an objection lodged under [clause 1](#DLM6235508) of Schedule 13A against a requirement to make a development contribution
+
 **development contribution policy** means the policy on development contributions adopted under [section 102(1)](#DLM172359)
 
+**development contributions commissioner** means a person appointed under [section 199F](#DLM6240167)
+
 **network infrastructure** means the provision of roads and other transport, water, wastewater, and stormwater collection and management
+
+**objector** means a person who lodges a development contribution objection
+
+**resource consent** has the meaning given to it in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991 and includes a change to a condition of a resource consent under [section 127](../1991/69-resource-management-act-1991.md#DLM235220) of that Act
 
 **service connection** means a physical connection to a service provided by, or on behalf of, a territorial authority.
 
@@ -4829,11 +6057,19 @@ A person who is supplied with reticulated water by, or on behalf of, a local aut
 - Section 197(1): amended, on 28 June 2006, by [section 22(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373953) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 197(1) **community facilities**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 197(1) **community infrastructure**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 197(1) **development** paragraph (a): amended, on 8 August 2014, by [section 51(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 197(1) **development contribution**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 197(1) **development contribution policy**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 197(1) **network infrastructure**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 197(1) **service connection**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 197(2): inserted, on 5 December 2012, by [section 30(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 197(2) **accommodation units**: inserted, on 8 August 2014, by [section 51(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 197(2) **community infrastructure**: replaced, on 8 August 2014, by [section 51(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 197(2) **development agreement**: inserted, on 8 August 2014, by [section 51(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 197(2) **development contribution objection**: inserted, on 8 August 2014, by [section 51(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 197(2) **development contributions commissioner**: inserted, on 8 August 2014, by [section 51(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 197(2) **objector**: inserted, on 8 August 2014, by [section 51(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 197(2) **resource consent**: inserted, on 8 August 2014, by [section 51(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -4849,7 +6085,9 @@ A person who is supplied with reticulated water by, or on behalf of, a local aut
 - (b) a building consent is granted under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) for building work situated in its district (whether by the territorial authority or a building consent authority):
 - (c) an authorisation for a service connection is granted.
 
-(2) A territorial authority may only require a development contribution as provided for in a policy adopted under [section 102(1)](#DLM172359) that is consistent with [section 201](#DLM173839).
+(2) A territorial authority may only require the development contribution as provided for in a policy adopted under [section 102(1)](#DLM172359) that is consistent with [section 201](#DLM173839).
+
+(2A) For the purposes of subsection (2), a development contribution must be consistent with the content of the policy adopted under [section 102(1)](#DLM172359) that was in force at the time that the application for a resource consent, building consent, or service connection was submitted, accompanied by all required information.
 
 (3) A requirement for a development contribution under subsection (1)(a) or (1)(b) is not—
 
@@ -4857,6 +6095,8 @@ A person who is supplied with reticulated water by, or on behalf of, a local aut
 - (b) as the case may be, a matter that gives rise to any right to apply to the chief executive for a determination under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035).
 
 (4) Subsection (3) is for the avoidance of doubt.
+
+(4A) If a development contribution policy provides for a development contribution under subsection (1)(b), the territorial authority may require that development contribution to be made when granting a certificate of acceptance under [section 98](../2004/72-building-act-2004.md#DLM306857) of the Building Act 2004 if a development contribution would have been required had a building consent been granted for the building work in respect of which the certificate is granted.
 
 (5) In this section,—
 
@@ -4869,10 +6109,32 @@ A person who is supplied with reticulated water by, or on behalf of, a local aut
 - Section 198(1): substituted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 198(1): amended, on 28 June 2006, by [section 23(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373956) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 198(1)(b): amended, on 28 June 2006, by [section 23(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373956) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 198(2): amended, on 8 August 2014, by [section 52(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707262) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 198(2): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 198(2A): inserted, on 8 August 2014, by [section 52(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707262) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 198(3): substituted, on 28 June 2006, by [section 23(3)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373956) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 198(4): added, on 28 June 2006, by [section 23(3)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373956) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 198(4A): inserted, on 8 August 2014, by [section 52(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707262) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 198(5): added, on 28 June 2006, by [section 23(3)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373956) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+
+</details>
+
+<a id="DLM6240160"></a>
+
+#### 198A Restrictions on power to require contributions for reserves
+
+(1) Despite [section 198(1)](#DLM173823), a territorial authority may not require a development contribution to be made to the territorial authority for the provision of any reserve—
+
+- (a) if the development is non-residential in nature; or
+- (b) for the non-residential component of a development that has both a residential component and a non-residential component.
+
+(2) For the purpose of subsection (1), accommodation units are deemed to be residential.
+
+(3) In this section, **reserve** does not include land that forms or is to form part of any road or is used or is to be used for stormwater management purposes.
+
+<details><summary>Amendment history</summary>
+
+- Section 198A: inserted, on 8 August 2014, by [section 53](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707263) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -4886,9 +6148,52 @@ A person who is supplied with reticulated water by, or on behalf of, a local aut
 - (b) network infrastructure:
 - (c) community infrastructure.
 
-(2) This section does not prevent a territorial authority from requiring a development contribution that is to be used to pay, in full or in part, for capital expenditure already incurred by the territorial authority in anticipation of the development.
+(2) This section does not prevent a territorial authority from requiring a development contribution that is to be used to pay, in full or in part, for capital expenditure already incurred by the territorial authority in anticipation of development.
 
-(3) In subsection (1), **effect** includes the cumulative effects that a development may have in combination with another development.
+(3) In subsection (1), **effect** includes the cumulative effects that a development may have in combination with other developments.
+
+<details><summary>Amendment history</summary>
+
+- Section 199(2): amended, on 8 August 2014, by [section 54(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707265) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 199(3): amended, on 8 August 2014, by [section 54(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707265) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6240165"></a>
+
+#### 199A Right to reconsideration of requirement for development contribution
+
+(1) If a person is required by a territorial authority to make a development contribution under [section 198](#DLM173823), the person may request the territorial authority to reconsider the requirement if the person has grounds to believe that—
+
+- (a) the development contribution was incorrectly calculated or assessed under the territorial authority’s development contributions policy; or
+- (b) the territorial authority incorrectly applied its development contributions policy; or
+- (c) the information used to assess the person’s development against the development contributions policy, or the way the territorial authority has recorded or used it when requiring a development contribution, was incomplete or contained errors.
+
+(2) A request for a reconsideration must be lodged and decided according to the procedure set out in a development contributions policy under [section 202A(2)](#DLM6240711).
+
+(3) A request for a reconsideration must be made within 10 working days after the date on which the person lodging the request receives notice from the territorial authority of the level of development contribution that the territorial authority requires.
+
+(4) A person may not apply for a reconsideration of a requirement if the person has already lodged an objection to that requirement under [section 199C](#DLM6235402) and [Schedule 13A](#DLM6235506).
+
+<details><summary>Amendment history</summary>
+
+- Section 199A: inserted, on 8 August 2014, by [section 55](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707266) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6240166"></a>
+
+#### 199B Territorial authority to notify outcome of reconsideration
+
+(1) The territorial authority must, within 15 working days after the date on which it receives all required relevant information relating to a request, give written notice of the outcome of its reconsideration to the person who made the request.
+
+(2) A person who requested a reconsideration may object to the outcome of the reconsideration in accordance with [section 199C](#DLM6235402).
+
+<details><summary>Amendment history</summary>
+
+- Section 199B: inserted, on 8 August 2014, by [section 55](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707266) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM6235402"></a>
 
@@ -4899,7 +6204,7 @@ A person who is supplied with reticulated water by, or on behalf of, a local aut
 - (a) a notice given to the person for that purpose by the territorial authority; or
 - (b) if notice has not been given, such other formal advice of the requirement that the territorial authority has given to the person.
 
-(2) The right of objection conferred by subsection (1) applies irrespective of whether a reconsideration of the requirement for a development contribution under section 199A has been requested.
+(2) The right of objection conferred by subsection (1) applies irrespective of whether a reconsideration of the requirement for a development contribution under [section 199A](#DLM6240165) has been requested.
 
 (3) The right of objection conferred by this section does not apply to challenges to the content of a development contributions policy prepared in accordance with [section 102](#DLM172359).
 
@@ -4935,6 +6240,154 @@ An objection under [section 199C](#DLM6235402) may be made only on the ground th
 <details><summary>Amendment history</summary>
 
 - Section 199E: inserted (with effect on 1 July 2014), on 7 August 2014, by [section 55](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707266) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6240167"></a>
+
+#### 199F Appointment and register of development contributions commissioners
+
+(1) The Minister must appoint suitable persons as approved development contributions commissioners who are to decide development contribution objections.
+
+(2) The Minister must compile and keep a register of approved development contributions commissioners.
+
+(3) The Minister must ensure that the persons named in the register individually or collectively have—
+
+- (a) knowledge and experience in adjudication and mediation, including the conduct of hearings or inquiries; and
+- (b) knowledge, skills, and experience relevant to the subject matter likely to arise in an objection; and
+- (c) knowledge of tikanga Māori.
+
+(4) The Minister may, by notice in the *Gazette*, specify additional criteria for the appointment of development contributions commissioners (being in addition to, but not inconsistent with, the criteria specified in subsection (3)).
+
+(5) Before compiling the register or specifying additional appointment criteria, the Minister must consult persons that the Minister considers are representative of parties that are most likely to be participants in development contribution objections.
+
+(6) The term of appointment for a development contributions commissioner on the register expires—
+
+- (a) 3 years after the date on which his or her appointment takes effect; or
+- (b) at the close of the term of his or her reappointment; or
+- (c) at the close of the extension of his or her term; or
+- (d) as soon after the completion of his or her term of appointment or reappointment as is necessary to enable him or her to complete any outstanding work, but not later than the notification of his or her final decision as a commissioner.
+
+(7) The Minister must notify all appointments of approved development contributions commissioners in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Section 199F: inserted, on 8 August 2014, by [section 55](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707266) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6240168"></a>
+
+#### 199G Removal of development contributions commissioners
+
+The Minister may remove any development contributions commissioner from the register kept under [section 199F](#DLM6240167), but only—
+
+- (a) because of the criminal activity or other misconduct of the commissioner; or
+- (b) if the commissioner is unable to perform the functions of office; or
+- (c) if the commissioner has neglected his or her duty.
+
+<details><summary>Amendment history</summary>
+
+- Section 199G: inserted, on 8 August 2014, by [section 55](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707266) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6240169"></a>
+
+#### 199H Who may decide development contribution objections
+
+(1) Any person named in the register of approved development contributions commissioners and selected by a territorial authority in accordance with [clause 3](#DLM6235510) of Schedule 13A to decide a development contribution objection may hear and decide the objection.
+
+(2) A person who is not named in the register of approved development contributions commissioners may hear and decide a development contribution objection only if—
+
+- (a) the territorial authority is satisfied that—
+  - (i) the objection relates to matters that require skills or knowledge that is not available from persons named in the register who are available to deal with the objection; and
+  - (ii) another suitable person with such skills or knowledge is available to deal with the objection; and
+- (b) the Minister approves the territorial authority's selection of that other person to decide the objection.
+
+(3) A person approved by the Minister under subsection (2)(b) must be treated as a development contributions commissioner for the period necessary to enable the person to decide the relevant objection.
+
+<details><summary>Amendment history</summary>
+
+- Section 199H: inserted, on 8 August 2014, by [section 55](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707266) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6240170"></a>
+
+#### 199I Development contribution objection hearings
+
+(1) The applicable fees and allowances for a witness appearing at a development contribution objection hearing must be paid by the party on whose behalf the witness is called.
+
+(2) Before or at the hearing, a development contributions commissioner may request the objector or territorial authority to provide further information.
+
+(3) If information is requested before a hearing under subsection (2), the party required to provide the information must serve copies of it on the other parties to the objection.
+
+(4) Only the territorial authority and the objector have a right to be heard at the hearing of an objection. The commissioners may, at their discretion, invite any other person or organisation to attend and be heard to the extent allowed by the commissioners.
+
+(5) [Part 2](#DLM6235518) of Schedule 13A sets out supplementary provisions that apply in relation to development contribution objection hearings.
+
+<details><summary>Amendment history</summary>
+
+- Section 199I: inserted, on 8 August 2014, by [section 55](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707266) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6240171"></a>
+
+#### 199J Consideration of development contribution objection
+
+When considering a development contribution objection and any evidence provided in relation to that objection, development contributions commissioners must give due consideration to the following:
+
+- (a) the grounds on which the development contribution objection was made:
+- (b) the purpose and principles of development contributions under [sections 197AA](#DLM6240116) and [197AB](#DLM6240117):
+- (c) the provisions of the development contributions policy under which the development contribution that is the subject of the objection was, or is, required:
+- (d) the cumulative effects of the objector’s development in combination with the other developments in a district or parts of a district, on the requirement to provide the community facilities that the development contribution is to be used for or toward:
+- (e) any other relevant factor associated with the relationship between the objector’s development and the development contribution to which the objection relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 199J: inserted, on 8 August 2014, by [section 55](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707266) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6240172"></a>
+
+#### 199K Additional powers of development contributions commissioners
+
+(1) In addition to his or her powers under [section 199I](#DLM6240170) and [Schedule 13A](#DLM6235506), a development contributions commissioner has, for the purposes of a development contribution objection hearing, the following powers:
+
+- (a) to direct the order of business at the hearing, including the order in which evidence is presented and parties heard:
+- (b) to direct that evidence presented at the hearing be taken as read or presented within a stated time limit:
+- (c) to direct that evidence be limited to the matters relevant to the dispute.
+
+(2) Whether or not a hearing is held, a development contributions commissioner may direct that briefs of evidence be provided within a specified period ending not later than,—
+
+- (a) if a hearing is to be held, 10 working days before the hearing commences; or
+- (b) in any other case, 10 working days before the date on which the commissioner or commissioners intend to begin their consideration of the objection.
+
+(3) A development contributions commissioner may waive or extend any period specified in this section or [Schedule 13A](#DLM6235506) (except the period specified in [clause 1(1)](#DLM6235508) of Schedule 13A) if satisfied that exceptional circumstances exist.
+
+(4) A development contributions commissioner may, on his or her own initiative or on application from the objector or the territorial authority, make an order that prohibits the communication or publication of any information supplied to the commissioner, or obtained by the commissioner, in the course of deciding a development contribution objection, if satisfied that the order is necessary to avoid—
+
+- (a) serious offence to tikanga Māori or to avoid the disclosure of the location of wāhi tapu; or
+- (b) the disclosure of a trade secret or commercial information that, if released, would be prejudicial to the business or operations of any party to the objection.
+
+<details><summary>Amendment history</summary>
+
+- Section 199K: inserted, on 8 August 2014, by [section 55](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707266) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6240173"></a>
+
+#### 199L Liability of development contributions commissioners
+
+A development contributions commissioner is not liable for anything the commissioner does, or omits to do, in good faith in performing or exercising the functions, duties, responsibilities, and powers of a development contributions commissioner under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 199L: inserted, on 8 August 2014, by [section 55](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707266) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -5004,9 +6457,31 @@ A territorial authority must supply all secretarial and administrative services 
 
 - (a) it has, under [section 108(2)(a)](../1991/69-resource-management-act-1991.md#DLM234810) of the Resource Management Act 1991, imposed a condition on a resource consent in relation to the same development for the same purpose; or
 - (b) the developer will fund or otherwise provide for the same reserve, network infrastructure, or community infrastructure; or
-- (c) the territorial authority has received or will receive funding from a third party.
+- (ba) the territorial authority has already required a development contribution for the same purpose in respect of the same building work, whether on the granting of a building consent or a certificate of acceptance; or
+- (c) a third party has funded or provided, or undertaken to fund or provide, the same reserve, network infrastructure, or community infrastructure.
 
 (2) This subpart does not prevent a territorial authority from accepting from a person, with that person's agreement, additional contributions for reserves, network infrastructures, or community infrastructures.
+
+(3) This section does not prevent a territorial authority from requiring a development contribution if—
+
+- (a) income from the following is being used or will be used to meet a proportion of the capital costs of the community facilities for which the development contribution will be used:
+  - (i) rates:
+  - (ii) fees and charges:
+  - (iii) interest and dividends from investments:
+  - (iv) borrowings:
+  - (v) proceeds from asset sales; or
+- (b) a person required to make the development contribution is also a ratepayer in the territorial authority’s district or has paid or will pay fees or charges in respect of the facilities.
+
+(4) Despite subsection (1)(ba), a territorial authority may require another development contribution to be made for the same purpose if the further development contribution is required to reflect an increase in the scale or intensity of the development since the original contribution was required.
+
+<details><summary>Amendment history</summary>
+
+- Section 200(1)(ba): inserted, on 8 August 2014, by [section 56(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 200(1)(c): replaced, on 8 August 2014, by [section 56(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 200(3): inserted, on 8 August 2014, by [section 56(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 200(4): inserted, on 8 August 2014, by [section 56(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 ### Development contributions policy
 
@@ -5029,9 +6504,47 @@ A territorial authority must supply all secretarial and administrative services 
 
 </details>
 
+<a id="DLM6240701"></a>
+
+#### 201A Schedule of assets for which development contributions will be used
+
+(1) If a territorial authority has determined to seek funding for community facilities under this subpart, the policy required by [section 102](#DLM172359) must include, in addition to the matters set out in [sections 106](#DLM172364) and [201](#DLM173839), a schedule that lists—
+
+- (a) each new asset, additional asset, asset of increased capacity, or programme of works for which the development contributions requirements set out in the development contributions policy are intended to be used or have already been used; and
+- (b) the estimated capital cost of each asset described in paragraph (a); and
+- (c) the proportion of the capital cost that the territorial authority proposes to recover through development contributions; and
+- (d) the proportion of the capital cost that the territorial authority proposes to recover from other sources.
+
+(2) For the purposes of subsection (1), assets for which development contributions are required can be grouped together into logical and appropriate groups of assets that reflect the intended or completed programmes of works or capacity expansion.
+
+(3) A schedule under subsection (1) must also include assets for which capital expenditure has already been incurred by a territorial authority in anticipation of development.
+
+(4) Information in the schedule under subsection (1) must group assets according to the district or parts of the district for which the development contribution is required, and by the activity or group of activities for which the development contribution is required.
+
+(5) A territorial authority may make changes to the schedule required by subsection (1) at any time without consultation or further formality, but only if—
+
+- (a) the change is being made to reflect a change of circumstances in relation to an asset that is listed in the schedule or is to be added to the schedule; and
+- (b) the change does not increase the total or overall development contribution that will be required to be made to the territorial authority.
+
+(6) If the territorial authority is satisfied that the schedule or any part of it is too large or impractical to print in hard copy form, the territorial authority may—
+
+- (a) provide the schedule in a publicly accessible electronic format; and
+- (b) provide and maintain an electronic link from the development contributions policy to the schedule (if the policy is on the Internet) or state where a hard copy of the schedule can be found and inspected.
+
+(7) Subject to [sections 204](#DLM173844), [205](#DLM173845), and [206](#DLM173847), a territorial authority may use a development contribution for or towards any assets other than those set out in the schedule required by subsection (1) as at the time the development contribution was required, if—
+
+- (a) the assets are for the same general function and purpose as those that were set out in the schedule required under subsection (1) as at the time the development contribution was required; and
+- (b) the schedule required by subsection (1) has been updated in accordance with subsection (5), or will be updated when the development contributions policy is next changed or reviewed, to identify the assets that the development contribution has been, or is intended to be, used for or towards.
+
+<details><summary>Amendment history</summary>
+
+- Section 201A: inserted, on 8 August 2014, by [section 57](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707282) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
 <a id="DLM173840"></a>
 
-#### 202 Contents of schedule to development contributions policy
+#### 202 Contents of section 201 schedule
 
 (1) The schedule of development contributions required by [section 201(2)](#DLM173839) must specify—
 
@@ -5050,7 +6563,25 @@ A territorial authority must supply all secretarial and administrative services 
 
 <details><summary>Amendment history</summary>
 
+- Section 202 heading: amended, on 8 August 2014, by [section 58](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707284) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 202(1)(b)(ii): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+
+</details>
+
+<a id="DLM6240711"></a>
+
+#### 202A Reconsideration process to be in development contributions policy
+
+(1) If a territorial authority has determined to seek funding for community facilities under this subpart, the policy required by [section 102](#DLM172359) must, in addition to the matters set out in [sections 106](#DLM172364) and [201 to 202](#DLM173839), and subject to any regulations made under [section 259(1)(e) or (f)](#DLM174083), set out the process for requesting reconsideration of a requirement under [section 199A](#DLM6240165).
+
+(2) The process for reconsideration must set out—
+
+- (a) how the request can be lodged with the territorial authority; and
+- (b) the steps in the process that the territorial authority will apply when reconsidering the requirement to make a development contribution.
+
+<details><summary>Amendment history</summary>
+
+- Section 202A: inserted, on 8 August 2014, by [section 59](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707285) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -5061,9 +6592,16 @@ A territorial authority must supply all secretarial and administrative services 
 (1) Development contributions for reserves must not exceed the greater of—
 
 - (a) 7.5% of the value of the additional allotments created by a subdivision; and
-- (b) the value equivalent of 20 square metres of land for each additional household unit created by the development.
+- (b) the value equivalent of 20 square metres of land for each additional household unit or accommodation unit created by the development.
 
-(2) Development contributions for network infrastructure or community infrastructure must not exceed the amount calculated by multiplying the cost of the relevant unit of demand calculated under [clause 1](#DLM176091) of Schedule 13 by the number of units of demand assessed for a development or type of development, as provided for in [clause 2](#DLM176092) of Schedule 13.
+(2) Development contributions for network infrastructure or community infrastructure must not exceed the amount calculated by multiplying the cost of the relevant unit of demand calculated under [clause 1](#DLM176091) of Schedule 13 by the number of units of demand assessed for a development or type of development, as provided for in [clause 2](#DLM176092) of Schedule 13, and as amended for any Producers Price Index adjustment adopted in a development contributions policy in accordance with [section 106(2B)](#DLM172364).
+
+<details><summary>Amendment history</summary>
+
+- Section 203(1)(b): amended, on 8 August 2014, by [section 60(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707287) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 203(2): amended, on 8 August 2014, by [section 60(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707287) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 ### Use of development contributions
 
@@ -5107,7 +6645,7 @@ A territorial authority must use a development contribution received for reserve
 
 #### 206 Alternative uses of development contributions for reserves
 
-Despite [section 205](#DLM173845), if the territorial authority considers that the district in which the development is situated has adequate reserves, or that it is impracticable to purchase or develop reserves in that locality, it may, if it considers it will benefit the residents in the district in which the development is situated, use the development contributions—
+Despite [sections 197AB(d)](#DLM6240117) and [205](#DLM173845), if the territorial authority considers that the district in which the development is situated has adequate reserves, or that it is impracticable to purchase or develop reserves in that locality, it may, if it considers it will benefit the residents in the district in which the development is situated, use the development contributions—
 
 - (a) to add to, improve, or develop land outside the district that is vested in, or controlled by, the territorial authority for public recreation purposes:
 - (b) with the consent of the Minister and subject to the terms and conditions the Minister thinks fit, to make payments or advance money to a local authority or public body to add to, improve, or develop land outside the district that is vested in, or controlled by, the local authority or public body for public recreation purposes:
@@ -5116,6 +6654,12 @@ Despite [section 205](#DLM173845), if the territorial authority considers that t
   - (ii) to erect, improve, or develop for public recreational purposes—
     - (A) the bed of the harbour or of the sea immediately contiguous to the foreshore; or
     - (B) the bed of a lake (whether within or outside the district).
+
+<details><summary>Amendment history</summary>
+
+- Section 206: amended, on 8 August 2014, by [section 61](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707288) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM173848"></a>
 
@@ -5131,6 +6675,152 @@ Despite [section 205](#DLM173845), if the territorial authority considers that t
 - (a) in the case of money collected under [Part 20](../1974/66-local-government-act-1974.md#DLM419973) of the Local Government Act 1974, in accordance with this subpart; and
 - (b) in the case of money collected under [sections 407](../1991/69-resource-management-act-1991.md#DLM240368) or [409](../1991/69-resource-management-act-1991.md#DLM240374) of the Resource Management Act 1991, in accordance with the conditions imposed under those sections.
 
+### Development agreements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 August 2014, by [section 62](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707289) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6240725"></a>
+
+#### 207A Request to enter development agreement
+
+(1) A territorial authority may enter into a development agreement with a developer if—
+
+- (a) the developer has requested in writing that the territorial authority enter into a development agreement with the developer; or
+- (b) the territorial authority has requested in writing that the developer enter into a development agreement with the territorial authority.
+
+(2) This section does not limit [section 12](#DLM171806).
+
+<details><summary>Amendment history</summary>
+
+- Section 207A: inserted, on 8 August 2014, by [section 62](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707289) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6240726"></a>
+
+#### 207B Response to request for development agreement
+
+(1) A territorial authority that receives a written request from a developer to enter into a development agreement must consider that request without unnecessary delay.
+
+(2) The territorial authority may—
+
+- (a) accept the request in whole or in part subject to any amendments agreed to by the territorial authority and the developer; or
+- (b) decline the request.
+
+(3) The territorial authority must provide the developer who made the request with a written notice of its decision and the reasons for its decision.
+
+(4) A developer who receives a request from a territorial authority to enter into a development agreement may, in a written response to the territorial authority,—
+
+- (a) accept the request in whole or in part subject to any amendments agreed to by the territorial authority and the developer; or
+- (b) decline the request.
+
+<details><summary>Amendment history</summary>
+
+- Section 207B: inserted, on 8 August 2014, by [section 62](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707289) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6240727"></a>
+
+#### 207C Content of development agreement
+
+(1) A development agreement must be in writing and be signed by all parties that are to be bound by the agreement.
+
+(2) A development agreement must include—
+
+- (a) the legal name of the territorial authority that will be bound by the agreement; and
+- (b) the legal name of the developer that will be bound by the agreement; and
+- (c) a description of the land to which the agreement will relate, including its legal description and, if applicable,—
+  - (i) the street address of the land; and
+  - (ii) other identifiers of the location of the land, its boundaries, and extent; and
+- (d) details of the infrastructure (if any) that each party to the agreement will provide or pay for.
+
+(3) A development agreement may also include, without limitation, information relating to all or any of the following:
+
+- (a) a description of the development to which the agreement will relate:
+- (b) when infrastructure will be provided, including whether the infrastructure will be provided in stages:
+- (c) who will own, operate, and maintain the infrastructure being provided:
+- (d) the timing and arrangements of any vesting of infrastructure:
+- (e) the mechanism for the resolution of disputes under the agreement:
+- (f) the arrangements for, and timing of, any transfer of land between the territorial authority and the developer:
+- (g) the nature, amount, and timing of any monetary payments to be made between the parties to the agreement:
+- (h) the enforcement of the development agreement by a suitable means in the event of a breach, including, but not limited to,—
+  - (i) a guarantee; or
+  - (ii) a bond; or
+  - (iii) a memorandum of encumbrance.
+
+<details><summary>Amendment history</summary>
+
+- Section 207C: inserted, on 8 August 2014, by [section 62](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707289) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6240728"></a>
+
+#### 207D Effect of development agreement
+
+(1) A development agreement is a legally enforceable contract.
+
+(2) A development agreement has no force until all parties that will be bound by the agreement have signed it.
+
+(3) A development agreement does not oblige a territorial authority or any other consent authority to—
+
+- (a) grant a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+- (b) issue a building consent under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035); or
+- (c) issue a code compliance certificate under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035); or
+- (d) grant a certificate under [section 224](../1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991; or
+- (e) grant an authorisation for a service connection.
+
+(4) A territorial authority or other consent authority must not refuse to grant or issue a consent, certificate, or authorisation (as the case may be) referred to in subsection (3) on the basis that a development agreement has not been entered into.
+
+(5) If there is any conflict between the content of a development agreement and the application of a relevant development contributions policy in relation to that agreement, the content of the development agreement prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 207D: inserted, on 8 August 2014, by [section 62](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707289) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6240729"></a>
+
+#### 207E Restrictions on use of development agreement
+
+(1) A development agreement must not require a developer to provide—
+
+- (a) infrastructure of a nature or type for which the developer would not otherwise have been required to make a development contribution; or
+- (b) infrastructure of a higher standard than that which would have been provided for if the developer had been required to make a development contribution; or
+- (c) infrastructure of a scale that would exceed the infrastructure that would otherwise have been provided for if the developer had been required to make a development contribution.
+
+(2) However, a developer may agree to provide infrastructure of a nature or scale that is additional to, of greater capacity than, or of a different type to the infrastructure that would have been provided if the developer had been required to make a development contribution.
+
+<details><summary>Amendment history</summary>
+
+- Section 207E: inserted, on 8 August 2014, by [section 62](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707289) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6240730"></a>
+
+#### 207F Amendment or termination of development agreement
+
+(1) A development agreement may be amended at any time through mutual agreement of all parties who are signatories to the agreement.
+
+(2) A development agreement terminates—
+
+- (a) on a date set out in the development agreement; or
+- (b) on the date on which all actions, undertakings, or obligations that were agreed to by each of the signatories to the agreement have been fulfilled; or
+- (c) on a date mutually agreed in writing by all parties that are signatories to the agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 207F: inserted, on 8 August 2014, by [section 62](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707289) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
 ### Powers to recover unpaid development contributions
 
 <a id="DLM173850"></a>
@@ -5143,12 +6833,14 @@ Until a development contribution required in relation to a development has been 
   - (i) withhold a certificate under [section 224(c)](../1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991:
   - (ii) prevent the commencement of a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (b) in the case of a development contribution required under [section 198(1)(b)](#DLM173823), withhold a code compliance certificate under [section 95](../2004/72-building-act-2004.md#DLM306852) of the Building Act 2004:
+- (ba) in the case of a development contribution required under [section 198(4A)](#DLM173823), withhold a certificate of acceptance under [section 99](../2004/72-building-act-2004.md#DLM306858) of the Building Act 2004:
 - (c) in the case of a development contribution required under [section 198(1)(c)](#DLM173823), withhold a service connection to the development:
 - (d) in each case, register the development contribution under the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md), as a charge on the title of the land in respect of which the development contribution was required.
 
 <details><summary>Amendment history</summary>
 
 - Section 208(b): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 208(ba): inserted, on 8 August 2014, by [section 63](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707297) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -5742,7 +7434,7 @@ Every person commits an offence and is liable on conviction to the penalty speci
 
 <a id="DLM174033"></a>
 
-#### 235 Offences by members of local authorities
+#### 235 Offences by members of local authorities and local boards
 
 (1) Every person who contravenes [clause 1(3)](#DLM175646), [clause 2(6)](#DLM175647), or [clause 14(1)](#DLM175666) of Schedule 7 commits an offence and is liable on conviction to the penalty set out in [section 242(2)](#DLM174049).
 
@@ -5754,6 +7446,7 @@ Every person commits an offence and is liable on conviction to the penalty speci
 
 <details><summary>Amendment history</summary>
 
+- Section 235 heading: amended, on 8 August 2014, by [section 64](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707298) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 235(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 235(2): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
@@ -6123,9 +7816,15 @@ In legal proceedings commenced by, or on behalf of, a local authority to enforce
 
 #### 252 Recovery of debts
 
-Money payable by a person to the local authority for works, material, or things provided or done by the local authority is recoverable by the local authority as a debt.
+Money payable by a person to the local authority for works, material, or things provided or done by the local authority, and money payable by a person to the local authority as a development contribution, is recoverable by the local authority as a debt.
 
 1974 No 66 [s 705](../1974/66-local-government-act-1974.md#DLM424310)
+
+<details><summary>Amendment history</summary>
+
+- Section 252: amended, on 8 August 2014, by [section 65](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707299) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM174073"></a>
 
@@ -6180,11 +7879,14 @@ This Part confers powers on the Minister to—
 
 #### 255 Application of this Part
 
-The Minister may appoint a Ministerial body under [subpart 1](#DLM4926103) of this Part only to a local authority and not to any entity that the local authority may control or have an interest in, for example, a council-controlled organisation, council-controlled trading organisation, council organisation, or other subsidiary of the local authority.
+(1) The Minister may appoint a Ministerial body under [subpart 1](#DLM4926103) of this Part only to a local authority and not to any entity that the local authority may control or have an interest in, for example, a council-controlled organisation, council-controlled trading organisation, council organisation, or other subsidiary of the local authority.
+
+(2) However, the Minister may exercise the powers in this Part in relation to a local board and, for that purpose, this Part applies, with any necessary modifications, as if a local board were a local authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 255: replaced, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 255(2): inserted, on 8 August 2014, by [section 66](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707300) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -7075,7 +8777,9 @@ The Minister must notify any change in the membership of a Ministerial body by n
 - (dd) prescribing the manner in which a local authority must disclose, in 1 or more of its long-term plan, annual plan, and annual report,—
   - (i) the planned performance of the local authority against parameters and benchmarks prescribed in regulations made under paragraph (dc):
   - (ii) the actual performance of the local authority against parameters and benchmarks prescribed in regulations made under paragraph (dc):
-- (e) providing for such matters as are contemplated by, or necessary for giving full effect to, this Act and for its due administration.
+- (e) prescribing the form or content of applications, notices, or any other documentation or information relating to the reconsideration of requirements for development contributions or to development contribution objections, and the manner in which any document or information is to be made available or provided:
+- (f) prescribing, in addition to any matters prescribed under paragraph (e), the practice and procedure for hearing and deciding development contribution objections:
+- (g) providing for any matters that are contemplated by this Act, necessary for giving it full effect, or necessary for its due administration.
 
 (2) Regulations made under subsection (1)(db) may specify in greater detail the information required to be included in a funding impact statement by [Schedule 10](#DLM3418900).
 
@@ -7099,6 +8803,9 @@ The Minister must notify any change in the membership of a Ministerial body by n
 - Section 259(1)(db): inserted, on 27 November 2010, by [section 39(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922463) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 259(1)(dc): inserted, on 5 December 2012, by [section 32(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499292) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 259(1)(dd): inserted, on 5 December 2012, by [section 32(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499292) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 259(1)(e): replaced, on 8 August 2014, by [section 67](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707301) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 259(1)(f): inserted, on 8 August 2014, by [section 67](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707301) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 259(1)(g): inserted, on 8 August 2014, by [section 67](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707301) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 259(2): added, on 27 November 2010, by [section 39(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922463) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 259(3): inserted, on 5 December 2012, by [section 32(3)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499292) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 259(4): inserted, on 5 December 2012, by [section 32(3)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499292) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
@@ -7153,11 +8860,12 @@ The Secretary may refund the whole or any part of the levy if the Secretary is s
 
 (1) This section applies to the Auditor-General if regulations are made under [section 259(1)(dd)](#DLM174083) that require disclosure of the matters set out in that paragraph in a long-term plan or an annual report.
 
-(2) The Auditor-General must report on the completeness and accuracy of the disclosures made by each local authority in the report required from him or her under [section 84(4)](#DLM172331), [94(1)](#DLM172346), or [99(1)](#DLM172355), as the case may be.
+(2) The Auditor-General must report on the completeness and accuracy of the disclosures made by each local authority in the report required from him or her under [section 94(1)](#DLM172346) or [99(1)](#DLM172355), as the case may be.
 
 <details><summary>Amendment history</summary>
 
 - Section 259C: inserted, on 5 December 2012, by [section 33](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4838012) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 259C(2): amended, on 8 August 2014, by [section 75](#DLM172316) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -8074,6 +9782,169 @@ The repeal of [section 684(1)(38) to (40)](../1974/66-local-government-act-1974.
 - (a) for the purposes of [sections 169](#DLM173433), [239](#DLM174042), and [240](#DLM174045), to be a bylaw made under [Part 8](#DLM172973); and
 - (b) for the purpose of [section 170](#DLM173443), to be a bylaw made under [section 147](#DLM172980).
 
+<a id="DLM6241709"></a>
+
+## Schedule 1AA Application, savings, and transitional provisions relating to amendments to this Act made by the Local Government Act 2002 Amendment Act 2014
+
+[s 8A](#DLM6236154)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 8 August 2014, by [section 68](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707305) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6241710"></a>
+
+#### 1 Transitional provision relating to triennial agreements
+
+(1) A triennial agreement that is in force on the date of commencement of [section 9](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706845) of the Local Government Act 2002 Amendment Act 2014—
+
+- (a) is not required to comply with the requirements of [section 15](#DLM171812) as replaced by [section 9](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706845) of the Local Government Act 2002 Amendment Act 2014; but
+- (b) may be replaced by a new triennial agreement that does comply with those requirements at any time; and
+- (c) must be replaced by a triennial agreement that does comply with those requirements not later than 1 March after the next triennial general election of members.
+
+(2) A triennial agreement to which subclause (1) applies remains in force until it is replaced by another agreement.
+
+<a id="DLM6241711"></a>
+
+#### 2 Transitional provision relating to delivery of services
+
+(1) A local authority must complete its first reviews under [section 17A](#DLM6236168) in relation to governance, funding, and delivery of any infrastructure, service, or regulatory function within 3 years of the commencement of [section 12](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706851) of the Local Government Act 2002 Amendment Act 2014.
+
+(2) Subclause (1) is subject to subsections (2) and (3) of [section 17A](#DLM6236168).
+
+<a id="DLM6241712"></a>
+
+#### 3 Transitional provision relating to scope of local government reorganisations
+
+(1) The amendments to [section 24](#DLM171833) and [Schedule 3](#DLM174270) made by [sections 14](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706854) and [69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) and [Schedule 2](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707327) of the Local Government Act 2002 Amendment Act 2014 apply to every local government reorganisation for which no final proposal has been publicly notified under [clause 22](#DLM4927116) of Schedule 3 at the date of commencement of those amending sections.
+
+(2) To avoid doubt, subclause (1) does not limit or affect the obligations and powers of the Local Government Commission under [clause 21](#DLM4927115) of Schedule 3.
+
+<a id="DLM6241713"></a>
+
+#### 4 Transitional provision relating to significance and engagement policy
+
+(1) A local authority must adopt a significance and engagement policy under [section 76AA](#DLM6236805) (inserted by [section 20](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706889) of the Local Government Act 2002 Amendment Act 2014) no later than 1 December 2014.
+
+(2) Despite the repeal of [section 90](#DLM172339), every policy on significance adopted under that section remains in force until a significance and engagement policy is adopted under [section 76AA](#DLM6236805).
+
+(3) Until a policy is adopted under [section 76AA](#DLM6236805), every reference to such a policy must be treated as a reference to a policy on significance adopted under [section 90](#DLM172339).
+
+<a id="DLM6241714"></a>
+
+#### 5 Requirement to enter into agreement under clause 30A of Schedule 7
+
+(1) This clause applies to a local authority that appointed a joint committee under [clause 30(1)(b)](#DLM175699) of Schedule 7 before the date of commencement of [clause 30A](#DLM6242077) of Schedule 7 if that committee remains in existence after that date.
+
+(2) The local authority must, within 12 months of the date of commencement of [clause 30A](#DLM6242077) of Schedule 7, enter into an agreement under that clause with every other local authority or public body that has appointed members to that joint committee.
+
+(3) If an agreement under [clause 30A](#DLM6242077) of Schedule 7 is not entered into within the period specified in subclause (2), the joint committee is deemed to be discharged by the local authority.
+
+(4) Nothing in this clause applies if the joint committee referred to in subclause (1) was constituted or continued by, or required to be constituted or continued by, an enactment other than this Act.
+
+<a id="DLM6241715"></a>
+
+#### 6 Savings provision relating to development contributions made or required before commencement
+
+(1) Territorial authorities may retain any development contributions made to them before the commencement of this clause, as if the [Local Government Act 2002 Amendment Act 2014](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706802) had not been enacted.
+
+(2) The enactment of the [Local Government Act 2002 Amendment Act 2014](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706802) does not affect the collection of any development contribution that was required before the commencement of this clause.
+
+<a id="DLM6241716"></a>
+
+#### 7 Transitional provision relating to certain consents, certificates, and requests
+
+(1) This clause applies to an application for a resource consent, building consent, certificate of acceptance, or authorisation for service connection that, at the commencement of this clause,—
+
+- (a) has been submitted to a territorial authority accompanied by all required information; and
+- (b) in respect of which a development contribution has yet to be required.
+
+(2) The application must be dealt with, and any development contribution must be required, collected, and paid, as if the [Local Government Act 2002 Amendment Act 2014](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706802) had not been enacted.
+
+<a id="DLM6241717"></a>
+
+#### 8 Transitional provision regarding development contributions for community infrastructure
+
+(1) This clause applies to any work or programme that—
+
+- (a) was within the definition of community infrastructure as it was immediately before the commencement of [section 51](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014, but is not within that definition as it was immediately after the commencement of section 51 of the Local Government Act 2002 Amendment Act 2014; and
+- (b) in relation to which development contributions were authorised by a development contributions policy in force immediately before the commencement of [section 51](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014.
+
+(2) In relation to a resource consent, building consent, certificate of acceptance, or authorisation for service connection for which an application is submitted on or after the commencement of this clause, a territorial authority may require and collect development contributions in relation to the work or programme if, and only if,—
+
+- (a) immediately before the commencement of this clause,—
+  - (i) the work or programme had been completed; or
+  - (ii) substantial progress or effort had been made to complete the work or programme; and
+- (b) the development contributions are authorised by the development contributions policy in force at the time the application is made.
+
+(3) If development contributions are required under subclause (2),—
+
+- (a) the work or programme must be separately identified in the schedule required by [section 201A](#DLM6240701); and
+- (b) for each work or programme separately identified, the following must be identified in that schedule, in addition to the matters described in [section 201A(1)](#DLM6240701):
+  - (i) the amount of the total cost of capital expenditure that is still to be recovered through development contributions (at the time the schedule is updated); and
+  - (ii) the date by which the territorial authority expects to complete recovery of that cost.
+
+(4) If subclause (2) does not apply, the territorial authority must not require a development contribution in relation to that work or programme.
+
+<a id="DLM6241718"></a>
+
+#### 9 Transitional provision relating to development contributions policy
+
+(1) Until 30 June 2015 a development contributions policy that was in force immediately before the commencement of this clause is not invalid solely because it is inconsistent with this Act as amended by the specified provisions.
+
+(2) No later than 1 December 2014, the territorial authority must make publicly available the information required by [section 82A(2)](#DLM6236814) in respect of changes proposed to comply with subclause (3).
+
+(3) No later than 30 June 2015, the development contributions policy must be amended to comply with this Act as amended by the specified provisions.
+
+(4) In this clause, the **specified provisions** means [sections 50](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707244), [51(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247), and [53](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707263) of the Local Government Act 2002 Amendment Act 2014.
+
+(5) Nothing in this clause limits—
+
+- (a) the application (before, on, or after 30 June 2015) of [clause 8](#DLM6241717); or
+- (b) the application of the amendments to this Act made by [section 53](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707263) of the Local Government Act 2002 Amendment Act 2014.
+
+<a id="DLM6241720"></a>
+
+#### 10 Transitional provision relating to additions to development contributions policy
+
+(1) Until the date that is 1 month after the date on which [sections 57](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707282) and [59](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707285) of the Local Government Act 2002 Amendment Act 2014 come into force, a development contributions policy that was in force immediately before the commencement of this clause is not invalid solely because it is inconsistent with [section 201A](#DLM6240701) or [202A](#DLM6240711).
+
+(2) No later than the date referred to in subclause (1), a territorial authority to which [section 201A](#DLM6240701) applies must amend its development contributions policy by including a schedule in accordance with that section.
+
+(3) No later than the date referred to in subclause (1), a territorial authority must amend its development contributions policy to comply with [section 202A](#DLM6240711).
+
+(4) A territorial authority may make the amendments to its development contributions policy required by subclauses (2) and (3) by resolution without consultation or further formality.
+
+(5) Nothing in subclause (1) limits [clause 8(3)](#DLM6241717).
+
+<a id="DLM6241721"></a>
+
+#### 11 Transitional provision relating to long-term plans
+
+(1) The repeal of [section 84](#DLM172331) by [section 26](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707200) of the Local Government Act 2002 Amendment Act 2014, and the amendments to [sections 93](#DLM172344) and [94](#DLM172346) and [Schedule 10](#DLM3418900) made by [sections 30](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707205) and [32](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707214) and the first 7 items in [Schedule 5](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707364) of that Act, do not apply to a long-term plan for a period commencing before 1 July 2015, and nothing in this Act requires such a long-term plan to be amended to ensure it complies with those requirements.
+
+(2) [Sections 93A to 93G](#DLM6236838) and [101B](#DLM6236897), as inserted by [sections 31](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707206) and [36](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707220) of the Local Government Act 2002 Amendment Act 2014, do not apply to a long-term plan for a period commencing before 1 July 2015, and nothing in this Act requires such a long-term plan to be amended to ensure it complies with those requirements.
+
+(3) The amendments to this Act referred to in subclauses (1) and (2) apply only to long-term plans for the period commencing on 1 July 2015 and subsequent long-term plans.
+
+<a id="DLM6241722"></a>
+
+#### 12 Transitional provision relating to annual plans
+
+(1) The repeal of [section 85](#DLM172332) by [section 27](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707201) of the Local Government Act 2002 Amendment Act 2014, and the amendments to [section 95](#DLM172347) and [Schedule 10](#DLM3418900) made by [section 33](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707215) and the 8th and 9th items in [Schedule 5](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707364) of that Act, do not apply to an annual plan for a period commencing before 1 July 2016, and nothing in this Act requires such an annual plan to be amended to ensure it complies with those requirements.
+
+(2) [Sections 82A(3)](#DLM6236814), [95A](#DLM6236886), and [95B](#DLM6236887), as inserted by [sections 24](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706895) and [34](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707216) of the Local Government Act 2002 Amendment Act 2014, do not apply to an annual plan for a period commencing before 1 July 2016, and nothing in this Act requires such an annual plan to be amended to ensure it complies with those requirements.
+
+(3) The amendments to this Act referred to in subclauses (1) and (2) apply only to annual plans for the period commencing on 1 July 2016 and ending on 30 June 2017 and subsequent annual plans.
+
+<a id="DLM6241723"></a>
+
+#### 13 Transitional provision relating to annual reports
+
+The amendments to [Schedule 10](#DLM3418900) made by the 10th to 13th items in [Schedule 5](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707364) of the Local Government Act 2002 Amendment Act 2014 apply only to annual reports for the period commencing on 1 July 2013 and ending on 30 June 2014 and subsequent annual reports.
+
 <a id="DLM174248"></a>
 
 ## Schedule 1 Acts under which responsibilities, powers, and duties are conferred or imposed on Minister of Local Government and Secretary for Local Government
@@ -8375,7 +10246,8 @@ In this schedule, unless the context otherwise requires,—
 
 - (a) an area that would be included in the district or region of a new or different local authority if local government in relation to the area were to be reorganised in accordance with the reorganisation application, draft proposal, or final proposal:
 - (b) an area that remains in the district or region of a local authority, but the local authority's responsibilities would be changed if local government in relation to the area were to be reorganised in accordance with the reorganisation application, draft proposal, or final proposal:
-- (c) an area of the district or region of a local authority, if the Commission has declared it to be an affected area because the operational scale, scope, or capability of the local authority would be materially affected if local government in relation to the area were to be reorganised
+- (c) the area comprising the whole district or region of an affected local authority if the Commission has declared it to be an affected area because the operational scale, scope, or capability of the local authority would be materially affected if local government were to be reorganised in accordance with the reorganisation application, draft proposal, or final proposal:
+- (d) in the case of a local board reorganisation application, or a draft proposal or final proposal resulting from such an application, the area comprising the whole district of the affected unitary authority
 
 **affected elector** means—
 
@@ -8386,6 +10258,8 @@ In this schedule, unless the context otherwise requires,—
 
 **implementation date** means the date specified in an Order in Council made under [section 25(1)(b)](#DLM171834) as the date on which the local government reorganisation described in the final proposal takes effect
 
+**local board reorganisation application** means a reorganisation application that does not propose changes other than 1 or more of the changes described in [section 24(1)(g) to (k)](#DLM171833) within the district of a unitary authority
+
 **public notice**, in relation to a notice of a reorganisation application, draft proposal, or final proposal given by the Commission,—
 
 - (a) means a notice published—
@@ -8394,6 +10268,14 @@ In this schedule, unless the context otherwise requires,—
 - (b) includes any other notice that the Commission thinks desirable in the circumstances
 
 **reorganisation application** means an application under [clause 3](#DLM4926393) or [10](#DLM4927101) proposing local government reorganisation and dealing with 1 or more of the matters specified in [section 24](#DLM171833).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 2 **affected area** paragraph (c): replaced, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Schedule 3 clause 2 **affected area** paragraph (d): inserted, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Schedule 3 clause 2 **local board reorganisation application**: inserted, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM4926391"></a>
 
@@ -8421,7 +10303,13 @@ In this schedule, unless the context otherwise requires,—
 No person may make a reorganisation application if—
 
 - (a) the application relates to a local authority that has been the subject of local government reorganisation; and
-- (b) the application, if it were made, would have been made during a period specified by the Commission under [clause 21](#DLM4927115).
+- (b) the application relates to a matter specified in [section 24](#DLM171833) in respect of which the Commission has specified a period under [clause 21](#DLM4927115) and that period has not ended.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 4(b): replaced, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM4926395"></a>
 
@@ -8530,6 +10418,18 @@ The Commission may decline to assess a reorganisation application on 1 or more o
 
 (3) The date specified by the Commission under subclause (2)(d) for the receipt of alternative applications must not be earlier than 20 working days after the last notice given under subclause (1).
 
+(4) In the case of a local board reorganisation application, the Commission—
+
+- (a) must give notice under subclause (1) to any community boards and local boards within the district of the affected local authority; and
+- (b) must, in every notice under subclause (1), outline the limitation on the scope of alternative applications set out in [clause 10(2)](#DLM4927101); but
+- (c) is not required to give notice under subclause (1)(b)(ii).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 9(4): inserted, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
 <a id="DLM4927101"></a>
 
 #### 10 Alternative applications
@@ -8537,6 +10437,14 @@ The Commission may decline to assess a reorganisation application on 1 or more o
 (1) An alternative application must comply with [clause 5](#DLM4926395) as if it were a reorganisation application.
 
 (2) However, an alternative application is not required to comply with [clause 5(1)(f)](#DLM4926395) in relation to a district of a territorial authority in which community support has been demonstrated in the reorganisation application received under [clause 3](#DLM4926393).
+
+(3) In the case of a local board reorganisation application, an alternative application may not propose the abolition or union of the affected local authority, or any changes to the boundaries or functions of that local authority.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 10(3): inserted, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM4927102"></a>
 
@@ -8576,24 +10484,56 @@ The Commission may decline to assess a reorganisation application on 1 or more o
 - (c) the likely effects on a local authority of the exclusion of any area from its district or region; and
 - (d) any other matters that it considers appropriate.
 
+(6A) If the application made under clause 3 is a local board reorganisation application,—
+
+- (a) subclauses (5) and (6) do not apply; and
+- (b) the reasonably practicable options must not include any proposed change to the boundaries or functions of the affected local authority; and
+- (c) the Commission must be satisfied that the governance arrangements proposed under a reasonably practicable option will—
+  - (i) enable democratic local decision making by, and on behalf of, communities throughout the affected area; and
+  - (ii) provide fair and effective representation for individuals and communities throughout the affected area; and
+  - (iii) enable equitable provision to be made for the current and future well-being of all the communities within the affected area.
+
 (7) In deciding whether any proposed changes are reasonably practicable, the Commission may—
 
 - (a) request further information from applicants and affected local authorities; and
 - (b) undertake any investigations and make any inquiries that the Commission considers appropriate.
 
-(8) If the Commission identifies 2 or more reasonably practicable options, the Commission must determine, having regard to the criteria in [clause 12](#DLM4927103), its preferred option, being the option that best promotes good local government.
+(8) If the Commission identifies 2 or more reasonably practicable options, the Commission must determine its preferred option, having regard to—
+
+- (a) the criteria in [clause 12(2)](#DLM4927103), if subclause (6A) applies; or
+- (b) the criteria in [clause 12(1)](#DLM4927103) in any other case.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 11(6A): inserted, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Schedule 3 clause 11(8): replaced, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM4927103"></a>
 
 #### 12 Promotion of good local government
 
-For the purposes of [clause 11(8)](#DLM4927102), the Commission must be satisfied that its preferred option—
+(1) For the purposes of [clause 11(8)](#DLM4927102), the Commission must be satisfied that its preferred option—
 
 - (a) will best promote, in the affected area, the purpose of local government as specified in [section 10](#DLM171803); and
 - (b) will facilitate, in the affected area, improved economic performance, which may (without limitation) include—
   - (i) efficiencies and cost savings; and
   - (ii) productivity improvements, both within the local authorities and for the businesses and households that interact with those local authorities; and
   - (iii) simplified planning processes within and across the affected area through, for example, the integration of statutory plans or a reduction in the number of plans to be prepared or approved by a local authority.
+
+(2) For the purposes of [clause 11(8)(a)](#DLM4927102), the Commission must be satisfied that its preferred option—
+
+- (a) will best promote, in the affected area, the purpose of local government as specified in [section 10](#DLM171803); and
+- (b) will best promote the interests of the communities in the district in terms of—
+  - (i) the benefits to all communities of a consistent or co-ordinated approach in the district; and
+  - (ii) the benefits to particular communities of reflecting the particular needs and preferences of each community.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 12(2): inserted, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM4927104"></a>
 
@@ -8631,6 +10571,7 @@ For the purposes of [clause 11(8)](#DLM4927102), the Commission must be satisfie
   - (ii) the representation arrangements of the local authority; and
   - (iii) the extent to which the areas of interest of iwi and hapū are included in the district or region; and
   - (iv) any communities and any community boards of the local authority; and
+  - (v) the statutory obligations of the local authority; and
 - (d) any other matters the Commission considers necessary or desirable.
 
 (3) A draft proposal must describe, for each local authority proposed to be established,—
@@ -8640,6 +10581,7 @@ For the purposes of [clause 11(8)](#DLM4927102), the Commission must be satisfie
 - (c) the boundaries of the district or region; and
 - (d) the representation arrangements of the local authority; and
 - (e) the names and areas of interest of iwi and hapū in the district or region; and
+- (ea) any local board areas and any local boards of the local authority; and
 - (f) any communities and any community boards of the local authority; and
 - (g) any other matters the Commission considers necessary or desirable.
 
@@ -8656,23 +10598,22 @@ For the purposes of [clause 11(8)](#DLM4927102), the Commission must be satisfie
 
 (7) In preparing a draft proposal, the Commission may undertake inquiries and consultations in relation to the draft proposal with any persons, bodies, and groups it considers appropriate.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 14(2)(c)(v): inserted, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Schedule 3 clause 14(3)(ea): inserted, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
 <a id="DLM4927109"></a>
 
 #### 15 Local boards
 
-(1) This clause applies if—
+(1) This clause applies if the Commission has determined, under [clause 11](#DLM4927102), that the preferred option for local government of an area is a unitary authority.
 
-- (a) the Commission has determined, under [clause 11](#DLM4927102), that the preferred option for local government of an area is a unitary authority; and
-- (b) the area—
-  - (i) will be urban or predominantly urban in nature; and
-  - (ii) has, or is predicted to have within a period of 5 years after public notice of the draft proposal, a population that exceeds 400 000.
+(2) In preparing a draft proposal in relation to the affected area, the Commission may include provisions for 1 or more local boards if it considers that good local government of the district of the unitary authority would be best promoted by providing for local boards in all or part of the district.
 
-(2) In preparing a draft proposal in relation to the affected area, the Commission may include provisions for local boards if it considers that good local government of the district of the unitary authority would be best promoted by providing for local boards.
-
-(3) Provisions for local boards must be consistent with [sections 7](../2009/32-local-government-auckland-council-act-2009.md#DLM2322315), [10 to 32B](../2009/32-local-government-auckland-council-act-2009.md#DLM2044938), [97 to 99](../2009/32-local-government-auckland-council-act-2009.md#DLM3338683), [102](../2009/32-local-government-auckland-council-act-2009.md#DLM3338690), and [105](../2009/32-local-government-auckland-council-act-2009.md#DLM3338696) of the Local Government (Auckland Council) Act 2009, and those sections apply in relation to the proposed unitary authority as if—
-
-- (a) every reference to the Council or Auckland Council were a reference to the unitary authority; and
-- (b) every reference to Auckland were a reference to the district of the unitary authority.
+(3) Provisions for local boards must be consistent with [subpart 1A](#DLM6242020) of Part 4 of this Act.
 
 (4) A draft proposal must, in addition to the matters specified in [clause 14](#DLM4927107), specify—
 
@@ -8680,25 +10621,29 @@ For the purposes of [clause 11(8)](#DLM4927102), the Commission must be satisfie
 - (b) the boundaries of—
   - (i) each local board area; and
   - (ii) electoral subdivisions, if any, of each local board area; and
-- (c) the number of elected members of the local board for each local board area and, if a local board area is subdivided for electoral purposes, the number of members to be elected by the electors of each subdivision.
+- (c) the number of elected members of the local board for each local board area and, if a local board area is subdivided for electoral purposes, the number of members to be elected by the electors of each subdivision; and
+- (d) whether each local board may include members appointed by the governing body of the unitary authority in accordance with [section 48E(b)](#DLM6236187); and
+- (e) for each local board, whether the chairperson of the local board is to be—
+  - (i) elected by the members of the local board from among themselves using one of the systems of voting set out in [clause 25(3) and (4)](#DLM175686) of Schedule 7; or
+  - (ii) directly elected to that office by the electors of the local board area.
 
-(5) In determining the matters referred to in subclause (4)(a), (b), or (c), the Commission must ensure that—
+(5) In determining the matters referred to in subclause (4)(a), (b), (c), or (d), the Commission must ensure that—
 
-- (a) there are no fewer than 4 and no more than 9 members for each local board; and
-- (b) so far as is practicable, the boundaries of local board areas, and any electoral subdivisions, and the number of members to be elected, provide effective representation of communities of interest within the district; and
-- (c) the subdivision of any local board area for electoral purposes provides fair representation for the electors of the local board area; and
-- (d) the local board area boundaries, or subdivisions of those areas for electoral purposes, coincide with boundaries of the current statistical meshblock areas determined by Statistics New Zealand and used for parliamentary electoral purposes; and
-- (e) so far as is practicable, local board area boundaries coincide with ward boundaries.
+- (a) the boundaries of the local board areas will—
+  - (i) enable democratic local decision making by, and on behalf of, communities throughout the district; and
+  - (ii) enable equitable provision to be made for the current and future well-being of all communities within the affected area; and
+- (b) the boundaries of local board areas and any subdivisions of those areas coincide with boundaries of the current statistical meshblock areas determined by Statistics New Zealand and used for parliamentary electoral purposes; and
+- (c) so far as is practicable, local board area boundaries coincide with ward boundaries.
 
-(6) For the purpose of giving effect to subclause (5)(c), the Commission must ensure that the population of each subdivision divided by the number of members to be elected by the subdivision produces a figure no more than 10% greater or smaller than the population of the local board area divided by the total number of elected members of the local board.
+(6) [Clause 14(4)](#DLM4927107) does not apply to a draft proposal under subclause (2).
 
-(7) However, if the Commission considers that effective representation of communities of interest so requires, subdivisions may be defined, and membership distributed between them, in a way that does not comply with subclause (6).
+(7) To avoid doubt, [clauses 14(3)(f)](#DLM4927107) and [19](#DLM4927113) do not apply to any local board area included in a draft proposal under subclause (2).
 
-(8) [Clause 14(4)](#DLM4927107) does not apply to a draft proposal under subclause (2).
+<details><summary>Amendment history</summary>
 
-(9) To avoid doubt, [clauses 14(3)(f)](#DLM4927107) and [19](#DLM4927113) do not apply to a draft proposal under subclause (2).
+- Schedule 3 clause 15: replaced, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
-(10) A reorganisation scheme in respect of a final proposal to which subclause (2) applies must, in addition to the matters specified in section 30, make an initial allocation of decision-making responsibility for the non-regulatory activities of the unitary authority between the authority's governing body and its local boards in accordance with [section 17](../2009/32-local-government-auckland-council-act-2009.md#DLM2322323) of the Local Government (Auckland Council) Act 2009 as applied by subclause (3).
+</details>
 
 <a id="DLM4927110"></a>
 
@@ -8762,7 +10707,9 @@ When preparing a draft proposal or (if [clause 14(4)](#DLM4927107) applies) a re
   - (vi) the Secretary for the Environment; and
   - (vii) the chief executive of Te Puni Kōkiri; and
   - (viii) the Commissioner of Inland Revenue; and
-  - (ix) any other chief executive of a department of State that may, in the opinion of the Commission, have an interest in or be affected by the proposal; and
+  - (ix) the chief executive of a department of State that—
+    - (A) is responsible for administering legislation that confers the statutory obligations referred to in [clause 14(2)(c)(v)](#DLM4927107); or
+    - (B) may, in the opinion of the Commission, have an interest in or be affected by the proposal; and
   - (x) any affected iwi and Māori organisations identified by Te Puni Kōkiri; and
   - (xi) each local authority whose district or region adjoins the district or region of an affected local authority; and
   - (xii) any local boards, council-controlled organisations, and community boards of affected local authorities; and
@@ -8779,6 +10726,12 @@ When preparing a draft proposal or (if [clause 14(4)](#DLM4927107) applies) a re
 - (c) the applicant.
 
 (5) The Commission may also undertake, in a manner that it thinks fit, inquiries and consultations in relation to the draft proposal with any other persons, bodies, and groups it considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 20(1)(c)(ix): replaced, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM4927115"></a>
 
@@ -8805,11 +10758,17 @@ When preparing a draft proposal or (if [clause 14(4)](#DLM4927107) applies) a re
 
 (4) A final proposal must comply with [clauses 14(2), (3), (4), and (5)(a)](#DLM4927107) and [16 to 19](#DLM4927110) as if references in those provisions to a draft proposal were references to a final proposal.
 
-(5) A final proposal may specify a period for the purpose of [clause 4](#DLM4926394).
+(5) A final proposal may, for the purposes of clause 4, specify a period or periods in relation to any or all of the matters specified in [section 24](#DLM171833).
 
 (6) Before deciding to issue a final proposal, the Commission must be satisfied that the final proposal is likely to have demonstrable community support in the district of each affected territorial authority.
 
 (7) For the purposes of subclause (6), [clause 8(2) and (3)(b)](#DLM4926399) apply in relation to a final proposal.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 21(5): replaced, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM4927116"></a>
 
@@ -9213,17 +11172,39 @@ This subpart applies to a final proposal that is issued under [clause 21](#DLM49
 - (c) may provide that 1 or more of the provisions of [clauses 45](#DLM4927155) and [46](#DLM4927156)—
   - (i) apply to the scheme with modifications; or
   - (ii) do not apply; and
-- (d) may provide for the application, with the modifications that may be necessary or desirable, of any provisions of any Act for the time being in force that are considered appropriate to the particular matter; and
+- (d) may provide for—
+  - (i) the application, with the modifications that may be necessary or desirable, of any provisions of any Act for the time being in force that are considered appropriate to the particular matter; and
+  - (ii) without limiting subparagraph (i), the exercise—
+    - (A) by a territorial authority of any statutory obligation conferred on regional councils by any Act; or
+    - (B) by a regional council of any statutory obligation conferred on territorial authorities by any Act; and
 - (e) may make provision for any arrangements the Commission considers necessary or desirable for the purposes of the reorganisation; and
 - (f) may incorporate any other matters that it considers necessary or appropriate to give effect to the proposal.
 
 (2) If the Commission has, under [clause 14(4)](#DLM4927107), deferred including representation arrangements or community board arrangements, or both, in a proposal, the Commission must include the representation arrangements or community board arrangements, or both, in the reorganisation scheme.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 42(1)(d): replaced, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6242038"></a>
+
+#### 42A Content of reorganisation schemes in respect of local boards
+
+Without limiting [clause 42](#DLM4927150), a reorganisation scheme in respect of a final proposal to which [clause 15(2)](#DLM4927109) applies must make an initial allocation of decision-making responsibility for the non-regulatory activities of the unitary authority within each local board area between the authority's governing body and the local board in accordance with [section 48L](#DLM6236195).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 42A: inserted, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
 <a id="DLM4927151"></a>
 
 #### 43 Provisions to be included if necessary or desirable
 
-If considered necessary or desirable, the following provisions may be included in a reorganisation scheme:
+(1) If considered necessary or desirable, the following provisions may be included in a reorganisation scheme:
 
 - (a) provisions necessary for the first or any election or appointment of members of a local authority or community board affected by the scheme:
 - (b) provisions that are necessary for the effective transition and future carrying out of responsibilities that are to be transferred from one local authority to another local authority:
@@ -9234,7 +11215,20 @@ If considered necessary or desirable, the following provisions may be included i
   - (ii) the administration of any designations, resource consents, and notices of requirement under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), but subject to [sections 81 to 180](../1991/69-resource-management-act-1991.md#DLM233822) of that Act:
 - (f) if an area is included in the district of another territorial authority, provisions that the civil defence emergency management group plan for the district in which the area is included applies to the area so included and is the only operative local civil defence plan to apply in that area:
 - (g) if a new district or region is constituted, provisions that every civil defence emergency management group plan that is in force in respect of any area included in that district or region continues in force until a new plan is prepared and approved for the district under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md):
-- (h) provisions for committees for the first term of the new local authority and membership and responsibilities of those committees:
+- (h) provisions requiring the establishment, by 1 or more affected local authorities, of a council-controlled organisation, which may specify—
+  - (i) the initial constitution of the council-controlled organisation; and
+  - (ii) the objectives and responsibilities of the council-controlled organisation; and
+  - (iii) the nature and content of any agreement under [section 17A](#DLM6236168) required between the council-controlled organisation and any affected local authority; and
+  - (iv) any other matter relating to the establishment of the council-controlled organisation that the Commission considers desirable:
+- (ha) provisions for committees for the first term of an affected local authority, which may specify—
+  - (i) the initial membership of a committee; and
+  - (ii) the terms of reference of a committee; and
+  - (iii) any initial delegations to a committee:
+- (hb) provisions for a joint committee of an affected local authority, with 1 or more other local authorities or other public bodies, which may specify—
+  - (i) the initial membership of the committee; and
+  - (ii) the terms of reference of the committee; and
+  - (iii) any initial delegations to the committee by the affected local authority; and
+  - (iv) any other matter relating to the appointment, operation, or responsibilities of the joint committee that the Commission considers desirable:
 - (i) provisions dealing with the apportionment or disposition of the assets and liabilities of all or any of the local authorities affected by the scheme, which provisions may include the date on which any of the apportionment or disposition takes place or may be treated as having taken place:
 - (j) provisions dealing with the transfer, in accordance with [clause 49](#DLM4927160), of employees of the local authorities affected by the scheme:
 - (k) provisions concerning rating in a new district or region, or enlarged district or region, which may—
@@ -9243,6 +11237,20 @@ If considered necessary or desirable, the following provisions may be included i
   - (iii) specify the basis on which rates may be set and assessed within the district or region between the date the order takes effect and the date specified under subparagraph (i), which may include the use of different rating systems for specified rates, or for specified rates in different parts of the district or region; and
   - (iv) make such other provision for the transition to, or implementation of, the single integrated rating system as the Commission considers desirable:
 - (l) if a district or region is abolished and the whole or any part of it is included in the district or region of another local authority, provisions for the representation of the district or region being abolished or part of it on the other local authority until the next triennial general election of members of the other local authority.
+
+(2) The Commission must not include provision for a joint committee in a reorganisation scheme without the written agreement of—
+
+- (a) every local authority, other than an affected local authority, that is to be a party to the joint committee; and
+- (b) every other public body that is to be a party to the joint committee.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 43(1)(h): replaced, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Schedule 3 clause 43(1)(ha): inserted, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Schedule 3 clause 43(1)(hb): inserted, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Schedule 3 clause 43(2): inserted, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM4927152"></a>
 
@@ -9927,6 +11935,14 @@ The High Court or a High Court Judge may, in its or the Judge's discretion, on t
 
 (2) A community may not be constituted for any part of a district if a community is already constituted for that part of that district.
 
+(3) A community may not be constituted for any part of a district that is within a local board area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 1(3): inserted, on 8 August 2014, by [section 70](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707307) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
 <a id="DLM175634"></a>
 
 #### 2 Matters pertaining to constitution of communities
@@ -10080,9 +12096,15 @@ In deciding whether or not to constitute a community, the territorial authority 
 
 <a id="DLM175643"></a>
 
-## Schedule 7 Local authorities and community boards, and their members
+## Schedule 7 Local authorities, local boards, community boards, and their members
 
-[ss 5(1)](#DLM170881), [41(1)](#DLM171858), [42(1)](#DLM171859), [48](#DLM171866), [53(1)](#DLM171872), [54](#DLM171873), [59(2)](#DLM171881)
+[ss 5(1)](#DLM170881), [41(1)](#DLM171858), [42(1)](#DLM171859), [48](#DLM171866), [48Q](#DLM6236407), [53(1)](#DLM171872), [54](#DLM171873), [59(2)](#DLM171881)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 heading: replaced, on 8 August 2014, by [section 71](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707308) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM175644"></a>
 
@@ -10710,6 +12732,52 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 </details>
 
+<a id="DLM6242063"></a>
+
+#### 25A Attendance at meetings by audio link or audiovisual link
+
+(1) A member of a local authority, or of a committee of a local authority, has, unless lawfully excluded, the right to attend any meeting of the local authority or committee by means of audio link or audiovisual link if—
+
+- (a) the standing orders of the local authority permit attendance at that meeting by means of audio link or audiovisual link; and
+- (b) the presiding member at that meeting is satisfied that all conditions and requirements in the standing orders in relation to attendance at that meeting by means of audio link or audiovisual link are met.
+
+(2) A person other than a member of a local authority, or committee, may participate in a meeting of the local authority or committee by means of audio link or audiovisual link if—
+
+- (a) the standing orders of the local authority permit participation at that meeting by persons other than members by means of audio link or audiovisual link; and
+- (b) the presiding member at that meeting is satisfied that all conditions and requirements in the standing orders are met in relation to—
+  - (i) participation at that meeting by persons other than members; and
+  - (ii) the use of audio link or audiovisual link for that participation.
+
+(3) The person presiding must, for the purposes of subclause (1) or (2), ensure that—
+
+- (a) technology for the audio link or audiovisual link is available and is of suitable quality; and
+- (b) the procedure for the use of that technology in all the circumstances of the particular meeting will ensure that—
+  - (i) all those participating in the meeting can hear and be heard by each other; and
+  - (ii) in relation to subclause (1), the attendance of a member by means of audio link or audiovisual link does not reduce the accountability or accessibility of that person in relation to the meeting; and
+  - (iii) the requirements of [Part 7](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123071) of the Local Government Official Information and Meetings Act 1987 are met.
+
+(4) Despite subclauses (1) and (3), a member of the local authority who is not physically present at the meeting is not to be counted as present for the purposes of [clause 23](#DLM175683).
+
+(5) Nothing in this clause requires a local authority to make technology for an audio link or audiovisual link available.
+
+(6) A document may be given or shown to, or by, a person appearing at a meeting by way of audio link or audiovisual link—
+
+- (a) by transmitting it electronically; or
+- (b) by use of audiovisual link (if the person is appearing by audiovisual link); or
+- (c) by any other manner that the person presiding thinks fit.
+
+(7) In this clause,—
+
+**audio link** means facilities that enable audio communication between participants at a meeting when 1 or more of them is not physically present at the place of the meeting
+
+**audiovisual link** means facilities that enable audio and visual communication between participants at a meeting when 1 or more of them is not physically present at the place of the meeting.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 25A: inserted, on 8 August 2014, by [section 71](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707308) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
 <a id="DLM175691"></a>
 
 #### 26 Chairperson of meetings
@@ -10749,7 +12817,23 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 (4) A local authority or committee may temporarily suspend standing orders during a meeting by a vote of not less than 75% of the members present and voting, and the reason for the suspension must be stated in the resolution of suspension.
 
+(5) Where a local authority wishes to permit the use of audio link or audiovisual link for the purposes of [clause 25A(1)(a)](#DLM6242063), the local authority—
+
+- (a) must first provide for this matter in its standing orders; and
+- (b) may include in its standing orders matters concerning the use of audio links or audiovisual links at meetings, including, without limitation,—
+  - (i) specifying the type or types of meeting at which members may participate by way of audio link or audiovisual link; and
+  - (ii) attendance requirements; and
+  - (iii) prescribing any method or technology of audio links and audiovisual links; and
+  - (iv) any other requirements that the local authority considers are appropriate to maintain public confidence in the transparency and integrity of decision-making processes and the conduct of members during these processes; and
+  - (v) specifying that any person wishing to participate in this manner must make prior arrangement with the local authority.
+
 1974 No 66 [s 114M](../1974/66-local-government-act-1974.md#DLM418242)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 27(5): inserted, on 8 August 2014, by [section 71](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707308) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM175696"></a>
 
@@ -10783,7 +12867,7 @@ An act or proceeding of a local authority or committee, or of a person acting as
 (1) A local authority may appoint—
 
 - (a) the committees, subcommittees, and other subordinate decision-making bodies that it considers appropriate; and
-- (b) a joint committee with another local authority or other public body.
+- (b) a joint committee with another local authority or other public body in accordance with [clause 30A](#DLM6242077).
 
 (2) A committee may appoint the subcommittees that it considers appropriate unless it is prohibited from doing so by the local authority.
 
@@ -10800,25 +12884,60 @@ An act or proceeding of a local authority or committee, or of a person acting as
 
 (7) A committee, subcommittee, or other subordinate decision-making body is, unless the local authority resolves otherwise, deemed to be discharged on the coming into office of the members of the local authority elected or appointed at, or following, the triennial general election of members next after the appointment of the committee, subcommittee, or other subordinate decision-making body.
 
-(8) A joint committee appointed under this clause is deemed to be both a committee of the local authority and a committee of the other local authority or public body.
+(8) *\[Repealed\]*
 
-(9) This Part applies to a joint committee except that—
+(9) *\[Repealed\]*
 
-- (a) the powers to discharge any individual member and appoint another in his or her stead must be exercised by the local authority or public body that made the appointment; and
-- (b) the quorum at a meeting consists of—
-  - (i) half of the members if the number of members (including vacancies) is even; or
-  - (ii) a majority of members if the number of members (including vacancies) is odd; and
-- (c) the committee may appoint and remove its own chairperson or deputy chairperson.
-
-(10) For the purposes of a public body that is not a local authority, subclauses (8) and (9) apply to the extent that they are not inconsistent with the law applicable to committees of the public body.
+(10) *\[Repealed\]*
 
 1974 No 66 [ss 114P](../1974/66-local-government-act-1974.md#DLM418252), [114R](../1974/66-local-government-act-1974.md#DLM418259), [114S(3)–(5)](../1974/66-local-government-act-1974.md#DLM418262)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 clause 30(8): amended, on 7 July 2004, by [section 26(10)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-- Schedule 7 clause 30(9): substituted, on 7 July 2004, by [section 26(11)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-- Schedule 7 clause 30(10): substituted, on 7 July 2004, by [section 26(11)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 30(1)(b): amended, on 8 August 2014, by [section 71](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707308) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Schedule 7 clause 30(8): repealed, on 8 August 2014, by [section 71](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707308) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Schedule 7 clause 30(9): repealed, on 8 August 2014, by [section 71](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707308) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Schedule 7 clause 30(10): repealed, on 8 August 2014, by [section 71](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707308) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6242077"></a>
+
+#### 30A Joint committees
+
+(1) A local authority may not appoint a joint committee under [clause 30(1)(b)](#DLM175699) unless it has first reached agreement with every other local authority or public body that is to appoint members of the committee.
+
+(2) An agreement under subclause (1) must specify—
+
+- (a) the number of members each local authority or public body may appoint to the committee; and
+- (b) how the chairperson and deputy chairperson of the committee are to be appointed; and
+- (c) the terms of reference of the committee; and
+- (d) what responsibilities (if any) are to be delegated to the committee by each local authority or public body; and
+- (e) how the agreement may be varied.
+
+(3) An agreement under subclause (1) may also specify any other matter relating to the appointment, operation, or responsibilities of the committee that the parties agree.
+
+(4) A local authority or public body must not enter into an agreement under subclause (1) that is inconsistent with any enactment applying to that local authority or public body, or its members.
+
+(5) A joint committee appointed under [clause 30(1)(b)](#DLM175699) is deemed to be both a committee of the appointing local authority and a committee of each other local authority or public body that has appointed members to the committee.
+
+(6) This Part applies to a joint committee except that—
+
+- (a) the powers to discharge any individual member and appoint another in his or her stead must be exercised by the local authority or public body that made the appointment; and
+- (b) the quorum at a meeting of the committee consists of—
+  - (i) half of the members if the number of members (including vacancies) is an even number; or
+  - (ii) a majority of members if the number of members (including vacancies) is an odd number; and
+- (c) the following matters may be varied by an agreement under subclause (1):
+  - (i) the procedure by which the chairperson and deputy chairperson are to be appointed:
+  - (ii) the procedure by which the chairperson or deputy chairperson may be removed from that office:
+  - (iii) whether a quorum must include 1 or more members appointed by each party, or any party:
+  - (iv) the extent to which the standing orders of any local authority or public body apply to meetings of the joint committee.
+
+(7) Nothing in this clause applies to a joint committee constituted or continued by, or required to be constituted or continued by, an enactment other than this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 30A: inserted, on 8 August 2014, by [section 71](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707308) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -11051,6 +13170,80 @@ The local authority must, in making an appointment under [section 42](#DLM171859
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 36A: inserted, on 5 December 2012, by [section 38(5)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499294) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM6242081"></a>
+
+## Part 1A Provisions relating to local boards and their members
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part 1A: inserted, on 8 August 2014, by [section 71](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707308) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6242082"></a>
+
+#### 36B Code of conduct
+
+Each member of each local board must comply with the code of conduct adopted by the governing body under [clause 15](#DLM175668).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 36B: inserted, on 8 August 2014, by [section 71](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707308) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6242083"></a>
+
+#### 36C Delegations to local boards from governing body
+
+(1) The governing body may delegate to a local board any of its responsibilities, duties, and powers, except the powers described in [clause 32(1)(a) to (f)](#DLM176007).
+
+(2) However, nothing in subclause (1) restricts the governing body's power to delegate to a local board the power to do anything precedent to the exercise by the governing body of any power referred to in [clause 32(1)(a) to (f)](#DLM176007).
+
+(3) In deciding whether to make a delegation, the governing body must weigh the benefits of reflecting local circumstances and preferences (through a delegation) against the importance and benefits of using a single approach in the district (through itself retaining the responsibility, duty, or power concerned).
+
+(4) A local board to which the governing body has delegated a responsibility, duty, or power may, without confirmation by the governing body, exercise or perform the responsibility, duty, or power in the same manner and with the same effect as the governing body could have exercised or performed it.
+
+(5) No delegation under this section relieves the governing body of the liability or legal responsibility to perform or ensure the performance of any responsibility or duty.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 36C: inserted, on 8 August 2014, by [section 71](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707308) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6242084"></a>
+
+#### 36D Delegations by local boards
+
+(1) For the purposes of efficiency and effectiveness in the conduct of a local board's business, a local board may delegate to a committee, subcommittee, or member of the local board, or to an officer of the unitary authority, any of its responsibilities, duties, and powers, except—
+
+- (a) the duty to identify and communicate the interests and preferences of the people in its local board area in relation to the content of the strategies, policies, plans, and bylaws of the unitary authority:
+- (b) the power to propose a bylaw or an amendment to a bylaw:
+- (c) the power to confirm a bylaw or modify a proposed bylaw:
+- (d) the power to propose the revocation of a bylaw:
+- (e) the duty to adopt the local board plan for its area:
+- (f) the duty to enter into a local board agreement for its area with the governing body of the unitary authority:
+- (g) the power to apply to the Commission for a binding determination in respect of a dispute between the local board and the governing body:
+- (h) a responsibility, duty, or power that this Act or any other Act expressly provides may not be delegated.
+
+(2) However, nothing in subclause (1) restricts the power of a local board to delegate to a committee, subcommittee, or member of the local board, or to an officer of the unitary authority, the power to do anything precedent to the performance or exercise by the local board of a responsibility, duty, or power specified in that subclause.
+
+(3) Subclause (1) applies to any responsibilities, duties, or powers delegated to the local board by the governing body subject to any conditions, limitations, or prohibitions imposed by the governing body when making the original delegation.
+
+(4) A committee, subcommittee, or person to which or to whom a local board has delegated a responsibility, duty, or power, may,—
+
+- (a) without confirmation by the local board, exercise or perform the responsibility, duty, or power in the same manner and with the same effect as the local board could have exercised or performed it:
+- (b) delegate the responsibility, duty, or power to a subcommittee or person, subject to any conditions, limitations, or prohibitions imposed by the local board when making the original delegation.
+
+(5) No delegation relieves the local board of the liability or legal responsibility to perform or ensure the performance of any responsibility or duty.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 36D: inserted, on 8 August 2014, by [section 71](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707308) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -11378,7 +13571,13 @@ A long-term plan must, to the extent determined appropriate by the local authori
 - (b) improve the level of service; and
 - (c) replace existing assets.
 
-(2) For the purpose of this clause, capital expenditure budgeted for 2 or all of the purposes in subclause (1) must be treated as if it were made solely in relation to the primary purpose of the expenditure.
+(2) For the purpose of this clause, capital expenditure budgeted for 2 or all of the purposes in subclause (1) may be treated as if it were made solely in relation to the primary purpose of the expenditure.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 3(2): amended, on 8 August 2014, by [section 72](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707309) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM3419213"></a>
 
@@ -11433,21 +13632,42 @@ A long-term plan must set out any steps that the local authority intends to take
 
 <a id="DLM3419218"></a>
 
-#### 9 Financial strategy
+#### 9 Financial strategy and infrastructure strategy
 
-A long-term plan must include a local authority's financial strategy adopted under [section 101A](#DLM3414327).
+A long-term plan must include a local authority's financial strategy described under [section 101A](#DLM3414327) and infrastructure strategy described under [section 101B](#DLM6236897).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 9: replaced, on 8 August 2014, by [section 72](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707309) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM3419219"></a>
 
 #### 10 Revenue and financing policy
 
-A long-term plan must include a local authority's revenue and financing policy adopted under [section 102(1)](#DLM172359).
+A long-term plan must include a local authority's revenue and financing policy already adopted under [section 102(1)](#DLM172359).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 10: amended, on 8 August 2014, by [section 72](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707309) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM3419220"></a>
 
-#### 11 Determining significance
+#### 11 Significance and engagement policy
 
-A long-term plan must contain a summary of the local authority's policy on determining significance under the Act.
+A long-term plan must contain—
+
+- (a) a summary (or other description) of the local authority’s significance and engagement policy under [section 76AA](#DLM6236805); and
+- (b) a reference to where the full policy can be found, which may be done by providing a link to the relevant document on an Internet site maintained by or on behalf of the local authority.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 11: replaced, on 8 August 2014, by [section 72](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707309) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM3419221"></a>
 
@@ -11513,6 +13733,18 @@ If the local authority has resolved, under [section 100(2)](#DLM172357), not to 
 - (a) to comply with those subclauses in relation to 1 of those years; and
 - (b) for the funding impact statement to specify the other years in respect of which that source is to be used.
 
+<a id="DLM6242099"></a>
+
+#### 15A Rating base information
+
+A long-term plan must state, for each year covered by the plan, the projected number of rating units within the district or region of the local authority at the end of the preceding financial year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 15A: inserted, on 8 August 2014, by [section 72](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707309) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
 <a id="DLM3419225"></a>
 
 #### 16 Reserve funds
@@ -11535,11 +13767,34 @@ A long-term plan must clearly identify—
 
 - (a) all the significant forecasting assumptions and risks underlying the financial estimates:
 - (b) without limiting the generality of paragraph (a), the following assumptions on which the financial estimates are based:
-  - (i) the assumptions of the local authority concerning the useful life of significant assets; and
+  - (i) the assumptions of the local authority concerning the life cycle of significant assets; and
   - (ii) the assumptions of the local authority concerning sources of funds for the future replacement of significant assets:
 - (c) in any case where significant forecasting assumptions involve a high level of uncertainty,—
   - (i) the fact of that uncertainty; and
   - (ii) an estimate of the potential effects of that uncertainty on the financial estimates provided.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 17(b)(i): amended, on 8 August 2014, by [section 72](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707309) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6242602"></a>
+
+#### 17A Additional information to be included in long-term plan for unitary authority with local boards
+
+In the case of a unitary authority for a district that includes 1 or more local board areas, a long-term plan must also—
+
+- (a) identify the non-regulatory activities of the unitary authority for which decision-making responsibility is allocated to 1 or more local boards under [section 48L](#DLM6236195) or under [section 17](../2009/32-local-government-auckland-council-act-2009.md#DLM2322323) of the Local Government (Auckland Council) Act 2009:
+- (b) group the activities to which paragraph (a) relates separately from any other activity or group of activities of the unitary authority (there may be 1 or more groups, but each group of activities specified in [clause 2(2)](#DLM3419211) must be separately identified):
+- (c) include the estimated local board funding allocation for each local board for each year to which the long-term plan relates:
+- (d) include the local board agreement for each local board area for the first year to which the long-term plan relates.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 17A: inserted, on 8 August 2014, by [section 72](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707309) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM3419227"></a>
 
@@ -11595,6 +13850,22 @@ A long-term plan must clearly identify—
 
 (5) If the sources of funding include a general rate or a targeted rate, the funding impact statement must include examples of the impact of the rating proposals in subclauses (3) and (4) on the rates assessed on different categories of rateable land with a range of property values.
 
+<a id="DLM6242607"></a>
+
+#### 20A Rating base information
+
+An annual plan must state—
+
+- (a) the projected number of rating units within the district or region of the local authority at the end of the preceding financial year:
+- (b) the projected total capital value of rating units within the district or region of the local authority at the end of the preceding financial year:
+- (c) the projected total land value of rating units within the district or region of the local authority at the end of the preceding financial year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 20A: inserted, on 8 August 2014, by [section 72](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707309) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
 <a id="DLM3419231"></a>
 
 #### 21 Reserve funds
@@ -11608,6 +13879,22 @@ An annual plan must, for the year to which the plan relates, identify each reser
   - (ii) the end of the year; and
 - (d) the amount expected to be deposited in the fund during that year; and
 - (e) the amount expected to be withdrawn from the fund during that year.
+
+<a id="DLM6242609"></a>
+
+#### 21A Additional information to be included in annual plan for unitary authority with local boards
+
+In the case of a unitary authority for a district that includes 1 or more local board areas, an annual plan must also, for the year to which the plan relates,—
+
+- (a) identify the non-regulatory activities of the unitary authority for which decision-making responsibility is allocated to 1 or more local boards under [section 48L](#DLM6236195) or [section 17](../2009/32-local-government-auckland-council-act-2009.md#DLM2322323) of the Local Government (Auckland Council) Act 2009:
+- (b) include the estimated local board funding allocation for each local board:
+- (c) include the local board agreement for each local board area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 21A: inserted, on 8 August 2014, by [section 72](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707309) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM3419232"></a>
 
@@ -11648,7 +13935,13 @@ An annual report must, in relation to each group of activities of the local auth
 - (b) improve the level of performance in relation to a group of activities; and
 - (c) replace existing assets.
 
-(3) For the purpose of this clause, capital expenditure budgeted for 2 or all of the purposes in subclause (2) must be treated as if it were made solely in relation to the primary purpose of the expenditure.
+(3) For the purpose of this clause, capital expenditure budgeted for 2 or all of the purposes in subclause (2) may be treated as if it were made solely in relation to the primary purpose of the expenditure.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 24(3): amended, on 8 August 2014, by [section 72](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707309) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM3419236"></a>
 
@@ -11723,6 +14016,22 @@ An annual report must include, in relation to each council-controlled organisati
 
 (3) The annual report must include the information in subclause (2) for the financial year before the year to which the report relates.
 
+<a id="DLM6242614"></a>
+
+#### 30A Rating base information
+
+The annual report must state—
+
+- (a) the number of rating units within the district or region of the local authority at the end of the preceding financial year:
+- (b) the total capital value of rating units within the district or region of the local authority at the end of the preceding financial year:
+- (c) the total land value of rating units within the district or region of the local authority at the end of the preceding financial year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 30A: inserted, on 8 August 2014, by [section 72](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707309) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
 <a id="DLM3419242"></a>
 
 #### 31 Reserve funds
@@ -11734,6 +14043,22 @@ An annual report must identify each reserve fund set aside by the local authorit
 - (c) the amounts in the fund at the beginning and end of the financial year; and
 - (d) the total amount deposited in the fund; and
 - (e) the total amount withdrawn from the fund.
+
+<a id="DLM6242616"></a>
+
+#### 31A Insurance of assets
+
+An annual report must state, as at the end of the financial year,—
+
+- (a) the total value of all assets of the local authority that are covered by insurance contracts, and the maximum amount to which they are insured; and
+- (b) the total value of all assets of the local authority that are covered by financial risk sharing arrangements, and the maximum amount available to the local authority under those arrangements; and
+- (c) the total value of all assets of the local authority that are self-insured, and the value of any fund maintained by the local authority for that purpose.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 31A: inserted, on 8 August 2014, by [section 72](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707309) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM3419243"></a>
 
@@ -11806,6 +14131,26 @@ An annual report must identify each reserve fund set aside by the local authorit
 
 - (a) by the mayor or chairperson of the local authority; and
 - (b) by the chief executive of the local authority.
+
+<a id="DLM6242618"></a>
+
+#### 34A Additional information to be included in annual report of unitary authority with local boards
+
+(1) In the case of a unitary authority for a district that includes 1 or more local board areas, an annual report must also include, in respect of local activities for each local board area, an audited statement that—
+
+- (a) compares the level of service achieved in relation to the activities with the performance target or targets for the activities (as stated in the local board agreement for that year); and
+- (b) specifies whether any intended changes to the level of service have been achieved; and
+- (c) gives the reasons for any significant variation between the level of service achieved and the intended level of service.
+
+(2) Each local board must comment on the matters included in the annual report under subclause (1) in respect of its local board area, and the unitary authority must include those comments in the annual report.
+
+(3) In this clause, **local activities** or **activities** means the non-regulatory activities of the unitary authority in respect of which a local board is allocated decision-making responsibility under [section 48L](#DLM6236195) or under [section 17](../2009/32-local-government-auckland-council-act-2009.md#DLM2322323) of the Local Government (Auckland Council) Act 2009.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 34A: inserted, on 8 August 2014, by [section 72](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707309) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM3419247"></a>
 
@@ -11943,14 +14288,23 @@ On the hearing of the appeal, the court, whose decision is final, may confirm or
 
 #### 1 Methodology for relating cost of community facilities to units of demand
 
-In order to calculate the maximum development contribution in respect of a community facility or an activity or group of activities for which a separate development contribution is to be required, a territorial authority must first—
+(1) In order to calculate the maximum development contribution in respect of a community facility or an activity or group of activities for which a separate development contribution is to be required, a territorial authority must first—
 
 - (a) identify the total cost of the capital expenditure that the local authority expects to incur in respect of the community facility, or activity or group of activities, to meet increased demand resulting from growth within the district, or part of the district, as the case may be; and
 - (b) identify the share of that expenditure attributable to each unit of demand, using the units of demand for the community facility or for separate activities or groups of activities, as the case may be, by which the impact of growth has been assessed.
 
+(2) A territorial authority may identify capital expenditure for the purposes of calculating development contributions in respect of assets or groups of assets that will be built after the period covered by the long-term plan and that are identified in the development contributions policy.
+
+(3) The total cost of capital identified in subclause (1) may in part relate to assets intended to be delivered beyond the period covered by a territorial authority’s long-term plan if—
+
+- (a) the assets concerned are identified in the development contributions policy; and
+- (b) the total cost of capital expenditure does not exceed that which relates to the period over which development has been assessed for the purpose of setting development contributions.
+
 <details><summary>Amendment history</summary>
 
-- Schedule 13 clause 1(a): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Schedule 13 clause 1(1)(a): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Schedule 13 clause 1(2): inserted, on 8 August 2014, by [section 73](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707310) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Schedule 13 clause 1(3): inserted, on 8 August 2014, by [section 73](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707310) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -11964,7 +14318,7 @@ For the purpose of determining in accordance with [section 203(2)](#DLM173842) t
 
 ## Schedule 13A Procedure relating to development contribution objections
 
-[ss 199E](#DLM6235404), 199I
+[ss 199E](#DLM6235404), [199I](#DLM6240170)
 
 <details><summary>Amendment history</summary>
 
@@ -11982,7 +14336,7 @@ For the purpose of determining in accordance with [section 203(2)](#DLM173842) t
 
 (1) A person exercises the right under [section 199C](#DLM6235402) to lodge a development contribution objection by serving notice of the objection on the territorial authority within 15 working days after the date on which the person received notice from the territorial authority of the level of development contribution that the territorial authority requires.
 
-(2) However, if a person has received notice of the outcome of a reconsideration under section 199B, the 15-working-day period in subclause (1) begins on the day after the date on which the person receives the notice of the outcome.
+(2) However, if a person has received notice of the outcome of a reconsideration under [section 199B](#DLM6240166), the 15-working-day period in subclause (1) begins on the day after the date on which the person receives the notice of the outcome.
 
 (3) The notice of objection under subclause (1) must—
 
@@ -11999,7 +14353,7 @@ For the purpose of determining in accordance with [section 203(2)](#DLM173842) t
 
 (1) A person who has served notice of an objection in accordance with [clause 1](#DLM6235508) may, at any time, withdraw the objection by serving notice of the withdrawal on the territorial authority and any development contributions commissioner appointed to decide the objection.
 
-(2) The withdrawal of an objection under subclause (1) does not affect the right of the territorial authority to recover any actual and reasonable costs in respect of the objection under section 150A.
+(2) The withdrawal of an objection under subclause (1) does not affect the right of the territorial authority to recover any actual and reasonable costs in respect of the objection under [section 150A](#DLM6239537).
 
 (3) The withdrawal of an objection under subclause (1) does not affect the right of the person to lodge another objection, whether on the same or different grounds, under [clause 1](#DLM6235508) within the periods specified in that clause.
 
@@ -12011,7 +14365,7 @@ For the purpose of determining in accordance with [section 203(2)](#DLM173842) t
 
 (2) The development contributions commissioners must—
 
-- (a) be selected from persons named in a register of commissioners appointed by the Minister under section 199F or be selected in accordance with section 199H(2); and
+- (a) be selected from persons named in a register of commissioners appointed by the Minister under [section 199F](#DLM6240167) or be selected in accordance with [section 199H(2)](#DLM6240169); and
 - (b) not be elected members or employees of the territorial authority whose development contribution requirement is the subject of the objection; and
 - (c) not be board members, shareholders, owners, employees, or contractors of the objector; and
 - (d) in the opinion of the territorial authority, individually or collectively have the skills, knowledge, and experience necessary to—
@@ -12166,15 +14520,15 @@ A hearing on an objection need not be held if—
 
 #### 14 Service of notices
 
-(1) Where a notice or other document is to be served on a person for the purpose of section 199I or this schedule, it may be given—
+(1) Where a notice or other document is to be served on a person for the purpose of [section 199I](#DLM6240170) or this schedule, it may be given—
 
 - (a) by delivering it personally to the person; or
 - (b) by delivering it at the usual or last known place of residence or business of that person, including by fax or by electronic mail; or
 - (c) by sending it by prepaid post addressed to the person at the usual or last known place of residence or business of the person.
 
-(2) Where a notice or document is to be served on a corporation for the purposes of section 199I or this schedule, service on an officer of the corporation, or on the registered office of the corporation, in accordance with subclause (1) is deemed to be service on the corporation.
+(2) Where a notice or document is to be served on a corporation for the purposes of [section 199I](#DLM6240170) or this schedule, service on an officer of the corporation, or on the registered office of the corporation, in accordance with subclause (1) is deemed to be service on the corporation.
 
-(3) Where a notice or document is to be served on a partnership for the purposes of section 199I or this schedule, service on any one of the partners in accordance with subclause (1) or (2) is deemed to be service on the partnership.
+(3) Where a notice or document is to be served on a partnership for the purposes of [section 199I](#DLM6240170) or this schedule, service on any one of the partners in accordance with subclause (1) or (2) is deemed to be service on the partnership.
 
 (4) Where a notice or document is sent by post to a person in accordance with subclause (1)(c), the notice or document is deemed, in the absence of proof to the contrary, to have been given on the third day after the day on which it was posted.
 
@@ -16830,31 +19184,6 @@ A removal order may be made under [section 216](#DLM173893) even if the fence, s
 <a id="DLM1911476"></a>
 
 #### Public Bodies Contracts Order 1997 (SR 1997/113)
-
-**Local Government Act 2002 Amendment Act 2006**
-
-2006-06-27
-
-see section 2
-
-#### 1 Title
-
-This Act is the [Local Government Act 2002 Amendment Act 2006](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373909).
-
-#### 2 Commencement
-
-(1) Section 7 comes into force on 14 October 2007.
-
-(2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
-
-### Transitional provision
-
-#### 31 Transitional provision for long-term council community plans for period beginning on 1 July 2006
-
-Any amendments made by this Act that have the effect of requiring an amendment to a long-term council community plan (to ensure that it complies with the requirements of the principal Act, as amended by this Act)—
-
-- (a) do not apply to a long-term council community plan to which section 280 of the principal Act applies, whether it is adopted before or after the commencement of this Act; but
-- (b) do apply to any amendment made to a long-term council community plan to which section 280 of the principal Act applies that is adopted after the commencement of this Act.
 
 **Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008**
 
