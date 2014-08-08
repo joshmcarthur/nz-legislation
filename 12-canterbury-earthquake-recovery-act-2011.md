@@ -9,9 +9,9 @@ assent: "2011-04-18"
 
 # Canterbury Earthquake Recovery Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/12/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/12/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 8 August 2014
 
 **Assent:** 18 April 2011
 
@@ -1223,7 +1223,7 @@ The exercise of the power giving rise to a claim for compensation under this sub
   - (i) release a person from custody or detention; or
   - (ii) have any person’s detention reviewed by a court, Judge, or Registrar; or
 - (b) grant an exemption from or modify a restriction on keeping a person in custody or detention; or
-- (c) grant an exemption from or modify a requirement or restriction imposed by the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992), the [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203), the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md), or the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791); or
+- (c) grant an exemption from or modify a requirement or restriction imposed by the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992), the [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203), the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md), the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), or the [Parliamentary Privilege Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md); or
 - (d) contain any provision having the effect of amending this section or [section 3](#DLM3570800), [6](#DLM3653577), [72 to 76](#DLM3653658), or [93](#DLM3570841).
 
 (7) Subsections (2) to (5) do not limit subsection (1).
@@ -1232,6 +1232,7 @@ The exercise of the power giving rise to a claim for compensation under this sub
 
 - Section 71(3)(h): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 71(3)(s): replaced, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
+- Section 71(6)(c): amended, on 8 August 2014, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
 
 </details>
 
@@ -1632,6 +1633,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Parliamentary Privilege Act 2014 (2014 No 58): [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
