@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 8 August 2014
 
 **Assent:** 13 August 1996
 
@@ -232,7 +232,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - (a) the management of fisheries resources, fishing and fish farming:
 - (b) the enforcement of provisions relating to fisheries resources, fishing, and fish farming:
 - (c) research relating to fisheries resources, fishing, and fish farming, including stock assessment and the effects of fishing and fish farming on the aquatic environment:
-- (d) the performance or exercise, by the Minister or the chief executive or any other person, of a function, duty, or power conferred or imposed relating to fisheries resources, fishing, or fish farming
+- (d) the performance or exercise, by the Minister or the chief executive or any other person, of a function, duty, or power conferred or imposed relating to fisheries resources, fishing, or fish farming (including any observer performing or exercising a function, duty, or power in accordance with the observer programme)
 
 **fishery officer** means—
 
@@ -463,7 +463,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - (a) has the same meaning as in [section 5](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002; and
 - (b) includes a unitary authority within the meaning of that Act
 
-**regional plan** has the meaning given to it by section 2(1) of the Resource Management Act 1991
+**regional plan** has the meaning given to it by [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **registered fish carrier** means any fish carrier registered under [section 105](#DLM396982)
 
@@ -641,6 +641,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - Section 2(1) **fisheries services**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **fisheries services**: amended, on 1 January 2005, by [section 4(2)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324125) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) **fisheries services** paragraph (c): amended, on 1 January 2005, by [section 4(3)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324125) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 2(1) **fisheries services** paragraph (d): amended, on 8 August 2014, by [section 10](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794441) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 2(1) **fishing year** paragraph (a): amended, on 23 June 1998, by [section 2(1)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427235) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 2(1) **fishing year** paragraph(aa): inserted, on 1 July 2000, by [section 5](../2000/20-fisheries-amendment-act-2000.md#DLM56903) of the Fisheries Amendment Act 2000 (2000 No 20).
 - Section 2(1) **Foveaux Strait dredge oyster**: inserted, on 1 April 1998, by [section 3(1)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424416) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
@@ -4805,7 +4806,7 @@ The High Seas Permit Register must contain all the particulars required by regul
 
 - (a) the vessel is registered in the Fishing Vessel Register as a fishing vessel; and
 - (b) that person is named in that register as an operator of, or a notified user in relation to, that vessel; and
-- (c) that person complies with all conditions of registration (if any) and any conditions of any consent of the chief executive given under subsection (4).
+- (c) that person complies with all conditions of registration.
 
 (2) Every application to register a fishing vessel shall—
 
@@ -4819,7 +4820,9 @@ The High Seas Permit Register must contain all the particulars required by regul
 - (a) register the fishing vessel for a specified period not exceeding 5 years; and
 - (b) issue to the operator a certificate of registration in respect of that vessel.
 
-(4) No vessel owned or operated by an overseas person (other than an overseas person who has obtained consent under the overseas investment fishing provisions or is exempt from the requirement for that consent) shall be registered under this section unless the chief executive has consented, either generally or particularly, to the registration of the vessel or vessels owned or operated by that person; and any consent under this subsection may be granted subject to such conditions as the chief executive thinks fit to impose.
+(4) No vessel owned or operated by an overseas person (other than an overseas person who has obtained consent under the overseas investment fishing provisions or is exempt from the requirement for that consent) shall be registered under this section unless the chief executive has consented, either generally or particularly, to the registration of the vessel or vessels owned or operated by that person; and any consent under this subsection may be granted subject to such conditions as the chief executive thinks fit to impose (and such conditions may include, but are not limited to, conditions that relate to fisheries management, employment, vessel safety, or compliance with maritime rules relating to pollution and the discharge of waste material from vessels).
+
+(4A) The chief executive may, from time to time, by written notice to the operator of a vessel with effect from the date specified in the notice amend, add to, or revoke any conditions of the consent to the registration of the vessel.
 
 (5) If the chief executive consents under subsection (4) to the registration of any vessel, or if a vessel is owned or operated by an overseas person who has obtained consent under the overseas investment fishing provisions or is exempt from the requirement for that consent, the following provisions apply while the vessel is in New Zealand fisheries waters:
 
@@ -4837,7 +4840,10 @@ The High Seas Permit Register must contain all the particulars required by regul
 
 - (a) the previous offending history (if any), in relation to fishing or transportation (whether within the national fisheries jurisdiction of New Zealand or another country, or on the high seas), of the vessel's owner, operator, foreign charterparty, notified user, master, or crew; and
 - (b) the nature of the charter or other agreement with the operator (if any); and
+- (ba) any risk associated with fisheries management, employment, vessel safety, or compliance with maritime rules relating to pollution and the discharge of waste material from vessels that the chief executive considers would be likely to result if the vessel were to be registered; and
 - (c) such other matters as the chief executive considers relevant.
+
+(6AA) All conditions of the chief executive's consent to the registration of a vessel in the Fishing Vessel Register are deemed for all purposes to be conditions of the registration of the vessel.
 
 (6A) This section does not require that a vessel be registered merely because it is used to take fish, aquatic life, or seaweed produced as part of a lawful fish farming operation.
 
@@ -4845,15 +4851,20 @@ The High Seas Permit Register must contain all the particulars required by regul
 
 <details><summary>Amendment history</summary>
 
+- Section 103(1)(c): replaced, on 8 August 2014, by [section 4(1)](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794415) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 103(2)(b): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 103(3): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 103(4): amended, on 8 August 2014, by [section 4(2)](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794415) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 103(4): amended, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
+- Section 103(4A): inserted, on 8 August 2014, by [section 4(3)](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794415) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 103(5): amended, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
 - Section 103(5): amended, on 1 October 2001, by [section 38(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39956) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 103(5)(a): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 103(5)(d): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 103(5)(g): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 103(6)(a): substituted, on 1 October 2001, by [section 12](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41095) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 103(6)(ba): inserted, on 8 August 2014, by [section 4(4)](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794415) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 103(6AA): inserted, on 8 August 2014, by [section 4(5)](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794415) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 103(6A): inserted, on 1 October 2001, by [section 38(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39956) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 </details>
@@ -4944,6 +4955,84 @@ The High Seas Permit Register must contain all the particulars required by regul
 (1) Nothing in [section 103](#DLM396970) or [section 105](#DLM396982) applies to any foreign fishing vessel licensed under [Part 5](#DLM396589) to engage in fishing within the exclusive economic zone.
 
 (2) Nothing in [section 103](#DLM396970) or [section 105](#DLM396982), or in any entry in the Fishing Vessel Register, confers, takes away, or in any way affects the title to, or any interest in, any vessel.
+
+<a id="DLM6241305"></a>
+
+#### 106A Suspension of consent to registration
+
+(1) The chief executive may, after complying with subsections (4) and (5), suspend his or her consent to the registration of any foreign-owned New Zealand fishing vessel for any reasonable period determined by him or her if satisfied on reasonable grounds that there has been a breach of any condition of consent to its registration.
+
+(2) If any person, department, or agency in the course of performing or exercising functions, duties, or powers under any Act obtains any information that is relevant for the purposes of subsection (1), the person, department, or agency may provide the information to the chief executive.
+
+(3) For the purposes of subsection (1), the chief executive may take into account information provided by any person, department, or agency.
+
+(4) The chief executive must notify the operator of the vessel in writing stating—
+
+- (a) that he or she is satisfied on reasonable grounds that there has been a breach of any condition of consent to registration; and
+- (b) the grounds on which the chief executive has based his or her belief; and
+- (c) the actions the chief executive requires the operator to undertake or cease; and
+- (d) the period within which the actions must be undertaken or cease (which must not be less than 72 hours from the date on which the operator is notified).
+
+(5) If the actions specified in the notice given under subsection (4) have not been undertaken or have not ceased (as the case may be) within the period required by the notice, the chief executive must do the following if he or she decides to proceed with suspension of consent to the vessel's registration:
+
+- (a) give the operator not less than 7 days’ notice in writing of the intention to suspend consent to registration; and
+- (b) give the operator a reasonable opportunity to make submissions to the chief executive; and
+- (c) consider any submissions made to the chief executive by the operator.
+
+(6) The chief executive may impose conditions and requirements in respect of the implementation and operation of a suspension under this section.
+
+(7) If the chief executive suspends consent to a vessel's registration,—
+
+- (a) he or she must notify the operator in writing that consent to the vessel's registration has been suspended; and
+- (b) the notification must state—
+  - (i) the reasons for the suspension of the chief executive's consent to the vessel's registration; and
+  - (ii) the period of the suspension; and
+  - (iii) the conditions and requirements imposed under subsection (6) (if any); and
+  - (iv) the rights of review and appeal available to a person directly affected under [section 106B](#DLM6241306).
+
+(8) A period of suspension may be extended by the chief executive from time to time if he or she is satisfied that any conditions and requirements referred to in subsection (7)(b)(iii) have not been met, and subsection (7) (except paragraph (b)(iv)) (with the necessary modifications) applies to any extension of the suspension.
+
+(9) The chief executive may lift the suspension of consent if satisfied that suspension conditions and requirements referred to in subsection (7)(b)(iii) have been met.
+
+(10) A person commits an offence and is liable to the penalty set out in [section 252(5)](#DLM398820) if the person uses a fishing vessel, or any tender of that fishing vessel, to take fish, aquatic life, or seaweed for sale while the chief executive's consent to registration of the vessel is suspended.
+
+(11) Nothing in this section requires the chief executive to remit or refund any fees, charges, or levies paid or payable by the operator under this Act for the period from the date of registration to the close of the period of suspension.
+
+(12) For the purposes of [section 103(1)](#DLM396970), a vessel must be treated as being not registered while the chief executive's consent to its registration is suspended under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 106A: inserted, on 8 August 2014, by [section 5](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794416) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+
+</details>
+
+<a id="DLM6241306"></a>
+
+#### 106B Rights of review and appeal relating to suspension of consent to registration of vessel
+
+(1) A person directly affected by the chief executive's decision under [section 106A(1)](#DLM6241305) to suspend his or her consent to a vessel's registration may, within 7 days after the date on which the decision was notified, apply to the chief executive for a review of that decision.
+
+(2) The chief executive must, within 14 days after the date of receipt of an application under subsection (1), confirm, reverse, or modify the decision under review.
+
+(3) If the applicant is dissatisfied with the chief executive's decision under subsection (2), the applicant may appeal to a District Court against the decision.
+
+(4) The District Court may confirm, reverse, or modify the decision appealed against.
+
+(5) If any party to any proceedings before the District Court under this section is dissatisfied with any determination of the court as being erroneous in point of law, the party may appeal to the High Court by way of case stated for the opinion of the court on a question of law only.
+
+(6) On an appeal under subsection (5), the High Court may confirm, reverse, or modify the decision appealed against.
+
+(7) Appeals under this section must be heard and determined in accordance with any applicable rules of court.
+
+(8) The operation of a decision to suspend the chief executive's consent to a vessel's registration continues in force pending the determination of a review or appeal under this section, except where the chief executive (in the case of a review) or the court hearing the appeal (in any other case) otherwise directs.
+
+(9) This section confers no right of review or appeal in relation to a decision under [section 106A(8)](#DLM6241305) to extend a suspension.
+
+<details><summary>Amendment history</summary>
+
+- Section 106B: inserted, on 8 August 2014, by [section 5](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794416) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+
+</details>
 
 <a id="DLM396987"></a>
 
@@ -7245,7 +7334,7 @@ The object of [sections 175 to 185](#DLM397959) is to make, in relation to areas
 - (a) as a source of food; or
 - (b) for spiritual or cultural reasons,—
 
-better provision for the recognition of rangatiratanga and of the right secured in relation to fisheries by [Article II](../1975/114-treaty-of-waitangi-act-1975.md#DLM435841) of the Treaty of Waitangi.
+better provision for the recognition of rangatiratanga and of the right secured in relation to fisheries by [Article II](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356011) of the Treaty of Waitangi.
 
 1983 No 14 [s 54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1989 No 159 s 74
 
@@ -9614,26 +9703,45 @@ The production by a fishery officer, honorary fishery officer, or examiner of a 
 
 #### 223 Observer programme established
 
-(1) There shall be an observer programme established for the purpose of collecting reliable and accurate information for fisheries research, fisheries management, and fisheries enforcement.
+(1) The observer programme is established for the purposes of—
+
+- (a) collecting reliable and accurate information for fisheries research, fisheries management, and fisheries enforcement:
+- (b) collecting reliable and accurate information about vessel safety and employment on fishing vessels:
+- (c) collecting reliable and accurate information about compliance with maritime rules relating to pollution and the discharge of waste material from vessels.
 
 (2) The chief executive may appoint any person to be an observer for the purposes of the observer programme under subsection (1), and an observer so appointed has all the powers of an observer under [sections 225](#DLM398670) and [227](#DLM398672).
 
-(3) The chief executive may place any observer appointed under this section on any vessel to observe fishing and the transhipment, transportation, and landing of fish, aquatic life, or seaweed.
+(3) The chief executive may place any observer appointed under this section on any vessel to—
 
-(4) An observer may collect any information on fisheries resources, fishing (including catch and effort information), the effect of fishing on the aquatic environment, and the transportation of fish, aquatic life, or seaweed, including—
+- (a) observe fishing and the transhipment, transportation, and landing of fish, aquatic life, or seaweed; and
+- (b) collect reliable and accurate information specified in subsection (1).
+
+(4) An observer may collect any information on fisheries resources, fishing (including catch and effort information), the effect of fishing on the aquatic environment, and the transportation of fish, aquatic life, or seaweed, or on any other matter, including—
 
 - (a) the species, quantity, size, age, and condition of fish, aquatic life, or seaweed taken:
 - (b) the methods by which, the areas in which, and the depths at which, fish, aquatic life, or seaweed are taken:
 - (c) the effects of fishing methods on fish, aquatic life, seaweed, and the aquatic environment (including seabirds and protected species):
-- (d) all aspects of the operation of any vessel:
-- (e) processing, transportation, transhipment, storage, or disposal of any fish, aquatic life, or seaweed:
-- (f) any other matter that may assist the chief executive or the Minister to obtain, analyse, or verify information for the purposes of fisheries research, fisheries management, and fisheries enforcement.
+- (d) all aspects of the operation of any vessel (including any matter relating to vessel safety, the employment of any person on the vessel, or maritime rules relating to pollution and the discharge of waste material from vessels):
+- (e) processing, transportation, transhipment, storage, or disposal of any fish, aquatic life, seaweed, waste, or any other matter:
+- (f) any other matter that may assist the chief executive or the Minister to obtain, analyse, or verify information for the purposes of fisheries research, fisheries management, and fisheries enforcement:
+- (g) any other matter that may assist any person, department, or agency with statutory responsibilities for vessel safety, employment matters, or maritime rules relating to pollution and the discharge of waste material from vessels to obtain, analyse, or verify information relevant to those responsibilities.
 
 (5) No fishery officer or any person with the powers of a fishery officer shall be appointed under subsection (2).
 
 (6) No person shall be deemed to be employed in the service of the Crown by reason of that person having been appointed as an observer.
 
 1983 No 14 [ss 67C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [67D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1986 No 34 s 13(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 223(1): replaced, on 8 August 2014, by [section 11(1)](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794443) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 223(3): replaced, on 8 August 2014, by [section 11(2)](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794443) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 223(4): amended, on 8 August 2014, by [section 11(3)](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794443) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 223(4)(d): amended, on 8 August 2014, by [section 11(4)](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794443) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 223(4)(e): amended, on 8 August 2014, by [section 11(5)](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794443) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 223(4)(g): inserted, on 8 August 2014, by [section 11(6)](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794443) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+
+</details>
 
 <a id="DLM398668"></a>
 
@@ -9659,6 +9767,8 @@ The production by a fishery officer, honorary fishery officer, or examiner of a 
 - (b) have access to any fish, aquatic life, or seaweed (including seabirds and protected species) on board the vessel:
 - (c) have access to the bridge and the navigation and communications equipment of the vessel:
 - (d) have access to the logs and records of the vessel, whether required to be carried and maintained by or under this Act or otherwise:
+- (da) have access to any safety equipment and to any document concerning the manufacture or operation of the equipment:
+- (db) have access to any person engaged or employed to do work on the vessel so that, if the observer so wishes, the observer may discuss with that person any matter concerning his or her engagement or employment on the vessel:
 - (e) receive and transmit messages and communicate with the shore and other vessels:
 - (f) take, measure, and retain samples or whole specimens of any fish, aquatic life, seaweed, or any seabird or protected species caught:
 - (g) store samples and whole specimens on the vessel, including samples and whole specimens held in the vessel's freezing facilities.
@@ -9669,6 +9779,13 @@ The production by a fishery officer, honorary fishery officer, or examiner of a 
 - (b) hinders or prevents the observer exercising those powers.
 
 1983 No 14 [s 67F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1986 No 34 s 13(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 225(1)(da): inserted, on 8 August 2014, by [section 12](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794444) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 225(1)(db): inserted, on 8 August 2014, by [section 12](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794444) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+
+</details>
 
 <a id="DLM398671"></a>
 
@@ -9705,6 +9822,18 @@ the master of the vessel or, in the case of transhipment, the master of each ves
 (4) Every person commits an offence and is liable to the penalty set out in [section 252(3)](#DLM398820) who contravenes or fails to comply with subsection (1).
 
 1983 No 14 [s 67H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1990 No 29 [s 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)
+
+<a id="DLM6242512"></a>
+
+#### 227A Installation and maintenance of equipment on vessels may be required
+
+The chief executive may require, in relation to any vessel, that specified equipment to observe fishing and transportation be installed and maintained on the vessel in accordance with regulations made under [section 297(1)(ca)](#DLM399599).
+
+<details><summary>Amendment history</summary>
+
+- Section 227A: inserted, on 8 August 2014, by [section 13](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794445) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+
+</details>
 
 <a id="DLM398673"></a>
 
@@ -10242,6 +10371,7 @@ If it is provided in this Act that any presumption is to apply in respect of any
 - (e) [section 97(11)](#DLM396952) (breach of condition on special permit):
 - (f) [section 103(7)](#DLM396970) (using unregistered vessel):
 - (g) [section 105(6)](#DLM396982) (using unregistered vessel for transporting fish):
+- (ga) [section 106A(10)](#DLM6241305) (using vessel while consent to registration suspended):
 - (h) [section 107(9)](#DLM396987) (failure to notify chief executive):
 - (ha) [section 186A(8)](#DLM397974) or [section 186B(7)](#DLM397977) (contravention, other than by individual for purposes other than sale, of notice closing area or prohibiting or restricting fishing methods):
 - (hb) [section 113J(2)](#DLM397345) (breach of condition on high seas fishing permit):
@@ -10291,6 +10421,7 @@ If it is provided in this Act that any presumption is to apply in respect of any
 - Section 252(3)(o): added on 1 October 2001, by [section 58(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39978) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(3)(p): added on 1 October 2001, by [section 58(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39978) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(3)(q): added on 1 October 2001, by [section 58(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39978) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 252(5)(ga): inserted, on 8 August 2014, by [section 6](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794419) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 252(5)(h): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(5)(ha): inserted, on 1 October 2001, by [section 21(2)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427255) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 252(5)(ha): amended, on 1 October 2004, by [section 47(1)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310925) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
@@ -10867,12 +10998,14 @@ The cost recovery principles under this Part are as follows:
 - (a) if a conservation service or fisheries service is provided at the request of an identifiable person, that person must pay a fee for the service:
 - (b) costs of conservation services or fisheries services provided in the general public interest, rather than in the interest of an identifiable person or class of person, may not be recovered:
 - (c) costs of conservation services or fisheries services provided to manage or administer the harvesting or farming of fisheries resources must, so far as practicable, be attributed to the persons who benefit from harvesting or farming the resources:
+- (ca) costs of fisheries services relating to any observer performing or exercising a function, duty, or power in accordance with the observer programme must, so far as practicable, be attributed to the persons who benefit from those services:
 - (d) costs of conservation services or fisheries services provided to avoid, remedy, or mitigate a risk to, or an adverse effect on, the aquatic environment or the biological diversity of the aquatic environment must, so far as practicable, be attributed to the persons who caused the risk or adverse effect:
 - (e) the Crown may not recover under this Part the costs of services provided by an approved service delivery organisation under [Part 15A](#DLM399502).
 
 <details><summary>Amendment history</summary>
 
 - Section 262: substituted, on 1 February 2001, by [section 63](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40301) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 262(ca): inserted, on 8 August 2014, by [section 14](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794447) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 
 </details>
 
@@ -12354,7 +12487,7 @@ An auditor must, before disclosing information to the Minister under [section 29
   - (xiii) regulating the methods by, or the circumstances under which, fish, aquatic life, or seaweed may be held, stored, conveyed, or identified, including the use of any containers, marks, or labels:
 - (b) *\[Repealed\]*
 - (c) providing for the issue, refusal, renewal, suspension, revocation, surrender, or modification of licences to receive fish, aquatic life, or seaweed by the chief executive, and the imposing of conditions on such licences, whether by the chief executive or otherwise, for persons who wish to act as fish receivers and to purchase or otherwise acquire or be in possession, in prescribed circumstances, of fish, aquatic life, or seaweed taken for the purpose of sale:
-- (ca) requiring the installation and maintenance of equipment to monitor fishing or transportation and the payment of any associated prescribed fees and charges:
+- (ca) prescribing requirements or matters relating to the installation and maintenance of equipment (including electronic equipment) to observe fishing or transportation, and to the payment of any associated prescribed fees and charges:
 - (d) requiring, or authorising the chief executive to require,—
   - (i) any applicant for any licence, permit, approval, or other authority under this Act; or
   - (ii) the holder of any such authority—
@@ -12389,6 +12522,11 @@ An auditor must, before disclosing information to the Minister under [section 29
   - (iii) the persons liable to pay the fees or charges:
   - (iv) the circumstances in which the Minister or the chief executive may remit or waive payment of the whole or any part of the fees or charges:
 - (ma) without limiting paragraph (m), prescribing fees and charges payable under this Act in respect of the functions of the chief executive in relation to aquaculture activities or proposed aquaculture activities in the coastal marine area:
+- (mb) without limiting paragraph (m), prescribing fees and charges payable under this Act in respect of the functions of observers, including regulations—
+  - (i) authorising the chief executive to determine the amount payable in individual cases within the minimum and maximum amounts or rates prescribed in the regulations:
+  - (ii) prescribing different amounts or rates in respect of different areas or classes of vessels:
+  - (iii) specifying the period in respect of which fees and charges are payable, which period may begin when the observer is available to board the vessel concerned while it is waiting in port:
+  - (iv) specifying the method by which the amount payable in any case is to be determined:
 - (n) creating offences in respect of the contravention of, or non-compliance with, any regulations made under this Act; and providing for the imposition of fines not exceeding $100,000, including the imposition of different fines in respect of a first offence, a second offence, and subsequent offences:
 - (na) prescribing infringement offences against this Act (which offences may not be offences of taking or possession of fish by a commercial fisher):
 - (nb) prescribing the form of infringement notices and infringement offence reminder notices:
@@ -12422,13 +12560,14 @@ An auditor must, before disclosing information to the Minister under [section 29
 <details><summary>Amendment history</summary>
 
 - Section 297(1)(b): repealed, on 1 October 2004, by [section 55(1)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310934) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 297(1)(ca): inserted, on 1 May 2001, by [section 26(1)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41971) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 297(1)(ca): replaced, on 8 August 2014, by [section 15(1)](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794448) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 297(1)(ga): inserted, on 9 September 1999, by [section 66(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40366) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(ha): inserted, on 1 October 2004, by [section 55(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310934) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 297(1)(hb): inserted, on 1 October 2004, by [section 55(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310934) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 297(1)(i)(iii): substituted, on 9 September 1999, by [section 66(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40366) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(m): substituted, on 9 September 1999, by [section 66(3)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40366) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(ma): inserted, on 1 October 2011, by [section 25](../2011/68-fisheries-amendment-act-2011.md#DLM3960771) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 297(1)(mb): inserted, on 8 August 2014, by [section 15(2)](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794448) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 297(1)(na): inserted, on 9 September 1999, by [section 66(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40366) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(nb): inserted, on 9 September 1999, by [section 66(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40366) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(nb): amended, on 1 October 2004, by [section 55(3)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310934) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
@@ -12958,9 +13097,9 @@ after consulting with such persons or organisations as the Minister considers ar
 
 (1) The Acts specified in [Schedule 12](#DLM402092) are hereby amended in the manner indicated in that schedule.
 
-(2) The amendments set out in [Part 1](#DLM402093) of Schedule 12 shall be deemed to have come into force on 1 July 1995.
+(2) The amendments set out in [Part 1](#DLM2730456) of Schedule 12 shall be deemed to have come into force on 1 July 1995.
 
-(3) The amendments set out in [Part 2](#DLM402096) of Schedule 12 shall be deemed to have come into force on 1 October 1995.
+(3) The amendments set out in [Part 2](#DLM2730458) of Schedule 12 shall be deemed to have come into force on 1 October 1995.
 
 (4) The remaining parts of [Schedule 12](#DLM402092) shall come into force on 1 or more dates appointed under [section 1(2)](#DLM394196).
 
@@ -13824,13 +13963,13 @@ Every consent granted under [section 28W(3)](https://github.com/joshmcarthur/nz-
 
 #### 367 Allocation of jack mackerel quota
 
-(1) Each person named in the first column of [Part 1](#DLM402011) of Schedule 9 is hereby allocated the amount of individual transferable quota for jack mackerel stated in the third column of that schedule opposite that person's name.
+(1) Each person named in the first column of [Part 1](#DLM3210001) of Schedule 9 is hereby allocated the amount of individual transferable quota for jack mackerel stated in the third column of that schedule opposite that person's name.
 
-(2) Each person named in the first column of [Part 2](#DLM402014) of Schedule 9 is hereby allocated the amount of individual transferable quota for jack mackerel stated in the third column of that schedule opposite that person's name.
+(2) Each person named in the first column of [Part 2](#DLM3210003) of Schedule 9 is hereby allocated the amount of individual transferable quota for jack mackerel stated in the third column of that schedule opposite that person's name.
 
-(3) The allocations referred to in subsection (1) relate to a quota management area comprising the areas described as fishery management areas 1 and 2 in [Part 1](#DLM401197) of Schedule 1.
+(3) The allocations referred to in subsection (1) relate to a quota management area comprising the areas described as fishery management areas 1 and 2 in [Part 1](#DLM3209636) of Schedule 1.
 
-(4) The allocations referred to in subsection (2) relate to a quota management area comprising the areas described as fishery management areas 3, 4, 5, and 6 in [Part 1](#DLM401197) of Schedule 1.
+(4) The allocations referred to in subsection (2) relate to a quota management area comprising the areas described as fishery management areas 3, 4, 5, and 6 in [Part 1](#DLM3209636) of Schedule 1.
 
 (5) Notwithstanding the [Fisheries (Jack Mackerel Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice (No 2) 1987](../../../secondary-legislation/pco-drafted/1987/327-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md#DLM122061) or any entitlement that, immediately before the commencement of this section, existed in respect of jack mackerel quota to which that notice related, no person is entitled to be allocated individual transferable quota for jack mackerel quota in any quota management area referred to in subsection (3) or subsection (4) unless the allocation is authorised by this section.
 
@@ -13840,7 +13979,7 @@ Every consent granted under [section 28W(3)](https://github.com/joshmcarthur/nz-
 
 (1) On the commencement of this section, Nelson-Marlborough dredge oysters shall become subject to the quota management system under [Part 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983.
 
-(2) Each person named in the first column of [Part 3](#DLM402018) of Schedule 9 is hereby allocated the amount of individual transferable quota for dredge oysters stated in the third column of that schedule opposite that person's name.
+(2) Each person named in the first column of [Part 3](#DLM3210005) of Schedule 9 is hereby allocated the amount of individual transferable quota for dredge oysters stated in the third column of that schedule opposite that person's name.
 
 (3) The initial total allowable commercial catch for Nelson-Marlborough dredge oysters shall be 505 tonnes.
 
@@ -13908,7 +14047,7 @@ Every consent granted under [section 28W(3)](https://github.com/joshmcarthur/nz-
 
 (1) On the commencement of this section, Northland scallops shall become subject to the quota management system under [Part 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983.
 
-(2) Each person named in the first column of [Part 4](#DLM402021) of Schedule 9 is hereby allocated the amount of individual transferable quota for Northland scallops stated in the third column of that schedule opposite that person's name.
+(2) Each person named in the first column of [Part 4](#DLM3210007) of Schedule 9 is hereby allocated the amount of individual transferable quota for Northland scallops stated in the third column of that schedule opposite that person's name.
 
 (3) The initial total allowable commercial catch for Northland scallops shall be 188.561 tonnes.
 
@@ -13935,11 +14074,11 @@ Every consent granted under [section 28W(3)](https://github.com/joshmcarthur/nz-
 
 (1) On 1 October 1999, pale ghost shark becomes subject to the quota management system under [Part 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983.
 
-(2) Each person named in column 1 of [Part 6](#DLM402027) of Schedule 9 is allocated the amount of individual transferable quota for pale ghost shark set out in column 3 of that schedule opposite that person's name, and those allocations apply to pale ghost shark in quota management area GSP1 (which comprises the areas described as Fishery Management Areas 1, 2, 3, 4, and 10 in [Part 1](#DLM401197) of Schedule 1).
+(2) Each person named in column 1 of [Part 6](#DLM3210009) of Schedule 9 is allocated the amount of individual transferable quota for pale ghost shark set out in column 3 of that schedule opposite that person's name, and those allocations apply to pale ghost shark in quota management area GSP1 (which comprises the areas described as Fishery Management Areas 1, 2, 3, 4, and 10 in [Part 1](#DLM3209636) of Schedule 1).
 
-(3) Each person named in column 1 of [Part 7](#DLM402031) of Schedule 9 is allocated the amount of individual transferable quota for pale ghost shark set out in column 3 of that schedule opposite that person's name, and those allocations apply to pale ghost shark in quota management area GSP5 (which comprises the areas described as fishery management areas 5 and 6 in [Part 1](#DLM401197) of Schedule 1).
+(3) Each person named in column 1 of [Part 7](#DLM3210011) of Schedule 9 is allocated the amount of individual transferable quota for pale ghost shark set out in column 3 of that schedule opposite that person's name, and those allocations apply to pale ghost shark in quota management area GSP5 (which comprises the areas described as fishery management areas 5 and 6 in [Part 1](#DLM3209636) of Schedule 1).
 
-(4) Each person named in column 1 of [Part 8](#DLM402035) of Schedule 9 is allocated the amount of individual transferable quota for pale ghost shark set out in column 3 of that schedule opposite that person's name, and those allocations apply to pale ghost shark in quota management area GSP7 (which comprises the areas described as fishery management areas 7, 8, and 9 in [Part 1](#DLM401197) of Schedule 1).
+(4) Each person named in column 1 of [Part 8](#DLM3210013) of Schedule 9 is allocated the amount of individual transferable quota for pale ghost shark set out in column 3 of that schedule opposite that person's name, and those allocations apply to pale ghost shark in quota management area GSP7 (which comprises the areas described as fishery management areas 7, 8, and 9 in [Part 1](#DLM3209636) of Schedule 1).
 
 (5) Despite any other enactment, no person is entitled to be allocated individual transferable quota for pale ghost shark unless the allocation is authorised by this section.
 
@@ -13967,13 +14106,13 @@ Every consent granted under [section 28W(3)](https://github.com/joshmcarthur/nz-
 
 #### 369C Allocation of quota for southern blue whiting in quota management areas SBW6A, SBW6B, SBW6I, and SBW6R
 
-(1) Each person named in column 1 of [Part 9](#DLM402039) of Schedule 9 is allocated the amount of individual transferable quota for southern blue whiting set out in column 3 of that schedule opposite that person's name, and those allocations apply to southern blue whiting in quota management area SBW6A.
+(1) Each person named in column 1 of [Part 9](#DLM3210015) of Schedule 9 is allocated the amount of individual transferable quota for southern blue whiting set out in column 3 of that schedule opposite that person's name, and those allocations apply to southern blue whiting in quota management area SBW6A.
 
-(2) Each person named in column 1 of [Part 10](#DLM402043) of Schedule 9 is allocated the amount of individual transferable quota for southern blue whiting set out in column 3 of that schedule opposite that person's name, and those allocations apply to southern blue whiting in quota management area SBW6B.
+(2) Each person named in column 1 of [Part 10](#DLM3210017) of Schedule 9 is allocated the amount of individual transferable quota for southern blue whiting set out in column 3 of that schedule opposite that person's name, and those allocations apply to southern blue whiting in quota management area SBW6B.
 
-(3) Each person named in column 1 of [Part 11](#DLM402047) of Schedule 9 is allocated the amount of individual transferable quota for southern blue whiting set out in column 3 of that schedule opposite that person's name, and those allocations apply to southern blue whiting in quota management area SBW6I.
+(3) Each person named in column 1 of [Part 11](#DLM3210019) of Schedule 9 is allocated the amount of individual transferable quota for southern blue whiting set out in column 3 of that schedule opposite that person's name, and those allocations apply to southern blue whiting in quota management area SBW6I.
 
-(4) Each person named in column 1 of [Part 12](#DLM402051) of Schedule 9 is allocated the amount of individual transferable quota for southern blue whiting set out in column 3 of that schedule opposite that person's name, and those allocations apply to southern blue whiting in quota management area SBW6R.
+(4) Each person named in column 1 of [Part 12](#DLM3210021) of Schedule 9 is allocated the amount of individual transferable quota for southern blue whiting set out in column 3 of that schedule opposite that person's name, and those allocations apply to southern blue whiting in quota management area SBW6R.
 
 (5) Despite any other enactment, no person is entitled to be allocated individual transferable quota for southern blue whiting in any of quota management areas SBW6A, SBW6B, SBW6I, and SBW6R unless the allocation is authorised by this section.
 
@@ -14276,7 +14415,7 @@ If a commercial fisher has quota allocated to the fisher under [section 369C](#D
 
 (3) The total allowable commercial catch and annual catch entitlement for green-lipped mussel in quota management area 9 are to be expressed in greenweight.
 
-(4) In this section, the reference to quota management area 9 is a reference to the fishery management area 9 described in [Part 1](#DLM401197) of Schedule 1.
+(4) In this section, the reference to quota management area 9 is a reference to the fishery management area 9 described in [Part 1](#DLM3209636) of Schedule 1.
 
 (5) Each person named in the first column of [Schedule 15](#DLM403204) is allocated the amount of quota shares for green-lipped mussel in quota management area 9 set out in the third column of that schedule opposite that person's name.
 
@@ -18266,13 +18405,13 @@ All that area of New Zealand fisheries waters enclosed by a line—
 
 ##### Scampi quota management area 6A—Auckland Islands
 
-All that area of New Zealand fisheries waters within fishery management area 6—Sub-Antarctic in [Part 1](#DLM401197) of Schedule 1 of the Fisheries Act 1996 that surround the Auckland Islands within an area bounded by latitude 49°00′S in the north, and a line from 52°00′S and 164°30′E to 51°30′S and 168°30′E in the south and by line of longitude at 164°30′E in the west and 168°30′E in the east.
+All that area of New Zealand fisheries waters within fishery management area 6—Sub-Antarctic in [Part 1](#DLM3209636) of Schedule 1 of the Fisheries Act 1996 that surround the Auckland Islands within an area bounded by latitude 49°00′S in the north, and a line from 52°00′S and 164°30′E to 51°30′S and 168°30′E in the south and by line of longitude at 164°30′E in the west and 168°30′E in the east.
 
 <a id="DLM3210032"></a>
 
 ##### Scampi quota management area 6B—Part Sub-Antarctic
 
-All that area of New Zealand fisheries waters within fishery management area 6—Sub-Antarctic in [Part 1](#DLM401197) of Schedule 1 of the Fisheries Act 1996, excluding scampi quota management area 6A.
+All that area of New Zealand fisheries waters within fishery management area 6—Sub-Antarctic in [Part 1](#DLM3209636) of Schedule 1 of the Fisheries Act 1996, excluding scampi quota management area 6A.
 
 <a id="DLM402888"></a>
 
@@ -18661,13 +18800,15 @@ This is a reprint of the Fisheries Act 1996 that incorporates all the amendments
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794400) (2014 No 60)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
