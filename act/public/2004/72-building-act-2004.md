@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 8 August 2014
 
 **Assent:** 24 August 2004
 
@@ -3124,6 +3124,22 @@ An application for a certificate of acceptance must—
 (2) A certificate of acceptance may, if a territorial authority inspected the building work, be qualified to the effect that only parts of the building work were able to be inspected.
 
 (3) A territorial authority's liability for the issue of a certificate of acceptance is limited to the same extent that the territorial authority was able to inspect the building work in question.
+
+<a id="DLM6236601"></a>
+
+#### 99AA Withholding certificate of acceptance
+
+If a territorial authority grants an application for a certificate of acceptance but withholds the certificate under [section 208](../2002/84-local-government-act-2002.md#DLM173850) of the Local Government Act 2002, the territorial authority must give the applicant written notice of—
+
+- (a) the grant of the application; and
+- (b) the withholding of the certificate; and
+- (c) the development contribution required to be paid or made before the certificate will be issued.
+
+<details><summary>Amendment history</summary>
+
+- Section 99AA: inserted, on 8 August 2014, by [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM1220566"></a>
 
@@ -6273,6 +6289,8 @@ An authorised officer must,—
 - Section 229: repealed, on 28 November 2013, by [section 55](../2013/100-building-amendment-act-2013.md#DLM3957620) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM307880"></a>
 
@@ -11664,6 +11682,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government Act 2002 Amendment Act 2014 (2014 No 55): [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
