@@ -9,11 +9,21 @@ assent: "1992-11-26"
 
 # Legislature Amendment Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/106-legislature-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/106-legislature-amendment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/106-legislature-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/106/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/106-legislature-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/106-legislature-amendment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/106-legislature-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/106/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 August 2014
 
 **Assent:** 26 November 1992
 
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
 This Act is administered in the Office of the Clerk of the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Legislature Amendment Act 1992: repealed, on 8 August 2014, by [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
+
+</details>
 
 An Act to amend The [Legislature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/101-legislature-act-1908.md)
 
@@ -66,3 +76,17 @@ This Act binds the Crown.
 (2) Where, in any proceedings, the defendant produces the documents required by subsection [(1)](#DLM281431) of this section, the Court shall immediately stay the proceedings, and the proceedings shall be deemed to be finally determined by virtue of this section.
 
 1954 No 46 s 19; Parliamentary Papers Act 1840, s 1 (UK)
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Legislature Amendment Act 1992 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Parliamentary Privilege Act 2014 (2014 No 58): [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md)
