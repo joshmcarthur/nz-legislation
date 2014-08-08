@@ -9,9 +9,9 @@ assent: "2012-09-03"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 8 August 2014
 
 **Assent:** 3 September 2012
 
@@ -59,9 +59,9 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 (1) This section is a guide to the overall scheme and effect of this Act, but does not affect the interpretation or application of the other provisions of this Act.
 
-**[Part 1](#DLM3955433)**
+**Part 1**
 
-(2) [Subpart 1](#DLM3955434)—
+(2) Subpart 1—
 
 - (a) defines terms used in the Act; and
 - (b) provides that the Act binds the Crown; and
@@ -78,7 +78,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - (a) the Minister's power to direct the EPA in relation to certain powers, duties, or functions exercised or performed by the EPA; and
 - (b) the EPA's power to delegate its decision-making function in relation to applications for marine consents to a committee or a board of inquiry hearing a resource consent application in relation to the same cross-boundary activity.
 
-**[Part 2](#DLM4464009)**
+**Part 2**
 
 (5) [Part 2](#DLM4464009) sets out the duties and restrictions imposed by this Act, including,—
 
@@ -88,7 +88,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - (d) in [section 25](#DLM4312104), a duty on every person to avoid, remedy, or mitigate the adverse effects of their activities on the environment and a duty to provide sufficient training, supervision, and resources to their employees to ensure compliance with the Act; and
 - (e) clarification in [section 26](#DLM4312105) that compliance with the Act does not mean a person need not comply with other legal requirements and vice versa.
 
-**[Part 3](#DLM3956169)**
+**Part 3**
 
 (6) [Subpart 1](#DLM3956170) provides for the making of regulations—
 
@@ -107,7 +107,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 (9) [Subpart 3](#DLM3956244) sets out the process for applying for consent for an activity that straddles the boundary between the territorial sea and the exclusive economic zone, including a cross-boundary activity that includes a matter of national significance.
 
-**[Part 4](#DLM3956276)**
+**Part 4**
 
 (10) [Subpart 1](#DLM3956277) provides for objections to the EPA and appeals to the High Court on a question of law.
 
@@ -118,7 +118,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - (c) offences and penalties under [sections 132](#DLM3956311) and [133](#DLM3956312); and
 - (d) the appointment of enforcement officers under [section 138](#DLM3956320) and their powers.
 
-**[Part 5](#DLM3956328)**
+**Part 5**
 
 (12) [Subpart 1](#DLM3956329) deals with miscellaneous matters, including—
 
@@ -422,6 +422,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - (e) [Fiordland (Te Moana o Atawhenua) Marine Management Act 2005](../2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md#DLM341225):
 - (f) [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191):
 - (g) [Hauraki Gulf Marine Park Act 2000](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM52557):
+- (ga) [Kaikōura (Te Tai o Marokura) Marine Management Act 2014](../2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851200):
 - (h) [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102):
 - (i) [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110):
 - (j) [Marine Reserves Act 1971](../1978/80-marine-mammals-protection-act-1978.md#DLM25110):
@@ -429,6 +430,12 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - (l) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (m) [Submarine Cables and Pipelines Protection Act 1996](../1996/22-submarine-cables-and-pipelines-protection-act-1996.md#DLM375802):
 - (n) [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813).
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2)(ga): inserted, on 8 August 2014, by [section 30](../2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5869200) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+
+</details>
 
 <a id="DLM3956143"></a>
 
@@ -3926,6 +3933,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59): [section 30](../2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5869200)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
