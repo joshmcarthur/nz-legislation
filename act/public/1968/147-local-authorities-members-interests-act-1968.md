@@ -9,9 +9,9 @@ assent: "1968-12-18"
 
 # Local Authorities (Members' Interests) Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2014-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2014
+**Version as at:** 8 August 2014
 
 **Assent:** 18 December 1968
 
@@ -323,7 +323,7 @@ The Auditor-General shall, either on investigation following receipt of a compla
 
 #### 9 Repeals, revocations, and amendment
 
-(1) The enactments specified in [Schedule 2](#DLM390631) are hereby repealed.
+(1) The enactments specified in [Schedule 2](#DLM3220292) are hereby repealed.
 
 (2) The orders specified in [Schedule 3](#DLM390634) are hereby revoked.
 
@@ -377,6 +377,8 @@ The Auditor-General shall, either on investigation following receipt of a compla
 |  |  |
 | Licensing Trusts | Sale of Liquor Act 1989 (1989 No 63) |
 |  |  |
+| Local boards | Local Government Act 2002 (2002 No 84) and Local Government (Auckland Council) Act 2009 (2009 No 32) |
+|  |  |
 | Nassella Tussock Boards | Noxious Plants Act 1978 (1978 No 15): Part 2 |
 |  |  |
 | Pest Destruction Boards | Agricultural Pests Destruction Act 1967 (1967 No 147) |
@@ -406,6 +408,7 @@ The Auditor-General shall, either on investigation following receipt of a compla
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1: amended, on 8 August 2014, by [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Schedule 1 Part 1: amended, on 30 April 2014, by [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375) of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
 - Schedule 1 Part 1: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Schedule 1 Part 1: amended, on 25 October 2001, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
@@ -855,6 +858,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government Act 2002 Amendment Act 2014 (2014 No 55): [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315)
 
 Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1):[section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375)
 
