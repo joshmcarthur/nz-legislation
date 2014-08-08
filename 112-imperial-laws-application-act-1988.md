@@ -9,15 +9,15 @@ assent: "1988-07-28"
 
 # Imperial Laws Application Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/112-imperial-laws-application-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/112-imperial-laws-application-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/112-imperial-laws-application-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/112/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/112-imperial-laws-application-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/112-imperial-laws-application-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/112-imperial-laws-application-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/112/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 8 August 2014
 
 **Assent:** 28 July 1988
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -143,7 +143,7 @@ The English Laws Act 1908 is hereby repealed.
 
 (1627) 3 Cha 1, c 1—Petition of Right.
 
-(1688) 1 Will and Mar, Sess 2, c 2—[Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992): the Title and Preamble, [section 1](../../imperial/1688/2-bill-of-rights-1688.md#DLM11115) \[as amended by section 62 of the Juries Act 1825 (6 Geo 4, c 50)\], and [section 2](../../imperial/1688/2-bill-of-rights-1688.md#DLM11119).
+(1688) 1 Will and Mar, Sess 2, c 2—[Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992): the Title and Preamble, [section 1](../../imperial/1688/2-bill-of-rights-1688.md#DLM11115) \[the ninth article of which must be taken to have, in addition to any other operation, the effect specified in [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014, and as amended by section 62 of the Juries Act 1825 (6 Geo 4, c 50)\], and [section 2](../../imperial/1688/2-bill-of-rights-1688.md#DLM11119).
 
 (1700) 12 and 13 Will 3, c 2—[Act of Settlement 1700](../../imperial/1700/2-act-of-settlement-1700.md#DLM11130): the Title and Preamble, [section 1](../../imperial/1700/2-act-of-settlement-1700.md#DLM11137), [section 2](../../imperial/1700/2-act-of-settlement-1700.md#DLM11138) \[as amended by the [Accession Declaration Act 1910](../../imperial/1910/29-accession-declaration-act-1910.md#DLM12649) (10 Edw 7 and 1 Geo 5, c 29)\], and [section 3](../../imperial/1700/2-act-of-settlement-1700.md#DLM11140) \[omitting all the words after the words “the Church of England as by law established”\].
 
@@ -215,6 +215,7 @@ The English Laws Act 1908 is hereby repealed.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Constitutional enactments: (1688) 1 Will and Mar, Sess 2, c 2—Bill of Rights 1688: amended, on 8 August 2014, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
 - Schedule 1 Enactments relating to habeas corpus: (1640) 16 Cha 1, c 10—Habeas Corpus Act 1640: section 6 repealed, on 26 May 2001, by [section 22(2)](../2001/31-habeas-corpus-act-2001.md#DLM92209) of the Habeas Corpus Act 2001 (2001 No 31).
 - Schedule 1 Enactments relating to habeas corpus: (1679) 31 Cha 2, c 2—Habeas Corpus Act 1679: sections 1–11 repealed, on 26 May 2001, by [section 22(2)](../2001/31-habeas-corpus-act-2001.md#DLM92209) of the Habeas Corpus Act 2001 (2001 No 31).
 - Schedule 1 Enactments relating to habeas corpus: (1816) 56 Geo 3, c 100—Habeas Corpus Act 1816 repealed, on 26 May 2001, by [section 22(2)](../2001/31-habeas-corpus-act-2001.md#DLM92209) of the Habeas Corpus Act 2001 (2001 No 31).
@@ -336,13 +337,15 @@ This is a reprint of the Imperial Laws Application Act 1988 that incorporates al
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Parliamentary Privilege Act 2014 (2014 No 58): [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
