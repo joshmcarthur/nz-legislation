@@ -9,15 +9,15 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) Â· [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) Â· [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) Â· [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2013-11-01/) Â· [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) Â· [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) Â· [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) Â· [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2014-08-08/) Â· [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2013
+**Version as at:** 8 August 2014
 
 **Assent:** 22 September 2009
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -300,45 +300,34 @@ A local board must be established for each local board area for the purposes ofâ
 
 (1A) The number of members for each local board may be altered in either of the following ways, but must at all times be no fewer than 5 and no more than 12 members:
 
-- (a) as a consequence of a review carried out by the Council under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) and [section 103](#DLM3338692) of this Act:
-- (b) as part of a local government reorganisation under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) and [section 13A](#DLM3336410) of this Act.
+- (a) as a consequence of a review carried out by the Council under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300):
+- (b) as part of a local government reorganisation under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
 (2) Members of a local boardâ€”
 
 - (a) must be elected in accordance with the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300); and
 - (b) must elect a chairperson from among themselves using one of the systems of voting set out in [clause 25(3) and (4)](../2002/84-local-government-act-2002.md#DLM175686) of Schedule 7 of the Local Government Act 2002.
 
-(3) [Sections 88A to 88F](../2001/35-local-electoral-act-2001.md#DLM94710) of the Local Electoral Act 2001 apply if, at any election, a person is declared to be elected as a member of the Auckland Council and eitherâ€”
+(3) *\[Repealed\]*
 
-- (a) he or she is already a member of a local board; or
-- (b) he or she is declared to be elected as a member of a local board.
+(4) *\[Repealed\]*
 
-(4) For the purposes of (2)(a) and (3), the Local Electoral Act 2001 and any regulations made under that Act applyâ€”
+(5) *\[Repealed\]*
 
-- (a) with any necessary modifications; and
-- (b) as if any reference in that Act to a community were a reference to a local board area (within the meaning of this Act); and
-- (c) as if any reference in that Act to a community board were a reference to a local board (within the meaning of this Act).
-
-(5) Without limiting subsection (4)(a), a person is a ratepayer elector for a local board area if the address for which the person is registered as a parliamentary elector is outside the local board area andâ€”
-
-- (a) the person is identified in the Council's valuation roll as the sole ratepayer in respect of a rating unit within the local board area; or
-- (b) the person is nominated to be enrolled as a ratepayer elector in respect of a rating unit within the local board area, owned by 1 or more ratepayers, none of whom is qualified as a residential elector within the local board area.
-
-(6) To avoid doubt,â€”
-
-- (a) [sections 19F](../2001/35-local-electoral-act-2001.md#DLM93473) and [19J](../2001/35-local-electoral-act-2001.md#DLM93481) of the Local Electoral Act 2001 do not apply to a local board:
-- (b) [sections 117](../2001/35-local-electoral-act-2001.md#DLM94773) and [117A](../2001/35-local-electoral-act-2001.md#DLM94776) of the Local Electoral Act 2001 apply to a local board.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 11(1): amended, on 1 November 2010, by [section 12(1)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016046) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 11(1A): inserted, on 1 November 2010, by [section 12(2)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016046) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 11(1A)(a): amended, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 11(1A)(b): amended, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 11(1A)(b): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 11(2): substituted, on 1 November 2010, by [section 12(3)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016046) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 11(4): amended, on 1 November 2010, by [section 12(4)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016046) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 11(5): added, on 1 November 2010, by [section 12(5)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016046) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 11(6): added, on 1 November 2010, by [section 12(5)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016046) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 11(6)(a): amended, on 12 December 2012, by [section 4](../2012/108-local-government-auckland-council-amendment-act-2012.md#DLM4990409) of the Local Government (Auckland Council) Amendment Act 2012 (2012 No 108).
+- Section 11(3): repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 11(4): repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 11(5): repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 11(6): repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -364,10 +353,21 @@ A local board must be established for each local board area for the purposes ofâ
 
 (2) A local board is not a local authority, a community board, or a committee of the governing body.
 
-(3) A local board may notâ€”
+(3) A local board does not have separate legal standing from the Auckland Council and therefore, without limitation, may notâ€”
 
 - (a) acquire, hold, or dispose of property; or
-- (b) appoint, suspend, or remove employees.
+- (b) enter into contracts; or
+- (c) appoint, suspend, or remove employees; or
+- (d) commence, or be a party to, or be heard in legal proceedings.
+
+(4) Nothing in this section limits the responsibility of a local board to make the decisions of the Auckland Council that are allocated to it in accordance with [section 16](#DLM2322322).
+
+<details><summary>Amendment history</summary>
+
+- Section 12(3): replaced, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 12(4): inserted, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
 
 <a id="DLM2322318"></a>
 
@@ -395,25 +395,13 @@ A local board must be established for each local board area for the purposes ofâ
 
 #### 13A Local boards may be subject of reorganisation proposal
 
-(1) A reorganisation application may deal with 1 or more of the following matters:
-
-- (a) the establishment of a local board area:
-- (b) the abolition of a local board area:
-- (c) the alteration of the boundaries of a local board area:
-- (d) the union of 2 or more local board areas.
-
-(2) [Sections 24 to 26A](../2002/84-local-government-act-2002.md#DLM171833) and [Schedule 3](../2002/84-local-government-act-2002.md#DLM174270) of the Local Government Act 2002 apply to an application under subsection (1) as if the local board area or areas were the district of a local authority or the districts of local authorities, as the case may be.
-
-(3) To avoid doubt, the Auckland Council remains the affected local authority for the purposes of any application.
-
 <details><summary>Amendment history</summary>
 
-- Section 13A: inserted, on 1 November 2010, by [section 15](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016049) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 13A(1): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
-- Section 13A(2): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
-- Section 13A(3): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 13A: repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
+
+*\[Repealed\]*
 
 ### Decision making
 
@@ -423,7 +411,7 @@ A local board must be established for each local board area for the purposes ofâ
 
 (1) This section sets out the general scheme of [sections 14 to 21](#DLM2322320). These are the provisions of this Act that set out how the Auckland Council, in its capacity as a local authority, makes its decisions. This section is by way of explanation only and does not limit or affect the other provisions of this Act or any other enactment.
 
-(2) Unlike other local authorities, both the governing body and the local boards are responsible and democratically accountable for the decision making of the Auckland Council. Whether responsibility for making any particular decision rests with the governing body or 1 or more or all of the local boards depends on the nature of the decision being made.
+(2) Both the governing body and the local boards are responsible and democratically accountable for the decision making of the Auckland Council. Whether responsibility for making any particular decision rests with the governing body or 1 or more or all of the local boards depends on the nature of the decision being made.
 
 (3) [Section 15](#DLM2322321) sets out the classes of decisions that the governing body must make. [Section 16](#DLM2322322) sets out the classes of decisions that local boards must make. Both sections include a class of decisions in respect of non-regulatory activities of the Council. The governing body allocates responsibility for any particular decision in this class of decisions to either itself or the local boards by applying the principles set out in [section 17](#DLM2322323). The results of the allocation must then be set out in the LTP and annual plans of the Council so that the people of Auckland, and any other persons, can easily determine whether the governing body or a local board is responsible for any particular decision of the Council.
 
@@ -431,6 +419,7 @@ A local board must be established for each local board area for the purposes ofâ
 
 <details><summary>Amendment history</summary>
 
+- Section 14(2): amended, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 14(3): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
@@ -442,7 +431,9 @@ A local board must be established for each local board area for the purposes ofâ
 (1) The governing body is responsible and democratically accountable forâ€”
 
 - (a) the decision making of the Auckland Council in relation to any regulatory responsibility, duty, or power conferred on, or applying to, the Council under this Act or any other enactment (for example, the responsibilities, duties, or powers conferred on, or applying to, a local authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), and the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)); and
-- (b) the decision making of the Auckland Council in relation to the non-regulatory activities of the Auckland Council that are allocated to the governing body in accordance with [section 17](#DLM2322323); and
+- (b) the decision making of the Auckland Council in relation toâ€”
+  - (i) transport networks and infrastructure; and
+  - (ii) any non-regulatory activities of the Auckland Council that are allocated to the governing body in accordance with [section 17](#DLM2322323); and
 - (c) the decision making of the Auckland Council in relation to the establishment and maintenance of capacity to provide, or ensure the provision of, services and facilities (including local activities) by the Auckland Council; and
 - (ca) the decision making of the Auckland Council in relation to the governance of its council-controlled organisations; and
 - (cb) *\[Repealed\]*
@@ -457,6 +448,7 @@ A local board must be established for each local board area for the purposes ofâ
 
 <details><summary>Amendment history</summary>
 
+- Section 15(1)(b): replaced, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 15(1)(ca): inserted, on 1 November 2010, by [section 16](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016051) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 15(1)(cb): repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
@@ -513,23 +505,13 @@ A local board must be established for each local board area for the purposes ofâ
 
 #### 18 Local activities must be identified in LTP and annual plan
 
-(1) The LTP and each annual plan must identify the non-regulatory activities of the Auckland Council for which decision-making responsibility is allocated to local boards under [section 17](#DLM2322323).
-
-(2) For the purposes of [clauses 2 to 5](../2002/84-local-government-act-2002.md#DLM176049) of Schedule 10 of the Local Government Act 2002, the activities must be grouped together (whether in 1 or more groups) separately from any other activity or group of activities of the Council.
-
-(2A) However, each group of activities specified in clause 2(2) of Schedule 10 of the Local Government Act 2002 must be identified separately from any other activities or group of activities.
-
-(3) The matters in subsection (1) must first be identified in the LTP adopted for the period beginning 1 July 2012, and in each subsequent LTP.
-
 <details><summary>Amendment history</summary>
 
-- Section 18 heading: amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 18(1): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 18(2): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 18(2A): inserted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 18(3): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 18: repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2322326"></a>
 
@@ -558,19 +540,18 @@ A local board must be established for each local board area for the purposes ofâ
 - (c) any other factor identified by the Auckland Council as significantly affecting the operational costs of each local board; and
 - (d) the funding amount allocated to each local board under subsection (4).
 
-(6) For the purposes of adopting a funding policy under subsection (1), [section 102](../2002/84-local-government-act-2002.md#DLM172359) of the Local Government Act 2002 applies, with any necessary modifications, and as if the following paragraph were added to subsection (2) of that section:
+(6) For the purposes of adopting a funding policy under subsection (1), [section 102](../2002/84-local-government-act-2002.md#DLM172359) of the Local Government Act 2002 applies with any necessary modifications.
 
-> - (f) a local board's funding policy.
-
-(6A) If the Auckland Council amends its local board's funding policy under [section 93(4)](../2002/84-local-government-act-2002.md#DLM172344) of the Local Government Act 2002, only a significant amendment to the policy is required to be audited in accordance with sections 84(4) and 94 of that Act.
+(6A) If the Auckland Council amends its local board's funding policy under [section 93(4)](../2002/84-local-government-act-2002.md#DLM172344) of the Local Government Act 2002, only a significant amendment to the policy is required to be audited in accordance with sections 93D(4) and [94(1)](../2002/84-local-government-act-2002.md#DLM172346) of that Act.
 
 (7) The Auckland Council must adopt its first policy under this section no later than the date that the LTP for the period commencing 1 July 2012 is adopted.
 
 <details><summary>Amendment history</summary>
 
 - Section 19(1): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 19(6): substituted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 19(6): replaced, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 19(6A): inserted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 19(6A): amended, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 19(7): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
@@ -579,20 +560,13 @@ A local board must be established for each local board area for the purposes ofâ
 
 #### 19A Estimated local board funding allocation must be included in LTP and annual plan
 
-(1) The LTP and each annual plan of the Auckland Council must include the estimated local board funding allocation for each local board for each year to which the plans relate.
-
-(2) The Auckland Council must include its first estimated local board funding allocation under this section in the plans no later than the date that the LTP for the period commencing 1 July 2012 is adopted.
-
-(3) In this section, **local board funding allocation** means the total funds in respect of which a local board has decision-making discretion, allocated in accordance with the Council's local boards funding policy adopted under [section 19](#DLM2322326).
-
 <details><summary>Amendment history</summary>
 
-- Section 19A: inserted, on 1 November 2010, by [section 20](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016055) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 19A heading: amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 19A(1): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 19A(2): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 19A: repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
+
+*\[Repealed\]*
 
 ### Local board plans and agreements
 
@@ -627,7 +601,7 @@ A local board must be established for each local board area for the purposes ofâ
 
 - (a) the local board were a local authority and the local board area were the district of the local authority; and
 - (b) the statement of proposal referred to in subsection (1)(a) of that section required the inclusion ofâ€”
-  - (i) the information that is required by clauses 4 and 5 of Schedule 10 of that Act to be included in the LTPâ€”
+  - (i) the information that is required by [clauses 4](../2002/84-local-government-act-2002.md#DLM3419213) and [5](../2002/84-local-government-act-2002.md#DLM3419214) of Schedule 10 of that Act to be included in the LTPâ€”
     - (A) in relation to local activities; and
     - (B) for the following year; and
   - (ii) a description of any variation from the default levels of service provided for in the local board agreement for the current year; and
@@ -673,7 +647,7 @@ A local board must be established for each local board area for the purposes ofâ
 (2) A local board agreement must set out how the Auckland Council will, in the year to which the agreement relates, reflect the priorities and preferences in the local board's plan in respect ofâ€”
 
 - (a) the local activities to be provided in the local board area:
-- (b) the responsibilities, duties, or powers delegated to the local board by the governing body under [section 31](#DLM2322345):
+- (b) the responsibilities, duties, or powers delegated to the local board by the governing body under clause 36C of Schedule 7 of the Local Government Act 2002:
 - (c) the implementation or enforcement of bylaws made by the Council as a result of a proposal from the local board.
 
 (3) A local board agreement is not required to reflect the priorities and preferences in its local board plan in respect of the matters referred to in subsection (2) to the extent that 1 or more of the following apply:
@@ -688,7 +662,7 @@ A local board must be established for each local board area for the purposes ofâ
 
 - (a) a statement of the intended levels of service provision that specifiesâ€”
   - (i) any performance measures specified in a rule made under [section 261B](../2002/84-local-government-act-2002.md#DLM3415420) of the Local Government Act 2002 for each activity described in [clause 2(2)](../2002/84-local-government-act-2002.md#DLM3419211) of Schedule 10 of that Act; and
-  - (ii) the performance measures that the Auckland Council considers will enable the public to assess the level of service for major aspects of an activity for which performance measures have not been specified under paragraph (a); and
+  - (ii) the performance measures that the Auckland Council considers will enable the public to assess the level of service for major aspects of an activity for which performance measures have not been specified under subparagraph (i); and
   - (iii) the performance target or targets set by the Auckland Council for each performance measure; and
   - (iv) any intended changes to the level of service that was provided in the year before the year to which the agreement relates and the reasons for the change; and
 - (b) a funding impact statement in the form prescribed under the Local Government Act 2002 for inclusion in an annual plan under [clause 20(2)](../2002/84-local-government-act-2002.md#DLM3419246) of Schedule 10; and
@@ -697,7 +671,9 @@ A local board must be established for each local board area for the purposes ofâ
 <details><summary>Amendment history</summary>
 
 - Section 21: substituted, on 1 November 2010, by [section 22](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016063) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 21(2)(b): amended, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 21(5): substituted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 21(5)(a)(ii): amended, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -705,14 +681,11 @@ A local board must be established for each local board area for the purposes ofâ
 
 #### 22 Local board agreements must be included in LTP and annual plan
 
-(1) The LTP and each annual plan of the Auckland Council must include the local board agreement for each local board area.
+(1) For the purposes of consulting on each local board agreement to be included in the LTP, the consultation document adopted under section 93A(1)(a) of the Local Government Act 2002 must include content relating to each agreement.
 
-(2) For the purposes of subsection (1), the Council must prepare a different statement of proposal for the annual plan for each local board area that includes in the draft annual planâ€”
+(2) For the purposes of consulting on each local board agreement to be included in an annual plan, the consultation document adopted under section 82A(3) of the Local Government Act 2002 must include content relating to each agreement.
 
-- (a) the information identified under [section 18](#DLM2322324); and
-- (b) the draft local board agreement for the local board area.
-
-(3) Submissions on each version of the statement of proposal must be considered jointly by the governing body and the relevant local board.
+(3) *\[Repealed\]*
 
 (4) *\[Repealed\]*
 
@@ -720,7 +693,9 @@ A local board must be established for each local board area for the purposes ofâ
 
 - Section 22 heading: amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 22 heading: amended, on 1 November 2010, by [section 23(1)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016065) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 22(1): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 22(1): replaced, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 22(2): replaced, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 22(3): repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 22(4): repealed, on 1 November 2010, by [section 23(2)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016065) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 
 </details>
@@ -731,107 +706,84 @@ A local board must be established for each local board area for the purposes ofâ
 
 (1) Each local board must monitor the implementation of the local board agreement for its local board area.
 
-(2) Each annual report of the Auckland Council must include, in respect of local activities for each local board area, an audited statement thatâ€”
+(2) *\[Repealed\]*
 
-- (a) compares the level of service achieved in relation to the activities with the performance target or targets for the activities (as stated in the local board agreement for that year); and
-- (b) specifies whether any intended changes to the level of service have been achieved; and
-- (c) gives the reasons for any significant variation between the level of service achieved and the intended level of service.
-
-(3) Each local board must comment on the matters included in the annual report under subsection (2) in respect of its local board area and the Council must include those comments in the annual report.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 23(2): substituted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 23(2): repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 23(3): repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
 ### Bylaws
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
 <a id="DLM2322337"></a>
 
 #### 24 Local board may propose bylaw
 
-(1) A local board may propose to the governing body, in writing, that a bylaw be made to apply only in, or in any part of, its local board area.
-
-(2) As soon as practicable after receiving a proposal under subsection (1), the governing body must decide whether the proposed bylaw meets the following requirements:
-
-- (a) the enactment under which the proposed bylaw is to be made authorises the making of the bylaw; and
-- (ab) the proposed bylaw complies with the applicable statutory requirements of that enactment and any other relevant enactment; and
-- (b) the proposed bylaw is not inconsistent with any strategy, policy, plan, or bylaw of the Council; and
-- (c) the proposed bylaw can be implemented and enforced within the local board's budget; and
-- (d) the proposed bylaw will not have any significant effect outside the local board's area.
-
-(3) If the governing body decides that a proposed bylawâ€”
-
-- (a) meets the requirements of subsection (2), it must give written notice of its decision to the local board:
-- (b) does not meet the requirements of subsection (2), it must give written notice of its decision (with reasons) to the local board.
-
 <details><summary>Amendment history</summary>
 
-- Section 24(2)(a): substituted, on 1 November 2010, by [section 24](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016066) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 24(2)(ab): inserted, on 1 November 2010, by [section 24](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016066) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 24: repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2322338"></a>
 
 #### 25 Local board must consult on proposed bylaw
 
-(1) This section applies if a local board has received notice under [section 24(3)(a)](#DLM2322337) from the governing body in respect of a bylaw that the local board has proposed.
-
-(2) The local board must confirm the proposed bylaw using the special consultative procedure within the local board area and, for that purpose, [section 156(1)](../2002/84-local-government-act-2002.md#DLM173404) of the Local Government Act 2002 applies, with any necessary modifications, as if the local board were a local authority and the bylaw were a bylaw being made under that Act.
-
-(3) If, after acting under subsection (2), the local board confirms the proposed bylaw, it must give written notice of its decision to the governing body and the governing body must adopt the bylaw by resolution.
-
-(4) If, after acting under subsection (2), the local board modifies the proposed bylaw, it must give written notice of its decision to the governing body and the governing body mustâ€”
-
-- (a) if satisfied that the proposed bylaw meets the requirements of [section 24(2)](#DLM2322337), adopt the bylaw by resolution; or
-- (b) if not satisfied that the proposed bylaw meets the requirements of [section 24(2)](#DLM2322337), give notice to the local board under section 24(3)(b).
-
-(5) Where the Auckland Council adopts under subsection (3) or (4)(a) a bylaw that is made under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), the requirements of [sections 86](../2002/84-local-government-act-2002.md#DLM172334), [155](../2002/84-local-government-act-2002.md#DLM173401), and [156](../2002/84-local-government-act-2002.md#DLM173404) of that Act are deemed to be satisfied in respect of that bylaw.
-
 <details><summary>Amendment history</summary>
 
-- Section 25(3): amended, on 1 November 2010, by [section 25(1)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016067) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 25(4)(a): amended, on 1 November 2010, by [section 25(2)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016067) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 25(5): substituted, on 1 November 2010, by [section 25(3)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016067) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 25: repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2322339"></a>
 
 #### 26 Local board may propose amendment to bylaw
 
-(1) A local board may propose to the governing body, in writing, that a bylaw that applies only in, or only in any part of, its local board area be amended.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of subsection (1), [sections 24](#DLM2322337) and [25](#DLM2322338) apply with any necessary modifications.
+- Section 26: repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2322340"></a>
 
 #### 27 Local board may propose revocation of bylaw
 
-(1) A local board may propose to the governing body, in writing, that a bylaw that applies only in, or only in any part of, its local board area be revoked.
+<details><summary>Amendment history</summary>
 
-(2) As soon as practicable after receiving a proposal under subsection (1), the governing body must decide whether the proposed revocationâ€”
+- Section 27: repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
-- (a) complies with the applicable statutory requirements; and
-- (b) is not inconsistent with any strategy, policy, or plan of the Council; and
-- (c) will not have any significant effect outside the local board's area.
+</details>
 
-(3) If the governing body decides that a proposed revocationâ€”
-
-- (a) meets the requirements of subsection (2), it must give written notice of its decision to the local board:
-- (b) does not meet the requirements of subsection (2), it must give written notice of its decision (with reasons) to the local board.
-
-(4) If the local board receives notice under subsection (3)(a), [section 25(2), (3), and (5)](#DLM2322338) apply, with any necessary modifications, as if the proposed revocation were a proposed bylaw.
+*\[Repealed\]*
 
 <a id="DLM2322341"></a>
 
 #### 28 Joint bylaw proposals
 
-(1) Two or more local boards may propose to the governing body, in writing, that a bylaw be made to apply only in, or only in any part of, the local boards' areas.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of subsection (1), [sections 24 to 26](#DLM2322337) apply with any necessary modifications.
+- Section 28: repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+*\[Repealed\]*
 
 ### Miscellaneous matters relating to local boards and their members
 
@@ -845,16 +797,15 @@ A local board must be established for each local board area for the purposes ofâ
 
 #### 29 Application of Schedule 7 of Local Government Act 2002 to local boards and their members
 
-(1) [Part 1](../2002/84-local-government-act-2002.md#DLM175644) of Schedule 7 (except [clauses 15](../2002/84-local-government-act-2002.md#DLM175668) and [32AA to 36](../2002/84-local-government-act-2002.md#DLM176004)) of the Local Government Act 2002 applies to a local board and its members, with any necessary modifications, as if the local board were a local authority and its members were members of the local authority.
+(1) Part 1A of Schedule 7 of the Local Government Act 2002 applies to a local board and its members.
 
-(2) To avoid doubt, [section 235](../2002/84-local-government-act-2002.md#DLM174033) of the Local Government Act 2002 (which relates to contraventions of [Schedule 7](../2002/84-local-government-act-2002.md#DLM175643) of that Act) applies to members of local boards as if they were members of a local authority.
+(2) [Part 1](../2002/84-local-government-act-2002.md#DLM6235507) of Schedule 7 (excluding [clauses 15](../2002/84-local-government-act-2002.md#DLM175668) and [32AA to 36A](../2002/84-local-government-act-2002.md#DLM176004)) of the Local Government Act 2002 applies to a local board and its members, with any necessary modifications, as if the local board were a local authority and its members were members of the local authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 29 heading: amended, on 1 November 2010, by [section 27(1)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016068) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 29(1): amended, on 1 November 2010, by [section 27(2)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016068) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 29(1): amended, on 1 November 2010, by [section 27(3)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016068) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 29(2): added, on 1 November 2010, by [section 27(4)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016068) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 29(1): replaced, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 29(2): replaced, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -862,110 +813,73 @@ A local board must be established for each local board area for the purposes ofâ
 
 #### 30 Code of conduct
 
-Each member of each local board must comply with the code of conduct adopted by the governing body under [clause 15](../2002/84-local-government-act-2002.md#DLM175668) of Schedule 7 of the Local Government Act 2002.
+<details><summary>Amendment history</summary>
+
+- Section 30: repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2322345"></a>
 
 #### 31 Delegations to local boards from governing body
 
-(1) The governing body may delegate to a local board any of its responsibilities, duties, and powers, except the powers described in [clause 32(1)(a) to (f)](../2002/84-local-government-act-2002.md#DLM176007) of Schedule 7 of the Local Government Act 2002.
-
-(2) However, nothing in subsection (1) restricts the governing body's power to delegate to a local board the power to do anything precedent to the exercise by the governing body of any power referred to in [clause 32(1)(a) to (f)](../2002/84-local-government-act-2002.md#DLM176007) of that schedule.
-
-(3) In deciding whether to make a delegation, the governing body must weigh the benefits of reflecting local circumstances and preferences (through a delegation) against the importance and benefits of using a single approach across Auckland (through itself retaining the responsibility, duty, or power concerned).
-
-(4) A local board to which the governing body has delegated a responsibility, duty, or power may, without confirmation by the governing body, exercise or perform the responsibility, duty, or power in the same manner and with the same effect as the governing body could itself have exercised or performed it.
-
-(5) No delegation under this section relieves the governing body of the liability or legal responsibility to perform or ensure the performance of any responsibility or duty.
-
-(6) *\[Repealed\]*
-
-(7) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 31 heading: replaced, on 1 November 2013, by [section 4(1)](../2013/87-local-government-auckland-council-amendment-act-2013.md#DLM5160612) of the Local Government (Auckland Council) Amendment Act 2013 (2013 No 87).
-- Section 31(4): replaced, on 1 November 2013, by [section 4(2)](../2013/87-local-government-auckland-council-amendment-act-2013.md#DLM5160612) of the Local Government (Auckland Council) Amendment Act 2013 (2013 No 87).
-- Section 31(5): replaced, on 1 November 2013, by [section 4(2)](../2013/87-local-government-auckland-council-amendment-act-2013.md#DLM5160612) of the Local Government (Auckland Council) Amendment Act 2013 (2013 No 87).
-- Section 31(6): repealed, on 1 November 2013, by [section 4(2)](../2013/87-local-government-auckland-council-amendment-act-2013.md#DLM5160612) of the Local Government (Auckland Council) Amendment Act 2013 (2013 No 87).
-- Section 31(7): repealed, on 1 November 2013, by [section 4(2)](../2013/87-local-government-auckland-council-amendment-act-2013.md#DLM5160612) of the Local Government (Auckland Council) Amendment Act 2013 (2013 No 87).
+- Section 31: repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM5709411"></a>
 
 #### 31A Delegations by local boards
 
-(1) For the purposes of efficiency and effectiveness in the conduct of a local board's business, a local board may delegate to a committee, subcommittee, or member of the local board, or an officer of the Auckland Council, any of its responsibilities, duties, and powers, exceptâ€”
-
-- (a) the duty to identify and communicate the interests and preferences of the people in its local board area in relation to the content of the strategies, policies, plans, and bylaws of the Auckland Council:
-- (b) the power to propose a bylaw or an amendment to a bylaw:
-- (c) the power to confirm a bylaw or modify a proposed bylaw:
-- (d) the power to propose the revocation of a bylaw:
-- (e) the duty to adopt the local board plan for its area:
-- (f) the duty to agree the local board agreement for its area with the governing body of the Auckland Council:
-- (g) the power to apply to the Local Government Commission for a binding determination in respect of a dispute between itself and the governing body:
-- (h) a responsibility, duty, or power that this Act or any other Act expressly provides may not be delegated.
-
-(2) However, nothing in subsection (1) restricts the power of a local board to delegate to a committee, subcommittee, or member of the local board, or an officer of the Auckland Council, the power to do anything precedent to the performance or exercise by the local board of a responsibility, duty or power specified in that subsection.
-
-(3) Subsection (1) applies to any responsibilities, duties, or powers delegated to the local board by the governing body subject to any conditions, limitations, or prohibitions imposed by the governing body when making the original delegation.
-
-(4) A committee, subcommittee, or person to which or to whom a local board has delegated a responsibility, duty, or power, may,â€”
-
-- (a) without confirmation by the local board, exercise or perform the responsibility, duty, or power in the same manner and with the same effect as the local board could itself have exercised or performed it:
-- (b) delegate the responsibility, duty, or power to a subcommittee or person, subject to any conditions, limitations, or prohibitions imposed by the local board when making the original delegation.
-
-(5) No delegation relieves the local board of the liability or legal responsibility to perform or ensure the performance of any responsibility or duty.
-
 <details><summary>Amendment history</summary>
 
-- Section 31A: inserted, on 1 November 2013, by [section 5](../2013/87-local-government-auckland-council-amendment-act-2013.md#DLM5160613) of the Local Government (Auckland Council) Amendment Act 2013 (2013 No 87).
+- Section 31A: repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2322346"></a>
 
 #### 32 Chief executive responsible for certain matters in relation to local boards
 
-The chief executive of the Auckland Council is responsible to the Auckland Council forâ€”
+<details><summary>Amendment history</summary>
 
-- (a) implementing the decisions of each local board; and
-- (b) implementing each local board agreement; and
-- (c) providing advice to each local board and its members; and
-- (d) providing the administrative and other facilities for each local board necessary for the board to carry out its functions and perform its duties.
+- Section 32: repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3338232"></a>
 
 #### 32A Powers of Minister in relation to local board
 
-(1) The Minister may exercise the powers in [Part 10](../2002/84-local-government-act-2002.md#DLM174073) of the Local Government Act 2002 in relation to a local board and, for that purpose, that Part applies, with any necessary modifications, as if a local board were a local authority.
-
-(2) This section applies despite [section 255](../2002/84-local-government-act-2002.md#DLM174077) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 32A: inserted, on 1 November 2010, by [section 28](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016069) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 32A(1): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
-- Section 32A(2): inserted, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 32A: repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3338233"></a>
 
 #### 32B Application of certain Acts to local boards
 
-(1) The [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) applies to a local board as if the board were listed in [Part 3](../1975/9-ombudsmen-act-1975.md#DLM431685) of Schedule 1 of that Act.
-
-(2) The [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) applies to a local board as if the board were listed in [Part 1](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123618) of Schedule 1 of that Act.
-
-(3) The [Local Authorities (Members' Interests) Act 1968](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002) applies to a local board as if the board were listed in [Part 1](../1968/147-local-authorities-members-interests-act-1968.md#DLM390062) of Schedule 1 of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 32B: inserted, on 1 November 2010, by [section 28](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016069) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 32B: repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2044946"></a>
 
@@ -2599,21 +2513,15 @@ Despite [section 49](../2002/84-local-government-act-2002.md#DLM171868) of the L
 - (a) its first determination no earlier than after the completion of the 2013 triennial general elections but no later than 8 September 2018; and
 - (b) subsequent determinations at least once in every period of 6 years after that first determination.
 
-(2) However, if Auckland is required to be divided into 1 or more MÄori wards for the purposes of the 2013 triennial general elections, the Council must make its first determination no later than 8 September 2012 and subsequent determinations at least once in every period of 6 years after that first determination.
+(2) *\[Repealed\]*
 
-(3) For the purposes of any review, the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) applies with any necessary modifications and as if the following paragraphs were added to [section 19H(1)](../2001/35-local-electoral-act-2001.md#DLM93477) of that Act:
-
-> - (e) whether a local board area should be subdivided for electoral purposes or, as the case may be, whether it should continue to be subdivided for electoral purposes; and
-> - (f) whether the boundaries of any subdivision of a local board area should be altered; and
-> - (g) the number of members of any local board; and
-> - (h) the name of any local board; and
-> - (i) if a local board area is to be subdivided or continue to be subdivided,â€”
->   - (i) the proposed name and the proposed boundaries of each subdivision; and
->   - (ii) the number of members proposed to be elected by the electors of each subdivision.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 103: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 103(2): repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 103(3): repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -3308,7 +3216,7 @@ This is a reprint of the Local Government (Auckland Council) Act 2009 that incor
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -3316,11 +3224,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Local Government (Auckland Council) Amendment Act 2013](../2013/87-local-government-auckland-council-amendment-act-2013.md#DLM5160600) (2013 No 87)
+Local Government Act 2002 Amendment Act 2014 (2014 No 55): [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314)
 
 Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
-
-[Local Government (Auckland Council) Amendment Act 2012](../2012/108-local-government-auckland-council-amendment-act-2012.md#DLM4990404) (2012 No 108)
 
 Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
 
