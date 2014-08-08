@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 8 August 2014
 
 **Assent:** 22 July 1991
 
@@ -368,6 +368,8 @@ but does not include any production land
 
 **local authority** means a regional council or territorial authority
 
+**local board** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
 **maataitai** means food resources from the sea and **mahinga maataitai** means the areas from which these resources are gathered
 
 **mana whenua** means customary authority exercised by an iwi or hapu in an identified area
@@ -592,6 +594,8 @@ and **production** has a corresponding meaning
 
 **unit plan** has the same meaning as in [section 5(1)](../2010/22-unit-titles-act-2010.md#DLM1160448) of the Unit Titles Act 2010
 
+**unitary authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
 **use**,—
 
 - (a) in [sections 9](#DLM231918), [10](#DLM231927), [10A](#DLM231936), [10B](#DLM231938), [81(2)](#DLM233822), [176(1)(b)(i)](#DLM236261), and [193(a)](#DLM236733), means—
@@ -718,6 +722,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **kaitiakitanga**: replaced, on 17 December 1997, by [section 2(4)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 2(1) **lake**: amended, on 7 July 1993, by [section 2(12)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **land**: replaced, on 1 October 2009, by [section 4(11)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **local board**: inserted, on 8 August 2014, by [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 2(1) **management plan**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **marine farming**: repealed, on 1 January 2005, by [section 4(1)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
@@ -793,6 +798,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **territorial sea**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **unit**: amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
 - Section 2(1) **unit plan**: replaced, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Section 2(1) **unitary authority**: inserted, on 8 August 2014, by [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 2(1) **use**: inserted, on 1 October 2009, by [section 4(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **variation**: replaced, on 1 October 2009, by [section 4(25)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **waste or other matter**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
@@ -2276,7 +2282,7 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 - (d) a government department; and
 - (e) a statutory authority; and
 - (f) a joint committee set up for the purposes of section 80; and
-- (g) a local board (within the meaning of [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009.
+- (g) a local board.
 
 (3) *\[Repealed\]*
 
@@ -2304,6 +2310,7 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 - Section 33(1): replaced, on 1 August 2003, by [section 12(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195945) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 33(2): replaced, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 33(2)(c): repealed, on 1 October 2011, by [section 11](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959733) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 33(2)(g): amended, on 8 August 2014, by [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 33(3): repealed, on 1 August 2003, by [section 12(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195945) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 33(4)(a): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 33(5): repealed, on 1 August 2003, by [section 12(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195945) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -2320,9 +2327,9 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 
 (3) Subsection (2) does not prevent a local authority delegating to a community board power to do anything before a final decision on the approval of a plan or any change to a plan.
 
-(3A) The Auckland Council may delegate to any local board any of its functions, powers, or duties under this Act in respect of any matter of local significance to that board, other than the approval of a plan or any change to a plan.
+(3A) A unitary authority may delegate to any local board any of its functions, powers, or duties under this Act in respect of any matter of local significance to that board, other than the approval of a plan or any change to a plan.
 
-(3B) Subsection (3A) does not prevent the Auckland Council delegating to a local board power to do anything before a final decision on the approval of a plan or any change to a plan.
+(3B) Subsection (3A) does not prevent a unitary authority delegating to a local board power to do anything before a final decision on the approval of a plan or any change to a plan.
 
 (4) *\[Repealed\]*
 
@@ -2346,7 +2353,9 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 - Section 34(2): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 34(3): replaced, on 1 August 2003, by [section 13](../2003/23-resource-management-amendment-act-2003.md#DLM195946) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 34(3A): inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 34(3A): amended, on 8 August 2014, by [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 34(3B): inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 34(3B): amended, on 8 August 2014, by [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 34(4): repealed, on 1 August 2003, by [section 13](../2003/23-resource-management-amendment-act-2003.md#DLM195946) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 34(5): repealed, on 1 August 2003, by [section 13](../2003/23-resource-management-amendment-act-2003.md#DLM195946) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 34(6): repealed, on 1 August 2003, by [section 13](../2003/23-resource-management-amendment-act-2003.md#DLM195946) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -3150,6 +3159,7 @@ and upon the date that such order ceases to have effect, the provisions of the [
 - (a) **information** includes any document or evidence:
 - (b) **local authority** includes—
   - (i) a board of inquiry appointed under [section 47](#DLM233353) or [149J](#DLM2417778):
+  - (ia) a local board:
   - (ii) a community board:
   - (iii) a public body:
   - (iv) a special tribunal:
@@ -3160,6 +3170,7 @@ and upon the date that such order ceases to have effect, the provisions of the [
 - Section 42(4): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 42(5): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 42(6)(b): replaced, on 1 October 2009, by [section 39](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218528) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 42(6)(b)(ia): inserted, on 8 August 2014, by [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -5076,11 +5087,12 @@ A local authority may make a rule specifying the activities for which the consen
 
 (10) Subsection (9)(b) applies whether or not the combined document is approved by any of the other local authorities concerned.
 
-(11) [Clause 30](../2002/84-local-government-act-2002.md#DLM175699) of Schedule 7 of the Local Government Act 2002 applies to the appointment and conduct of any joint committee set up for the purposes of preparing, implementing, or administering a combined document under this section.
+(11) [Clauses 30](../2002/84-local-government-act-2002.md#DLM175699) and 30A of Schedule 7 of the Local Government Act 2002 apply to the appointment and conduct of any joint committee set up for the purposes of preparing, implementing, or administering a combined document under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 80: replaced, on 1 October 2009, by [section 66](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218593) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 80(11): amended, on 8 August 2014, by [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -24490,6 +24502,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government Act 2002 Amendment Act 2014 (2014 No 55): [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
