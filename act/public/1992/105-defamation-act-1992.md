@@ -9,15 +9,15 @@ assent: "1992-11-26"
 
 # Defamation Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/105-defamation-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/105-defamation-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/105-defamation-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/105/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/105-defamation-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/105-defamation-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/105-defamation-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/105/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 8 August 2014
 
 **Assent:** 26 November 1992
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -194,20 +194,32 @@ In any proceedings for defamation in which the defendant relies on a defence of 
 
 <a id="DLM281224"></a>
 
-#### 13 Absolute privilege in relation to Parliamentary proceedings
+#### 13 Absolute privilege in relation to proceedings in Parliament
 
-(1) Proceedings in the House of Representatives are protected by absolute privilege.
+(1) Proceedings in Parliament are protected by absolute privilege.
 
-(2) Any live broadcast, by any broadcaster, of proceedings in the House of Representatives is protected by absolute privilege.
+(2) Any live broadcast, by any broadcaster, of proceedings in Parliament is protected by absolute privilege.
 
 (3) The following publications are protected by absolute privilege:
 
 - (a) the publication, by or under the authority of the House of Representatives, of any document:
 - (b) the publication, to the House of Representatives, of any document, either by presenting the document to, or laying the document before, the House of Representatives:
-- (c) the publication, by or under the authority of the House of Representatives, or under the authority of any enactment, of an official or authorised record of the proceedings of the House of Representatives:
+- (c) the publication, by or under the authority of the House of Representatives, or under the authority of any enactment, of an official or authorised report of proceedings in Parliament:
 - (d) the publication of a correct copy of any document or record to which paragraph (a) or paragraph (c) applies.
 
+(4) **Proceedings in Parliament**, in this section, has the same meaning as in [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014.
+
 1954 No 46 ss 18, 19
+
+<details><summary>Amendment history</summary>
+
+- Section 13 heading: amended, on 8 August 2014, by [section 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
+- Section 13(1): amended, on 8 August 2014, by [section 34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
+- Section 13(2): amended, on 8 August 2014, by [section 34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
+- Section 13(3)(c): amended, on 8 August 2014, by [section 34(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
+- Section 13(4): inserted, on 8 August 2014, by [section 34(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
+
+</details>
 
 <a id="DLM281225"></a>
 
@@ -256,7 +268,7 @@ Nothing in subsection (1) or subsection (2) of [section 16](#DLM281228) protects
 
 (1) Nothing in [section 16(2)](#DLM281228) protects the publication of a report or other matter specified in [Part 2](#DLM2730121) of Schedule 1 unless, at the time of that publication, the report or matter is a matter of public interest in any place in which that publication occurs.
 
-(2) In any proceedings for defamation in respect of the publication in any newspaper, or as part of a programme or service provided by a broadcaster, of a report or other matter specified in [Part 2](#DLM2730121) of Schedule 1, a defence of qualified privilege under [section 16(2)](#DLM281228)  shall fail if the plaintiff alleges and proves—
+(2) In any proceedings for defamation in respect of the publication in any newspaper, or as part of a programme or service provided by a broadcaster, of a report or other matter specified in [Part 2](#DLM2730121) of Schedule 1, a defence of qualified privilege under [section 16(2)](#DLM281228) shall fail if the plaintiff alleges and proves—
 
 - (a) that the plaintiff requested the defendant to publish, in the manner in which the original publication was made, a reasonable letter or statement by way of explanation or contradiction; and
 - (b) that the defendant has refused or failed to comply with that request, or has complied with that request in a manner that, having regard to all the circumstances, is not adequate or not reasonable.
@@ -770,19 +782,37 @@ Nothing in this Act derogates from any of the powers, privileges, and immunities
 
 #### 1
 
-Any delayed broadcast, by any broadcaster, of proceedings in the House of Representatives.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 1: repealed, on 8 August 2014, by [section 34(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM281281"></a>
 
 #### 2
 
-The publication of a fair and accurate report of proceedings in the House of Representatives or in any Committee of the House of Representatives.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 2: repealed, on 8 August 2014, by [section 34(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM281282"></a>
 
 #### 3
 
-The publication of a fair and accurate extract from, or summary of, any document or record to which [section 13(3)(a) or (c)](#DLM281224) applies.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 3: repealed, on 8 August 2014, by [section 34(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM281283"></a>
 
@@ -907,6 +937,13 @@ A fair and accurate report of—
 - (b) any society registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
 - (c) any other body corporate operating in New Zealand.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2 clause 9(2): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Schedule 1 Part 2 clause 9(2)(c): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+
+</details>
+
 <a id="DLM281297"></a>
 
 #### 10
@@ -942,13 +979,6 @@ A notice or advertisement published for the purpose of complying with a New Zeal
 #### 15
 
 A copy or a fair and accurate report or summary of a statement, notice, or other matter issued for the information of the public by or on behalf of the Government or any department or departmental officer, or any local authority or officer of the authority.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 Part 2 clause 9(2): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
-- Schedule 1 Part 2 clause 9(2)(c): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
-
-</details>
 
 <a id="DLM2730122"></a>
 
@@ -1110,13 +1140,15 @@ This is a reprint of the Defamation Act 1992 that incorporates all the amendment
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Parliamentary Privilege Act 2014 (2014 No 58): [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
