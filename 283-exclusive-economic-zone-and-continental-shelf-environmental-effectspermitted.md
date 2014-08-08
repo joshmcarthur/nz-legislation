@@ -10,9 +10,9 @@ gazetted: "2013-06-27"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/283/en/2013-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/283/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2013
+**Version as at:** 8 August 2014
 
 Jerry Mateparae, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 24th day of June 2013
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -153,11 +153,14 @@ The kinds of measures include—
 
 #### 7 Seismic surveys
 
-Seismic surveying is a permitted activity if the person undertaking the seismic survey complies with the Department of Conservation's *2013 Code of Conduct for Minimising Acoustic Disturbance to Marine Mammals from Seismic Survey Operations*.
+(1) Seismic surveying is a permitted activity if the person undertaking the seismic survey complies with the Department of Conservation's *2013 Code of Conduct for Minimising Acoustic Disturbance to Marine Mammals from Seismic Survey Operations*.
+
+(2) Subclause (1) does not apply to seismic surveying within Te Rohe o Te Whānau Puha Whale Sanctuary established under [section 11](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851230) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7: amended, on 29 November 2013, by [regulation 4](467-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#DLM5731917) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Amendment Regulations 2013 (SR 2013/467).
+- Regulation 7(1): amended, on 29 November 2013, by [regulation 4](467-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#DLM5731917) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Amendment Regulations 2013 (SR 2013/467).
+- Regulation 7(2): inserted, on 8 August 2014, by [section 30](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5869200) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
 
 </details>
 
@@ -676,7 +679,7 @@ Title:
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 June 2013.
 
@@ -688,12 +691,14 @@ This is a reprint of the Exclusive Economic Zone and Continental Shelf (Environm
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59): [section 30](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5869200)
 
 [Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Amendment Regulations 2013](467-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#DLM5731910) (SR 2013/467)
