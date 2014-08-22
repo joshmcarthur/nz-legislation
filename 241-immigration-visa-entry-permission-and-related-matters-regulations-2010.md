@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2014-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2014-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2014
+**Version as at:** 22 August 2014
 
 Anand Satyanand, Governor-General
 
@@ -953,17 +953,25 @@ A prescribed fee is imposed for the following matters:
 
 (4) The prescribed fee for the following applications for a residence class visa specified in [Schedule 4](#DLM3463818) is reduced by NZ$92:
 
-- (a) an application by a citizen of Samoa except if the application relates to the Samoan Quota scheme immigration instructions or a visa granted under [section 61](../../../act/public/2009/51-immigration-act-2009.md#DLM1440673) of the Act:
-- (b) an application associated with the Victims of Domestic Violence immigration instructions:
-- (c) an application by a person who, on a previous application, made on or after 1 July 2003, has already paid the fee specified in—
-  - (i) [Schedule 4](#DLM3463818) in respect of a temporary visa (Long-term Business); or
-  - (ii) [Schedule 4](#DLM3463818) in respect of a temporary visa (work visa under Work Partnership/Work to Residence: Talent (Arts, Culture, and Sports), Talent (Employer Accreditation), or Talent (Long-term Skills Shortage List) immigration instructions); or
-  - (iii) item 7(d)(i), (e)(i), or (h) of Part 1 of [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of the Immigration Regulations 1999.
+- (a) an application by a citizen of Samoa (other than an application that—
+  - (i) relates to the Samoan Quota scheme immigration instructions; or
+  - (ii) is made for a permanent resident visa or a resident visa by a person who holds or has previously held a resident visa):
+- (b) an application associated with the Victims of Domestic Violence immigration instructions (other than an application for a permanent resident visa or a resident visa made by a person who holds or has previously held a resident visa):
+- (c) an application (other than an application for a permanent resident visa or a resident visa made by a person who holds or has previously held a resident visa) made by a person who, on a previous application made on or after 1 July 2003, paid—
+  - (i) the applicable fee for a temporary visa (Long-term Business); or
+  - (ii) the applicable fee for a temporary visa (work visa under Work Partnership/Work to Residence: Talent (Arts, Culture, and Sports) immigration instructions, Talent (Employer Accreditation) immigration instructions, or Talent (Long-term Skills Shortage List) immigration instructions); or
+  - (iii) the applicable fee for a temporary visa (Entrepreneur Work Visa); or
+  - (iv) the applicable fee under the [Immigration Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) for—
+    - (A) a work permit, or a work visa, under the Talent (Accredited Employers) work policy, Talent (Arts, Culture, and Sports) work policy, and priority occupations list work policy; or
+    - (B) a long-term business visa or permit.
 
-(5) The prescribed fee specified in [Schedule 4](#DLM3463818) for an application for a temporary visa (Entrepreneur Work Visa) or a temporary work visa under Work Partnership/Work to Residence (Talent (Arts, Culture, and Sports), Talent (Employer Accreditation), or Talent (Long-term Skills Shortage List)), is reduced by NZ$92 in the following cases:
+(5) The prescribed fee for an application for a temporary visa (Entrepreneur Work Visa) or a temporary work visa under the Work Partnership/Work to Residence: Talent (Arts, Culture, and Sports) immigration instructions, the Talent (Employer Accreditation) immigration instructions, or the Talent (Long-term Skills Shortage List) immigration instructions is reduced by NZ$92 where the applicant is—
 
-- (a) where the application is made by a person who, on a previous application, made on or after 1 July 2003, paid that fee or the fee specified in item 7(d)(i), (e)(i), or (h) of Part 1 of [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of the Immigration Regulations 1999:
-- (b) where the application is made by a citizen of Samoa.
+- (a) a citizen of Samoa; or
+- (b) a person who, on a previous application made on or after 1 July 2003, paid the applicable fee for a temporary visa (Long-term Business); or
+- (c) a person who, on an earlier application made on or after 1 July 2003, paid the applicable fee under the [Immigration Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) for—
+  - (i) a work permit, or a work visa, under the Talent (Accredited Employers) work policy, Talent (Arts, Culture, and Sports) work policy, and priority occupations list work policy; or
+  - (ii) a long-term business visa or permit.
 
 (6) A person to whom subclause (4) or (5) applies and who satisfies more than 1 of the criteria for a reduction in the prescribed fee is only entitled to a single fee reduction of NZ$92.
 
@@ -971,7 +979,8 @@ A prescribed fee is imposed for the following matters:
 
 - Regulation 26AAB: inserted, at 2 am on 29 November 2010, by [regulation 24](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317335) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 26AAB(3)(a): amended, on 25 July 2011, by [regulation 5](../2011/214-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2011.md#DLM3812819) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2011 (SR 2011/214).
-- Regulation 26AAB(5): amended, on 24 March 2014, by [regulation 13](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975203) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
+- Regulation 26AAB(4): replaced, on 22 August 2014, by [regulation 9(1)](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233619) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
+- Regulation 26AAB(5): replaced, on 22 August 2014, by [regulation 9(2)](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233619) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
 
 </details>
 
@@ -1657,6 +1666,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233600) (LI 2014/283)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2014](../2014/176-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6095700) (LI 2014/176)
 
