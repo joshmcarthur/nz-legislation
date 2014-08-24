@@ -2,22 +2,22 @@
 title: "Summary Offences Act 1981"
 work: "act/public/1981/113"
 number: "1981 No 113"
-assent: "1981-10-23"
+assent: "1981-10-22"
 ---
 
 <a id="DLM53347"></a>
 
 # Summary Offences Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2014-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 24 August 2014
 
 **Assent:** 23 October 1981
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -501,6 +501,28 @@ Every person is liable to imprisonment for a term not exceeding 3 months or a fi
 
 </details>
 
+<a id="DLM6246401"></a>
+
+#### 13B Possession of high-power laser pointers
+
+(1) Every person is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000 who, in any public place, without reasonable excuse, has any high-power laser pointer in his or her possession.
+
+(2) On convicting any person of an offence against subsection (1), the court may order that the high-power laser pointer be forfeited to the Crown.
+
+(3) In this section, **high-power laser pointer** means a device that,—
+
+- (a) in the Director-General of Health's opinion, is of the kind commonly known as a laser pointer; and
+- (b) is battery operated; and
+- (c) is designed or intended to be operated while held in the hand; and
+- (d) produces a coherent beam of optical radiation of low divergence; and
+- (e) has a power output of greater than 1 milliwatt.
+
+<details><summary>Amendment history</summary>
+
+- Section 13B: inserted, on 24 August 2014, by [section 4](../2014/49-summary-offences-possession-of-high-power-laser-pointers-amendment-act-2014.md#DLM4270908) of the Summary Offences (Possession of High-power Laser Pointers) Amendment Act 2014 (2014 No 49).
+
+</details>
+
 <a id="DLM53549"></a>
 
 #### 14 Possession of burglary tools
@@ -805,7 +827,7 @@ provided that a person alleged to have committed any offence mentioned in this s
 Every person is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000 who resists or intentionally obstructs, or incites or encourages any other person to resist or obstruct,—
 
 - (a) any constable or any authorised officer, or any prison officer, or any traffic officer, acting in the execution of his duty; or
-- (b) any other person acting in aid of any such constable, authorised officer, prison officer, or traffic officer.
+- (b) any other person acting in aid of any such constable, authorised officer, prison officer, or traffic officer; or
 - (c) any Police dog working under the control of a Police dog handler.
 
 1927 No 35 s 77; 1965 No 7 s 7; 1974 No 134 s 2(2)
@@ -902,7 +924,7 @@ Every person is liable to a fine not exceeding $200 who—
 
 (3) In determining for the purposes of a prosecution under this section whether it can reasonably be inferred from anything proved to have been done by the defendant at the material time that he was preparing to commit an imprisonable offence, the court may have regard to his previous convictions of a similar nature (if any), and for that purpose evidence of any such conviction shall be admissible accordingly.
 
-1927 No 35 ss 52(i), (j), 81; 1954 No 50 s 40(1); 1967 154 s 2(1)
+1927 No 35 ss 52(i), (j), 81; 1954 No 50 s 40(1); 1967 No 154 s 2(1)
 
 <details><summary>Amendment history</summary>
 
@@ -948,7 +970,7 @@ Every person is liable to a fine not exceeding $200 who—
 
 (2) In this section the term **night** means the period commencing on the expiration of the first hour after sunset and ending at the beginning of the last hour before sunrise.
 
-1927 No 3g ss 52A, 53; 1960 No 7 s 7
+1927 No 35 ss 52A, 53; 1960 No 7 s 7
 
 <a id="DLM53596"></a>
 
@@ -1361,7 +1383,7 @@ An employer who defaults in complying with an attachment order made in the High 
 
 (2) [Section 37A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) of the Alcoholism and Drug Addiction Act 1966 (as inserted by subsection (1)) shall come into force on the date appointed for the commencement of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062).
 
-1927 No 35 ss 41, 42, 44; 1935 No 29 s 3; 1939 No 39 [s 58(c)](../1939/39-statutes-amendment-act-1939.md#DLM228687); 1954 No 49 s 7(3); 1967 No 154 s 2(1); 1971; No 53 [s 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242)
+1927 No 35 ss 41, 42, 44; 1935 No 29 s 3; 1939 No 39 [s 58(c)](../1939/39-statutes-amendment-act-1939.md#DLM228687); 1954 No 49 s 7(3); 1967 No 154 s 2(1); 1971 No 53 [s 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242)
 
 <a id="DLM53756"></a>
 
@@ -1668,13 +1690,15 @@ This is a reprint of the Summary Offences Act 1981 that incorporates all the ame
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Summary Offences (Possession of High-power Laser Pointers) Amendment Act 2014](../2014/49-summary-offences-possession-of-high-power-laser-pointers-amendment-act-2014.md#DLM4270900) (2014 No 49)
 
 [Summary Offences Amendment Act 2013](../2013/33-summary-offences-amendment-act-2013.md#DLM5189129) (2013 No 33)
 
