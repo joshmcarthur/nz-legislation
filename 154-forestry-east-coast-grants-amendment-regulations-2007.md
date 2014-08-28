@@ -2,6 +2,7 @@
 title: "Forestry (East Coast) Grants Amendment Regulations 2007"
 work: "secondary-legislation/pco-drafted/2007/154"
 number: "SR 2007/154"
+made: "2007-06-11"
 gazetted: "2007-06-14"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2007-06-14"
 
 # Forestry (East Coast) Grants Amendment Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/154-forestry-east-coast-grants-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/154-forestry-east-coast-grants-amendment-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/154-forestry-east-coast-grants-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/154/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/154-forestry-east-coast-grants-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/154-forestry-east-coast-grants-amendment-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/154-forestry-east-coast-grants-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/154/en/2014-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered by the Ministry of Agriculture and Forestry.
+**Version as at:** 28 August 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Forestry (East Coast) Grants Amendment Regulations 2007: revoked, on 28 August 2014, pursuant to [clause 3(1)](../2014/249-forestry-east-coast-grants-regulations-revocation-order-2014.md#DLM6200016) of the Forestry (East Coast) Grants Regulations Revocation Order 2014 (LI 2014/249).
+
+</details>
 
 <a id="DLM439543"></a>
 
@@ -156,6 +167,20 @@ These regulations, which come into force on the day after the date of their noti
 - • substituting new subclauses (1) to (3) of regulation [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/55-forestry-east-coast-grants-regulations-2000.md), which relates to qualifying land. The main change is that new regulation 9(1)(a) provides that an approval certificate must not be granted in respect of any area of land that is less than 5 hectares and any individual blocks that will be subject to erosion control treatments that are less than 2 hectares:
 - • substituting new regulation 13, which relates to the inclusion of conditions in an approval certificate. The new regulation continues to authorise the inclusion of any reasonable conditions that an approving authority thinks fit. It lists some examples of the type of conditions that may be included, and contains additional provisions relating to conditions requiring non-use or replanting covenants.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 14 June 2007.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Forestry (East Coast) Grants Amendment Regulations 2007 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Forestry (East Coast) Grants Regulations Revocation Order 2014 (LI 2014/249): [clause 3(1)](../2014/249-forestry-east-coast-grants-regulations-revocation-order-2014.md#DLM6200016)
