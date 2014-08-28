@@ -10,9 +10,9 @@ gazetted: "1998-07-23"
 
 # Resource Management (Marine Pollution) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/208-resource-management-marine-pollution-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/208-resource-management-marine-pollution-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/208-resource-management-marine-pollution-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/208/en/2011-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/208-resource-management-marine-pollution-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/208-resource-management-marine-pollution-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/208-resource-management-marine-pollution-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/208/en/2014-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 June 2011
+**Version as at:** 28 August 2014
 
 Michael Hardie Boys, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 20th day of July 1998
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry for the Environment.
 
@@ -48,6 +48,13 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)
 
+**animal carcass** means the body of any animal that is carried on board as cargo and that dies or is euthanised during the voyage
+
+**cargo residue**—
+
+- (a) means the remnants of any cargo that are not covered by any annex to MARPOL other than Annex V and that remain on the deck or in holds following loading or unloading, including loading and unloading excess or spillage, whether in wet or dry conditions or entrained in wash water; but
+- (b) does not include cargo dust that remains on the deck after sweeping or dust on the external surfaces of the ship
+
 **carrying in bulk** means the carriage of a noxious liquid substance in the cargo spaces of a ship without any form of intermediate containment or packaging
 
 **clean ballast water** means ballast water and contaminants carried in a tank used to carry a noxious liquid substance or oil,—
@@ -55,21 +62,44 @@ In these regulations, unless the context otherwise requires,—
 - (a) where the tank has been thoroughly cleaned since last used to carry a noxious liquid substance, and the residue from that cleaning discharged with the tank being emptied; or
 - (b) where the tank has been thoroughly cleaned since last used to carry oil and the ballast water and contaminants, when discharged, would not contain oil exceeding 15 parts per million
 
-**en route** means that a ship is under way at sea on a course, or courses
+**cooking oil** means any type of edible oil or animal fat used or intended to be used for the preparation or cooking of food, but does not include the food that is prepared using such oil or fat
 
-**garbage** means all kinds of victual, domestic, and operational waste, excluding fresh fish and parts thereof, generated during the normal operation of the ship or offshore installation and liable to be discharged continuously or periodically; but does not include oil, noxious liquid substances, and sewage
+**domestic waste** means any type of waste that is not covered by any annex to MARPOL other than Annex V and that is generated in the accommodation spaces on board the ship, but does not include grey water
 
-**Grade A treated sewage** means sewage discharged from a treatment system included in [Schedule 5](#DLM254519) or [Schedule 6](#DLM254522) that is maintained and operated in good working order and in accordance with any instructions of the system’s manufacturer
+**en route**, in relation to a ship, means that the ship is underway at sea on a course that, as far as practicable for navigational purposes, will cause any discharge from the ship to be spread over as great an area as is reasonable and practicable
+
+**fishing gear** means any physical device or any part of any physical device or combination of items that may be placed on or in the water or on the seabed with the intended purpose of capturing, or controlling for subsequent capture or harvesting, marine or freshwater organisms
+
+**food waste** means any spoiled or unspoiled food substance, and includes any fruit, vegetable, dairy product, poultry, meat product, and food scraps generated on board a ship or an offshore installation
+
+**garbage**, in relation to a ship or an offshore installation, means—
+
+- (a) all kinds of food waste, domestic waste, operational waste, plastic, cargo residue, incinerator ash, cooking oil, fishing gear, and any animal carcass generated during the normal operation of the ship or offshore installation and liable to be disposed of continuously or periodically; but
+- (b) does not include—
+  - (i) any substance that is defined or listed in any Annex to MARPOL other than Annex V; or
+  - (ii) fresh fish or parts of fresh fish generated as a result of fishing activity undertaken during a voyage, or as a result of aquaculture activity that involves the transport of fish (including shellfish) for placement in an aquaculture facility and the transport of harvested fish (including shellfish) from such facilities to shore for processing
+
+**Grade A treated sewage** means sewage discharged from a treatment system included in [Schedule 5](#DLM3840117) or [Schedule 6](#DLM254522) that is maintained and operated in good working order and in accordance with any instructions of the system’s manufacturer
 
 **Grade B treated sewage** means sewage discharged from a treatment system included in [Schedule 7](#DLM254524) that is maintained and operated in good working order and in accordance with any instructions of the system’s manufacturer
 
-**noxious liquid substance** means any substance specified in Schedule 1; and includes any mixtures of those substances
+**incinerator ash** means ash and clinkers resulting from a shipboard incinerator used for the incineration of garbage
+
+**MARPOL** means the International Convention for the Prevention of Pollution from Ships, 1973, as modified by the Protocol of 1978
+
+**noxious liquid substance** means any substance specified in [Schedule 1](#DLM3840115); and includes any mixtures of those substances
 
 **oil** means petroleum in any form, including crude oil, fuel oil, sludge, oil refuse, and refined petroleum products (other than petrochemicals which are noxious liquid substances); and includes the substances specified in [Schedule 2](#DLM253795)
 
 **oil spill** has the same meaning as in [section 281](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM337618) of the Maritime Transport Act 1994
 
-**plastics** includes synthetic ropes, synthetic fishing nets, plastic garbage bags, and incinerator ashes from plastic products that may contain toxic or heavy metal residues
+**operational waste**—
+
+- (a) means any solid waste (including slurry) that is not covered in any annex to MARPOL other than Annex V and that is collected on board during normal maintenance or operations of a ship or an offshore installation or is used for cargo stowage and handling; and
+- (b) includes any cleaning agent or additive contained in cargo-hold and external wash water; but
+- (c) does not include grey water, bilge water, or other similar discharges essential to the operation of a ship or an offshore installation
+
+**plastic** means solid material that contains as an essential ingredient 1 or more high molecular mass polymers and that is formed (shaped) during either manufacture of the polymer or the fabrication into a finished product by heat or pressure, or both, and includes synthetic rope, synthetic fishing net, plastic garbage bags, and incinerator ash from the incineration of plastic
 
 **platform drainage** means the drainage water from the machinery space on an offshore installation, and—
 
@@ -87,9 +117,20 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2 **animal carcass**: inserted, on 28 August 2014, by [regulation 4(4)](../2014/248-resource-management-marine-pollution-amendment-regulations-2014.md#DLM6198753) of the Resource Management (Marine Pollution) Amendment Regulations 2014 (LI 2014/248).
+- Regulation 2 **cargo residue**: inserted, on 28 August 2014, by [regulation 4(4)](../2014/248-resource-management-marine-pollution-amendment-regulations-2014.md#DLM6198753) of the Resource Management (Marine Pollution) Amendment Regulations 2014 (LI 2014/248).
+- Regulation 2 **cooking oil**: inserted, on 28 August 2014, by [regulation 4(4)](../2014/248-resource-management-marine-pollution-amendment-regulations-2014.md#DLM6198753) of the Resource Management (Marine Pollution) Amendment Regulations 2014 (LI 2014/248).
+- Regulation 2 **domestic waste**: inserted, on 28 August 2014, by [regulation 4(4)](../2014/248-resource-management-marine-pollution-amendment-regulations-2014.md#DLM6198753) of the Resource Management (Marine Pollution) Amendment Regulations 2014 (LI 2014/248).
+- Regulation 2 **en route**: replaced, on 28 August 2014, by [regulation 4(1)](../2014/248-resource-management-marine-pollution-amendment-regulations-2014.md#DLM6198753) of the Resource Management (Marine Pollution) Amendment Regulations 2014 (LI 2014/248).
+- Regulation 2 **fishing gear**: inserted, on 28 August 2014, by [regulation 4(4)](../2014/248-resource-management-marine-pollution-amendment-regulations-2014.md#DLM6198753) of the Resource Management (Marine Pollution) Amendment Regulations 2014 (LI 2014/248).
+- Regulation 2 **food waste**: inserted, on 28 August 2014, by [regulation 4(4)](../2014/248-resource-management-marine-pollution-amendment-regulations-2014.md#DLM6198753) of the Resource Management (Marine Pollution) Amendment Regulations 2014 (LI 2014/248).
+- Regulation 2 **garbage**: replaced, on 28 August 2014, by [regulation 4(2)](../2014/248-resource-management-marine-pollution-amendment-regulations-2014.md#DLM6198753) of the Resource Management (Marine Pollution) Amendment Regulations 2014 (LI 2014/248).
 - Regulation 2 **Grade A treated sewage**: inserted, on 1 July 2002, by [regulation 3(1)](../2002/99-resource-management-marine-pollution-amendment-regulations-2002.md#DLM121483) of the Resource Management (Marine Pollution) Amendment Regulations 2002 (SR 2002/99).
 - Regulation 2 **Grade B treated sewage**: inserted, on 1 July 2002, by [regulation 3(1)](../2002/99-resource-management-marine-pollution-amendment-regulations-2002.md#DLM121483) of the Resource Management (Marine Pollution) Amendment Regulations 2002 (SR 2002/99).
-- Regulation 2 **plastics**: inserted, on 1 July 2002, by [regulation 3(1)](../2002/99-resource-management-marine-pollution-amendment-regulations-2002.md#DLM121483) of the Resource Management (Marine Pollution) Amendment Regulations 2002 (SR 2002/99).
+- Regulation 2 **incinerator ash**: inserted, on 28 August 2014, by [regulation 4(4)](../2014/248-resource-management-marine-pollution-amendment-regulations-2014.md#DLM6198753) of the Resource Management (Marine Pollution) Amendment Regulations 2014 (LI 2014/248).
+- Regulation 2 **MARPOL**: inserted, on 28 August 2014, by [regulation 4(4)](../2014/248-resource-management-marine-pollution-amendment-regulations-2014.md#DLM6198753) of the Resource Management (Marine Pollution) Amendment Regulations 2014 (LI 2014/248).
+- Regulation 2 **operational waste**: inserted, on 28 August 2014, by [regulation 4(4)](../2014/248-resource-management-marine-pollution-amendment-regulations-2014.md#DLM6198753) of the Resource Management (Marine Pollution) Amendment Regulations 2014 (LI 2014/248).
+- Regulation 2 **plastic**: replaced, on 28 August 2014, by [regulation 4(3)](../2014/248-resource-management-marine-pollution-amendment-regulations-2014.md#DLM6198753) of the Resource Management (Marine Pollution) Amendment Regulations 2014 (LI 2014/248).
 - Regulation 2 **treated sewage**: revoked, on 1 July 2002, by [regulation 3(2)](../2002/99-resource-management-marine-pollution-amendment-regulations-2002.md#DLM121483) of the Resource Management (Marine Pollution) Amendment Regulations 2002 (SR 2002/99).
 
 </details>
@@ -102,15 +143,23 @@ In these regulations, unless the context otherwise requires,—
 
 #### 3 Definition of harmful substances
 
-The following substances are **harmful substances** for the purposes of the definition of the term harmful substances in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Act:
+The following substances are harmful substances for the purposes of the definition of the term **harmful substances** in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Act:
 
 - (a) petroleum in any form, including crude oil, fuel oil, sludge, oil refuse, and refined petroleum products (other than petrochemicals which are noxious liquid substances); and includes the substances specified in [Schedule 2](#DLM253795):
-- (b) any substance specified in Schedule 1 and any mixture of those substances if carried in bulk in a ship:
+- (b) any substance specified in [Schedule 1](#DLM3840115) and any mixture of those substances if carried in bulk in a ship:
 - (c) drainage and other wastes from any form of toilet, urinal, or toilet scupper on a ship or offshore installation:
 - (d) drainage from washbasins, washtubs, and scuppers located in the dispensary, sick bay, or other medical premises of a ship or offshore installation:
 - (e) drainage from spaces on a ship or offshore installation containing living animals:
 - (f) waste water from a ship or offshore installation mixed with the drainage and waste specified in paragraphs (c), (d), or (e):
-- (g) all victual, domestic, and operational waste (other than fresh fish or parts of fresh fish) generated during the normal operations of a ship or offshore installation and liable to be discharged continuously or periodically.
+- (g) all kinds of food waste, domestic waste, operational waste, plastic, cargo residue, incinerator ash, cooking oil, fishing gear, and any animal carcass generated during the normal operation of a ship or an offshore installation and liable to be disposed of continuously or periodically, except—
+  - (i) any substance that is defined or listed in any Annex to MARPOL other than Annex V; and
+  - (ii) fresh fish or parts of fresh fish generated as a result of fishing activity undertaken during a voyage, or as a result of aquaculture activity that involves the transport of fish (including shellfish) for placement in an aquaculture facility and the transport of harvested fish (including shellfish) from such facilities to shore for processing.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(g): replaced, on 28 August 2014, by [regulation 5](../2014/248-resource-management-marine-pollution-amendment-regulations-2014.md#DLM6198781) of the Resource Management (Marine Pollution) Amendment Regulations 2014 (LI 2014/248).
+
+</details>
 
 <a id="DLM253768"></a>
 
@@ -283,18 +332,43 @@ Any person may, in the coastal marine area, discharge from any ship carrying in 
 
 <a id="DLM253788"></a>
 
-#### 13 Discharge of garbage
+#### 13 Discharge of garbage prohibited
 
-(1) The discharge of plastics, dunnage, lining, and packaging materials in the coastal marine area from any ship is prohibited.
+Except as provided in [regulation 13A](#DLM6248638), the discharge of garbage in the coastal marine area from any ship or offshore installation is prohibited.
 
-(2) Any person may, in the coastal marine area, discharge from any ship garbage (other than those items specified in subclause (1)), including food wastes, paper, rags, glass, metal, bottles, and crockery, if—
+<details><summary>Amendment history</summary>
 
-- (a) the garbage has been comminuted or ground to a particle size of 25 millimetres or less; and
-- (b) the discharge occurs at least—
-  - (i) 5500 metres (3 nautical miles) seaward of the inner limits of the territorial sea; and
-  - (ii) 500 metres (0.27 nautical miles) from any offshore installation.
+- Regulation 13: replaced, on 28 August 2014, by [regulation 6](../2014/248-resource-management-marine-pollution-amendment-regulations-2014.md#DLM6198782) of the Resource Management (Marine Pollution) Amendment Regulations 2014 (LI 2014/248).
 
-(3) The discharge of garbage in the coastal marine area from any offshore installation is prohibited.
+</details>
+
+<a id="DLM6248638"></a>
+
+#### 13A Exceptions to prohibition on discharge of garbage
+
+(1) The prohibition in [regulation 13](#DLM253788) on the discharge of garbage from a ship in the coastal marine area does not apply to a discharge that is—
+
+- (a) necessary for the purpose of securing the safety of a ship and those on board or saving life at sea; or
+- (b) an accidental loss of garbage resulting from damage to a ship or its equipment, if all reasonable precautions have been taken before and after the occurrence of the damage to prevent or minimise the accidental loss; or
+- (c) an accidental loss of fishing gear from a ship, if all reasonable precautions have been taken to prevent such loss; or
+- (d) a discharge of fishing gear from a ship for the protection of the marine environment or for the safety of that ship or its crew; or
+- (e) food waste, if the discharge occurs—
+  - (i) while the ship is en route; and
+  - (ii) at least 5 500 metres (3 nautical miles) seaward of the inner limits of the territorial sea; and
+  - (iii) at least 500 metres (0.27 nautical miles) from any offshore installation; and
+  - (iv) after the food waste has been ground or reduced to a particle size no greater than 25 millimetres; or
+- (f) cleaning agents or additives contained in cargo-hold, deck, and external surfaces wash water, if those substances are not harmful to the marine environment, taking into account guidelines developed by the International Maritime Organization.
+
+(2) The prohibition in [regulation 13](#DLM253788) on the discharge of garbage from an offshore installation in the coastal marine area does not apply to a discharge that is—
+
+- (a) necessary for the purpose of securing the safety of an offshore installation and those on board or saving life at sea; or
+- (b) an accidental loss of garbage resulting from damage to an offshore installation or its equipment, if all reasonable precautions have been taken before and after the occurrence of the damage to prevent or minimise the accidental loss.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13A: inserted, on 28 August 2014, by [regulation 7](../2014/248-resource-management-marine-pollution-amendment-regulations-2014.md#DLM6198784) of the Resource Management (Marine Pollution) Amendment Regulations 2014 (LI 2014/248).
+
+</details>
 
 <a id="DLM253789"></a>
 
@@ -308,7 +382,13 @@ Any person may, in the coastal marine area, discharge from any ship carrying in 
 
 #### 15 Discharges made as part of normal operations of ship or offshore installation
 
-Any person may discharge, in the coastal marine area, a contaminant that is incidental to, or derived from, or generated during, the operations listed in [Schedule 4](#DLM254510) as the normal operations of a ship or offshore installation.
+Any person may discharge, in the coastal marine area, a contaminant that is incidental to, or derived from, or generated during, the operations listed in [Schedule 4](#DLM254510) as the normal operations of a ship or offshore installation, except a contaminant that is garbage and for which no exception is provided in [regulation 13A](#DLM6248638).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15: amended, on 28 August 2014, by [regulation 8](../2014/248-resource-management-marine-pollution-amendment-regulations-2014.md#DLM6198786) of the Resource Management (Marine Pollution) Amendment Regulations 2014 (LI 2014/248).
+
+</details>
 
 <a id="DLM253791"></a>
 
@@ -331,7 +411,13 @@ No rule may be included in any regional coastal plan, or proposed regional coast
 |  |  |
 | --- | --- |
 | 1 | Any substance that—<br>- (a) is listed in the first column of a table referred to in clause 2; and<br>- (b) is given a pollution category of X, Y, or Z in the relevant column of the table. |
-| 2 | The tables are as follows:<br>- (a) the table of substances in Chapter 17 or 18 of the International Code for the Construction and Equipment of Ships Carrying Dangerous Chemicals in Bulk in the form of those chapters set out in the Annex of the International Maritime Organization resolution MEPC.166(56) adopted on 13 July 2007 (*see*, for example, Annex 13 of the report of the Marine Environment Protection Committee on its fifty-sixth session dated 10 September 2007 (MEPC 56/23)):<br>- (b) the table of substances in any of Annexes 1 to 4 of the International Maritime Organization circular dated 17 December 2010 about provisional categorization of liquid substances (MEPC.2/Circ.16). |
+| 2 | The tables are as follows:<br>- (a) the tables of substances in Chapters 17 and 18 of the International Code for the Construction and Equipment of Ships Carrying Dangerous Chemicals in Bulk in the form of those chapters set out in the Annex of the International Maritime Organization resolution MEPC.225(64) adopted on 5 October 2012 (*see*, for example, Annex 12 of the Report of the Marine Environment Protection Committee on its Sixty-fourth Session dated 11 October 2012):<br>- (b) the tables of substances in Annexes 1 to 4 of the International Maritime Organization circular dated 17 December 2013 about provisional categorization of liquid substances (MEPC.2/Circ.19). |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 item 2: replaced, on 28 August 2014, by [regulation 9](../2014/248-resource-management-marine-pollution-amendment-regulations-2014.md#DLM6198787) of the Resource Management (Marine Pollution) Amendment Regulations 2014 (LI 2014/248).
+
+</details>
 
 <a id="DLM253795"></a>
 
@@ -599,54 +685,27 @@ Any treatment system described in the first 5 columns of the table of treatment 
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 23 July 1998.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Resource Management (Marine Pollution) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 23 June 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Resource Management (Marine Pollution) Regulations 1998 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Resource Management (Marine Pollution) Amendment Regulations 2014](../2014/248-resource-management-marine-pollution-amendment-regulations-2014.md#DLM6198745) (LI 2014/248)
 
 [Resource Management (Marine Pollution) Amendment Regulations 2011](../2011/149-resource-management-marine-pollution-amendment-regulations-2011.md#DLM3739800) (SR 2011/149)
 
