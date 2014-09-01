@@ -10,9 +10,9 @@ gazetted: "1994-06-16"
 
 # Companies Act 1993 Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/118/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/118/en/2014-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 September 2014
 
 Catherine A Tizard, Governor-General
 
@@ -113,7 +113,7 @@ The office of each District Registrar shall be open to the public for the transa
 
 #### 5 Fees
 
-(1) Subject to subclause (2), the fees set out in Part 1 of Schedule 2  shall be payable to the Registrar in respect of the matters to which they relate.
+(1) Subject to subclause (2), the fees set out in Part 1 of Schedule 2 shall be payable to the Registrar in respect of the matters to which they relate.
 
 (2) The fee set out in [Schedule 2](#DLM190880) for inspection under [section 363(1)](../../../act/public/1993/105-companies-act-1993.md#DLM323211) of the Act of any document that constitutes part of the New Zealand register or the overseas register shall be payable on and after 1 January 1995.
 
@@ -329,54 +329,62 @@ Every concise annual report for a company must, for the purposes of [sections 20
 
 [Section 12(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320111), Companies Act 1993
 
-|  |  |  |
-| --- | --- | --- |
-| \[*If there is more than 1 director, attach a separate sheet or sheets with the consent and certificate of the additional director or directors set out in the prescribed format.*\] |  |  |
-|  |  |  |
-| Name of proposed company |  | Name reservation No |
-|  |  |  |
-|  | Proposed company No |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+*If there is more than 1 director, attach a separate sheet or sheets with the consent and certificate of the additional director or directors set out in the prescribed format.*
 
-|  |  |
-| --- | --- |
-|  |  |
-| Director's first name(s) | Director's surname |
-| \[*Please ensure your full legal name is provided—initials are not allowed*.\] |  |
-| \[*Please read the disqualification details below.*\] |  |
-| I consent to be a director of the above proposed company and certify that I am not disqualified from being appointed or holding office as a director of a company. |  |
-|  |  |
-| Signature |  |
-| Name of signatory |  |
-|  |  |
-| Director's residential address |  |
-|  |  |
-| **Disqualification details** |  |
-| Please ensure that you are not disqualified from being a director of this company before signing this consent form. <br>A person cannot be a director of a company if he or she is any of the following: |  |
-| - under 18 years of age; or<br>- an undischarged bankrupt; or<br>- prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company under any statutory provisions. This includes (but is not limited to) people who have been convicted of a crime involving dishonesty in the last 5 years or have been prohibited from managing a company by the Registrar of Companies. It also includes people who have been prohibited from being a director or promoter of, or being concerned or taking part in the management of, an overseas company under an order made, or notice given, under the law of a prescribed overseas jurisdiction in accordance with [section 151(2)(eb)](../../../act/public/1993/105-companies-act-1993.md#DLM320690) of the Companies Act 1993; or<br>- subject to a property order under section 30 or section 31 of the Protection of Personal and Property Rights Act 1988; or<br>- not eligible because of requirements contained in the company's constitution (if any). |  |
-| A person who is not a natural person cannot be a director of a company. |  |
-| For more information refer to [sections 151](../../../act/public/1993/105-companies-act-1993.md#DLM320690) and [382 to 385](../../../act/public/1993/105-companies-act-1993.md#DLM323249) of the Companies Act 1993. |  |
-|  |  |
-|  |  |
+Name of proposed company:
 
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-| Completed by |  | Email\* |
-|  |  |  |
-|  | Telephone |  |
-| Address |  |  |
-|  | Facsimile |  |
-|  |  |  |
-|  |  | \*Optional. |
-|  |  |  |
+Name reservation No:
+
+Proposed company No:
+
+###### Director’s details
+
+First name(s):\*
+
+Surname:\*
+
+Full residential address:
+
+|  |
+| --- |
+| \*Provide full legal name. |
+
+I consent to be a director of the above proposed company and certify that I am not disqualified from being appointed or holding office as a director of a company.
+
+Date:
+
+Signature:
+
+Name of signatory:
+
+*Please ensure that you are not disqualified from being a director of this company before signing this consent form.*
+
+**Note**: Please read the disqualification notes below.
+
+###### Disqualification details
+
+- (1) A person who is not a natural person cannot be a director of a company.
+- (2) A person cannot be a director of a company if he or she is any of the following:
+  - under 18 years of age:
+  - an undischarged bankrupt:
+  - prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company under any statutory provisions:
+  - subject to a property order under [section 30](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or [31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988:
+  - not eligible because of requirements contained in the company's constitution (if any).
+
+###### Prohibited persons
+
+- (3) Persons prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company include, but are not limited to,—
+  - people who have been convicted of a crime involving dishonesty in the last 5 years:
+  - people prohibited by the Registrar of Companies or the Financial Markets Authority from managing a company:
+  - people prohibited under the laws of a prescribed country, State, or territory (outside New Zealand) from being a director or promoter of, or being concerned or taking part in the management of, an overseas company:
+  - people prohibited under [section 103A](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252154), [103B](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252156), [103D](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252159), or [103E](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252161) of the Limited Partnerships Act 2008 from being a general partner or promoter of, or being concerned or taking part in the management of, a limited partnership:
+  - people prohibited under the laws of a prescribed country, State, or territory (outside New Zealand) from being a general partner or promoter of, or being concerned or taking part in the management of, an overseas limited partnership.
+
+  For more information, *see* [sections 151](../../../act/public/1993/105-companies-act-1993.md#DLM320690) and [382 to 385](../../../act/public/1993/105-companies-act-1993.md#DLM323249) of the Companies Act 1993.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 2: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
-- Schedule 1 form 2: amended, on 18 June 2007, by [regulation 6](../2007/107-companies-act-1993-amendment-regulations-2007.md#DLM435256) of the Companies Act 1993 Amendment Regulations 2007 (SR 2007/107).
+- Schedule 1 form 2: replaced, on 1 September 2014, by [regulation 6(1)](../2014/274-companies-act-1993-amendment-regulations-no-2-2014.md#DLM6226732) of the Companies Act 1993 Amendment Regulations (No 2) 2014 (LI 2014/274).
 
 </details>
 
@@ -713,57 +721,60 @@ Every concise annual report for a company must, for the purposes of [sections 20
 
 [Section 152](../../../act/public/1993/105-companies-act-1993.md#DLM320694), Companies Act 1993
 
-|  |  |
-| --- | --- |
-|  |  |
-| Company name | Company No |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+Company name:
 
-|  |  |
-| --- | --- |
-|  |  |
-| Director's first name(s) | Director's surname |
-| \[*Please ensure your full legal name is provided—initials are not allowed.*\] |  |
-| \[*Please read the disqualification details below.*\] |  |
-| I consent to be a director of the above company and certify that I am not disqualified from being appointed or holding office as a director of a company. |  |
-|  |  |
-| Signature |  |
-| Name of signatory |  |
-|  |  |
-| Date of<br>appointment |  |
-|  |  |
-| Director's residential address |  |
-|  |  |
-|  |  |
-| **Disqualification details** |  |
-| Please ensure that you are not disqualified from being a director of this company before signing this consent form. |  |
-| A person cannot be a director of a company if he or she is any of the following: |  |
-| - under 18 years of age; or<br>- an undischarged bankrupt; or<br>- prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company under any statutory provisions. This includes (but is not limited to) people who have been convicted of a crime involving dishonesty in the last 5 years or have been prohibited from managing a company by the Registrar of Companies. It also includes people who have been prohibited from being a director or promoter of, or being concerned or taking part in the management of, an overseas company under an order made, or notice given, under the law of a prescribed overseas jurisdiction in accordance with [section 151(2)(eb)](../../../act/public/1993/105-companies-act-1993.md#DLM320690) of the Companies Act 1993; or<br>- subject to a property order under [section 30](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or [section 31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988; or<br>- not eligible because of requirements contained in the company's constitution (if any). |  |
-| A person who is not a natural person cannot be a director of a company. |  |
-| For more information refer to [sections 151](../../../act/public/1993/105-companies-act-1993.md#DLM320690) and [382 to 385](../../../act/public/1993/105-companies-act-1993.md#DLM323249) of the Companies Act 1993. |  |
-|  |  |
-|  |  |
+Company No:
 
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-| Completed by |  | Email\* |
-|  |  |  |
-|  | Telephone |  |
-| Address |  |  |
-|  | Facsimile |  |
-|  | \*Optional. |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+###### Director’s details
+
+First name(s):\*
+
+Surname:\*
+
+Full residential address:
+
+|  |
+| --- |
+| \*Provide full legal name. |
+
+###### Director’s consent
+
+I consent to be a director of the above company and certify that I am not disqualified from being appointed or holding office as a director of a company.
+
+Date:
+
+Signature:
+
+Name of signatory:
+
+*Please ensure that you are not disqualified from being a director of this company before signing this consent form.*
+
+**Note**: Please read the disqualification notes below.
+
+###### Disqualification details
+
+- (1) A person who is not a natural person cannot be a director of a company.
+- (2) A person cannot be a director of a company if he or she is any of the following:
+  - under 18 years of age:
+  - an undischarged bankrupt:
+  - prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company under any statutory provisions:
+  - subject to a property order under [section 30](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or [31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988:
+  - not eligible because of requirements contained in the company's constitution (if any).
+
+###### Prohibited persons
+
+- (3) Persons prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company include, but are not limited to,—
+  - people who have been convicted of a crime involving dishonesty in the last 5 years:
+  - people prohibited by the Registrar of Companies or the Financial Markets Authority from managing a company:
+  - people prohibited under the laws of a prescribed country, State, or territory (outside New Zealand) from being a director or promoter of, or being concerned or taking part in the management of, an overseas company:
+  - people prohibited under [section 103A](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252154), [103B](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252156), [103D](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252159), or [103E](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252161) of the Limited Partnerships Act 2008 from being a general partner or promoter of, or being concerned or taking part in the management of, a limited partnership:
+  - people prohibited under the laws of a prescribed country, State, or territory (outside New Zealand) from being a general partner or promoter of, or being concerned or taking part in the management of, an overseas limited partnership.
+
+  For more information, *see* [sections 151](../../../act/public/1993/105-companies-act-1993.md#DLM320690) and [382 to 385](../../../act/public/1993/105-companies-act-1993.md#DLM323249) of the Companies Act 1993.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 9: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
-- Schedule 1 form 9: amended, on 18 June 2007, by [regulation 7](../2007/107-companies-act-1993-amendment-regulations-2007.md#DLM435257) of the Companies Act 1993 Amendment Regulations 2007 (SR 2007/107).
+- Schedule 1 form 9: replaced, on 1 September 2014, by [regulation 6(2)](../2014/274-companies-act-1993-amendment-regulations-no-2-2014.md#DLM6226732) of the Companies Act 1993 Amendment Regulations (No 2) 2014 (LI 2014/274).
 
 </details>
 
@@ -1046,56 +1057,70 @@ Every concise annual report for a company must, for the purposes of [sections 20
 
 [Section 223(f)](../../../act/public/1993/105-companies-act-1993.md#DLM321151), Companies Act 1993
 
-|  |  |
-| --- | --- |
-|  |  |
-| Name of amalgamated/\* proposed\* company | Company No |
-|  |  |
-| \*Delete if inapplicable. |  |
-|  |  |
-|  |  |
+*If there is more than 1 director, attach a separate sheet or sheets with the consent and certificate of the additional director or directors set out in the prescribed format.*
 
-|  |  |
-| --- | --- |
-|  |  |
-| Director's first name(s) | Director's surname |
-| \[*Please ensure your full legal name is provided—initials are not allowed.*\] |  |
-| \[*Please read the disqualification details below.*\] |  |
-| I consent to be a director of the above amalgamated/\*proposed\* company and certify that I am not disqualified from being appointed or holding office as a director of a company. |  |
-| \*Delete if inapplicable. |  |
-|  |  |
-| Signature |  |
-| Name of signatory |  |
-|  |  |
-| Date signed |  |
-|  |  |
-| Director's residential address |  |
-|  |  |
-| **Disqualification details** |  |
-| Please ensure that you are not disqualified from being a director of this company before signing this consent form. |  |
-| A person cannot be a director of a company if he or she is any of the following: |  |
-| - under 18 years of age; or<br>- an undischarged bankrupt; or<br>- prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company under any statutory provisions. This includes (but is not limited to) people who have been convicted of a crime involving dishonesty in the last 5 years or have been prohibited from managing a company by the Registrar of Companies. It also includes people who have been prohibited from being a director or promoter of, or being concerned or taking part in the management of, an overseas company under an order made, or notice given, under the law of a prescribed overseas jurisdiction in accordance with [section 151(2)(eb)](../../../act/public/1993/105-companies-act-1993.md#DLM320690) of the Companies Act 1993; or<br>- subject to a property order under [section 30](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or [section 31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988; or<br>- not eligible because of requirements contained in the company's constitution (if any). |  |
-| A person who is not a natural person cannot be a director of a company. |  |
-| For more information, refer to [sections 151](../../../act/public/1993/105-companies-act-1993.md#DLM320690) and [382 to 385](../../../act/public/1993/105-companies-act-1993.md#DLM323249) of the Companies Act 1993. |  |
-|  |  |
-|  |  |
+Name of amalgamated/proposed\* company:
 
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-| Completed by |  | Email\* |
-|  |  |  |
-|  | Telephone |  |
-| Address |  |  |
-|  | Facsimile |  |
-|  | \*Optional. |  |
-|  |  |  |
-|  |  |  |
+Company No:
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Director’s details
+
+First name(s):\*
+
+Surname:\*
+
+Full residential address:
+
+|  |
+| --- |
+| \*Provide full legal name. |
+
+###### Director’s consent
+
+I consent to be a director of the above amalgamated/proposed\* company and certify that I am not disqualified from being appointed or holding office as a director of a company.
+
+|  |
+| --- |
+| \*Select one. |
+
+Date:
+
+Signature:
+
+Name of signatory:
+
+*Please ensure that you are not disqualified from being a director of this company before signing this consent form.*
+
+**Note**: Please read the disqualification notes below.
+
+###### Disqualification details
+
+- (1) A person who is not a natural person cannot be a director of a company.
+- (2) A person cannot be a director of a company if he or she is any of the following:
+  - under 18 years of age:
+  - an undischarged bankrupt:
+  - prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company under any statutory provisions:
+  - subject to a property order under [section 30](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or [31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988:
+  - not eligible because of requirements contained in the company's constitution (if any).
+
+###### Prohibited persons
+
+- (3) Persons prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company include, but are not limited to,—
+  - people who have been convicted of a crime involving dishonesty in the last 5 years:
+  - people prohibited by the Registrar of Companies or the Financial Markets Authority from managing a company:
+  - people prohibited under the laws of a prescribed country, State, or territory (outside New Zealand) from being a director or promoter of, or being concerned or taking part in the management of, an overseas company:
+  - people prohibited under [section 103A](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252154), [103B](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252156), [103D](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252159), or [103E](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252161) of the Limited Partnerships Act 2008 from being a general partner or promoter of, or being concerned or taking part in the management of, a limited partnership:
+  - people prohibited under the laws of a prescribed country, State, or territory (outside New Zealand) from being a general partner or promoter of, or being concerned or taking part in the management of, an overseas limited partnership.
+
+  For more information, *see* [sections 151](../../../act/public/1993/105-companies-act-1993.md#DLM320690) and [382 to 385](../../../act/public/1993/105-companies-act-1993.md#DLM323249) of the Companies Act 1993.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 13: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
-- Schedule 1 form 13: amended, on 18 June 2007, by [regulation 8](../2007/107-companies-act-1993-amendment-regulations-2007.md#DLM435258) of the Companies Act 1993 Amendment Regulations 2007 (SR 2007/107).
+- Schedule 1 form 13: replaced, on 1 September 2014, by [regulation 6(3)](../2014/274-companies-act-1993-amendment-regulations-no-2-2014.md#DLM6226732) of the Companies Act 1993 Amendment Regulations (No 2) 2014 (LI 2014/274).
 
 </details>
 
@@ -1935,6 +1960,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Companies Act 1993 Amendment Regulations (No 2) 2014](../2014/274-companies-act-1993-amendment-regulations-no-2-2014.md#DLM6226759) (LI 2014/274)
 
 [Companies Act 1993 Amendment Regulations 2014](../2014/47-companies-act-1993-amendment-regulations-2014.md#DLM5933911) (LI 2014/47)
 
