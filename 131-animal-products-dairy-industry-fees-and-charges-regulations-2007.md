@@ -10,9 +10,9 @@ gazetted: "2007-05-31"
 
 # Animal Products (Dairy Industry Fees and Charges) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/131-animal-products-dairy-industry-fees-and-charges-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/131-animal-products-dairy-industry-fees-and-charges-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/131-animal-products-dairy-industry-fees-and-charges-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/131/en/2009-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/131-animal-products-dairy-industry-fees-and-charges-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/131-animal-products-dairy-industry-fees-and-charges-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/131-animal-products-dairy-industry-fees-and-charges-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/131/en/2014-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2009
+**Version as at:** 1 September 2014
 
 Anand Satyanand, Governor-General
 
@@ -22,11 +22,11 @@ At Wellington this 28th day of May 2007
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the Ministry of Agriculture and Forestry.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 166](../../../act/public/1999/93-animal-products-act-1999.md#DLM36129) of the Animal Products Act 1999, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -135,16 +135,49 @@ The Animal Products (Dairy Industry Fees and Charges) Regulations 2005 (SR 2005/
 | Application for product disposition | Application fee | $184.50 per application plus $184.50 per hour in excess of 1 hour considering application | $184.50 payable by the applicant on application and any remainder payable within 1 month of granting or refusal to grant approval |
 |  | Disbursements | Actual cost |  |
 | *Official assurances* |  |  |  |
-| Issue of official assurance | Issue fee | $137.25 per hour or part hour | Applicant |
+| Issue of official assurance under [section 61](../../../act/public/1999/93-animal-products-act-1999.md#DLM34841) | Issue fee | $36 | Applicant |
+| Reissue of official assurance under [section 64(2)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34848) if replacement assurance demanded by importing country | Issue fee | $412 per replacement certificate plus $137.25 per hour in excess of 3 hours considering application, to a maximum of $1,000 | Applicant |
 |  | Disbursements | Actual cost |  |
 | *Exporter registration* |  |  |  |
 | Application for registration or renewal of registration | Application fee | $137.25 per application plus $137.25 per hour in excess of 1 hour processing application | $137.25 payable by the applicant and any remainder payable within 1 month of granting or refusal to grant approval |
 
 <details><summary>Amendment history</summary>
 
+- Schedule Part 1: amended, on 1 September 2014, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/206-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2014.md) of the Animal Products (Dairy Industry Fees and Charges) Amendment Regulations 2014 (LI 2014/206).
 - Schedule Part 1 *Certification*: repealed, on 1 January 2009, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/377-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2008.md) of the Animal Products (Dairy Industry Fees and Charges) Amendment Regulations 2008 (SR 2008/377).
 
 </details>
+
+<a id="DLM6252020"></a>
+
+##### Part 1A
+
+<a id="DLM6252021"></a>
+
+##### Charges for use of electronic certification system
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 1A: inserted, on 1 September 2014, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/206-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2014.md) of the Animal Products (Dairy Industry Fees and Charges) Amendment Regulations 2014 (LI 2014/206).
+
+</details>
+
+- (1) For industry users that access the Ministry’s electronic certification system, charges based on the following formula are payable in respect of each database request and each second of time spent on the server:
+
+  (cost per request + cost per second) × appropriate percentage
+
+  where—
+
+  **cost per request** is the amount fixed from time to time by the Director-General by notice under [section 167(1)(ma)](../../../act/public/1999/93-animal-products-act-1999.md#DLM36133) of the Animal Products Act 1999 for each database request, having regard to clause 2
+
+  **cost per second** is the amount fixed from time to time by the Director-General by notice under [section 167(1)(ma)](../../../act/public/1999/93-animal-products-act-1999.md#DLM36133) of that Act for each second of time on the server, having regard to clause 2
+
+  **appropriate percentage** is—
+
+  - (a) for industry users of a class for which recognised agency use of the electronic certification system is not required, 55%:
+  - (b) for all other industry users, 100%.
+- (2) In setting any cost per request or cost per second, the aim is for these costs to reflect usage of the electronic certification system for the relevant year or other period, with regular updating if appropriate.
+- (3) This Part applies to all users of the electronic certification system.
 
 <a id="DLM1787923"></a>
 
@@ -190,53 +223,26 @@ In this schedule, **designated market**, **export licence**, and **holder** have
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 31 May 2007.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Animal Products (Dairy Industry Fees and Charges) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 January 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Animal Products (Dairy Industry Fees and Charges) Regulations 2007 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Animal Products (Dairy Industry Fees and Charges) Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/206-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2014.md) (LI 2014/206)
 
 [Animal Products (Dairy Industry Fees and Charges) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/377-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2008.md) (SR 2008/377)
