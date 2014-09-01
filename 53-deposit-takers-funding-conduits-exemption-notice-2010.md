@@ -10,11 +10,11 @@ gazetted: "2010-03-11"
 
 # Deposit Takers (Funding Conduits) Exemption Notice 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/53/en/2013-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/53/en/2014-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 August 2013
+**Version as at:** 1 September 2014
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -40,14 +40,15 @@ This notice comes into force on the day after the date of its notification in th
 
 #### 3 Expiry
 
-This notice expires on the close of 1 September 2014.
+This notice expires on the close of 31 March 2015.
 
-2014-09-02
+2015-04-01
 
 [Deposit Takers (Funding Conduits) Exemption Notice 2010](#DLM2795875)
 
 <details><summary>Amendment history</summary>
 
+- Clause 3: amended, on 1 September 2014, by [clause 3](../2014/353-deposit-takers-extension-of-terms-exemption-notice-2014.md#DLM6312706) of the Deposit Takers (Extension of Terms) Exemption Notice 2014 (LI 2014/353).
 - Clause 3: amended, on 23 December 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/432-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2011.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2011 (SR 2011/432).
 
 </details>
@@ -85,7 +86,7 @@ This notice expires on the close of 1 September 2014.
 
 (2) In this notice, a reference to a debt security is a reference to a debt security allotted by the specified funding conduit following an offer of debt securities to the public.
 
-(3) Any term or expression that is defined in the [Act](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) and used, but not defined, in this notice has the same meaning as in the Act.
+(3) Any term or expression that is defined in the Act and used, but not defined, in this notice has the same meaning as in the Act.
 
 <details><summary>Amendment history</summary>
 
@@ -183,7 +184,7 @@ The exemptions in [clauses 5 to 6C](#DLM2795899) are subject to the conditions t
 - (a) the specified funding conduit must at all times be a wholly owned subsidiary of its specified parent; and
 - (b) the specified funding conduit must at all times use at least 95% of the subscriptions raised from the issue of debt securities to lend funds to, or to subscribe for or purchase securities in, its specified parent or any member of its group; and
 - (c) the specified funding conduit's specified parent must at all times be liable to repay the money owing in respect of every debt security allotted by the specified funding conduit, either unconditionally or subject only to the condition that the specified funding conduit or another person has failed to do so; and
-- (d) the specified funding conduit must not allot any debt security on or after 1 February 2011 unless the subscriber has, before subscription, received written notification that the specified funding conduit is exempted, until 1 September 2014, from—
+- (d) the specified funding conduit must not allot any debt security on or after 1 February 2011 unless the subscriber has, before subscription, received written notification that the specified funding conduit is exempted, until 31 March 2015, from—
   - (i) the requirement in [section 157I](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2778800) of the Act to have a credit rating; and
   - (ii) the governance requirements in [section 157L](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM3413683) of the Act; and
   - (iii) the risk management programme requirements in [section 157M](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2323059) of the Act; and
@@ -194,6 +195,7 @@ The exemptions in [clauses 5 to 6C](#DLM2795899) are subject to the conditions t
 <details><summary>Amendment history</summary>
 
 - Clause 7: substituted, on 1 December 2010, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/435-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010 (SR 2010/435).
+- Clause 7(d): amended, on 1 September 2014, by [clause 3](../2014/353-deposit-takers-extension-of-terms-exemption-notice-2014.md#DLM6312706) of the Deposit Takers (Extension of Terms) Exemption Notice 2014 (LI 2014/353).
 
 </details>
 
@@ -319,8 +321,9 @@ Grant Spencer,<br>Deputy Governor.
 
 ## Statement of reasons
 
-**Note: The following statement of reasons should be read in conjunction with the statement of reasons appended to the:**
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- **Deposit Takers (Extension of Terms) Exemption Notice 2014**
 - **[Deposit Takers (Funding Conduits) Exemption Amendment Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/317-deposit-takers-funding-conduits-exemption-amendment-notice-2013.md)**
 - **[Deposit Takers (Funding Conduits) Exemption Amendment Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/82-deposit-takers-funding-conduits-exemption-amendment-notice-2012.md)**
 - **[Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/432-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2011.md)**
@@ -340,8 +343,9 @@ The Reserve Bank of New Zealand, after taking into account the principles set ou
   - the specified funding conduit's risk profile is indistinguishable from that of its parent, and its parent is not a deposit taker:
 - the exemptions are available only to those deposit takers that are listed in the Schedule and that continue to satisfy the strict conditions in *[clause 7](#DLM2797301)*. Accordingly, the exemptions are not broader than reasonably necessary to address the matters that gave rise to the need for them and are consistent with the maintenance of a sound and efficient financial system.
 
-**Note: The preceding statement of reasons should be read in conjunction with the statement of reasons appended to the:**
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- **Deposit Takers (Extension of Terms) Exemption Notice 2014**
 - **[Deposit Takers (Funding Conduits) Exemption Amendment Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/317-deposit-takers-funding-conduits-exemption-amendment-notice-2013.md)**
 - **[Deposit Takers (Funding Conduits) Exemption Amendment Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/82-deposit-takers-funding-conduits-exemption-amendment-notice-2012.md)**
 - **[Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/432-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2011.md)**
@@ -349,7 +353,7 @@ The Reserve Bank of New Zealand, after taking into account the principles set ou
 - **Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010**
 - **[Deposit Takers (Funding Conduits) Exemption Amendment Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/200-deposit-takers-funding-conduits-exemption-amendment-notice-2010.md)**
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 11 March 2010.
 
@@ -361,13 +365,15 @@ This is a reprint of the Deposit Takers (Funding Conduits) Exemption Notice 2010
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Deposit Takers (Extension of Terms) Exemption Notice 2014 (LI 2014/353): [clause 3](../2014/353-deposit-takers-extension-of-terms-exemption-notice-2014.md#DLM6312706)
 
 [Deposit Takers (Funding Conduits) Exemption Amendment Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/317-deposit-takers-funding-conduits-exemption-amendment-notice-2013.md) (SR 2013/317)
 
