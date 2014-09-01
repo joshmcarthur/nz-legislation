@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2014-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2014-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 July 2014
+**Version as at:** 1 September 2014
 
 **Assent:** 28 September 1993
 
@@ -3340,11 +3340,16 @@ A company must have at least 1 director.
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
 - (e) a person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under [section 382](#DLM323249) or [section 383](#DLM323252) or [section 385](#DLM323259):
+- (eaa) a person who is prohibited from being a general partner or promoter of, or being concerned or taking part in the management of, a limited partnership under [section 103A](../2008/1-limited-partnerships-act-2008.md#DLM6252154), [103B](../2008/1-limited-partnerships-act-2008.md#DLM6252156), [103D](../2008/1-limited-partnerships-act-2008.md#DLM6252159), or [103E](../2008/1-limited-partnerships-act-2008.md#DLM6252161) of the Limited Partnerships Act 2008:
 - (ea) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
 - (eb) a person who is prohibited from 1 or more of the following under an order made, or a notice given, under a law of a prescribed country, State, or territory outside New Zealand:
   - (i) being a director of an overseas company:
   - (ii) being a promoter of an overseas company:
   - (iii) being concerned or taking part in the management of an overseas company:
+- (ec) a person who is prohibited from 1 or more of the following under an order made, or a notice given, under a law of a prescribed country, State, or territory outside New Zealand:
+  - (i) being a general partner of an overseas limited partnership:
+  - (ii) being a promoter of an overseas limited partnership:
+  - (iii) being concerned or taking part in the management of an overseas limited partnership:
 - (f) a person who is subject to a property order made under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or [section 31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988:
 - (g) in relation to any particular company, a person who does not comply with any qualifications for directors contained in the constitution of that company.
 
@@ -3357,8 +3362,10 @@ A company must have at least 1 director.
 - Section 151(2)(ba): repealed, on 5 December 2013, by [section 7](../2013/111-companies-amendment-act-2013.md#DLM5620810) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 151(2)(c): repealed, on 5 December 2013, by [section 7](../2013/111-companies-amendment-act-2013.md#DLM5620810) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 151(2)(d): repealed, on 5 December 2013, by [section 7](../2013/111-companies-amendment-act-2013.md#DLM5620810) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 151(2)(eaa): inserted, on 1 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 151(2)(ea): inserted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 151(2)(eb): inserted, on 18 June 2007, by [section 5(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392158) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 151(2)(ec): inserted, on 1 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 
 </details>
 
@@ -10340,6 +10347,7 @@ The expenses and remuneration of the liquidator are payable out of the assets of
 - (i) *\[Repealed\]*
 - (j) *\[Repealed\]*
 - (k) a person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under [section 382](#DLM323249) or [section 383](#DLM323252) or [section 385](#DLM323259):
+- (kaa) a person who is prohibited from being a general partner or promoter of, or being concerned or taking part in the management of, a limited partnership under [section 103A](../2008/1-limited-partnerships-act-2008.md#DLM6252154), [103B](../2008/1-limited-partnerships-act-2008.md#DLM6252156), [103D](../2008/1-limited-partnerships-act-2008.md#DLM6252159), or [103E](../2008/1-limited-partnerships-act-2008.md#DLM6252161) of the Limited Partnerships Act 2008:
 - (ka) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
 - (l) a person who is prohibited under [section 299(1)(c)](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006 from acting as a director or taking part directly or indirectly in the management of any company or class of company:
 - (m) a person who is prohibited from being administrator or deed administrator under [section 239ADV](#DLM321634).
@@ -10359,6 +10367,7 @@ The expenses and remuneration of the liquidator are payable out of the assets of
 - Section 280(1)(ha): repealed, on 5 December 2013, by [section 8](../2013/111-companies-amendment-act-2013.md#DLM5620811) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 280(1)(i): repealed, on 5 December 2013, by [section 8](../2013/111-companies-amendment-act-2013.md#DLM5620811) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 280(1)(j): repealed, on 5 December 2013, by [section 8](../2013/111-companies-amendment-act-2013.md#DLM5620811) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 280(1)(kaa): inserted, on 1 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 280(1)(ka): inserted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 280(1)(l): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 280(1)(m): inserted, on 1 November 2007, by [section 24(2)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
