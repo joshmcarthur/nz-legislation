@@ -9,11 +9,19 @@ assent: "2014-07-02"
 
 # Limited Partnerships Amendment Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/47-limited-partnerships-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/47-limited-partnerships-amendment-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/47-limited-partnerships-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/47/en/2014-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/47-limited-partnerships-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/47-limited-partnerships-amendment-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/47-limited-partnerships-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/47/en/2014-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 September 2014
 
 **Assent:** 2 July 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -36,6 +44,12 @@ This Act is the Limited Partnerships Amendment Act 2014.
 - (a) 1 or more orders may be made bringing different provisions into force on different dates and for different purposes; and
 - (b) **provision** includes any item, or any part of an item, in [Schedules 1 to 3](#DLM6156206).
 
+<details><summary>Amendment history</summary>
+
+- Section 2(1): this Act (except for sections 8, 17, and 31) brought into force, on 1 September 2014, by the [Limited Partnerships Amendment Act 2014 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/251-limited-partnerships-amendment-act-2014-commencement-order-2014.md#DLM6204200) (LI 2014/251).
+
+</details>
+
 <a id="DLM6156107"></a>
 
 #### 3 Principal Act amended
@@ -48,7 +62,7 @@ OIC LI 2014/251 2014-09-01
 
 All sections except ss 8, 17 & 31 brought into force on 1 September 2014 by LI 2014/251
 
-OIC
+OIC LI 2015/118 2015-05-29
 
 [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100)
 
@@ -909,12 +923,20 @@ Add:
 > - (j) the limited partnership, or 1 or more of its general partners, has intentionally provided the Registrar with inaccurate information:
 > - (k) the limited partnership, or 1 or more of its general partners, has failed to comply with duties relating to the company under this Act in a persistent or serious way.
 
-**Legislative history**
+**Reprints notes**
 
-2014-06-18 Divided from Companies and Limited Partnerships Amendment Bill as Bill 344–3B
+### 1 General
 
-2014-06-24 Third reading
+This is a reprint of the Limited Partnerships Amendment Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2014-07-02 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Limited Partnerships Amendment Act 2014 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/251-limited-partnerships-amendment-act-2014-commencement-order-2014.md#DLM6204200) (LI 2014/251)
