@@ -10,9 +10,9 @@ gazetted: "2004-10-21"
 
 # Gambling (Class 4 Net Proceeds) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/365/en/2011-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/365/en/2014-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 September 2011
+**Version as at:** 4 September 2014
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 18th day of October 2004
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Department of Internal Affairs.
 
@@ -163,13 +163,25 @@ A licence holder must ensure that, in respect of gambling equipment used to cond
 
 <a id="DLM294064"></a>
 
-#### 10 Minimum amount of net proceeds to be distributed for authorised purposes
+#### 10 Minimum amount for authorised purposes
 
-(1) The minimum amount of net proceeds that a licence holder must distribute for authorised purposes is the proportion equivalent to 37.12% of its GST exclusive gross proceeds for each of its financial years.
+(1) For the purposes of [section 114(1)(a)](../../../act/public/2003/51-gambling-act-2003.md#DLM208681) of the Act, the minimum amount for a corporate society that is a licence holder, for any of its financial years that start after 3 September 2014, is an amount equivalent to,—
 
-(2) The first financial year in relation to which a licence holder must comply with subclause (1) is the financial year that commences after the commencement of this regulation.
+- (a) for its first and second such financial years, 40% of the specified amount:
+- (b) for its third and fourth such financial years, 41% of the specified amount:
+- (c) for its fifth and later such financial years, 42% of the specified amount.
+
+(2) **Specified amount**, in subclause (1), means the licence holder’s gross proceeds (as defined in [regulation 3(1)](#DLM294049)) for the financial year, excluding goods and services tax.
 
 (3) This regulation is subject to [regulation 11](#DLM294065).
+
+(4) This regulation does not limit or affect regulation 10 as in force on and after 1 December 2004 and until 3 September 2014 (and which, by way of explanation, prescribes a minimum amount equivalent to 37.12% of the specified amount for the licence holder’s financial years that started during that period).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10: replaced, on 4 September 2014, by [regulation 4](../2014/264-gambling-class-4-net-proceeds-amendment-regulations-2014.md#DLM6213607) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2014 (LI 2014/264).
+
+</details>
 
 <a id="DLM294065"></a>
 
@@ -309,6 +321,11 @@ If a net proceeds committee commits to making a multi-year grant, the licence ho
   - (ii) they have the authority to make the application on behalf of the applicant; or
 - (b) if the applicant is a natural person, that the applicant makes a declaration that the information provided in the application form is true and correct to the best of his or her knowledge.
 
+(2A) The declarations in an application form referred to in subclause (2) need not be verified by way of a statutory declaration in accordance with [sections 8](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314583), [9](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314584), and [11](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM316109) of the Oaths and Declarations Act 1957 and are sufficient if followed by,—
+
+- (a) if the applicant is not a natural person, the usual signatures of 2 representatives of the applicant; or
+- (b) if the applicant is a natural person, the usual signature of the applicant.
+
 (3) A licence holder may require a grant applicant to provide further relevant information.
 
 (4) A licence holder must ensure that its application form for grants from net proceeds makes provision to record whether the application is approved or declined and, if a grant application is approved,—
@@ -319,55 +336,34 @@ If a net proceeds committee commits to making a multi-year grant, the licence ho
 - (d) the grant number; and
 - (e) the signatures of the persons approving the grant.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 17(2A): inserted, on 4 September 2014, by [regulation 5](../2014/264-gambling-class-4-net-proceeds-amendment-regulations-2014.md#DLM6213609) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2014 (LI 2014/264).
+
+</details>
+
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 21 October 2004.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Gambling (Class 4 Net Proceeds) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 15 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Gambling (Class 4 Net Proceeds) Regulations 2004 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Gambling (Class 4 Net Proceeds) Amendment Regulations 2014](../2014/264-gambling-class-4-net-proceeds-amendment-regulations-2014.md#DLM6213612) (LI 2014/264)
 
 [Gambling (Class 4 Net Proceeds) Amendment Regulations 2011](../2011/277-gambling-class-4-net-proceeds-amendment-regulations-2011.md#DLM3928411) (SR 2011/277)
