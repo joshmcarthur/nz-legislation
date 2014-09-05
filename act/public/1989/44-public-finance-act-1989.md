@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2014-09-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 July 2014
+**Version as at:** 5 September 2014
 
 **Assent:** 26 July 1989
 
@@ -5953,11 +5953,18 @@ This Part is repealed 4 years after the commencement date.
 | Crown Asset Management Limited |  | ✓ | ✓ | ✓ |  |
 | Crown Fibre Holdings Limited |  |  |  |  |  |
 | Dispute Resolution Services Limited | ✓ | ✓ | ✓ | ✓ |  |
+| Education Payroll Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Health Benefits Limited | ✓ | ✓ | ✓ | ✓ |  |
 | The Network for Learning Limited |  |  |  |  |  |
 | Research and Education Advanced Network New Zealand Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Southern Response Earthquake Services Limited | ✓ | ✓ |  | ✓ |  |
 | Tāmaki Redevelopment Company Limited | ✓ | ✓ | ✓ | ✓ |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4A: amended, on 5 September 2014, by [clause 3](../../../secondary-legislation/pco-drafted/2014/290-public-finance-education-payroll-limited-order-2014.md#DLM6217003) of the Public Finance (Education Payroll Limited) Order 2014 (LI 2014/290).
+
+</details>
 
 <a id="DLM163652"></a>
 
@@ -6099,6 +6106,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Public Finance (Education Payroll Limited) Order 2014](../../../secondary-legislation/pco-drafted/2014/290-public-finance-education-payroll-limited-order-2014.md#DLM6245010) (LI 2014/290)
 
 Te Urewera Act 2014 (2014 No 51): [sections 15(1)–(3)](../2014/51-te-urewera-act-2014.md#DLM6183711), [138](../2014/51-te-urewera-act-2014.md#DLM6183949)
 
