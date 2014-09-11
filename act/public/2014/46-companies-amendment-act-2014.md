@@ -9,9 +9,9 @@ assent: "2014-07-02"
 
 # Companies Amendment Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/46-companies-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/46-companies-amendment-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/46-companies-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/46/en/2014-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/46-companies-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/46-companies-amendment-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/46-companies-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/46/en/2014-09-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2014
+**Version as at:** 11 September 2014
 
 **Assent:** 2 July 2014
 
@@ -48,7 +48,9 @@ This Act is the Companies Amendment Act 2014.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2): section 58 and Schedule 2 brought into force, on 1 September 2014 (relating to the insertion of new section 151(2)(eaa) and (ec); and the insertion of new section 280(1)(kaa)), by [clause 2(1)](../../../secondary-legislation/pco-drafted/2014/273-companies-amendment-act-2014-commencement-order-2014.md#DLM6209929) of the Companies Amendment Act 2014 Commencement Order 2014 (LI 2014/273).
+- Section 2(2): section 58 and Schedule 2 brought into force, on 1 September 2014 (relating to the insertion of new section 151(2)(eaa) and (ec) and the insertion of new section 280(1)(kaa)), by [clause 2(1)](../../../secondary-legislation/pco-drafted/2014/273-companies-amendment-act-2014-commencement-order-2014.md#DLM6209929) of the Companies Amendment Act 2014 Commencement Order 2014 (LI 2014/273).
+- Section 2(2): section 58 and Schedule 2 brought into force, on 11 September 2014 (relating to the amendment to section 63(10) and the insertion of new section 241(4)(bb) and the amendments to section 373(1) and the insertion of new section 373(2)(ia) and the amendments to section 373(4) and section 374(1) and section 374(2)(5) and (17)), by [clause 2(2)](../../../secondary-legislation/pco-drafted/2014/273-companies-amendment-act-2014-commencement-order-2014.md#DLM6209929) of the Companies Amendment Act 2014 Commencement Order 2014 (LI 2014/273).
+- Section 2(2): section 59 brought into force, on 11 September 2014, by [clause 2(3)](../../../secondary-legislation/pco-drafted/2014/273-companies-amendment-act-2014-commencement-order-2014.md#DLM6209929) of the Companies Amendment Act 2014 Commencement Order 2014 (LI 2014/273).
 
 </details>
 
