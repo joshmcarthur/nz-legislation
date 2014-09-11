@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2014-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2014-09-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2014
+**Version as at:** 11 September 2014
 
 **Assent:** 28 September 1993
 
@@ -1338,7 +1338,10 @@ For the purposes of [section 61](#DLM320184), a disclosure document is a documen
 
 (9) Every director who fails to comply with subsection (3) commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
 
-(10) If the board of a company fails to comply with subsection (5), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235).
+(10) If a company fails to comply with subsection (6),—
+
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231); and
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235).
 
 <details><summary>Amendment history</summary>
 
@@ -1347,6 +1350,7 @@ For the purposes of [section 61](#DLM320184), a disclosure document is a documen
 - Section 63(3A): inserted, on 1 July 1994, by section 10(2) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 63(4): amended, on 1 July 1994, by section 10(3) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 63(5): amended, on 1 July 1994, by section 10(4) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 63(10): replaced, on 11 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 
 </details>
 
@@ -4950,13 +4954,17 @@ An exemption under [section 207L](#DLM6041587) may, if the Registrar thinks fit,
 
 (1) An auditor may resign at any time by giving written notice to the board of the company, and the company must, as soon as practicable, notify its shareholders of the auditor's resignation.
 
-(2) If a company fails to comply with subsection (1), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
+(2) If a company fails to comply with subsection (1),—
+
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231); and
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 (3) The board of a company may fill any casual vacancy in the office of auditor, but while the vacancy remains the surviving or continuing auditor, if any, may continue to act as auditor.
 
 <details><summary>Amendment history</summary>
 
 - Section 207R: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 207R(2): replaced, on 11 September 2014, by [section 59](../2014/46-companies-amendment-act-2014.md#DLM6144154) of the Companies Amendment Act 2014 (2014 No 46).
 
 </details>
 
@@ -9350,6 +9358,9 @@ If a licensed insurer may be put into liquidation under or in accordance with th
 
 - (a) the company is unable to pay its debts; or
 - (b) the company or the board has persistently or seriously failed to comply with this Act; or
+- (bb) the company, or 1 or more of its directors or shareholders, has in a persistent or serious way failed to comply with duties relating to the company—
+  - (i) under this Act; or
+  - (ii) under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) while in force, except that this subparagraph does not apply after 5 years have elapsed after this subparagraph came into force; or
 - (c) the company does not comply with [section 10](#DLM320108); or
 - (d) it is just and equitable that the company be put into liquidation.
 
@@ -9363,6 +9374,7 @@ If a licensed insurer may be put into liquidation under or in accordance with th
 - Section 241(2)(c)(vii): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 241(2)(c)(viii): inserted, on 25 February 2012, by [regulation 4(1)](../2012/7-companies-amendment-act-2012.md#DLM4013907) of the Companies Amendment Act 2012 (2012 No 7).
 - Section 241(2A): inserted, on 25 February 2012, by [regulation 4(2)](../2012/7-companies-amendment-act-2012.md#DLM4013907) of the Companies Amendment Act 2012 (2012 No 7).
+- Section 241(4)(bb): inserted, on 11 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 241(5): replaced, on 26 April 1999, by [section 3](../1999/19-companies-amendment-act-1999.md#DLM22770) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
@@ -13037,6 +13049,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (6) [section 61(9)](#DLM320184) (which relates to the procedure for making a certain type of offer to shareholders):
 - (7) [section 61(10)(a)](#DLM320184) (which relates to the procedure for making a certain type of offer to shareholders):
 - (8) [section 63(9)](#DLM320188) (which relates to stock exchange acquisitions of a company's own shares subject to prior notice to shareholders):
+- (8A) [Section 63(10)(a)](#DLM320188) (which relates to stock exchange acquisitions of a company's own shares subject to prior notice to shareholders):
 - (9) [section 65(3)(a)](#DLM320193) (which relates to stock exchange acquisitions of a company's own shares without prior notice to shareholders):
 - (10) [section 69(6)](#DLM320411) (which relates to the redemption of shares at the option of a company):
 - (11) [section 70(4)](#DLM320412) (which relates to the requirement for a company to satisfy the solvency test on the redemption of shares):
@@ -13056,9 +13069,9 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (25) [section 218(2)(a)](#DLM321141) (which relates to the obligation to provide copies of documents):
 - (26) [section 221(6)](#DLM321145) (which relates to approval of an amalgamation proposal):
 - (27) [section 222(6)](#DLM321146) (which relates to short form amalgamations):
-- (27A) [section 239AEA(3)](#DLM321640) (which relates to the failure by a company in administration to disclose the fact of administration):
+- (27A) [section 239AEB(3)](#DLM321640) (which relates to the failure by a company in administration to disclose the fact of administration):
 - (27B) [section 239AW(4)](#DLM321548) (which relates to attendance by a director at a watershed meeting):
-- (28) [section 243(10)](#DLM321684) (which relates to the duty of a liquidator to summon meetings of creditors).
+- (28) [section 243(10)](#DLM321684) (which relates to the failure of a director to sign a certificate as to solvency).
 
 (2) A person convicted of an offence against any of the following sections of this Act is liable to a fine not exceeding $10,000:
 
@@ -13071,6 +13084,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (g) [section 189(5)(a)](#DLM320862) (which relates to company records):
 - (h) [section 195(3)(a)](#DLM320875) (which relates to the place where accounting records must be kept):
 - (i) [section 207Q(3)(a)](#DLM6041592) (which relates to the appointment of an auditor):
+- (ia) [section 207R(2)(a)](#DLM6041593) (which relates to notification of the resignation of an auditor):
 - (j) *\[Repealed\]*
 - (k) [section 215(2)(a)](#DLM321136) (which relates to public inspection of company records):
 - (l) [section 216(2)(a)](#DLM321137) (which relates to inspection of company records by shareholders):
@@ -13093,6 +13107,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 
 (4) A person convicted of an offence against any of the following sections of this Act is liable to imprisonment for a term not exceeding 5 years or to a fine not exceeding $200,000:
 
+- (aaa) [section 138A(1)](#DLM6183100) (which relates to serious breach of director’s duty to act in good faith and in best interests of company):
 - (a) [section 304(6)](#DLM322328) (which relates to false claims by unsecured creditors in liquidations):
 - (b) [section 305(11)](#DLM322329) (which relates to false claims by secured creditors in liquidations):
 - (c) [section 377](#DLM323244) (which relates to false statements):
@@ -13100,23 +13115,29 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (e) [section 379](#DLM323246) (which relates to falsifying records):
 - (f) [section 380](#DLM323247) (which relates to carrying on business fraudulently or dishonestly incurring debt):
 - (g) [section 382(4)](#DLM323249) (which relates to persons prohibited from managing companies):
-- (h) [section 383(5)](#DLM323252) (which relates to acting as a director of a company while prohibited by the court):
+- (h) [section 383(6)](#DLM323252) (which relates to acting as a director of a company while prohibited by the court):
 - (i) [section 385(9)](#DLM323259) (which relates to acting as a director of a company or taking part in the management of a company while prohibited by the Registrar or the FMA):
 - (j) [section 386A(2)](#DLM323263) (which relates to acting as a director of a phoenix company).
 
 <details><summary>Amendment history</summary>
 
 - Section 373(1)(2): amended, on 1 July 1994, by section 46 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 373(1)(8A): inserted, on 11 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 373(1)(27A): inserted, on 1 November 2007, by [section 39(1)](../2006/56-companies-amendment-act-2006.md#DLM389294) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 373(1)(27A): amended, on 11 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 373(1)(27B): inserted, on 1 November 2007, by [section 39(1)](../2006/56-companies-amendment-act-2006.md#DLM389294) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 373(1)(28): amended, on 11 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 373(2)(h): replaced, on 1 April 2014, by [section 39](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740287) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 373(2)(i): replaced, on 1 April 2014, by [section 39](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740287) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 373(2)(ia): inserted, on 11 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 373(2)(j): repealed, on 1 April 2014, by [section 39](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740287) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 373(2)(ma): replaced, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 373(3)(a): replaced, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 373(3)(b): replaced, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 373(3)(c): inserted, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 373(4)(aaa): inserted, on 11 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 373(4)(f): amended, on 3 July 2014, by [section 5](../2014/46-companies-amendment-act-2014.md#DLM6144101) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 373(4)(h): amended, on 11 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 373(4)(i): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 373(4)(j): inserted, on 1 November 2007, by [section 39(2)](../2006/56-companies-amendment-act-2006.md#DLM389294) of the Companies Amendment Act 2006 (2006 No 56).
 
@@ -13130,7 +13151,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 
 - (a) [section 25(5)(b)](#DLM320129) (which relates to the use of a company name):
 - (b) [section 61(10)(b)](#DLM320184) (which relates to the procedure for making a certain type of offer to shareholders):
-- (c) [section 63(10)](#DLM320188) (which relates to stock exchange acquisitions of a company's own shares subject to prior notice to shareholders):
+- (c) [section 63(10)(b)](#DLM320188) (which relates to stock exchange acquisitions of a company's own shares subject to prior notice to shareholders):
 - (d) [section 65(3)(b)](#DLM320193) (which relates to stock exchange acquisitions of a company's own shares without prior notice to shareholders):
 - (e) [section 71(9)(b)](#DLM320413) (which relates to special redemptions of shares):
 - (f) [section 78(9)(b)](#DLM320432) (which relates to offers of financial assistance in certain cases):
@@ -13150,7 +13171,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (2) [section 32(4)](#DLM320138) (which relates to the adoption and alteration of a constitution):
 - (3) [section 33(6)](#DLM320139) (which relates to a new form of constitution):
 - (4) [section 43(2)](#DLM320157) (which relates to the obligation of the board to deliver a notice of the issue of shares):
-- (5) [section 44(5)](#DLM320159) (which relates to the issue of shares with the approval of shareholders):
+- (5) [section 44(6)](#DLM320159) (which relates to the issue of shares with the approval of shareholders):
 - (6) [section 47(9)](#DLM320164) (which relates to the consideration for which shares are issued):
 - (7) [section 49(6)](#DLM320166) (which relates to the consideration for which convertible securities, options, and shares are issued):
 - (8) [section 58(4)](#DLM320179) (which relates to the acquisition by a company of its own shares):
@@ -13163,7 +13184,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (15) [section 195(3)(b)](#DLM320875) (which relates to the place where accounting records must be kept):
 - (16) [section 207Q(3)(b)](#DLM6041592) (which relates to the appointment of an auditor):
 - (16A) *\[Repealed\]*
-- (17) [section 207R(2)](#DLM6041593) (which relates to the notification of the resignation of an auditor):
+- (17) [section 207R(2)(b)](#DLM6041593) (which relates to the notification of the resignation of an auditor):
 - (18) [section 207W(2)](#DLM6041598) (which relates to the attendance of auditors at meetings of shareholders):
 - (19) [section 208(3)](#DLM321105) (which relates to the duty to prepare an annual report):
 - (20) *\[Repealed\]*
@@ -13187,11 +13208,14 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 
 <details><summary>Amendment history</summary>
 
+- Section 374(1)(c): amended, on 11 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 374(2)(1): repealed, on 1 July 1994, by section 47 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 374(2)(5): amended, on 11 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 374(2)(15): replaced, on 1 April 2014, by [section 40(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 374(2)(16): replaced, on 1 April 2014, by [section 40(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 374(2)(16A): repealed, on 1 April 2014, by [section 40(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 374(2)(17): replaced, on 1 April 2014, by [section 40(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 374(2)(17): amended, on 11 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 374(2)(18): replaced, on 1 April 2014, by [section 40(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 374(2)(19): replaced, on 1 April 2014, by [section 40(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 374(2)(20): repealed, on 1 April 2014, by [section 40(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
