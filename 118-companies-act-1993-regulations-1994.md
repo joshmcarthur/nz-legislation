@@ -10,9 +10,9 @@ gazetted: "1994-06-16"
 
 # Companies Act 1993 Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/118/en/2014-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/118/en/2014-09-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2014
+**Version as at:** 11 September 2014
 
 Catherine A Tizard, Governor-General
 
@@ -1900,12 +1900,13 @@ Further details of your rights and obligations are set out in [section 21](../..
 
 <a id="DLM2299600"></a>
 
-## Part Table of fees payable to Registrar of Companies
+## Part 1 Table of fees payable to Registrar of Companies
 
 |  |  |  |
 | --- | --- | --- |
 | For an application to register a company under [section 12(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320111) of the Act |  | $130 |
 | For an application to reserve the name of a company under [section 22(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320125) of the Act |  | $25 (or $10 if application is lodged by electronic means) |
+| For registration of financial statements, group financial statements, and auditor’s reports under [section 207E](../../../act/public/1993/105-companies-act-1993.md#DLM6041575) of the Act |  | $255.55 |
 | For registration of an annual return under [section 214(1)](../../../act/public/1993/105-companies-act-1993.md#DLM321131) of the Act |  | $25 |
 | For registration of documents to effect an amalgamation under [section 223](../../../act/public/1993/105-companies-act-1993.md#DLM321151) of the Act |  | $300 |
 | For an application to restore a company to the New Zealand register under [section 328](../../../act/public/1993/105-companies-act-1993.md#DLM322855) of the Act |  | $200 |
@@ -1920,6 +1921,7 @@ Further details of your rights and obligations are set out in [section 21](../..
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1: amended, on 11 September 2014, by [regulation 9](../2014/274-companies-act-1993-amendment-regulations-no-2-2014.md#DLM6226756) of the Companies Act 1993 Amendment Regulations (No 2) 2014 (LI 2014/274).
 - Schedule 2 Part 1: amended, on 1 August 2012, by [regulation 4(a)](../2012/119-companies-act-1993-amendment-regulations-2012.md#DLM4480507) of the Companies Act 1993 Amendment Regulations 2012 (SR 2012/119).
 - Schedule 2 Part 1: amended, on 1 August 2012, by [regulation 4(b)](../2012/119-companies-act-1993-amendment-regulations-2012.md#DLM4480507) of the Companies Act 1993 Amendment Regulations 2012 (SR 2012/119).
 - Schedule 2 Part 1: amended, on 1 August 2012, by [regulation 4(c)](../2012/119-companies-act-1993-amendment-regulations-2012.md#DLM4480507) of the Companies Act 1993 Amendment Regulations 2012 (SR 2012/119).
@@ -1931,7 +1933,7 @@ Further details of your rights and obligations are set out in [section 21](../..
 
 <a id="DLM2299601"></a>
 
-## Part Amounts payable to Registrar of Companies by way of penalty for failure to deliver documents within prescribed time
+## Part 2 Amounts payable to Registrar of Companies by way of penalty for failure to deliver documents within prescribed time
 
 |  |  |  |
 | --- | --- | --- |
