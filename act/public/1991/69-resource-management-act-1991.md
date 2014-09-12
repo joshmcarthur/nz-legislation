@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2014-09-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2014
+**Version as at:** 12 September 2014
 
 **Assent:** 22 July 1991
 
@@ -2937,21 +2937,37 @@ The Minister must—
 
 (1) This section applies when a local authority wants to apply any of [sections 33](#DLM232593), [34](#DLM233000), and [section 34A](#DLM233006) to give authority to 1 person or a group of persons to conduct a hearing on—
 
-- (a) an application for a resource consent that is notified; or
+- (a) an application for a resource consent; or
 - (b) a notice of requirement given under [section 168](#DLM236221) or [section 189](#DLM236720); or
-- (c) a request under [clause 21(1)](#DLM241515) of Schedule 1 for a change to be made to a plan.
+- (c) a request under [clause 21(1)](#DLM241515) of Schedule 1 for a change to be made to a plan; or
+- (d) a review of a resource consent; or
+- (e) an application to change or cancel a condition of a resource consent; or
+- (f) a proposed policy statement or plan that is notified under [clause 5](#DLM241213) of Schedule 1; or
+- (g) any matter under [section 357C](#DLM239360).
 
 (2) If the local authority wants to give authority to 1 person, it may do so only if the person is accredited.
 
-(3) If the local authority wants to give authority to a group of persons that has a chairperson, it may do so only if the chairperson is accredited.
+(3) If the local authority wants to give authority to a group of persons that has a chairperson, it may do so only if—
 
-(4) If the local authority wants to give authority to a group of persons, whether or not the group has a chairperson, it may do so only if over half of all the persons are accredited.
+- (a) all persons in the group, including the chairperson, are accredited; or
+- (b) the chairperson is accredited and there are exceptional circumstances that do not provide the time or opportunity to ensure that all persons in the group are accredited.
+
+(4) If the local authority wants to give authority to a group of persons that does not have a chairperson, it may do so only if—
+
+- (a) all the persons in the group are accredited; or
+- (b) over half of all the persons in the group are accredited and there are exceptional circumstances that do not provide the time or opportunity to ensure that all persons in the group are accredited.
 
 <details><summary>Amendment history</summary>
 
 - Section 39B: inserted, on 9 August 2006, by [section 22(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359955) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 39B(1)(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 39B(4): inserted, on 9 August 2007, by [section 22(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359955) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 39B(1)(a): amended, on 12 September 2014, by [section 14(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959736) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 39B(1)(c): amended, on 12 September 2014, by [section 14(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959736) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 39B(1)(d): inserted, on 12 September 2014, by [section 14(3)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959736) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 39B(1)(e): inserted, on 12 September 2014, by [section 14(3)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959736) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 39B(1)(f): inserted, on 12 September 2014, by [section 14(3)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959736) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 39B(1)(g): inserted, on 12 September 2014, by [section 14(3)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959736) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 39B(3): replaced, on 12 September 2014, by [section 14(4)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959736) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 39B(4): replaced, on 12 September 2014, by [section 14(4)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959736) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
