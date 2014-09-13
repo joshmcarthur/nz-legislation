@@ -10,9 +10,9 @@ gazetted: "1992-11-12"
 
 # Patents (Patent Cooperation Treaty) Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/316-patents-patent-cooperation-treaty-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/316-patents-patent-cooperation-treaty-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/316-patents-patent-cooperation-treaty-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/316/en/2002-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/316-patents-patent-cooperation-treaty-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/316-patents-patent-cooperation-treaty-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/316-patents-patent-cooperation-treaty-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/316/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2002
+**Version as at:** 13 September 2014
 
 Catherine A Tizard, Governor-General
 
@@ -22,11 +22,17 @@ At Wellington this 9th day of November 1992
 
 Present: <br>The Right Hon D C McKinnon presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Patents (Patent Cooperation Treaty) Regulations 1992: revoked, on 13 September 2014, by [section 247(3)](../../../act/public/2013/68-patents-act-2013.md#DLM1419623) of the Patents Act 2013 (2013 No 68).
+
+</details>
 
 Pursuant to [section 114(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) and [section 115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -245,54 +251,90 @@ Where, in relation to a fee paid to the Commissioner, the Patent Cooperation Tre
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 12 November 1992.
 
-**Notes**
+**Patents Act 2013**
+
+2013-09-13
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Patents Act 2013](../../../act/public/2013/68-patents-act-2013.md#DLM1419000).
+
+#### 2 Commencement
+
+(1) The following provisions of this Act come into force on the day after the date on which this Act receives the Royal assent:
+
+- (a) section 1 and this section:
+- (b) Part 1 (which contains the preliminary provisions):
+- (c) subpart 3 of Part 5 (which relates to the establishment and operation of the administrative bodies under this Act):
+- (d) subpart 5 of Part 5 (which contains the regulation-making powers):
+- (e) section 266(1) (which appoints the Commissioner and Assistant Commissioners of Patents under the Patents Act 1953 as the new Commissioner and Assistant Commissioners).
+
+(2) The rest of this Act comes into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (1) or (2), the rest of this Act comes into force on the first anniversary of the date on which this Act receives the Royal assent.
+
+## Part 5 Administrative and miscellaneous provisions
+
+### Subpart 6 Repeals, amendments, validation, and saving and transitional provisions
+
+### Transitional provisions for patents and patent applications
+
+#### 259 Which Act applies to Treaty applications
+
+(1) The Patents Act 1953 (and the regulations, orders, directions, and other matters made under it) continues to apply, as if sections 247 to 249 were not in force, for the purposes of—
+
+- (a) a Treaty application if the applicant fulfilled the applicant's obligations under Article 22(1) or 39(1)(a) of the Patent Cooperation Treaty before the commencement of Part 3 of this Act:
+- (b) the bringing and completion of any application, request, notice, or other proceeding relating to that application (whether commenced before or after the commencement of Part 3 of this Act).
+
+(2) Any reference in any other enactment to a repealed provision of the Patents Act 1953 (or a revoked provision of any regulations made under it) continues to apply for the purposes of subsection (1) as if the reference had not been repealed or amended by this Act.
+
+(3) Section 254 applies to any patent granted under the Patents Act 1953 in respect of that application.
+
+(4) However, this Act applies to a Treaty application if the applicant did not fulfil those obligations before the commencement of Part 3.
+
+### Transitional provisions for other applications, notices, and requests
+
+#### 260 Transitional provision for other applications, notices, or requests
+
+(1) The Patents Act 1953 (and the regulations, orders, directions, and other matters made under it) continues to apply, as if sections 247 to 249 were not in force, for the purposes of completing any application, notice, or request that was received by the Commissioner or the court, or completing any other proceeding commenced, before the commencement of Part 3 of this Act.
+
+(2) Subsection (1) does not apply to a patent application, or an application, notice, request, or other proceeding relating to a patent application, to which any of sections 255 to 259 apply.
+
+(3) If the Patents Act 1953 continues to apply to an application, notice, or request under this section, any reference in any other enactment to a repealed provision of the Patents Act 1953 (or a revoked provision of any regulations made under it) continues to apply for that purpose as if the reference had not been repealed or amended by this Act.
+
+### Transitional provisions for offences and infringements
+
+#### 263 Transitional provision for offences and infringements
+
+The Patents Act 1953 (and the regulations, orders, directions, and other matters made under it) continues to apply (as if sections 247 to 249 were not in force) for the purpose of—
+
+- (a) investigating any offence or infringement committed before the commencement of this section:
+- (b) commencing or completing any proceeding for any offence or infringement committed before the commencement of this section:
+- (c) imposing a penalty or granting any relief or other remedy for any offence or infringement committed before the commencement of this section.
+
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Patents (Patent Cooperation Treaty) Regulations 1992. The reprint incorporates all the amendments to the regulations as at 1 April 2002, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Patents (Patent Cooperation Treaty) Regulations 1992 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Patents Act 2013 (2013 No 68): [section 247(3)](../../../act/public/2013/68-patents-act-2013.md#DLM1419623)
 
 [Patents (Patent Cooperation Treaty) Amendment Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/42-patents-patent-cooperation-treaty-amendment-regulations-2002.md) (SR 2002/42)
 
