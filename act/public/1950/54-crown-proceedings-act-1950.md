@@ -9,15 +9,15 @@ assent: "1950-11-23"
 
 # Crown Proceedings Act 1950
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 July 2013
+**Version as at:** 13 September 2014
 
 **Assent:** 23 November 1950
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -185,9 +185,9 @@ provided that no proceedings shall lie against the Crown by virtue of paragraph 
 
 #### 7 Provisions as to industrial property
 
-(1) Where after the commencement of this Act any servant or agent of the Crown infringes a patent, a registered trade mark, or any copyright in a design, subsisting under the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) or the [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070) or the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239), and the infringement is committed with the authority of the Crown, then, subject to the provisions of this Act, civil proceedings in respect of the infringement shall lie against the Crown.
+(1) Where after the commencement of this Act any servant or agent of the Crown infringes a patent, a registered trade mark, or any copyright in a design, subsisting under the [Patents Act 2013](../2013/68-patents-act-2013.md#DLM1419000) or the [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070) or the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239), and the infringement is committed with the authority of the Crown, then, subject to the provisions of this Act, civil proceedings in respect of the infringement shall lie against the Crown.
 
-(2) Nothing in the last preceding subsection or in any other provision of this Act shall affect the rights of any government department under [sections 55 to 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953 or [sections 16 to 19](../1953/65-designs-act-1953.md#DLM281732) of the Designs Act 1953, or the rights of any Minister of the Crown under [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953.
+(2) Nothing in subsection (1) or in any other provision of this Act affects the rights of any Government Department under [subpart 6](../2013/68-patents-act-2013.md#DLM2193530) of Part 4 of the Patents Act 2013 or [sections 16 to 18](../1953/65-designs-act-1953.md#DLM281732) of the Designs Act 1953.
 
 (3) Save as expressly provided by this section, no proceedings shall lie against the Crown by virtue of this Act in respect of the infringement of a patent, a registered trade mark, or of any such copyright as is mentioned in subsection (1).
 
@@ -195,11 +195,10 @@ Crown Proceedings Act 1947 s 3 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 7(1): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 7(1): amended, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
 - Section 7(1): amended, on 1 January 1955, pursuant to [section 52(1)](../1953/65-designs-act-1953.md#DLM282002) of the Designs Act 1953 (1953 No 65).
-- Section 7(1): amended, on 1 January 1955, pursuant to [section 119(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953 (1953 No 64).
-- Section 7(2): amended, on 1 January 1955, pursuant to [section 52(1)](../1953/65-designs-act-1953.md#DLM282002) of the Designs Act 1953 (1953 No 65).
-- Section 7(2): amended, on 1 January 1955, pursuant to [section 119(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953 (1953 No 64).
+- Section 7(2): replaced, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 
 </details>
 
@@ -993,13 +992,15 @@ This is a reprint of the Crown Proceedings Act 1950 that incorporates all the am
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
 
 State Sector Amendment Act 2013 (2013 No 49): [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md)
 
@@ -1070,8 +1071,6 @@ Government Superannuation Fund Act 1956 (1956 No 47): [section 99(1)](../1956/47
 Māori Trustee Act 1953 (1953 No 95): [section 53(1)](../1953/95-maori-trustee-act-1953.md#DLM282964)
 
 Designs Act 1953 (1953 No 65): [section 52(1)](../1953/65-designs-act-1953.md#DLM282002)
-
-Patents Act 1953 (1953 No 64): [section 119(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md)
 
 Administration Act 1952 (1952 No 56): section 79(1)
 
