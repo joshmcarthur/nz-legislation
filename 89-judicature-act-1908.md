@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2014-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2014
+**Version as at:** 13 September 2014
 
 **Assent:** 4 August 1908
 
@@ -15644,7 +15644,7 @@ Applications to the court under the following enactments must be made by origina
 - (n) [section 9A(3)](../1936/31-law-reform-act-1936.md#DLM219581) of the Law Reform Act 1936:
 - (na) [sections 100](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213439) and [111](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213453) of the Marine and Coastal Area (Takutai Moana) Act 2011:
 - (o) [section 12(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors’ Contracts Act 1969:
-- (p) [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953 (subject to [Part 22](#DLM1819574) of these rules):
+- (p) [section 112](../2013/68-patents-act-2013.md#DLM1419358) of the Patents Act 2013 (subject to [Part 22](#DLM1819574) of these rules):
 - (q) [sections 128](../1999/126-personal-property-securities-act-1999.md#DLM47125), [131](../1999/126-personal-property-securities-act-1999.md#DLM47128), [167](../1999/126-personal-property-securities-act-1999.md#DLM47195), [168](../1999/126-personal-property-securities-act-1999.md#DLM47197), [179](../1999/126-personal-property-securities-act-1999.md#DLM47624), [181](../1999/126-personal-property-securities-act-1999.md#DLM47626), [182](../1999/126-personal-property-securities-act-1999.md#DLM47627), and [186](../1999/126-personal-property-securities-act-1999.md#DLM47633) of the Personal Property Securities Act 1999:
 - (r) the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
 - (s) [sections 126](../2007/91-property-law-act-2007.md#DLM969297), [136](../2007/91-property-law-act-2007.md#DLM969307), [244](../2007/91-property-law-act-2007.md#DLM969451), [248](../2007/91-property-law-act-2007.md#DLM969455), [253](../2007/91-property-law-act-2007.md#DLM969460), [254](../2007/91-property-law-act-2007.md#DLM969461), [258](../2007/91-property-law-act-2007.md#DLM969465), [261](../2007/91-property-law-act-2007.md#DLM969469), and 357 of the Property Law Act 2007:
@@ -15665,6 +15665,7 @@ Applications to the court under the following enactments must be made by origina
 
 - Schedule 2 rule 19.2(ea): inserted, on 1 July 2013, by [rule 4](../../../secondary-legislation/pco-drafted/2013/196-high-court-cultural-property-protection-in-armed-conflict-act-2012-amendment.md#DLM5193613) of the High Court (Cultural Property (Protection in Armed Conflict) Act 2012) Amendment Rules 2013 (SR 2013/196).
 - Schedule 2 rule 19.2(na): inserted, on 3 November 2011, by [rule 4](../../../secondary-legislation/pco-drafted/2011/350-high-court-amendment-rules-2011.md#DLM4048018) of the High Court Amendment Rules 2011 (SR 2011/350).
+- Schedule 2 rule 19.2(p): amended, on 13 September 2014, by [rule 7](../../../secondary-legislation/pco-drafted/2014/127-high-court-amendment-rules-2014.md#DLM6039901) of the High Court Amendment Rules 2014 (LI 2014/127).
 - Schedule 2 rule 19.2(r): replaced, on 1 December 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/313-high-court-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md#DLM2439513) of the High Court (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009 (SR 2009/313).
 - Schedule 2 rule 19.2(za): inserted, on 20 June 2011, by [rule 20](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329045) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
@@ -16564,11 +16565,11 @@ After hearing and determining the question of law or fact (or both) in a case st
 
 In this Part,—
 
-**Act** means the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md)
+**Act** means the [Patents Act 2013](../2013/68-patents-act-2013.md#DLM1419000)
 
 **Commissioner** means the Commissioner of Patents
 
-**journal** means the *New Zealand Patent Office Journal*
+**journal** means the *Journal of the Intellectual Property Office of New Zealand*
 
 **report** means a report by a scientific adviser
 
@@ -16586,6 +16587,13 @@ In this Part,—
 - (h) other specially skilled persons whose opinion in relation to any matter may be of assistance to the court.
 
 1908 No 89 Schedule 2 r 725A
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 22.1 **Act**: amended, on 13 September 2014, by [rule 8(1)](../../../secondary-legislation/pco-drafted/2014/127-high-court-amendment-rules-2014.md#DLM6039942) of the High Court Amendment Rules 2014 (LI 2014/127).
+- Schedule 2 rule 22.1 **journal**: amended, on 13 September 2014, by [rule 8(2)](../../../secondary-legislation/pco-drafted/2014/127-high-court-amendment-rules-2014.md#DLM6039942) of the High Court Amendment Rules 2014 (LI 2014/127).
+
+</details>
 
 <a id="DLM1819588"></a>
 
@@ -16684,11 +16692,18 @@ A scientific adviser’s remuneration must be fixed by the court, and includes�
 
 <a id="DLM1819597"></a>
 
-#### 22.9 Application of subpart to application under section 39
+#### 22.9 Application of subpart to application under section 89
 
-This subpart applies to an application made by a patentee under [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Act for an order to amend the patentee’s complete specification.
+This subpart applies to an application made by a patentee under [section 89](../2013/68-patents-act-2013.md#DLM1419331) of the Act for an order to amend the patentee’s complete specification.
 
 1908 No 89 Schedule 2 r 725X
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 22.9 heading: amended, on 13 September 2014, by [rule 9(1)](../../../secondary-legislation/pco-drafted/2014/127-high-court-amendment-rules-2014.md#DLM6039945) of the High Court Amendment Rules 2014 (LI 2014/127).
+- Schedule 2 rule 22.9: amended, on 13 September 2014, by [rule 9(2)](../../../secondary-legislation/pco-drafted/2014/127-high-court-amendment-rules-2014.md#DLM6039945) of the High Court Amendment Rules 2014 (LI 2014/127).
+
+</details>
 
 <a id="DLM1819598"></a>
 
@@ -16761,9 +16776,15 @@ On hearing the interlocutory application, the court must—
 - (a) the patentee must immediately lodge a copy of the order with the Commissioner; and
 - (b) the Commissioner must advertise the order on 1 occasion in the journal and otherwise as the court may direct.
 
-(2) A patentee must, if required by the court or the Commissioner, leave a new specification and drawings as amended and prepared under the [Patents Regulations 1954](../../../secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md#DLM7254) at the Patent Office.
+(2) A patentee must, if required by the court or the Commissioner, leave a new specification and drawings as amended and prepared under the [Patents Regulations 2014](../../../secondary-legislation/pco-drafted/2014/275-patents-regulations-2014.md#DLM6166200) at the Intellectual Property Office of New Zealand.
 
 1908 No 89 Schedule 2 r 725ZE
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 22.16(2): amended, on 13 September 2014, by [rule 10](../../../secondary-legislation/pco-drafted/2014/127-high-court-amendment-rules-2014.md#DLM6039946) of the High Court Amendment Rules 2014 (LI 2014/127).
+
+</details>
 
 <a id="DLM1819605"></a>
 
@@ -16773,11 +16794,17 @@ On hearing the interlocutory application, the court must—
 
 #### 22.17 Application by originating application
 
-(1) An application to the court to revoke a patent under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Act (not being an application made in the course of a proceeding) must be by way of an originating application.
+(1) An application to the court to revoke a patent under [section 112](../2013/68-patents-act-2013.md#DLM1419358) of the Act (not being an application made in the course of a proceeding) must be by way of an originating application.
 
 (2) The originating application must be filed in the registry of the court at Wellington (unless the court otherwise directs).
 
 1908 No 89 Schedule 2 r 725ZF
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 22.17(1): amended, on 13 September 2014, by [rule 11](../../../secondary-legislation/pco-drafted/2014/127-high-court-amendment-rules-2014.md#DLM6039947) of the High Court Amendment Rules 2014 (LI 2014/127).
+
+</details>
 
 <a id="DLM1819607"></a>
 
@@ -16803,13 +16830,17 @@ On hearing the interlocutory application, the court must—
 Particulars of an objection to the validity of a patent must—
 
 - (a) be delivered with—
-  - (i) an application for revocation under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Act; or
+  - (i) an application for revocation under [section 112](../2013/68-patents-act-2013.md#DLM1419358) of the Act; or
   - (ii) a defence in a proceeding for infringement of a patent; or
-  - (iii) a counterclaim for revocation under [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Act; and
+  - (iii) a counterclaim for revocation under [section 147](../2013/68-patents-act-2013.md#DLM2193486) of the Act; and
 - (b) include the grounds on which the validity of the patent is disputed; and
 - (c) include particulars clearly stating issues intended to be raised.
 
-1908 No 89 Schedule 2 r 725ZH
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 22.19: replaced, on 13 September 2014, by [rule 12](../../../secondary-legislation/pco-drafted/2014/127-high-court-amendment-rules-2014.md#DLM6039948) of the High Court Amendment Rules 2014 (LI 2014/127).
+
+</details>
 
 <a id="DLM1819610"></a>
 
@@ -16858,14 +16889,13 @@ In a proceeding for infringement of a patent, the plaintiff must—
 
 #### 22.23 Particulars supplied by defendant
 
-(1) A defendant in a proceeding for infringement of a patent who intends to rely on a defence that the patentee inserted a condition in a contract that is void (by virtue of [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Act) must deliver with the defendant’s statement of claim—
+<details><summary>Amendment history</summary>
 
-- (a) full particulars of the dates of, and parties to, all contracts on which the defendant intends to rely; and
-- (b) full particulars of the conditions on which the defendant intends to rely.
+- Schedule 2 rule 22.23: repealed, on 13 September 2014, by [rule 13](../../../secondary-legislation/pco-drafted/2014/127-high-court-amendment-rules-2014.md#DLM6039950) of the High Court Amendment Rules 2014 (LI 2014/127).
 
-(2) The defendant is not entitled to rely on a defence under [section 66(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Act if those particulars are not delivered.
+</details>
 
-1908 No 89 Schedule 2 r 725ZL
+*\[Repealed\]*
 
 <a id="DLM1819614"></a>
 
