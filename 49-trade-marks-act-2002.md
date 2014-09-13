@@ -9,9 +9,9 @@ assent: "2002-12-04"
 
 # Trade Marks Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2014-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 June 2014
+**Version as at:** 13 September 2014
 
 **Assent:** 4 December 2002
 
@@ -229,7 +229,7 @@ In this Act,—
 
 **regulations** means, except in [sections 54 to 56](#DLM164622), [63](#DLM164636), [79](#DLM164661), and [80](#DLM164662), regulations in force under this Act
 
-**series of trade marks**  means a number of trade marks for the same goods or description of goods or the same services or description of services (as the case may be) that—
+**series of trade marks** means a number of trade marks for the same goods or description of goods or the same services or description of services (as the case may be) that—
 
 - (a) resemble each other in their material particulars; and
 - (b) differ only in respect of 1 or more of the following matters:
@@ -1013,11 +1013,17 @@ Before the Commissioner makes a decision on an application for the registration 
 
 <a id="DLM164624"></a>
 
-#### 56 Approved regulations must be deposited at Patent Office
+#### 56 Approved regulations must be deposited at Intellectual Property Office of New Zealand
 
-After the Commissioner has approved the draft regulations, the approved regulations that govern the use of the registered certification trade mark must be deposited at the Patent Office for inspection.
+After the Commissioner has approved the draft regulations, the approved regulations that govern the use of the registered certification trade mark must be deposited at the Intellectual Property Office of New Zealand for inspection.
 
 1953 No 66 s 48
+
+<details><summary>Amendment history</summary>
+
+- Section 56: replaced, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+
+</details>
 
 <a id="DLM164625"></a>
 
@@ -3600,13 +3606,19 @@ A person who may apply either to the Commissioner or the court for a determinati
 - (a) of the following particulars that are within the Commissioner's knowledge:
   - (i) the issues:
   - (ii) the grounds of any decision given by him or her:
-  - (iii) the practice of the Patent Office in similar cases:
+  - (iii) the practice of the Intellectual Property Office of New Zealand in similar cases:
   - (iv) any other matters that are relevant to the issues; and
 - (b) that is signed by the Commissioner.
 
 (3) The Commissioner's written statement forms part of the evidence in the proceeding.
 
 1953 No 66 s 64
+
+<details><summary>Amendment history</summary>
+
+- Section 159(2)(a)(iii): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+
+</details>
 
 ### Evidence
 
@@ -3868,6 +3880,18 @@ The functions of the Commissioner are, in accordance with this Act and the regul
 
 </details>
 
+<a id="DLM6267604"></a>
+
+#### 175D Liability of Commissioner and others
+
+The Commissioner, an Assistant Commissioner, or any other person acting on behalf of the Commissioner is not personally liable for any act or omission done in good faith in the performance or intended performance of the Commissioner's functions, duties, or powers.
+
+<details><summary>Amendment history</summary>
+
+- Section 175D: inserted, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+
+</details>
+
 <a id="DLM165213"></a>
 
 #### 176 Hearing before exercise of Commissioner's discretion
@@ -3973,7 +3997,13 @@ No notice of any trust may be entered in the register, and the Commissioner is n
 - (a) during the hours when the office of the Commissioner is open to the public for the transaction of business on a working day; and
 - (b) at any other time that the Commissioner allows.
 
-(2) A certified copy, sealed with the seal of the Patent Office, of an entry in the register must, on payment of any prescribed fee, be given to any person who requires the certified copy.
+(2) A certified copy of an entry in the register must, on payment of any prescribed fee, be given to any person who requires the certified copy.
+
+<details><summary>Amendment history</summary>
+
+- Section 184(2): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+
+</details>
 
 ### Offences relating to register
 
@@ -4023,39 +4053,49 @@ No notice of any trust may be entered in the register, and the Commissioner is n
 
 No person is entitled to compensation from the Crown in respect of any diminution in the rights that attach to a trade mark that may arise by virtue of the enactment of this Act (for example, the removal of the trade mark from the register).
 
-### Patent Office
+### Intellectual Property Office of New Zealand
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+
+</details>
 
 <a id="DLM165234"></a>
 
-#### 188 Opening and closing of Patent Office
+#### 188 Opening hours of Intellectual Property Office of New Zealand
 
-(1) The Commissioner may, by notice in the prescribed manner,—
+(1) The Commissioner may—
 
-- (a) fix the hours during which the Patent Office is open for the transaction of public business under this Act; and
-- (b) declare the Patent Office closed for the transaction of public business on any day.
+- (a) fix the opening hours for the Intellectual Property Office of New Zealand; and
+- (b) declare the Intellectual Property Office of New Zealand closed on any day.
 
-(2) An act or proceeding is in time if—
+(2) The Commissioner must publicly notify those opening hours, and (before closing the Intellectual Property Office of New Zealand) any closure, in accordance with [section 5(3)](../2013/68-patents-act-2013.md#DLM1419053) of the Patents Act 2013.
 
-- (a) the time prescribed for doing the act or taking the proceeding expires on a day when the Patent Office is closed; and
-- (b) the act or proceeding cannot be done or taken on that day because the Patent Office is closed; and
-- (c) the act or proceeding is done or taken on the next day when the Patent Office is open.
+(3) A thing that must or may be done on a particular day or within a limited period of time may, if that day or the last day of that period is not an opening day of the Intellectual Property Office of New Zealand, be done on the next opening day (and is then still in time).
 
-1953 No 66 s 76
+<details><summary>Amendment history</summary>
+
+- Section 188: replaced, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+
+</details>
 
 <a id="DLM165235"></a>
 
-#### 189 Closing of Patent Office at short notice
+#### 189 Closing of Intellectual Property Office of New Zealand at short notice
 
-(1) Despite [section 188](#DLM165234), the Commissioner may, without giving notice of the closure of the Patent Office in the prescribed manner, declare the Patent Office closed for the transaction of business if,—
+(1) The Commissioner may declare the Intellectual Property Office of New Zealand closed without giving publication of the closure under [section 188](#DLM165234) if—
 
-- (a) because of an emergency or other temporary circumstances, the Commissioner is satisfied that it is or will be necessary or desirable to close the Patent Office on any day; and
-- (b) it is not practicable to give notice of the closure in the prescribed manner.
+- (a) he or she thinks it necessary or desirable because of an emergency or other temporary circumstances; and
+- (b) it is not practicable to make that prior publication.
 
-(2) If the Commissioner proposes to declare or has declared the Patent Office closed under subsection (1), the Commissioner must, if practicable, display a public notice of that fact in or on the building in which the Patent Office is situated.
+(2) The Commissioner must, as soon as practicable after closing the Intellectual Property Office of New Zealand, publicly notify the closure in accordance with [section 5(3)](../2013/68-patents-act-2013.md#DLM1419053) of the Patents Act 2013.
 
-(3) As soon as practicable, the Commissioner must also cause a copy of the public notice, or (if no such notice was displayed) a notice of the exercise of his or her powers under this section, to be published in the prescribed manner.
+<details><summary>Amendment history</summary>
 
-1953 No 66 s 76A
+- Section 189: replaced, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+
+</details>
 
 ### Personal representatives
 
@@ -4175,13 +4215,23 @@ The Commissioner may, at the written request of the person who has made an appli
 
 ### Annual report
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 13 September 2014, pursuant to [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+
+</details>
+
 <a id="DLM165251"></a>
 
 #### 198 Annual report by Commissioner of Patents
 
-The Commissioner of Patents must, in his or her annual report with respect to the operation of the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md), include a report with respect to the operation of this Act as if it formed a part of or was included in that Act.
+<details><summary>Amendment history</summary>
 
-1953 No 66 s 83
+- Section 198: repealed, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+
+</details>
+
+*\[Repealed\]*
 
 ### Regulation-making powers
 
@@ -4189,7 +4239,7 @@ The Commissioner of Patents must, in his or her annual report with respect to th
 
 #### 199 Regulations
 
-The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
 **Classification of goods or services**
 
@@ -4249,21 +4299,29 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 - (k) prescribing procedures, requirements, and other matters, not inconsistent with this Act, in respect of notices under this Act, including prescribing the matters in respect of which notices are required under this Act:
 
-**Patent Office**
+**Intellectual Property Office of New Zealand**
 
-- (l) regulating, in a manner not inconsistent with this Act, the business of the Patent Office in relation to trade marks and all things that are under the direction or control of the Commissioner:
+- (l) regulating, in a manner not inconsistent with this Act, the business of the Intellectual Property Office of New Zealand in relation to trade marks and all things that are under the direction or control of the Commissioner:
 
 **General**
 
 - (m) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
+(2) The structure of the fee system under this Act prescribed by regulations under subsection (1) may be such that any renewal fees—
+
+- (a) recover a share of the costs incurred by the Commissioner in performing his or her functions under this Act; and
+- (b) recover those costs at a level that provides an appropriate incentive for persons to let registrations of trade marks lapse if they do not receive sufficient benefit from having the registration.
+
 <details><summary>Amendment history</summary>
 
-- Section 199(b)(ia): inserted, on 16 September 2011, by [section 26(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Section 199(c) heading: repealed, on 16 September 2011, by [section 26(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Section 199(c): repealed, on 16 September 2011, by [section 26(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Section 199(e)(i): replaced, on 16 September 2011, by [section 26(3)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Section 199(j): replaced, on 16 September 2011, by [section 26(4)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 199(1)(b)(ia): inserted, on 16 September 2011, by [section 26(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 199(1)(c) heading: repealed, on 16 September 2011, by [section 26(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 199(1)(c): repealed, on 16 September 2011, by [section 26(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 199(1)(e)(i): replaced, on 16 September 2011, by [section 26(3)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 199(1)(j): replaced, on 16 September 2011, by [section 26(4)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 199(1)(l) heading: replaced, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+- Section 199(1)(l): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+- Section 199(2): inserted, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 
 </details>
 
@@ -4273,9 +4331,9 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 The Governor-General may, by Order in Council, make regulations for the purpose of giving effect in New Zealand to the Madrid Protocol, including providing for any of the following:
 
-- (a) making applications for international registration by way of the Patent Office as office of origin:
+- (a) making applications for international registration by way of the Intellectual Property Office of New Zealand as office of origin:
 - (b) procedures to be followed where the basic New Zealand application for registration ceases to be in force:
-- (c) procedures to be followed where the Patent Office receives from the International Bureau, or any body specified in the regulations, a request for extension of protection to New Zealand:
+- (c) procedures to be followed where the Intellectual Property Office of New Zealand receives from the International Bureau, or any body specified in the regulations, a request for extension of protection to New Zealand:
 - (d) the effects of a successful request for extension of protection to New Zealand:
 - (e) transforming an application for an international registration, or an international registration, into a national application for registration:
 - (f) communicating information to the International Bureau:
@@ -4288,6 +4346,8 @@ The Governor-General may, by Order in Council, make regulations for the purpose 
 <details><summary>Amendment history</summary>
 
 - Section 199A: inserted, on 16 September 2011, by [section 27](../2011/71-trade-marks-amendment-act-2011.md#DLM2290128) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 199A(a): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+- Section 199A(c): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 
 </details>
 
@@ -4525,6 +4585,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10): [section 38(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
+
+Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
