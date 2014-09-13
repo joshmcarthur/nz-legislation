@@ -10,7 +10,9 @@ gazetted: "2012-07-26"
 
 # Patents, Designs, and Trade Marks Convention Order 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/189-patents-designs-and-trade-marks-convention-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/189-patents-designs-and-trade-marks-convention-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/189-patents-designs-and-trade-marks-convention-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/189/en/2012-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/189-patents-designs-and-trade-marks-convention-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/189-patents-designs-and-trade-marks-convention-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/189-patents-designs-and-trade-marks-convention-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/189/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 September 2014
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 23rd day of July 2012
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953, [section 20](../../../act/public/1953/65-designs-act-1953.md#DLM281739) of the Designs Act 1953, and [section 200](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165254) of the Trade Marks Act 2002, Her Excellency the Administrator of the Government makes the following order—
 
@@ -43,7 +51,13 @@ This order comes into force on 23 August 2012.
 
 #### 3 Convention countries
 
-Each of the entities named in the [Schedule](#DLM4606204) is a convention country for the purposes of all the provisions of the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md), the [Designs Act 1953](../../../act/public/1953/65-designs-act-1953.md#DLM281070), and the [Trade Marks Act 2002](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239).
+Each of the entities named in the [Schedule](#DLM4606204) is a convention country for the purposes of all the provisions of the [Patents Act 2013](../../../act/public/2013/68-patents-act-2013.md#DLM1419000), the [Designs Act 1953](../../../act/public/1953/65-designs-act-1953.md#DLM281070), and the [Trade Marks Act 2002](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239).
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 13 September 2013, by [section 249](../../../act/public/2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+
+</details>
 
 <a id="DLM4606227"></a>
 
@@ -445,29 +459,24 @@ Zimbabwe
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM4606229"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 23 August 2012, specifies the entities that are convention countries for the purposes of the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md), the [Designs Act 1953](../../../act/public/1953/65-designs-act-1953.md#DLM281070), and the [Trade Marks Act 2002](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239). It brings up to date and replaces the list of convention countries in the [Patents, Designs, and Trade Marks Convention Order 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/236-patents-designs-and-trade-marks-convention-order-2000.md).
-
-The changes made to the 2000 order are as follows:
-
-- countries that have signed the Paris Convention for the Protection of Industrial Property (Andorra, Bhutan, Comoros, Serbia, Seychelles, and Yemen) or joined the World Trade Organization (Cape Verde and Samoa) or both (Montenegro, Nepal, Saudi Arabia, and Tonga) are added:
-- certain intellectual property offices and organisations in countries that are members of either the Paris Convention for the Protection of Industrial Property or the World Trade Organization are added:
-- the reference to Bolivia is replaced with a reference to the Plurinational State of Bolivia:
-- the reference to Equador is replaced with a reference to Ecuador:
-- the reference to European Communities is replaced with a reference to the European Union:
-- the reference to the Republic of Kyrgyzstan is replaced with a reference to the Kyrgyz Republic:
-- the reference to the Netherlands (and Netherlands Antilles and Aruba) is replaced with a reference to the Kingdom of the Netherlands:
-- the reference to Venezuela is replaced with a reference to the Bolivarian Republic of Venezuela.
-
-The order is in force in Tokelau by virtue of [sections 6](../../../act/public/1948/24-tokelau-islands-act-1948.md#DLM248045) and [7](../../../act/public/1948/24-tokelau-islands-act-1948.md#DLM248047) of the Tokelau Act 1948, [section 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953, [section 50](../../../act/public/1953/65-designs-act-1953.md#DLM281799) of the Designs Act 1953, and section 86 of the repealed Trade Marks Act 1953.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 26 July 2012.
 
-This order is administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Patents, Designs, and Trade Marks Convention Order 2012 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Patents Act 2013 (2013 No 68): [section 249](../../../act/public/2013/68-patents-act-2013.md#DLM1419624)
