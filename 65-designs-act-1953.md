@@ -2,24 +2,24 @@
 title: "Designs Act 1953"
 work: "act/public/1953/65"
 number: "1953 No 65"
-assent: "1953-11-26"
+assent: "1953-11-25"
 ---
 
 <a id="DLM281070"></a>
 
 # Designs Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/65-designs-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/65-designs-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/65-designs-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/65/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/65-designs-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/65-designs-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/65-designs-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/65/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 13 September 2014
 
 **Assent:** 26 November 1953
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -57,13 +57,15 @@ An Act to consolidate and amend certain enactments relating to designs
 
 **copyright** has the meaning assigned to it by subsection (1) of [section 11](#DLM281725)
 
-**court** means the High  Court
+**court** means the High Court
 
 **design** means features of shape, configuration, pattern, or ornament applied to an article by any industrial process or means, being features which in the finished article appeal to and are judged solely by the eye; but does not include a method or principle of construction or features of shape or configuration which are dictated solely by the function which the article to be made in that shape or configuration has to perform
 
 **government department** means any department or instrument of the Executive Government of New Zealand
 
-*Journal* means the *Patent Office Journal* published under subsection (1) of [section 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953
+**Journal** means the journal published under [section 206](../2013/68-patents-act-2013.md#DLM1419565) of the Patents Act 2013
+
+**Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **prescribed** means prescribed by regulations made under this Act
 
@@ -96,44 +98,77 @@ An Act to consolidate and amend certain enactments relating to designs
 
 - Section 2(1) **convention country**: replaced, on 14 October 1999, by [section 2(2)](../1999/120-designs-amendment-act-1999.md#DLM44967) of the Designs Amendment Act 1999 (1999 No 120).
 - Section 2(1) **court**: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 2(1) **Journal**: replaced, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+- Section 2(1) **Ministry**: inserted, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 2(5): inserted, on 14 October 1999, by [section 2(3)](../1999/120-designs-amendment-act-1999.md#DLM44967) of the Designs Amendment Act 1999 (1999 No 120).
 
 </details>
 
 <a id="DLM281709"></a>
 
-#### 3 Commissioner of Designs
+#### 3 Commissioner and Assistant Commissioners of Designs
 
-(1) There may from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) some fit person to be the Commissioner of Designs.
+(1) The chief executive of the Ministry must appoint, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md),—
 
-(2) The person who at the commencement of this Act holds the office of Commissioner of Patents, Designs, and Trade Marks under the Patents, Designs, and Trade Marks Act 1921–22 shall be deemed to have been appointed as Commissioner of Designs under this Act.
+- (a) the Commissioner of Designs; and
+- (b) as many Assistant Commissioners of Designs as may be necessary for the purposes of this Act.
 
-1921–22 No 18 s 113
+(2) These persons are employees of the Ministry, and those appointments may be held separately or in conjunction with any other office in the Ministry.
 
 <details><summary>Amendment history</summary>
 
-- Section 3(1): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 3: replaced, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 
 </details>
 
 <a id="DLM281712"></a>
 
-#### 4 Assistant Commissioners of Designs and other officers
+#### 4 Powers of Assistant Commissioners of Designs
 
-(1) There may from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)—
+(1) An Assistant Commissioner of Designs has the functions, duties, and powers of the Commissioner under this Act (other than the power to delegate under [section 4A](#DLM6265736)), but is subject to the control of the Commissioner.
 
-- (a) 1 or more fit persons to be Assistant Commissioners of Designs:
-- (b) such other officers and employees as may be necessary for carrying out the purposes of this Act.
-
-(2) Every Assistant Commissioner of Designs so appointed, while he remains in office, shall have and may exercise, subject to the control and direction of the Commissioner, all the powers, duties, and functions of the Commissioner, and every reference in this or any other Act to the Commissioner shall, so far as may be necessary for the purpose of giving effect to the provisions of this section, be deemed to include a reference to every Assistant Commissioner of Designs.
-
-(3) The person who at the commencement of this Act holds the office of Deputy Commissioner of Patents, Designs, and Trade Marks under the Patents, Designs, and Trade Marks Act 1921–22 shall be deemed to have been appointed an Assistant Commissioner of Designs under this Act.
-
-1921–22 No 18 ss 114, 115
+(2) The fact that an Assistant Commissioner exercises those functions, duties, and powers is conclusive evidence of the authority to do so.
 
 <details><summary>Amendment history</summary>
 
-- Section 4(1): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 4: replaced, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+
+</details>
+
+<a id="DLM6265736"></a>
+
+#### 4A Power of Commissioner to delegate
+
+(1) The Commissioner may delegate to any person, either generally or particularly, any of the Commissioner’s functions, duties, and powers (except this power of delegation).
+
+(2) A delegation—
+
+- (a) must be in writing; and
+- (b) may be made subject to any restrictions and conditions that the Commissioner thinks fit; and
+- (c) is revocable at any time, in writing; and
+- (d) does not prevent the performance or exercise of a function, duty, or power by the Commissioner.
+
+(3) A person to whom any functions, duties, or powers are delegated may perform and exercise them in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
+
+(4) A person who appears to act under a delegation is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
+
+(5) Any reference in this Act or the regulations made under this Act to the Commissioner includes a reference to the delegate in respect of anything delegated to that person.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+
+</details>
+
+<a id="DLM6265737"></a>
+
+#### 4B Liability of Commissioner and others
+
+The Commissioner, an Assistant Commissioner, or any other person acting on behalf of the Commissioner is not personally liable for any act or omission done in good faith in the performance or intended performance of the Commissioner's functions, duties, or powers.
+
+<details><summary>Amendment history</summary>
+
+- Section 4B: inserted, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 
 </details>
 
@@ -167,7 +202,7 @@ provided that where the design is executed by the author for another person for 
 
 #### 7 Proceedings for registration
 
-(1) An application for the registration of a design shall be made in the prescribed form and shall be filed at the Patent Office in the prescribed manner.
+(1) An application for the registration of a design shall be made in the prescribed form and shall be filed with the Commissioner in the prescribed manner.
 
 (2) For the purpose of deciding whether a design is new or original the Commissioner may make such searches, if any, as he thinks fit.
 
@@ -182,6 +217,12 @@ provided that no proceedings shall be taken in respect of any infringement commi
 (6) An appeal to the court shall lie from any decision of the Commissioner under subsection (3).
 
 1921–22 No 18 s 52; Registered Designs Act 1949 s 3 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+
+</details>
 
 <a id="DLM281719"></a>
 
@@ -211,7 +252,7 @@ then, if at any time while the application is pending the applicant becomes the 
 
 (1) Where, either before or after the commencement of this Act, an application for the registration of a design has been made, and it appears to the Commissioner that the design is one of a class notified to him by the Minister of Defence as relevant for defence purposes, or is in the opinion of the Commissioner likely to be valuable for defence purposes, he may give directions for prohibiting or restricting the publication of information with respect to the design, or the communication of such information to any person or class of persons specified in the directions.
 
-(2) Regulations may be made under this Act for securing that the representation or specimen of a design in the case of which directions are given under this section shall not be open to inspection at the Patent Office during the continuance in force of the directions.
+(2) Regulations may be made under this Act for securing that the representation or specimen of a design in the case of which directions are given under this section shall not be open to inspection by the public during the continuance in force of the directions.
 
 (3) Where the Commissioner gives any such directions as aforesaid, he shall give notice of the application and of the directions to the Minister of Defence, and thereupon the following provisions shall have effect, that is to say:
 
@@ -229,6 +270,12 @@ provided that this subsection shall not apply in relation to a design for which 
 
 Registered Designs Act 1949 s 5 (UK)
 
+<details><summary>Amendment history</summary>
+
+- Section 9(2): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+
+</details>
+
 <a id="DLM281721"></a>
 
 #### 10 Provisions as to confidential disclosure, etc
@@ -241,7 +288,7 @@ Registered Designs Act 1949 s 5 (UK)
 
 (2) An application for the registration of a design shall not be refused and the registration of a design shall not be invalidated by reason only—
 
-- (a) that a representation of the design, or any article to which the design has been applied, has been displayed, with the consent of the proprietor of the design, at an international or industrial exhibition declared as such by the Commissioner by notice in the *Journal*, whether the exhibition is held in New Zealand or elsewhere; or
+- (a) that a representation of the design, or any article to which the design has been applied, has been displayed, with the consent of the proprietor of the design, at an international or industrial exhibition declared as such by the Commissioner by notice in the Journal, whether the exhibition is held in New Zealand or elsewhere; or
 - (b) that after any such display as aforesaid, and during the period of the exhibition, a representation of the design or any such article as aforesaid has been displayed by any person without the consent of the proprietor; or
 - (c) that a representation of the design has been published in consequence of any such display as is mentioned in paragraph (a),—
 
@@ -266,7 +313,7 @@ if the application for registration of the design is made not later than 6 month
 
 (1) The registration of a design under this Act shall give to the registered proprietor the copyright in the design, that is to say, the exclusive right in New Zealand to make or import for sale or for use for the purposes of any trade or business, or to sell, hire, or offer for sale or hire, any article in respect of which the design is registered, being an article to which the registered design or a design not substantially different from the registered design has been applied, and to make anything for enabling any such article to be made as aforesaid, whether in New Zealand or elsewhere.
 
-(2) Subject to the provisions of this Act and of subsection (3) of [section 7](../1950/54-crown-proceedings-act-1950.md#DLM261925)  of the Crown Proceedings Act 1950, the registration of a design shall have the same effect against the Crown as it has against a subject.
+(2) Subject to the provisions of this Act and of subsection (3) of [section 7](../1950/54-crown-proceedings-act-1950.md#DLM261925) of the Crown Proceedings Act 1950, the registration of a design shall have the same effect against the Crown as it has against a subject.
 
 1921–22 No 18 ss 56(1), 66; Registered Designs Act 1949 s 7 (UK)
 
@@ -379,7 +426,7 @@ the provisions of any licence, assignment, or agreement made, whether before or 
 
 and if, at any time before the amount of any such payment has been agreed upon between the government department and the registered proprietor, that person gives notice in writing of his interest to the department, any agreement as to the amount of that payment shall be of no effect unless it is made with his consent.
 
-(5) In this paragraph **exclusive licence** means a licence from the registered proprietor which confers on the licensee, or on the licensee and persons authorized by him, to the exclusion of all other persons (including the registered proprietor), any right in respect of the registered design.
+(5) In this section **exclusive licence** means a licence from the registered proprietor which confers on the licensee, or on the licensee and persons authorized by him, to the exclusion of all other persons (including the registered proprietor), any right in respect of the registered design.
 
 Registered Designs Act 1949 First Schedule paragraph 2 (UK)
 
@@ -526,15 +573,22 @@ Any regulations made under [section 22](#DLM281743) or [section 23](#DLM281744),
 
 #### 25 Register of designs
 
-(1) There shall be kept at the Patent Office under the control of the Commissioner a register of designs, in which there shall be entered the names and addresses of proprietors of registered designs, notices of assignments and of transmissions of registered designs, and such other matters as may be prescribed or as the Commissioner may think fit.
+(1) There shall be kept under the control of the Commissioner a register of designs, in which there shall be entered the names and addresses of proprietors of registered designs, notices of assignments and of transmissions of registered designs, and such other matters as may be prescribed or as the Commissioner may think fit.
 
-(2) Subject to the provisions of this Act and to regulations made thereunder, the register of designs shall, at all convenient times, be open to inspection by the public; and certified copies sealed with the seal of the Patent Office of any entry in the register shall be given to any person requiring them on payment of the prescribed fee.
+(2) Subject to the provisions of this Act and to regulations made thereunder, the register of designs shall, at all convenient times, be open to inspection by the public; and certified copies of any entry in the register shall be given to any person requiring them on payment of the prescribed fee.
 
 (3) The register of designs shall be prima facie evidence of any matters required or authorized by this Act to be entered therein.
 
 (4) No notice of any trust, whether expressed, implied, or constructive, shall be entered in the register of designs, and the Commissioner shall not be affected by any such notice.
 
 1921–22 No 18 ss 55, 118, 119; Registered Designs Act 1949 s 17 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 25(1): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+- Section 25(2): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+
+</details>
 
 <a id="DLM281748"></a>
 
@@ -597,7 +651,7 @@ Nothing in [sections 25 to 27](#DLM281747) affects the operation of the [Persona
 
 #### 29 Power of Commissioner to correct errors
 
-(1) Where a mistake exists in the register of designs or in any document issued under this Act by reason of any error or omission on the part of the Patent Office, the Commissioner may, in accordance with the provisions of this section, correct the mistake, and for that purpose may require the production of the document.
+(1) Where a mistake exists in the register of designs or in any document issued under this Act by reason of any error or omission on the part of the Commissioner, the Commissioner may, in accordance with the provisions of this section, correct the mistake, and for that purpose may require the production of the document.
 
 (2) Where the Commissioner proposes to make any such correction as aforesaid he shall give notice of the proposal to the persons who appear to him to be concerned, and shall give them an opportunity to be heard before making the correction.
 
@@ -609,19 +663,25 @@ Nothing in [sections 25 to 27](#DLM281747) affects the operation of the [Persona
 
 1921–22 No 18 s 121; 1946 No 32 s 7; Registered Designs Act 1949 s 21 (UK)
 
+<details><summary>Amendment history</summary>
+
+- Section 29(1): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+
+</details>
+
 <a id="DLM281754"></a>
 
 #### 30 Inspection of registered designs
 
-(1) Subject to the following provisions of this section and to any regulations made in pursuance of subsection (2) of [section 9](#DLM281720), the representation or specimen of a design registered under this Act shall be open to inspection at the Patent Office on and after the day on which the certificate of registration is issued.
+(1) Subject to the following provisions of this section and to any regulations made in pursuance of subsection (2) of [section 9](#DLM281720), the representation or specimen of a design registered under this Act shall be open to inspection by the public on and after the day on which the certificate of registration is issued.
 
-(2) In the case of a design registered in respect of an article of any class prescribed for the purposes of this subsection, no representation or specimen of the design filed in pursuance of the application shall, until the expiration of such period after the day on which the certificate of registration is issued as may be prescribed in relation to articles of that class, be open to inspection at the Patent Office except by the registered proprietor, a person authorized in writing by the registered proprietor, or a person authorized by the Commissioner or by the court:
+(2) In the case of a design registered in respect of an article of any class prescribed for the purposes of this subsection, no representation or specimen of the design filed in pursuance of the application shall, until the expiration of such period after the day on which the certificate of registration is issued as may be prescribed in relation to articles of that class, be open to inspection by the public except by the registered proprietor, a person authorized in writing by the registered proprietor, or a person authorized by the Commissioner or by the court:
 
 provided that where the Commissioner proposes to refuse an application for the registration of any other design on the ground that it is the same as or differs only in immaterial details or in features which are variants commonly used in the trade, the applicant shall be entitled to inspect the representation or specimen of the first mentioned design filed in pursuance of the application for registration of that design.
 
 (3) In the case of a design registered in respect of an article of any class prescribed for the purposes of subsection (2), the representation or specimen of the design shall not, during the period prescribed as aforesaid, be inspected by any person by virtue of this section except in the presence of the Commissioner or of a member of his staff acting under him; and except in the case of an inspection authorized by the proviso to that subsection, the person making the inspection shall not be entitled to take a copy of the representation or specimen of the design or any part thereof.
 
-(4) Where an application for the registration of a design has been abandoned or refused, neither the application for registration nor any representation or specimen of the design filed in pursuance thereof shall at any time be open to inspection at the Patent Office or be published by the Commissioner.
+(4) Where an application for the registration of a design has been abandoned or refused, neither the application for registration nor any representation or specimen of the design filed in pursuance thereof shall at any time be open to inspection by the public or be published by the Commissioner.
 
 (5) However, nothing in this section prevents the Commissioner from publishing any of the following:
 
@@ -633,6 +693,9 @@ provided that where the Commissioner proposes to refuse an application for the r
 
 <details><summary>Amendment history</summary>
 
+- Section 30(1): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+- Section 30(2): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+- Section 30(4): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 30(5): inserted, on 19 April 2011, by [section 5](../2010/15-designs-amendment-act-2010.md#DLM2852846) of the Designs Amendment Act 2010 (2010 No 15).
 
 </details>
@@ -651,9 +714,15 @@ On the request of any person furnishing such information as may enable the Commi
 
 (1) A certificate purporting to be signed by the Commissioner and certifying that any entry which he is authorized by or under this Act to make has or has not been made, or that any other thing which he is so authorized to do has or has not been done, shall be prima facie evidence of the matters so certified.
 
-(2) A copy of any entry in the register of designs or of any representation, specimen, or document kept in the Patent Office or an extract from the register or any such document, purporting to be certified by the Commissioner and to be sealed with the seal of the Patent Office, shall be admitted in evidence without further proof and without production of the original.
+(2) A copy of, or an extract from, any entry in the register of designs or of any document that is registered or otherwise kept by the Commissioner that purports to be certified as a true copy or extract by the Commissioner is admissible in evidence in legal proceedings as if it were the original.
 
 1921–22 No 18 ss 130, 131; Registered Designs Act 1949 s 24 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 32(2): replaced, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+
+</details>
 
 ### Legal proceedings and appeals
 
@@ -683,7 +752,7 @@ provided that this subsection shall not apply to the costs of any appeal in any 
 
 (3) For the avoidance of doubt it is hereby declared that a mere notification that a design is registered does not constitute a threat of proceedings within the meaning of this section.
 
-1921–22 No 65; Registered Designs Act 1949 s 26 (UK)
+1921–22 No 18 s 65; Registered Designs Act 1949 s 26 (UK)
 
 <a id="DLM281760"></a>
 
@@ -695,7 +764,7 @@ provided that this subsection shall not apply to the costs of any appeal in any 
 
 (3) In any such appeal the court shall have and may exercise the same discretionary powers as are conferred upon the Commissioner.
 
-(4) Except with the leave of the High  Court or of the Court of Appeal, no appeal shall lie from any decision of the High  Court on an appeal against a decision of the Commissioner.
+(4) Except with the leave of the High Court or of the Court of Appeal, no appeal shall lie from any decision of the High Court on an appeal against a decision of the Commissioner.
 
 1921–22 No 18 s 140
 
@@ -721,13 +790,19 @@ Without prejudice to any provisions of this Act requiring the Commissioner to he
 
 #### 37 Commissioner may grant extension of time
 
-(1) Where by this Act anything is required to be done within a prescribed time, and by reason of delay in the Patent Office the thing is not so done, the Commissioner may extend the time for the doing of the thing.
+(1) Where by this Act anything is required to be done within a prescribed time, and by reason of delay by the Commissioner the thing is not so done, the Commissioner may extend the time for the doing of the thing.
 
 (2) No fees shall be payable in respect of any extension of time granted under this section.
 
 (3) The powers conferred on the Commissioner by this section may be exercised notwithstanding that in any case the time limited may have expired.
 
 1921–22 No 18 s 125
+
+<details><summary>Amendment history</summary>
+
+- Section 37(1): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+
+</details>
 
 <a id="DLM281765"></a>
 
@@ -737,11 +812,11 @@ Without prejudice to any provisions of this Act requiring the Commissioner to he
 
 (2) Notwithstanding subsection (1), the Commissioner shall refuse to grant an extension of time under that subsection if in his opinion—
 
-- (a) the applicant or his agent has not allowed a reasonable margin of time for the delivery to the Patent Office, by post or otherwise, of any documents relating to the matter in respect of which the application for the extension of time is made; or
+- (a) the applicant or his agent has not allowed a reasonable margin of time for the delivery of any documents relating to the matter in respect of which the application for the extension of time is made; or
 - (b) the applicant or his agent has in any other way failed to act with due diligence and prudence in respect of such matter; or
 - (c) there has been undue delay in bringing the application for the extension of time or in prosecuting the application.
 
-(3) Every extension of time granted under this section shall be advertised in the *Journal* in the prescribed manner.
+(3) Every extension of time granted under this section shall be advertised in the Journal in the prescribed manner.
 
 (4) Where an application is made for an extension of time under this section by an agent on behalf of any applicant, the Commissioner may as a condition of granting the application require that written confirmation that the application is authorised shall be signed or executed by the applicant and lodged with the Commissioner within such time as the Commissioner specifies.
 
@@ -751,7 +826,7 @@ Without prejudice to any provisions of this Act requiring the Commissioner to he
 
 - (a) for the protection of persons who at any time in good faith have begun to avail themselves of any design that is the subject matter of a matter in respect of which any application under this section is made:
 - (b) prescribing the evidence that the Commissioner may accept in support of applications under this section:
-- (c) prescribing the manner of advertising in the *Journal* extensions of time granted under this section:
+- (c) prescribing the manner of advertising in the Journal extensions of time granted under this section:
 - (d) prescribing the grounds of opposition to applications under this section:
 - (e) regulating the procedure to be followed in relation to applications under this section and opposition to such applications:
 - (f) prescribing the fees to be paid in respect of applications under this section.
@@ -759,6 +834,7 @@ Without prejudice to any provisions of this Act requiring the Commissioner to he
 <details><summary>Amendment history</summary>
 
 - Section 37A: inserted, on 20 October 1972, by section 3 of the Designs Amendment Act 1972 (1972 No 53).
+- Section 37A(2)(a): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 
 </details>
 
@@ -778,7 +854,7 @@ Without prejudice to any provisions of this Act requiring the Commissioner to he
 
 (1) Subject to regulations made under this Act, the evidence to be given in any proceedings before the Commissioner under this Act may be given by affidavit or statutory declaration; but the Commissioner may if he thinks fit in any particular case take oral evidence instead of or in addition to such evidence as aforesaid, and may allow any witness to be cross-examined on his affidavit or declaration. Any such statutory declaration may, in the event of an appeal under this Act, be used before the court instead of evidence by affidavit, and where so used shall have all the incidents and consequences of evidence by affidavit.
 
-(2) Subject to any such regulations as aforesaid, the Commissioner shall in respect of requiring the attendance and the examination of witnesses on oath and the discovery and production of documents have the same powers as the Commissioner of Patents has in proceedings under the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md).
+(2) Subject to any such regulations as aforesaid, the Commissioner shall in respect of requiring the attendance and the examination of witnesses on oath and the discovery and production of documents have the same powers as the Commissioner of Patents has in proceedings under the [Patents Act 2013](../2013/68-patents-act-2013.md#DLM1419000).
 
 (3) Any evidence given on oath before the Commissioner shall be deemed to be given in a judicial proceeding for the purposes of [sections 108](../1961/43-crimes-act-1961.md#DLM328793) and [109](../1961/43-crimes-act-1961.md#DLM328796) of the Crimes Act 1961.
 
@@ -788,6 +864,7 @@ Without prejudice to any provisions of this Act requiring the Commissioner to he
 
 <details><summary>Amendment history</summary>
 
+- Section 39(2): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 39(3): amended, on 1 January 1962, pursuant to [section 412(2)](../1961/43-crimes-act-1961.md#DLM332403) of the Crimes Act 1961 (1961 No 43).
 - Section 39(4): amended, on 1 January 1962, pursuant to [section 412(2)](../1961/43-crimes-act-1961.md#DLM332403) of the Crimes Act 1961 (1961 No 43).
 
@@ -900,7 +977,7 @@ Where by this Act any act has to be done by or to any person in connection with 
 
 (1) The Commissioner must, after considering a request made in accordance with [sections 41A to 41C](#DLM3691405), give the person who made the request a reasonable opportunity to be heard if the Commissioner is not satisfied that a prima facie case has been made out for an order under [section 41A](#DLM3691405).
 
-(2) The Commissioner must publish a request made in accordance with [sections 41A to 41C](#DLM3691405) in the *Journal* if the Commissioner is satisfied that a prima facie case has been made out for an order under [section 41A](#DLM3691405).
+(2) The Commissioner must publish a request made in accordance with [sections 41A to 41C](#DLM3691405) in the Journal if the Commissioner is satisfied that a prima facie case has been made out for an order under [section 41A](#DLM3691405).
 
 <details><summary>Amendment history</summary>
 
@@ -975,7 +1052,7 @@ Where by this Act any act has to be done by or to any person in connection with 
 
 (4) The Commissioner must, after considering a request, give the person who made the request a reasonable opportunity to be heard if the Commissioner is not satisfied that the default or neglect on the part of the applicant that resulted in the application being abandoned under [section 7(4)](#DLM281718) was unintentional.
 
-(5) The Commissioner must publish the request in the *Journal* if the Commissioner is satisfied that the default or neglect on the part of the applicant that resulted in the application being abandoned under [section 7(4)](#DLM281718) was unintentional.
+(5) The Commissioner must publish the request in the Journal if the Commissioner is satisfied that the default or neglect on the part of the applicant that resulted in the application being abandoned under [section 7(4)](#DLM281718) was unintentional.
 
 (6) An appeal to the court may be made from any decision of the Commissioner under this section or [sections 41H to 41J](#DLM3691413).
 
@@ -1035,7 +1112,7 @@ Where by this Act any act has to be done by or to any person in connection with 
 
 (2) An order under this section must contain, or be subject to, the provisions that are prescribed for the protection or compensation of persons who availed themselves, or took definite steps by way of contract or otherwise to avail themselves, of the design between the date when the application became abandoned and the date on which the request is published under [section 41G](#DLM3691412).
 
-(3) The Commissioner must publish in the *Journal* the making of an order under subsection (1) after that order is made.
+(3) The Commissioner must publish in the Journal the making of an order under subsection (1) after that order is made.
 
 <details><summary>Amendment history</summary>
 
@@ -1102,34 +1179,37 @@ Registered Designs Act 1949 s 33 (UK)
 
 <a id="DLM281787"></a>
 
-#### 45 Hours of business
+#### 45 Opening hours of Intellectual Property Office of New Zealand
 
-(1) The Commissioner, from time to time by notice in the *Journal*, may fix the hours during which the Patent Office shall be open for the transaction of public business under this Act, and may declare the Patent Office closed for the transaction of public business on any day.
+(1) The Commissioner may—
 
-(2) Where the time prescribed for doing any act or taking any proceeding expires on a day on which the Patent Office is not open and by reason thereof the act or proceeding cannot be done or taken on that day, the act or proceeding shall be deemed to be in time if done or taken on the next day on which the Patent Office is open.
+- (a) fix the opening hours for the Intellectual Property Office of New Zealand; and
+- (b) declare the Intellectual Property Office of New Zealand closed on any day.
 
-1921–22 No 18 s 133; Registered Designs Act 1949 s 39 (UK)
+(2) The Commissioner must publicly notify those opening hours, and (before closing the Intellectual Property Office of New Zealand) any closure, in accordance with [section 5(3)](../2013/68-patents-act-2013.md#DLM1419053) of the Patents Act 2013.
+
+(3) A thing that must or may be done on a particular day or within a limited period of time may, if that day or the last day of that period is not an opening day of the Intellectual Property Office of New Zealand, be done on the next opening day (and is then still in time).
 
 <details><summary>Amendment history</summary>
 
-- Section 45(1): replaced, on 10 December 1976, by section 2(1) of the Designs Amendment Act 1976 (1976 No 86).
-- Section 45(2): amended, on 10 December 1976, by section 2(2) of the Designs Amendment Act 1976 (1976 No 86).
+- Section 45: replaced, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 
 </details>
 
 <a id="DLM281790"></a>
 
-#### 45A Closing of Patent Office at short notice
+#### 45A Closing of Intellectual Property Office of New Zealand at short notice
 
-(1) Notwithstanding subsection (1) of [section 45](#DLM281787), where, because of an emergency or other temporary circumstances, the Commissioner is satisfied that it is or will be necessary or desirable to close the Patent Office on any day and it is not practicable to give notice of the closure in the *Journal* as required by that subsection, the Commissioner may, without giving that notice, declare the Patent Office closed for the transaction of public business on that day in accordance with the provisions of this section.
+(1) The Commissioner may declare the Intellectual Property Office of New Zealand closed without giving publication of the closure under [section 45](#DLM281787) if—
 
-(2) In every case where the Commissioner proposes to declare or has declared the Patent Office closed under subsection (1) he shall, if practicable, display a public notice of that fact in or on the building in which the Patent Office is situated.
+- (a) he or she thinks it necessary or desirable because of an emergency or other temporary circumstances; and
+- (b) it is not practicable to make that prior publication.
 
-(3) As soon as practicable thereafter the Commissioner shall also cause a copy of the public notice, or (if no such notice was displayed) a notice of the exercise of his powers under this section, to be published in the *Journal*.
+(2) The Commissioner must, as soon as practicable after closing the Intellectual Property Office of New Zealand, publicly notify the closure in accordance with [section 5(3)](../2013/68-patents-act-2013.md#DLM1419053) of the Patents Act 2013.
 
 <details><summary>Amendment history</summary>
 
-- Section 45A: inserted, on 10 December 1976, by section 3 of the Designs Amendment Act 1976 (1976 No 86).
+- Section 45A: replaced, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 
 </details>
 
@@ -1141,29 +1221,36 @@ Registered Designs Act 1949 s 33 (UK)
 
 (2) Without limiting the general power conferred by subsection (1), it is hereby declared that regulations may be made under this section for all or any of the following purposes:
 
-- (a) for regulating the business of the Patent Office in relation to designs:
+- (a) for regulating the business of the Intellectual Property Office of New Zealand in relation to designs:
 - (b) for regulating all matters by this Act placed under the direction or control of the Commissioner:
-- (c) for prescribing the form of applications for registration of designs and of any representations or specimens of designs or other documents which may be filed at the Patent Office, and for requiring copies to be furnished of any such representations, specimens, or documents:
+- (c) for prescribing the form of applications for registration of designs and of any representations or specimens of designs or other documents which may be filed with the Commissioner, and for requiring copies to be furnished of any such representations, specimens, or documents:
 - (ca) for prescribing the manner in which applications may be made under [section 12(2)](#DLM281726):
 - (cb) for regulating the procedure to be followed in connection with a request to the Commissioner under [sections 41A to 41F](#DLM3691405) (including providing for when and how requests must be made, the period for giving notice of opposition, penalties payable under [section 41F](#DLM3691410), and the matters referred to in section 41F(2)(b)):
 - (cc) for regulating the procedure to be followed in connection with a request to the Commissioner under [sections 41G to 41J](#DLM3691412) (including providing for when and how requests must be made, the period for giving notice of opposition, and the matters referred to in [section 41J(2)](#DLM3691415)):
 - (d) for regulating the procedure to be followed in connection with any application or request to the Commissioner or in connection with any proceeding before the Commissioner and for authorizing the rectification of irregularities of procedure:
 - (e) for regulating the keeping of the register of designs:
-- (f) for authorizing the publication and sale of copies of representations of designs and other documents in the Patent Office:
+- (f) for authorizing the publication and sale of copies of representations of designs and other documents in the Intellectual Property Office of New Zealand:
 - (g) for prescribing classes of persons whom the Commissioner may refuse to recognize as agents in respect of proceedings under this Act:
-- (h) for prescribing matters to be published in the *Patent Office Journal*:
+- (h) for prescribing matters to be published in the Journal:
 - (i) for prescribing anything authorized or required by this Act to be prescribed by regulations.
 
-(3) *\[Repealed\]*
+(3) The structure of the fee system under this Act prescribed by regulations under this section may be such that any fees for an extension of the period of copyright in a registered design under [section 12(2)](#DLM281726)—
+
+- (a) recover a share of the costs incurred by the Commissioner in performing his or her functions under this Act; and
+- (b) recover those costs at a level that provides an appropriate incentive for persons to not extend that period of copyright if they do not receive sufficient benefit from having the copyright in the registered design.
 
 1921–22 No 18 s 138; Registered Designs Act 1949 s 36 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 46(2)(a): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+- Section 46(2)(c): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 46(2)(ca): inserted, on 20 April 2010, by [section 7](../2010/15-designs-amendment-act-2010.md#DLM2852860) of the Designs Amendment Act 2010 (2010 No 15).
 - Section 46(2)(cb): inserted, on 20 April 2010, by [section 7](../2010/15-designs-amendment-act-2010.md#DLM2852860) of the Designs Amendment Act 2010 (2010 No 15).
 - Section 46(2)(cc): inserted, on 20 April 2010, by [section 7](../2010/15-designs-amendment-act-2010.md#DLM2852860) of the Designs Amendment Act 2010 (2010 No 15).
-- Section 46(3): repealed, on 19 December 1989, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 (1989 No 143).
+- Section 46(2)(f): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+- Section 46(2)(h): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+- Section 46(3): replaced, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 
 </details>
 
@@ -1198,9 +1285,13 @@ Registered Designs Act 1949 s 33 (UK)
 
 #### 49 Annual report
 
-The Commissioner of Patents shall, in his annual report with respect to the operation of the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md), include a report with respect to the operation of this Act as if it formed part of or was included in that Act.
+<details><summary>Amendment history</summary>
 
-1921–22 No 18 s 128; Registered Designs Act 1949 s 42 (UK)
+- Section 49: repealed, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM281799"></a>
 
@@ -1227,7 +1318,7 @@ Nothing in this Act shall be construed as authorizing or requiring the Commissio
 
 #### 52 Repeals and savings
 
-(1) The enactments specified in the [Schedule](#DLM282003) are hereby repealed.
+(1) The enactments specified in the [Schedule](#DLM3691493) are hereby repealed.
 
 (2) Without limiting the provisions of the Acts Interpretation Act 1924, it is hereby declared that the repeal of any provision by this Act shall not affect any document made or any thing whatsoever done under the provision so repealed or under any corresponding former provision, and every such document or thing, so far as it is subsisting or in force at the time of the repeal and could have been made or done under this Act, shall continue and have effect as if it had been made or done under the corresponding provision of this Act and as if that provision had been in force when the document was made or the thing was done.
 
@@ -1279,46 +1370,19 @@ Registered Designs Act 1949 s 48 (UK)
 
 ### 1 General
 
-This is a reprint of the Designs Act 1953. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Designs Act 1953 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
@@ -1332,19 +1396,13 @@ Estate Duty Repeal Act 1999 (1999 No 64): [section 15(1)](../1999/64-estate-duty
 
 Designs Amendment Act 1996 (1996 No 118)
 
-Regulations (Disallowance) Act 1989 (1989 No 143): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md)
-
 Public Finance Act 1989 (1989 No 44): [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175)
-
-State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 Shop Trading Hours Amendment Act 1980 (1980 No 36): section 5(2)
 
 Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
 
 Tokelau Amendment Act 1976 (1976 No 122): [section 3(8)](../1976/122-tokelau-amendment-act-1976.md#DLM439964)
-
-Designs Amendment Act 1976 (1976 No 86)
 
 Designs Amendment Act 1972 (1972 No 53)
 
