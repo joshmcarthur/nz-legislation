@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 13 September 2014
 
 **Assent:** 28 April 1986
 
@@ -1302,7 +1302,7 @@ Trade Practices Act 1974 s 51(2), (2A) (Aust)
 
 (2) For the purposes of subsection (1), a **statutory intellectual property right** means a right, privilege, or entitlement that is conferred, or acknowledged as valid, by or under—
 
-- (a) the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md); or
+- (a) the [Patents Act 2013](../2013/68-patents-act-2013.md#DLM1419000); or
 - (b) the [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070); or
 - (c) the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239); or
 - (d) the [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633); or
@@ -1311,7 +1311,7 @@ Trade Practices Act 1974 s 51(2), (2A) (Aust)
 
 (3) For the purposes of subsection (2),—
 
-- (a) a person who has applied for a patent in accordance with the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) and filed the complete specification in relation to the application shall, until the application is determined, be deemed to have been granted the patent to which the application relates:
+- (a) a person who has applied for a patent in accordance with the [Patents Act 2013](../2013/68-patents-act-2013.md#DLM1419000) and filed the complete specification in relation to the application shall, until the application is determined, be deemed to have been granted the patent to which the application relates:
 - (b) a person who has made an application for the registration of a design in accordance with [section 7](../1953/65-designs-act-1953.md#DLM281718) of the Designs Act 1953 shall, until the application is determined, be deemed to be the registered proprietor of the design:
 - (c) a person who has made an application in accordance with [section 32](../2002/49-trade-marks-act-2002.md#DLM164490) of the Trade Marks Act 2002 for registration of a trade mark shall, until the application is determined, be deemed to be the registered proprietor of the trade mark:
 - (d) a person who has made an application in accordance with [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) of the Plant Variety Rights Act 1987 shall, until the application is determined, be deemed to have been granted the plant variety rights to which the application relates.
@@ -1319,8 +1319,10 @@ Trade Practices Act 1974 s 51(2), (2A) (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 45: substituted, on 1 January 1995, by [section 42(1)](../1994/116-layout-designs-act-1994.md#DLM342184) of the Layout Designs Act 1994 (1994 No 116).
+- Section 45(2)(a): replaced, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 45(2)(c): substituted, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
 - Section 45(2)(d): substituted, on 1 January 1995, by [section 236(1)](../1994/143-copyright-act-1994.md#DLM347117) of the Copyright Act 1994 (1994 No 143).
+- Section 45(3)(a): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the  Patents Act 2013 (2013 No 68).
 - Section 45(3)(c): amended, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
 
 </details>
@@ -7990,6 +7992,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
+
+Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
 
 [Commerce (Part 4 Regulation—Gas Pipeline Services) Order 2013](../../../secondary-legislation/pco-drafted/2013/145-commerce-part-4-regulationgas-pipeline-services-order-2013.md#DLM5141105) (SR 2013/145)
 
