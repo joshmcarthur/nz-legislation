@@ -9,9 +9,9 @@ assent: "1969-10-02"
 
 # Administration Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/52-administration-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/52-administration-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/52-administration-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/52/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/52-administration-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/52-administration-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/52-administration-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/52/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 13 September 2014
 
 **Assent:** 2 October 1969
 
@@ -789,6 +789,7 @@ Administration of Estates Act 1925 s 8 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 39(2): replaced, on 22 October 2003, by [section 3](../2003/58-administration-amendment-act-2003.md#DLM215893) of the Administration Amendment Act 2003 (2003 No 58).
+- Section 39(2)(b): 5.0% per year is the rate for the purposes of section 39(2)(b), on 1 July 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/174-administration-prescribed-rate-of-interest-order-2011.md) of the Administration (Prescribed Rate of Interest) Order 2011 (SR 2011/174).
 - Section 39(2A): inserted, on 22 October 2003, by [section 3](../2003/58-administration-amendment-act-2003.md#DLM215893) of the Administration Amendment Act 2003 (2003 No 58).
 - Section 39(2B): inserted, on 22 October 2003, by [section 3](../2003/58-administration-amendment-act-2003.md#DLM215893) of the Administration Amendment Act 2003 (2003 No 58).
 
@@ -1299,7 +1300,7 @@ Nothing in [section 65](#DLM393030) shall prevent any person to whom the money t
 
 #### 67 Other Acts providing for payment without administration not affected
 
-(1) Nothing in this Act shall affect the powers of any person or body to make any payment to, or register any person to be, the owner of any property in accordance with any of the provisions of section 109 of the Shipping and Seamen Act 1952, [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953, [section 41](../1953/65-designs-act-1953.md#DLM281772) of the Designs Act 1953, [section 52](../2002/49-trade-marks-act-2002.md#DLM164619) of the Trade Marks Act 2002, or of any other enactment for the time being in force authorising the payment of money belonging to the estate of a deceased person without requiring administration of the estate to be obtained.
+(1) Nothing in this Act shall affect the powers of any person or body to make any payment to, or register any person to be, the owner of any property in accordance with any of the provisions of section 109 of the Shipping and Seamen Act 1952, [section 167](../2013/68-patents-act-2013.md#DLM2193520) of the Patents Act 2013, [section 41](../1953/65-designs-act-1953.md#DLM281772) of the Designs Act 1953, [section 52](../2002/49-trade-marks-act-2002.md#DLM164619) of the Trade Marks Act 2002, or of any other enactment for the time being in force authorising the payment of money belonging to the estate of a deceased person without requiring administration of the estate to be obtained.
 
 (2) Nothing in this Act, other than [Part 1A](#DLM393074), shall affect the power of any building society, friendly society, industrial and provident society, trustee savings bank, private savings bank, or the Post Office Bank Limited, to make payment of any money or to transfer any property in accordance with a nomination made by any person pursuant to any other enactment.
 
@@ -1307,6 +1308,7 @@ Nothing in [section 65](#DLM393030) shall prevent any person to whom the money t
 
 <details><summary>Amendment history</summary>
 
+- Section 67(1): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 67(1): amended, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
 - Section 67(1): amended, on 1 July 1994, by section 3 of the Administration Amendment Act 1993 (1993 No 109).
 - Section 67(2): amended, on 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) of the State-Owned Enterprises Act 1986 (1986 No 124).
@@ -2037,6 +2039,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
+Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
 
 High Court Fees Regulations 2013 (SR 2013/226): [regulation 5(1)](../../../secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md#DLM5196144)
 
