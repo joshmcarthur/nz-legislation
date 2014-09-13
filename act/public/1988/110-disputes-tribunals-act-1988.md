@@ -9,9 +9,9 @@ assent: "1988-07-28"
 
 # Disputes Tribunals Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2014
+**Version as at:** 13 September 2014
 
 **Assent:** 28 July 1988
 
@@ -48,7 +48,7 @@ In this Act, unless the context otherwise requires,—
   - (i) commenced in a Tribunal under [section 24(1)](#DLM133667); or
   - (ii) transferred to a Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686)
 
-**intellectual property** means any property right constituted by the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md), the [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070), the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239), the [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633), or the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md)
+**intellectual property** means any property right constituted by the [Patents Act 2013](../2013/68-patents-act-2013.md#DLM1419000), the [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070), the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239), the [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633), or the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md)
 
 **Investigator** means a person appointed under [section 41(1)](#DLM133691) to inquire into, and report to a Tribunal upon, any matter of fact
 
@@ -72,6 +72,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **intellectual property**: amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 2 **intellectual property**: amended, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
 - Section 2 **intellectual property**: amended, on 1 January 1995, by [section 236(1)](../1994/143-copyright-act-1994.md#DLM347117) of the Copyright Act 1994 (1994 No 143).
 - Section 2 **Principal Disputes Referee**: inserted, on 3 July 1998, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
@@ -1774,6 +1775,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Disputes Tribunals Amendment Act 2013](../2013/113-disputes-tribunals-amendment-act-2013.md#DLM5621300) (2013 No 113)
+
+Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
