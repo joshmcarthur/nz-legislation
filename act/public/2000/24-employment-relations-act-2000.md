@@ -9,15 +9,15 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 13 September 2014
 
 **Assent:** 19 August 2000
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -5842,6 +5842,8 @@ Proceedings before the Authority are to be commenced by the lodging of an applic
 - (o) objections under [section 225](#DLM61450) to demand notices:
 - (p) orders for interim reinstatement under [section 127](#DLM60370):
 - (q) actions of the type referred to in [section 228(1)](#DLM61454):
+- (qa) disputes about an invention made by an employee (either alone or jointly with any other person) or any patent granted, or to be granted, in respect of that invention:
+- (qb) reviews under [section 30](../2013/68-patents-act-2013.md#DLM1419254) of the Patents Act 2013:
 - (r) any other action (being an action that is not directly within the jurisdiction of the court) arising from or related to the employment relationship or related to the interpretation of this Act (other than an action founded on tort):
 - (s) determinations under such other powers and functions as are conferred on it by this or any other Act.
 
@@ -5862,6 +5864,8 @@ Proceedings before the Authority are to be commenced by the lodging of an applic
 - Section 161(1)(da): inserted, on 1 December 2004, by [section 55(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316454) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 161(1)(da): amended, on 14 September 2006, by [section 10](../2006/41-employment-relations-amendment-act-2006.md#DLM380664) of the Employment Relations Amendment Act 2006 (2006 No 41).
 - Section 161(1)(m)(iii): amended, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
+- Section 161(1)(qa): inserted, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+- Section 161(1)(qb): inserted, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 161(2): amended, on 1 December 2004, by [section 55(3)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316454) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 
 </details>
@@ -9801,7 +9805,7 @@ This is a reprint of the Employment Relations Act 2000 that incorporates all the
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -9810,6 +9814,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Health and Safety in Employment Amendment Act 2013 (2013 No 95): [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/95-health-and-safety-in-employment-amendment-act-2013.md)
+
+Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
