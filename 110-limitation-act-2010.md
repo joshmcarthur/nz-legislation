@@ -9,11 +9,19 @@ assent: "2010-09-07"
 
 # Limitation Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/110-limitation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/110-limitation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/110-limitation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/110/en/2010-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/110-limitation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/110-limitation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/110-limitation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/110/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 September 2014
 
 **Assent:** 7 September 2010
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -153,12 +161,19 @@ In this Act, unless the context otherwise requires,—
 
 - (a) a claim based on an obligation not enforceable until a demand is made—the date on which the defendant defaulted after demand was made; and
 - (b) a claim in respect of an infringement after publication of the complete specification and before sealing of a patent sealed under the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md)—the date on which the patent was sealed; and
+- (ba) a claim in respect of an infringement after the complete specification becomes open to public inspection and before the patent is granted under the [Patents Act 2013](../2013/68-patents-act-2013.md#DLM1419000)—the date on which the patent was granted; and
 - (c) a claim in respect of an infringement (of a registered design or trade mark) in subsection (2)—the date on which the infringement was committed or occurred.
 
 (2) Subsection (1)(c) applies to—
 
 - (a) an infringement of a design registered under the [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070) and in respect of which proceedings may be taken in accordance with the proviso to [section 7(5)](../1953/65-designs-act-1953.md#DLM281718) or the proviso to [section 21(2)](../1953/65-designs-act-1953.md#DLM281741) of that Act because the infringement was committed on or after the date on which the certificate of registration is issued; and
 - (b) an infringement of a registered trade mark (as defined in [section 5(1)](../2002/49-trade-marks-act-2002.md#DLM164249) of the Trade Marks Act 2002) and in respect of which proceedings may be brought in accordance with [section 100(a) or (b)](../2002/49-trade-marks-act-2002.md#DLM164697) of that Act because the infringement occurred on or after the date specified in whichever of those paragraphs applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1)(ba): inserted, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+
+</details>
 
 <a id="DLM2033192"></a>
 
@@ -1412,16 +1427,20 @@ Heading to [section 37](../2006/84-weathertight-homes-resolution-services-act-20
 
 [Section 37(1)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403970): omit “Limitation Act 1950” and substitute “Limitation Act 2010”.
 
-**Legislative history**
+**Reprints notes**
 
-2009-06-02 Introduction (Bill 33–1)
+### 1 General
 
-2009-08-04 First reading and referral to Justice and Electoral Committee
+This is a reprint of the Limitation Act 2010 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2010-07-05 Reported from Justice and Electoral Committee (Bill 33–2)
+### 2 Legal status
 
-2010-08-24 Second reading, committee of the whole House, third reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2010-09-07 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Ministry of Justice.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
