@@ -9,15 +9,15 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 13 September 2014
 
 **Assent:** 3 October 1981
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -67,7 +67,7 @@ In this Act, unless the context otherwise requires,—
 
 **Government work** means a work or an intended work that is to be constructed, undertaken, established, managed, operated, or maintained by or under the control of the Crown or any Minister of the Crown for any public purpose; and includes land held or to be acquired for the purposes of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any of the Acts specified in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act (except the common marine and coastal area), even where the purpose of holding or acquiring the land is to ensure that it remains in an undeveloped state
 
-**intellectual property** includes all property rights constituted by the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md), the [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070), the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239), and the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md), and includes any trade secret; but does not include any property rights constituted by the [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633)
+**intellectual property** includes all property rights constituted by the [Patents Act 2013](../2013/68-patents-act-2013.md#DLM1419000), the [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070), the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239), and the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md), and includes any trade secret; but does not include any property rights constituted by the [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633)
 
 **land** includes any estate or interest in land
 
@@ -124,6 +124,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **Government work**: amended, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 2 **Government work**: amended, on 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2 **intellectual property**: inserted, on 31 March 1987, by section 2(3) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 2 **intellectual property**: amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 2 **intellectual property**: amended, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
 - Section 2 **intellectual property**: amended, on 1 January 1995, by [section 236(1)](../1994/143-copyright-act-1994.md#DLM347117) of the Copyright Act 1994 (1994 No 143).
 - Section 2 **intellectual property**: amended, on 16 June 1988, pursuant to [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) of the Plant Variety Rights Act 1987 (1987 No 5).
@@ -6090,7 +6091,7 @@ This is a reprint of the Public Works Act 1981 that incorporates all the amendme
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -6103,6 +6104,8 @@ Auctioneers Act 2013 (2013 No 148): [section 27](../2013/148-auctioneers-act-201
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
+
+Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
 
 Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
 
