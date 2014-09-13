@@ -9,9 +9,9 @@ assent: "1981-10-15"
 
 # Flags, Emblems, and Names Protection Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 April 2014
+**Version as at:** 13 September 2014
 
 **Assent:** 15 October 1981
 
@@ -62,7 +62,7 @@ In this Act, unless the context otherwise requires,—
 - (c) the Registrar of Trade Unions under the [Trade Unions Act 1908](../1908/196-trade-unions-act-1908.md#DLM175701):
 - (d) the Registrar of Friendly Societies and Credit Unions under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731):
 - (e) the Commissioner of Designs under the [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070):
-- (f) the Commissioner of Patents under the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md):
+- (f) the Commissioner of Patents under the [Patents Act 2013](../2013/68-patents-act-2013.md#DLM1419000):
 - (g) the Commissioner of Trade Marks under the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239):
 - (h) the Registrar of Companies under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
 - (i) the Registrar of Incorporated Societies under [Part 2](../1957/18-charitable-trusts-act-1957.md#DLM309917) of the Charitable Trusts Act 1957:
@@ -82,6 +82,7 @@ and also includes any other officer acting on behalf of any officer referred to 
 - Section 2 **Minister**: replaced, on 22 October 2003, by [section 3(1)](../2003/73-flags-emblems-and-names-protection-amendment-act-2003.md#DLM217036) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
 - Section 2 **Ministry**: inserted, on 22 October 2003, by [section 3(2)](../2003/73-flags-emblems-and-names-protection-amendment-act-2003.md#DLM217036) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
 - Section 2 **registering authority** paragraph (d): replaced, on 22 October 2003, by [section 3(3)](../2003/73-flags-emblems-and-names-protection-amendment-act-2003.md#DLM217036) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
+- Section 2 **registering authority** paragraph (f): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 2 **registering authority** paragraph (g): amended, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
 - Section 2 **registering authority** paragraph (h): replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2 **registering authority** paragraph (k): replaced, on 22 October 2003, by [section 3(3)](../2003/73-flags-emblems-and-names-protection-amendment-act-2003.md#DLM217036) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
@@ -862,6 +863,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Flags, Emblems, and Names Protection Amendment Act 2013](../2013/117-flags-emblems-and-names-protection-amendment-act-2013.md#DLM5622200) (2013 No 117)
 
 New Zealand International Convention Centre Act 2013 (2013 No 92): [section 19](../2013/92-new-zealand-international-convention-centre-act-2013.md#DLM5362252)
+
+Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
 
 Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118): [section 46](../2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559930)
 
