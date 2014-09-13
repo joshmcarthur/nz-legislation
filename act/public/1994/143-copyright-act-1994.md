@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2014-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 June 2014
+**Version as at:** 13 September 2014
 
 **Assent:** 15 December 1994
 
@@ -2135,10 +2135,10 @@ Copyright, Designs and Patents Act 1988 s 62 (UK)
 (1) The making of any object in 3 dimensions (including, subject to subsection (2), a copy in 2 dimensions reasonably required for the making of the object) does not infringe copyright in a literary or artistic work, if the work or a copy of it forms part of—
 
 - (a) a patent specification that—
-  - (i) is open to public inspection in the New Zealand Patent Office in respect of a New Zealand patent that, for any reason, has ceased to have effect; and
+  - (i) is open to public inspection in the Intellectual Property Office of New Zealand in respect of a New Zealand patent that, for any reason, has ceased to have effect; and
   - (ii) is used for the purpose of making the object; or
 - (b) a representation or specimen of a design that—
-  - (i) is open to public inspection in the New Zealand Patent Office in respect of a design for which registered protection in New Zealand has ceased; and
+  - (i) is open to public inspection in the Intellectual Property Office of New Zealand in respect of a design for which registered protection in New Zealand has ceased; and
   - (ii) is used for the purpose of making the object.
 
 (2) Subsection (1) does not authorise—
@@ -2151,7 +2151,7 @@ Copyright, Designs and Patents Act 1988 s 62 (UK)
 
 - (b) the making of a copy of a literary work to which subsection (1) applies, where the copy is made directly from that literary work.
 
-(3) Where a patent that has ceased to have effect is restored by an order made under [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953, nothing done pursuant to subsection (1) in the period beginning with the day on which the patent ceased to have effect and ending with the close of the day on which the order is made shall constitute an infringement of copyright in any literary or artistic work or copy of the work forming part of the patent specification.
+(3) If a patent that has ceased to have effect is restored by an order made under [subpart 12](../2013/68-patents-act-2013.md#DLM1419366) of Part 3 of the Patents Act 2013, nothing done under subsection (1) in the period beginning with the day on which the patent ceased to have effect and ending with the close of the day on which the order is made constitutes an infringement of copyright in any literary or artistic work or copy of the work forming part of the patent specification.
 
 (4) If the registered protection in New Zealand of a design that has ceased to have effect is restored by an order made under [section 41A](../1953/65-designs-act-1953.md#DLM3691405) of the Designs Act 1953, nothing done under subsection (1) in the period beginning with the day on which the protection ceased to have effect and ending with the close of the day on which the order is made constitutes an infringement of copyright in any literary or artistic work or copy of the work forming part of the design.
 
@@ -2159,6 +2159,8 @@ Copyright, Designs and Patents Act 1988 s 62 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 74(1): replaced, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+- Section 74(3): replaced, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 74(4): added, on 19 April 2011, by [section 8](../2010/15-designs-amendment-act-2010.md#DLM2852861) of the Designs Amendment Act 2010 (2010 No 15).
 
 </details>
@@ -9257,6 +9259,8 @@ Customs and Excise (Border Processing—Trade Single Window and Duties) Amendmen
 [Copyright (Parallel Importing of Films) Amendment Act 2013](../2013/86-copyright-parallel-importing-of-films-amendment-act-2013.md#DLM5313601) (2013 No 86)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
+
+Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
 
 [Copyright (Infringing File Sharing and Cellular Mobile Networks) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/336-copyright-infringing-file-sharing-and-cellular-mobile-networks-order-2013.md) (SR 2013/336)
 
