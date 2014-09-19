@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2014-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2014-09-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 August 2014
+**Version as at:** 19 September 2014
 
 Anand Satyanand, Governor-General
 
@@ -95,7 +95,7 @@ These regulations come into force at 2 am on 29 November 2010.
 
 **person who previously held a resident visa** means a person whose resident visa has expired because he or she has travelled in a way that does not meet the travel conditions of the visa
 
-**prescribed fee** has the meaning given in [regulation 4A](#DLM3463810)
+**prescribed fee**, in relation to any matter, means the appropriate fee for the matter ascertained under [regulation 4A](#DLM3463810)
 
 **visiting force** has the meaning given in [section 4(1)](../../../act/public/2004/59-visiting-forces-act-2004.md#DLM302487) of the Visiting Forces Act 2004.
 
@@ -110,57 +110,58 @@ These regulations come into force at 2 am on 29 November 2010.
 - Regulation 4(1) **dependent child** paragraph (b): replaced, on 18 April 2014, by [regulation 4](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975237) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
 - Regulation 4(1) **military craft**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 4(1) **person who previously held a resident visa**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
-- Regulation 4(1) **prescribed fee**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 4(1) **prescribed fee**: replaced, on 19 September 2014, by [regulation 4](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233609) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
 
 </details>
 
 <a id="DLM3463810"></a>
 
-#### 4A Meaning of prescribed fee
+#### 4A Fees
 
-(1) In these regulations, unless the context requires another meaning, **prescribed fee** means the fee described in the second column of [Schedule 4](#DLM3463818) and—
+(1) For a citizen of Guam, French Polynesia, or New Caledonia who is outside New Zealand at the time the fee becomes payable,—
 
-- (a) the corresponding amount specified in the third column of that schedule, if the person to whom the fee applies is—
-  - (i) in New Zealand at the time the fee is payable; or
-  - (ii) is a New Zealand citizen:
-- (b) the corresponding amount specified in the fourth column of that schedule, if the person to whom the fee applies is a citizen of any of the following countries:
-  - (i) American Samoa:
-  - (ii) Cook Islands:
-  - (iii) Fiji:
-  - (iv) Kiribati:
-  - (v) Marshall Islands:
-  - (vi) Micronesia, Federated States of:
-  - (vii) Papua New Guinea:
-  - (viii) Pitcairn Islands:
-  - (ix) Samoa:
-  - (x) Solomon Islands:
-  - (xi) Tonga:
-  - (xii) Tuvalu:
-  - (xiii) Vanuatu:
-- (c) the corresponding amount specified in the fifth column of that schedule, if the person to whom the fee applies is a citizen of any other country:
-- (d) the corresponding amount specified in the third, fourth, or fifth column of that schedule that reflects the country of citizenship stated for the matter to which the fee applies, if the person to whom the fee applies holds citizenship of more than 1 country:
-- (e) the corresponding amount specified in the third, fourth, or fifth column of that schedule that reflects the country in which the person resides, if the person to whom the fee applies is the holder of a Palestinian passport.
-
-(2) Despite subclause (1), the prescribed fee for a citizen of French Polynesia, New Caledonia, Palau, or Guam—
-
-- (a) for the following matters is the corresponding amount specified in the fourth column of Schedule 4:
+- (a) the appropriate fee for any of the following matters is the corresponding amount stated in the fourth column of [Schedule 4](#DLM3463818):
   - (i) an application for a residence class visa:
   - (ii) an application to vary the travel conditions on a visa by a person holding a resident visa:
   - (iii) a notification of an expression of interest in applying for a residence class visa:
   - (iv) a request for a special direction; and
-- (b) for any other matter is the corresponding amount specified in the fifth column of that schedule.
+- (b) the appropriate fee for any other matter is the corresponding amount stated in the fifth column of that schedule.
 
-(3) Despite subclause (1), the prescribed fee for a citizen of Australia or Norfolk Island—
+(2) For a citizen of Norfolk Island who is outside New Zealand at the time the fee becomes payable,—
 
-- (a) for a notification of an expression of interest in applying for a residence class visa, a request for a special direction, or an application for a residence class visa is the corresponding amount specified in the third column of [Schedule 4](#DLM3463818), except if the visa application relates to either of the following:
-  - (i) an application for a permanent resident visa by a person holding a resident visa; or
-  - (ii) an application for a permanent resident visa by a person who previously held a resident visa; and
-- (b) for any other matter (including the exceptions described in paragraph (a)(i) and (ii)) is the corresponding amount specified in the fourth column of that schedule.
+- (a) the appropriate fee for any of the following matters is the corresponding amount stated in the third column of [Schedule 4](#DLM3463818):
+  - (i) a notification of an expression of interest in applying for a residence class visa:
+  - (ii) a request for a special direction:
+  - (iii) an application for a residence class visa (other than an application for a permanent resident visa made by a person who holds or has previously held a resident visa); and
+- (b) the appropriate fee for any other matter (including an application for a permanent resident visa made by a person who holds or has previously held a resident visa) is the corresponding amount stated in the fourth column of that schedule.
+
+(3) Except as provided in subclauses (1) and (2), the appropriate fee for any matter is—
+
+- (a) the corresponding amount specified in the third column of [Schedule 4](#DLM3463818), if the person to whom the fee applies—
+  - (i) is in New Zealand at the time the fee is payable; or
+  - (ii) is a New Zealand citizen; or
+  - (iii) is a citizen of Cook Islands or Niue who is travelling on a New Zealand passport:
+- (b) the corresponding amount stated in the fourth column of [Schedule 4](#DLM3463818), if the person to whom the fee applies is not in New Zealand at the time the fee is payable, and is—
+  - (i) a citizen of American Samoa, Australia, Fiji, Kiribati, Marshall Islands, Micronesia (Federated States of), Nauru, Palau, Papua New Guinea, Pitcairn Islands, Samoa, Solomon Islands, Tonga, Tuvalu, or Vanuatu; or
+  - (ii) a citizen of Cook Islands or Niue who is not travelling on a New Zealand passport:
+- (c) the corresponding amount stated in the third, fourth, or fifth column of [Schedule 4](#DLM3463818) that reflects the country of citizenship stated for the matter to which the fee applies, if the person to whom the fee applies—
+  - (i) is not in New Zealand at the time the fee is payable; and
+  - (ii) holds citizenship of more than 1 country; and
+  - (iii) does not hold a Palestinian passport:
+- (d) the corresponding amount stated in the fifth column of [Schedule 4](#DLM3463818), if the person to whom the fee applies—
+  - (i) is not in New Zealand at the time the fee is payable; and
+  - (ii) is a citizen of a country not referred to in paragraph (a) or (b); and
+  - (iii) is not a person to whom paragraph (c) applies; and
+  - (iv) does not hold a Palestinian passport:
+- (e) the corresponding amount stated in the third, fourth, or fifth column of [Schedule 4](#DLM3463818) that reflects the country in which the person resides, if the person to whom the fee applies—
+  - (i) is not in New Zealand at the time the fee is payable; and
+  - (ii) holds a Palestinian passport.
+
+(4) In this regulation, **corresponding amount**, in relation to a matter whose description is set out in the second column of [Schedule 4](#DLM3463818), means the amount stated opposite the description.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4A: inserted, at 2 am on 29 November 2010, by [regulation 6](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317317) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
-- Regulation 4A(1)(b)(x): substituted, on 25 July 2011, by [regulation 4](../2011/214-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2011.md#DLM3812818) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2011 (SR 2011/214).
+- Regulation 4A: replaced, on 19 September 2014, by [regulation 5](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233613) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
 
 </details>
 
@@ -921,8 +922,8 @@ A prescribed fee is imposed for the following matters:
 - (i) a reconsideration of an application from an employer for accreditation under Talent (Employer Accreditation) immigration instructions:
 - (ia) an entertainment industry accreditation in respect of specific purpose or events immigration instructions:
 - (j) a request for recognised seasonal employer status under Recognised Seasonal Employer work immigration instructions:
-- (k) an agreement to recruit under Recognised Seasonal Employer work immigration instructions:
-- (l) consideration of the first or any subsequent, or a change of, business plan in relation to a person within an investor category of immigration instructions.
+- (k) an agreement to recruit under Recognised Seasonal Employer work immigration instructions.
+- (l) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
@@ -931,6 +932,8 @@ A prescribed fee is imposed for the following matters:
 - Regulation 26AA(da): inserted, on 5 July 2012, by [regulation 4](../2012/117-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4487907) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2012 (SR 2012/117).
 - Regulation 26AA(da): amended, on 18 April 2014, by [regulation 12](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975258) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
 - Regulation 26AA(ia): inserted, on 30 April 2012, by [regulation 4](../2012/36-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2012.md#DLM4331107) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2012 (SR 2012/36).
+- Regulation 26AA(k): replaced, on 19 September 2014, by [regulation 8](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233618) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
+- Regulation 26AA(l): revoked, on 19 September 2014, by [regulation 8](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233618) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
 
 </details>
 
@@ -1550,7 +1553,7 @@ Citizens of the following countries, but only if the person concerned is seeking
 | [26AA(a)](#DLM3463812) | Request for special direction | 185 | 185 | 185 |
 | [26AA(b)](#DLM3463812) | Residence class visa granted under section 61 of Act | 835 |  |  |
 | [26AA(b)](#DLM3463812) | Temporary entry class visa granted under section 61 of Act | 350 |  |  |
-| [26AA(c)](#DLM3463812) | Application for variation of conditions imposed on any type of temporary entry class visa | 165 |  |  |
+| [26AA(c)](#DLM3463812) | Application for variation of conditions imposed on any type of temporary entry class visa | 165 | 165 | 165 |
 | [26AA(d)](#DLM3463812) | Request under immigration instructions by employer for approval in principle to recruit overseas workers | 250 |  |  |
 | [26AA(da)](#DLM3463812) | Request under immigration instructions by an employer for approval in principle to recruit overseas workers under foreign crew of fishing vessels instructions | 4,900 |  |  |
 | [26AA(e)](#DLM3463812) | Request under immigration instructions for supplementary seasonal employment approval in principle | 250 |  |  |
@@ -1564,7 +1567,6 @@ Citizens of the following countries, but only if the person concerned is seeking
 |  | Entertainment industry accreditation (under specific purpose or events immigration instructions)—subsequent year accreditation | 480 |  |  |
 | [26AA(j)](#DLM3463812) | Recognised Seasonal Employer status | 835 |  |  |
 | [26AA(k)](#DLM3463812) | Agreement to recruit under Recognised Seasonal Employer work immigration instructions | 220 |  |  |
-| [26AA(l)](#DLM3463812) | First or subsequent, or change of, business plan-investor category | 900 | 875 | 875 |
 | [32(1)(a)](#DLM3148157) | Confirmation of immigration status | 105 |  |  |
 | [32(1)(b)](#DLM3148157) | Transfer fee where visa stamp or label transferred from one passport or certificate of identity to another | 105 | 105 | 105 |
 | [33(1)](#DLM3148158) | First endorsement of New Zealand citizenship in foreign passport | 130 | 130 | 130 |
@@ -1572,6 +1574,8 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 19 September 2014, by [regulation 11(1)](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233621) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
+- Schedule 4: amended, on 19 September 2014, by [regulation 11(2)](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233621) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
 - Schedule 4: amended, on 18 April 2014, by [regulation 20(2)(a)](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975201) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
 - Schedule 4: amended, on 18 April 2014, by [regulation 20(3)](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975201) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
 - Schedule 4: amended, on 18 April 2014, by [regulation 20(4)](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975201) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
