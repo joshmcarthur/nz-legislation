@@ -10,11 +10,11 @@ gazetted: "2012-09-27"
 
 # Fisheries (Total Allowable Catch) Notice 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/297-fisheries-total-allowable-catch-notice-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/297-fisheries-total-allowable-catch-notice-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/297-fisheries-total-allowable-catch-notice-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/297/en/2013-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/297-fisheries-total-allowable-catch-notice-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/297-fisheries-total-allowable-catch-notice-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/297-fisheries-total-allowable-catch-notice-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/297/en/2014-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2013
+**Version as at:** 30 September 2014
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -112,6 +112,7 @@ The [Fisheries (Total Allowable Catch) Notice 2009](https://github.com/joshmcart
 | Bladder kelp | 4 | KBB4G | 274 |
 | Blue cod | 5, 6 | BCO5 | 1 452 |
 | Blue cod | 8 | BCO8 | 226 |
+| Blue moki | 3 | MOK3 | 197 |
 | Bluenose | 1, 9 | BNS1 | 425 |
 | Bluenose | 2 | BNS2 | 474 |
 | Bluenose | 3, 4, 5, 6 | BNS3 | 194 |
@@ -124,7 +125,7 @@ The [Fisheries (Total Allowable Catch) Notice 2009](https://github.com/joshmcart
 | Ghost shark | 2 | GSH2 | 100 |
 | Ghost shark | 8 | GSH8 | 39 |
 | Hapuku and bass | 3 | HPB3 | 537.6 |
-| Hoki | 1, 2, 3, 4, 5, 6, 7, 8, 9 | HOK1 | 151 540 |
+| Hoki | 1, 2, 3, 4, 5, 6, 7, 8, 9 | HOK1 | 161 640 |
 | John dory | 7 | JDO7 | 161 |
 | Kingfish | 7 | KIN7 | 41 |
 | Kingfish | 8, 9 | KIN8 | 92 |
@@ -132,11 +133,11 @@ The [Fisheries (Total Allowable Catch) Notice 2009](https://github.com/joshmcart
 | Ling | 5 | LIN5 | 4 036 |
 | Ling | 7, 8 | LIN7 | 3 144 |
 | Mako shark | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 | MAK1 | 276 |
-| Orange roughy | 2A | ORH2A | 919 |
-| Orange roughy | 2B | ORH2B | 147 |
-| Orange roughy | 3A | ORH3A | 436 |
-| Orange roughy | 3B, 4, 5A, 6 | ORH3B | 4 725 |
-| Orange roughy | 7A | ORH7A | 525 |
+| Orange roughy | 2A | ORH2A | 512 |
+| Orange roughy | 2B | ORH2B | 63 |
+| Orange roughy | 3A | ORH3A | 186 |
+| Orange roughy | 3B, 4, 5A, 6 | ORH3B | 5 250 |
+| Orange roughy | 7A | ORH7A | 1 680 |
 | Oreo | 3A, 3B | OEO3A | 3 518 |
 | Patagonian toothfish | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 | PTO1 | 50 |
 | Porae | 2, 8, 9 | POR2 | 22 |
@@ -152,12 +153,14 @@ The [Fisheries (Total Allowable Catch) Notice 2009](https://github.com/joshmcart
 | Scampi | 2 | SCI2 | 140 |
 | Sea perch, Jock Stewart | 1 | SPE1 | 58 |
 | Snapper | 1 | SNA1 | 8 050 |
-| Southern bluefin tuna | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, and the high seas and any other waters outside New Zealand fisheries waters | STN1 | 830 |
+| Southern bluefin tuna | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, and the high seas and any other waters outside New Zealand fisheries waters | STN1 | 1 000 |
 | Stargazer | 7 | STA7 | 1 072 |
 | Trevally | 2 | TRE2 | 349.263 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 30 September 2014 (applying on and from the first day of the fishing year starting on 1 October 2014), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/303-fisheries-total-allowable-catch-notice-2012-amendment-notice-2014.md) of the Fisheries (Total Allowable Catch) Notice 2012 Amendment Notice 2014 (LI 2014/303).
+- Schedule: amended, on 30 September 2014 (applying on and from the first day of the fishing year starting on 1 October 2014), by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/303-fisheries-total-allowable-catch-notice-2012-amendment-notice-2014.md) of the Fisheries (Total Allowable Catch) Notice 2012 Amendment Notice 2014 (LI 2014/303).
 - Schedule: amended, on 30 September 2013 (applying on and from 1 October 2013), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/397-fisheries-total-allowable-catch-notice-2012-amendment-notice-2013.md) of the Fisheries (Total Allowable Catch) Notice 2012 Amendment Notice 2013 (SR 2013/397).
 - Schedule: amended, on 30 September 2013 (applying on and from 1 October 2013), by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/397-fisheries-total-allowable-catch-notice-2012-amendment-notice-2013.md) of the Fisheries (Total Allowable Catch) Notice 2012 Amendment Notice 2013 (SR 2013/397).
 
@@ -179,12 +182,14 @@ This is a reprint of the Fisheries (Total Allowable Catch) Notice 2012 that inco
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Total Allowable Catch) Notice 2012 Amendment Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/303-fisheries-total-allowable-catch-notice-2012-amendment-notice-2014.md) (LI 2014/303)
 
 [Fisheries (Total Allowable Catch) Notice 2012 Amendment Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/397-fisheries-total-allowable-catch-notice-2012-amendment-notice-2013.md) (SR 2013/397)
