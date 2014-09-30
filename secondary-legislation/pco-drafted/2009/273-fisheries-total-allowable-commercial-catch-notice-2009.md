@@ -10,11 +10,11 @@ gazetted: "2009-09-28"
 
 # Fisheries (Total Allowable Commercial Catch) Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/273-fisheries-total-allowable-commercial-catch-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/273-fisheries-total-allowable-commercial-catch-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/273-fisheries-total-allowable-commercial-catch-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/273/en/2013-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/273-fisheries-total-allowable-commercial-catch-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/273-fisheries-total-allowable-commercial-catch-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/273-fisheries-total-allowable-commercial-catch-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/273/en/2014-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2013
+**Version as at:** 30 September 2014
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -59,7 +59,7 @@ In this notice, unless the context otherwise requires,—
 
 The total allowable commercial catch for each fishstock in the quota management area referred to in the second column of the [Schedule](#DLM2379801) is the amount stated in the fourth column of the Schedule.
 
-<a id="DLM4792700"></a>
+<a id="DLM2379801"></a>
 
 ## Schedule Total allowable commercial catch
 
@@ -78,6 +78,7 @@ The total allowable commercial catch for each fishstock in the quota management 
 | Bladder kelp | 4 | KBB4G | 272.8 |
 | Blue cod | 5, 6 | BCO5 | 1 239 |
 | Blue cod | 8 | BCO8 | 34 |
+| Blue moki | 3 | MOK3 | 160 |
 | Bluenose | 1, 9 | BNS1 | 400 |
 | Bluenose | 2 | BNS2 | 438 |
 | Bluenose | 3, 4, 5, 6 | BNS3 | 171 |
@@ -90,7 +91,7 @@ The total allowable commercial catch for each fishstock in the quota management 
 | Ghost shark | 2 | GSH2 | 89 |
 | Ghost shark | 8 | GSH8 | 34 |
 | Hapuku and bass | 3 | HPB3 | 335.1 |
-| Hoki | 1, 2, 3, 4, 5, 6, 7, 8, 9 | HOK1 | 150 000 |
+| Hoki | 1, 2, 3, 4, 5, 6, 7, 8, 9 | HOK1 | 160 000 |
 | John dory | 7 | JDO7 | 150 |
 | Kingfish | 7 | KIN7 | 15 |
 | Kingfish | 8, 9 | KIN8 | 45 |
@@ -98,11 +99,11 @@ The total allowable commercial catch for each fishstock in the quota management 
 | Ling | 5 | LIN5 | 3 955 |
 | Ling | 7, 8 | LIN7 | 3 080 |
 | Mako shark | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 | MAK1 | 200 |
-| Orange roughy | 2A | ORH2A | 875 |
-| Orange roughy | 2B | ORH2B | 140 |
-| Orange roughy | 3A | ORH3A | 415 |
-| Orange roughy | 3B, 4, 5A, 6 | ORH3B | 4 500 |
-| Orange roughy | 7A | ORH7A | 500 |
+| Orange roughy | 2A | ORH2A | 488 |
+| Orange roughy | 2B | ORH2B | 60 |
+| Orange roughy | 3A | ORH3A | 177 |
+| Orange roughy | 3B, 4, 5A, 6 | ORH3B | 5 000 |
+| Orange roughy | 7A | ORH7A | 1 600 |
 | Oreo | 3A, 3B | OEO3A | 3 350 |
 | Patagonian toothfish | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 | PTO1 | 49.5 |
 | Porae | 2, 8, 9 | POR2 | 18 |
@@ -118,12 +119,14 @@ The total allowable commercial catch for each fishstock in the quota management 
 | Rubyfish | 4 | RBY4 | 18 |
 | Scampi | 2 | SCI2 | 133 |
 | Sea perch, Jock Stewart | 1 | SPE1 | 53 |
-| Southern bluefin tuna | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, and the high seas and any other waters outside New Zealand fisheries waters | STN1 | 817 |
+| Southern bluefin tuna | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, and the high seas and any other waters outside New Zealand fisheries waters | STN1 | 971 |
 | Stargazer | 7 | STA7 | 1 042 |
 | Trevally | 2 | TRE2 | 241.263 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 30 September 2014 (applying on and from the first day of the fishing year starting on 1 October 2014), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/304-fisheries-total-allowable-commercial-catch-amendment-notice-2014.md) of the Fisheries (Total Allowable Commercial Catch) Amendment Notice 2014 (LI 2014/304).
+- Schedule 1: amended, on 30 September 2014 (applying on and from the first day of the fishing year starting on 1 October 2014), by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/304-fisheries-total-allowable-commercial-catch-amendment-notice-2014.md) of the Fisheries (Total Allowable Commercial Catch) Amendment Notice 2014 (LI 2014/304).
 - Schedule 1: amended, on 30 September 2013 (applying on and from 1 October 2013), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/398-fisheries-total-allowable-commercial-catch-amendment-notice-2013.md) of the Fisheries (Total Allowable Commercial Catch) Amendment Notice 2013 (SR 2013/398).
 - Schedule 1: amended, on 30 September 2013 (applying on and from 1 October 2013), by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/398-fisheries-total-allowable-commercial-catch-amendment-notice-2013.md) of the Fisheries (Total Allowable Commercial Catch) Amendment Notice 2013 (SR 2013/398).
 
@@ -133,7 +136,7 @@ Dated at Wellington this 23rd day of September 2009.
 
 Phil Heatley,<br>Minister of Fisheries.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 28 September 2009.
 
@@ -145,13 +148,15 @@ This is a reprint of the Fisheries (Total Allowable Commercial Catch) Notice 200
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Total Allowable Commercial Catch) Amendment Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/304-fisheries-total-allowable-commercial-catch-amendment-notice-2014.md) (LI 2014/304)
 
 [Fisheries (Total Allowable Commercial Catch) Amendment Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/398-fisheries-total-allowable-commercial-catch-amendment-notice-2013.md) (SR 2013/398)
 
