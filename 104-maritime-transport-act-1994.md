@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2014-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 October 2014
 
 **Assent:** 17 November 1994
 
@@ -6376,7 +6376,7 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 **marine protection document** means—
 
 - (a) any permit issued by the Director under [section 262](#DLM337385):
-- (b) any certificate of insurance issued, recognised, or accepted by the Director under [section 363](#DLM338160) or [385H](#DLM5692741):
+- (b) any certificate of insurance issued, recognised, or accepted by the Director under [section 363](#DLM338160), [363A](#DLM6276223), or [385H](#DLM5692741):
 - (c) any permit, certificate, licence, or other document issued or recognised by the Director under [section 270](#DLM337601) or any permit, certificate, licence, or other document issued by another person and accepted by the Director under [section 271](#DLM337602)
 
 **marine protection product** has the meaning given to it by [section 225](#DLM337265)
@@ -6476,7 +6476,7 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 
 - Section 222(1) **exclusive economic zone of New Zealand**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 222(1) **harbourmaster**: repealed, on 23 October 2013, by [section 41(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698861) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 222(1) **marine protection document** paragraph (b): amended, on 23 October 2013, by [section 41(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698861) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 222(1) **marine protection document** paragraph (b): amended, on 1 October 2014, by [section 91](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644507) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 222(1) **oil**: amended, on 23 October 2013, by [section 41(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698861) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 222(1) **region**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 222(1) **regional council** or **council**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -8637,6 +8637,20 @@ The Authority shall consult the Oil Pollution Advisory Committee before advising
 
 In this Part, unless the context otherwise requires,—
 
+**bunker oil** means—
+
+- (a) any hydrocarbon mineral oil used, or intended to be used, for the operation or propulsion of a ship; and
+- (b) any residues of that oil
+
+**Bunker Oil Convention**—
+
+- (a) means the International Convention on Civil Liability for Bunker Oil Pollution Damage done at London on 23 March 2001; and
+- (b) includes any subsequent protocol or amendment to, or revision of, that convention accepted or ratified by New Zealand
+
+**Bunker Oil Convention ship** means a ship registered in, or (if unregistered) flying the flag of, a Bunker Oil Convention State
+
+**Bunker Oil Convention State** means any State that is a party to the Bunker Oil Convention
+
 **Civil Liability Convention** or **CLC** means the International Convention on Civil Liability for Oil Pollution Damage, 1969; and includes any subsequent protocol or amendment to, or revision of, that convention accepted or ratified by New Zealand
 
 **CLC owner** means,—
@@ -8656,8 +8670,9 @@ if the ship is registered in, or (if unregistered) flying the flag of, a CLC Sta
 
 **harmful substance** means—
 
-- (a) any substance specified as a harmful substance for the purposes of [section 225](#DLM337265) by the marine protection rules; and
-- (b) oil
+- (a) any substance specified as a harmful substance for the purposes of [section 225](#DLM337265) by the marine protection rules:
+- (b) oil:
+- (c) bunker oil
 
 **insurance** means public liability insurance
 
@@ -8693,9 +8708,13 @@ if the ship is registered in, or (if unregistered) flying the flag of, a CLC Sta
 
 <details><summary>Amendment history</summary>
 
+- Section 342 **bunker oil**: inserted, on 1 October 2014, by [section 92(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644508) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342 **Bunker Oil Convention**: inserted, on 1 October 2014, by [section 92(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644508) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342 **Bunker Oil Convention ship**: inserted, on 1 October 2014, by [section 92(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644508) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342 **Bunker Oil Convention State**: inserted, on 1 October 2014, by [section 92(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644508) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 342 **Civil Liability Convention**: amended, on 23 October 2013, by [section 54(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698882) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 342 **CLC ship**: substituted, on 25 June 1999, by [section 3(1)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426681) of the Maritime Transport Amendment Act 1998 (1998 No 53).
-- Section 342 **harmful substance**: inserted, on 25 June 1999, by [section 3(2)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426681) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 342 **harmful substance**: replaced, on 1 October 2014, by [section 92(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644508) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 342 **oil**: substituted, on 25 June 1999, by [section 3(3)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426681) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 342 **pollution damage**: substituted, on 25 June 1999, by [section 3(4)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426681) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 342 **pollution damage**: amended, on 23 October 2013, by [section 54(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698882) of the Maritime Transport Amendment Act 2013 (2013 No 84).
@@ -8933,15 +8952,18 @@ Where any pollution damage is caused in New Zealand, the internal waters of New 
 
 <a id="DLM338136"></a>
 
-#### 354 Ships owned by CLC State
+#### 354 Ships owned by Convention States
 
-Subject to [section 4](#DLM335618), a CLC State shall in any action under [section 345](#DLM338112) or [section 346](#DLM338114) for damages for pollution damage caused by the discharge or escape of oil be deemed to have waived any defence based on its status as a sovereign State and to have submitted to the jurisdiction of the court, but nothing in this section shall permit the levy of execution against the property of any State.
+(1) In any action under [section 345](#DLM338112) or [346](#DLM338114) for damages for pollution damage in respect of a ship owned by a convention State, that State is to be taken to have waived any defence based on its status as a sovereign State, and to have submitted to the jurisdiction of the court, if the State is—
 
-1974 No 14 s 42
+- (a) a CLC State and the pollution damage is in respect of the discharge or escape of oil:
+- (b) a Bunker Oil Convention State and the pollution damage is in respect of the discharge or escape of bunker oil.
+
+(2) This section does not permit enforcement against the property of any convention State.
 
 <details><summary>Amendment history</summary>
 
-- Section 354: amended, on 25 June 1999, by [section 6](../1998/53-maritime-transport-amendment-act-1998.md#DLM426684) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 354: replaced, on 1 October 2014, by [section 93](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644519) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -9031,9 +9053,15 @@ Subject to [section 4](#DLM335618), a CLC State shall in any action under [secti
 
 #### 361 Time for bringing proceedings
 
-No action under [section 345](#DLM338112) or [section 346](#DLM338114) or [section 350](#DLM338129) in respect of the discharge or escape of oil from a CLC ship shall be brought in any court, unless the proceedings are commenced not later than 3 years after the date on which the claim arose, nor later than 6 years after the event, or, as the case may be, the first of the events, by reason of which liability was incurred.
+No action under [section 345](#DLM338112) or [section 346](#DLM338114) or [section 350](#DLM338129) in respect of the discharge or escape of oil from a CLC ship, or in respect of the discharge or escape of bunker oil from a Bunker Oil Convention ship, shall be brought in any court, unless the proceedings are commenced not later than 3 years after the date on which the claim arose, nor later than 6 years after the event, or, as the case may be, the first of the events, by reason of which liability was incurred.
 
 1974 No 14 s 41
+
+<details><summary>Amendment history</summary>
+
+- Section 361: amended, on 1 October 2014, by [section 94](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644521) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM338158"></a>
 
@@ -9067,6 +9095,26 @@ No action under [section 345](#DLM338112) or [section 346](#DLM338114) or [secti
 - Section 363(1): amended, on 9 June 1999, by [section 34(b)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30587) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 363(2): amended, on 9 June 1999, by [section 34(a)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30587) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 363(2): amended, on 9 June 1999, by [section 34(b)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30587) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+
+</details>
+
+<a id="DLM6276223"></a>
+
+#### 363A Certain ships to have bunker oil certificates of insurance
+
+(1) This section applies to—
+
+- (a) every ship of 1 000 gross tonnage or more that is entering or leaving a port in New Zealand or New Zealand marine waters:
+- (b) every New Zealand ship of 1 000 gross tonnage or more, wherever it may be.
+
+(2) The owner must ensure that there is for the time being in force in respect of the ship, and carried on board the ship, a certificate of insurance—
+
+- (a) issued, recognised, or accepted by the Director under [section 270](#DLM337601) or [271](#DLM337602):
+- (b) confirming that the owner has provided evidence that there is insurance or other financial security covering the owner's liability under the Bunker Oil Convention.
+
+<details><summary>Amendment history</summary>
+
+- Section 363A: inserted, on 1 October 2014, by [section 95](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644522) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -9108,7 +9156,7 @@ The master of a ship must produce any certificate of insurance required by [sect
 
 (4) Nothing in this section shall prejudice any claim, or the enforcement of any claim, by any person against the owner of the ship in respect of pollution damage.
 
-(5) In this section, **insurer** means any person providing insurance or other financial security for the owner’s liability for pollution damage to which a certificate of insurance referred to in [section 363](#DLM338160) relates.
+(5) In this section, **insurer** means any person providing insurance or other financial security for the owner’s liability for pollution damage to which a certificate of insurance referred to in [section 363](#DLM338160) or [363A](#DLM6276223) relates.
 
 1974 No 14 s 39
 
@@ -9119,6 +9167,7 @@ The master of a ship must produce any certificate of insurance required by [sect
 - Section 366(2): amended, on 23 October 2013, by [section 60(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698906) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 366(4): amended, on 23 October 2013, by [section 60(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698906) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 366(5): inserted, on 23 October 2013, by [section 60(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698906) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 366(5): amended, on 1 October 2014, by [section 96](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644524) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -9126,15 +9175,18 @@ The master of a ship must produce any certificate of insurance required by [sect
 
 #### 367 Offences
 
-(1) The owner and the master of a ship each commits an offence and is liable to imprisonment for a term not exceeding 2 years or to a fine not exceeding $200,000 if, without reasonable excuse, the ship enters or leaves, or attempts to enter or leave, a port in New Zealand or New Zealand marine waters in breach of [section 363](#DLM338160).
+(1) The owner and the master of a ship each commits an offence and is liable to imprisonment for a term not exceeding 2 years or to a fine not exceeding $200,000 if, without reasonable excuse, the ship enters or leaves, or attempts to enter or leave, a port in New Zealand or New Zealand marine waters in breach of [section 363](#DLM338160) or [363A](#DLM6276223).
 
-(2) The master of a ship in New Zealand marine waters commits an offence and is liable to a fine not exceeding $10,000 if, without reasonable excuse, the ship fails to carry, or the master fails to produce, the certificate of insurance required to be carried under [section 363](#DLM338160).
+(2) The master of a ship in New Zealand marine waters commits an offence and is liable to a fine not exceeding $10,000 if, without reasonable excuse, the ship fails to carry, or the master fails to produce, the certificate of insurance required to be carried under [section 363](#DLM338160) or [363A](#DLM6276223).
 
-(3) The owner and the master of a New Zealand ship is liable to imprisonment for a term not exceeding 2 years or to a fine not exceeding $200,000 if, without reasonable excuse, the ship enters or leaves a port outside New Zealand in breach of [section 363](#DLM338160).
+(3) The owner and the master of a New Zealand ship is liable to imprisonment for a term not exceeding 2 years or to a fine not exceeding $200,000 if, without reasonable excuse, the ship enters or leaves a port outside New Zealand in breach of [section 363](#DLM338160) or [363A](#DLM6276223).
 
 <details><summary>Amendment history</summary>
 
 - Section 367: replaced, on 23 October 2013, by [section 61](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698908) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 367(1): amended, on 1 October 2014, by [section 97](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644525) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 367(2): amended, on 1 October 2014, by [section 97](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644525) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 367(3): amended, on 1 October 2014, by [section 97](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644525) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -9758,7 +9810,7 @@ The owner and person in charge of a regulated offshore installation each commits
 
 (3) The requirements, standards, and application procedure for each marine protection document and the maximum period for which each document may be issued or recognised, as the case may be, shall be prescribed by the marine protection rules.
 
-(4) The marine protection rules may specify the requirements and criteria that must be satisfied in respect of the relevant insurance policy, bond, or other form of financial security for the Director to issue a certificate of insurance under [section 363](#DLM338160) or [385H](#DLM5692741).
+(4) The marine protection rules may specify the requirements and criteria that must be satisfied in respect of the relevant insurance policy, bond, or other form of financial security for the Director to issue a certificate of insurance under [section 363](#DLM338160), [363A](#DLM6276223), or [385H](#DLM5692741).
 
 (5) Subject to any marine protection rules, a marine protection document may be issued or a document may be recognised as a marine protection document, as the case may be, by the Director for such specified period and subject to such conditions as the Director considers appropriate in each particular case.
 
@@ -9768,7 +9820,7 @@ The owner and person in charge of a regulated offshore installation each commits
 
 <details><summary>Amendment history</summary>
 
-- Section 387(4): amended, on 23 October 2013, by [section 63](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698939) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 387(4): amended, on 1 October 2014, by [section 98](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644526) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -9837,7 +9889,7 @@ The Minister may from time to time make marine protection rules for all or any o
   - (i) shipboard or site marine oil spill contingency plans:
   - (ii) regional marine oil spill contingency plans:
 - (b) specifying the qualifications to be held by on-scene commanders, or any class of on-scene commander:
-- (c) specifying the form and contents of the certificate to be issued by the Director under [section 363](#DLM338160) or [385H](#DLM5692741):
+- (c) specifying the form and contents of the certificate to be issued by the Director under [section 363](#DLM338160), [363A](#DLM6276223), or [385H](#DLM5692741):
 - (d) specifying the manner in which any notice, notification, or instruction under this Act, or any regulation or marine protection rules made under this Act, may be given by the Director:
 - (e) requiring the Director to notify any person or persons in respect of any action taken by the Director under this Act or any regulations or marine protection rules made under this Act and, in particular, requiring the Director to comply with any obligations to notify any persons under any international conventions binding on New Zealand:
 - (f) prescribing or providing for such matters as may be necessary to enable New Zealand to become a party to any international convention, protocol, or agreement relating to protection of the marine environment.
@@ -9846,7 +9898,7 @@ The Minister may from time to time make marine protection rules for all or any o
 
 <details><summary>Amendment history</summary>
 
-- Section 390(1)(c): amended, on 23 October 2013, by [section 65(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698941) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 390(1)(c): amended, on 1 October 2014, by [section 99](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644527) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 390(2): amended, on 23 October 2013, by [section 65(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698941) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
@@ -11357,7 +11409,7 @@ may at any reasonable time go on board any ship, or enter any building or place,
 
 #### 457 Additional powers
 
-(1) A person lawfully exercising the powers conferred by [section 453](#DLM338876)  may make or take copies of any document or any information recorded or stored in a computer or other device, and for that purpose may take possession of and remove any document, tape, or disk from the place where it is kept for such period of time as is reasonable in the circumstances, or may require a person to reproduce, or assist the person duly authorised by the Director to reproduce, in usable form, information recorded or stored in a computer or other device.
+(1) A person lawfully exercising the powers conferred by [section 453](#DLM338876) may make or take copies of any document or any information recorded or stored in a computer or other device, and for that purpose may take possession of and remove any document, tape, or disk from the place where it is kept for such period of time as is reasonable in the circumstances, or may require a person to reproduce, or assist the person duly authorised by the Director to reproduce, in usable form, information recorded or stored in a computer or other device.
 
 (2) *\[Repealed\]*
 
@@ -14181,13 +14233,9 @@ see section 2
 
 see section 2
 
-<a id="DLM5696900"></a>
-
 #### 1 Title
 
 This Act is the [Maritime Transport Amendment Act 2013](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698442).
-
-<a id="DLM5696901"></a>
 
 #### 2 Commencement
 
@@ -14200,8 +14248,6 @@ This Act is the [Maritime Transport Amendment Act 2013](../2013/84-maritime-tran
 This Act amends the Maritime Transport Act 1994 (the **principal Act**).
 
 ### Transitional and savings provisions
-
-<a id="DLM5696905"></a>
 
 #### 87 Savings provisions relating to Local Government Act 1974
 
@@ -14230,13 +14276,9 @@ This Act amends the Maritime Transport Act 1994 (the **principal Act**).
 - (q) Local Government (Infringement Fees for Offences: Waikato Regional Council Navigation Safety Bylaw) Regulations 2006:
 - (r) Local Government (Infringement Fees for Offences: Wellington Regional Navigation and Safety Bylaws) Regulations 2006.
 
-<a id="DLM5696906"></a>
-
 #### 88 Conflicts between existing navigation bylaws and existing maritime rules
 
 Any provision in a navigation bylaw that was made under Part 43 of the Local Government Act 1974 and that was in force at the time of the repeal of that Part by section 85 ceases to have effect to the extent that it is inconsistent with the Maritime Transport Act 1994, or regulations or rules made under that Act.
-
-<a id="DLM5696907"></a>
 
 #### 89 Marine Safety Charges Regulations 2000
 
