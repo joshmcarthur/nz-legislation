@@ -10,9 +10,9 @@ gazetted: "2001-07-26"
 
 # Fisheries (Reporting) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/188/en/2013-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/188/en/2014-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2013
+**Version as at:** 1 October 2014
 
 Silvia Cartwright, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 23rd day of July 2001
 
 Present:<br>The Right Hon Helen Clark presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -56,6 +56,8 @@ These regulations come into force on 1 October 2001.
 
 **additional landed state**, in the case of fish landed in 2 or more states, means a landed state other than the principal landed state of the fish
 
+**artificially attached** has the same meaning as in [regulation 3](253-fisheries-commercial-fishing-regulations-2001.md#DLM76412) of the Fisheries (Commercial Fishing) Regulations 2001
+
 **audit trail** means the ability to trace the species, state, and weight of fish product through the relevant systems of a licensed fish receiver or person acting as an agent of a licensed fish receiver
 
 **auditor** means an auditor appointed under [regulation 21](#DLM61871)
@@ -71,16 +73,6 @@ These regulations come into force on 1 October 2001.
 - (a) fish or fish product is landed; or
 - (b) fish or fish product is held at the time of landing
 
-**dried fins**, in relation to blue shark, mako shark, or porbeagle shark, means the state in which—
-
-- (a) the head, body, and all internal organs, except the pectoral fins, dorsal fin, and lower lobe of the caudal fin, have been removed; and
-- (b) the pectoral fins, dorsal fin, and lower lobe of the caudal fin have been dried or otherwise processed
-
-**dried shark fins by-product**, in relation to blue shark, mako shark, or porbeagle shark, means the additional landed state in which the pectoral fins, dorsal fins, or caudal fins—
-
-- (a) have been landed after drying or other processing; and
-- (b) have a moisture content not exceeding 18% by weight
-
 **fish** includes all fin fish, shellfish, aquatic life, and seaweed
 
 **fish meal by-product** means the state in which offcuts and offal from whole fish have been rendered or cooked into a dried form
@@ -89,9 +81,9 @@ These regulations come into force on 1 October 2001.
 
 **fisher identification number** means the client number allocated to a person
 
-**fishing gear** has the meaning set out in the Fisheries (Commercial Fishing) Regulations 2001
+**fishing gear** has the meaning set out in the [Fisheries (Commercial Fishing) Regulations 2001](253-fisheries-commercial-fishing-regulations-2001.md#DLM76406)
 
-**fishing method** has the meaning set out in the Fisheries (Commercial Fishing) Regulations 2001
+**fishing method** has the meaning set out in the [Fisheries (Commercial Fishing) Regulations 2001](253-fisheries-commercial-fishing-regulations-2001.md#DLM76406)
 
 **fishing trip** or **trip** means any period in which fish are taken from, or transferred aboard, a vessel, being a period that—
 
@@ -156,6 +148,8 @@ These regulations come into force on 1 October 2001.
 - (a) the head has been retained after the flesh has been dressed; and
 - (b) the flesh, with the skin still attached from immediately behind the head, has been retained
 
+**naturally attached** has the same meaning as in [regulation 3](253-fisheries-commercial-fishing-regulations-2001.md#DLM76412) of the Fisheries (Commercial Fishing) Regulations 2001
+
 **non-fish species** means the species listed in [Part 2A](#DLM1650368)or [2B](#DLM1650370) of Schedule 3
 
 **offal** means the state in which the head and body of a fish, except the contents of the gut cavity (including the gills), have been removed
@@ -191,12 +185,12 @@ These regulations come into force on 1 October 2001.
 
 **return** means any return or report of a kind set out in [regulation 4](#DLM61812)
 
-**shark fins**, in the case of fish landed in more than 1 state, means,—
+**shark fins**, in relation to any species of shark, means all primary fins associated with that shark
 
-- (a) in relation to all spiny dogfish species, the state in which the pectoral fins and caudal (tail) fin have been landed:
-- (b) in relation to school shark, the state in which the pectoral fins and dorsal fins and either the caudal (tail) fin or the bottom lobe of the caudal (tail) fin have been landed:
-- (c) in relation to rig, ghost shark, sixgill shark, sevengill shark, and elephant fish, the state in which the pectoral fins and anterior dorsal fins have been landed:
-- (d) in relation to black shark, blue shark, whaler shark, mako shark, porbeagle shark, and basking shark, the state in which the pectoral fins, dorsal fins, and caudal (tail) fins have been landed
+**shark fins attached** means,—
+
+- (a) in relation to blue shark, the state in which the trunk is processed to the dressed state and the fins are artificially attached:
+- (b) in relation to any other species of shark, the state in which the trunk is processed to the headed and gutted state and the fins are naturally attached
 
 **sounds** or **swim bladders** means the state in which the head, body, and all internal organs of a fish, except the swim bladders, have been removed
 
@@ -219,13 +213,6 @@ These regulations come into force on 1 October 2001.
 - (a) in the case of a New Zealand fishing vessel or fish carrier, the registration number stated in the certificate of registration of that vessel:
 - (b) in the case of a foreign fishing vessel, the international call sign of that vessel
 
-**wet fins** in relation to blue shark, mako shark, or porbeagle shark, means the state in which—
-
-- (a) the head, body, and all internal organs, except the pectoral fins, dorsal fin, and lower lobe of the caudal fin, have been removed; and
-- (b) no drying or other processing of the pectoral fins, dorsal fin, or lower lobe of the caudal fin has occurred
-
-**wet shark fins by-product**, in relation to blue shark, mako shark, or porbeagle shark, means the additional landed state in which the pectoral fins, dorsal fins, or caudal fins have been landed before drying or other processing
-
 **wharf sale** means a sale or other disposition of fish by a commercial fisher to which [section 191(2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398383) of the Act applies
 
 **wings**, in relation to squid, means the state in which the head, mantle, tentacles, and all internal organs, except the mantle wings, have been removed.
@@ -237,7 +224,7 @@ These regulations come into force on 1 October 2001.
 - (c) be referred to and entered on a return as “end of year” if paragraph (b)(iii) of the definition of the term applies:
 - (d) be referred to and entered on a return as, respectively, “registration cancelled” or “vessel re-registered” if paragraph (b)(iv) of the definition of the term applies.
 
-(3) In these regulations, unless the context otherwise requires, terms used to describe any fishing gear or fishing method have the same meaning as in the Fisheries (Commercial Fishing) Regulations 2001.
+(3) In these regulations, unless the context otherwise requires, terms used to describe any fishing gear or fishing method have the same meaning as in the [Fisheries (Commercial Fishing) Regulations 2001](253-fisheries-commercial-fishing-regulations-2001.md#DLM76406).
 
 (4) A landed state that is specified in the first column of [Part 3](#DLM64807) of Schedule 3 has the same meaning as in a notice given by the chief executive under [section 188(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398372) of the Act, if the landed state—
 
@@ -246,8 +233,9 @@ These regulations come into force on 1 October 2001.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3(1) **dried fins**: inserted, on 1 October 2004, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
-- Regulation 3(1) **dried shark fins by-product**: inserted, on 1 October 2004, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
+- Regulation 3(1) **artificially attached**: inserted, on 1 October 2014, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/280-fisheries-reporting-amendment-regulations-2014.md) of the Fisheries (Reporting) Amendment Regulations 2014 (LI 2014/280).
+- Regulation 3(1) **dried fins**: revoked, on 1 October 2014, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/280-fisheries-reporting-amendment-regulations-2014.md) of the Fisheries (Reporting) Amendment Regulations 2014 (LI 2014/280).
+- Regulation 3(1) **dried shark fins by-product**: revoked, on 1 October 2014, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/280-fisheries-reporting-amendment-regulations-2014.md) of the Fisheries (Reporting) Amendment Regulations 2014 (LI 2014/280).
 - Regulation 3(1) **fishing gear**: amended, on 1 October 2001, pursuant to [regulation 86](253-fisheries-commercial-fishing-regulations-2001.md#DLM78079) of the Fisheries (Commercial Fishing) Regulations 2001 (SR 2001/253).
 - Regulation 3(1) **fishing method**: amended, on 1 October 2001, pursuant to [regulation 86](253-fisheries-commercial-fishing-regulations-2001.md#DLM78079) of the Fisheries (Commercial Fishing) Regulations 2001 (SR 2001/253).
 - Regulation 3(1) **green-lipped mussel spat**: inserted, on 1 October 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
@@ -258,14 +246,16 @@ These regulations come into force on 1 October 2001.
 - Regulation 3(1) **landing** paragraph (b): amended, on 13 December 2001, by [regulation 3(3)](344-fisheries-reporting-offences-and-other-matters-amendment-regulations-no-2-2001.md#DLM92658) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations (No 2) 2001 (SR 2001/344).
 - Regulation 3(1) **landing** paragraph (b)(iii): amended, on 1 June 2009, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
 - Regulation 3(1) **landing** paragraph (c): added, on 13 December 2001, by [regulation 3(4)](344-fisheries-reporting-offences-and-other-matters-amendment-regulations-no-2-2001.md#DLM92658) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations (No 2) 2001 (SR 2001/344).
+- Regulation 3(1) **naturally attached**: inserted, on 1 October 2014, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/280-fisheries-reporting-amendment-regulations-2014.md) of the Fisheries (Reporting) Amendment Regulations 2014 (LI 2014/280).
 - Regulation 3(1) **non-fish species**: inserted, on 1 October 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
 - Regulation 3(1) **point of landing** paragraph (b)(v): added, on 1 October 2001, by [regulation 3(3)](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79634) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
 - Regulation 3(1) **protected fish species**: inserted, on 1 October 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
-- Regulation 3(1) **shark fins** paragraph (d): amended, on 1 April 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/50-fisheries-reporting-amendment-regulations-no-2-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2007 (SR 2007/50).
+- Regulation 3(1) **shark fins**: replaced, on 1 October 2014, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/280-fisheries-reporting-amendment-regulations-2014.md) of the Fisheries (Reporting) Amendment Regulations 2014 (LI 2014/280).
+- Regulation 3(1) **shark fins attached**: inserted, on 1 October 2014, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/280-fisheries-reporting-amendment-regulations-2014.md) of the Fisheries (Reporting) Amendment Regulations 2014 (LI 2014/280).
 - Regulation 3(1) **species** second definition: revoked, on 1 June 2009, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
 - Regulation 3(1) **species**: inserted, on 1 October 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
-- Regulation 3(1) **wet fins**: inserted, on 1 October 2004, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
-- Regulation 3(1) **wet shark fins by-product**: inserted, on 1 October 2004, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
+- Regulation 3(1) **wet fins**: revoked, on 1 October 2014, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/280-fisheries-reporting-amendment-regulations-2014.md) of the Fisheries (Reporting) Amendment Regulations 2014 (LI 2014/280).
+- Regulation 3(1) **wet shark fins by-product**: revoked, on 1 October 2014, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/280-fisheries-reporting-amendment-regulations-2014.md) of the Fisheries (Reporting) Amendment Regulations 2014 (LI 2014/280).
 - Regulation 3(3): amended, on 1 June 2009, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
 - Regulation 3(4): added, on 1 October 2006, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
 
@@ -1291,7 +1281,7 @@ A person who is required by these regulations to provide a return or who has cus
 
 Unless the chief executive otherwise notifies the person who is required to complete the return in writing, if there is required to be entered on a return—
 
-- (a) any fishstock to which the return relates, the person completing the return must enter the appropriate fishstock code stated in table 1 (or, in the case of freshwater eels, in table 11, or, in the case of green-lipped mussel and green-lipped mussel spat, in table 17, or, in the case of oreos, in table 21) in [Part 1](#DLM62961) of Schedule 3 for the species or class of fish taken, the area in which the fish were taken (except in the case of offal), and, if appropriate, the fishing method by which the fish were taken:
+- (a) any fishstock to which the return relates, the person completing the return must enter the appropriate fishstock code stated in table 1 (or, in the case of freshwater eels, in [table 11](#DLM1908027), or, in the case of green-lipped mussel and green-lipped mussel spat, in [table 17](#DLM1908039), or, in the case of oreos, in [table 21](#DLM1908047)) in [Part 1](#DLM62961) of Schedule 3 for the species or class of fish taken, the area in which the fish were taken (except in the case of offal), and, if appropriate, the fishing method by which the fish were taken:
 - (b) any fish, non-fish, or protected fish species to which the return relates, the person completing the return must enter the appropriate code stated for the species in [Part 2](#DLM63866), [2A](#DLM1650368), [2B](#DLM1650370), or [2C](#DLM1650372) of Schedule 3:
 - (c) any statistical area in which any fishing method or fishing gear is or was being used to take any species of fish, the person completing the return must enter—
   - (i) the appropriate statistical area code determined in accordance with, and by reference to, the maps referred to in [regulation 38](#DLM62902); or
@@ -2780,7 +2770,7 @@ The quota management areas referred to by name and reference number in this tabl
 
 ##### Spiny (red) rock lobster area reference numbers for purposes of table 1
 
-The quota management areas referred to by name and reference number in this table are the quota management areas described in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM401418) of Schedule 1 of the Fisheries Act 1996 for spiny rock lobsters.
+The quota management areas referred to by name and reference number in this table are the quota management areas described in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Fisheries Act 1996 for spiny rock lobsters.
 
 | **Quota management area name** | **Reference number** | **Area reference number used in fishstock code** |
 | --- | --- | --- |
@@ -2823,7 +2813,7 @@ The quota management areas and methods of taking squid referred to in this table
 The areas referred to by name in this table are the quota management areas or fisheries defined,—
 
 - (a) in the case of the Coromandel scallop fishery, in [regulation 2](../1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md#DLM105102) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986:
-- (b) in the case of the Northland scallop fishery and the Southern scallop fishery, in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM401418) of Schedule 1 of the Fisheries Act 1996 for scallops:
+- (b) in the case of the Northland scallop fishery and the Southern scallop fishery, in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Fisheries Act 1996 for scallops:
 - (c) in the case of the Chatham Island scallop fishery, in [Schedule 3](318-fisheries-declaration-of-new-stock-subject-to-quota-management-system-notice.md#DLM89591) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2001:
 - (d) in all other cases [Schedule 5](../2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM312119) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2005.
 
@@ -2860,7 +2850,7 @@ The areas referred to by name in this table are the quota management areas or fi
 The areas referred to by name in this table are the quota management areas or fisheries defined,—
 
 - (a) in the case of the Foveaux Strait dredge oyster fishery, in [regulation 2](../1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md#DLM111068) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986:
-- (b) in the case of the Nelson/Marlborough dredge oyster fishery, in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM401418) of Schedule 1 of the Fisheries Act 1996 for dredge oysters:
+- (b) in the case of the Nelson/Marlborough dredge oyster fishery, in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Fisheries Act 1996 for dredge oysters:
 - (c) in all other cases, in [Schedule 3](../2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM312107) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2005.
 
 | **Area name** | **Area reference number used in fishstock code** |
@@ -2888,7 +2878,7 @@ The areas referred to by name in this table are the quota management areas or fi
 
 ##### Southern blue whiting reference numbers for purposes of table 1
 
-The quota management areas referred to by name and reference number in this table are the quota management areas described in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM401418) of Schedule 1 of the Fisheries Act 1996.
+The quota management areas referred to by name and reference number in this table are the quota management areas described in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Fisheries Act 1996.
 
 | **Quota management area name** | **Reference number** | **Area reference number used in fishstock code** |
 | --- | --- | --- |
@@ -2922,7 +2912,7 @@ The quota management areas referred to by name and reference number in this tabl
   **MHR** means the monthly harvest returns required to be in [form 3](#DLM62932) of Schedule 2.
 
 - 3 In this table, the quota management areas are those defined in—
-  - (a) [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM401418) of Schedule 1 of the Fisheries Act 1996:
+  - (a) [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Fisheries Act 1996:
   - (b) [Schedule 1](../2002/349-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM166063) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2002:
   - (c) [Schedule 2](../2003/277-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM216831) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2003.
 
@@ -3111,7 +3101,7 @@ The areas referred to by name in this table are the quota management areas descr
   **MHR** means the monthly harvest returns required to be in [form 3](#DLM62932) of Schedule 2.
 
 - 3 In this table, the quota management areas are those defined in—
-  - (a) [Part 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401197) of Schedule 1 of the Fisheries Act 1996:
+  - (a) [Part 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209636) of Schedule 1 of the Fisheries Act 1996:
   - (b) [Schedule 3](../2003/277-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM216836) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2003.
 - 4 The fishstock code MSP is to be used only for those green-lipped mussel stocks for which a ratio has been set under [section 188A](../../../act/public/1996/88-fisheries-act-1996.md#DLM398375) of the Fisheries Act 1996.
 
@@ -3892,7 +3882,6 @@ The areas referred to by name in this table are the quota management areas descr
 | Tailed (scampi) | SCT |
 | Tailed (rock lobster) | RLT |
 | Tentacles | TEN |
-| Fins | FIN |
 | Livers | LIV |
 | Minced, skin-off fillets | MKF |
 | Minced, headed and gutted | MGU |
@@ -3900,18 +3889,19 @@ The areas referred to by name in this table are the quota management areas descr
 | Gilled and gutted tail on | GGO |
 | Gilled and gutted tail off | GGT |
 | Shucked and shelled | SHU |
-| Dried fins | FID |
-| Wet fins | FIW |
+| Shark fins attached | SFA |
 | Wings (rays and skates) | WRS |
 | Crab legs | LEG |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 Part 3 Fins: revoked, on 1 October 2014, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/280-fisheries-reporting-amendment-regulations-2014.md) of the Fisheries (Reporting) Amendment Regulations 2014 (LI 2014/280).
 - Schedule 3 Part 3 Gilled and gutted: revoked, on 2 October 2003, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221).
 - Schedule 3 Part 3 Gilled and gutted tail on: inserted, on 2 October 2003, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221).
 - Schedule 3 Part 3 Gilled and gutted tail off: inserted, on 2 October 2003, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221).
-- Schedule 3 Part 3 Dried fins: added, on 1 October 2004, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
-- Schedule 3 Part 3 Wet fins: added, on 1 October 2004, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
+- Schedule 3 Part 3 Dried fins: revoked, on 1 October 2014, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/280-fisheries-reporting-amendment-regulations-2014.md) of the Fisheries (Reporting) Amendment Regulations 2014 (LI 2014/280).
+- Schedule 3 Part 3 Wet fins: revoked, on 1 October 2014, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/280-fisheries-reporting-amendment-regulations-2014.md) of the Fisheries (Reporting) Amendment Regulations 2014 (LI 2014/280).
+- Schedule 3 Part 3 Shark fins attached: inserted, on 1 October 2014, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/280-fisheries-reporting-amendment-regulations-2014.md) of the Fisheries (Reporting) Amendment Regulations 2014 (LI 2014/280).
 - Schedule 3 Part 3 Wings (rays and skates): added, on 1 October 2006, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
 - Schedule 3 Part 3 Crab legs: added, on 1 April 2008, by [regulation 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
 
@@ -3941,13 +3931,11 @@ The areas referred to by name in this table are the quota management areas descr
 | Oil | OIL |
 | Tentacles by-product | TNB |
 | Gut by-product | GBP |
-| Wet shark fins by-product | WSB |
-| Dried shark fins by-product | DSB |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 4 Wet shark fins by-product: added, on 1 October 2004, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
-- Schedule 3 Part 4 Dried shark fins by-product: added, on 1 October 2004, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
+- Schedule 3 Part 4 Wet shark fins by-product: revoked, on 1 October 2014, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/280-fisheries-reporting-amendment-regulations-2014.md) of the Fisheries (Reporting) Amendment Regulations 2014 (LI 2014/280).
+- Schedule 3 Part 4 Dried shark fins by-product: revoked, on 1 October 2014, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/280-fisheries-reporting-amendment-regulations-2014.md) of the Fisheries (Reporting) Amendment Regulations 2014 (LI 2014/280).
 
 </details>
 
@@ -3999,11 +3987,14 @@ The areas referred to by name in this table are the quota management areas descr
 | Fish or fish product placed in a holding receptacle in New Zealand fisheries waters | P |
 | Fish or fish product placed in a holding receptacle on land | Q |
 | Fish of the species or classes subject to the quota management system established under [Part 4](../../../act/public/1996/88-fisheries-act-1996.md#DLM395527) of the Act that are listed in [Part 6A](#DLM64825) of this schedule and are returned to the water | M |
-| Fish of the species or classes subject to the quota management system established under [Part 4](../../../act/public/1996/88-fisheries-act-1996.md#DLM395527) of the Act that are—<br>- (a) listed in [Schedule 6](../../../act/public/1996/88-fisheries-act-1996.md#DLM401761) of the Act; and<br>- (b) not listed in [Part 6A](#DLM64825) of this schedule; and<br>- (c) returned to the water in accordance with the requirements set out for the relevant species or class of fish in [Schedule 6](../../../act/public/1996/88-fisheries-act-1996.md#DLM401761) of the Act | X |
+| Fish of the species or classes subject to the quota management system established under [Part 4](../../../act/public/1996/88-fisheries-act-1996.md#DLM395527) of the Act that are—<br>- (a) listed in [Schedule 6](../../../act/public/1996/88-fisheries-act-1996.md#DLM401761) of the Act; and<br>- (b) not listed in [Part 6A](#DLM64825) or [Part 6B](#DLM6279704) of this schedule; and<br>- (c) returned to the water in accordance with the requirements set out for the relevant species or class of fish in [Schedule 6](../../../act/public/1996/88-fisheries-act-1996.md#DLM401761) of the Act | X |
+| Fish of the species or classes subject to the quota management system established under [Part 4](../../../act/public/1996/88-fisheries-act-1996.md#DLM395527) of the Act that are listed in [Part 6B](#DLM6279704) of this schedule and are returned to the water dead or near-dead in accordance with the requirements set out for the relevant species or class of fish in [Schedule 6](../../../act/public/1996/88-fisheries-act-1996.md#DLM401761) of the Act | Z |
 | Fish or fish products of the species or classes of fish subject to the quota management system established under [Part 4](../../../act/public/1996/88-fisheries-act-1996.md#DLM395527) of the Act that are returned to, or abandoned in, the sea in accordance with the requirements set out in [section 72(5)(c)(i) to (iii)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396514) of the Act | J |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 Part 6: amended, on 1 October 2014, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/280-fisheries-reporting-amendment-regulations-2014.md) of the Fisheries (Reporting) Amendment Regulations 2014 (LI 2014/280).
+- Schedule 3 Part 6: amended, on 1 October 2014, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/280-fisheries-reporting-amendment-regulations-2014.md) of the Fisheries (Reporting) Amendment Regulations 2014 (LI 2014/280).
 - Schedule 3 Part 6: amended, on 1 October 2013, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/329-fisheries-reporting-amendment-regulations-2013.md) of the Fisheries (Reporting) Amendment Regulations 2013 (SR 2013/329).
 - Schedule 3 Part 6: amended, on 1 October 2013, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/329-fisheries-reporting-amendment-regulations-2013.md) of the Fisheries (Reporting) Amendment Regulations 2013 (SR 2013/329).
 - Schedule 3 Part 6: amended, on 1 October 2013, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/329-fisheries-reporting-amendment-regulations-2013.md) of the Fisheries (Reporting) Amendment Regulations 2013 (SR 2013/329).
@@ -4026,6 +4017,22 @@ The areas referred to by name in this table are the quota management areas descr
 | **Common name** | **Scientific name** |
 | --- | --- |
 | Spiny dogfish | *Squalus acanthias* |
+
+<a id="DLM6279704"></a>
+
+### Part 6B Species and status of fish returned to the sea for which destination type code Z must be used
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 6B: inserted, on 1 October 2014, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/280-fisheries-reporting-amendment-regulations-2014.md) of the Fisheries (Reporting) Amendment Regulations 2014 (LI 2014/280).
+
+</details>
+
+| **Common name** | **Scientific name** | **Status of fish** |
+| --- | --- | --- |
+| Blue shark | *Prionace glauca* | Dead or near-dead |
+| Mako shark | *Isurus oxyrinchus* | Dead or near-dead |
+| Porbeagle shark | *Lamna nasus* | Dead or near-dead |
 
 <a id="DLM64828"></a>
 
@@ -4113,7 +4120,7 @@ The areas referred to by name in this table are the quota management areas descr
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 26 July 2001.
 
@@ -4125,13 +4132,15 @@ This is a reprint of the Fisheries (Reporting) Regulations 2001 that incorporate
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Reporting) Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/280-fisheries-reporting-amendment-regulations-2014.md) (LI 2014/280)
 
 [Fisheries (Reporting) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/329-fisheries-reporting-amendment-regulations-2013.md) (SR 2013/329)
 
@@ -4154,8 +4163,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011
 [Fisheries (Reporting) Amendment Regulations (No 4) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) (SR 2007/247)
 
 [Fisheries (Reporting) Amendment Regulations (No 3) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/176-fisheries-reporting-amendment-regulations-no-3-2007.md) (SR 2007/176)
-
-[Fisheries (Reporting) Amendment Regulations (No 2) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/50-fisheries-reporting-amendment-regulations-no-2-2007.md) (SR 2007/50)
 
 [Fisheries (Reporting) Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) (SR 2007/34)
 
