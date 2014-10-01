@@ -9,19 +9,19 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2014-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2014
+**Version as at:** 1 October 2014
 
 **Assent:** 13 August 1996
 
 **Commencement:** see section 1(2)–(3)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-Sections 56 and 57 of this Act are administered by the Overseas Investment Office, the rest of the Act is administered by the Ministry for Primary Industries.
+Sections 56 to 57J are administered by the Overseas Investment Office, the rest of this Act is administered by the Ministry for Primary Industries.
 
 An Act—
 
@@ -13852,7 +13852,7 @@ Every consent granted under [section 28W(3)](https://github.com/joshmcarthur/nz-
 - (b) *\[Repealed\]*
 - (c) any reference in the sections referred to in subsection (1) to quota shares shall be read as referring to individual transferable quota, provisional individual transferable quota, or both, as the case may be:
 - (d) any reference in the sections referred to in subsection (1) to the Registrar of Quota shall be read as a reference to the chief executive, and every reference to the Register of Quota shall be read as a reference to the registers maintained under [section 28P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, in each case until [Part 8](#DLM397619) comes into force:
-- (e) the references in [sections 35(6)](#DLM395930) and [39(2)](#DLM395957)  to the quota weight equivalent of 80 000 000 shares shall be read as references to 80% of the total allowable commercial catch:
+- (e) the references in [sections 35(6)](#DLM395930) and [39(2)](#DLM395957) to the quota weight equivalent of 80 000 000 shares shall be read as references to 80% of the total allowable commercial catch:
 - (f) the reference in [section 44(1)](#DLM395969) to 20 000 000 shares of individual transferable quota shall be read as a reference to an amount of individual transferable quota equivalent to 20% of the total allowable commercial catch:
 - (fa) the reference in [section 44(3)(a)](#DLM395969) to 80 000 000 quota shares must be read as a reference to an amount of quota equivalent to 80% of the total allowable commercial catch:
 - (g) the reference in [section 46](#DLM395982) to levies payable under [Part 14](#DLM399327) or to deemed value amounts shall be read as references to levies payable under the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) and to deemed values demanded under [section 28ZD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, respectively, until the commencement of Part 14 or [Part 4](#DLM395527), as the case may be:
@@ -16521,7 +16521,7 @@ SFE17
 | **Stock** | **Area** | **Requirements** |
 | --- | --- | --- |
 | Bladder kelp (*Macrocystis pyrifera*) | All New Zealand fisheries waters | A commercial fisher may return bladder kelp to the waters from which it was taken if it was taken as the inevitable consequence of the taking of other fish, aquatic life, or seaweed in accordance with a current fishing permit. |
-| Blue shark (*Prionace glauca*) | All New Zealand fisheries waters | A commercial fisher may return any blue shark to the waters from which it was taken if—<br>- (a) that blue shark is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the blue shark is taken. |
+| Blue shark (*Prionace glauca*) | All New Zealand fisheries waters | A commercial fisher may return any blue shark to the waters from which it was taken—<br>- (a) live, if the blue shark is likely to survive on return and the return takes place as soon as practicable after the blue shark was taken; or<br>- (b) dead or near-dead, if paragraph (a) does not apply.<br>For the purposes of paragraph (b) of this requirement, **near-dead** means unlikely to survive on return. |
 | Chatham Islands scallops (*Pecten novaezelandiae*) | Chatham Islands scallop fishery | A commercial fisher must immediately return a Chatham Islands scallop to the waters from which it was taken if the scallop is taken—<br>- (a) during any closed season in the Chatham Islands scallop fishery; or<br>- (b) in any area in which the taking of Chatham Islands scallops is, at that time, prohibited. |
 | Cockle (*Austrovenus stutchburyi*) | All New Zealand fisheries waters except fisheries management area 10 | A commercial fisher may return any cockle to the waters from which it is taken if—<br>- (a) the cockle is likely to survive the return; and<br>- (b) the return takes place as soon as practicable after the cockle is taken. |
 | Coromandel scallops (*Pecten novaezelandiae*) | Coromandel scallop fishery | A commercial fisher must immediately return a Coromandel scallop to the waters from which it was taken if the scallop is taken—<br>- (a) during any closed season in the Coromandel scallop fishery; or<br>- (b) in any area in which the taking of Coromandel scallops is, at that time, prohibited. |
@@ -16533,12 +16533,12 @@ SFE17
 | Kina (*Evechinus chloroticus*) | All New Zealand fisheries waters | A commercial fisher may return kina to the waters from which it was taken if the kina—<br>- (a) is taken by hand-gathering; and<br>- (b) is likely to survive on return. |
 | Kingfish (*Seriola lalandi*) | All New Zealand fisheries waters | A commercial fisher may return a kingfish of legal size to the waters from which it was taken if that fish—<br>- (a) is not taken by the method of set netting; and<br>- (b) is likely to survive; and<br>- (c) is returned to the same waters from which it was taken; and<br>- (d) is returned as soon as practicable; and<br>- (e) is recorded and reported on catch effort landing returns using an appropriate code. |
 | Knobbed whelk (*Austrofusus glans*) | Quota management areas KWH1, KWH2, KWH3, KWH4, KWH5, KWH6, KWH7A, KWH7B, KWH8, and KWH9 | A commercial fisher may return any knobbed whelk to the waters from which it was taken if—<br>- (a) the knobbed whelk is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the knobbed whelk is taken. |
-| Mako shark (*Isurus oxyrinchus*) | All New Zealand fisheries waters | A commercial fisher may return any mako shark to the waters from which it was taken if—<br>- (a) that mako shark is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the mako shark is taken. |
+| Mako shark (*Isurus oxyrinchus*) | All New Zealand fisheries waters | A commercial fisher may return any mako shark to the waters from which it was taken—<br>- (a) live, if the mako shark is likely to survive on return and the return takes place as soon as practicable after the mako shark was taken; or<br>- (b) dead or near-dead, if paragraph (a) does not apply.<br>For the purposes of paragraph (b) of this requirement, **near-dead** means unlikely to survive on return. |
 | Northern scallops (*Pecten novaezelandiae*) | Northland scallop fishery | A commercial fisher shall immediately return any Northland scallop to the waters from which it was taken if the scallop is taken—<br>- (a) during any closed season in the Northland scallop fishery; or<br>- (b) in any area in which the taking of northern scallops is, at the time, prohibited. |
 | Paddle crab (*Ovalipes catharus*) | All New Zealand fisheries waters | A commercial fisher may return any paddle crab to the waters from which it was taken if that paddle crab—<br>- (a) is taken using potting gear; and<br>- (b) is likely to survive; and<br>- (c) the return takes place as soon as practicable after the paddle crab is taken. |
 | Patagonian toothfish (*Dissostichus eleginoides*) | All New Zealand fisheries waters | A commercial fisher may return any Patagonian toothfish to the waters from which it was taken if—<br>- (a) the Patagonian toothfish is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the Patagonian toothfish is taken; and<br>- (c) in the case of a trawl-caught Patagonian toothfish, it is released only in the presence of an observer. |
 | Pipi (*Paphies australis*) | All New Zealand fisheries waters except fisheries management area 10 | A commercial fisher may return any pipi to the seabed from which it was taken if—<br>- (a) that pipi is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the pipi is taken. |
-| Porbeagle shark (*Lamna nasus*) | All New Zealand fisheries waters | A commercial fisher may return any porbeagle shark to the waters from which it was taken if—<br>- (a) that porbeagle shark is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the porbeagle shark is taken. |
+| Porbeagle shark (*Lamna nasus*) | All New Zealand fisheries waters | A commercial fisher may return any porbeagle shark to the waters from which it was taken—<br>- (a) live, if the porbeagle shark is likely to survive on return and the return takes place as soon as practicable after the porbeagle shark was taken; or<br>- (b) dead or near-dead, if paragraph (a) does not apply.<br>For the purposes of paragraph (b) of this requirement, **near-dead** means unlikely to survive on return. |
 | Prawn killer (*Ibacus alticrenatus*) | All New Zealand fisheries waters | A commercial fisher may return any prawn killer to the waters from which it was taken if—<br>- (a) that prawn killer is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the prawn killer is taken. |
 | Queen scallop (*Zygochlamys delicatula*) | All New Zealand fisheries waters | A commercial fisher may return any queen scallop to the waters from which it is taken if—<br>- (a) the queen scallop is likely to survive the return; and<br>- (b) the return takes place as soon as practicable after the queen scallop is taken. |
 | Rig (*Mustelus lenticulatus*) | All New Zealand fisheries waters | A commercial fisher may return any rig to the waters from which it was taken if—<br>- (a) the rig is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the rig is taken. |
@@ -16558,6 +16558,7 @@ SFE17
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6: amended, on 1 October 2014, by [clause 3](../../../secondary-legislation/pco-drafted/2014/281-fisheries-schedule-6-order-2014.md#DLM6240906) of the Fisheries (Schedule 6) Order 2014 (LI 2014/281).
 - Schedule 6: amended, on 3 January 2013, by [regulation 4](../../../secondary-legislation/pco-drafted/2012/353-fisheries-schedules-5a-and-6-order-2012.md#DLM4896346) of the Fisheries (Schedules 5A and 6) Order 2012 (SR 2012/353).
 - Schedule 6: amended, on 1 May 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/53-fisheries-schedule-6-order-2012.md#DLM4362137) of the Fisheries (Schedule 6) Order 2012 (SR 2012/53).
 - Schedule 6: amended, on 16 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/408-fisheries-schedule-6-order-2010.md#DLM3346806) of the Fisheries (Schedule 6) Order 2010 (SR 2010/408).
@@ -18807,6 +18808,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Schedule 6) Order 2014](../../../secondary-legislation/pco-drafted/2014/281-fisheries-schedule-6-order-2014.md#DLM6240900) (LI 2014/281)
 
 [Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794400) (2014 No 60)
 
