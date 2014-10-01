@@ -10,9 +10,9 @@ gazetted: "2009-08-06"
 
 # Health Practitioners (Election of Members of Nursing Council of New Zealand) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/211-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/211-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/211-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/211/en/2014-07-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/211-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/211-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/211-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/211/en/2014-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 July 2014
+**Version as at:** 1 October 2014
 
 Anand Satyanand, Governor-General
 
@@ -192,20 +192,6 @@ The returning officer must determine the voting method to be used at a prescribe
 
 #### 9C Written notices of election in September 2014 and about electronic notices and voting
 
-(1) The written notice of the election in September 2014 that is required to be given by the chief executive under [regulation 10](#DLM2118636) must be, or have been, sent by post to the last known postal address in New Zealand of each recipient.
-
-(2) The chief executive must send an additional written notice to the last known postal address in New Zealand of each of those recipients that—
-
-- (a) describes the effect of the provisions in these regulations that relate to giving notices by email or other electronic means and to electronic ballots and voting; and
-- (b) asks the recipient to provide an electronic address for the purposes of [regulation 9B](#DLM6209814), if he or she has not already provided one.
-
-(3) The additional written notice must be sent—
-
-- (a) as soon as practicable after the commencement of this regulation; but
-- (b) in any case, before the day of the election in September 2014.
-
-(4) This regulation is revoked on 1 October 2014.
-
 2014-10-01
 
 [Health Practitioners (Election of Members of Nursing Council of New Zealand) Regulations 2009](#DLM2221900)
@@ -214,9 +200,11 @@ Regulation 9C is revoked on 1 October 2014
 
 <details><summary>Amendment history</summary>
 
-- Regulation 9C: inserted, on 24 July 2014, by [regulation 6](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128117) of the Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014 (LI 2014/198).
+- Regulation 9C: revoked, on 1 October 2014, by regulation 9C(4).
 
 </details>
+
+*\[Revoked\]*
 
 ### Nominations, etc
 
@@ -804,3 +792,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Health Practitioners (Election of Members of Nursing Council of New Zealand) Amendment Regulations 2014](../2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md#DLM6128100) (LI 2014/198)
+
+Health Practitioners (Election of Members of Nursing Council of New Zealand) Regulations 2009 (SR 2009/211): [regulation 9C(4)](#DLM6209815)
