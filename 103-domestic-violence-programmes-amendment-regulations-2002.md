@@ -2,6 +2,7 @@
 title: "Domestic Violence (Programmes) Amendment Regulations 2002"
 work: "secondary-legislation/pco-drafted/2002/103"
 number: "SR 2002/103"
+made: "2002-04-22"
 gazetted: "2002-04-26"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2002-04-26"
 
 # Domestic Violence (Programmes) Amendment Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/103-domestic-violence-programmes-amendment-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/103-domestic-violence-programmes-amendment-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/103-domestic-violence-programmes-amendment-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/103/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/103-domestic-violence-programmes-amendment-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/103-domestic-violence-programmes-amendment-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/103-domestic-violence-programmes-amendment-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/103/en/2014-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 These regulations are administered in the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Domestic Violence (Programmes) Amendment Regulations 2002: revoked, on 1 October 2014, pursuant to [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/217-domestic-violence-programmes-regulations-revocation-order-2014.md) of the Domestic Violence (Programmes) Regulations Revocation Order 2014 (LI 2014/217).
+
+</details>
 
 Pursuant to section [127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), His Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -692,11 +703,25 @@ Clerk of the Executive Council.
 
 These regulations, which come into force on 1 May 2002,—
 
-- • remove the requirement for programme providers and approved agencies to seek renewals of their approvals, and provide that existing approvals (other than conditional approvals) continue in force indefinitely (unless cancelled under the regulations):
-- • replace the existing regional approval panels constituted under the principal regulations with 1 national approval panel:
-- • provide a greater role for the chief executive of the Department for Courts in assessing whether applications for approval under the principal regulations comply with the relevant criteria:
-- • make other changes intended to make the procedures for assessment of applications for approval as a programme provider or approved agency more effective and less time consuming.
+- remove the requirement for programme providers and approved agencies to seek renewals of their approvals, and provide that existing approvals (other than conditional approvals) continue in force indefinitely (unless cancelled under the regulations):
+- replace the existing regional approval panels constituted under the principal regulations with 1 national approval panel:
+- provide a greater role for the chief executive of the Department for Courts in assessing whether applications for approval under the principal regulations comply with the relevant criteria:
+- make other changes intended to make the procedures for assessment of applications for approval as a programme provider or approved agency more effective and less time consuming.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 26 April 2002.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Domestic Violence (Programmes) Amendment Regulations 2002 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Domestic Violence (Programmes) Regulations Revocation Order 2014 (LI 2014/217): [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/217-domestic-violence-programmes-regulations-revocation-order-2014.md)
