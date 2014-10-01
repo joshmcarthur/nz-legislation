@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2014-07-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2014-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 July 2014
+**Version as at:** 1 October 2014
 
 **Assent:** 20 December 1994
 
@@ -4596,7 +4596,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - (i) *\[Repealed\]*
 - (j) *\[Repealed\]*
 
-(1B) A natural person is not required to furnish a return of income for a tax year and will not receive an income statement from the Commissioner for the year if, in the corresponding income year, the person is a non-resident seasonal worker employed under the recognised seasonal employment scheme.
+(1B) A natural person is not required to furnish a return of income for a tax year and will not receive an income statement from the Commissioner for the year if, in the corresponding income year, the person is a non-resident seasonal worker.
 
 (2) Subsection (1) does not apply to a natural person who, in the tax year—
 
@@ -4710,6 +4710,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Section 33A(1)(i): repealed, on 7 March 2010, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 33A(1)(j): repealed (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by [section 146(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(1B): inserted (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by [section 146(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 33A(1B): amended, on 1 October 2014, by [section 154(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736240) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 33A(2): replaced, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by [section 61(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39078) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 33A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(2)(a): replaced (with effect on 1 April 2009), on 21 December 2010 (applying for 2009–10 and later income years), by [section 146(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
