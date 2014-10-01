@@ -10,9 +10,9 @@ gazetted: "1996-06-13"
 
 # Domestic Violence (General) Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/150/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/150/en/2014-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2012
+**Version as at:** 1 October 2014
 
 Michael Hardie Boys, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 10th day of June 1996
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -59,7 +59,7 @@ In these regulations, unless the context otherwise requires,—
 
 (3) No person (being a respondent or an associated respondent) who—
 
-- (a) is called before a court pursuant to [section 41A(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act; and
+- (a) is called before a court pursuant to [section 51O(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [51P(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act; and
 - (b) attends the court upon a summons issued under [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act—
 
 is entitled to fees or allowances or travelling expenses pursuant to this regulation, unless the court is satisfied that, in the special circumstances of the case, the payment of fees, allowances, and expenses, or any 1 or more of those things, is appropriate.
@@ -67,7 +67,7 @@ is entitled to fees or allowances or travelling expenses pursuant to this regula
 <details><summary>Amendment history</summary>
 
 - Regulation 3 heading: amended, on 3 August 2009, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/186-domestic-violence-general-amendment-regulations-2009.md) of the Domestic Violence (General) Amendment Regulations 2009 (SR 2009/186).
-- Regulation 3(3)(a): amended, on 3 August 2009, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/186-domestic-violence-general-amendment-regulations-2009.md) of the Domestic Violence (General) Amendment Regulations 2009 (SR 2009/186).
+- Regulation 3(3)(a): replaced, on 1 October 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) of the Domestic Violence (General) Amendment Regulations 2014 (LI 2014/216).
 
 </details>
 
@@ -113,12 +113,13 @@ is entitled to fees or allowances or travelling expenses pursuant to this regula
 (2) As soon as possible after complying with [section 124Q(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, the District Court must send to the Registrar of the Family Court,—
 
 - (a) if the person against whom the order is made has been served with a copy of the order, proof of service; and
-- (b) if the District Court has directed the person against whom the order is made to attend a specified programme, a copy of that direction; and
+- (b) if the District Court has made a direction under [section 51D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, a copy of that direction; and
 - (c) if requested by the Registrar of the Family Court, copies of any other specified information relating to the issue of the order (which may include a copy of the Police safety order).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5: added, on 1 July 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/121-domestic-violence-general-amendment-regulations-2010.md) of the Domestic Violence (General) Amendment Regulations 2010 (SR 2010/121).
+- Regulation 5(2)(b): replaced, on 1 October 2014, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) of the Domestic Violence (General) Amendment Regulations 2014 (LI 2014/216).
 
 </details>
 
@@ -525,7 +526,8 @@ This order protects the following person(s):
       - (A) that is reasonably necessary in any emergency; or
       - (B) that is permitted under any order or written agreement relating to the role of providing day-to-day care for, or access to, or contact with, or custody of, any minor; or
       - (C) that is permitted under any special condition of this protection order; or
-      - (D) that is necessary for the purposes of attending a family group conference under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+      - (D) that is necessary for the purposes of attending a family group conference under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
+      - (E) that is necessary for the purposes of attending a settlement conference convened under [section 46Q](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027393) of the Care of Children Act 2004.
 
   |  |
   | --- |
@@ -556,25 +558,20 @@ This order protects the following person(s):
 
 ###### Omit paragraph 4 if it does not apply.
 
-###### 4 Attendance at programme
+###### 4 Attendance at assessment and non-violence programme
 
-- The court directs \[*full name of respondent*\] to attend the following programme: \[*name of programme and programme provider*\].
-- The respondent must attend the programme—
-  - (\*(a) for \[*number*\] sessions per month.
-  - (\*(b) for 1 session per month and for any other session or sessions per month that the programme provider from time to time specifies.
-  - (\*(c) for the number of sessions per month that the programme provider from time to time specifies.
+The court directs \[*full name of respondent*\] to undertake an assessment and attend a non-violence programme.
 
-  |  |
-  | --- |
-  | \*Select the paragraph that applies. |
+The Registrar of the court will arrange for the respondent to be referred to a service provider, and the respondent must meet with the service provider so that the service provider may—
 
-- The respondent must attend the programme for the first time—
-  - (\*(a) on \[*date, time*\] at \[*place*\].
-  - (\*(b) on a date and at a time and place to be advised by the programme provider as soon as practicable.
+- (a) undertake an assessment of the respondent; and
+- (b) determine whether there is an appropriate non-violence programme for the respondent to attend.
 
-  |  |
-  | --- |
-  | \*Select the paragraph that applies. |
+If there is an appropriate non-violence programme for the respondent to attend, the service provider of that programme will settle with the respondent—
+
+- (a) the number of programme sessions that the respondent must attend; and
+- (b) the place, date, and time of the first programme session and all subsequent programme sessions that the respondent must attend; and
+- (c) any other terms of attendance.
 
 ###### Omit the following 2 headings and paragraphs if they do not apply.
 
@@ -633,11 +630,17 @@ The effect of this condition is that any firearms licence held by you is automat
 
 If you do not surrender to a member of the Police all weapons in your possession or under your control, and your firearms licence, within 24 hours after being served with this order, or on demand made by a constable, the Police may use their powers under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) to enter your property without warrant and search for and seize the weapons. You may also be prosecuted for failing to comply with this order (*see* below).
 
-###### Objection to direction to attend programme
+###### \*Objection to direction to attend assessment and non-violence programme
 
-The court has directed you to attend a programme. You have 5 days after you have been served with this order to notify the Family Court at \[*place*\] if you object to that direction.
+The court has directed you to undertake an assessment and attend a non-violence programme.
 
-If you do not make an objection within the 5-day period, and then fail to attend programme sessions, you may be prosecuted for failing to comply with this order (*see* below).
+You have 10 working days after you have been served with this order to notify the Family Court at \[*place*\] if you object to that direction.
+
+If you do not make an objection within that period, and then fail without reasonable excuse to comply with the direction, you may be prosecuted. (*See* **Consequences of failing to comply with direction** below.)
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
 
 ###### Prohibition on contact with protected person
 
@@ -649,14 +652,24 @@ The protected person may withdraw that consent at any time. If that happens (and
 
 Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
 
+###### \*Notification of safety concerns for protected persons
+
+If, following an assessment, or at any time during your attendance at a non-violence programme, a service provider has concerns about the safety of a protected person, the service provider must without delay notify the Registrar of the court about those concerns.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
 ###### Modification or discharge of this order
 
 You or a protected person may apply to a Family Court at any time—
 
 - (a) for the modification or discharge of the standard condition relating to weapons. (The Family Court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
 - (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
-- (c) for the variation or discharge of a direction to attend a programme, or for that direction to be made:
+- (c) *\[Revoked\]*
 - (d) for this order to be discharged.
+
+You or the applicant may apply to the Family Court for a variation or discharge of a direction to undertake an assessment and attend a non-violence programme, or for such a direction to be made.
 
 ###### Consequences of breach of this order
 
@@ -667,15 +680,19 @@ You commit an offence if you breach the order by—
 
 You have a defence to proceedings for this offence if you can prove that you had a reasonable excuse for breaching the order.
 
-The maximum penalty for this offence is 2 years' imprisonment.
+The maximum penalty for this offence is 3 years’ imprisonment.
 
 If a constable has good cause to suspect that you have breached this order, you may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
 
-###### Consequences of failing to comply with direction
+###### \*Consequences of failing to comply with direction
 
-You commit an offence if, without reasonable excuse, you fail on any occasion to comply with a direction to attend a programme.
+You commit an offence if, without reasonable excuse, you fail on any occasion to comply with a direction to undertake an assessment and attend a non-violence programme.
 
-The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000.
+The maximum penalty for this offence is 6 months’ imprisonment or a fine not exceeding $5,000.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
 
 ###### Advice
 
@@ -730,11 +747,11 @@ Note that the special conditions of this order may specify who is entitled to co
 
 The effect of this condition is that any firearms licence held by the respondent is automatically suspended as soon as this order is made. If the order becomes final, the licence is automatically revoked. However, this condition may be modified or discharged by the Family Court (*see* below).
 
-###### Attendance at programme
+###### Attendance at safety programme
 
-You may request to attend a programme, or that any child protected by the order attend a programme, or that both you and a child protected by the order attend a programme. If you wish to make such a request you may do so by contacting the Registrar of the Family Court.
+If you have requested a referral to a safety programme, you will be contacted by a service provider in the near future.
 
-Any other adult person protected by the order can also request to attend a programme by contacting the Registrar of the Family Court.
+If you wish to request a referral for yourself or for 1 or more children of your family or for any other persons protected by the protection order, you may do so by contacting the Registrar.
 
 ###### Modification or discharge of this order
 
@@ -742,8 +759,10 @@ You or the respondent may apply to a Family Court at any time—
 
 - (a) for the modification or discharge of the standard condition relating to weapons. (The Family Court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
 - (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
-- (c) for the variation or discharge of a direction that the respondent attend a programme, or for that direction to be made:
+- (c) *\[Revoked\]*
 - (d) for this order to be discharged.
+
+If you are the applicant, then either you or the respondent may apply to a Family Court at any time for the variation or discharge of a direction that the respondent undertake an assessment and attend a non-violence programme, or for such a direction to be made.
 
 If the respondent makes any of these applications, you will be notified and have an opportunity to dispute the application.
 
@@ -756,15 +775,19 @@ The respondent commits an offence if he or she—
 
 The respondent will have a defence to proceedings for this offence if it can be proved that he or she had a reasonable excuse for breaching the order.
 
-The maximum penalty for this offence is 2 years' imprisonment.
+The maximum penalty for this offence is 3 years’ imprisonment.
 
 If a constable has good cause to suspect that the respondent has breached the order, the respondent may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, the respondent may apply to a Judge for bail.
 
-###### Consequences of failing to comply with direction
+###### \*Consequences of failing to comply with direction
 
-The respondent commits an offence if, without reasonable excuse, he or she fails on any occasion to comply with a direction to attend a programme.
+The respondent commits an offence if, without reasonable excuse, he or she fails on any occasion to comply with a direction to undertake an assessment and attend a non-violence programme.
 
-The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000.
+The maximum penalty for this offence is 6 months’ imprisonment or a fine not exceeding $5,000.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
 
 ###### Advice
 
@@ -777,59 +800,47 @@ The office of a Family Court is open from 9 am to 5 pm on Mondays to Fridays inc
 <details><summary>Amendment history</summary>
 
 - Schedule form 7: added, on 1 July 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/121-domestic-violence-general-amendment-regulations-2010.md) of the Domestic Violence (General) Amendment Regulations 2010 (SR 2010/121).
+- Schedule form 7: amended, on 1 October 2014, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) of the Domestic Violence (General) Amendment Regulations 2014 (LI 2014/216).
+- Schedule form 7: amended, on 1 October 2014, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) of the Domestic Violence (General) Amendment Regulations 2014 (LI 2014/216).
+- Schedule form 7: amended, on 1 October 2014, by [regulation 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) of the Domestic Violence (General) Amendment Regulations 2014 (LI 2014/216).
+- Schedule form 7: amended, on 1 October 2014, by [regulation 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) of the Domestic Violence (General) Amendment Regulations 2014 (LI 2014/216).
+- Schedule form 7: amended, on 1 October 2014, by [regulation 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) of the Domestic Violence (General) Amendment Regulations 2014 (LI 2014/216).
+- Schedule form 7: amended, on 1 October 2014, by [regulation 6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) of the Domestic Violence (General) Amendment Regulations 2014 (LI 2014/216).
+- Schedule form 7: amended, on 1 October 2014, by [regulation 6(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) of the Domestic Violence (General) Amendment Regulations 2014 (LI 2014/216).
+- Schedule form 7: amended, on 1 October 2014, by [regulation 6(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) of the Domestic Violence (General) Amendment Regulations 2014 (LI 2014/216).
+- Schedule form 7: amended, on 1 October 2014, by [regulation 6(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) of the Domestic Violence (General) Amendment Regulations 2014 (LI 2014/216).
+- Schedule form 7: amended, on 1 October 2014, by [regulation 6(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) of the Domestic Violence (General) Amendment Regulations 2014 (LI 2014/216).
+- Schedule form 7: amended, on 1 October 2014, by [regulation 6(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) of the Domestic Violence (General) Amendment Regulations 2014 (LI 2014/216).
+- Schedule form 7: amended, on 1 October 2014, by [regulation 6(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) of the Domestic Violence (General) Amendment Regulations 2014 (LI 2014/216).
+- Schedule form 7: amended, on 1 October 2014, by [regulation 6(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) of the Domestic Violence (General) Amendment Regulations 2014 (LI 2014/216).
+- Schedule form 7: amended, on 1 October 2014, by [regulation 6(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) of the Domestic Violence (General) Amendment Regulations 2014 (LI 2014/216).
+- Schedule form 7: amended, on 1 October 2014, by [regulation 6(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) of the Domestic Violence (General) Amendment Regulations 2014 (LI 2014/216).
 
 </details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 13 June 1996.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Domestic Violence (General) Regulations 1996. The reprint incorporates all the amendments to the regulations as at 25 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Domestic Violence (General) Regulations 1996 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Domestic Violence (General) Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) (LI 2014/216)
 
 Domestic Violence Amendment Act 2012 (2012 No 10): [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/10-domestic-violence-amendment-act-2012.md)
 
