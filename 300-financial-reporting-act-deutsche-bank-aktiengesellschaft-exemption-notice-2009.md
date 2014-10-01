@@ -10,7 +10,21 @@ gazetted: "2009-10-08"
 
 # Financial Reporting Act (Deutsche Bank Aktiengesellschaft) Exemption Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/300-financial-reporting-act-deutsche-bank-aktiengesellschaft-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/300-financial-reporting-act-deutsche-bank-aktiengesellschaft-exemption-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/300-financial-reporting-act-deutsche-bank-aktiengesellschaft-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/300/en/2009-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/300-financial-reporting-act-deutsche-bank-aktiengesellschaft-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/300-financial-reporting-act-deutsche-bank-aktiengesellschaft-exemption-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/300-financial-reporting-act-deutsche-bank-aktiengesellschaft-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/300/en/2014-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Financial Reporting Act (Deutsche Bank Aktiengesellschaft) Exemption Notice 2009: expired, on 1 October 2014, by [clause 3](#DLM2418220).
+
+</details>
 
 Pursuant to [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -91,7 +105,7 @@ Dated at Wellington this 5th day of October 2009.
 
 The Common Seal of the Securities Commission was affixed in the presence of:
 
-<br>\[Seal\]
+\[Seal\]
 
 C A N Beyer,<br>Member.
 
@@ -108,14 +122,30 @@ The Securities Commission (the **Commission**) considers that it is appropriate 
 - the effect of the exemptions is to allow DB to provide the financial statements that it is required to prepare under the laws of Germany. The principal differences in financial statements provided in reliance on the exemptions are as follows:
   - the directors will prepare and register specified financial statements, but these statements will not contain DB's non-consolidated financial statements:
   - the consolidated financial statements will comply with International Financial Reporting Standards as adopted by the European Union and with International Financial Reporting Standards issued by the International Accounting Standards Board (rather than New Zealand's financial reporting standards):
-  - the consolidated financial statements will be audited in accordance with the requirements set out in Germany's legislation and the auditor's report will provide the information required by Germany's legislation instead of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
+  - the consolidated financial statements will be audited in accordance with the requirements set out in Germany's legislation and the auditor's report will provide the information required by Germany's legislation instead of the Act:
 - the Commission has had regard to the German financial reporting and audit requirements that must be complied with by DB:
 - DB is required by the laws of Germany to publish audited financial statements prepared in accordance with International Financial Reporting Standards as adopted by the European Union. As of 1 January 2007, for financial reports published after that date, New Zealand has also moved to a regime based on International Financial Reporting Standards as its generally accepted accounting practice:
 - the Commission is satisfied that the consolidated financial statements required to be prepared under German law provide sufficient information to avoid any detriment to investors:
 - the exemption addresses the particular difficulties experienced by DB due to it issuing securities in New Zealand. The exemption is not broader than is reasonably necessary to address these difficulties, and still requires that financial statements be filed in New Zealand.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 8 October 2009.
 
-This notice is administered by the Securities Commission.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Reporting Act (Deutsche Bank Aktiengesellschaft) Exemption Notice 2009 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Reporting Act (Deutsche Bank Aktiengesellschaft) Exemption Notice 2009 (SR 2009/300): [clause 3](#DLM2418220)
