@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2014-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2014-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2014
+**Version as at:** 1 October 2014
 
 Silvia Cartwright, Governor-General
 
@@ -58,6 +58,8 @@ In these regulations, unless the context otherwise requires,—
 
 **anchovy** means a fish of the species *Engraulis australis*
 
+**artificially attached**, in relation to shark fins, means attached to the corresponding body of the shark through some artificial means, for example, the fins are stitched, tied, or stapled to the body of the shark or secured in a bag with the body of the shark
+
 **automatic location communicator** has the same meaning as in [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) of the Fisheries (Satellite Vessel Monitoring) Regulations 1993
 
 **beachcast seaweed**, for the purposes of these regulations, means any beachcast seaweed except,—
@@ -74,6 +76,8 @@ In these regulations, unless the context otherwise requires,—
 **blue mackerel** means a fish of the species *Scomber australasicus*
 
 **blue moki** means a fish of the species *Latridopsis ciliaris*
+
+**blue shark** means a shark of the species *Prionace glauca*
 
 **box net** or **teichi net** means a trap net capable of taking finfish; but does not include a fyke net
 
@@ -205,6 +209,8 @@ In these regulations, unless the context otherwise requires,—
 - (b) *Mytilus edulis aoteanus* (blue mussel):
 - (c) *Atrina zelandica* (horse mussel)
 
+**naturally attached**, in relation to shark fins, means attached to the corresponding body of the shark through some portion of uncut skin
+
 **net** means a net or part of a net used, or capable of being used, to take fish; but does not include a whitebait net
 
 **net mesh size** means the size ascertained by measuring the greatest diagonal distance within a mesh when measured—
@@ -288,6 +294,10 @@ In these regulations, unless the context otherwise requires,—
 
 **set net** includes a gill net or other sort of net that acts by enmeshing, entrapping, or entangling fish; but does not include a fyke net or hinaki
 
+**shark** means a fish of the class *Chondrichthyes*, but excludes *Batoidea*
+
+**shark finning** means the removal of the fin of any shark and the return of the body of that shark to the sea
+
 **skipjack tuna** means a fish of the species *Katsuwonus pelamis*
 
 **soft shell stage** means the state of a rock lobster following moulting where the exoskeleton has not reached full hardness
@@ -337,6 +347,8 @@ In these regulations, unless the context otherwise requires,—
 
 **underwater breathing apparatus** means apparatus capable of being used for providing breathable gases underwater; and includes part of that apparatus; but does not include a snorkel
 
+**wet**, in relation to shark fins, means fins that have not undergone any drying
+
 **whitebait net** means a net, contrivance, instrument, or device used or capable of being used to take fish commonly known as whitebait
 
 **yellow-eyed mullet** means a fish of the species *Aldrichetta forsteri* (also known as herring)
@@ -345,14 +357,20 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **artificially attached**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
 - Regulation 3 **automatic location communicator**: inserted, on 21 February 2014, by [regulation 4(1)](../2014/17-fisheries-commercial-fishing-amendment-regulations-2014.md#DLM5906907) of the Fisheries (Commercial Fishing) Amendment Regulations 2014 (LI 2014/17).
+- Regulation 3 **blue shark**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
 - Regulation 3 **brown bullhead catfish**: substituted, on 1 April 2007, by [regulation 4](../2007/32-fisheries-commercial-fishing-amendment-regulations-2007.md#DLM426793) of the Fisheries (Commercial Fishing) Amendment Regulations 2007 (SR 2007/32).
 - Regulation 3 **deepwater clam**: inserted, on 1 October 2006, by [regulation 4](../2006/235-fisheries-commercial-fishing-amendment-regulations-no-2-2006.md#DLM404518) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2006 (SR 2006/235).
+- Regulation 3 **naturally attached**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
 - Regulation 3 **New Zealand authorities**: amended, on 1 July 2005, by [section 11(4)](../../../act/public/2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Regulation 3 **pilchard**: amended, on 21 February 2014, by [regulation 4(2)](../2014/17-fisheries-commercial-fishing-amendment-regulations-2014.md#DLM5906907) of the Fisheries (Commercial Fishing) Amendment Regulations 2014 (LI 2014/17).
 - Regulation 3 **prawn killer**: inserted, on 1 October 2007, by [regulation 4](../2007/252-fisheries-commercial-fishing-amendment-regulations-no-2-2007.md#DLM972171) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2007 (SR 2007/252).
 - Regulation 3 **seabird mitigation measure**: inserted, on 1 October 2009, by [regulation 4](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284017) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
 - Regulation 3 **seabird scaring device**: revoked, on 1 October 2009, by [regulation 4](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284017) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
+- Regulation 3 **shark**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
+- Regulation 3 **shark finning**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
+- Regulation 3 **wet**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
 
 </details>
 
@@ -728,7 +746,7 @@ The operator, notified user, or master of a vessel used for tuna longline fishin
 
 <details><summary>Amendment history</summary>
 
-- Regulation 27(1AA): inserted, on 11 July 2002, by [regulation 3](../2002/157-fisheries-commercial-fishing-amendment-regulations-2002.md#DLM129986) of the Fisheries (Commercial Fishing) Amendment Regulations 2002  (SR 2002/157).
+- Regulation 27(1AA): inserted, on 11 July 2002, by [regulation 3](../2002/157-fisheries-commercial-fishing-amendment-regulations-2002.md#DLM129986) of the Fisheries (Commercial Fishing) Amendment Regulations 2002 (SR 2002/157).
 
 </details>
 
@@ -1176,6 +1194,56 @@ No person may sell live brown bullhead catfish.
 <details><summary>Amendment history</summary>
 
 - Regulation 52A: inserted, on 1 April 2007, by [regulation 6](../2007/32-fisheries-commercial-fishing-amendment-regulations-2007.md#DLM426798) of the Fisheries (Commercial Fishing) Amendment Regulations 2007 (SR 2007/32).
+
+</details>
+
+### Shark finning
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2014, by [regulation 5](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6241112) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
+
+</details>
+
+<a id="DLM6279825"></a>
+
+#### 52B Shark finning prohibited
+
+(1) Commercial fishers must not undertake shark finning in New Zealand fisheries waters.
+
+(2) Commercial fishers must not land the fins of any species of shark unless the fins are landed naturally attached.
+
+(3) Despite subclause (2), commercial fishers may—
+
+- (a) land any blue shark with its fins artificially attached:
+- (b) land any species of shark approved by the chief executive as being able to be landed with its fins separate from its body if the ratio of the weight of the landed fins to the greenweight of the shark does not exceed the ratio approved by the chief executive.
+
+(4) If subclause (3)(b) applies, the fins must—
+
+- (a) be stored in separate receptacles according to species; and
+- (b) be landed wet.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52B: inserted, on 1 October 2014, by [regulation 5](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6241112) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
+
+</details>
+
+<a id="DLM6279826"></a>
+
+#### 52C Circulars relating to shark finning
+
+(1) The chief executive may, by notice in the *Gazette*, issue, amend, or revoke a circular that—
+
+- (a) specifies the species of shark for which fins may be landed separately from the body of the shark; and
+- (b) sets the fin to greenweight ratio for the landing of fins and bodies for each species of shark specified under paragraph (a); and
+- (c) specifies the primary fins associated with each species of shark specified under paragraph (a).
+
+(2) Before issuing, amending, or revoking a circular, the chief executive must consult, to the extent that is practicable in the circumstances, with any persons or organisations considered by the chief executive to be representative of the classes of persons or organisations likely to have an interest in the circular.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52C: inserted, on 1 October 2014, by [regulation 5](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6241112) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
 
 </details>
 
@@ -1837,7 +1905,7 @@ SR 1986/215 r 56A
 
 (2) A person commits an offence who contravenes or fails to comply with [regulations 5](#DLM77025), [7](#DLM77027), [8(1)](#DLM77028), [16(1) to (6)](#DLM77037), [17(4) to (6)](#DLM77040), [18](#DLM77041), [19(3), (7), (8) or (10)](#DLM77042), [20(1), (3), (5) or (7)](#DLM77043), [21(1)](#DLM77044), [22](#DLM77045), [25](#DLM77049), [42(1) or (2)](#DLM77081), [43(1), (2) or (4)](#DLM77083),   [52A](#DLM78001), [53 to 57](#DLM78005), [58B(2) or (3)](#DLM78015), [62](#DLM78023), [76](#DLM78047), [77](#DLM78051), or [80](#DLM78058).
 
-(3) A person commits an offence who contravenes or fails to comply with [regulations 9](#DLM77030), [10(2) or (3)](#DLM77031), [11 to 13](#DLM77032), [14](#DLM77035), [17(3) or (7) to (10)](#DLM77040), [19(2), (4) to (6) or (9)](#DLM77042), [23](#DLM77046), [24(2)](#DLM77048), [27 to 29](#DLM77053), [30(2) to (4)](#DLM77060), [31(1), (2), (5) or (6)](#DLM77062), [32(1) to (3)](#DLM77067), [33(1) or (2)](#DLM77069), [34](#DLM77070), [35](#DLM77071), [36(1) or (2)](#DLM77072), [37(1) or (2)](#DLM77074), [41(2) or (3)](#DLM77080), [44(1) or (2)](#DLM77085), [45(1)](#DLM77087), [46 to 48](#DLM77088), [50(1) or (2)](#DLM77093), [58](#DLM78012), [58B(1)](#DLM78015), [60](#DLM78021), [61](#DLM78022), [63](#DLM78024), [64](#DLM78026), [65(1), (3), (8) or (9)](#DLM78028), [66](#DLM78030), [67(1)](#DLM78032), [68](#DLM78033), [69(1)](#DLM78035), [70](#DLM78036), [71(1)](#DLM78038), [72](#DLM78040), [73](#DLM78041), [74](#DLM78043), [75](#DLM78045), [78](#DLM78053), [79(1) to (4)](#DLM78055), or [79A](#DLM2117328).
+(3) A person commits an offence who contravenes or fails to comply with [regulations 9](#DLM77030), [10(2) or (3)](#DLM77031), [11 to 13](#DLM77032), [14](#DLM77035), [17(3) or (7) to (10)](#DLM77040), [19(2), (4) to (6) or (9)](#DLM77042), [23](#DLM77046), [24(2)](#DLM77048), [27 to 29](#DLM77053), [30(2) to (4)](#DLM77060), [31(1), (2), (5) or (6)](#DLM77062), [32(1) to (3)](#DLM77067), [33(1) or (2)](#DLM77069), [34](#DLM77070), [35](#DLM77071), [36(1) or (2)](#DLM77072), [37(1) or (2)](#DLM77074), [41(2) or (3)](#DLM77080), [44(1) or (2)](#DLM77085), [45(1)](#DLM77087), [46 to 48](#DLM77088), [50(1) or (2)](#DLM77093), [52B](#DLM6279825), [58](#DLM78012), [58B(1)](#DLM78015), [60](#DLM78021), [61](#DLM78022), [63](#DLM78024), [64](#DLM78026), [65(1), (3), (8) or (9)](#DLM78028), [66](#DLM78030), [67(1)](#DLM78032), [68](#DLM78033), [69(1)](#DLM78035), [70](#DLM78036), [71(1)](#DLM78038), [72](#DLM78040), [73](#DLM78041), [74](#DLM78043), [75](#DLM78045), [78](#DLM78053), [79(1) to (4)](#DLM78055), or [79A](#DLM2117328).
 
 <details><summary>Amendment history</summary>
 
@@ -1848,6 +1916,7 @@ SR 1986/215 r 56A
 - Regulation 84(2): amended, on 1 April 2007, by [regulation 7](../2007/32-fisheries-commercial-fishing-amendment-regulations-2007.md#DLM427101) of the Fisheries (Commercial Fishing) Amendment Regulations 2007 (SR 2007/32).
 - Regulation 84(2): amended, on 1 October 2004, by [regulation 7(a)](../2004/284-fisheries-commercial-fishing-amendment-regulations-no-2-2004.md#DLM284692) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/284).
 - Regulation 84(2): amended, on 1 October 2004, by [regulation 7(b)](../2004/284-fisheries-commercial-fishing-amendment-regulations-no-2-2004.md#DLM284692) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/284).
+- Regulation 84(3): amended, on 1 October 2014, by [regulation 6](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6241116) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
 - Regulation 84(3): amended, on 1 October 2009, by [regulation 7(2)](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284025) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
 - Regulation 84(3): amended, on 1 June 2009, by [regulation 11(2)](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943317) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
 - Regulation 84(3): amended, on 1 October 2008, by [regulation 6(2)](../2008/272-fisheries-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563409) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/272).
@@ -2493,6 +2562,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240991) (LI 2014/279)
 
 [Fisheries (Commercial Fishing) Amendment Regulations 2014](../2014/17-fisheries-commercial-fishing-amendment-regulations-2014.md#DLM5906900) (LI 2014/17)
 
