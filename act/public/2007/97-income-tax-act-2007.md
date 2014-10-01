@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2014-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 July 2014
+**Version as at:** 1 October 2014
 
 **Assent:** 1 November 2007
 
@@ -6938,6 +6938,254 @@ associated mining operations , exploration permit , land , lease , listed indust
 
 </details>
 
+<a id="DLM1512998"></a>
+
+#### CU 10 Mining asset used to derive income other than income from mining
+
+<details><summary>Amendment history</summary>
+
+- Section CU 10: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1513000"></a>
+
+#### CU 11 Meaning of asset for sections CU 3 to CU 10
+
+<details><summary>Amendment history</summary>
+
+- Section CU 11: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1513002"></a>
+
+#### CU 12 Application of sections to resident mining operators
+
+<details><summary>Amendment history</summary>
+
+- Section CU 12: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1513004"></a>
+
+#### CU 13 Application of sections to non-resident mining operators
+
+<details><summary>Amendment history</summary>
+
+- Section CU 13: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1513006"></a>
+
+#### CU 14 Recovery of reinvestment profit on disposal of mining shares
+
+<details><summary>Amendment history</summary>
+
+- Section CU 14: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1513008"></a>
+
+#### CU 15 Recovery of reinvestment profit not used for mining purposes
+
+<details><summary>Amendment history</summary>
+
+- Section CU 15: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1513010"></a>
+
+#### CU 16 Recovery of reinvestment profit on repayment of loans
+
+<details><summary>Amendment history</summary>
+
+- Section CU 16: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1513018"></a>
+
+#### CU 17 Repayment by mining company of amount written off
+
+<details><summary>Amendment history</summary>
+
+- Section CU 17: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1513020"></a>
+
+#### CU 18 Amount treated as repayment for purposes of section CU 17: excess
+
+<details><summary>Amendment history</summary>
+
+- Section CU 18: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1513022"></a>
+
+#### CU 19 Amount treated as repayment for purposes of section CU 17: net income
+
+<details><summary>Amendment history</summary>
+
+- Section CU 19: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1513025"></a>
+
+#### CU 20 Mining company or mining holding company liquidated
+
+<details><summary>Amendment history</summary>
+
+- Section CU 20: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+*\[Repealed\]*
+
+### Definitions
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM1513028"></a>
+
+#### CU 21 Meaning of income from mining
+
+<details><summary>Amendment history</summary>
+
+- Section CU 21: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1513031"></a>
+
+#### CU 22 Meaning of mining company
+
+<details><summary>Amendment history</summary>
+
+- Section CU 22: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1513034"></a>
+
+#### CU 23 Meaning of mining development expenditure
+
+<details><summary>Amendment history</summary>
+
+- Section CU 23: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1513039"></a>
+
+#### CU 24 Meaning of mining exploration expenditure
+
+<details><summary>Amendment history</summary>
+
+- Section CU 24: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1513044"></a>
+
+#### CU 25 Meaning of mining operations
+
+<details><summary>Amendment history</summary>
+
+- Section CU 25: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1513047"></a>
+
+#### CU 26 Meaning of mining venture
+
+<details><summary>Amendment history</summary>
+
+- Section CU 26: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1513050"></a>
+
+#### CU 27 Meaning of resident mining operator
+
+<details><summary>Amendment history</summary>
+
+- Section CU 27: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1513053"></a>
+
+#### CU 28 Meaning of specified mineral
+
+<details><summary>Amendment history</summary>
+
+- Section CU 28: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1513056"></a>
+
+#### CU 29 Other definitions
+
+<details><summary>Amendment history</summary>
+
+- Section CU 29: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+*\[Repealed\]*
+
 <a id="DLM1513086"></a>
 
 ### Subpart CV Income specific to certain entities
@@ -12117,7 +12365,7 @@ amount , deduction , income , income tax liability , income year , mineral miner
 - (a) commencing on 4 September 2010:
 - (b) applying for the person's income year that includes 4 September 2010 and for all later income years.
 
-accommodation , amount , Canterbury earthquakes distant workplace employee , employer , exempt income , greater Christchurch , land , pay period of continuous work, project of limited duration, rebuilding , recovery
+accommodation , amount , Canterbury earthquakes distant workplace, employee , employer , exempt income , greater Christchurch , land , pay period of continuous work, project of limited duration, rebuilding , recovery
 
 <details><summary>Amendment history</summary>
 
@@ -13545,7 +13793,7 @@ amount , capital limitation , deduction , dispose , general limitation , general
   - (ii) they override the general permission, to the extent to which they deny a deduction that is allowed under the general permission; and
   - (iii) the other general limitations still apply.
 
-agreement for the sale and purchase of property or services , amount arrangement assessable income , associated person , business , company , deduction , financial arrangement , financial arrangements rules , general limitation , general permission , group of companies , income year , limited-recourse arrangement , supplement , tax loss , tax year
+agreement for the sale and purchase of property or services , amount , arrangement , assessable income , associated person , business , company , deduction , financial arrangement , financial arrangements rules , general limitation , general permission , group of companies , income year , limited-recourse arrangement , supplement , tax loss , tax year
 
 2004 No 35 s [DB 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -18030,7 +18278,7 @@ assessable income , business , capital limitation , deduction , diminished value
 
 <details><summary>Amendment history</summary>
 
-- Section DO 5(4) formula: replaced (with effect on 1 April 2014 and applying for listed horticultural plants that are planted on land on or after the first day of the 2013–14 income year), on 30 June 2014, by [section 60(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736046) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DO 5(4) formula: replaced (with effect on 1 April 2013 and applying for listed horticultural plants that are planted on land on or after the first day of the 2013–14 income year), on 30 June 2014, by [section 60(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736046) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -32308,7 +32556,7 @@ Commissioner , excepted financial arrangement , financial arrangement , financia
 - Section EW 8 heading: replaced (with effect on 27 September 2012), on 30 June 2014, by [section 75(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047340) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 8(1) heading: replaced (with effect on 27 September 2012 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 as amended by section 50 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 and before its amendment by section 75(2) and (4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014: (i) in a return of income received by the Commissioner before 14 April 2014; (ii) under a determination or binding ruling made by the Commissioner before 14 April 2014; and chooses after 14 April 2014 to continue taking the tax position), on 30 June 2014, by [section 75(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047340) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 8(1) heading: replaced (with effect on 17 July 2013 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement referred to in section 75(5)(a) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 and chooses under section 75(5)(b) of that Act to continue taking the tax position), on 30 June 2014, by [section 75(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047340) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EW 8(1): replaced (with effect on 17 July 2013 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 as amended by section 50 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 and before its amendment by section 75(2) and (4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014: (i) in a return of income received by the Commissioner before 14 April 2014; (ii) under a determination or binding ruling made by the Commissioner before 14 April 2014; and chooses after 14 April 2014 to continue taking the tax position), on 30 June 2014, by [section 75(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047340) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 8(1): replaced (with effect on 27 September 2012 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 as amended by section 50 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 and before its amendment by section 75(2) and (4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014: (i) in a return of income received by the Commissioner before 14 April 2014; (ii) under a determination or binding ruling made by the Commissioner before 14 April 2014; and chooses after 14 April 2014 to continue taking the tax position), on 30 June 2014, by [section 75(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047340) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 8(1): replaced (with effect on 17 July 2013 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement referred to in section 75(5)(a) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 and chooses under section 75(5)(b) of that Act to continue taking the tax position), on 30 June 2014, by [section 75(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047340) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 8(2) heading: replaced (with effect on 27 September 2012 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 as amended by section 50 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 and before its amendment by section 75(2) and (4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014: (i) in a return of income received by the Commissioner before 14 April 2014; (ii) under a determination or binding ruling made by the Commissioner before 14 April 2014; and chooses after 14 April 2014 to continue taking the tax position), on 30 June 2014, by [section 75(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047340) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 8(2) heading: replaced (with effect on 17 July 2013 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement referred to in section 75(5)(a) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 and chooses under section 75(5)(b) of that Act to continue taking the tax position), on 30 June 2014, by [section 75(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047340) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -40113,8 +40361,8 @@ amount , class of policies , deduction , early life regime application day , inc
 - Section EY 5(4): amended, on 1 April 2014, by [section 57(2)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198255) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 5(4): amended (with effect on 1 July 2010), on 2 November 2012, by [section 53(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505113) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EY 5(4): amended (with effect on 1 July 2010), on 7 September 2010, by [section 45(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955125) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EY 5(4B) heading: amended, on 1 April 2014, by [section 57(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198255) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section EY 5(4B): amended, on 1 April 2014, by [section 57(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198255) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 5(4B) heading: inserted, on 1 April 2014, by [section 57(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198255) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 5(4B): inserted, on 1 April 2014, by [section 57(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198255) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 5(6) heading: substituted (with effect on 1 July 2010), on 7 September 2010, by [section 45(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955125) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 5(6): substituted (with effect on 1 July 2010), on 7 September 2010, by [section 45(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955125) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 5(7) heading: repealed (with effect on 1 July 2010), on 7 September 2010, by [section 45(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955125) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -40559,7 +40807,7 @@ actuarially determined , amount , claim , income , income year , life insurance 
 - Section EY 15(2): amended (with effect on 1 July 2010), on 27 February 2014, by [section 58(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198256) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 15(2) formula: replaced, on 27 February 2014, by [section 58(4)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198256) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 15(3)(a): replaced, on 27 February 2014, by [section 58(5)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198256) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section EY 15(d): inserted, on 27 February 2014, by [section 58(6)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198256) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 15(3)(d): inserted, on 27 February 2014, by [section 58(6)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198256) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 15(4): amended, on 27 February 2014, by [section 58(7)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198256) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 15(5): amended, on 1 July 2010 (applying for income years beginning on or after 1 July 2010), by [section 32(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516233) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
@@ -43354,7 +43602,7 @@ CFC , financial arrangement
 
 - Section EZ 32D: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 64(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691352) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EZ 32D(2)(a): amended (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 99(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736091) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EZ 32D(2)(b): amended (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by [section 99(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736091) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EZ 32D(2)(b): amended (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 99(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736091) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EZ 32D(3) heading: amended (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by [section 99(2)(a)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736091) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EZ 32D(3): amended (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by [section 99(2)(b)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736091) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
@@ -85711,7 +85959,7 @@ amount , employment , exempt income , income , pay , pay period , salary or wage
 
 (3) The Commissioner may determine from time to time the amount or proportion of expenditure that a person incurs in deriving a particular schedular payment or class of schedular payments.
 
-agricultural , horticultural , or viticultural company , amount , amount of tax , Commissioner , company , contract activity or service , contract payment , double tax agreement , exemption certificate , extra pay , local authority , Maori authority , New Zealand , non-resident contractor , non-resident entertainer , pay , public authority , salary or wages , schedular payment
+agricultural, horticultural, or viticultural company , amount , amount of tax , Commissioner , company , contract activity or service , contract payment , double tax agreement , exemption certificate , extra pay , local authority , Maori authority , New Zealand , non-resident contractor , non-resident entertainer , pay , public authority , salary or wages , schedular payment
 
 2004 No 35 s [NC 21(f)–(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), Income Tax (Withholding Payments) Regulations 1979, regulations 2, 4, 6–8
 
@@ -86751,7 +86999,7 @@ amount , contribution , GST , employee , employer , input tax , superannuation s
 
 (4) The value of the benefit that an employer provides in contributing to an insurance fund of a friendly society for an employee is the amount of the contribution made by the employer.
 
-amount , contribution , employee , employer , friendly society , sickness , accident , or death benefit fund , specified insurance premium
+amount , contribution , employee , employer , friendly society , sickness, accident, or death benefit fund , specified insurance premium
 
 2004 No 35 s [ND 1I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -87066,7 +87314,7 @@ amount , amalgamated company , amalgamating company , amalgamation , company , e
 
 (2) The employer must attribute the fringe benefit to the employee, calculating the FBT liability under [section RD 50](#DLM1520086).
 
-employee , employer , employment-related loan , FBT , friendly society , fringe benefit , life insurer , loan , motor vehicle , pay , private use , sickness , accident , or death benefit fund , specified insurance premium , subsidised transport , superannuation scheme , unclassified benefit
+employee , employer , employment-related loan , FBT , friendly society , fringe benefit , life insurer , loan , motor vehicle , pay , private use , sickness, accident, or death benefit fund , specified insurance premium , subsidised transport , superannuation scheme , unclassified benefit
 
 2004 No 35 s [ND 3(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -88075,7 +88323,7 @@ amount , pay , resident passive income , RWT rules
 
 (8) The RWT substitution payment is treated as an amount of resident passive income that is beneficiary income, with the same nature as the RPI beneficiary income. There is no liability or obligation to withhold RWT in relation to the RWT substitution payment.
 
-amount , attributed repatriation , beneficiary , beneficiary income , building society , combined imputation and FDP ratio , Commissioner , company , dividend , excluded income , exempt income , exempt interest , friendly society , FDP ratio , group investment fund , group of companies , imputation ratio inflation-indexed instrument, interest , New Zealand , non-cash dividend , non-resident , non-resident passive income , pay , portfolio investment entity , replacement payment , resident passive income , RWT , RWT exemption certificate , RWT proxy , RWT substitution payment , share , share-lending arrangement , source in New Zealand , tax pooling account , taxable Maori authority distribution , trustee , unit trust , withdrawable share
+amount , attributed repatriation , beneficiary , beneficiary income , building society , combined imputation and FDP ratio , Commissioner , company , dividend , excluded income , exempt income , exempt interest , friendly society , FDP ratio , group investment fund , group of companies , imputation ratio , inflation-indexed instrument , interest , New Zealand , non-cash dividend , non-resident , non-resident passive income , pay , portfolio investment entity , replacement payment , resident passive income , RWT , RWT exemption certificate , RWT proxy , RWT substitution payment , share , share-lending arrangement , source in New Zealand , tax pooling account , taxable Maori authority distribution , trustee , unit trust , withdrawable share
 
 2004 No 35 s [NF 1(2), (4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -88780,7 +89028,7 @@ amount , amount of tax , dividend , pay , resident passive income , RWT proxy
   - (i) an amount that is or will be payable for the money lent under the instrument, to the extent to which the amount has accrued at the time of the interest payment before the current coupon payment and the amount is determined by a fixed relationship to 1 or more indices of general price inflation in New Zealand; or
   - (ii) the face value of the instrument, if there has been no interest payment before the current coupon payment.
 
-amount inflation-indexed instrument, interest , money lent , pay
+amount , inflation-indexed instrument , interest , money lent , pay
 
 <details><summary>Amendment history</summary>
 
@@ -89225,7 +89473,7 @@ amount , non-resident passive income , NRWT rules , pay
 
 (8) For interest payable under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994, NRWT withheld by the Commissioner is treated as paid on the date it is withheld. [Sections 50](../1994/166-tax-administration-act-1994.md#DLM351552), [55](../1994/166-tax-administration-act-1994.md#DLM351587), [100](../1994/166-tax-administration-act-1994.md#DLM354615), and [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110) of that Act do not apply to the Commissioner and that interest, but the other provisions of the NRWT rules do apply.
 
-amount , amount of tax , associated person , business , Commissioner , company , dividend , excluded income , exempt income , filing taxpayer , financial arrangements rules , fixed establishment , income , income tax liability inflation-indexed instrument, interest , investment society dividend , life insurer , New Zealand , non-resident , non-resident passive income , NRWT , NRWT rules , pay , resident in New Zealand , royalty , schedular income , schedular income tax liability , source in New Zealand, tax year
+amount , amount of tax , associated person , business , Commissioner , company , dividend , excluded income , exempt income , filing taxpayer , financial arrangements rules , fixed establishment , income , income tax liability , inflation-indexed instrument , interest , investment society dividend , life insurer , New Zealand , non-resident , non-resident passive income , NRWT , NRWT rules , pay , resident in New Zealand , royalty , schedular income , schedular income tax liability , source in New Zealand, tax year
 
 2004 No 35 ss [NG 1(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NG 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NG 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -92299,7 +92547,7 @@ In this Act, unless the context requires otherwise,—
 
 **ASC account** means a memorandum account established by an ASC account company under [section OF 1(2)](#DLM1519262) (General rules for companies with ASC accounts)
 
-**ASC account company** means a company that chooses under [section OF 1(1)](#DLM1519262) and OF 3 (which relate to ASCA companies) to become an ASCA company
+**ASC account company** means a company that chooses under [section OF 1(1)](#DLM1519262) and [OF 3](#DLM1519266) (which relate to ASCA companies) to become an ASCA company
 
 **ASC credit** means a credit referred to in [section OA 5(6)](#DLM1518642) (Credits)
 
@@ -93853,6 +94101,8 @@ In this Act, unless the context requires otherwise,—
 
 **foreign country** is defined in [section DB 45(4)](#DLM1513696) (Bribes paid to public officials) for the purposes of that section
 
+**foreign crew of fishing vessels instructions** means the immigration instructions for foreign crew of fishing vessels, certified under [section 22(1)](../2009/51-immigration-act-2009.md#DLM1440613) of the Immigration Act 2009
+
 **foreign defined contribution scheme** means a foreign superannuation scheme that operates on the principle of allocating contributions to the scheme on a defined basis to individual members
 
 **foreign dividend**
@@ -95281,7 +95531,10 @@ In this Act, unless the context requires otherwise,—
 
 **non-resident person** is defined in [section CW 22(3)](#DLM1513200) (Amounts derived by overseas experts and trainees in New Zealand by government arrangement) for the purposes of that section
 
-**non-resident seasonal worker** means a non-resident person employed under the recognised seasonal employment scheme to undertake work in New Zealand
+**non-resident seasonal worker** means a non-resident person for whom immigration instructions, certified under [section 22](../2009/51-immigration-act-2009.md#DLM1440613) of the Immigration Act 2009, allow them to be employed in New Zealand under—
+
+- (a) the recognised seasonal employer (RSE) instructions; or
+- (b) the foreign crew of fishing vessels instructions
 
 **non-resident taxpayer** is defined in [section HD 26(2)](#DLM1517447) (Agency in relation to non-residents generally) for the purposes of [sections HD 27](#DLM1517450) and [HD 28](#DLM1517452) (which relate to employers and certain payments)
 
@@ -96061,7 +96314,9 @@ In this Act, unless the context requires otherwise,—
   - (v) any significant barriers to entry to the market; and
   - (vi) any discrimination on the basis of quantity bought and sold unless based on the risks involved, the transaction costs, or economies of scale
 
-**recognised seasonal employment scheme** means the recognised seasonal employer scheme described in immigration instructions certified under [section 22(1)](../2009/51-immigration-act-2009.md#DLM1440613) of the Immigration Act 2009
+**recognised seasonal employer (RSE) instructions** means the recognised seasonal employer (RSE) instructions, certified under [section 22(1)](../2009/51-immigration-act-2009.md#DLM1440613) of the Immigration Act 2009
+
+**recognised seasonal employment scheme**
 
 **recourse property** is defined in—
 
@@ -97475,6 +97730,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **foreign attributed income** paragraph (b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(19)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **foreign attributed loss offsets**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(20)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **foreign corporate limited partnership**: inserted, on 1 April 2008, by [section 23(6)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1**foreign crew of fishing vessels instructions**: inserted, on 1 October 2014, by [section 144(17)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **foreign defined contribution scheme**: inserted, on 1 April 2014, by [section 127(10)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **foreign dividend**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(77)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **foreign dividend company**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(78)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -97712,8 +97968,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **non-resident entertainer** paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(134)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-resident entertainer** paragraph (c): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(134)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-resident investment company**: repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 98(31)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section YA 1 **non-resident mining operator**: amended, on 1 April 2014, by [section 127(37)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section YA 1 **non-resident seasonal worker**: replaced, on 6 October 2009, by [section 557(135)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **non-resident mining operator**: repealed, on 1 April 2014, by [section 127(37)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **non-resident seasonal worker**: replaced, on 1 October 2014, by [section 144(32)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **notified foreign investor**: inserted, on 29 August 2011, by [section 130(11)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **notified investor rate**: inserted, on 1 April 2010, by [section 557(136)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **notified investor rate**: amended, on 1 October 2010, by [section 30(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981054) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -97879,7 +98135,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **Railways vesting**: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 98(38)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **real property**: inserted, on 30 June 2014, by [section 144(37)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **rebuilding**: inserted (with effect on 4 September 2010 and applying for a person's income year that includes that date and for all later income years), on 30 June 2014, by [section 144(38)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section YA 1 **recognised seasonal employment scheme**: replaced (with effect at 2 am on 29 November 2010), on 30 June 2014, by [section 144(39)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 **recognised seasonal employer (RSE) instructions**: inserted, on 1 October 2014, by [section 144(40)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 **recognised seasonal employment scheme**: repealed, on 1 October 2014, by [section 144(40)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **recovery**: inserted (with effect on 4 September 2010 and applying for a person's income year that includes that date and for all later income years), on 30 June 2014, by [section 144(41)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **recourse property**: replaced (with effect on 1 April 2012), on 2 November 2012, by [section 154(33)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **recourse property**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 154(32)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -99653,9 +99910,9 @@ credit account continuity provisions , excluded fixed rate security
 
 **Treatment of non-resident seasonal workers**
 
-(11) Despite subsection (3), a non-resident seasonal worker is treated for the duration of their employment under the recognised seasonal employment scheme as a non-resident.
+(11) Despite subsection (3), a non-resident seasonal worker is treated for the duration of their employment under the recognised seasonal employer (RSE) instructions as a non-resident.
 
-company , New Zealand resident , non-resident seasonal worker , recognised seasonal employment scheme
+company , New Zealand resident , non-resident seasonal worker , recognised seasonal employer (RSE) instructions
 
 2004 No 35 s [OE 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -99667,8 +99924,10 @@ company , New Zealand resident , non-resident seasonal worker , recognised seaso
 - Section YD 1(10): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 571(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401545) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YD 1(11) heading: added (with effect on 1 April 2009), on 6 October 2009, by [section 571(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401545) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YD 1(11): added (with effect on 1 April 2009), on 6 October 2009, by [section 571(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401545) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YD 1(11): amended, on 1 October 2014, by [section 146(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6145415) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YD 1 list of defined terms **non-resident seasonal worker**: added (with effect on 1 April 2009), on 6 October 2009, by [section 571(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401545) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YD 1 list of defined terms **recognised seasonal employment scheme**: added (with effect on 1 April 2009), on 6 October 2009, by [section 571(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401545) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YD 1 list of defined terms **recognised seasonal employer (RSE) instructions**: inserted, on 1 October 2014, by [section 146(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6145415) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YD 1 list of defined terms **recognised seasonal employment scheme**: repealed, on 1 October 2014, by [section 146(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6145415) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YD 1 list of defined terms **transitional resident**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 571(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401545) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
