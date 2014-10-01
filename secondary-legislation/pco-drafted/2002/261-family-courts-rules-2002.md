@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Courts Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2014-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2014-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2014
+**Version as at:** 1 October 2014
 
 Silvia Cartwright, Governor-General
 
@@ -329,7 +329,7 @@ SR 1981/261 [r 3(2)](../1981/261-family-proceedings-rules-1981.md#DLM76003)
 
 (1) In these rules, a reference to a numbered form is a reference to that form as set out in [Schedules 1 to 10](#DLM150160).
 
-(2) For requirements to use forms, *see* [rules 62](#DLM144748) and [62A](#DLM6021237), and the special rules in [Parts 5](#DLM147518) and 5A.
+(2) For requirements to use forms, *see* [rules 62](#DLM144748) and [62A](#DLM6021237), and the special rules in [Parts 5](#DLM147518) and [5A](#DLM6024533).
 
 <details><summary>Amendment history</summary>
 
@@ -510,13 +510,19 @@ For the purposes of these rules, proceedings are commenced when a person makes a
 (1) An application is made by filing the following documents:
 
 - (a) the application form (set out in [Schedules 2 to 9](#DLM150820)) for the particular order or declaration sought or, if there is no application form for that order or declaration, the general application form (set out in [Schedule 1](#DLM150160)), which form must, if practicable, list the names and addresses of the persons on whom the application is required or intended to be served (*see* [rule 36](#DLM144700)):
-- (b) an information sheet (which contains particulars about the parties) on yellow paper and in [form G 7](#DLM150160) (set out in Schedule 1) or (as the case requires) in [form CYPF 4](#DLM151262) (in Schedule 4) or in [form PPPR 14](#DLM152589) (in Schedule 9):
+- (b) an information sheet (which contains particulars about the parties) on yellow paper and in [form G 7](#DLM150160) (set out in Schedule 1) or (as the case requires) in [form CYPF 4](#DLM151262) (in Schedule 4) or in [form DV 4A](#DLM6278366) (in Schedule 5) or in [form PPPR 14](#DLM152589) (in Schedule 9):
 - (c) any affidavit required or permitted by special rules in [Part 5](#DLM147518) to be filed with the documents to be filed to make the application (*see* [rule 21](#DLM144175)):
 - (d) any other documents required or permitted by a family law Act or these rules to be filed with the documents to be filed to make the application (for examples, *see* [rule 22](#DLM144178)):
 - (e) if the applicant is acting in a representative capacity, a statement setting out the capacity in which the applicant is acting, as required by [rule 94](#DLM144790):
 - (f) if an order or agreement is to be used in support of the application, a copy of that order or agreement (unless the Registrar directs otherwise).
 
 (2) If the application is on notice, then, together with the documents referred to in subclause (1), there must also be filed the same number of copies of the documents specified in [rule 32(3)](#DLM144103) (except paragraph (c)) as there are persons on whom documents relating to the application are required or intended to be served.
+
+<details><summary>Amendment history</summary>
+
+- Rule 20(1)(b): amended, on 1 October 2014, by [rule 4](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160108) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+
+</details>
 
 <a id="DLM144175"></a>
 
@@ -1092,11 +1098,17 @@ The following rules apply in respect of affidavits:
 - (a) disallow the whole or part of that sum; or
 - (b) order that subclause (1) does not apply.
 
-(3) Subclause (1) does not apply to a person called as a witness by a court under [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 (including persons to whom that section applies by virtue of [sections 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) and [78(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act).
+(3) Subclause (1) does not apply to a person called as a witness by a court under [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 (including persons to whom that section applies by virtue of [section 51O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [51P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), or [78(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act).
 
 (4) Nothing in subclause (3) limits [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) of the Domestic Violence (General) Regulations 1996.
 
 SR 1996/148 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 51(3): amended, on 1 October 2014, by [rule 5](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160109) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+
+</details>
 
 <a id="DLM144729"></a>
 
@@ -1388,7 +1400,9 @@ Certain parties to proceedings have, under the family law Act under which the pr
 
 - (a) a rule in [Part 5](#DLM147518) requires or permits, in proceedings under a particular family law Act, the use of a particular form set out in [Schedules 2 to 9](#DLM150820); or
 - (b) a rule in [Part 5A](#DLM6024533) requires or permits, in proceedings to which that Part applies, the use of a particular form set out in [Schedule 10](#DLM6026323); or
-- (c) a rule in [Part 5A](#DLM6024533) requires or permits the use of an approved form (*see* [rules 62A](#DLM6021237) and [416E](#DLM6024561)).
+- (c) the use of an approved form—
+  - (i) is required or permitted by a rule in [Part 5A](#DLM6024533) (*see* [rules 62A](#DLM6021237) and [416E](#DLM6024561)); or
+  - (ii) is required by [rule 305(a)](#DLM148218) (*see* [rule 62AB](#DLM6278309)).
 
 (2) *\[Revoked\]*
 
@@ -1405,6 +1419,7 @@ SR 1996/148 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Rule 62(1): replaced, on 31 March 2014, by [rule 15](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884224) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 62(1)(c): replaced, on 1 October 2014, by [rule 6](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160110) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Rule 62(2): revoked, on 31 March 2014, by [rule 15](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884224) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 62(3): revoked, on 31 March 2014, by [rule 15](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884224) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
@@ -1435,6 +1450,30 @@ SR 1996/148 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Rule 62A: inserted, on 31 March 2014, by [rule 16](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884225) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 62A(1): amended, on 1 July 2014, by [rule 8(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095318) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 - Rule 62A(3): amended, on 1 July 2014, by [rule 8(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095318) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+
+</details>
+
+<a id="DLM6278309"></a>
+
+#### 62AB Approved forms for use in proceedings under Domestic Violence Act 1995
+
+(1) The Secretary for Justice may approve forms that are required by [rule 305(a)](#DLM148218) to be used by service providers in proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md).
+
+(2) The following rules apply to a document that is an approved form:
+
+- (a) [rule 64](#DLM144752) (about size of paper):
+- (b) [rule 69](#DLM144757) (about fastening and numbering of pages):
+- (c) [rule 70](#DLM144758) (about legibility):
+- (d) [rule 71](#DLM144759) (about signatures).
+
+(3) Every form approved by the Secretary for Justice under this rule—
+
+- (a) must be published on the Ministry of Justice website; and
+- (b) must be available to be downloaded, free of charge, from that Internet site.
+
+<details><summary>Amendment history</summary>
+
+- Rule 62AB: inserted, on 1 October 2014, by [rule 7](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160111) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 
 </details>
 
@@ -1554,7 +1593,7 @@ SR 1992/109 [r 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (4) The following documents do not need a front page:
 
 - (a) a document tendered in evidence, a certificate, or a report:
-- (b) an information sheet (for example, [form G 7](#DLM2512085), [form CYPF 4](#DLM2512558), and [form PPPR 14](#DLM2512678)):
+- (b) an information sheet (for example, [form G 7](#DLM2512085), [form CYPF 4](#DLM2512558), [form DV 4A](#DLM6278366), and [form PPPR 14](#DLM2512678)):
 - (c) [form DV 6](#DLM2512575) (information for Police if application made for protection order):
 - (d) an approved form filed in [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) proceedings under [Part 5A](#DLM6024533).
 
@@ -1565,6 +1604,7 @@ SR 1981/261 [r 13](../1981/261-family-proceedings-rules-1981.md#DLM76046)
 <details><summary>Amendment history</summary>
 
 - Rule 72(4): replaced, on 31 March 2014, by [rule 18](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884228) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 72(4)(b): amended, on 1 October 2014, by [rule 8](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160113) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 
 </details>
 
@@ -6250,7 +6290,14 @@ SR 1989/295 [r 46](../1989/295-children-young-persons-and-their-families-rules-1
 
 **Act** means the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-**objector** means a respondent or associated respondent who objects, under [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, to a direction to attend a programme
+**approved form** means a form approved by the Secretary for Justice under [rule 62AB](#DLM6278309) for use by service providers in proceedings under the Act
+
+**objector** means a respondent or an associated respondent who notifies the court under [section 51E(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act that he or she objects to a direction to—
+
+- (a) undertake an assessment; and
+- (b) attend a non-violence programme
+
+**prescribed form** means a form used or issued by the court or a Registrar and prescribed in [Schedule 5](#DLM151500)
 
 **property order** means one of the following orders, whether temporary or final:
 
@@ -6275,6 +6322,9 @@ SR 1989/295 [r 46](../1989/295-children-young-persons-and-their-families-rules-1
 
 <details><summary>Amendment history</summary>
 
+- Rule 304(1) **approved form**: inserted, on 1 October 2014, by [rule 9(1)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160114) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 304(1) **objector**: replaced, on 1 October 2014, by [rule 9(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160114) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 304(1) **prescribed form**: inserted, on 1 October 2014, by [rule 9(1)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160114) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Rule 304(2): inserted, on 1 July 2010, by [rule 4](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976770) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
 - Rule 304(3): inserted, on 1 July 2010, by [rule 4](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976770) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
 - Rule 304(4): inserted, on 1 July 2010, by [rule 4](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976770) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
@@ -6286,13 +6336,18 @@ SR 1989/295 [r 46](../1989/295-children-young-persons-and-their-families-rules-1
 
 #### 305 Forms
 
-The forms in [Schedule 5](#DLM151500) must be used in proceedings under the Act.
+(1) In proceedings to which the Act applies,—
 
-(2) *\[Revoked\]*
+- (a) approved forms must be used by service providers when—
+  - (i) giving notice to the Registrar under any of [sections 51I to 51N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act:
+  - (ii) providing a report to the Registrar under [section 51R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act; and
+- (b) prescribed forms must be used by the court, a Registrar, and any other persons.
+
+(2) The information sheet to be filed with every application under the Act must be in [form DV 4A](#DLM6278366) (and if an application under this Act is filed with 1 or more applications under any other Act or Acts, only 1 information sheet in form DV 4A is required).
 
 <details><summary>Amendment history</summary>
 
-- Rule 305(2): revoked, on 1 July 2014, by [rule 27](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095352) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 305: replaced, on 1 October 2014, by [rule 10](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160122) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 
 </details>
 
@@ -6322,7 +6377,7 @@ SR 1996/148 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) The following applications relating to a protection order must be made on notice, if made by the respondent or an associated respondent:
 
 - (a) an application under [section 22(2) or (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act (which relate to the imposition, discharge, and modification of the standard condition relating to weapons):
-- (b) an application under [section 46(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act (which relate to the variation of a protection order), other than an application that seeks only the making of a direction under [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act:
+- (b) an application under [section 46(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act (which relates to the variation of a protection order):
 - (c) an application under [section 47(1) or (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act (which relate to the discharge of a protection order).
 
 (2) The following applications made in relation to a property order must be made on notice, if made by the respondent:
@@ -6338,6 +6393,12 @@ SR 1996/148 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) limits [rule 126](#DLM145646) (order dispensing with or changing service required).
 
 SR 1996/148 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 307(1)(b): replaced, on 1 October 2014, by [rule 11](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160124) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+
+</details>
 
 <a id="DLM148221"></a>
 
@@ -6549,9 +6610,9 @@ SR 1996/148 [r 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM148232"></a>
 
-#### 319 Notice of objection to direction to attend programme
+#### 319 Notice of objection to direction to undertake assessment and attend non-violence programme
 
-(1) A notice of objection, under [section 36(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, must be in [form DV 24](#DLM151500).
+(1) A notice of objection, under [section 51E(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, must be in [form DV 24](#DLM151500).
 
 (2) If a notice of objection is filed, a Registrar must—
 
@@ -6559,16 +6620,17 @@ SR 1996/148 [r 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) advise the applicant that he or she may make written submissions in relation to the objection, and that any submissions of that kind must be received within 10 working days after the day on which the notice is served on him or her; and
 - (c) if the objector wishes to be heard, advise the applicant that the applicant is entitled to appear and be heard in person, or to have his or her lawyer appear on his or her behalf.
 
-(3) A Registrar may, on a written request by the objector for the purpose, amend a notice of objection made under [section 36(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act before it is served under subclause (2)(a).
+(3) A Registrar may, on a written request by the objector for the purpose, amend a notice of objection made under [section 51E(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act before it is served under subclause (2)(a).
 
 SR 1996/148 [rr 67(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md), [83](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
 <details><summary>Amendment history</summary>
 
-- Rule 319(1): amended, on 17 November 2011, by [rule 10(1)](../2011/349-family-courts-amendment-rules-2011.md#DLM4046838) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+- Rule 319 heading: replaced, on 1 October 2014, by [rule 12(1)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160125) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 319(1): amended, on 1 October 2014, by [rule 12(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160125) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Rule 319(2)(a): replaced, on 1 July 2010, by [rule 5](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976775) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
 - Rule 319(2)(b): amended, on 17 November 2011, by [rule 10(2)](../2011/349-family-courts-amendment-rules-2011.md#DLM4046838) of the Family Courts Amendment Rules 2011 (SR 2011/349).
-- Rule 319(3): amended, on 17 November 2011, by [rule 10(1)](../2011/349-family-courts-amendment-rules-2011.md#DLM4046838) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+- Rule 319(3): amended, on 1 October 2014, by [rule 12(3)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160125) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 
 </details>
 
@@ -6576,55 +6638,71 @@ SR 1996/148 [rr 67(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 #### 320 How notice of objection to be dealt with
 
-(1) A Registrar may exercise the court's power under [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, but must not discharge a direction.
+(1) A Registrar may exercise the court's power under [section 51F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, but must not discharge a direction.
 
 (2) If an objector seeks the discharge of a direction, or if a Registrar considers that the discharge of a direction may be appropriate, the Registrar must refer the objection to a Judge at the next convenient opportunity.
 
-(3) If the objector does not wish to be heard, then, subject to subclause (1), the objection may be dealt with on the papers.
+(3) If the objector does not wish to be heard, then, subject to subclause (1),—
 
-(4) A Registrar must assign a hearing date under [section 36(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act if the person objecting wishes to be heard or the court or a Registrar considers that a hearing is necessary.
+- (a) the objector may make written submissions in respect of the objection; and
+- (b) the objection may be dealt with on the papers.
 
-(5) The objector may—
+(4) If the objector does wish to be heard,—
 
-- (a) make written submissions in respect of the objection; or
-- (b) if a hearing is required, appear and be heard in person or by his or her lawyer.
+- (a) the Registrar must assign a hearing date in accordance with [section 51E(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act; and
+- (b) the objector may appear at the hearing and be heard in person or by his or her lawyer.
+
+(5) *\[Revoked\]*
 
 SR 1996/148 [r 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 320(1): amended, on 1 October 2014, by [rule 13(1)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160126) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 320(3): replaced, on 1 October 2014, by [rule 13(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160126) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 320(4): replaced, on 1 October 2014, by [rule 13(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160126) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 320(5): revoked, on 1 October 2014, by [rule 13(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160126) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+
+</details>
 
 <a id="DLM148234"></a>
 
 #### 321 Notice of result of objection
 
-As soon as practicable after a decision is made on an objection under [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, a Registrar must—
+As soon as practicable after a decision is made on an objection under [section 51F(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act confirming, varying, or discharging a direction, a Registrar must—
 
-- (a) cause the decision to be drawn up in [form DV 25](#DLM151500) (notice of result of objection to direction to attend programme); and
-- (b) arrange for a copy of the decision to be served on the parties.
+- (a) arrange for the decision to be drawn up in [form DV 25](#DLM2512596) (notice of result of objection to direction to undertake assessment and attend non-violence programme); and
+- (b) arrange for a copy of the decision to be served on each of the parties.
 
-SR 1996/148 [r 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+<details><summary>Amendment history</summary>
+
+- Rule 321: replaced, on 1 October 2014, by [rule 14](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160127) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+
+</details>
 
 <a id="DLM148235"></a>
 
 #### 322 Request by provider for variation of programme
 
-A request by a programme provider, under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, for variation of a direction must be in [form DV 26](#DLM151500) (request by programme provider for variation of direction to attend programme).
+<details><summary>Amendment history</summary>
 
-SR 1996/148 [r 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+- Rule 322: revoked, on 1 October 2014, by [rule 15](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160129) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM148236"></a>
 
 #### 323 Witness summons calling respondent or associated respondent before court
 
-(1) If a Registrar under [section 41A(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, or a Judge under [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, calls the respondent or an associated respondent to appear before the court, the summons must be in [form DV 13](#DLM151500).
+(1) If a Registrar under [section 51O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, or a Judge under [section 51P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, calls a respondent or an associated respondent to appear before the court, the summons must be in [form DV 13](#DLM2512582).
 
-(2) [Rule 321](#DLM148234) applies, as far as applicable and with all necessary modifications, to a decision of the court made under [section 42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
-
-SR 1996/148 [rr 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md), [88](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+(2) [Rule 321](#DLM148234) applies, so far as applicable and with all modifications, to a decision of the court made under [section 51Q(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act to confirm, vary, or discharge a direction.
 
 <details><summary>Amendment history</summary>
 
-- Rule 323 heading: replaced, on 3 August 2009, by [rule 7(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167024) of the Family Courts Amendment Rules 2009 (SR 2009/185).
-- Rule 323(1): amended, on 3 August 2009, by [rule 7(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167024) of the Family Courts Amendment Rules 2009 (SR 2009/185).
-- Rule 323(2): amended, on 3 August 2009, by [rule 7(3)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167024) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Rule 323: replaced, on 1 October 2014, by [rule 16](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160130) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 
 </details>
 
@@ -13724,9 +13802,9 @@ I seek—
 - (\*(a) a direction that the standard condition relating to weapons not be a condition of the protection order.
 - (\*(b) modification of the terms of the standard condition relating to weapons, as follows: \[*specify the modifications sought*\].
 
-###### \*Request for provision of programme
+###### \*Request for provision of safety programme
 
-I request the Registrar to authorise the provision of a programme to the following person(s): \[*full name(s)*\].
+I request the Registrar to authorise the provision of a safety programme to the following person(s): \[*full name(s)*\]. (*See* “**Notes**” below.)
 
 ###### \*Application for occupation order (*or* tenancy order)
 
@@ -13788,7 +13866,7 @@ and that previous application was filed in a court other than the court in which
 
 \_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
-###### \*Certificate of lawyer
+###### \*Certificate of lawyer for application made without notice
 
 \[Note: *Complete if applying without notice for a protection order or a property order, or both, and the application is not intended to be made by the applicant in person.*\]
 
@@ -13805,6 +13883,22 @@ I certify that—
 | \*Delete if inapplicable. |
 
 \_\_\_\_ <br>Lawyer for applicant<br> \_\_\_\_ <br>Date
+
+###### \*Certificate of lawyer for application for protection order
+
+\[Note: *Complete if applying for a protection order.*\]
+
+I certify that I have advised the applicant that, if the court makes a protection order, the applicant may request the Registrar to authorise the provision of a safety programme to the applicant and to any other person protected by the order, including a child of the applicant’s family.
+
+Date:
+
+Signature:
+
+(Lawyer for applicant)
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
 
 ###### \*Date of hearing
 
@@ -13831,21 +13925,40 @@ If you need help, consult a lawyer or contact a Family Court office immediately.
 
 The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
 
-###### Information sheet
+<a id="DLM6160140"></a>
 
-A completed information sheet ([Form G 7](#DLM2512085)) must accompany this application. An applicant may request that his or her residential address be kept confidential. *See* [rule 311](#DLM148224) of the Family Courts Rules 2002.
+###### Safety programmes
 
-###### Affidavit in support
+If, on your application for a protection order, the court makes either a temporary or final protection order, you may request the Registrar of the court to arrange for you to attend a safety programme.
 
-An affidavit in [form DV 4](#DLM2512573) must be filed with this application.
+You may also request the Registrar to arrange for the children of your family, or any other person for whose benefit the court directs that the protection order applies, to attend a safety programme.
 
-###### Notice to Police
+A request to attend a safety programme may be made at any time while the protection order remains in force.
 
-If applying for a protection order, a notice in [form DV 6](#DLM2512575) must be filed with this application.
+<a id="DLM6160141"></a>
+
+###### What must be filed with this application
+
+The following must be filed with this application:
+
+- (a) affidavit in support ([form DV 4](#DLM2512573)):
+- (b) information sheet ([form DV 4A](#DLM6278366)). You may request that your residential address be kept confidential (*see* [rule 311](#DLM148224) of the Family Courts Rules 2002).
+
+You must also file an information for Police ([form DV 6](#DLM2512575)) if you are applying for a protection order. It informs the Police about what, if any, access the respondent and associated respondent have to firearms and other weapons.
 
 ###### Application may be made on behalf of another person
 
 A person may be appointed by the court to make this application on behalf of another person (including a child). *See* [sections 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), and [73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 3: amended, on 1 October 2014, by [rule 21(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160137) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 3: amended, on 1 October 2014, by [rule 21(3)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160137) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 3: amended, on 1 October 2014, by [rule 21(4)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160137) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 3: amended, on 1 October 2014, by [rule 21(5)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160137) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 3: amended, on 1 October 2014, by [rule 21(6)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160137) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+
+</details>
 
 <a id="DLM2512573"></a>
 
@@ -14019,6 +14132,144 @@ I, \[*full name*\], of \*\[*address*\], \[*occupation*\], **swear** (*or* **affi
 <details><summary>Amendment history</summary>
 
 - Schedule 5 form DV 4: amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+
+</details>
+
+<a id="DLM6278366"></a>
+
+### DV 4A Information sheet to accompany applications under the Domestic Violence Act 1995 (including application made without notice)
+
+[rr 20(1)(b)](#DLM144174), [305](#DLM148218)
+
+In the Family Court at \[*place*\]
+
+No: FAM—
+
+This information sheet accompanies applications for the following order(s): \[*list orders*\]
+
+Applicant's full name:
+
+\*Home address:
+
+\*Work address:
+
+\*Email address:
+
+\*Contact telephone No: \[*home, work, mobile*\]
+
+\*Preferred method of contact:
+
+\*Emergency contact: \[*if applying for a protection order, give contact details of another person who can be contacted in an emergency*\]
+
+Date of birth:
+
+Age:
+
+Gender:
+
+Occupation:
+
+Ethnic origin (select from the following list):
+
+- New Zealand European
+- Māori
+- Samoan
+- Cook Island Māori
+- Tongan
+- Niuean
+- Chinese
+- Indian
+- Other: \[*specify*\]
+
+\*Country of residence:
+
+Interpreter required: Yes/No
+
+Language: \[*specify*\]
+
+|  |
+| --- |
+| \*The applicant may omit these items from copies to be served. |
+
+Full name of other party (or other applicant (in the case of a joint application)):
+
+Relationship to applicant:
+
+Home address:
+
+Work address:
+
+Contact phone No: \[*home, work, mobile*\]
+
+Date of birth:
+
+Age:
+
+Gender:
+
+Occupation:
+
+Ethnic origin (select from the following list):
+
+- New Zealand European
+- Māori
+- Samoan
+- Cook Island Māori
+- Tongan
+- Niuean
+- Chinese
+- Indian
+- Other: \[*specify*\]
+
+Country of residence:
+
+Interpreter required: Yes/No
+
+Language: \[*specify*\]
+
+Date of marriage or civil union:
+
+Place of marriage or civil union:
+
+Date by which de facto relationship had begun:
+
+Children affected by the application:
+
+|  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Full name of each child | Age | Date of birth | M/F | Ethnic origin\* | Name of person with whom each child is living at time of application and relationship (if any) of that person to child | Relationship of applicant to child | Relationship of respondent to child |
+
+|  |  |
+| --- | --- |
+| \*Select ethnic origin from the following list: |  |
+| 1 | New Zealand European |
+| 2 | Māori |
+| 3 | Samoan |
+| 4 | Cook Island Māori |
+| 5 | Tongan |
+| 6 | Niuean |
+| 7 | Chinese |
+| 8 | Indian |
+| 9 | Other: \[*specify*\] |
+|  |  |
+
+Previous applications: \[*give file number of any previous applications between the parties, and the court where they were filed*\]
+
+Existing orders between the parties: \[*give details of any existing order between the parties, including the date the order was made, the court that made the order, and the court file number*\]
+
+Existing orders relating to any child: \[*give details of any existing order relating to any child affected by the application, including the date the order was made, the court that made the order, and the court file number*\]
+
+Previous attendance at a safety programme: \[*if you have previously attended a safety programme provided by a service provider and wish to attend a further programme with that provider, give the name of that service provider*\]
+
+Date stamp:
+
+The accompanying applications are filed by:
+
+Address for service:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 4A: inserted, on 1 October 2014, by [rule 22](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160142) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 
 </details>
 
@@ -14599,14 +14850,9 @@ I believe that you are capable of giving evidence that may assist the court.
 
 ###### \*Summons to appear before court
 
-\*On \[*date*\], the court directed you to attend a programme.
+\*On \[*date*\], the court directed you to undertake an assessment and attend a non-violence programme.
 
-The programme provider of that programme—
-
-- (\*(a) has notified the Registrar that you have failed to comply with that direction as follows: \[*set out nature of non-compliance alleged*\].
-- (\*(b) has requested that the direction be varied because the programme provider considers that—
-  - (\*(i) the programme is not appropriate for you.
-  - (\*(ii) you are not participating fully in the programme, and this is significantly affecting your ability to benefit fully from the programme.
+The service provider to whom you have been referred has notified the Registrar that you have failed to comply with that direction \[*set out nature of non-compliance*\].
 
 **You are summoned** to appear (\*as a witness) at the hearing at \[*time*\] on \[*date*\] at the Family Court at \[*place*\].
 
@@ -14638,6 +14884,8 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 form DV 13: amended, on 1 October 2014, by [rule 23(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160143) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 13: amended, on 1 October 2014, by [rule 23(3)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160143) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Schedule 5 form DV 13: amended, on 3 August 2009, by [rule 14(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167031) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 
 </details>
@@ -14696,7 +14944,8 @@ This order protects the following person(s):
       - (A) that is reasonably necessary in any emergency; or
       - (B) that is permitted under any order or written agreement relating to the role of providing day-to-day care for, or access to, or contact with, or custody of, any minor; or
       - (C) that is permitted under any special condition of this protection order; or
-      - (D) that is necessary for the purposes of attending a family group conference under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+      - (D) that is necessary for the purposes of attending a family group conference under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
+      - (E) that is necessary for the purposes of attending a settlement conference convened under [section 46Q](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027393) of the Care of Children Act 2004.
 
 |  |
 | --- |
@@ -14724,18 +14973,20 @@ This order protects the following person(s):
 
   Unless otherwise stated, these conditions last for the duration of this order.
 
-###### \*4 Attendance at programme
+###### \*4 Attendance at assessment and non-violence programme
 
-- The court directs \[*full name of respondent and/or associated respondent*\] to attend the following programme: \[*specify name of programme and programme provider*\].
-- The respondent (*or* associated respondent) must attend the programme—
-  - (\*(a) for \[*number*\] sessions per month.
-  - (\*(b) for 1 session per month and for any other session or sessions per month that the programme provider from time to time specifies.
-  - (\*(c) for the number of sessions per month that the programme provider from time to time specifies.
+The court directs \[*full name of respondent*\] to undertake an assessment and attend a non-violence programme.
 
-  The respondent (*or* associated respondent) must attend the programme for the first time—
+The Registrar of the court will arrange for the respondent to be referred to a service provider, and the respondent must meet with the service provider so that the service provider may—
 
-  - (\*(a) on \[*date*\] at \[*time*\] at \[*place*\].
-  - (\*(b) on a date and at a time and place to be advised by the programme provider as soon as practicable.
+- (a) undertake an assessment of the respondent; and
+- (b) determine whether there is an appropriate non-violence programme for the respondent to attend.
+
+If there is an appropriate non-violence programme for the respondent to attend, the service provider of that programme will settle in writing with the respondent—
+
+- (a) the number of programme sessions the respondent must attend; and
+- (b) the place, date, and time of the first programme session, and all subsequent programme sessions, that the respondent must attend; and
+- (c) any other terms of attendance.
 
 |  |
 | --- |
@@ -14803,11 +15054,17 @@ The effect of this condition is that any firearms licence held by you is automat
 
 If you do not surrender to the Police all weapons in your possession or under your control, and your firearms licence, within 24 hours after being served with this order, or on demand made by a member of the Police, the Police may use their powers under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) to enter your property without warrant and search for and seize the weapons. You may also be prosecuted for failing to comply with this order (*see* below).
 
-###### Objection to direction to attend programme
+###### \*Objection to direction to attend assessment and non-violence programme
 
-The court has directed you to attend a programme. You have 10 working days after you have been served with this order to notify the court if you object to that direction.
+The court has directed you to undertake an assessment and attend a non-violence programme.
 
-If you do not make an objection within this 10-working-day period, and then fail to attend programme sessions, you may be prosecuted for failing to comply with this order (*see* below).
+You have 10 working days after you have been served with this order to notify the Family Court at \[*place*\] if you object to that direction.
+
+If you do not make an objection within that period, and then fail without reasonable excuse to comply with the direction, you may be prosecuted. (*See* **Consequences of failing to comply with direction** below.)
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
 
 ###### Prohibition on contact with protected person
 
@@ -14823,14 +15080,24 @@ If a child of the applicant's family attains the age of 17 and continues to ordi
 
 If the applicant dies, this order continues to apply for the benefit of the other protected persons until it lapses or is discharged. In the case of a protected person who at the time of the applicant's death was a child of the applicant's family, the order continues to apply to that person until he or she attains the age of 17, unless it sooner lapses or is discharged.
 
+###### \*Notification of safety concerns for protected persons
+
+If, following an assessment, or at any time during your attendance at a non-violence programme, a service provider has concerns about the safety of a protected person, the service provider must without delay notify the Registrar of the court about those concerns.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
 ###### Modification or discharge of this order
 
 You (or any other party) may apply to the court at any time—
 
 - (a) for the modification or discharge of the standard condition relating to weapons. (The court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
 - (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
-- (c) for the variation or discharge of a direction to attend a programme, or for that direction to be made:
+- (c) *\[Revoked\]*
 - (d) for this order to be discharged.
+
+You or the applicant may apply to the Family Court for a variation or discharge of a direction to undertake an assessment and attend a non-violence programme, or for such a direction to be made.
 
 ###### Consequences of breach of this order
 
@@ -14841,15 +15108,19 @@ You commit an offence if you breach the order by—
 
 You have a defence to proceedings for this offence if you can prove that you had a reasonable excuse for breaching the order.
 
-The maximum penalty for this offence is 2 years' imprisonment.
+The maximum penalty for this offence is 3 years’ imprisonment.
 
 If a constable has good cause to suspect that you have breached this order, you may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
 
-###### Consequences of failing to comply with direction
+###### \*Consequences of failing to comply with direction
 
-You commit an offence if, without reasonable excuse, you fail on any occasion to comply with a direction to attend a programme.
+You commit an offence if, without reasonable excuse, you fail on any occasion to comply with a direction to undertake an assessment and attend a non-violence programme.
 
-The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000.
+The maximum penalty for this offence is 6 months’ imprisonment or a fine not exceeding $5,000.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
 
 ###### Advice
 
@@ -14891,9 +15162,11 @@ Note that the special conditions of this order may specify who is entitled to co
 
 The effect of this condition is that any firearms licence held by the respondent or associated respondent is automatically suspended as soon as this order is made. If the order becomes final, the licence is automatically revoked. However, this condition may be modified or discharged by the court (*see* below).
 
-###### Attendance at programme
+###### Attendance at safety programme
 
-If you have requested referral to a programme, you will be advised in the near future of the programme provider and the relevant dates. If you wish to make that request for yourself or for any child or other person protected by the order, you may do so by contacting the Registrar.
+If you have requested a referral to a safety programme, you will be contacted by a service provider in the near future.
+
+If you wish to request a referral for yourself or for 1 or more children of your family or for any other persons protected by the protection order, you may do so by contacting the Registrar.
 
 ###### Modification or discharge of this order
 
@@ -14901,8 +15174,10 @@ You (or any other party, including the respondent or associated respondent) may 
 
 - (a) for the modification or discharge of the standard condition relating to weapons. (The court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
 - (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
-- (c) for the variation or discharge of a direction that the respondent or associated respondent attend a programme, or for that direction to be made:
+- (c) *\[Revoked\]*
 - (d) for this order to be discharged.
+
+If you are the applicant, then either you or the respondent may apply to a Family Court at any time for the variation or discharge of a direction that the respondent undertake an assessment and attend a non-violence programme, or for such a direction to be made.
 
 If the respondent or associated respondent makes any of these applications, you will be notified and have an opportunity to dispute the application.
 
@@ -14915,15 +15190,19 @@ The respondent or associated respondent commits an offence if he or she—
 
 The respondent or associated respondent will have a defence to proceedings for this offence if it can be proved that he or she had a reasonable excuse for breaching the order.
 
-The maximum penalty for this offence is 2 years' imprisonment.
+The maximum penalty for this offence is 3 years’ imprisonment.
 
 If a constable has good cause to suspect that the respondent or associated respondent has breached the order, the respondent or associated respondent may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
 
-###### Consequences of failing to comply with direction
+###### \*Consequences of failing to comply with direction
 
-The respondent or associated respondent commits an offence if, without reasonable excuse, he or she fails on any occasion to comply with a direction to attend a programme.
+The respondent or associated respondent commits an offence if, without reasonable excuse, he or she fails on any occasion to comply with a direction to undertake an assessment and attend a non-violence programme.
 
-The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000.
+The maximum penalty for this offence is 6 months’ imprisonment or a fine not exceeding $5,000.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
 
 ###### Advice
 
@@ -14935,6 +15214,21 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(3)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(4)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(5)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(6)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(7)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(8)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(9)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(10)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(11)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(12)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(13)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(14)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(15)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(16)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Schedule 5 form DV 14: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 - Schedule 5 form DV 14: amended, on 28 October 2009, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
 - Schedule 5 form DV 14: amended, on 1 July 2005, by [rule 33(1)](../2005/101-family-courts-amendment-rules-2005.md#DLM326651) of the Family Courts Amendment Rules 2005 (SR 2005/101).
@@ -15060,7 +15354,8 @@ This order protects the following person(s):
       - (A) that is reasonably necessary in any emergency; or
       - (B) that is permitted under any order or written agreement relating to the role of providing day-to-day care for, or access to, or contact with, or custody of, any minor; or
       - (C) that is permitted under any special condition of this protection order; or
-      - (D) that is necessary for the purposes of attending a family group conference under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+      - (D) that is necessary for the purposes of attending a family group conference under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
+      - (E) that is necessary for the purposes of attending a settlement conference convened under [section 46Q](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027393) of the Care of Children Act 2004.
 
 |  |
 | --- |
@@ -15090,18 +15385,20 @@ This order protects the following person(s):
 
   Unless otherwise stated, these conditions last for the duration of this order.
 
-###### \*4 Attendance at programme
+###### \*4 Attendance at assessment and non-violence programme
 
-- The court directs (*or* has directed) \[*full name of respondent and/or associated respondent*\] to attend the following programme: \[*specify name of programme and programme provider*\].
-- The respondent (*or* associated respondent) must attend the programme—
-  - (\*(a) for \[*number*\] sessions per month.
-  - (\*(b) for 1 session per month and for any other session or sessions per month that the programme provider from time to time specifies.
-  - (\*(c) for the number of sessions per month that the programme provider from time to time specifies.
+The court directs \[*full name of respondent*\] to undertake an assessment and attend a non-violence programme.
 
-  The respondent (*or* associated respondent) must attend the programme for the first time—
+The Registrar of the court will arrange for the respondent to be referred to a service provider, and the respondent must meet with the service provider so that the service provider may—
 
-  - (\*(a) on \[*date*\] at \[*time*\] at \[*place*\].
-  - (\*(b) on a date and at a time and place to be advised by the programme provider as soon as practicable.
+- (a) undertake an assessment of the respondent; and
+- (b) determine whether there is an appropriate non-violence programme for the respondent to attend.
+
+If there is an appropriate non-violence programme for the respondent to attend, the service provider of that programme will settle in writing with the respondent—
+
+- (a) the number of programme sessions the respondent must attend; and
+- (b) the place, date, and time of the first programme session, and all subsequent programme sessions, that the respondent must attend; and
+- (c) any other terms of attendance.
 
 |  |
 | --- |
@@ -15123,9 +15420,13 @@ This order is a final protection order that lasts indefinitely. Certain conditio
 
 \*This order may permit you to have in your possession, or under your control, a specified weapon, or weapons of a specified class, either unconditionally or subject to certain conditions. You may also be permitted to hold a firearms licence. You are in breach of this order if you possess weapons, or have weapons under your control, other than as permitted by this order.
 
-###### \*Objection to direction to attend programme
+###### \*Objection to direction to attend assessment and non-violence programme
 
-\*The court has directed you to attend a programme. If you fail to attend programme sessions, you may be prosecuted for failing to comply with this order (*see* below).
+The court has directed you to undertake an assessment and attend a non-violence programme.
+
+You have 10 working days after you have been served with this order to notify the Family Court at \[*place*\] if you object to that direction.
+
+If you do not make an objection within that period, and then fail without reasonable excuse to comply with the direction, you may be prosecuted. (*See* **Consequences of failing to comply with direction** below.)
 
 |  |
 | --- |
@@ -15143,14 +15444,24 @@ If a child of the applicant's family attains the age of 17 and continues to ordi
 
 If the applicant dies, this order continues to apply for the benefit of the other protected persons until it lapses or is discharged. In the case of a protected person who at the time of the applicant's death was a child of the applicant's family, the order continues to apply to that person until he or she attains the age of 17, unless it sooner lapses or is discharged.
 
+###### \*Notification of safety concerns for protected persons
+
+If, following an assessment, or at any time during your attendance at a non-violence programme, a service provider has concerns about the safety of a protected person, the service provider must without delay notify the Registrar of the court about those concerns.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
 ###### Modification or discharge of this order
 
 You (or any other party) may apply to the court at any time—
 
 - (a) for the modification or discharge of the standard condition relating to weapons. (The court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
 - (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
-- (c) for the variation or discharge of a direction to attend a programme, or for that direction to be made:
+- (c) *\[Revoked\]*
 - (d) for this order to be discharged.
+
+You or the applicant may apply to the Family Court for a variation or discharge of a direction to undertake an assessment and attend a non-violence programme, or for such a direction to be made.
 
 ###### Consequences of breach of this order
 
@@ -15161,15 +15472,19 @@ You commit an offence if you breach the order by—
 
 You have a defence to proceedings for this offence if you can prove that you had a reasonable excuse for breaching the order.
 
-The maximum penalty for this offence is 2 years' imprisonment.
+The maximum penalty for this offence is 3 years’ imprisonment.
 
 If a constable has good cause to suspect that you have breached this order, you may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
 
-###### Consequences of failing to comply with direction
+###### \*Consequences of failing to comply with direction
 
-You commit an offence if, without reasonable excuse, you fail on any occasion to comply with a direction to attend a programme.
+You commit an offence if, without reasonable excuse, you fail on any occasion to comply with a direction to undertake an assessment and attend a non-violence programme.
 
-The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000.
+The maximum penalty for this offence is 6 months’ imprisonment or a fine not exceeding $5,000.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
 
 ###### Advice
 
@@ -15195,9 +15510,11 @@ You may withdraw that consent at any time. If that happens (and this order has n
 
 Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
 
-###### Attendance at programme
+###### Attendance at safety programme
 
-If you have requested referral to a programme, you will be advised in the near future of the programme provider and the relevant dates. If you wish to make a request for yourself or for any child or other person protected by the order, you may do so by contacting the Registrar.
+If you have requested a referral to a safety programme, you will be contacted by a service provider in the near future.
+
+If you wish to request a referral for yourself or for 1 or more children of your family or for any other persons protected by the protection order, you may do so by contacting the Registrar.
 
 ###### Modification or discharge of this order
 
@@ -15205,8 +15522,10 @@ You (or any other party, including the respondent or associated respondent) may 
 
 - (a) for the modification or discharge of the standard condition relating to weapons. (The court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
 - (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
-- (c) for the variation or discharge of a direction that the respondent or associated respondent attend a programme, or for that direction to be made:
+- (c) *\[Revoked\]*
 - (d) for this order to be discharged.
+
+If you are the applicant, then either you or the respondent may apply to a Family Court at any time for the variation or discharge of a direction that the respondent undertake an assessment and attend a non-violence programme, or for such a direction to be made.
 
 If the respondent or associated respondent makes any of these applications, you will be notified and have an opportunity to dispute the application.
 
@@ -15219,15 +15538,19 @@ The respondent or associated respondent commits an offence if he or she—
 
 The respondent or associated respondent will have a defence to proceedings for this offence if it can be proved that he or she had a reasonable excuse for breaching the order.
 
-The maximum penalty for this offence is 2 years' imprisonment.
+The maximum penalty for this offence is 3 years’ imprisonment.
 
 If a constable has good cause to suspect that the respondent or associated respondent has breached the order, the respondent or associated respondent may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
 
-###### Consequences of failing to comply with direction
+###### \*Consequences of failing to comply with direction
 
-The respondent or associated respondent commits an offence if, without reasonable excuse, he or she fails on any occasion to comply with a direction to attend a programme.
+The respondent or associated respondent commits an offence if, without reasonable excuse, he or she fails on any occasion to comply with a direction to undertake an assessment and attend a non-violence programme.
 
-The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000.
+The maximum penalty for this offence is 6 months’ imprisonment or a fine not exceeding $5,000.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
 
 ###### Advice
 
@@ -15240,6 +15563,21 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 <details><summary>Amendment history</summary>
 
 - Schedule 5 form DV 15 heading: amended, on 1 July 2010, by [rule 7(1)](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976783) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(3)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(4)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(5)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(6)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(7)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(8)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(9)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(10)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(11)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(12)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(13)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(14)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(15)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(16)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Schedule 5 form DV 15: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 - Schedule 5 form DV 15: amended, on 1 July 2010, by [rule 7(2)](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976783) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
 - Schedule 5 form DV 15: amended, on 28 October 2009, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
@@ -16268,15 +16606,15 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <a id="DLM2512595"></a>
 
-### DV 24 Objection to direction to attend programme
+### DV 24 Objection to direction to undertake assessment and attend non-violence programme
 
 [r 319(1)](#DLM148232)
 
-[Section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Section 51E(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
 ###### (Front page—Form DV 1)
 
-I, \[*full name*\], the respondent (*or* the associated respondent) under the temporary protection order made on \[*date*\] in favour of \[*full name*\], the applicant, against me (*or* \[*full name of respondent if objection made by associated respondent*\], the respondent), object to the direction that I attend a programme.
+I, \[*full name*\], the respondent (*or* the associated respondent) under the temporary protection order made on \[*date*\] in favour of \[*full name*\], the applicant, against me (*or* \[*full name of respondent if objection made by associated respondent*\], the respondent), object to the direction that I undertake an assessment and attend a non-violence programme.
 
 I request—
 
@@ -16331,17 +16669,25 @@ If you need help, consult a lawyer or contact a Family Court office immediately.
 
 The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 24 heading: replaced, on 1 October 2014, by [rule 26(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160166) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 24: amended, on 1 October 2014, by [rule 26(3)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160166) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 24: amended, on 1 October 2014, by [rule 26(4)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160166) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+
+</details>
+
 <a id="DLM2512596"></a>
 
-### DV 25 Notice of result of objection to direction to attend programme
+### DV 25 Notice of result of objection to direction to undertake assessment and attend non-violence programme
 
-[r 321(a)](#DLM148234)
+[r 321(1)](#DLM148234)
 
-[Section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Section 51F(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
 ###### (Heading—Form DV 2)
 
-After considering the objection of \[*full name*\], the respondent (*or* the associated respondent) under the temporary protection order made on \[*date*\] in favour of \[*full name*\], the applicant, against the objector (*or* \[*full name of respondent if objection made by associated respondent*\], the respondent), that the objector attend a programme, the court—
+After considering the objection of \[*full name*\], the respondent (*or* the associated respondent) under the temporary protection order made on \[*date*\] in favour of \[*full name*\], the applicant, against the objector (*or* \[*full name of respondent if objection made by associated respondent*\], the respondent), to the direction that the objector undertake an assessment and attend a non-violence programme, the court—
 
 - (\*(a) confirms the direction. The terms of the direction are as follows: \[*set out terms of the direction confirmed*\].
 - (\*(b) confirms the direction but varies the terms of the direction as follows: \[*set out terms of the variation*\]. The terms of the direction, as varied, are as follows: \[*set out terms of the direction, as varied*\].
@@ -16357,7 +16703,7 @@ After considering the objection of \[*full name*\], the respondent (*or* the ass
 
 **Consequences of failure to comply with direction**
 
-If, without reasonable excuse, you fail to comply with a direction to attend a programme, you commit an offence. The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000, or both.
+If, without reasonable excuse, you fail to comply with a direction to undertake an assessment and attend a non-violence programme, you commit an offence. The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000, or both.
 
 ###### Advice
 
@@ -16367,39 +16713,26 @@ If you need help, consult a lawyer or contact a Family Court office immediately.
 
 The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 25 heading: replaced, on 1 October 2014, by [rule 27(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160168) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 25: amended, on 1 October 2014, by [rule 27(3)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160168) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 25: amended, on 1 October 2014, by [rule 27(4)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160168) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 25: amended, on 1 October 2014, by [rule 27(5)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160168) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+
+</details>
+
 <a id="DLM2512597"></a>
 
 ### DV 26 Request by programme provider for variation of direction to attend programme
 
 [r 322](#DLM148235)
 
-[Section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+<details><summary>Amendment history</summary>
 
-###### (Heading—Form DV 2)
+- Schedule 5 form DV 26: revoked, on 1 October 2014, by [rule 28](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160170) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 
-###### To the Registrar
-
-Family Court at \[*place*\]
-
-This request relates to the protection order made on \[*date*\] in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent (\*and \[*full name*\], the associated respondent).
-
-The court has directed that the respondent (*or* the associated respondent) attend a programme.
-
-I, \[*name of programme provider*\], the provider of that programme, request that the direction be varied by substituting a different programme. \[*Set out any recommendation as to the alternative programme*.\]
-
-\*I believe that the programme is not appropriate for the respondent (*or* the associated respondent), having regard to his (*or* her) character and personal history (\*and to other relevant circumstances).
-
-\*I consider that the respondent (*or* the associated respondent) is not participating fully in the programme, and that this is significantly affecting his (*or* her) ability to benefit fully from the programme.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-###### Statement in support
-
-I say: \[*set out sufficient information to inform the court of the facts relied on in support of the request, including grounds for the belief that the programme is inappropriate or, if applicable, details of the failure to participate*\].
-
-\_\_\_\_ <br>Signature of programme provider<br> \_\_\_\_ <br>Date
+</details>
 
 <a id="DLM2512598"></a>
 
@@ -17660,7 +17993,7 @@ If you do not appear at the hearing, or if on appearing you do not satisfy the c
 
 |  |
 | --- |
-| \*Include only if section 138(1)(a) of the Family Proceedings Act 1980 applies. |
+| \*Include only if [section 138(1)(a)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41421) of the Family Proceedings Act 1980 applies. |
 
 \*If the court confirms the order, it will become a maintenance order for the purposes of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and may be enforced in New Zealand under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150).
 
@@ -17856,7 +18189,7 @@ On application made to it, the court orders that the respondent pay, in respect 
 
 ###### Payments
 
-Unless you are notified to the contrary by the Commissioner of Inland Revenue, all payments under the order must be paid to the Commissioner of Inland Revenue in accordance with the Child Support Act 1991. It is the Commissioner's duty to enforce the order.
+Unless you are notified to the contrary by the Commissioner of Inland Revenue, all payments under the order must be paid to the Commissioner of Inland Revenue in accordance with the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150). It is the Commissioner's duty to enforce the order.
 
 <a id="DLM2512628"></a>
 
@@ -20042,7 +20375,7 @@ I make this application in my capacity as—
 - (\*(b) the attorney of \[*name of the person in respect of whom the application is made*\].
 - (\*(c) a social worker within the meaning of the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527).
 - (\*(d) a medical practitioner.
-- (\*(e) a representative of \[*name of group*\], being a group that is engaged, otherwise than for commercial gain, in the provision of services and facilities for the welfare of persons in relation to whom the court has jurisdiction in accordance with section 6 of the Act.
+- (\*(e) a representative of \[*name of group*\], being a group that is engaged, otherwise than for commercial gain, in the provision of services and facilities for the welfare of persons in relation to whom the court has jurisdiction in accordance with [section 6](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126577) of the Act.
 - (\*(f) the superintendent (*or* licensee *or* supervisor *or* other person in charge) of \[*name of institution*\], being the hospital (*or* home *or* other institution) in which \[*name of the person in respect of whom the application is made*\] is a patient (*or* resident).
 - (\*(g) a person granted leave of the court to make this application.
 
@@ -20203,9 +20536,9 @@ I make this application in my capacity as—
 
 - (\*(a) a \[*specified relative*\] of \[*name of the person in respect of whom the application is made*\].
 - (\*(b) the attorney of \[*name of the person in respect of whom the application is made*\].
-- (\*(c) a social worker employed by the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989.
+- (\*(c) a social worker employed by the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
 - (\*(d) a medical practitioner.
-- (\*(e) a representative of \[*name of group*\], being a group that is engaged, otherwise than for commercial gain, in the provision of services and facilities for the welfare of persons in relation to whom the court has jurisdiction in accordance with section 6 of the Act.
+- (\*(e) a representative of \[*name of group*\], being a group that is engaged, otherwise than for commercial gain, in the provision of services and facilities for the welfare of persons in relation to whom the court has jurisdiction in accordance with [section 6](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126577) of the Act.
 - (\*(f) the superintendent (*or* licensee *or* supervisor *or* other person in charge) of \[*name of institution*\], being the hospital (*or* home *or* other institution) in which \[*name of the person in respect of whom the application is made*\] is a patient (*or* resident).
 - (\*(g) the manager of the property of \[*name of the person in respect of whom the application is made*\].
 - (\*(h) a person granted leave of the court to make this application.
@@ -21086,7 +21419,7 @@ The manager has all the powers specified in [Schedule 1](../../../act/public/198
 
 ***or***
 
-The manager has, in respect of the property to which this order relates, the following rights and powers, all of which are specified in [clause 1 of Schedule 1](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128111) of the Protection of Personal and Property Rights Act 1988:
+The manager has, in respect of the property to which this order relates, the following rights and powers, all of which are specified in [clause 1](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128111) of Schedule 1 of the Protection of Personal and Property Rights Act 1988:
 
 \[*specify rights and powers of manager*\].
 
@@ -21701,7 +22034,7 @@ An application (*see* the attached copy) has been filed in this court by \[*full
 
 ###### Jurisdiction of court
 
-The court may make an order if \[*set out bases for jurisdiction in respect of each order sought, following closely the relevant provisions of the Care of Children Act 2004*\].
+The court may make an order if \[*set out bases for jurisdiction in respect of each order sought, following closely the relevant provisions of the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232)*\].
 
 ###### Notice of response
 
