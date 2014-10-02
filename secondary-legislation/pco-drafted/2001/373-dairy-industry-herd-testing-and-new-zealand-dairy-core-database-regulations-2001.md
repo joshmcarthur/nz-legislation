@@ -10,9 +10,9 @@ gazetted: "2002-12-06"
 
 # Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/373/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/373/en/2014-10-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 2 October 2014
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 3rd day of December 2001
 
 Present:<br>The Right Hon Helen Clark presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -58,13 +58,15 @@ These regulations come into force on the 28th day after the date of their notifi
 
 **dairy herd testing standard** means New Zealand Standard NZS 8100 Dairy Herd Testing, as may be amended from time to time
 
-**LIC** means Livestock Improvement Corporation Limited and, in [regulation 9](#DLM97123), includes any interconnected body corporate of that company
+**LIC** means Livestock Improvement Corporation Limited
+
+**manager of the core database** means the dairy industry entity nominated by the Crown under [section 65A(1)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM1125412) of the Act to manage the core database
 
 **Ministry** means the department of State that is, with the authority of the Prime Minister, responsible for the administration of these regulations
 
 **Panel** means the New Zealand Dairy Core Database Access Panel established by [regulation 13](#DLM97133)
 
-**publish** means to publish in the *Gazette* and on LIC’s website in an electronic form that is publicly accessible
+**publish** means to publish in the *Gazette* and on the manager of the core database’s website in an electronic form that is publicly accessible
 
 **regulated herd testing** means the operation of testing the milk of milk cows in any 2 or more herds that are the property of different persons for the purpose of recording the production of individual cows within those herds in respect of milk or components of milk.
 
@@ -74,14 +76,30 @@ These regulations come into force on the 28th day after the date of their notifi
 - (b) chief executive:
 - (c) core database:
 - (d) herd testing:
-- (e) interconnected body corporate.
+- (e) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1) **approved standard**: revoked, on 26 July 2002, by [regulation 3(1)](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136625) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
 - Regulation 3(1) **dairy herd testing standard**: substituted, on 21 June 2007, by [regulation 4](../2007/118-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM436358) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2007 (SR 2007/118).
+- Regulation 3(1) **LIC**: amended, on 2 October 2014, by [regulation 4(1)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249608) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 3(1) **manager of the core database**: inserted, on 2 October 2014, by [regulation 4(3)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249608) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 3(1) **publish**: amended, on 2 October 2014, by [regulation 4(2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249608) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 - Regulation 3(1) **standard**: revoked, on 26 July 2002, by [regulation 3(1)](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136625) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
 - Regulation 3(2): substituted, on 26 July 2002, by [regulation 3(3)](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136625) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
+- Regulation 3(2)(e): revoked, on 2 October 2014, by [regulation 4(4)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249608) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+
+</details>
+
+<a id="DLM6280509"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM6280845) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 2 October 2014, by [regulation 5](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249613) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 
 </details>
 
@@ -99,8 +117,15 @@ This Part provides for—
 
 - (a) the prohibition of regulated herd testing except by certified herd testers; and
 - (b) the terms and conditions of regulated herd testing; and
-- (c) the information that must be supplied to LIC for entering into the core database; and
-- (d) conditions relating to the herd testing service offered by LIC.
+- (c) the information that must be supplied to the manager of the core database for entering into the core database.
+- (d) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(c): replaced, on 2 October 2014, by [regulation 6](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249615) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 4(d): revoked, on 2 October 2014, by [regulation 6](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249615) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+
+</details>
 
 ### Restrictions on herd testing
 
@@ -134,66 +159,86 @@ This Part provides for—
 
 (1) Every certified herd tester must—
 
-- (a) supply herd testing data to LIC as required by [regulation 7](#DLM97118); and
-- (b) ensure that the equipment and methods used for sampling, measuring, and analysing milk and supplying data to LIC meet the operating and accuracy standards specified in the dairy herd testing standard.
+- (a) supply herd testing data to the manager of the core database as required by [regulation 7](#DLM97118); and
+- (b) ensure that the equipment and methods used for sampling, measuring, and analysing milk and supplying data to the manager of the core database meet the operating and accuracy standards specified in the dairy herd testing standard.
 
 (2) Continuation of certification as a herd tester is subject to compliance with subclause (1).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(1)(a): amended, on 2 October 2014, by [regulation 7](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249616) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 6(1)(b): amended, on 2 October 2014, by [regulation 7](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249616) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 - Regulation 6(1)(b): amended, on 26 July 2002, by [regulation 5](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136629) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
 
 </details>
 
-### Supply of data to LIC
+### Supply of data to manager of core database
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 2 October 2014, by [regulation 8](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249617) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+
+</details>
 
 <a id="DLM97118"></a>
 
-#### 7 Supply of data to LIC
+#### 7 Supply of data to manager of core database
 
-(1) Every certified herd tester must collect and supply to LIC all of the herd testing data specified in [Schedule 2](#DLM97174) relating to its herd testing activities in accordance with the requirements for data set out in the dairy herd testing standard.
+(1) Every certified herd tester must collect and supply to the manager of the core database all of the herd testing data specified in [Schedule 2](#DLM97174) relating to its herd testing activities in accordance with the requirements for data set out in the dairy herd testing standard.
 
-(2) The data must be supplied in a format that is compatible with LIC’s systems for entering data into the core database.
+(2) The data must be supplied in a format that is compatible with the manager of the core database’s systems for entering data into the core database.
 
-(3) The data must be supplied to LIC no later than 15 working days after it is collected by the certified herd tester.
+(3) The data must be supplied to the manager of the core database no later than 15 working days after it is collected by the certified herd tester.
 
-(4) The requirement in subclause (1) may be modified by agreement between the certified herd tester, LIC, and the owner of the dairy herd, if that agreement provides for LIC to be supplied with some or all of the data by another means.
+(4) The requirement in subclause (1) may be modified by agreement between the certified herd tester, the manager of the core database, and the owner of the dairy herd, if that agreement provides for the manager of the core database to be supplied with some or all of the data by another means.
 
 (5) Subclause (1) does not apply to data relating to herd testing activities for the purpose of determining only the somatic cell count of cows in a herd.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 7 heading: amended, on 2 October 2014, by [regulation 9(1)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249618) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 - Regulation 7(1): substituted, on 26 July 2002, by [regulation 6](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136630) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
+- Regulation 7(1): amended, on 2 October 2014, by [regulation 9(2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249618) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 - Regulation 7(2): substituted, on 26 July 2002, by [regulation 6](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136630) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
+- Regulation 7(2): amended, on 2 October 2014, by [regulation 9(3)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249618) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 7(3): amended, on 2 October 2014, by [regulation 9(2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249618) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 7(4): amended, on 2 October 2014, by [regulation 9(2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249618) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 
 </details>
 
 <a id="DLM97120"></a>
 
-#### 8 LIC must enter information into database
+#### 8 Manager of core database must enter information into database
 
-LIC must enter all data provided to it under these regulations into the database unless it is satisfied that the data, or the format in which it has been supplied, does not comply with the dairy herd testing standard or these regulations.
+The manager of the core database must enter all data provided to it under these regulations into the database unless it is satisfied that the data, or the format in which it has been supplied, does not comply with the dairy herd testing standard or these regulations.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 8 heading: amended, on 2 October 2014, by [regulation 10(1)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249619) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 8: amended, on 2 October 2014, by [regulation 10(2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249619) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 - Regulation 8: amended, on 26 July 2002, by [regulation 7](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136631) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
 
 </details>
 
 ### Conditions relating to herd testing service that must be offered by LIC
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 2 October 2014, by [regulation 11](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249620) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+
+</details>
+
 <a id="DLM97123"></a>
 
 #### 9 LIC must offer nationwide herd testing service and uniform prices within regions
 
-(1) This regulation applies while LIC is a certified herd tester.
+<details><summary>Amendment history</summary>
 
-(2) LIC must—
+- Regulation 9: revoked, on 2 October 2014, by [regulation 12](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249621) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 
-- (a) provide its herd testing services to any dairy farmer in New Zealand who requests those services and who—
-  - (i) pays the fee due to LIC for the supply of those services; and
-  - (ii) provides or arranges to provide LIC with data to enable LIC to comply with [regulation 7(1)](#DLM97118); and
-- (b) use the same methodology to calculate prices for herd testing services for all dairy herds within a region specified in [Schedule 3](#DLM97178), so that prices are uniform throughout the region.
+</details>
+
+*\[Revoked\]*
 
 ### Standard for herd testing
 
@@ -221,13 +266,21 @@ Certified herd testers must comply with the dairy herd testing standard.
 
 This Part—
 
-- (a) prohibits LIC from entering into exclusive arrangements for access to data in the core database:
+- (a) prohibits LIC and the manager of the core database from entering into exclusive arrangements for access to data in the core database:
 - (b) provides for the establishment of a Panel to—
   - (i) decide applications for access to data in the core database; and
-  - (ii) determine other circumstances in which LIC must make data in the core database available:
+  - (ii) determine other circumstances in which the manager of the core database must make data in the core database available:
 - (c) sets out the criteria on which the Panel must or may grant an application for access or may make a determination regarding access:
 - (d) allows the Panel to set terms and conditions on which data in the core database must be made available:
-- (e) places other restrictions on LIC in relation to the core database.
+- (e) places other restrictions on LIC and the manager of the core database in relation to the core database.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(a): amended, on 2 October 2014, by [regulation 13(1)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249622) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 11(b)(ii): amended, on 2 October 2014, by [regulation 13(2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249622) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 11(e): amended, on 2 October 2014, by [regulation 13(1)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249622) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+
+</details>
 
 ### No exclusive access arrangements
 
@@ -235,7 +288,13 @@ This Part—
 
 #### 12 No exclusive access arrangements
 
-LIC must not enter into exclusive arrangements for access to data in the core database.
+Neither LIC nor the manager of the core database may enter into exclusive arrangements for access to data in the core database.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12: amended, on 2 October 2014, by [regulation 14](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249623) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+
+</details>
 
 ### Panel
 
@@ -262,8 +321,14 @@ LIC must not enter into exclusive arrangements for access to data in the core da
 The functions of the Panel are to—
 
 - (a) decide applications for access to data in the core database; and
-- (b) determine other circumstances in which LIC must make data in the core database available (including, for example, at the request of persons who have supplied the information from which that data results); and
+- (b) determine other circumstances in which the manager of the core database must make data in the core database available (including, for example, at the request of persons who have supplied the information from which that data results); and
 - (c) appoint an auditor under [regulation 27](#DLM97152).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(b): amended, on 2 October 2014, by [regulation 15](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249624) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+
+</details>
 
 <a id="DLM97136"></a>
 
@@ -275,14 +340,15 @@ For the purpose of carrying out its functions, the Panel has and may exercise fu
 
 #### 16 Membership of Panel
 
-The Panel comprises 3 members appointed by the Minister of Agriculture, of whom—
+The Panel comprises 3 members appointed by the Minister for Primary Industries, of whom—
 
-- (a) 2 members must be recommended by Dairy InSight Incorporated; and
+- (a) 2 members must be recommended by DairyNZ Incorporated; and
 - (b) 1 member must have, in the Minister’s opinion, expertise in competition policy.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 16(a): amended, on 26 July 2002, by [regulation 9](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136634) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
+- Regulation 16: amended, on 2 October 2014, by [regulation 16(1)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249625) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 16(a): amended, on 2 October 2014, by [regulation 16(2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249625) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 
 </details>
 
@@ -307,19 +373,33 @@ An application for access to information in the core database must be—
 
 #### 19 Panel may set terms and conditions of access
 
-(1) The Panel may set terms and conditions (excluding LIC’s charges) on which data in the core database must be made available, including the form in which it must be made available and the time limits within which it must be made available.
+(1) The Panel may set terms and conditions (excluding the manager of the core database’s charges) on which data in the core database must be made available, including the form in which it must be made available and the time limits within which it must be made available.
 
-(2) LIC may require an applicant for access to the data in the core database to execute an agreement with LIC before access is granted.
+(2) LIC or the manager of the core database may require an applicant for access to the data in the core database to execute an agreement with LIC or the manager (as the case may be) before access is granted.
 
-(3) An agreement required by LIC under subclause (2) must contain the terms and conditions set by the Panel under subclause (1).
+(3) An agreement required by LIC or the manager of the core database under subclause (2) must contain the terms and conditions set by the Panel under subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(1): amended, on 2 October 2014, by [regulation 17(1)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249626) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 19(2): replaced, on 2 October 2014, by [regulation 17(2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249626) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 19(3): amended, on 2 October 2014, by [regulation 17(3)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249626) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+
+</details>
 
 <a id="DLM97142"></a>
 
 #### 20 Determination by Panel concerning access
 
-(1) The Panel may, either on its own initiative or at the request of a person, determine circumstances in which LIC must make data in the core database available.
+(1) The Panel may, either on its own initiative or at the request of a person, determine circumstances in which the manager of the core database must make data in the core database available.
 
 (2) The Panel may make a determination under subclause (1) only if it is satisfied that to do so is likely to be beneficial to the New Zealand dairy industry.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20(1): amended, on 2 October 2014, by [regulation 18](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249627) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+
+</details>
 
 <a id="DLM97143"></a>
 
@@ -327,55 +407,99 @@ An application for access to information in the core database must be—
 
 (1) [Schedules 4](#DLM97181) and [5](#DLM97619) apply to the Panel.
 
-(2) The Panel must provide LIC with a written copy of the Panel’s decisions and determinations concerning access to the database.
+(2) The Panel must provide—
 
-### Restrictions on LIC in relation to core database
+- (a) LIC with a written copy of the Panel’s decisions and determinations concerning access to the database, so far as they apply to LIC:
+- (b) the manager of the core database with a written copy of the Panel’s decisions and determinations concerning access to the database, so far as they apply to the manager.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(2): replaced, on 2 October 2014, by [regulation 19](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249628) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+
+</details>
+
+### Restrictions on LIC and manager of core database in relation to core database
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 2 October 2014, by [regulation 20](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249629) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+
+</details>
 
 <a id="DLM97145"></a>
 
-#### 22 Data must be retained by LIC
+#### 22 Manager must retain data
 
-(1) LIC must retain the following data in electronic form—
+(1) The manager of the core database must retain the following information in electronic form:
 
-- (a) all data that was provided to LIC under the [Herd Testing Regulations 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md) and that is held by LIC in electronic form at the commencement of these regulations; and
+- (a) all data provided to LIC under the [Herd Testing Regulations 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md) and held by LIC in electronic form at the commencement of these regulations; and
 - (b) all data provided to LIC after the commencement of these regulations under the [Herd Testing Regulations 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md); and
-- (c) all data provided to LIC under these regulations.
+- (c) all data provided to LIC or to the manager under these regulations.
 
-(2) LIC must retain that data so that it is readily retrievable.
+(2) The manager of the core database must retain the data so that it is readily retrievable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22: replaced, on 2 October 2014, by [regulation 20](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249629) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+
+</details>
 
 <a id="DLM97146"></a>
 
-#### 23 LIC must comply with Panel decisions
+#### 23 LIC and manager of core database must comply with Panel decisions
 
-LIC must comply with every decision of the Panel in relation to the supply of data in the core database (subject to payment of any charge for access set by LIC).
+LIC and the manager of the core database must comply with every decision of the Panel in relation to the supply of data in the core database (subject to payment of any charge for access).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23: replaced, on 2 October 2014, by [regulation 20](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249629) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+
+</details>
 
 <a id="DLM97147"></a>
 
-#### 24 Restrictions on LIC making data available
+#### 24 Restrictions on LIC and manager of core database making data available
 
-(1) LIC must not make data in the core database available except—
+(1) Neither LIC nor the manager of the core database may make data in the core database available except—
 
 - (a) in accordance with a decision or determination of the Panel; or
 - (b) to the owner or person in charge of the dairy herd to which the data relates; or
 - (c) to a person authorised to receive the data by the owner or person in charge of the dairy herd to which the data relates.
 
-(2) LIC must, on request in writing, provide data in the core database to a person referred to in subclause (1)(b) or (c) (subject to payment of any reasonable charge for access set by LIC).
+(2) A person referred to in subclause (1)(b) or (c) may request the manager of the core database to provide data in the core database, and the entity concerned must provide the requested data subject to payment of any reasonable charge for access set by that entity.
 
 (3) Subclause (1) does not prevent LIC from using data in the core database for the purposes of its own business. However, if LIC proposes to use data in any partnership or joint venture or other arrangement with any other person, subclause (1) applies to access to the information for that purpose.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24: replaced, on 2 October 2014, by [regulation 20](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249629) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+
+</details>
 
 <a id="DLM97148"></a>
 
 #### 25 Confidentiality
 
-(1) LIC must keep confidential, and must not disclose to any other person,—
+(1) LIC and the manager of the core database must keep confidential, and must not disclose to any other person,—
 
 - (a) any information contained in an application to the Panel in relation to the supply of data in the core database:
 - (b) the fact that an application has been made:
 - (c) the fact that any data in the core database has been made available as a result of an application.
 
-(2) In subclause (1), **any other person** includes any director, employee, or contractor of LIC, or any associated person of LIC, who is involved in any activity of LIC other than the operation of the database of which the core database forms a part.
+(2) In subclause (1), **any other person** includes—
 
-(3) Subclause (1) applies subject to any agreement that an applicant may reach with LIC in relation to their application.
+- (a) any director, employee, or contractor of LIC or of the manager of the core database; and
+- (b) any associated person of LIC or of the manager who is involved in any activity of LIC’s or the manager’s other than the operation of the database of which the core database forms a part.
+
+(3) Subclause (1) applies subject to any agreement that an applicant may reach with LIC or the manager of the core database in relation to their application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(1): amended, on 2 October 2014, by [regulation 21(1)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249634) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 25(2): replaced, on 2 October 2014, by [regulation 21(2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249634) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 25(3): amended, on 2 October 2014, by [regulation 21(3)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249634) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+
+</details>
 
 <a id="DLM97150"></a>
 
@@ -383,49 +507,61 @@ LIC must comply with every decision of the Panel in relation to the supply of da
 
 <a id="DLM97151"></a>
 
-#### 26 Obligations to publish information relating to LIC procedures
+#### 26 Manager must publish information relating to procedures and pricing methodologies
 
-(1) LIC must publish the following information:
+(1) The manager of the core database must publish the manager’s—
 
-- (a) its procedures for complying with decisions of the Panel, including maximum time periods for the provision of data; and
-- (b) its procedures for complying with [regulation 25](#DLM97148); and
-- (c) the pricing methodology or methodologies it uses to set charges for access to data in the core database (including charges it makes to businesses owned by it for access to that data), and the resulting prices from applying those methodologies.
+- (a) procedures for complying with decisions of the Panel, including maximum time periods for the provision of data; and
+- (b) procedures for complying with [regulation 25](#DLM97148); and
+- (c) pricing methodology or methodologies used to set charges for access to data in the core database (including charges that the manager makes to businesses it owns for access to that data), and the prices resulting from applying those methodologies.
 
-(2) LIC must publish the information required by subclause (1)—
+(2) The manager of the core database must publish the information required by subclause (1) as soon as practicable after 1 June in each year.
 
-- (a) as soon as practicable after the commencement of these regulations; and
-- (b) as soon as practicable after 1 June in each year after that.
+(3) The manager of the core database must ensure that the manager makes available, in the following ways, information that the manager is required by these regulations to publish:
 
-(3) LIC must ensure that it makes available, in the following ways, information that it is required by these regulations to publish:
-
-- (a) by making copies of the information available for inspection, during ordinary office hours, at the principal office of LIC; and
+- (a) by making copies of the information available for inspection, during ordinary office hours, at the manager’s office; and
 - (b) by providing the information to a person who requests it, in whichever of the following ways the person prefers:
   - (i) by post; or
-  - (ii) for collection, during ordinary office hours, from the principal office of LIC.
+  - (ii) for collection, during ordinary office hours, from the manager’s office.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26: replaced, on 2 October 2014, by [regulation 22](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249636) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+
+</details>
 
 <a id="DLM97152"></a>
 
-#### 27 Audit of LIC for compliance with Part 2 and this Part
+#### 27 Audit of LIC and manager of core database for compliance with Part 2 and this Part
 
-(1) The Panel must appoint an auditor to audit LIC’s compliance with [Part 2](#DLM97127) and this Part no later than 31 May in each year, and may reappoint that auditor.
+(1) The Panel must appoint an auditor to audit LIC’s and the manager of the core database’s compliance with [Part 2](#DLM97127) and this Part no later than 31 May in each year, and may reappoint that auditor.
 
 (2) The Panel must set the terms and conditions of the auditor’s appointment.
 
-(3) LIC (and not the Panel) must pay all of the auditor’s costs.
+(3) The entity that is audited (and not the Panel) must pay all of the auditor’s costs.
 
-(4) The auditor must audit LIC’s compliance with [Part 2](#DLM97127) and this Part as soon as practicable after 31 May in each year.
+(4) The auditor must audit LIC’s and the manager of the core database’s compliance with [Part 2](#DLM97127) and this Part as soon as practicable after 31 May in each year.
 
 (5) The auditor must provide its report to the chief executive and the Panel.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27 heading: amended, on 2 October 2014, by [regulation 23(1)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249638) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 27(1): amended, on 2 October 2014, by [regulation 23(2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249638) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 27(3): amended, on 2 October 2014, by [regulation 23(3)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249638) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 27(4): amended, on 2 October 2014, by [regulation 23(2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249638) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+
+</details>
 
 <a id="DLM97153"></a>
 
 #### 28 Powers of auditor
 
-(1) The directors of LIC must ensure that the auditor has access at all times to the records and other documents of LIC and of any subsidiaries of LIC for the purpose of carrying out the audit.
+(1) The directors of LIC or of the manager of the core database must ensure that the auditor has access at all times to the records and other documents of the entity and of any subsidiaries of the entity for the purpose of carrying out the audit.
 
-(2) The auditor is entitled to require from a director or employee of LIC any information and explanations relating to LIC and its subsidiaries that he or she thinks necessary for the effective carrying out of the audit.
+(2) The auditor is entitled to require from a director or an employee of LIC or of the manager of the core database any information and explanations relating to the entity and its subsidiaries that he or she thinks necessary for the effective carrying out of the audit.
 
-(3) If the board of LIC fails to comply with subclause (1), every director commits an offence and is liable on conviction to a fine not exceeding $10,000.
+(3) If the board of LIC or of the manager of the core database fails to comply with subclause (1), every director commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 (3A) A director or employee who fails to comply with subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
@@ -440,7 +576,10 @@ LIC must comply with every decision of the Panel in relation to the supply of da
 
 <details><summary>Amendment history</summary>
 
+- Regulation 28(1): replaced, on 2 October 2014, by [regulation 24(1)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249639) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 28(2): replaced, on 2 October 2014, by [regulation 24(1)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249639) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 - Regulation 28(3): substituted, on 26 July 2002, by [regulation 10](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136635) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
+- Regulation 28(3): amended, on 2 October 2014, by [regulation 24(2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249639) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 - Regulation 28(3A): inserted, on 26 July 2002, by [regulation 10](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136635) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
 - Regulation 28(3B): inserted, on 26 July 2002, by [regulation 10](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136635) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
 - Regulation 28 compare note: added, on 26 July 2002, by [regulation 10](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136635) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
@@ -453,7 +592,13 @@ LIC must comply with every decision of the Panel in relation to the supply of da
 
 (1) Information supplied to the chief executive under [section 66(1) or (2)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109140) of the Act must be verified by statutory declaration in the form specified in [Schedule 6](#DLM97633).
 
-(2) The statutory declaration referred to in subclause (1) must be made by a director or officer of LIC.
+(2) The statutory declaration referred to in subclause (1) must be made by a director or officer of LIC or by a director or an officer of the manager of the core database, whichever is appropriate in the circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(2): amended, on 2 October 2014, by [regulation 25](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249640) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+
+</details>
 
 <a id="DLM97157"></a>
 
@@ -463,10 +608,7 @@ LIC must comply with every decision of the Panel in relation to the supply of da
 
 (2) *Amendment(s) incorporated in the [regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md)*.
 
-(3) The gazette notice published in the *Gazette* on 17 August 2000, page 2272 is amended by—
-
-- (a) omitting all references to the Tribunal or the New Zealand Dairy Board, and substituting references to the chief executive of the Ministry of Agriculture and Forestry, except where the context otherwise requires; and
-- (b) omitting from the definition of **database manager** the words “means the entity appointed by the New Zealand Dairy Board to operate and manage the National Dairy Herd Improvement Database”, and substituting the words “Livestock Improvement Corporation Limited”.
+(3) *\[Revoked\]*
 
 (4) Licence to Conduct Herd Testing No. 2001/02 is amended by—
 
@@ -486,6 +628,7 @@ LIC must comply with every decision of the Panel in relation to the supply of da
 
 <details><summary>Amendment history</summary>
 
+- Regulation 30(3): revoked, on 2 October 2014, by [regulation 26](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249641) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 - Regulation 30(5): expired, on 3 October 2002, by [regulation 30(9)](#DLM97157).
 - Regulation 30(6): expired, on 3 October 2002, by [regulation 30(9)](#DLM97157).
 
@@ -495,11 +638,13 @@ LIC must comply with every decision of the Panel in relation to the supply of da
 
 #### 31 Transitional provisions
 
-(1) Every application to the Tribunal for access to data in the core database made before the commencement of these regulations but not determined by that date may be determined by the Panel.
+<details><summary>Amendment history</summary>
 
-(2) Every decision by the Tribunal granting access to data in the core database made before the commencement of these regulations and still in force at that date remains in effect as if these regulations had not been made.
+- Regulation 31: revoked, on 2 October 2014, by [regulation 27](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249642) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 
-(3) Every application to the New Zealand Dairy Board for a licence under [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md) of the Herd Testing Regulations 1958 that remains unresolved at the commencement of these regulations is cancelled.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM97159"></a>
 
@@ -511,21 +656,81 @@ LIC must comply with every decision of the Panel in relation to the supply of da
 - (b) [regulation 6(1)](#DLM97115):
 - (c) [regulation 7(1) to (3)](#DLM97118).
 
-(2) LIC commits an offence, and is liable on conviction to a fine not exceeding $20,000, if it contravenes any of the following regulations:
+(2) LIC and the manager of the core database each commits an offence, and is liable on conviction to a fine not exceeding $20,000, if the entity contravenes any of the following regulations (so far as they apply to the entity):
 
-- (a) [regulation 9(2)](#DLM97123):
-- (b) [regulation 12](#DLM97131):
-- (c) [regulation 22](#DLM97145):
-- (d) [regulation 23](#DLM97146):
-- (e) [regulation 24](#DLM97147):
-- (f) [regulation 25(1)](#DLM97148).
+- (a) [regulation 12](#DLM97131) (no exclusive access arrangements):
+- (b) [regulation 22](#DLM97145) (manager must retain data):
+- (c) [regulation 23](#DLM97146) (LIC and manager of core database must comply with Panel decisions):
+- (d) [regulation 24](#DLM97147) (restrictions on LIC and manager of core database making data available):
+- (e) [regulation 25(1)](#DLM97148) (confidentiality).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 32(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Regulation 32(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 32(2): replaced, on 2 October 2014, by [regulation 28](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249643) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 
 </details>
+
+<a id="DLM6280845"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 3A](#DLM6280509)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 2 October 2014, by [regulation 29](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249644) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+
+</details>
+
+### Provisions relating to transfer of core database from LIC to manager of core database
+
+<a id="DLM6280847"></a>
+
+#### 1 Application of clauses 2 and 3
+
+Despite [regulation 2](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249605) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014, [clauses 2](#DLM6280848) and [3](#DLM6280849) apply if LIC does not transfer a copy of the core database to the manager of the core database before the commencement of those regulations.
+
+<a id="DLM6280848"></a>
+
+#### 2 Transitional provision to apply until core database transferred from LIC to manager of core database
+
+If this clause applies, these regulations continue to apply in relation to the core database until the transfer occurs as if [regulations 4(1) and (2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249608), [6 to 28](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249616), and [30 to 32](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249645) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 had not come into force.
+
+<a id="DLM6280849"></a>
+
+#### 3 Requirements relating to transfer of core database
+
+(1) If this clause applies, the provisions in subclauses (2) to (4) apply.
+
+(2) When the core database is ready to be transferred, the manager of the core database must notify the Minister of that fact.
+
+(3) When the Minister is satisfied that the manager is ready to take on the responsibility of managing the core database and that the transfer can proceed, the Minister must notify the transfer of the core database in the *Gazette*.
+
+(4) The transfer is treated as having occurred on the date of the notification in the *Gazette*.
+
+### Transitional provisions formerly in regulation 31
+
+<a id="DLM6280851"></a>
+
+#### 4 Transitional provisions relating to applications and decisions
+
+(1) Every application to the Dairy Herd Improvement Tribunal for access to data in the core database made before the commencement of these regulations that has not been determined may be determined by the Panel.
+
+(2) Every decision by the Tribunal granting access to data in the core database made before the commencement of these regulations that was in force at that date remains in effect as if these regulations had not been made.
+
+(3) Every application to the New Zealand Dairy Board for a licence under [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md) of the Herd Testing Regulations 1958 that remains unresolved is cancelled.
+
+### Transitional provision relating to *Gazette* notice
+
+<a id="DLM6280853"></a>
+
+#### 5 *Gazette* notice
+
+In the notice published in the *Gazette* on 17 August 2000, at page 2272 (as amended by [regulation 30](#DLM97157)),—
+
+- (a) references to the Database Manager must be read as references to the manager of the core database; and
+- (b) references to the Ministry must be read as references to the Ministry for Primary Industries.
 
 <a id="DLM97160"></a>
 
@@ -647,7 +852,7 @@ A certification under this schedule expires 3 years after the date on which it i
 
 <a id="DLM97174"></a>
 
-## Schedule 2 Information to be supplied to LIC
+## Schedule 2 Information to be supplied to manager of core database
 
 [r 7(1)](#DLM97118)
 
@@ -767,6 +972,7 @@ Test 2 date stamp
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 heading: amended, on 2 October 2014, by [regulation 30](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249645) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 - Schedule 2 **Event data**: amended, on 21 June 2007, by [regulation 6(1)](../2007/118-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM436362) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2007 (SR 2007/118).
 - Schedule 2 **Production data**: amended, on 21 June 2007, by [regulation 6(2)](../2007/118-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM436362) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2007 (SR 2007/118).
 
@@ -778,64 +984,9 @@ Test 2 date stamp
 
 r [9(2)(b)](#DLM97123)
 
-<a id="DLM2697000"></a>
-
-###### Region one: Northland
-
-Total land area from Auckland Harbour to North Cape.
-
-<a id="DLM2697001"></a>
-
-###### Region two: North Waikato
-
-Total land area south from Auckland Harbour to a line from Maukutea Beach to Te Awamutu, following State Highway 3 to Hamilton along State Highway 26 to Morrinsville with a line to Tahuna, bounded by the Hapuakohe Range on the east through to Miranda Hot Springs.
-
-<a id="DLM2697002"></a>
-
-###### Region three: Coromandel/Central Waikato
-
-Total Coromandel land area to a line from Waihi down the Kaimai Range through to Waharoa to Morrinsville to Tahuna bounded by the Hapuakohe Range on the west through to Miranda Hot Springs.
-
-<a id="DLM2697003"></a>
-
-###### Region four: Matamata/Piako/Otorohanga
-
-Total land area south from Maukutea Beach, following Highway 31 and incorporating Oparau and Tihiroa; a line to and incorporating Te Awamutu; west of State Highway 3 to Hamilton, south of Highway 26 to Morrinsville; Waharoa to west of the Kaimai Ranges; south to Ngongotaha then a line west of Putaruru; west of Mangakino with the southern boundary being the Mokau River.
-
-<a id="DLM2697004"></a>
-
-###### Region five: Bay of Plenty/South Waikato
-
-Total land area east of a line from Waihi, east of the Kaimai Ranges to Ngongotaha, then west incorporating Putaruru; a line south incorporating Mangakino and Taumarunui to Horopito; east to the Gentle Annie, a line to Te Haroto following the Mohaka River to the East Coast.
-
-<a id="DLM2697005"></a>
-
-###### Region six: Taranaki
-
-All Taranaki Province from the northern boundary of the Mokau River with the eastern boundary from Mokauiti to west of Taumarunui and Horopito, following the Whanganui river to Parikino then a line to Kai-iwi.
-
-<a id="DLM2697006"></a>
-
-###### Region seven: Hawke’s Bay/Manawatu/Wellington
-
-All land area east and west of the Ruahine and Tararua Ranges to Cook Strait with the western boundary being the Whanganui River to Parikino then a line to Kai-iwi, the northern boundary being highway 49 from Horopito to Waiouru; a line to Moawhango through the Gentle Annie to Te Haroto following the Mohaka River to the East Coast.
-
-<a id="DLM2697007"></a>
-
-###### Region eight: Upper South Island/West Coast
-
-All land area comprising the district boundaries of Kaikoura, Marlborough, Nelson, Tasman, Buller, Grey, and Western Districts.
-
-<a id="DLM2697008"></a>
-
-###### Region nine: Lower South Island
-
-All land comprising the regional boundaries of Canterbury, Otago, and Southland regions.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3 **Region three: Coromandel/Central Waikato**: amended, on 26 July 2002, by [regulation 13(a)](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136639) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
-- Schedule 3 **Region seven: Hawke’s Bay/Manawatu/Wellington**: amended, on 26 July 2002, by [regulation 13(b)](../2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM136639) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002 (SR 2002/209).
+- Schedule 3: revoked, on 2 October 2014, by [regulation 31](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249646) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 
 </details>
 
@@ -1130,12 +1281,12 @@ The Panel must, no later than 2 months after the end of each of its financial ye
 
 [r 29(1)](#DLM97156)
 
-I, \[*full name*\], of \[*address*\], being a director (*or* officer) of LIC, solemnly and sincerely declare that, having made all reasonable enquiry, to the best of my knowledge,—
+I, \[*full name*\], of \[*address*\], being a director (*or* officer) of the manager of the core database, solemnly and sincerely declare that, having made all reasonable enquiry, to the best of my knowledge,—
 
 - (a) the information attached to this declaration is a true copy of information that—
-  - (i) complies with the requirements of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001; and
-  - (\*(ii) has been made publicly available by LIC in accordance with those regulations:
-- (\*(b) the information, statement(s), or report(s) \[*specify*\] attached to this declaration is (*or* are) the information, statement(s), or report(s) requested to be supplied by the chief executive of the Ministry of Agriculture and Forestry under [section 66(2)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109140) of the Dairy Industry Restructuring Act 2001.
+  - (i) complies with the requirements of the [Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001](#DLM96274); and
+  - (\*(ii) has been made publicly available by the manager of the core database in accordance with those regulations:
+- (\*(b) the information, statement(s), or report(s) \[*specify*\] attached to this declaration is (*or* are) the information, statement(s), or report(s) requested to be supplied by the chief executive of the Ministry for Primary Industries under [section 66(2)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109140) of the Dairy Industry Restructuring Act 2001.
 
 |  |
 | --- |
@@ -1149,56 +1300,36 @@ And I make this solemn declaration conscientiously believing the same to be true
 
 \_\_\_\_ <br>Justice of the Peace (*or* Solicitor<br>or other person authorised to take<br>a statutory declaration)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 6: amended, on 2 October 2014, by [regulation 32(1)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249647) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Schedule 6: amended, on 2 October 2014, by [regulation 32(2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249647) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+
+</details>
+
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 6 December 2001.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249600) (LI 2014/295)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
