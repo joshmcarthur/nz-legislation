@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2014-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2014-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 June 2014
+**Version as at:** 1 November 2014
 
 Michael Hardie Boys, Governor General
 
@@ -362,7 +362,7 @@ For the purposes of [section 21(1)(a)](https://github.com/joshmcarthur/nz-legisl
 
 #### 13AA Deadline prescribed for inward cargo report
 
-The deadline for an inward cargo report required by section 21A of the Act is,—
+The deadline for an inward cargo report required by [section 21A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act is,—
 
 - (a) in the case of a ship or boat, 48 hours before the estimated time of arrival of the craft in New Zealand; and
 - (b) in the case of an aircraft, 2 hours before the estimated time of arrival of the aircraft in New Zealand.
@@ -379,7 +379,7 @@ The deadline for an inward cargo report required by section 21A of the Act is,�
 
 (1) The following persons must pay an inward cargo transaction fee:
 
-- (a) every person who gives the Customs an inward cargo report under section 21A of the Act:
+- (a) every person who gives the Customs an inward cargo report under [section 21A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
 - (b) every person who lodges a document that the chief executive requires under [regulation 26(2)](#DLM220504) when—
   - (i) that document relates to goods on a craft being imported by 1 or more importers; and
   - (ii) in relation to any one importer's goods, no duty is payable or the total duty payable is less than $60.
@@ -480,7 +480,7 @@ An advance notice of departure must be delivered to the Customs under [section 3
 
 #### 17B Deadline prescribed for outward cargo report
 
-The deadline for an outward cargo report required by section 37A of the Act is,—
+The deadline for an outward cargo report required by [section 37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act is,—
 
 - (a) in the case of a ship or boat and cargo more than half of which, by volume, is not in bulk cargo containers, 48 hours after the time of departure from the point or place in New Zealand of the craft to which the report relates; and
 - (b) in the case of a ship or boat and cargo more than half of which, by volume, is in bulk cargo containers, 24 hours after the time of departure from the point or place in New Zealand of the craft to which the report relates; and
@@ -709,7 +709,7 @@ The following goods or classes of goods are exempt from the requirements of [sec
   - (iv) any wagons, trolleys, and wheeled pallets especially designed for the handling of bulk cargo containers:
   - (v) any lighters imported temporarily for the purpose of facilitating the loading and unloading of cargo:
   - (vi) any spools, bobbins, and similar articles that are used to convey or transport imported goods, and that are to be returned to the supplier of those goods:
-- (ha) goods that are to be, or are being, transhipped internationally, and are covered by a transhipment request under section 48A(2) agreed to by the chief executive:
+- (ha) goods that are to be, or are being, transhipped internationally, and are covered by a transhipment request under [section 48A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) agreed to by the chief executive:
 - (i) any postal articles, on the condition that—
   - (i) the goods have been imported by a person other than in the course of a business activity carried on by that person; and
   - (ii) the goods are not subject to a licence or permit under any Act; and
@@ -761,7 +761,7 @@ Where, in respect of an entry required by [section 39(1)](https://github.com/jos
 
 #### 27A Deadline prescribed for transhipment requests
 
-The deadline for transhipment requests made under section 48A(2) of the Act to the Customs is,—
+The deadline for transhipment requests made under [section 48A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to the Customs is,—
 
 - (a) in the case of cargo to be or being transhipped internationally,—
   - (i) on a ship or boat, 24 hours before the estimated time of arrival in New Zealand of the craft on which the cargo is brought from a point outside New Zealand; and
@@ -856,7 +856,7 @@ An entry of goods for export under [section 49(1)](https://github.com/joshmcarth
     - (B) on importation, were entered on a standard import entry; or
   - (iii) that have been sold, and are leaving for delivery outside New Zealand; or
   - (iv) that are leaving for sale outside New Zealand:
-- (ga) goods that are to be, or are being, transhipped internationally, and are covered by a transhipment request under section 48A(2) agreed to by the chief executive:
+- (ga) goods that are to be, or are being, transhipped internationally, and are covered by a transhipment request under [section 48A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) agreed to by the chief executive:
 - (h) goods sent by parcel post for repair and return:
 - (i) goods of a type normally used for commercial or business purposes, such as laptops (including palmtop and notebook) computers and peripheral equipment (eg, portable printers), portable typewriters, cellular telephones, video and other photographic equipment carried by a passenger leaving New Zealand:
 - (j) any goods having an FOB value not exceeding $1,000 and not being—
@@ -882,7 +882,7 @@ An entry of goods for export under [section 49(1)](https://github.com/joshmcarth
 
 (2) The document is—
 
-- (a) an outward cargo report required by section 37A of the Act; or
+- (a) an outward cargo report required by [section 37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; or
 - (b) a document of the kind referred to in [regulation 29(2)](#DLM220514) that is presented to a Customs officer for the purpose of obtaining permission for the goods described in that document to be loaded for export.
 
 (3) The outward cargo transaction fee is,—
@@ -4296,13 +4296,13 @@ Signature:<br>Chief executive of the New Zealand Customs Service
 
 [r 26](#DLM220504)
 
-![Image](232-customs-and-excise-regulations-1996/customssch2form3g1.jpg)
+![New Zealand Passenger Arrival Card \[front\]](232-customs-and-excise-regulations-1996/cearegg1v1.jpg) New Zealand Passenger Arrival Card \[front\]
 
-![Image](232-customs-and-excise-regulations-1996/customssch2form3g2.jpg)
+![New Zealand Passenger Arrival Card \[back\]](232-customs-and-excise-regulations-1996/cearegg2v1.jpg) New Zealand Passenger Arrival Card \[back\]
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 3: substituted, on 26 August 2010, by [regulation 4](../2010/215-customs-and-excise-amendment-regulations-no-2-2010.md#DLM3097707) of the Customs and Excise Amendment Regulations (No 2) 2010 (SR 2010/215).
+- Schedule 2 form 3: replaced, on 1 November 2014, by [regulation 4](../2014/257-customs-and-excise-amendment-regulations-2014.md#DLM6207706) of the Customs and Excise Amendment Regulations 2014 (LI 2014/257).
 
 </details>
 
@@ -12465,6 +12465,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Customs and Excise Amendment Regulations 2014](../2014/257-customs-and-excise-amendment-regulations-2014.md#DLM6207711) (LI 2014/257)
 
 [Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089837) (LI 2014/157)
 
