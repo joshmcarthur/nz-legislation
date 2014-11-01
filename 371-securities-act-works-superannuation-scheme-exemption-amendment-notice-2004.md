@@ -10,9 +10,19 @@ gazetted: "2004-10-28"
 
 # Securities Act (Works Superannuation Scheme) Exemption Amendment Notice 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/371-securities-act-works-superannuation-scheme-exemption-amendment-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/371-securities-act-works-superannuation-scheme-exemption-amendment-notice-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/371-securities-act-works-superannuation-scheme-exemption-amendment-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/371/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/371-securities-act-works-superannuation-scheme-exemption-amendment-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/371-securities-act-works-superannuation-scheme-exemption-amendment-notice-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/371-securities-act-works-superannuation-scheme-exemption-amendment-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/371/en/2014-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This notice is administered by the Securities Commission.
+**Version as at:** 1 November 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Works Superannuation Scheme) Exemption Amendment Notice 2004: expired, on 1 November 2014, pursuant to [clause 1(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/416-securities-act-works-superannuation-scheme-exemption-notice-1999.md) of the Securities Act (Works Superannuation Scheme) Exemption Notice 1999 (SR 1999/416).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -64,6 +74,20 @@ The Securities Commission considers it appropriate to grant an extension of the 
 - • there is a relatively small number of employees in the Works Superannuation Scheme. Although the number of eligible employees that are likely to join the Works Superannuation Scheme is low, the exemption is still required for this limited number of potential eligible employees. Due to the small number of eligible employees the benefit that would be gained by an investment statement and prospectus would be out-weighed by the cost; and
 - • the conditions of the exemption require that any eligible employees who wish to join the Works Superannuation Scheme receive information relevant to their investment decision.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 28 October 2004.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (Works Superannuation Scheme) Exemption Amendment Notice 2004 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Securities Act (Works Superannuation Scheme) Exemption Notice 1999 (SR 1999/416): [clause 1(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/416-securities-act-works-superannuation-scheme-exemption-notice-1999.md)
