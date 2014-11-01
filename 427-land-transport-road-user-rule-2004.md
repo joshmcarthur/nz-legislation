@@ -10,11 +10,11 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2014-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 1 November 2014
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -133,7 +133,7 @@ In this rule, unless the context otherwise requires,—
 **bus lane** means a lane reserved by a marking or sign installed at the start of the lane and at each point at which the lane resumes after an intersection for the use of—
 
 - (a) buses; and
-- (b) cycles, mopeds, and motorcycles (unless 1 or more are specifically excluded by the sign)
+- (b) cycles, mopeds, and motorcycles (unless 1 or more are specifically excluded by the marking or sign)
 
 **centre line**,—
 
@@ -553,6 +553,7 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **approved**: amended, on 1 November 2013, by [clause 6(1)](../2013/278-land-transport-road-user-amendment-rule-no-2-2013.md#DLM5272438) of the Land Transport (Road User) Amendment Rule (No 2) 2013 (SR 2013/278).
 - Clause 1.6 **approved disabled person’s parking permit**: inserted, on 17 January 2008, by [clause 6](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063609) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
 - Clause 1.6 **bus lane** paragraph (b): substituted, on 15 September 2005, by [clause 5(1)](../2005/239-land-transport-road-user-amendment-rule-2005.md#DLM344936) of the Land Transport (Road User) Amendment Rule 2005 (SR 2005/239).
+- Clause 1.6 **bus lane** paragraph (b): amended, on 1 November 2014, by [clause 6](../2014/285-land-transport-road-user-amendment-rule-2014.md#DLM6232129) of the Land Transport (Road User) Amendment Rule 2014 (LI 2014/285).
 - Clause 1.6 **child restraint**: inserted, on 1 November 2013, by [clause 6(2)](../2013/278-land-transport-road-user-amendment-rule-no-2-2013.md#DLM5272438) of the Land Transport (Road User) Amendment Rule (No 2) 2013 (SR 2013/278).
 - Clause 1.6 **child safety lock**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 1.6 **daytime running lamp**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
@@ -678,7 +679,7 @@ SR 1976/227 [r 16](../1976/227-traffic-regulations-1976.md#DLM50874)
 
 (1) A driver, when driving, must not use—
 
-- (a) a lane that has been declared unavailable by an over-head traffic signal showing a red diagonal cross; or
+- (a) a lane that has been declared unavailable by an over-head traffic sign showing a red diagonal cross; or
 - (b) on a two-way roadway marked in 2 or more lanes, a lane on the right side of the centre line unless the driver is passing another vehicle travelling in the same direction; or
 - (c) on a two-way roadway marked in 3 lanes,—
   - (i) the lane on the right side of the roadway; or
@@ -720,6 +721,7 @@ SR 1976/227 [rr 5](../1976/227-traffic-regulations-1976.md#DLM50832), [7(1A), (1
 
 <details><summary>Amendment history</summary>
 
+- Clause 2.3(1)(a): amended, on 1 November 2014, by [clause 7](../2014/285-land-transport-road-user-amendment-rule-2014.md#DLM6232131) of the Land Transport (Road User) Amendment Rule 2014 (LI 2014/285).
 - Clause 2.3(1)(f): substituted, on 17 January 2008, by [clause 7](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063614) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
 - Clause 2.3(3): substituted, on 1 November 2009, by [clause 7](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255768) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 2.3(4): substituted, on 1 November 2009, by [clause 7](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255768) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
@@ -750,9 +752,15 @@ SR 1976/227 [r 6](../1976/227-traffic-regulations-1976.md#DLM50835)
 - (a) move as far as practicable to the right without encroaching on any lanes that are unavailable to the driver (or, in the case of a roadway not marked in lanes, without encroaching over the middle of the roadway) before reaching the point at which the driver intends to turn; and
 - (b) turn as directly as possible to a similar position on any roadway the driver enters.
 
-(3) A driver is not in breach of subclause (2) if the driver proves that, in the interests of safety, the driver moved as far as practicable to the left of the roadway on which the driver was travelling and slowed or stopped the vehicle in advance of the point where he or she intended to turn right until the roadway was clear of traffic turning right from the centre of the road and it was safe to turn.
+(3) A driver is not in breach of subclause (2) if the driver proves that, in the interests of safety, the driver moved as far as practicable to the left of the roadway on which the driver was travelling and slowed or stopped the vehicle in advance of the point where he or she intended to turn right until the roadway was clear of traffic and it was safe to turn.
 
 SR 1976/227 [r 7(1), (2)](../1976/227-traffic-regulations-1976.md#DLM50837)
+
+<details><summary>Amendment history</summary>
+
+- Clause 2.5(3): amended, on 1 November 2014, by [clause 8](../2014/285-land-transport-road-user-amendment-rule-2014.md#DLM6232132) of the Land Transport (Road User) Amendment Rule 2014 (LI 2014/285).
+
+</details>
 
 <a id="DLM2510800"></a>
 
@@ -3041,13 +3049,15 @@ This is a reprint of the Land Transport (Road User) Rule 2004 that incorporates 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport (Road User) Amendment Rule 2014](../2014/285-land-transport-road-user-amendment-rule-2014.md#DLM6232121) (LI 2014/285)
 
 [Land Transport (Road User) Amendment Rule (No 3) 2013](../2013/460-land-transport-road-user-amendment-rule-no-3-2013.md#DLM5667100) (SR 2013/460)
 
