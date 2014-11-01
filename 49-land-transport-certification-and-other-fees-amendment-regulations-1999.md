@@ -2,6 +2,7 @@
 title: "Land Transport (Certification and Other Fees) Amendment Regulations 1999"
 work: "secondary-legislation/pco-drafted/1999/49"
 number: "SR 1999/49"
+made: "1999-03-01"
 gazetted: "1999-03-04"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "1999-03-04"
 
 # Land Transport (Certification and Other Fees) Amendment Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/49-land-transport-certification-and-other-fees-amendment-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/49-land-transport-certification-and-other-fees-amendment-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/49-land-transport-certification-and-other-fees-amendment-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/49/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/49-land-transport-certification-and-other-fees-amendment-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/49-land-transport-certification-and-other-fees-amendment-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/49-land-transport-certification-and-other-fees-amendment-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/49/en/2014-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Transport.
+**Version as at:** 1 November 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+These regulations are administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Land Transport (Certification and Other Fees) Amendment Regulations 1999: revoked, on 1 November 2014, pursuant to [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md) of the Land Transport (Certification and Other Fees) Regulations 2014 (LI 2014/291).
+
+</details>
 
 PURSUANT to sections [167](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407), [168](../../../act/public/1998/110-land-transport-act-1998.md#DLM435411), and [213](../../../act/public/1998/110-land-transport-act-1998.md#DLM435649) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -69,6 +80,20 @@ These regulations, which come into force on 15 March 1999, require a person who 
 
 The Director or a person authorised by the Director, has power to waive the fee, provide for a rebate of the fee, or refund the amount of any fee that has been paid, if satisfied that the work actually done to collect the information does not justify payment (or full payment) of the fee, or if there are special circumstances applicable to the particular case.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 4 March 1999.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Land Transport (Certification and Other Fees) Amendment Regulations 1999 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Land Transport (Certification and Other Fees) Regulations 2014 (LI 2014/291): [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md)
