@@ -10,13 +10,13 @@ gazetted: "1992-03-05"
 
 # Instant Kiwi (Instant Game) Rules 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/38-instant-kiwi-instant-game-rules-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/38-instant-kiwi-instant-game-rules-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/38-instant-kiwi-instant-game-rules-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/38/en/2006-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/38-instant-kiwi-instant-game-rules-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/38-instant-kiwi-instant-game-rules-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/38-instant-kiwi-instant-game-rules-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/38/en/2014-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2006
+**Version as at:** 1 November 2014
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These rules are administered by the New Zealand Lotteries Commission.
 
@@ -46,19 +46,17 @@ Pursuant to section 90 of the Gaming and Lotteries Act 1977 (as that section is 
 
 In these rules, unless the context otherwise requires,—
 
-**Act** means the Gaming and Lotteries Act 1977
+**Act** means the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496)
 
 **allocation**, in relation to a game, or any portion of a game, means the determination of the prize-bearing ticket or tickets, being a determination conducted before, or simultaneously with, the sale of any ticket, on a random basis or wholly by chance
 
 **approved game design** means a game design approved for the purposes of these rules by both the Secretary and the Auditor-General in accordance with [rule 9](#DLM152609)
 
-**Commission** means the New Zealand Lotteries Commission established under section 72 of the Act
+**Commission** means the New Zealand Lotteries Commission continued under [section 236](../../../act/public/2003/51-gambling-act-2003.md#DLM209730) of the Act
 
-**Instant Kiwi** means a form of instant game promoted, organised, and conducted by the Commission, being more particularly described in rule 3
+**Instant Kiwi** means a form of instant game promoted, organised, and conducted by the Commission, being more particularly described in [rule 3](#DLM2546505)
 
 **Instant Kiwi prize claim form** means a form supplied by the Commission to be used to claim a prize in a game
-
-**mail order retailer** means any retailer appointed by the Commission as a mail order selling agent for Instant Kiwi
 
 **notional turnover**, in relation to a game, means the projected gross receipts from total ticket sales for that game, assuming that all the tickets are sold, less the sum of—
 
@@ -90,7 +88,10 @@ In these rules, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Rule 2 **Act**: replaced, on 1 November 2014, by [rule 4(1)](../2014/317-instant-kiwi-instant-game-amendment-rules-2014.md#DLM6267908) of the Instant Kiwi (Instant Game) Amendment Rules 2014 (LI 2014/317).
 - Rule 2 **approved game design**: amended, on 1 July 2001, pursuant to [section 52](../../../act/public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Rule 2 **Commission**: amended, on 1 November 2014, by [rule 4(2)](../2014/317-instant-kiwi-instant-game-amendment-rules-2014.md#DLM6267908) of the Instant Kiwi (Instant Game) Amendment Rules 2014 (LI 2014/317).
+- Rule 2 **mail order retailer**: revoked, on 1 November 2014, by [rule 4(3)](../2014/317-instant-kiwi-instant-game-amendment-rules-2014.md#DLM6267908) of the Instant Kiwi (Instant Game) Amendment Rules 2014 (LI 2014/317).
 - Rule 2 **Prize Reserve Fund**: substituted, on 9 January 1997, by rule 2 of the Instant Kiwi (Instant Game) Rules 1992, Amendment No 2 (SR 1997/2).
 
 </details>
@@ -139,26 +140,13 @@ It shall be the responsibility of the player to ensure that, at the time of purc
 
 #### 8 Purchase of ticket by post or other delivery service
 
-(1) A ticket in any game may be purchased by post or other delivery service in accordance with the succeeding provisions of this rule.
+<details><summary>Amendment history</summary>
 
-(2) Written instructions for a ticket may be sent by prepaid post or other delivery service to the head office of the Commission in Wellington or to any mail order retailer.
+- Rule 8: revoked, on 1 November 2014, by [rule 5](../2014/317-instant-kiwi-instant-game-amendment-rules-2014.md#DLM6267914) of the Instant Kiwi (Instant Game) Amendment Rules 2014 (LI 2014/317).
 
-(3) The instructions shall be accompanied by—
+</details>
 
-- (a) the appropriate payment; and
-- (b) a prepaid envelope addressed to the sender of the instructions.
-
-(4) The instructions shall be taken to apply to the game specified in the instructions, and, subject to subclause (5), a ticket or tickets in that game shall be issued in accordance with the instructions.
-
-(5) Where—
-
-- (a) no game is specified in the instructions; or
-- (b) the game specified in the instructions has already closed; or
-- (c) the Commission or the mail order retailer has already sold out of tickets in the game specified in the instructions,—
-
-the Commission or the mail order retailer may apply the instructions to any other game that is current at the time, and a ticket or tickets in that game shall be issued accordingly.
-
-(6) Every ticket issued under this rule shall be posted or delivered to the buyer in the envelope supplied by the buyer.
+*\[Revoked\]*
 
 <a id="DLM2546508"></a>
 
@@ -346,13 +334,13 @@ In addition to any other requirements specified in these rules, the following re
 
 #### 20 Additional prizes
 
-(1) The Commission may from time to time determine additional prizes to be distributed in accordance with a New Zealand lottery or a New Zealand prize competition, entry to which is limited to prize winners in any Instant Kiwi game, or to any particular class of such prize winners determined by the Commission.
+(1) The Commission may from time to time determine additional prizes to be distributed in accordance with a New Zealand lottery or a New Zealand prize competition, entry to which is limited to any particular class of player determined by the Commission.
 
-(2) A sum or sums of money for any such additional prizes shall be allocated from the Prize Reserve Fund.
+(2) A sum or sums of money from any additional prizes must be allocated from the Prize Reserve Fund.
 
 <details><summary>Amendment history</summary>
 
-- Rule 20(2): amended, on 9 January 1997, by [rule 6](../1997/2-instant-kiwi-instant-game-rules-1992-amendment-no-2.md#DLM226869) of the Instant Kiwi (Instant Game) Rules 1992, Amendment No 2 (SR 1997/2).
+- Rule 20: replaced, on 1 November 2014, by [rule 6](../2014/317-instant-kiwi-instant-game-amendment-rules-2014.md#DLM6267915) of the Instant Kiwi (Instant Game) Amendment Rules 2014 (LI 2014/317).
 
 </details>
 
@@ -421,7 +409,7 @@ Where a person claims a prize exceeding $1,000 through a retailer, the following
 (1) A claim for a prize in any game may be made directly to the Commission either—
 
 - (a) by pre-paid post or other pre-paid delivery system; or
-- (b) in person at the head office of the Commission in Wellington.
+- (b) in person at the head office of the Commission.
 
 (2) In respect of any such claim, the following provisions shall apply:
 
@@ -436,6 +424,7 @@ Where a person claims a prize exceeding $1,000 through a retailer, the following
 
 <details><summary>Amendment history</summary>
 
+- Rule 25(1)(b): amended, on 1 November 2014, by [rule 7](../2014/317-instant-kiwi-instant-game-amendment-rules-2014.md#DLM6267917) of the Instant Kiwi (Instant Game) Amendment Rules 2014 (LI 2014/317).
 - Rule 25(2)(c): substituted, on 9 January 1997, by [rule 7](../1997/2-instant-kiwi-instant-game-rules-1992-amendment-no-2.md#DLM226870) of the Instant Kiwi (Instant Game) Rules 1992, Amendment No 2 (SR 1997/2).
 
 </details>
@@ -487,54 +476,27 @@ Dated at Wellington this 27th day of February 1992.
 
 Graeme Lee,<br>Minister of Internal Affairs.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 5 March 1992.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Instant Kiwi (Instant Game) Rules 1992. The reprint incorporates all the amendments to the rules as at 1 September 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Instant Kiwi (Instant Game) Rules 1992 that incorporates all the amendments to those rules as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Instant Kiwi (Instant Game) Amendment Rules 2014](../2014/317-instant-kiwi-instant-game-amendment-rules-2014.md#DLM6267900) (LI 2014/317)
 
 [Instant Kiwi (Instant Game) Amendment Rules 2006](../2006/273-instant-kiwi-instant-game-amendment-rules-2006.md#DLM407833) (SR 2006/273)
 
