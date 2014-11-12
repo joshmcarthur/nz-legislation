@@ -9,9 +9,9 @@ assent: "1997-08-20"
 
 # Trans-Tasman Mutual Recognition Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2014-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 2014
+**Version as at:** 12 November 2014
 
 **Assent:** 20 August 1997
 
@@ -1603,7 +1603,7 @@ The laws specified or described below are excluded from the operation of this Ac
 
 [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767)
 
-[Temporary Safeguard Authorities Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/88-temporary-safeguard-authorities-act-1987.md)
+[Trade (Safeguard Measures) Act 2014](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587400)
 
 Any other provision of the law by or under which goods are prohibited from importation into New Zealand, or the importation of goods into New Zealand is restricted
 
@@ -1675,6 +1675,7 @@ The laws specified or described below are excluded from the operation of this Ac
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 12 November 2014, by [section 31](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587491) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
 - Schedule 1: amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Schedule 1: amended, on 16 September 2011, by [section 29(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290135) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Schedule 1: amended, on 7 July 2010, by [section 4](../2010/91-trans-tasman-mutual-recognition-amendment-act-2010.md#DLM3044905) of the Trans-Tasman Mutual Recognition Amendment Act 2010 (2010 No 91).
@@ -1783,6 +1784,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trade (Safeguard Measures) Act 2014 (2014 No 66): [section 31](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587491)
 
 Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
 
