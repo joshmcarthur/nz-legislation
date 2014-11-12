@@ -9,15 +9,15 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2014-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 12 November 2014
 
 **Assent:** 17 December 1982
 
-**Commencement:** see section 1(2), (3)
+**Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -1588,8 +1588,6 @@ Takeovers Panel
 
 Television New Zealand Limited
 
-Temporary Safeguard Authorities appointed under the [Temporary Safeguard Authorities Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/88-temporary-safeguard-authorities-act-1987.md)
-
 Testing Laboratory Registration Council
 
 Timberlands West Coast Limited
@@ -1745,8 +1743,8 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Rugby World Cup Authority: inserted, on 23 November 2010, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) of the Rugby World Cup 2011 (Empowering) Act 2010 (2010 No 123).
 - Schedule 1 Rural Electrical Reticulation Council: repealed, on 1 April 1997, by [section 56(1)](../1992/122-electricity-act-1992.md#DLM282825) of the Electricity Act 1992 (1992 No 122).
 - Schedule 1 Securities Commission: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Schedule 1 The separate independent body appointed by the Board under the Apple and Pear Industry Restructuring Act 1999 to permit other persons to export apples and pears: repealed, on 30 September 2001, by [section 10(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/50-apple-and-pear-industry-restructuring-act-repeal-act-2001.md) of the Apple and Pear Industry Restructuring Act Repeal Act 2001 (2001 No 50).
 - Schedule 1 Sentencing Council: inserted, on 1 November 2007, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/25-sentencing-council-act-2007.md) of the Sentencing Council Act 2007 (2007 No 25).
+- Schedule 1 The separate independent body appointed by the Board under the Apple and Pear Industry Restructuring Act 1999 to permit other persons to export apples and pears: repealed, on 30 September 2001, by [section 10(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/50-apple-and-pear-industry-restructuring-act-repeal-act-2001.md) of the Apple and Pear Industry Restructuring Act Repeal Act 2001 (2001 No 50).
 - Schedule 1 Shipping Corporation of New Zealand Limited: repealed, on 13 April 1989, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/154-shipping-corporation-of-new-zealand-act-repeal-act-1988.md) of the Shipping Corporation of New Zealand Act Repeal Act 1988 (1988 No 154).
 - Schedule 1 Solid Energy New Zealand Limited: inserted, on 24 October 1997, by [clause 3](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239992) of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
 - Schedule 1 Special Education Service Board: repealed, on 1 August 2000, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
@@ -1756,7 +1754,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Teacher Registration Board: repealed, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Schedule 1 Telecom Corporation of New Zealand Limited: repealed, on 12 September 1990, by [section 5](../1990/20-finance-act-1990.md#DLM203568) of the Finance Act 1990 (1990 No 20).
 - Schedule 1 Television New Zealand Limited: inserted, on 29 November 1988, by section 9 of the State-Owned Enterprises Amendment Act (No 4) 1988 (1988 No 162).
-- Schedule 1 Temporary Safeguard Authorities appointed under the Temporary Safeguard Authorities Act 1987: inserted, on 13 June 1987, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/88-temporary-safeguard-authorities-act-1987.md) of the Temporary Safeguard Authorities Act 1987 (1987 No 88).
+- Schedule 1 Temporary Safeguard Authorities appointed under the Temporary Safeguard Authorities Act 1987: repealed, on 12 November 2014, by [section 30](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587490) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
 - Schedule 1 Timberlands West Coast Limited: inserted, on 13 December 1991, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 1 Totalisator Agency Board: repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Schedule 1 Tourist Hotel Corporation of New Zealand: repealed, on 23 March 1990, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
@@ -1851,13 +1849,15 @@ This is a reprint of the Official Information Act 1982 that incorporates all the
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trade (Safeguard Measures) Act 2014 (2014 No 66): [section 30](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587490)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
