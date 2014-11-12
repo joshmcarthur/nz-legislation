@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2014-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2014-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 June 2014
+**Version as at:** 12 November 2014
 
 **Assent:** 4 June 1996
 
@@ -209,6 +209,7 @@ are within that Customs controlled area or are being carried on such a craft fro
 
 - (a) excise duty and excise-equivalent duty imposed under [Part 7](#DLM378607):
 - (b) a duty imposed under the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767):
+- (ba) provisional safeguard duty, safeguard duty, and extended safeguard duty imposed under the [Trade (Safeguard Measures) Act 2014](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587400):
 - (c) a duty imposed pursuant to [sections 14](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138348), [16](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138364), [17](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138371), [17A](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138384), or [17B](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138386) of the Dumping and Countervailing Duties Act 1988, including a duty resulting from the application of [section 18](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138388) or [section 19](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138392) of that Act; and
 - (d) a duty or tax imposed by [section 12](../1985/141-goods-and-services-tax-act-1985.md#DLM83048) of the Goods and Services Tax Act 1985:
 - (e) levies imposed by [section 213(2)(c)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102817) of the Accident Compensation Act 2001:
@@ -386,6 +387,7 @@ are within that Customs controlled area or are being carried on such a craft fro
 - Section 2(1) **Customs seal**: amended, on 8 December 2009, by [section 4(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) **Customs seal** paragraph (a): amended, on 8 December 2009, by [section 4(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) **dangerous item**: inserted, on 6 March 2007, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 2(1) **duty** paragraph (ba): inserted, on 12 November 2014, by [section 29(2)](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587488) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
 - Section 2(1) **duty** paragraph (c): amended, on 22 November 2006, by [section 6(2)](../2006/63-dumping-and-countervailing-duties-amendment-act-2006.md#DLM392195) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
 - Section 2(1) **duty** paragraph (e): added, on 1 July 2003, by [section 13(1)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198344) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
 - Section 2(1) **duty** paragraph (e): amended, on 1 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
@@ -4238,9 +4240,15 @@ the chief executive shall be taken to have surrendered the charge to the Officia
 
 (3) In any case where the chief executive considers that undue hardship would result from the payment of duty as required by this section, the chief executive may, subject to such conditions as he or she may think fit to impose, direct the release of the goods from the control of the Customs and accept payment of duty by instalment over a specified period.
 
-(4) Subsection (3) does not apply to duties imposed under the [Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947).
+(4) Subsection (3) does not apply to duties imposed under the [Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) or under the [Trade (Safeguard Measures) Act 2014](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587400).
 
 1966 No 19 s 155
+
+<details><summary>Amendment history</summary>
+
+- Section 102(4): amended, on 12 November 2014, by [section 29(3)](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587488) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
+
+</details>
 
 <a id="DLM378689"></a>
 
@@ -4413,13 +4421,14 @@ The liability of a person under a provision of this Act for the payment of duty 
 
 (4) A person who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
-(5) Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the [Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947).
+(5) Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the [Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) or under the [Trade (Safeguard Measures) Act 2014](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587400).
 
 1966 No 19 ss 168, 173; 1977 No 85 s 31; 1986 No 182 s 2
 
 <details><summary>Amendment history</summary>
 
 - Section 113(3): substituted, on 27 September 2001, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) of the Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 113(5): amended, on 12 November 2014, by [section 29(4)](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587488) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
 - Section 113(5): amended, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 
 </details>
@@ -4469,7 +4478,7 @@ Money refunded by the Customs in error of fact or law is recoverable by action a
 - (a) any sum secured by way of deposit of money must be retained by the Crown; or
 - (b) any sum otherwise so secured must be paid to the Crown by the importer within 10 working days after the expiry of that period or such longer period as the chief executive may allow, and on such payment the security shall be released.
 
-(7) Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the [Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947).
+(7) Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the [Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) or under the [Trade (Safeguard Measures) Act 2014](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587400).
 
 (8) This section does not apply to any goods that are, by regulations made under the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767), declared to be goods to which this section does not apply.
 
@@ -4478,6 +4487,7 @@ Money refunded by the Customs in error of fact or law is recoverable by action a
 <details><summary>Amendment history</summary>
 
 - Section 116(3A): inserted, on 6 April 2012, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 116(7): amended, on 12 November 2014, by [section 29(5)](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587488) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
 - Section 116(7): amended, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 
 </details>
@@ -4511,7 +4521,7 @@ the chief executive may, for the purposes of this section, if he or she thinks f
 
 (7) Where under this section drawback is allowed to any person, the chief executive may, in his or her discretion, apply the whole or any part of the sum allowed towards the payment of any duty that is payable by that person.
 
-(8) Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the [Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947).
+(8) Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the [Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) or under the [Trade (Safeguard Measures) Act 2014](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587400).
 
 (9) This section does not apply to any goods that are, by regulations made under the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767), declared to be goods to which this section does not apply.
 
@@ -4519,6 +4529,7 @@ the chief executive may, for the purposes of this section, if he or she thinks f
 
 <details><summary>Amendment history</summary>
 
+- Section 117(8): amended, on 12 November 2014, by [section 29(6)](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587488) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
 - Section 117(8): amended, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 
 </details>
@@ -10436,7 +10447,7 @@ An amendment to, or replacement of, provisions incorporated under [section 287A]
 (1A) **Border management function Act**, in this section, means an Act that is—
 
 - (a) this Act (*see* [section 134B(3)(b)](#DLM6170201) of this Act); or
-- (b) the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) (*see* section 7E(3)(b) of that Act); or
+- (b) the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) (*see* [section 7E(3)(b)](../1993/95-biosecurity-act-1993.md#DLM6173601) of that Act); or
 - (c) an Act that is specified by regulations under [section 165A](../1993/95-biosecurity-act-1993.md#DLM4417036) of the Biosecurity Act 1993 to be an Act for the purposes of the definition of Ministry-related border management function in [section 41A(1)](../1993/95-biosecurity-act-1993.md#DLM4417002) of that Act (*see* section 7E(3)(b) of that Act); or
 - (d) the [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576) (*see* [section 4B(3)(b)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM6167400) of that Act); or
 - (e) the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) (*see* [section 6A(3)(b)](../1999/93-animal-products-act-1999.md#DLM6167700) of that Act); or
@@ -12440,6 +12451,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trade (Safeguard Measures) Act 2014 (2014 No 66): [section 29](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587488)
 
 [Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) (2014 No 10)
 
