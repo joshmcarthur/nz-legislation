@@ -10,7 +10,7 @@ gazetted: "2014-11-20"
 
 # Criminal Procedure (Transfer of Information) Amendment Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/345/en/2014-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/345/en/2014-11-17B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Jerry Mateparae, Governor-General
 
@@ -52,7 +52,7 @@ These regulations amend the regulations that were previously called the [Crimina
 
 (1) As from the commencement of this regulation,—
 
-- (a) the [Criminal Procedure (Domestic Violence and Harassment Information) Regulations 2013](../2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md#DLM5189536) are called the Domestic Violence (Transfer of Information) Regulations 2013:
+- (a) the [Criminal Procedure (Domestic Violence and Harassment Information) Regulations 2013](../2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md#DLM5189536) are called the Criminal Procedure (Transfer of Information) Regulations 2013:
 - (b) every reference in any enactment and in any document to the [Criminal Procedure (Domestic Violence and Harassment Information) Regulations 2013](../2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md#DLM5189536) must, unless the context otherwise requires, be read as a reference to the Criminal Procedure (Transfer of Information) Regulations 2013.
 
 (2) In [regulation 1](../2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md#DLM5189540), replace “(Domestic Violence and Harassment Information)” with “(Transfer of Information)”.
