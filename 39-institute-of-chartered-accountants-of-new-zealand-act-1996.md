@@ -9,9 +9,9 @@ assent: "1996-06-24"
 
 # New Zealand Institute of Chartered Accountants Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/39/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/39/en/2014-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 25 November 2014
 
 **Former title:** Institute of Chartered Accountants of New Zealand Act 1996
 
@@ -19,7 +19,7 @@ assent: "1996-06-24"
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -84,6 +84,8 @@ In this Act, unless the context otherwise requires,—
 
 **document** includes any book or paper
 
+**Executive Board** means the Executive Board of the Institute referred to in [section 6(1)(e)](#DLM391405)
+
 **Institute** means the New Zealand Institute of Chartered Accountants constituted under this Act
 
 **member** means a person who, under the rules of the Institute, is a full member or provisional member of the Institute
@@ -96,11 +98,27 @@ In this Act, unless the context otherwise requires,—
 
 **rules** means the rules of the Institute delivered to the Registrar under [section 6](#DLM391405)
 
-**Society** means the New Zealand Society of Accountants constituted under the New Zealand Society of Accountants Act 1958.
+**Society** means the New Zealand Society of Accountants constituted under the New Zealand Society of Accountants Act 1958
+
+**specified association** means the association of accountants that is declared to be the specified association under [section 8A](#DLM391407).
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **Executive Board**: inserted, on 25 November 2014, by [section 4](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188608) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 - Section 2 **Institute**: amended, on 7 July 2010, by [section 6](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043107) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 2 **specified association**: inserted, on 25 November 2014, by [section 4](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188608) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+
+</details>
+
+<a id="DLM6318000"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM6318046) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 25 November 2014, by [section 5](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188613) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 
 </details>
 
@@ -143,10 +161,72 @@ This Act binds the Crown.
 
 The functions of the Institute are—
 
+- (aa) to carry out the duty imposed under [section 5A](#DLM6318002):
 - (a) to promote quality, expertise, and integrity in the profession of accountancy by its members in New Zealand:
-- (b) to promote, control, and regulate the profession of accountancy by its members in New Zealand:
+- (b) to promote the profession of accountancy by its members in New Zealand:
 - (c) to promote the training, education, and examination of persons practising, or intending to practise, the profession of accountancy in New Zealand or elsewhere:
 - (d) any other functions that are conferred on it by the rules.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(aa): inserted, on 25 November 2014, by [section 6(1)](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188615) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+- Section 5(b): replaced, on 25 November 2014, by [section 6(2)](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188615) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+
+</details>
+
+<a id="DLM6318002"></a>
+
+#### 5A Duty to control and regulate profession of accountancy practised by members in New Zealand
+
+(1) The Institute must, with reasonable skill and care, control and regulate the practice of the profession of accountancy by its members in New Zealand.
+
+(2) The duty under subsection (1) includes—
+
+- (a) maintaining, complying with, monitoring compliance with, and enforcing the rules referred to in [section 6(1)(f) to (ja)](#DLM391405) (which relate to the investigation and hearing of complaints and other matters, appeals, disciplinary matters, and the recognition of auditors); and
+- (b) maintaining, monitoring members' compliance with, and enforcing professional and ethical standards, including the code of ethics required by [section 7](#DLM391406); and
+- (c) monitoring members' compliance with the [Auditor Regulation Act 2011](../2011/21-auditor-regulation-act-2011.md#DLM3230554) and other enactments that relate to the practice of accountancy; and
+- (d) monitoring compliance with, and enforcing, [section 14](#DLM391415); and
+- (e) complying with the Institute's duties—
+  - (i) as an accredited body under the [Auditor Regulation Act 2011](../2011/21-auditor-regulation-act-2011.md#DLM3230554); and
+  - (ii) that are imposed on the Institute (by name) under any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 25 November 2014, by [section 7](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188616) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+
+</details>
+
+<a id="DLM6318003"></a>
+
+#### 5B Institute must perform duty to control and regulate profession but may delegate other functions
+
+(1) The Institute must not delegate the duty under [section 5A](#DLM6318002) (in whole or in part) to any person.
+
+(2) The Institute may delegate the functions specified in [section 5(a), (b), (c), and (d)](#DLM391404) (except to the extent that those functions relate to the duty in [section 5A](#DLM6318002)), either generally or specifically, to any other person.
+
+(3) Subsection (2) is subject to subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 5B: inserted, on 25 November 2014, by [section 7](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188616) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+
+</details>
+
+<a id="DLM6318004"></a>
+
+#### 5C Specified association may act in its own interests rather than Institute's interests
+
+(1) This section applies to the specified association if any functions referred to in [section 5B(2)](#DLM6318003) are delegated to the association.
+
+(2) The specified association may, when performing a delegated function, act in a manner that the association believes is in the best interests of the association (or its members) even though it may not be in the best interests of the Institute (or the Institute's members).
+
+(3) Subsection (2) does not permit the specified association to act in a manner that may materially prejudice the Institute's ability to carry out the duty imposed under [section 5A](#DLM6318002).
+
+<details><summary>Amendment history</summary>
+
+- Section 5C: inserted, on 25 November 2014, by [section 7](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188616) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+
+</details>
 
 <a id="DLM391405"></a>
 
@@ -157,7 +237,7 @@ The functions of the Institute are—
 - (a) a Council of the Institute and the powers of the Council; and
 - (b) the admission of members of the Institute and the cessation of membership; and
 - (c) the summoning and holding of general meetings of the Institute, and the method of voting at those meetings; and
-- (d) a President and 1 or more Vice Presidents of the Institute; and
+- (d) *\[Repealed\]*
 - (e) an Executive Board of the Institute; and
 - (f) a Professional Conduct Committee to investigate complaints against members and former members of the Institute and the powers and procedure of that Committee; and
 - (g) a Disciplinary Tribunal to hear complaints and matters referred to it by the Professional Conduct Committee and the powers and procedure of that Tribunal; and
@@ -170,7 +250,14 @@ The functions of the Institute are—
 
 (3) The Council must, no later than 14 days after the day on which this Act comes into force, deliver to the Registrar for registration a document described as, and which shall constitute, the rules of the Institute.
 
-(4) The Council must, no later than 14 days after the passing of any amendment to the rules or replacing the rules, deliver to the Registrar for registration a copy of the amendment or the new rules.
+(4) The Executive Board must, no later than 14 days after the passing of any amendment to the rules or replacing the rules, deliver to the Registrar for registration a copy of the amendment or the new rules.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1)(d): repealed, on 25 November 2014, by [section 8(1)](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188620) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+- Section 6(4): amended, on 25 November 2014, by [section 8(3)](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188620) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+
+</details>
 
 <a id="DLM391406"></a>
 
@@ -178,13 +265,46 @@ The functions of the Institute are—
 
 (1) The Institute must always have a code of ethics that governs the professional conduct of its members.
 
-(2) The code of ethics must be prescribed by the Council.
+(2) The code of ethics must be prescribed by the Executive Board.
 
-(3) The Council must, no later than 14 days after the day on which this Act comes into force, deliver a copy of the code to the Registrar for registration.
+(3) *\[Repealed\]*
 
-(4) The Council may at any time amend the code or revoke the code and replace it with a new code.
+(4) The Executive Board may at any time amend the code or revoke the code and replace it with a new code.
 
-(5) The Council must, no later than 14 days after passing any amendment to the code or replacing the code, deliver to the Registrar for registration a copy of the amendment or the new code.
+(5) The Executive Board must, no later than 14 days after passing any amendment to the code or replacing the code, deliver to the Registrar for registration a copy of the amendment or the new code.
+
+(6) The code of ethics prescribed by the Council and that is in force immediately before the commencement of this subsection continues in force and may be amended, revoked, or replaced by the Executive Board under subsection (4).
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2): amended, on 25 November 2014, by [section 9(1)](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188621) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+- Section 7(3): repealed, on 25 November 2014, by [section 9(2)](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188621) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+- Section 7(4): amended, on 25 November 2014, by [section 9(1)](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188621) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+- Section 7(5): amended, on 25 November 2014, by [section 9(1)](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188621) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+- Section 7(6): inserted, on 25 November 2014, by [section 9(3)](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188621) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+
+</details>
+
+<a id="DLM6318026"></a>
+
+#### 7A Membership rules may require membership of specified association
+
+(1) The rules that relate to the matters referred to in [section 6(1)(b)](#DLM391405) (admission of members and the cessation of membership) may provide for either or both of the following:
+
+- (a) that a person may be admitted as a member of the Institute only if the person is a member of the specified association:
+- (b) that a person ceases to be a member of the Institute if the person—
+  - (i) does not become a member of the specified association in accordance with the rules; or
+  - (ii) ceases to be a member of the specified association.
+
+(2) Those rules may provide for a cessation referred to in subsection (1)(b) to be automatic or to occur after a specified process.
+
+(3) This section does not limit [section 6(1)(b)](#DLM391405) (and, in particular, the ability to provide for other requirements for the admission of members).
+
+<details><summary>Amendment history</summary>
+
+- Section 7A: inserted, on 25 November 2014, by [section 10](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188622) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+
+</details>
 
 <a id="DLM391407"></a>
 
@@ -199,6 +319,49 @@ The following are disallowable instruments, but not legislative instruments, for
 <details><summary>Amendment history</summary>
 
 - Section 8: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
+
+### Provisions concerning specified association
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 November 2014, by [section 12](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188625) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+
+</details>
+
+<a id="DLM6318031"></a>
+
+#### 8A Specified association
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Commerce, declare an association of accountants to be the specified association for the purposes of this Act.
+
+(2) The Minister of Commerce may make a recommendation under subsection (1) only after consulting the Institute.
+
+(3) In this section, **association of accountants** includes any association or other professional body of accountants (whether constituted or established overseas or in New Zealand).
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 25 November 2014, by [section 12](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188625) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+
+</details>
+
+<a id="DLM6318033"></a>
+
+#### 8B Members of Council or Executive Board may act in best interests of specified association rather than Institute
+
+(1) This section applies to a person (**A**) who is appointed by or on behalf of the specified association, in accordance with the rules of the Institute, to be a member of either or both of the following:
+
+- (a) the Council:
+- (b) the Executive Board.
+
+(2) A may, when exercising powers or performing duties as a member of the Council or the Executive Board, if expressly permitted to do so by the rules of the Institute, act in a manner that he or she believes is in the best interests of the specified association (or its members) even though it may not be in the best interests of the Institute (or the Institute's members).
+
+(3) Subsection (2) does not permit A to act in a manner that may materially prejudice the Institute's ability to carry out the duty imposed under [section 5A](#DLM6318002).
+
+<details><summary>Amendment history</summary>
+
+- Section 8B: inserted, on 25 November 2014, by [section 12](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188625) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 
 </details>
 
@@ -410,38 +573,82 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 21 Fidelity fund
 
-(1) *\[Repealed\]*
-
-(2) *\[Repealed\]*
-
-(3) Subsections (1) and (2) are hereby repealed.
-
-(4) [Schedule 2](#DLM391456) and the enactments specified in [Schedule 3](#DLM391458) are hereby repealed.
-
 <details><summary>Amendment history</summary>
 
-- Section 21(1): repealed, on 5 April 2002, by section 21(3).
-- Section 21(2): repealed, on 5 April 2002, by section 21(3).
+- Section 21: repealed, on 25 November 2014, by [section 14](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188632) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM391426"></a>
 
 #### 22 Transitional provision relating to disciplinary proceedings
 
-The New Zealand Society of Accountants Act 1958 shall, notwithstanding its repeal by [section 24](#DLM391428), continue to apply in respect of any complaint made, and any disciplinary proceedings commenced, under that Act before the commencement of this Act.
+<details><summary>Amendment history</summary>
+
+- Section 22: repealed, on 25 November 2014, by [section 14](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188632) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM391427"></a>
 
 #### 23 Amendments to other Acts
 
-The enactments specified in [Schedule 4](#DLM391459) are hereby amended in the manner indicated in that schedule.
+<details><summary>Amendment history</summary>
+
+- Section 23: repealed, on 25 November 2014, by [section 14](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188632) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM391428"></a>
 
 #### 24 Repeals
 
-The enactments specified in [Schedule 5](#DLM391467) are hereby repealed.
+<details><summary>Amendment history</summary>
+
+- Section 24: repealed, on 25 November 2014, by [section 14](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188632) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM6318046"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2A](#DLM6318000)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 25 November 2014, by [section 15](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188633) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+
+</details>
+
+### Provisions relating to New Zealand Institute of Chartered Accountants Amendment Act 2014
+
+<a id="DLM6318048"></a>
+
+#### 1 Interpretation
+
+In [clause 2](#DLM6318053),—
+
+**2014 Amendment Acts** means—
+
+- (a) the [New Zealand Institute of Chartered Accountants Amendment Act 2014](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188602); and
+- (b) the [Financial Reporting Amendment Act 2014](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188102)
+
+**principal Act** means the New Zealand Institute of Chartered Accountants Act 1996.
+
+<a id="DLM6318053"></a>
+
+#### 2 References to President or Vice President of Institute
+
+Unless the context otherwise requires, and subject to the provisions of the 2014 Amendment Acts, every reference in any other enactment or in any deed or other document to the President or a Vice President of the Institute must, after this clause comes into force, be read as if it were a reference to the Chair of the Executive Board (or his or her delegate).
 
 <a id="DLM391429"></a>
 
@@ -489,7 +696,13 @@ The enactments specified in [Schedule 5](#DLM391467) are hereby repealed.
 
 #### 3 Consent to appointment
 
-The appointment of an agent may be made only with the consent of the agent and, in the case of an appointment by an administrator, may be made only with the consent of the Council.
+The appointment of an agent may be made only with the consent of the agent and, in the case of an appointment by an administrator, may be made only with the consent of the Executive Board.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: amended, on 25 November 2014, by [section 16](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188634) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+
+</details>
 
 <a id="DLM391447"></a>
 
@@ -497,11 +710,17 @@ The appointment of an agent may be made only with the consent of the agent and, 
 
 (1) The appointment of an agent—
 
-- (a) must be by a power of attorney in a form approved by the Council; and
+- (a) must be by a power of attorney in a form approved by the Executive Board; and
 - (b) if 2 or more persons are appointed agents, must state whether they are appointed jointly and severally or otherwise; and
 - (c) may authorise the agent to appoint 1 or more chartered accountants in public practice as a substitute for that agent.
 
 (2) All the provisions of this schedule apply to a substitute appointed by an agent under this clause as if that substitute had been the agent originally appointed under [clause 2](#DLM391445).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4(1)(a): amended, on 25 November 2014, by [section 16](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188634) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+
+</details>
 
 <a id="DLM391448"></a>
 
@@ -546,11 +765,17 @@ The appointment of an agent may be made only with the consent of the agent and, 
 (1) An agent must not act until—
 
 - (a) he or she has given a certified copy of the power of attorney to the Institute; and
-- (b) the Council, or a committee of the Council authorised by the Council for this purpose, has resolved to permit the agent to act under that power of attorney.
+- (b) the Executive Board, or a committee of the Executive Board authorised by the Executive Board for this purpose, has resolved to permit the agent to act under that power of attorney.
 
 (2) If an agent ceases to act as such, the agent and his or her appointor (if living) must, as soon as practicable, give the Institute notice in writing of the agent ceasing to act.
 
 (3) Notice to the Institute under this clause may be given to an officer or employee of the Institute authorised to accept notice for this purpose.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8(1)(b): amended, on 25 November 2014, by [section 16](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188634) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+
+</details>
 
 <a id="DLM391452"></a>
 
@@ -609,17 +834,11 @@ The appointment of an agent may be made only with the consent of the agent and, 
 
 [s 21(4)](#DLM391424)
 
-<a id="DLM2191330"></a>
+<details><summary>Amendment history</summary>
 
-#### New Zealand Society of Accountants Amendment Act 1963 (1963 No 139) (RS Vol 5, p 902)
+- Schedule 3: repealed, on 25 November 2014, by [section 14](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188632) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 
-<a id="DLM2191331"></a>
-
-#### New Zealand Society of Accountants Amendment Act 1968 (1968 No 137) (RS Vol 5, p 914)
-
-<a id="DLM2191332"></a>
-
-#### New Zealand Society of Accountants Amendment Act 1993 (1993 No 21)
+</details>
 
 <a id="DLM391459"></a>
 
@@ -627,173 +846,11 @@ The appointment of an agent may be made only with the consent of the agent and, 
 
 [s 23](#DLM391427)
 
-<a id="DLM2191333"></a>
+<details><summary>Amendment history</summary>
 
-#### Berryfruit Levy Act 1967 (1967 No 47) (RS Vol 18, p 11)
+- Schedule 4: repealed, on 25 November 2014, by [section 14](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188632) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2191334"></a>
-
-#### Building Research Levy Act 1969 (1969 No 23) (RS Vol 21, p 195)
-
-*Amendment(s) incorporated in the [Act(s)](../1969/23-building-research-levy-act-1969.md#DLM391294).*
-
-<a id="DLM2191335"></a>
-
-#### Building Societies Act 1965 (1965 No 22) (RS Vol 17, p 41)
-
-*Amendment(s) incorporated in the [Act(s)](../1965/22-building-societies-act-1965.md#DLM372072).*
-
-<a id="DLM2191336"></a>
-
-#### Commodity Levies Act 1990 (1990 No 127)
-
-*Amendment(s) incorporated in the [Act(s)](../1990/127-commodity-levies-act-1990.md#DLM227341).*
-
-<a id="DLM2191337"></a>
-
-#### Companies Act 1955 (1955 No 63) (RS Vol 15, p 89)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2191338"></a>
-
-#### Companies Act 1993 (1993 No 105)
-
-*Amendment(s) incorporated in the [Act(s)](../1993/105-companies-act-1993.md#DLM320887).*
-
-<a id="DLM2191339"></a>
-
-#### Dairy Industry Act 1952 (1952 No 55) (RS Vol 26, p 113)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2191340"></a>
-
-#### Education Act 1989 (1989 No 80)
-
-*Amendment(s) incorporated in the [Act(s)](../1992/142-public-finance-amendment-act-1992.md#DLM289849).*
-
-<a id="DLM2191341"></a>
-
-#### Estate and Gift Duties Act 1968 (1968 No 35) (RS Vol 28, p 341)
-
-*Amendment(s) incorporated in the [Act(s)](../1968/35-estate-and-gift-duties-act-1968.md#DLM386653).*
-
-<a id="DLM2191342"></a>
-
-#### Financial Reporting Act 1993 (1993 No 106)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md).*
-
-<a id="DLM2191343"></a>
-
-#### Friendly Societies and Credit Unions Act 1982 (1982 No 118)
-
-*Amendment(s) incorporated in the [Act(s)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60211).*
-
-<a id="DLM2191344"></a>
-
-#### Gaming and Lotteries Act 1977 (1977 No 84) (RS Vol 33, p 17)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2191345"></a>
-
-#### Industrial and Provident Societies Act 1908 (1908 No 81) (RS Vol 7, p 407)
-
-*Amendment(s) incorporated in the [Act(s)](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144646).*
-
-<a id="DLM3092700"></a>
-
-#### Law Practitioners Act 1982 (1982 No 123)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2191346"></a>
-
-#### Maori Community Development Act 1962 (1962 No 133) (RS Vol 8, p 361)
-
-*Amendment(s) incorporated in the [Act(s)](../1962/133-maori-welfare-act-1962.md#DLM341138).*
-
-<a id="DLM2191347"></a>
-
-#### Motor Vehicle Dealers Act 1975 (1975 No 127) (RS Vol 5, p 749)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2191348"></a>
-
-#### Private Investigators and Security Guards Act 1974 (1974 No 48) (RS Vol 24, p 633)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md).*
-
-<a id="DLM2191350"></a>
-
-#### Racing Act 1971 (1971 No 155) (RS Vol 7, p 731)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2191351"></a>
-
-#### Real Estate Agents Act 1976 (1976 No 9)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md).*
-
-<a id="DLM2191352"></a>
-
-#### Receiverships Act 1993 (1993 No 122)
-
-*Amendment(s) incorporated in the [Act(s)](../1993/122-receiverships-act-1993.md#DLM327767).*
-
-<a id="DLM2191353"></a>
-
-#### Securities Act 1978 (1978 No 103) (RS Vol 33, p 587)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).*
-
-<a id="DLM2191355"></a>
-
-#### Securities Transfer Act 1991 (1991 No 119)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md).*
-
-<a id="DLM2191356"></a>
-
-#### Superannuation Schemes Act 1989 (1989 No 10)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).*
-
-<a id="DLM2191358"></a>
-
-#### Te Ture Whenua Maori Act 1993 (1993 No 4)
-
-*Amendment(s) incorporated in the [Act(s)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292515).*
-
-<a id="DLM2191359"></a>
-
-#### Trustee Act 1956 (1956 No 61) (RS Vol 15, p 615)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md).*
-
-<a id="DLM2191360"></a>
-
-#### Unclaimed Money Act 1971 (1971 No 28) (RS Vol 21, p 831)
-
-*Amendment(s) incorporated in the [Act(s)](../1971/28-unclaimed-money-act-1971.md#DLM398449).*
-
-<a id="DLM2191361"></a>
-
-#### Vegetables Levy Act 1957 (1957 No 100) (RS Vol 11, p 749)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2191362"></a>
-
-#### Wine Makers Levy Act 1976 (1976 No 137)
-
-*Amendment(s) incorporated in the Act(s).*
+</details>
 
 <a id="DLM391467"></a>
 
@@ -801,49 +858,11 @@ The appointment of an agent may be made only with the consent of the agent and, 
 
 [s 24](#DLM391428)
 
-<a id="DLM2191363"></a>
+<details><summary>Amendment history</summary>
 
-#### New Zealand Society of Accountants Act 1958 (1958 No 42) (RS Vol 5, p 869)
+- Schedule 5: repealed, on 25 November 2014, by [section 14](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188632) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 
-<a id="DLM2191364"></a>
-
-#### New Zealand Society of Accountants Amendment Act 1963 (1963 No 139) (RS Vol 5, p 902)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2191365"></a>
-
-#### New Zealand Society of Accountants Amendment Act 1968 (1968 No 137) (RS Vol 5, p 914)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2191366"></a>
-
-#### New Zealand Society of Accountants Amendment Act 1971 (1971 No 118) (RS Vol 5, p 921)
-
-<a id="DLM2191367"></a>
-
-#### New Zealand Society of Accountants Amendment Act 1977 (1977 No 69) (RS Vol 5, p 922)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2191368"></a>
-
-#### New Zealand Society of Accountants Amendment Act 1978 (1978 No 115) (RS Vol 5, p 924)
-
-<a id="DLM2191369"></a>
-
-#### New Zealand Society of Accountants Amendment Act 1982 (1982 No 172)
-
-<a id="DLM2191370"></a>
-
-#### New Zealand Society of Accountants Amendment Act 1992 (1992 No 37)
-
-<a id="DLM2191371"></a>
-
-#### New Zealand Society of Accountants Amendment Act 1993 (1993 No 21)
-
-*Amendment(s) incorporated in the Act(s).*
+</details>
 
 **Reprints notes**
 
@@ -853,13 +872,15 @@ This is a reprint of the New Zealand Institute of Chartered Accountants Act 1996
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[New Zealand Institute of Chartered Accountants Amendment Act 2014](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188602) (2014 No 65)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
@@ -875,4 +896,4 @@ Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act
 
 Estate Duty Repeal Act 1999 (1999 No 64): [section 15(1)](../1999/64-estate-duty-repeal-act-1999.md#DLM30504)
 
-Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39): [section 21(3), (4)](#DLM391424)
+Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39): [section 21(4)](#DLM391424)
