@@ -9,11 +9,19 @@ assent: "2014-11-06"
 
 # New Zealand Institute of Chartered Accountants Amendment Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/65/en/2014-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/65/en/2014-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 November 2014
 
 **Assent:** 6 November 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -31,6 +39,12 @@ This Act is the New Zealand Institute of Chartered Accountants Amendment Act 201
 
 (2) To the extent that it has not previously been brought into force under subsection (1), the rest of this Act comes into force on 1 April 2017.
 
+<details><summary>Amendment history</summary>
+
+- Section 2(1): this Act, except sections 8(2), 11 and 13, brought into force, on 25 November 2014, by the [New Zealand Institute of Chartered Accountants Amendment Act 2014 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/351-new-zealand-institute-of-chartered-accountants-amendment-act-2014-commencement.md#DLM6311305) (LI 2014/351).
+
+</details>
+
 <a id="DLM6188606"></a>
 
 #### 3 Principal Act
@@ -43,9 +57,11 @@ OIC LI 2014/351 2014-11-25
 
 comes into force on 25 November 2014 by LI 2014/351 except for sections 8(2), 11 and 13.
 
-2017-04-01
+OIC LI 2015/116 2015-07-01
 
 [New Zealand Institute of Chartered Accountants Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363)
+
+Sections 8(2), 11, 13 into force on 1 July 2015 by LI 2015/116/2
 
 <a id="DLM6188608"></a>
 
@@ -251,12 +267,20 @@ In [Schedule 1](../1996/39-institute-of-chartered-accountants-of-new-zealand-act
 >
 > Unless the context otherwise requires, and subject to the provisions of the 2014 Amendment Acts, every reference in any other enactment or in any deed or other document to the President or a Vice President of the Institute must, after this clause comes into force, be read as if it were a reference to the Chair of the Executive Board (or his or her delegate).
 
-**Legislative history**
+**Reprints notes**
 
-2014-10-28 Divided from Accounting Infrastructure Reform Bill (Bill 180–2) as Bill 180–3D
+### 1 General
 
-2014-10-30 Third reading
+This is a reprint of the New Zealand Institute of Chartered Accountants Amendment Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2014-11-06 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Business, Innovation and Employment.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[New Zealand Institute of Chartered Accountants Amendment Act 2014 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/351-new-zealand-institute-of-chartered-accountants-amendment-act-2014-commencement.md#DLM6311300) (LI 2014/351)
