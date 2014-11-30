@@ -10,9 +10,9 @@ gazetted: "2009-08-27"
 
 # Securities Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/230/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/230/en/2014-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 30 November 2014
 
 Anand Satyanand, Governor-General
 
@@ -81,7 +81,7 @@ These regulations come into force on 1 October 2009.
 
 **1983 regulations** means the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
 
-**accounting period** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (applied as if references to an entity were to an issuing group, a borrowing group, a group, a body corporate, a business, or a scheme, as the case may be)
+**accounting period** has the same meaning as in [section 5(1)](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013 (applied as if references to an entity were to an issuing group, a borrowing group, a group, a body corporate, a business, or a scheme, as the case may be)
 
 **Act** means the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
@@ -100,7 +100,7 @@ These regulations come into force on 1 October 2009.
 - (b) in relation to any other superannuation scheme, has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989; and
 - (c) in relation to a unit trust, means the person (if any) to whom the unit trustee or manager has contracted some or all of the administration of the trust
 
-**balance date** has the same meaning as in [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (applied as if references to an entity were to an issuing group, a borrowing group, a group, a body corporate, a business, or a scheme, as the case may be)
+**balance date** has the same meaning as in [section 41](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632954) of the Financial Reporting Act 2013 (applied as if references to a specified entity or entity were references to an issuing group, a borrowing group, a group, a body corporate, a business, or a scheme, as the case may be)
 
 **borrowing group**, in relation to an offer of debt securities, means the issuer of the securities and all guaranteeing subsidiaries at the specified date
 
@@ -118,11 +118,14 @@ These regulations come into force on 1 October 2009.
 
 **disclosure statement**, in relation to debt securities the issuer of which is a registered bank, means a disclosure statement published by the registered bank under [section 81](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200387) of the Reserve Bank of New Zealand Act 1989
 
-**FRS-42** means the financial reporting standard known as Financial Reporting Standard No 42 (Prospective Financial Statements) that has been approved under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+**FRS-42** means the financial reporting standard known as Financial Reporting Standard No 42 (Prospective Financial Statements) that has effect under the [Financial Reporting Act 2013](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632802)
 
-**FRS-43** means the financial reporting standard known as Financial Reporting Standard No 43 (Summary Financial Statements) that has been approved under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+**FRS-43** means the financial reporting standard known as Financial Reporting Standard No 43 (Summary Financial Statements) that has effect under the [Financial Reporting Act 2013](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632802)
 
-**generally accepted accounting practice** has the same meaning as in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (applied as if references to an entity were to an issuing group, a borrowing group, a group, a body corporate, a business, or a scheme, as the case may be)
+**generally accepted accounting practice** means generally accepted accounting practice within the meaning of either of the following:
+
+- (a) [section 3](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632835) of the Financial Reporting Act 1993 as in force before its repeal (applied as if references to an entity were references to an issuing group, a borrowing group, a group, a body corporate, a business, or a scheme, as the case may be):
+- (b) [section 8](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
 **generally available to the market** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
 
@@ -139,7 +142,7 @@ These regulations come into force on 1 October 2009.
 **holding company**—
 
 - (a) has the same meaning as in [section 5](../../../act/public/1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993; and
-- (b) includes an association of persons whether incorporated or not that has a subsidiary by virtue of [section 27(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+- (b) includes an association of persons whether incorporated or not that has a subsidiary by virtue of [section 19](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632909) of the Financial Reporting Act 2013
 
 **investment manager**,—
 
@@ -156,21 +159,33 @@ These regulations come into force on 1 October 2009.
 
 **issuing group**, in relation to an offer of equity securities, means the issuer of the securities and all subsidiaries of the issuer at the specified date
 
-**listed** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
+**licensed market**—
+
+- (a) has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013; and
+- (b) includes, in respect of any action, event, or circumstances occurring or existing before 1 December 2014, a registered market within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 (as in force immediately before that date)
+
+**licensed market operator**—
+
+- (a) has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013; and
+- (b) includes, in respect of any action, event, or circumstances occurring or existing before 1 December 2014, a registered exchange within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 (as in force immediately before that date)
+
+**listed**—
+
+- (a) has the same meaning as quoted (as defined in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013); and
+- (b) includes, in respect of any action, event, or circumstances occurring or existing before 1 December 2014, listed within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 (as in force immediately before that date)
+
+**listed issuer**—
+
+- (a) has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013; and
+- (b) includes, in respect of any action, event, or circumstances occurring or existing before 1 December 2014, a public issuer within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 (as in force immediately before that date)
 
 **market operator** means the person who operates, or controls the operation of, a securities market
 
 **material information** has the same meaning as in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
 
-**NZ IAS 34** means the financial reporting standard known as the New Zealand Equivalent to International Accounting Standard 34 (Interim Financial Reporting) that has been approved under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+**NZ IAS 34** means the financial reporting standard known as the New Zealand Equivalent to International Accounting Standard 34 (Interim Financial Reporting) that has effect under the [Financial Reporting Act 2013](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632802)
 
 **prospective financial information** means information about future financial performance, future financial position, future cash flows, or future movements in equity based on assumptions about future events and courses of action
-
-**public issuer** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
-
-**registered exchange** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
-
-**registered market** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
 
 **remuneration** includes—
 
@@ -186,7 +201,7 @@ These regulations come into force on 1 October 2009.
 - (a) in relation to a prospectus, the date the prospectus is delivered in registrable form to the Registrar for registration under [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act:
 - (b) in relation to a disclosure statement, the date on which the disclosure statement is published in accordance with an Order in Council made under [section 81](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200387) of the Reserve Bank of New Zealand Act 1989
 
-**subsidiary** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**subsidiary** has the same meaning as in [section 5(1)](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
 **term life insurance policy** has the meaning set out in [regulation 45](#DLM2284259).
 
@@ -206,7 +221,7 @@ These regulations come into force on 1 October 2009.
 
 (5) Subclause (4)(b) does not limit subclause (4)(a).
 
-(6) If these regulations require summary, prospective, interim, or other financial statements to comply with a particular financial reporting standard issued or approved under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), the standard must be complied with—
+(6) If these regulations require summary, prospective, interim, or other financial statements to comply with a particular financial reporting standard, the standard must be complied with—
 
 - (a) regardless of whether or not it would otherwise apply to the financial statements:
 - (b) with all necessary modifications, if it would not otherwise apply to the financial statements.
@@ -215,28 +230,84 @@ SR 1983/121 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4(1) **accounting period**: amended, on the close of 30 November 2014, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
 - Regulation 4(1) **administration manager**: substituted, on 1 July 2011, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Regulation 4(1) **balance date**: replaced, on the close of 30 November 2014, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
 - Regulation 4(1) **date of the investment statement**: inserted, on 1 July 2011, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Regulation 4(1) **FRS-42**: amended, on the close of 30 November 2014, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+- Regulation 4(1) **FRS-43**: amended, on the close of 30 November 2014, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+- Regulation 4(1) **generally accepted accounting practice**: replaced, on the close of 30 November 2014, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+- Regulation 4(1) **holding company**: amended, on the close of 30 November 2014, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
 - Regulation 4(1) **investment manager**: substituted, on 1 July 2011, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
-- Regulation 4(1) **listed**: substituted, on 1 July 2011, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
-- Regulation 4(1) **public issuer**: substituted, on 1 July 2011, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Regulation 4(1) **licensed market**: inserted, on the close of 30 November 2014, by [regulation 4(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+- Regulation 4(1) **licensed market operator**: inserted, on the close of 30 November 2014, by [regulation 4(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+- Regulation 4(1) **listed**: replaced, on the close of 30 November 2014, by [regulation 4(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+- Regulation 4(1) **listed issuer**: inserted, on the close of 30 November 2014, by [regulation 4(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+- Regulation 4(1) **NZ IAS 34**: amended, on the close of 30 November 2014, by [regulation 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+- Regulation 4(1) **public issuer**: revoked, on the close of 30 November 2014, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+- Regulation 4(1) **registered exchange**: revoked, on the close of 30 November 2014, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
 - Regulation 4(1) **registered exchange's securities market**: revoked, on 1 July 2011, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
-- Regulation 4(1) **registered market**: inserted, on 1 July 2011, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
-- Regulation 4(6): amended, on 1 July 2011, by [section 12](../../../act/public/2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Regulation 4(1) **registered market**: revoked, on the close of 30 November 2014, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+- Regulation 4(1) **subsidiary**: amended, on the close of 30 November 2014, by [regulation 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+- Regulation 4(6): amended, on the close of 30 November 2014, by [regulation 4(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
 
 </details>
 
 <a id="DLM6078001"></a>
 
-#### 4A References to Financial Reporting Act 1993
+#### 4A Financial Reporting Act 1993 continues to apply despite repeal
 
-(1) A reference in these regulations to the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is a reference to the Financial Reporting Act 1993 as in force before its repeal.
+(1) The [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) continues to apply as if it had not been repealed by the [Financial Reporting Act 2013](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632802) for the purposes of any provision of these regulations that refers to the Financial Reporting Act 1993.
 
-(2) *See* sections 55 and 56 of the Financial Reporting Act 2013 (which are transitional provisions relating to the continuing application of the Financial Reporting Act 1993).
+(2) *See* [sections 55](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632981) and [56](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM5703112) of the Financial Reporting Act 2013 (which are transitional provisions relating to the continuing application of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4A: inserted, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/54-securities-amendment-regulations-2014.md) of the Securities Amendment Regulations 2014 (LI 2014/54).
+- Regulation 4A: replaced, on the close of 30 November 2014, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+
+</details>
+
+<a id="DLM6347912"></a>
+
+#### 4B Financial statements may be prepared in accordance with GAAP under Financial Reporting Act 2013
+
+(1) If these regulations require or permit financial statements for an issuing group, a borrowing group, a group, a body corporate, a business, or a scheme to comply with, and be registered under, the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) (or to be prepared and audited as if they were to be registered under that Act) or otherwise make a similar reference to financial statements, the financial statements may be financial statements that are—
+
+- (a) prepared in accordance with generally accepted accounting practice (within the meaning of [section 8](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013); and
+- (b) audited by a qualified auditor in accordance with applicable auditing and assurance standards (within the meaning of [section 5](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013).
+
+(2) The financial statements referred to in subclause (1) may be used instead of, or in addition to, financial statements that comply with, and are registered under, the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) (or are prepared and audited as if they were to be registered under that Act).
+
+(3) Subclause (1) permits a prospectus to contain a reference to financial statements prepared and audited as referred to in subclause (1)(a) and (b) only if the prospectus—
+
+- (a) contains a copy of those financial statements (in which case, the prospectus need not specify a date of registration); or
+- (b) specifies the date of lodgement of the financial statements under the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503) (rather than a date of registration).
+
+**Example**
+
+**Examples**
+
+ABC Limited is making an offer of shares to the public.
+
+**Summary financial statements**
+
+Clause 9 of Schedule 1 requires the amounts in summary financial statements in the prospectus to be taken from financial statements for 5 consecutive periods, being financial statements that complied with and were registered under the Financial Reporting Act 1993.
+
+This regulation allows the amounts for any 1 or more of those periods to be taken from financial statements prepared in accordance with generally accepted accounting practice under the Financial Reporting Act 2013.
+
+**Annual financial statements**
+
+Clause 23 of Schedule 1 requires the prospectus to contain certain information relating to financial statements.
+
+Rather than referring to financial statements for the group or including financial statements for the group prepared and audited as if they were to be registered under the Financial Reporting Act 1993, ABC Limited may refer to or include financial statements prepared in accordance with generally accepted accounting practice under the Financial Reporting Act 2013.
+
+(4) A reference in these regulations to an auditor's report that is registered under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) includes an auditor's report that is lodged under the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503).
+
+(5) A reference in these regulations to financial statements that comply with, and are registered under, the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) includes financial statements that comply with, and are registered under, that Act in accordance with [section 55](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632981) of the Financial Reporting Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4B: inserted, on the close of 30 November 2014, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
 
 </details>
 
@@ -340,15 +411,27 @@ For the purposes of [regulation 6(1)(b)](#DLM2284274), a registered prospectus t
 - (b) debt securities must contain all of the information, statements, and other matters specified in [Schedule 8](#DLM2284293) that are applicable:
 - (c) units in a unit trust must contain all of the information, statements, and other matters specified in [Schedule 9](#DLM2284295) that are applicable.
 
-### Simplified disclosure prospectus for public issuers
+### Simplified disclosure prospectus for listed issuers
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on the close of 30 November 2014, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+
+</details>
 
 <a id="DLM2291532"></a>
 
-#### 8 Simplified disclosure prospectus for public issuers
+#### 8 Simplified disclosure prospectus for listed issuers
 
 (1) [Regulations 9 to 11](#DLM2284297) provide for the use of a simplified disclosure prospectus by a person who is subject to a disclosure obligation.
 
 (2) [Regulations 9 to 11](#DLM2284297) do not apply to an offer of any renewal or variation referred to in the definitions of debt security, equity security, and unit in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8 heading: amended, on the close of 30 November 2014, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+
+</details>
 
 <a id="DLM2284297"></a>
 
@@ -362,8 +445,14 @@ For the purposes of [regulation 6(1)(b)](#DLM2284274), a registered prospectus t
 - (d) the prospectus contains a statement to the effect that the issuer will take steps to ensure that the securities are, immediately after allotment, listed; and
 - (e) the issuer of the securities—
   - (i) is a company; and
-  - (ii) is a public issuer; and
+  - (ii) is a listed issuer; and
   - (iii) is not prohibited from using a simplified disclosure prospectus by a prohibition order.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(e)(ii): amended, on the close of 30 November 2014, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+
+</details>
 
 <a id="DLM2285011"></a>
 
@@ -378,8 +467,14 @@ For the purposes of [regulation 6(1)(b)](#DLM2284274), a registered prospectus t
 - (c) the securities meet the requirements in [regulation 11](#DLM2285008); and
 - (d) the issuer of the securities—
   - (i) is a company; and
-  - (ii) is a public issuer; and
+  - (ii) is a listed issuer; and
   - (iii) is not prohibited from using a simplified disclosure prospectus by a prohibition order.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(d)(ii): amended, on the close of 30 November 2014, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+
+</details>
 
 <a id="DLM2285008"></a>
 
@@ -820,18 +915,21 @@ SR 1983/121 [r 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - (a) the securities to which it relates are or will be tradeable on a securities market; or
 - (b) an application has been or will be made to enable the securities to be traded on a securities market; or
-- (c) a securities market is regulated under New Zealand law, unless that securities market is a registered market.
+- (c) a securities market is regulated under New Zealand law, unless that securities market is a licensed market.
 
-(2) If the securities have not been approved for trading on a registered market, the registered prospectus must contain a statement to this effect (unless the securities are life insurance policies or interests in a superannuation scheme).
+(2) If the securities have not been approved for trading on a licensed market, the registered prospectus must contain a statement to this effect (unless the securities are life insurance policies or interests in a superannuation scheme).
 
 (3) If the securities are or will be tradeable on a securities market or an application has been or will be made to enable the securities to be traded on a securities market, a registered prospectus or an advertisement may contain any statement about trading the securities on that market or the application that is approved by the market operator.
 
-(4) If a registered prospectus or an advertisement contains a statement under subclause (3), the prospectus or advertisement must also state whether or not the securities market is a registered market.
+(4) If a registered prospectus or an advertisement contains a statement under subclause (3), the prospectus or advertisement must also state whether or not the securities market is a licensed market.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 39(1)(c): amended, on the close of 30 November 2014, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
 - Regulation 39(1)(c): amended, on 1 July 2011, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Regulation 39(2): amended, on the close of 30 November 2014, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
 - Regulation 39(2): amended, on 1 July 2011, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Regulation 39(4): amended, on the close of 30 November 2014, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
 - Regulation 39(4): amended, on 1 July 2011, by [regulation 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
 
 </details>
@@ -1019,7 +1117,7 @@ SR 1983/121 [r 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 The documents, information, and other matters that may be requested by a security holder from an issuer under [section 54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act are as follows:
 
 - (a) a copy of the most recent annual report of the issuer (or, if the issuer is a manager or superannuation trustee, the scheme) that is required to be prepared under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569) or that is otherwise sent, or required to be sent, by the issuer to persons entitled by any enactment or rule of law to receive an annual report of the issuer or scheme:
-- (b) a copy of the most recent financial statements of the issuer (or, if the issuer is a manager or superannuation trustee, the scheme) required to be registered under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), together with a copy of the auditor's report on those statements:
+- (b) a copy of the most recent financial statements of the issuer (or, if the issuer is a manager or superannuation trustee, the scheme) required to be registered under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) or lodged under the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503), together with a copy of the auditor's report on those statements:
 - (c) a copy of any deed of trust or deed of participation relating to the securities held by the security holder (incorporating or together with all amendments to the deed), except that the copy of the deed need not include information about any identifiable security holder or prospective investor:
 - (d) a copy of—
   - (i) any guarantee of payment of any money owing in respect of the securities held by the security holder; and
@@ -1033,6 +1131,12 @@ The documents, information, and other matters that may be requested by a securit
   - (ii) the financial statements and any interim financial statements referred to in [clauses 7](#DLM2285620) and [8](#DLM2289973) of Schedule 10, [clauses 15](#DLM2285622) and [16](#DLM2289985) of Schedule 11, or [clauses 16](#DLM2285624) and [17](#DLM2289995) of Schedule 12 (as the case may be).
 
 SR 1983/121 [r 23A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44(b): amended, on the close of 30 November 2014, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+
+</details>
 
 ### Definitions relevant to certain exemptions
 
@@ -1336,7 +1440,7 @@ Any restrictions on the powers of the directors of the issuer that are in force 
 - (a) a brief description of the plans that the directors of the issuer, and the directors of any other member of the issuing group, have in respect of the issuing group during the year commencing on the specified date, including the sources of finance that will be required for the plans; and
 - (b) a statement as to whether or not the proceeds of the offer of securities may, despite the stated directors' plans, be applied for any other purpose; and
 - (c) a prospective statement of financial position, a prospective statement of financial performance, and a prospective statement of cash flows for the issuing group in relation to,—
-  - (i) in the case of a public issuer, each of the following periods:
+  - (i) in the case of a listed issuer, each of the following periods:
     - (A) the accounting period ending on the next balance date after the specified date:
     - (B) either the accounting period, or the interim accounting period, that is subsequent to the period referred to in subsubparagraph (A):
   - (ii) in the case of any other issuer, each of the following periods:
@@ -1350,7 +1454,7 @@ Any restrictions on the powers of the directors of the issuer that are in force 
 - (a) in the opinion of the directors of the issuer, after due enquiry by them, prospective financial statements for that period would be likely to deceive or mislead with regard to any particular that is material to the offer of securities (for example, because it is not practicable to formulate reasonable assumptions on which to base the statements); and
 - (b) the prospectus contains a statement to this effect together with a statement of the directors' reasons for their opinion.
 
-(4) In subclause (1)(c) and (3), **interim accounting period**, in relation to a public issuer, means a period ending 6 months after the balance date of the public issuer.
+(4) In subclause (1)(c) and (3), **interim accounting period**, in relation to a listed issuer, means a period ending 6 months after the balance date of the listed issuer.
 
 (5) For the purposes of [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act, the minimum amount that, in the opinion of the directors, must be raised by the issue of the securities in order to provide the sums (or, if any part is to be met in any other manner, the balance of the sums) required to be provided in respect of each of the following matters:
 
@@ -1358,6 +1462,13 @@ Any restrictions on the powers of the directors of the issuer that are in force 
 - (b) any preliminary expenses payable by the issuer, and any commission payable to any person in consideration of his or her agreeing to subscribe for, or of his or her procuring or agreeing to procure subscriptions for, any of the securities:
 - (c) working capital:
 - (d) the repayment of any money borrowed by the issuer in respect of any of the matters specified in paragraphs (a) to (c).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11(1)(c)(i): amended, on the close of 30 November 2014, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+- Schedule 1 clause 11(4): amended, on the close of 30 November 2014, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+
+</details>
 
 <a id="DLM2287847"></a>
 
@@ -1427,14 +1538,21 @@ In respect of all equity and participatory securities that, within the 5 years p
 
 (1) The method by which a director of the issuer may be appointed or may be removed from, or otherwise vacate, office, if that method is materially different from that specified in [sections 153 to 157(1)(a) to (d)](../../../act/public/1993/105-companies-act-1993.md#DLM320696) of the Companies Act 1993, unless—
 
-- (a) the issuer is a party to a listing agreement with a registered exchange and that method is the same as the method specified in the listing rules of that registered exchange; and
-- (b) the prospectus names the registered exchange and contains a statement to the effect that the method of appointment, removal, or vacation of office of directors of the issuer is the same as that contained in the listing rules of the registered exchange.
+- (a) the issuer is a party to a listing agreement with a licensed market operator and that method is the same as the method specified in the listing rules of the relevant licensed market; and
+- (b) the prospectus names the licensed market and contains a statement to the effect that the method of appointment, removal, or vacation of office of directors of the issuer is the same as that contained in the listing rules of that licensed market.
 
 (2) If any person (other than the members of the issuer in general meeting or directors of the issuer acting as a board to fill a casual vacancy) has the right to appoint a director or directors of the issuer,—
 
 - (a) the name of the person; and
 - (b) the name of each director who has been appointed by the person; and
 - (c) a statement as to whether or not the person has the right to vote in the election of other directors of the issuer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15(1)(a): replaced, on the close of 30 November 2014, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+- Schedule 1 clause 15(1)(b): replaced, on the close of 30 November 2014, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+
+</details>
 
 <a id="DLM2291601"></a>
 
@@ -1606,7 +1724,13 @@ In our (*or* my) opinion, the prospective financial information, so far as the a
 
 (3) If financial statements are referred to in the prospectus under [clause 23(1)](#DLM2287822), a report under this clause is not required to contain information of the kinds referred to in subclause (1)(a) to (g) to the extent that that information is contained in a report by a qualified auditor that is registered under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md).
 
-(4) If subclause (3) applies and the report under this clause does not contain any of that information, the date of the auditor’s report under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) on the financial statements, and a statement as to whether or not the report was qualified or referred to a fundamental uncertainty in any respect and, if so, explaining what the qualification or fundamental uncertainty was.
+(4) If subclause (3) applies and the report under this clause does not contain any of that information, the date of the auditor’s report on the financial statements, and a statement as to whether or not the report was qualified or referred to a fundamental uncertainty in any respect and, if so, explaining what the qualification or fundamental uncertainty was.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 28(4): amended, on the close of 30 November 2014, by [regulation 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+
+</details>
 
 <a id="DLM2284264"></a>
 
@@ -1942,7 +2066,13 @@ In our (*or* my) opinion, the prospective financial information, so far as the a
 
 (3) If financial statements are referred to in a prospectus under [clause 17(1)](#DLM2287855), a report under this clause is not required to contain information of the kinds referred to in subclause (1)(a) to (g) to the extent that that information is contained in a report by a qualified auditor that is registered under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md).
 
-(4) If subclause (3) applies and the report under this clause does not contain any of that information, the date of the auditor’s report under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) on the financial statements, and a statement as to whether or not the report was qualified or referred to a fundamental uncertainty in any respect and, if so, explaining what the qualification or fundamental uncertainty was.
+(4) If subclause (3) applies and the report under this clause does not contain any of that information, the date of the auditor’s report on the financial statements, and a statement as to whether or not the report was qualified or referred to a fundamental uncertainty in any respect and, if so, explaining what the qualification or fundamental uncertainty was.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 22(4): amended, on the close of 30 November 2014, by [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+
+</details>
 
 <a id="DLM2284266"></a>
 
@@ -2325,7 +2455,13 @@ In our (*or* my) opinion, the prospective financial information, so far as the a
 
 (3) If financial statements are referred to in a prospectus under [clause 20(1)](#DLM2285629), a report under this clause is not required to contain information of the kinds referred to in subclause (1)(a) to (g) to the extent that that information is contained in a report by a qualified auditor that is registered under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md).
 
-(4) If subclause (3) applies and the report under this clause does not contain any of that information, the date of the auditor’s report under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) on the financial statements, and a statement as to whether or not the report was qualified or referred to a fundamental uncertainty in any respect and, if so, explaining what the qualification or fundamental uncertainty was.
+(4) If subclause (3) applies and the report under this clause does not contain any of that information, the date of the auditor’s report on the financial statements, and a statement as to whether or not the report was qualified or referred to a fundamental uncertainty in any respect and, if so, explaining what the qualification or fundamental uncertainty was.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 25(4): amended, on the close of 30 November 2014, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+
+</details>
 
 <a id="DLM2284268"></a>
 
@@ -2711,7 +2847,7 @@ A statement by the unit trustee stating, in respect of the accounting period ref
 
 (1) Summary financial statements (if practicable, in tabular form) in respect of the life insurance company for—
 
-- (a) each of the 5 consecutive accounting periods preceding the date of the statement of financial position contained or referred to in the prospectus under [clause 12(1)](#DLM1859671) or (3)(a); and
+- (a) each of the 5 consecutive accounting periods preceding the date of the statement of financial position contained or referred to in the prospectus under [clause 12(1) or (3)(a)](#DLM1859671); and
 - (b) the period of any interim financial statements contained in the prospectus under [clause 12(3)(b)](#DLM1859671).
 
 (2) The amounts in the summary financial statements required by subclause (1) must be taken from the financial statements for each period that complied with and were registered under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md). If financial statements have not been registered, the amounts must be those that would have appeared in financial statements if those financial statements had been registered.
@@ -2975,13 +3111,19 @@ A statement as to whether or not the KiwiSaver trustee and any custodians are in
 
 (4) A brief description of the investment and other material activities of, and any material developments relating to, the scheme during the 5 years preceding the specified date.
 
-(5) A statement as to whether or not the scheme has separate funds for the purposes of [section 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 and, if so, a description of the funds.
+(5) A statement as to whether or not the scheme has separate funds for the purposes of [section 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 or [section 461A](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM6027067) of the Financial Markets Conduct Act 2013 and, if so, a description of the funds.
 
 (6) A statement as to whether any liabilities (including contingent liabilities) may be incurred by members in relation to the scheme (other than in respect of contributions payable under the scheme) and, if so, whether there are any limitations on those liabilities.
 
 (7) A description of the investment objectives and policy for the scheme (or, if the scheme has more than 1 fund, for each fund of the scheme), and of the means by which changes can be made to those objectives and that policy.
 
 (8) A description of the investment performance of the scheme (or, if the scheme has more than 1 fund, of each fund of the scheme) during each of the 5 years preceding the specified date, and the basis upon which the performance information has been calculated.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5A clause 6(5): amended, on the close of 30 November 2014, by [regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+
+</details>
 
 <a id="DLM3885367"></a>
 
@@ -3542,7 +3684,7 @@ All terms of the offer, and all terms of the securities being offered, not elsew
 (2) If an interim statement of financial position is included, the following statements for the group:
 
 - (a) an interim statement of financial performance; and
-- (b) an interim statement of cash flows (except that a statement of cash flows need not be included if it is not required by an applicable financial reporting standard within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993); and
+- (b) an interim statement of cash flows (except that a statement of cash flows need not be included if it is not required by an applicable financial reporting standard within the meaning of [section 5(1)](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013); and
 - (c) statements as to—
   - (i) all material changes (if any) in matters contained in the interim financial statements from the matters contained in the latest financial statements referred to in regulation 6; and
   - (ii) all transactions (if any) that are material related party transactions under generally accepted accounting practice and were entered into or were being performed in the period of the interim financial statements.
@@ -3551,6 +3693,12 @@ All terms of the offer, and all terms of the securities being offered, not elsew
 
 - (a) in accordance with NZ IAS 34 (but need not be audited); and
 - (b) for the period from the date of the latest financial statements referred to in [regulation 6](#DLM2284274) and ending on a stated date that is no more than 9 months after the date of those financial statements.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 6(2)(b): amended, on the close of 30 November 2014, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+
+</details>
 
 <a id="DLM2291679"></a>
 
@@ -3678,7 +3826,7 @@ Particulars of any issue expenses, including—
 (2) If an interim statement of financial position is included, the following statements for the group:
 
 - (a) an interim statement of financial performance; and
-- (b) an interim statement of cash flows (except that a statement of cash flows need not be included if it is not required by an applicable financial reporting standard within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993); and
+- (b) an interim statement of cash flows (except that a statement of cash flows need not be included if it is not required by an applicable financial reporting standard within the meaning of [section 5(1)](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013); and
 - (c) statements as to—
   - (i) all material changes (if any) in matters contained in the interim financial statements from the matters contained in the latest financial statements referred to in [regulation 6](#DLM2284274); and
   - (ii) all transactions (if any) that are material related party transactions under generally accepted accounting practice and were entered into or were being performed in the period of the interim financial statements.
@@ -3687,6 +3835,12 @@ Particulars of any issue expenses, including—
 
 - (a) in accordance with NZ IAS 34 (but need not be audited); and
 - (b) for the period from the date of the latest financial statements referred to in [regulation 6](#DLM2284274) and ending on a stated date that is no more than 9 months after the date of those financial statements.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 8(2)(b): amended, on the close of 30 November 2014, by [regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+
+</details>
 
 <a id="DLM2291688"></a>
 
@@ -3809,7 +3963,7 @@ All terms of the offer, and all terms of the units being offered, not elsewhere 
 (2) If an interim statement of financial position is included, the following statements for the unit trust:
 
 - (a) an interim statement of financial performance; and
-- (b) an interim statement of cash flows (except that a statement of cash flows need not be included if it is not required by an applicable financial reporting standard within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993); and
+- (b) an interim statement of cash flows (except that a statement of cash flows need not be included if it is not required by an applicable financial reporting standard within the meaning of [section 5(1)](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013); and
 - (c) statements as to—
   - (i) all material changes (if any) in matters contained in the interim financial statements from the matters contained in the latest financial statements referred to in [regulation 6](#DLM2284274); and
   - (ii) all transactions (if any) that are material related party transactions under generally accepted accounting practice and were entered into or were being performed in the period of the interim financial statements.
@@ -3818,6 +3972,12 @@ All terms of the offer, and all terms of the units being offered, not elsewhere 
 
 - (a) in accordance with NZ IAS 34 (but need not be audited); and
 - (b) for the period from the date of the latest financial statements referred to in [regulation 6](#DLM2284274) and ending on a stated date that is no more than 9 months after the date of those financial statements.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 8(2)(b): amended, on the close of 30 November 2014, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+
+</details>
 
 <a id="DLM2291691"></a>
 
@@ -3840,11 +4000,11 @@ A statement by the directors of the manager as to whether, in their opinion, aft
 
 (1) A statement on the front page that clearly identifies the prospectus as being a simplified disclosure prospectus for an offer of securities of the same class as certain listed securities of the issuer.
 
-(2) A statement to the effect that the issuer is subject to a disclosure obligation that requires it to notify certain material information to a registered exchange for the purpose of that information being made available to participants in the registered market operated by that exchange.
+(2) A statement to the effect that the issuer is subject to a disclosure obligation that requires it to notify certain material information to a licensed market operator for the purpose of that information being made available to participants in the licensed market that is operated by that operator.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10 clause 1(2): amended, on 1 July 2011, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Schedule 10 clause 1(2): amended, on the close of 30 November 2014, by [regulation 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
 
 </details>
 
@@ -3913,7 +4073,7 @@ A statement by the directors of the manager as to whether, in their opinion, aft
 
 (2) A brief description of those listed securities.
 
-(3) The name of the registered market on which the listed securities are listed.
+(3) The name of the licensed market on which the listed securities are listed.
 
 (4) A statement that describes the relationship between the price or other consideration to be paid or provided for the securities and the market price of those listed securities.
 
@@ -3921,7 +4081,7 @@ A statement by the directors of the manager as to whether, in their opinion, aft
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10 clause 5(3): amended, on 1 July 2011, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Schedule 10 clause 5(3): amended, on the close of 30 November 2014, by [regulation 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
 
 </details>
 
@@ -3929,22 +4089,23 @@ A statement by the directors of the manager as to whether, in their opinion, aft
 
 #### 6 Information available under issuer's disclosure obligation
 
-(1) Particulars of the disclosed information that are sufficient to identify that information (for example, the title of a document and its date of notification to a registered exchange).
+(1) Particulars of the disclosed information that are sufficient to identify that information (for example, the title of a document and its date of notification to a licensed market operator).
 
 (2) A statement to correct or update the disclosed information if it is misleading in the context of the offer.
 
-(3) If the issuer has material information that is not generally available to the market but the issuer is not required to notify that information to the registered exchange in accordance with the listing rules for the registered market operated by that exchange and that information, or part of it, is information that is likely to assist a prudent but non-expert person to decide whether or not to subscribe for the securities, a statement of that information or that part.
+(3) If the issuer has material information that is not generally available to the market but the issuer is not required to notify that information to the licensed market operator in accordance with the listing rules for the licensed market that is operated by that operator and that information, or part of it, is information that is likely to assist a prudent but non-expert person to decide whether or not to subscribe for the securities, a statement of that information or that part.
 
 (4) In this clause,—
 
-**disclosed information** means information notified by the issuer to a registered exchange in accordance with the listing rules for the registered market operated by that exchange that is material to the offer of securities and that is notified on or after the date on which the latest financial statements have been notified by the issuer to the exchange in accordance with those listing rules
+**disclosed information** means information, notified by the issuer to a licensed market operator in accordance with the listing rules for the licensed market that is operated by that operator, that is material to the offer of securities and that is notified on or after the date on which the latest financial statements have been notified by the issuer to the operator in accordance with those listing rules
 
 **latest financial statements** means the financial statements or interim financial statements for the group or the unit trust (as the case may be) that are the most recent at the specified date.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10 clause 6(3): amended, on 1 July 2011, by [regulation 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
-- Schedule 10 clause 6(4) **disclosed information**: amended, on 1 July 2011, by [regulation 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Schedule 10 clause 6(1): amended, on the close of 30 November 2014, by [regulation 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+- Schedule 10 clause 6(3): amended, on the close of 30 November 2014, by [regulation 19(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+- Schedule 10 clause 6(4) **disclosed information**: replaced, on the close of 30 November 2014, by [regulation 19(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
 
 </details>
 
@@ -3954,7 +4115,7 @@ A statement by the directors of the manager as to whether, in their opinion, aft
 
 (1) A reference to the latest financial statements for the group or the unit trust (as the case may be) that comply with, and have been registered under, the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), the accounting period covered by those statements, and the date of registration.
 
-(2) The date on which the latest financial statements referred to in subclause (1) have been notified by the issuer to a registered exchange in accordance with the listing rules for the registered market operated by that exchange.
+(2) The date on which the latest financial statements referred to in subclause (1) have been notified by the issuer to a licensed market operator in accordance with the listing rules for the licensed market that is operated by that operator.
 
 (3) If the issuer so wishes, the latest financial statements referred to in subclause (1).
 
@@ -3965,7 +4126,7 @@ A statement by the directors of the manager as to whether, in their opinion, aft
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10 clause 7(2): amended, on 1 July 2011, by [regulation 11(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Schedule 10 clause 7(2): replaced, on the close of 30 November 2014, by [regulation 19(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
 
 </details>
 
@@ -3977,15 +4138,22 @@ A statement by the directors of the manager as to whether, in their opinion, aft
 
 - (a) those statements are for a period from or after the date of the financial statements contained or referred to in the prospectus under [clause 7](#DLM2285620); and
 - (b) those statements have been prepared in accordance with NZ IAS 34 (but need not be audited); and
-- (c) those statements have been notified by the issuer to a registered exchange in accordance with the listing rules of the exchange.
+- (c) those statements have been notified by the issuer to a licensed market operator in accordance with the listing rules of the relevant licensed market.
 
 (2) If the issuer so wishes, the interim financial statements referred to in subclause (1).
 
 (3) If interim financial statements are contained or referred to in the prospectus under this clause, statements as to—
 
-- (a) the date on which the interim financial statements were notified by the issuer to the registered exchange; and
+- (a) the date on which the interim financial statements were notified by the issuer to the licensed market operator; and
 - (b) all material changes (if any) in matters contained in the interim financial statements from the matters contained in the financial statements contained or referred to in the prospectus under [clause 7](#DLM2285620); and
 - (c) all transactions (if any) that are material related party transactions under generally accepted accounting practice and were entered into or were being performed in the period of the interim financial statements.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 8(1)(c): replaced, on the close of 30 November 2014, by [regulation 19(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+- Schedule 10 clause 8(3)(a): amended, on the close of 30 November 2014, by [regulation 19(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+
+</details>
 
 <a id="DLM2138700"></a>
 
@@ -4016,11 +4184,11 @@ A statement by the directors of the issuer to the effect that, in their opinion,
 
 (1) A statement on the front page that clearly identifies the prospectus as being a simplified disclosure prospectus for an offer of equity securities that rank equally with, or in priority to, certain listed securities of the issuer (or of options to subscribe for equity securities of that kind).
 
-(2) A statement to the effect that the issuer is subject to a disclosure obligation that requires it to notify certain material information to a registered exchange for the purpose of that information being made available to participants in the registered market operated by that exchange.
+(2) A statement to the effect that the issuer is subject to a disclosure obligation that requires it to notify certain material information to a licensed market operator for the purpose of that information being made available to participants in the licensed market that is operated by that operator.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 11 clause 1(2): amended, on 1 July 2011, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Schedule 11 clause 1(2): amended, on the close of 30 November 2014, by [regulation 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
 
 </details>
 
@@ -4166,15 +4334,16 @@ All terms of the offer, and all terms of the securities being offered, not elsew
 
 #### 14 Information available under issuer's disclosure obligation
 
-(1) Particulars of the disclosed information that are sufficient to identify that information (for example, the title of a document and its date of notification to a registered exchange).
+(1) Particulars of the disclosed information that are sufficient to identify that information (for example, the title of a document and its date of notification to a licensed market operator).
 
 (2) A statement to correct or update the disclosed information if it is misleading in the context of the offer.
 
-(3) In this clause, **disclosed information** means information notified by the issuer to a registered exchange in accordance with the listing rules for the registered market operated by that exchange that is material to the offer of securities.
+(3) In this clause, **disclosed information** means information, notified by the issuer to a licensed market operator in accordance with the listing rules for the licensed market that is operated by that operator, that is material to the offer of securities.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 11 clause 14(3): amended, on 1 July 2011, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Schedule 11 clause 14(1): amended, on the close of 30 November 2014, by [regulation 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+- Schedule 11 clause 14(3): replaced, on the close of 30 November 2014, by regulation 20(3) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
 
 </details>
 
@@ -4184,7 +4353,7 @@ All terms of the offer, and all terms of the securities being offered, not elsew
 
 (1) A reference to the latest financial statements for the group that comply with, and have been registered under, the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), the accounting period covered by those statements, and the date of registration.
 
-(2) The date on which the latest financial statements referred to in subclause (1) have been notified by the issuer to a registered exchange in accordance with the listing rules of the exchange.
+(2) The date on which the latest financial statements referred to in subclause (1) have been notified by the issuer to a licensed market operator in accordance with the listing rules for the licensed market that is operated by that operator.
 
 (3) If the issuer so wishes, the latest financial statements referred to in subclause (1).
 
@@ -4192,6 +4361,12 @@ All terms of the offer, and all terms of the securities being offered, not elsew
 
 - (a) the most recently completed accounting period in respect of which the financial statements have been prepared; or
 - (b) if the issuer has not completed its first accounting period, the period from the date of commencement of business and ending on a stated date that is not more than 4 months before the specified date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 clause 15(2): replaced, on the close of 30 November 2014, by [regulation 20(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+
+</details>
 
 <a id="DLM2289985"></a>
 
@@ -4201,15 +4376,22 @@ All terms of the offer, and all terms of the securities being offered, not elsew
 
 - (a) those statements are for a period from or after the date of the financial statements contained or referred to in the prospectus under [clause 15](#DLM2285622); and
 - (b) those statements have been prepared in accordance with NZ IAS 34 (but need not be audited); and
-- (c) those statements have been notified by the issuer to a registered exchange in accordance with the listing rules of the exchange.
+- (c) those statements have been notified by the issuer to a licensed market operator in accordance with the listing rules of the relevant licensed market.
 
 (2) If the issuer so wishes, the interim financial statements referred to in subclause (1).
 
 (3) If interim financial statements are contained or referred to in the prospectus under this clause, statements as to—
 
-- (a) the date on which the interim financial statements were notified by the issuer to the registered exchange; and
+- (a) the date on which the interim financial statements were notified by the issuer to the licensed market operator; and
 - (b) all material changes (if any) in matters contained in the interim financial statements from the matters contained in the financial statements contained or referred to in the prospectus under [clause 15](#DLM2285622); and
 - (c) all transactions (if any) that are material related party transactions under generally accepted accounting practice and were entered into or were being performed in the period of the interim financial statements.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 clause 16(1)(c): replaced, on the close of 30 November 2014, by [regulation 20(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+- Schedule 11 clause 16(3)(a): amended, on the close of 30 November 2014, by [regulation 20(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+
+</details>
 
 <a id="DLM2144600"></a>
 
@@ -4246,11 +4428,11 @@ A statement by the directors of the issuer to the effect that, in their opinion,
 
 (1) A statement on the front page that clearly identifies the prospectus as being a simplified disclosure prospectus for an offer of debt securities that rank equally with, or in priority to, certain listed securities of the issuer.
 
-(2) A statement to the effect that the issuer is subject to a disclosure obligation that requires it to notify certain material information to a registered exchange for the purpose of that information being made available to participants in the registered market operated by that exchange.
+(2) A statement to the effect that the issuer is subject to a disclosure obligation that requires it to notify certain material information to a licensed market operator for the purpose of that information being made available to participants in the licensed market that is operated by that operator.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12 clause 1(2): amended, on 1 July 2011, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Schedule 12 clause 1(2): amended, on the close of 30 November 2014, by [regulation 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
 
 </details>
 
@@ -4435,15 +4617,16 @@ Particulars of any issue expenses, including—
 
 #### 15 Information available under issuer's disclosure obligation
 
-(1) Particulars of the disclosed information that are sufficient to identify that information (for example, the title of a document and its date of notification to a registered exchange).
+(1) Particulars of the disclosed information that are sufficient to identify that information (for example, the title of a document and its date of notification to a licensed market operator).
 
 (2) A statement to correct or update the disclosed information if it is misleading in the context of the offer.
 
-(3) In this clause, **disclosed information** means information notified by the issuer to a registered exchange in accordance with the listing rules for the registered market operated by that exchange that is material to the offer of securities.
+(3) In this clause, **disclosed information** means information, notified by the issuer to a licensed market operator in accordance with the listing rules for the licensed market that is operated by that operator, that is material to the offer of securities.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12 clause 15(3): amended, on 1 July 2011, by [regulation 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Schedule 12 clause 15(1): amended, on the close of 30 November 2014, by [regulation 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+- Schedule 12 clause 15(3): replaced, on the close of 30 November 2014, by [regulation 21(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
 
 </details>
 
@@ -4453,7 +4636,7 @@ Particulars of any issue expenses, including—
 
 (1) A reference to the latest financial statements for the group that comply with, and have been registered under, the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), the accounting period covered by those statements, and the date of registration.
 
-(2) The date on which the latest financial statements referred to in subclause (1) have been notified by the issuer to a registered exchange in accordance with the listing rules of the exchange.
+(2) The date on which the latest financial statements referred to in subclause (1) have been notified by the issuer to a licensed market operator in accordance with the listing rules for the licensed market that is operated by that operator.
 
 (3) If the issuer so wishes, the latest financial statements referred to in subclause (1).
 
@@ -4461,6 +4644,12 @@ Particulars of any issue expenses, including—
 
 - (a) the most recently completed accounting period in respect of which the financial statements have been prepared; or
 - (b) if the issuer has not completed its first accounting period, the period from the date of commencement of business and ending on a stated date that is not more than 4 months before the specified date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 16(2): replaced, on the close of 30 November 2014, by [regulation 21(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+
+</details>
 
 <a id="DLM2289995"></a>
 
@@ -4470,15 +4659,22 @@ Particulars of any issue expenses, including—
 
 - (a) those statements are for a period from or after the date of the financial statements contained or referred to in the prospectus under clause 16; and
 - (b) those statements have been prepared in accordance with NZ IAS 34 (but need not be audited); and
-- (c) those statements have been notified by the issuer to a registered exchange in accordance with the listing rules of the exchange.
+- (c) those statements have been notified by the issuer to a licensed market operator in accordance with the listing rules of the relevant licensed market.
 
 (2) If the issuer so wishes, the interim financial statements referred to in subclause (1).
 
 (3) If interim financial statements are contained or referred to in the prospectus under this clause, statements as to—
 
-- (a) the date on which the interim financial statements were notified by the issuer to the registered exchange; and
+- (a) the date on which the interim financial statements were notified by the issuer to the licensed market operator; and
 - (b) all material changes (if any) in matters contained in the interim financial statements from the matters contained in the financial statements contained or referred to in the prospectus under [clause 16](#DLM2285624); and
 - (c) all transactions (if any) that are material related party transactions under generally accepted accounting practice and were entered into or were being performed in the period of the interim financial statements.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 17(1)(c): replaced, on the close of 30 November 2014, by [regulation 21(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+- Schedule 12 clause 17(3)(a): amended, on the close of 30 November 2014, by [regulation 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) of the Securities Amendment Regulations (No 2) 2014 (LI 2014/339).
+
+</details>
 
 <a id="DLM2144601"></a>
 
@@ -5550,7 +5746,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Securities Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/54-securities-amendment-regulations-2014.md) (LI 2014/54)
+[Securities Amendment Regulations (No 2) 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) (LI 2014/339)
 
 KiwiSaver (Periodic Disclosure) Regulations 2013 (SR 2013/47): [regulation 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/47-kiwisaver-periodic-disclosure-regulations-2013.md)
 
@@ -5561,8 +5757,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011
 [Securities Amendment Regulations (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) (SR 2011/281)
 
 [Securities Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) (SR 2011/226)
-
-Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../../../act/public/2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
 Auditor Regulation Act 2011 (2011 No 21): [section 83(2)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3616768)
 
