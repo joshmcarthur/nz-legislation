@@ -9,9 +9,9 @@ assent: "2008-09-27"
 
 # Financial Advisers Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 27 September 2008
 
@@ -122,6 +122,8 @@ In this Act, unless the context otherwise requires,—
 
 **acting through** has the meaning set out in [section 5I(2)](#DLM3082296)
 
+**acquire** includes obtain by buying, subscribing, entering into the relevant legal relationship, or taking an assignment of
+
 **advertisement** means a form of communication that is to be, or has been, distributed to a person and—
 
 - (a) in relation to a financial adviser service,—
@@ -157,12 +159,19 @@ In this Act, unless the context otherwise requires,—
 
 **business** includes any profession, trade, or undertaking, whether or not carried on with the intention of making a profit
 
-**call building society share** or **call credit union share** means a share issued by a building society or credit union under which—
+**call building society share** means a share issued by a building society under which—
 
-- (a) the shareholder, in the case of a building society, or member, in the case of a credit union, has a right to demand repayment of the value of the share in full at any time; and
-- (b) the building society or credit union has an obligation to repay the value of the share in full not later than 1 working day after the demand is made; and
+- (a) the shareholder has a right to demand repayment of the value of the share in full at any time; and
+- (b) the building society has an obligation to repay the value of the share in full not later than 1 working day after the demand is made; and
 - (c) the rate of dividend or interest payable or any other benefit provided does not alter as a result of the demand being made; and
-- (d) no fee or other amount is payable as a result of the principal sum not having been held by the building society or credit union for a particular period of time
+- (d) no fee or other amount is payable as a result of the principal sum not having been held by the building society for a particular period of time
+
+**call credit union share** means a share referred to in [section 107](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60804) of the Friendly Societies and Credit Unions Act 1982, and issued by a credit union, under which—
+
+- (a) the member has a right to demand repayment of the value of the share in full at any time; and
+- (b) the credit union has an obligation to repay the value of the share in full in accordance with [section 107(4)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60804) of the Friendly Societies and Credit Unions Act 1982; and
+- (c) the rate of dividend or interest payable or any other benefit provided does not alter as a result of the demand being made; and
+- (d) no fee or other amount is payable as a result of the principal sum not having been held by the credit union for a particular period of time
 
 **call debt security** means a debt security under which—
 
@@ -171,14 +180,13 @@ In this Act, unless the context otherwise requires,—
 - (c) the rate of interest payable or any other benefit provided does not alter as a result of the demand being made; and
 - (d) no fee or other amount is payable as a result of the principal sum not having been held by the issuer for a particular period of time
 
-**category 1 product** means any of the following products (other than a product that is a category 2 product):
+**category 1 product** means—
 
-- (a) a security; or
-- (b) a land investment product (as defined in the regulations); or
-- (c) a futures contract; or
-- (d) an investment-linked contract of insurance; or
-- (e) any other product specified by the regulations; or
-- (f) a renewal or variation of the terms or conditions of an existing category 1 product
+- (a) an FMCA financial product (other than a product that is a category 2 product); or
+- (b) a DIMS facility (other than a facility that is a category 2 product); or
+- (c) an investment-linked contract of insurance; or
+- (d) any other product specified by the regulations; or
+- (e) a renewal or variation of the terms or conditions of an existing category 1 product
 
 **category 2 product** means any of the following products:
 
@@ -192,6 +200,7 @@ In this Act, unless the context otherwise requires,—
 - (h) a consumer credit contract within the meaning of the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511); or
 - (i) a contract of insurance (other than an investment-linked contract of insurance); or
 - (j) a life insurance policy (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978) issued before 1 January 2009; or
+- (ja) a DIMS facility, if the investment authority covers only category 2 products; or
 - (k) any other product specified by the regulations; or
 - (l) a renewal or variation of the terms or conditions of any existing category 2 product
 
@@ -203,9 +212,9 @@ In this Act, unless the context otherwise requires,—
 
 **client** has the meaning set out in [section 5A](#DLM3082284)
 
-**client money** means money received from, or on account of, a client in relation to acquiring, holding, or disposing of a financial product
+**client money** has the meaning set out in [section 77B](#DLM3083740)
 
-**client property** means property received from, or on account of, a client in relation to acquiring, holding, or disposing of a financial product
+**client property** has the meaning set out in [section 77B](#DLM3083740)
 
 **code** means the code of professional conduct brought into force under [section 94](#DLM1584744)
 
@@ -223,6 +232,12 @@ In this Act, unless the context otherwise requires,—
 **credit union** has the meaning set out in [section 2](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59737) of the Friendly Societies and Credit Unions Act 1982
 
 **Crown organisation** has the same meaning as in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
+
+**custodial service** has the meaning set out in [section 77B](#DLM3083740)
+
+**DIMS facility** means an agreement, arrangement, or understanding for the provision of a discretionary investment management service under an investment authority
+
+**DIMS licensee** has the same meaning as in [section 392(3)](../2013/69-financial-markets-conduct-act-2013.md#DLM4702225) of the Financial Markets Conduct Act 2013
 
 **director** means a director as defined in [section 126](../1993/105-companies-act-1993.md#DLM320630) of the Companies Act 1993
 
@@ -265,15 +280,22 @@ In this Act, unless the context otherwise requires,—
 
 **financial adviser service** has the meaning set out in [section 9](#DLM1584644)
 
+**financial markets legislation** has the same meaning as in [section 4](../2011/5-financial-markets-authority-act-2011.md#DLM3231030) of the Financial Markets Authority Act 2011
+
 **financial product** means a category 1 product or a category 2 product
 
 **financial service** means a financial service as defined in [section 5](97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the FSP Act (but excluding financial services provided by a person to whom [section 7(2)](97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109501) or (3) of that Act applies)
 
 **FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
 
-**FSP Act** means the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
+**FMCA financial product** means each of the following within the meaning of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
 
-**futures contract** has the same meaning as in [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
+- (a) an equity security:
+- (b) a debt security:
+- (c) a managed investment product:
+- (d) a derivative
+
+**FSP Act** means the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
 
 **general education system** has the same meaning as in [section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
@@ -281,17 +303,21 @@ In this Act, unless the context otherwise requires,—
 
 **individual** means a natural person
 
+**information** includes a document
+
+**investment authority** has the meaning set out in [section 12(3)](#DLM1584647)
+
 **investment-linked contract of insurance** has the meaning set out in the regulations
 
 **investment planning service** has the meaning set out in [section 11](#DLM1584646)
 
-**investment statement** has the same meaning as in [section 38C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
-
-**issuer** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
+**issuer** has the same meaning as in [section 11(1)(b)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090929) of the Financial Markets Conduct Act 2013
 
 **lawyer** has the same meaning as in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
 **lecturer** means a person who is employed by a university, polytechnic, or college of education to teach or instruct students of the university, polytechnic, or college of education
+
+**licensed market** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **licensed service** has the same meaning as in [section 4](97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the FSP Act
 
@@ -307,11 +333,15 @@ In this Act, unless the context otherwise requires,—
 
 **non-profit organisation** means any organisation, whether incorporated or not, that is carried on other than for the purposes of profit or gain to an owner, member, or shareholder
 
+**offeror** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
 **on behalf of the business of another person** or **on behalf of another person's business** has the meaning set out in [section 5I(1)](#DLM3082296)
 
 **overseas regulator** means a body in another country with functions corresponding to those of the FMA under this Act
 
 **partner entity**, in relation to a QFE, means an entity that is part of the QFE
+
+**personalised DIMS** has the meaning set out in [section 15](#DLM1584651)
 
 **personalised service** has the meaning set out in [section 15](#DLM1584651)
 
@@ -321,16 +351,17 @@ In this Act, unless the context otherwise requires,—
 
 **principal officer** means a director or a person who occupies a position equivalent to that of a director (such as a trustee or partner)
 
+**product disclosure statement** or **PDS** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
 **product provider** means—
 
-- (a) the issuer, in the case of a security:
+- (a) the issuer, in the case of an FMCA financial product:
 - (b) the creditor, in the case of a consumer credit contract (within the meaning of the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)):
 - (c) the insurer, in the case of a contract of insurance (other than an investment-linked contract of insurance):
+- (ca) the person to whom the investment authority is granted, in the case of a DIMS facility:
 - (d) the person specified by regulations, in any other case
 
-**promoter** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
-
-**prospectus** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
+**promoter** means, in relation to an FMCA financial product, a person who is instrumental in the formulation of a plan or programme pursuant to which the product is offered
 
 **QFE** or **qualifying financial entity** means an entity described in [section 63(1)(a)](#DLM1584706) or a number of partner entities described in section 63(1)(b)
 
@@ -358,31 +389,21 @@ In this Act, unless the context otherwise requires,—
 
 **registered bank** has the same meaning as in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989
 
-**registered exchange** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
-
 **registered legal executive** means a person who is a member of the New Zealand Institute of Legal Executives Incorporated and holds a current annual registration certificate issued by that body
 
 **registered valuer** has the same meaning as in [section 2](../1948/63-valuers-act-1948.md#DLM249947) of the Valuers Act 1948
 
 **Registrar** means the Registrar of Financial Service Providers
 
+**regulated offer** has the same meaning as in [section 41](../2013/69-financial-markets-conduct-act-2013.md#DLM4090971) of the Financial Markets Conduct Act 2013
+
 **regulations** means regulations made under this Act
 
-**related body corporate** has the meaning set out in [section 5B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
+**related**, in relation to a body corporate, has the same meaning as in [section 12(2)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090933) of the Financial Markets Conduct Act 2013
 
 **relevant service** has the meaning set out in [section 14(3)](#DLM1584650)
 
 **retail client** has the meaning set out in [section 5B](#DLM3082286)
-
-**security**—
-
-- (a) means—
-  - (i) any interest in, or right to participate in, any capital, assets, earnings, royalties, or other property of any person:
-  - (ii) any interest in, or right to be paid, money that is, or is to be, deposited with, lent to, or otherwise owing by any person (whether or not the interest or right is secured by a charge over any property); but
-- (b) does not include—
-  - (i) a security exempted from [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 under any of paragraphs (b) to (h) of [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of that Act; or
-  - (ii) an investment-linked contract of insurance; or
-  - (iii) a life insurance policy (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978) issued before 1 January 2009
 
 **standard conditions** means standard terms and conditions for the time being approved by the FMA under [section 147A](#DLM3084536) or [147C](#DLM3084538) and in force under [section 147D](#DLM3084539)
 
@@ -418,6 +439,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 5 **acting through**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 **acquire**: inserted, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **advertisement**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **approved dispute resolution scheme**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **approved dispute resolution scheme**: amended, on 1 July 2014, by [section 47](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109874) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
@@ -431,55 +453,78 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **broker obligation**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **broking service**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **building society**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 **call building society share** or **call credit union share**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 **call building society share**: inserted, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 **call building society share** or **call credit union share**: repealed, on 1 December 2014, by [section 12(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 **call credit union share**: inserted, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **call debt security**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 **category 1 product**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 **category 1 product**: replaced, on 1 December 2014, by [section 12(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **category 2 product**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 **category 2 product** paragraph (ja): inserted, on 1 December 2014, by [section 12(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **chartered accountant**: amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Section 5 **class of financial products**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **class service**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **client**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 **client money**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 **client property**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 **client money**: replaced, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 **client property**: replaced, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **Commission**: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 5 **Commissioner for Financial Advisers** or **Commissioner**: repealed, on 1 May 2011, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/9-financial-advisers-amendment-act-2011.md) of the Financial Advisers Amendment Act 2011 (2011 No 9).
 - Section 5 **conduct obligation**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **controlling owner**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **conveyancing practitioner**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **credit union**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 **custodial service**: inserted, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 **DIMS facility**: inserted, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 **DIMS licensee**: inserted, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **disclosure obligation**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **discretionary investment management service**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **entity**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **exempt provider**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **financial adviser service**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 **financial markets legislation**: inserted, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **financial planning service**: repealed, on 1 July 2010, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **financial service**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 5 **FMCA financial product**: inserted, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 **futures contract**: repealed, on 1 December 2014, by [section 12(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **incorporated law firm**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 **information**: inserted, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 **investment authority**: inserted, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **investment-linked contract of insurance**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **investment planning service**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 **investment statement**: repealed, on 1 December 2014, by [section 12(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **investment transaction**: repealed, on 1 July 2010, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 **issuer**: replaced, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 **licensed market**: inserted, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **life insurance policy**: repealed, on 1 July 2010, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **local authority**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **member of a QFE group**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **nominated representative**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **non-profit organisation**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 **offeror**: inserted, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **on behalf of the business of another person** or **on behalf of another person's business**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **overseas regulator**: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 5 **partner entity**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 **personalised DIMS**: inserted, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **personalised service**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 **product disclosure statement** or **PDS**: inserted, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **product provider**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 **promoter**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 **product provider** paragraph (a): replaced, on 1 December 2014, by [section 12(5)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 **product provider** paragraph (ca): inserted, on 1 December 2014, by [section 12(6)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 **promoter**: replaced, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 **prospectus**: repealed, on 1 December 2014, by [section 12(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **QFE** or **qualifying financial entity**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **QFE adviser**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **QFE group**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **registered**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 **registered exchange**: repealed, on 1 December 2014, by [section 12(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **registered legal executive**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 **related body corporate**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 **regulated offer**: inserted, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 **related**: inserted, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 **related body corporate**: repealed, on 1 December 2014, by [section 12(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **related company**: repealed, on 1 July 2010, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **relevant service**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **retail client**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 **security**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 **security**: repealed, on 1 December 2014, by [section 12(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **standard conditions**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **standard conditions**: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 5 **statutory officer**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
@@ -537,25 +582,31 @@ A **retail client** is a client of a financial adviser or broker who is not a wh
 
 - (a) any other financial adviser or broker who receives the service in the course of business as a financial adviser or broker:
 - (b) a person who is in the business of providing any other financial service and receives the financial adviser service or broking service in the course of that business:
-- (c) a person whose principal business is the investment of money or who, in the course of and for the purposes of the person's business, habitually invests money:
-- (d) an entity to which at least 1 of the following applied at the end of each of the last 2 completed accounting periods:
+- (c) *\[Repealed\]*
+- (d) (except in respect of a discretionary investment management service) an entity to which at least 1 of the following applied at the end of each of the last 2 completed accounting periods:
   - (i) at the balance date, the net assets of the entity exceeded $1 million:
   - (ii) the turnover of the entity for the accounting period exceeded $1 million:
 - (e) a related body corporate of an entity to which paragraph (d) applies:
-- (f) a local authority, a Crown entity, a State enterprise, the Reserve Bank of New Zealand, and the National Provident Fund (and a company appointed under [clause 3(1)(b)](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226640) of Schedule 4 of the National Provident Fund Restructuring Act 1990):
-- (g) a person who falls within 1 or more of the categories listed in [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [5(2CB)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or 5(2CBA) of the Securities Act 1978 if the service relates to securities that may be offered to that person, or that have been subscribed for by that person, in a private offer of securities:
+- (f) a person who is a wholesale investor within the meaning of [clause 3(2)](../2013/69-financial-markets-conduct-act-2013.md#DLM4092370) of Schedule 1 of the Financial Markets Conduct Act 2013 (*see* subsection (3)):
+- (g) a person who is, in relation to an offer of FMCA financial products, a wholesale investor within the meaning of [clause 3](../2013/69-financial-markets-conduct-act-2013.md#DLM4092370) of Schedule 1 of the Financial Markets Conduct Act 2013 if the service relates to that offer or to FMCA financial products that have been acquired by that person under that offer:
+- (ga) a person who is, in relation to an offer of FMCA financial products, a close business associate of the offeror, or a relative of the offeror or of a director of the offeror, within the meaning of [clauses 4](../2013/69-financial-markets-conduct-act-2013.md#DLM4092374) and [5](../2013/69-financial-markets-conduct-act-2013.md#DLM4092378) of Schedule 1 of the Financial Markets Conduct Act 2013 if the service relates to that offer or to FMCA financial products that have been acquired by that person under that offer:
+- (gb) a person who is, in relation to a DIMS facility provided by a DIMS licensee, a wholesale investor under [clause 36(b)](../2013/69-financial-markets-conduct-act-2013.md#DLM4702332) of Schedule 1 of the Financial Markets Conduct Act 2013 if the service relates to that DIMS facility:
 - (h) an eligible investor under [section 5D](#DLM3082291).
 
 (2) If subsection (1) applies to a person (**A**), it applies equally to any controlling owner, director, employee, agent, or other person acting in the course of, and for the purposes of, A's business to the same extent as it applies to A.
 
-(3) In this section, a **private offer of securities** means an offer of securities that—
-
-- (a) does not constitute an offer of securities to the public under [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978; or
-- (b) is exempt from [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (other than [sections 38B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)) of that Act under [section 5(2CB)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or 5(2CBA) of that Act.
+(3) The relevant time, for the purposes of applying [Schedule 1](../2013/69-financial-markets-conduct-act-2013.md#DLM4092365) of the Financial Markets Conduct Act 2013 under subsection (1)(f), must be treated as the time immediately before the service is received by the client.
 
 <details><summary>Amendment history</summary>
 
 - Section 5C: inserted, on 1 July 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5C(1)(c): repealed, on 1 December 2014, by [section 14(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561201) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5C(1)(d): amended, on 1 December 2014, by [section 14(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561201) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5C(1)(f): replaced, on 1 December 2014, by [section 14(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561201) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5C(1)(g): replaced, on 1 December 2014, by [section 14(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561201) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5C(1)(ga): inserted, on 1 December 2014, by [section 14(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561201) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5C(1)(gb): inserted, on 1 December 2014, by [section 14(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561201) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5C(3): replaced, on 1 December 2014, by [section 14(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561201) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -566,7 +617,8 @@ A **retail client** is a client of a financial adviser or broker who is not a wh
 (1) A client is an eligible investor if—
 
 - (a) the client certifies in writing that—
-  - (i) the client has sufficient knowledge, skills, or experience in financial matters to assess the value and risks of financial products and the merits of the service or services to be provided; and
+  - (i) the client has sufficient knowledge, skills, or experience in financial matters to assess the value and risks of financial products; and
+  - (ia) the client has sufficient knowledge, skills, or experience in financial matters to assess the merits of the service or services to be provided (including to assess its value and the risks involved); and
   - (ii) the client understands the consequences of certifying himself, herself, or itself to be an eligible investor (including that the competency standards and requirements of the code will not be applicable (if relevant) and that the financial adviser or broker may not be a member of an approved dispute resolution scheme); and
 - (b) the client states the reasons for this certification; and
 - (c) a financial adviser, a QFE, or a broker signs a written acceptance of the certification in accordance with section 5E.
@@ -578,6 +630,8 @@ A **retail client** is a client of a financial adviser or broker who is not a wh
 <details><summary>Amendment history</summary>
 
 - Section 5D: inserted, on 1 July 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5D(1)(a)(i): replaced, on 1 December 2014, by [section 15](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561202) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5D(1)(a)(ia): inserted, on 1 December 2014, by [section 15](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561202) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -628,11 +682,12 @@ A **retail client** is a client of a financial adviser or broker who is not a wh
 
 (4) A notification (or variation or revocation of a notification) under this section is effective only in relation to services provided after it is given.
 
-(5) This section does not apply if a person is a wholesale client by reason of being an eligible investor.
+(5) This section does not apply if a person is a wholesale client by reason of being an eligible investor under [section 5D](#DLM3082291).
 
 <details><summary>Amendment history</summary>
 
 - Section 5G: inserted, on 1 July 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5G(5): amended, on 1 December 2014, by [section 16](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561203) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -800,14 +855,19 @@ This Act binds the Crown.
 
 (1) A person (**A**) provides a discretionary investment management service if A—
 
-- (a) decides which financial products to acquire or dispose of on behalf of a client (**B**); and
-- (b) in doing so is acting under an authority granted to A (or A's employer or principal) to manage some or all of B's holdings of financial products.
+- (a) decides which FMCA financial products to acquire or dispose of on behalf of a client (**B**); and
+- (b) in doing so is acting under an authority granted to A (or A's employer or principal) to manage some or all of B's holdings of FMCA financial products.
 
 (2) In determining whether A has that authority, it does not matter if B has the right to be consulted on, or to countermand, A's decisions.
+
+(3) For the purposes of this Act, the authority referred to in subsection (1)(b) is the **investment authority**.
 
 <details><summary>Amendment history</summary>
 
 - Section 12: substituted, on 1 July 2010, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 12(1)(a): amended, on 1 December 2014, by [section 17(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561204) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 12(1)(b): amended, on 1 December 2014, by [section 17(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561204) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 12(3): inserted, on 1 December 2014, by [section 17(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561204) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -864,16 +924,17 @@ This Act binds the Crown.
 - (i) a principal officer of any entity providing a relevant service in the person's capacity as a principal officer:
 - (j) the offeror or target company providing a relevant service in the course of a takeover offer under the Takeovers Code:
 - (k) an independent adviser providing a relevant service in the course of that person's functions under the Takeovers Code:
+- (ka) a person providing a relevant service that is—
+  - (i) covered by a market services licence for discretionary investment management services under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503); or
+  - (ii) exempted, by [section 389](../2013/69-financial-markets-conduct-act-2013.md#DLM4702224) (other than by section 389(2)(b)) of that Act or otherwise by or under that Act, from the licensing requirement under [section 388(c)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091564) of that Act:
 - (l) an approved rating agency providing a relevant service in connection with a rating given or to be given by it:
-- (m) any form of communication made by or on behalf of an issuer that is contained in, or given in connection with, an offer of securities that—
-  - (i) does not constitute an offer of securities to the public under [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978; or
-  - (ii) is exempt from [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (other than [sections 38B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)) of that Act under [section 5(2CB)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or 5(2CBA) of that Act:
-- (n) a person providing a relevant service in the course of carrying on a business of dealing in futures contracts within the scope of an authorisation under [section 38(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 or an approval under section 38(1)(b) of that Act:
+- (m) any form of communication made by or on behalf of an issuer or offeror to a person that is contained in, or given in connection with, an offer of FMCA financial products to that person that does not require disclosure under [Part 3](../2013/69-financial-markets-conduct-act-2013.md#DLM4090967) of the Financial Markets Conduct Act 2013 because of any 1 or more of [clauses 3 to 5](../2013/69-financial-markets-conduct-act-2013.md#DLM4092370) of Schedule 1 of that Act:
+- (n) *\[Repealed\]*
 
 **Documents required by law**
 
 - (o) providing or making available to a person any of the following documents or information:
-  - (i) a prospectus, an investment statement, or an advertisement within the meaning of [section 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978:
+  - (i) a product disclosure statement, a disclosure document under [clause 26](../2013/69-financial-markets-conduct-act-2013.md#DLM4092435) of Schedule 1 of the Financial Markets Conduct Act 2013, information from a register entry (within the meaning of that Act), information under [subpart 4](../2013/69-financial-markets-conduct-act-2013.md#DLM4091060) of Part 3 of that Act, or an advertisement referred to in [section 89](../2013/69-financial-markets-conduct-act-2013.md#DLM4091052) of that Act:
   - (ii) a document or information that is required by law to be provided or made available (for example, an annual report of a company), whether directly or as a condition of carrying out any activity or as a condition of an exemption from any enactment:
   - (iii) any other exempted document or information (as specified in the regulations):
 
@@ -887,11 +948,18 @@ This Act binds the Crown.
 
 (2) If subsection (1) applies to a person (**A**), it applies equally to any controlling owner, director, employee, agent, or other person acting in the course of, and for the purposes of, A's business to the same extent as it applies to A.
 
+(2A) However, subsections (1)(ka) and (2) do not limit the application of the terms and conditions of authorisation or the code to an authorised financial adviser (*see* [sections 55(2)](#DLM1584696) and [86(6)](#DLM1584736)).
+
 (3) In this section, **relevant service** means a service that, but for subsection (1), would be a financial adviser service.
 
 <details><summary>Amendment history</summary>
 
 - Section 14: substituted, on 1 July 2010, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 14(1)(ka): inserted, on 1 December 2014, by [section 18(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561207) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 14(1)(m): replaced, on 1 December 2014, by [section 18(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561207) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 14(1)(n): repealed, on 1 December 2014, by [section 18(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561207) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 14(1)(o)(i): replaced, on 1 December 2014, by [section 18(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561207) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 14(2A): inserted, on 1 December 2014, by [section 18(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561207) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -916,11 +984,17 @@ This Act binds the Crown.
 
 (2) A service is not personalised merely because the client comes within a class of persons having predefined characteristics and the financial adviser takes the fact that the client comes within that class into account.
 
+(2A) Subsection (1) does not apply to a discretionary investment management service and, in this case, the service is a **personalised service** or a **personalised DIMS** if—
+
+- (a) the service is provided to a named client or a client who is otherwise readily identifiable by the financial adviser exercising the investment authority under that service; and
+- (b) the investment strategy implemented in, or to be applied under, the investment authority has been designed to take account of the client's particular financial situation and goals or any 1 or more of them (rather than merely being customised from an investment strategy that applies to a class of clients, for example, by selecting options or by making minor changes to the class strategy or authority).
+
 (3) A financial adviser service is a **class service** if it is not a personalised service.
 
 <details><summary>Amendment history</summary>
 
 - Section 15: substituted, on 1 July 2010, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 15(2A): inserted, on 1 December 2014, by [section 19](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561208) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -972,11 +1046,14 @@ Under this Act, there are the following types of financial adviser:
   - (ii) acting through a person to whom paragraph (a) applies (other than a QFE adviser); or
 - (c) the person is a QFE or a member of a QFE group acting through a QFE adviser to whom paragraph (a) applies.
 
+(1A) [Sections 18 to 20](#DLM1584654) only permit a person to provide a service to the extent that the service is within the scope of the person's authorisation, registration, or grant of QFE status (including, in the case of a QFE adviser, taking into account any limitation imposed under [section 67A](#DLM3083144) or [75B(4)](#DLM3083703)).
+
 (2) Contraventions of this section may give rise to an offence (*see* [section 114](#DLM1584770)).
 
 <details><summary>Amendment history</summary>
 
 - Section 17: substituted, on 1 July 2010, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 17(1A): inserted, on 1 December 2014, by [section 20](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561211) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -986,20 +1063,26 @@ Under this Act, there are the following types of financial adviser:
 
 (1) The following individuals are permitted to provide a personalised service to a retail client:
 
-- (a) if giving financial advice or providing a discretionary investment management service in relation to a category 1 product,—
+- (a) if giving financial advice in relation to a category 1 product,—
   - (i) an authorised financial adviser:
-  - (ii) a QFE adviser (but only if the QFE or a member of the QFE group is the product provider (or, in the case of a security, a promoter) of the relevant category 1 product):
+  - (ii) a QFE adviser (but only if the QFE or a member of the QFE group is the product provider (or, in the case of an FMCA financial product, a promoter) of the relevant category 1 product):
 - (b) if providing an investment planning service, an authorised financial adviser:
-- (c) if giving financial advice or providing a discretionary investment management service in relation to a category 2 product,—
+- (c) if giving financial advice in relation to a category 2 product,—
   - (i) an authorised financial adviser:
   - (ii) a registered individual:
-  - (iii) a QFE adviser.
+  - (iii) a QFE adviser:
+- (d) if providing a discretionary investment management service, an authorised financial adviser.
 
-(2) Subsection (1)(a)(ii) is subject to any limitation on the scope of services that may be provided by the QFE adviser under the terms and conditions for the QFE under [section 67A](#DLM3083144) or a determination under [section 75B(4)](#DLM3083703).
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 18: substituted, on 1 July 2010, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 18(1)(a): amended, on 1 December 2014, by [section 21(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561212) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 18(1)(a)(ii): replaced, on 1 December 2014, by [section 21(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561212) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 18(1)(c): amended, on 1 December 2014, by [section 21(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561212) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 18(1)(d): inserted, on 1 December 2014, by [section 21(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561212) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 18(2): repealed, on 1 December 2014, by [section 21(5)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561212) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1007,16 +1090,22 @@ Under this Act, there are the following types of financial adviser:
 
 #### 19 Who is permitted to provide class service to retail clients
 
-The following persons are permitted to provide a class service to a retail client:
+(1) The following persons are permitted to provide a class service to a retail client:
 
 - (a) an authorised financial adviser:
 - (b) a QFE adviser:
 - (c) a registered person (whether an individual or an entity):
 - (d) an exempt provider (whether an individual or an entity), other than an overseas financial adviser (*see* paragraph (a) of the definition of exempt provider in [section 5](#DLM1584508)).
 
+(2) However,—
+
+- (a) subsection (1) does not permit a person to provide a class service that is a discretionary investment management service; and
+- (b) *see* [Part 6](../2013/69-financial-markets-conduct-act-2013.md#DLM4091561) of the Financial Markets Conduct Act 2013 under which persons may be licensed as DIMS licensees or services may be exempted.
+
 <details><summary>Amendment history</summary>
 
 - Section 19: substituted, on 1 July 2010, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 19(2): inserted, on 1 December 2014, by [section 22](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561213) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1051,11 +1140,14 @@ The following persons are permitted to provide a financial adviser service to a 
 
 (1) A person (**A**) must not hold out (whether directly or indirectly) that A or any other person (**B**) is an authorised financial adviser unless A or B (as applicable) is an authorised financial adviser.
 
+(1A) A person (**A**) must not hold out (whether directly or indirectly) that A, or any other person (**B**), is authorised for any financial adviser service unless that service is within the scope of A's or B's (as applicable) authorisation.
+
 (2) Contraventions of this section may give rise to an offence (*see* [section 115](#DLM1584771)).
 
 <details><summary>Amendment history</summary>
 
 - Section 20A: inserted, on 1 July 2010, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 20A(1A): inserted, on 1 December 2014, by [section 23](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561214) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1189,11 +1281,19 @@ A person (**A**) who provides a financial adviser service on behalf of the busin
 - (a) before providing the service; or
 - (b) if not practicable before, as soon as practicable after providing the service.
 
+(1A) However, an authorised financial adviser who provides a personalised DIMS to a retail client must instead disclose prescribed information to the client, in accordance with this Act and the regulations,—
+
+- (a) both—
+  - (i) before the investment authority is granted; and
+  - (ii) before any exercise of the investment authority (unless there has been previous disclosure that is not out of date under [section 29](#DLM1584666)); or
+- (b) if not practicable before, as soon as practicable after the time applying under paragraph (a).
+
 (2) Subsection (1) does not apply to a QFE adviser acting in that capacity.
 
 <details><summary>Amendment history</summary>
 
 - Section 22: substituted, on 1 July 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 22(1A): inserted, on 1 December 2014, by [section 24](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561215) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1211,6 +1311,7 @@ A person (**A**) who provides a financial adviser service on behalf of the busin
 - (a) contact details:
 - (b) the type of financial adviser:
 - (c) financial adviser services provided (including financial products in relation to which a financial adviser service is provided):
+- (ca) information relating to any discretionary investment management service or any broking service provided:
 - (d) fees:
 - (e) material interests, relationships, or associations:
 - (f) remuneration:
@@ -1226,6 +1327,7 @@ A person (**A**) who provides a financial adviser service on behalf of the busin
 <details><summary>Amendment history</summary>
 
 - Section 23: substituted, on 1 July 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 23(2)(ca): inserted, on 1 December 2014, by [section 25](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561216) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 23(2)(k): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -1308,7 +1410,7 @@ Disclosure under a disclosure obligation must not be misleading, deceptive, or c
 
 #### 29 No compliance with disclosure obligations if disclosure out of date
 
-(1) Previous disclosure does not discharge a person’s disclosure obligation if the previous disclosure is out of date when the financial adviser service is performed.
+(1) Previous disclosure does not discharge a person’s disclosure obligation if the previous disclosure is out of date when the financial adviser service is performed or, in the case of a discretionary investment management service, the investment authority is exercised.
 
 (2) The previous disclosure is out of date if—
 
@@ -1317,7 +1419,7 @@ Disclosure under a disclosure obligation must not be misleading, deceptive, or c
   - (i) to proceed with a financial adviser service by the financial adviser in question (**B**):
   - (ii) to proceed with financial advice already given by B:
   - (iii) about the weight that A gives to financial advice by B:
-  - (iv) to postpone or countermand the performance of a financial adviser service.
+  - (iv) to postpone or countermand the performance of a financial adviser service or, in the case of a discretionary investment management service, change any instruction in relation to the service.
 
 (3) Subsection (1) does not apply if—
 
@@ -1325,6 +1427,29 @@ Disclosure under a disclosure obligation must not be misleading, deceptive, or c
 - (b) before the financial adviser service is performed, B gives A—
   - (i) a new disclosure statement that is up to date; or
   - (ii) additional written information that, when read with the original disclosure statement, updates the disclosure statement.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(1): amended, on 1 December 2014, by [section 26(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561218) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 29(2)(b)(iv): amended, on 1 December 2014, by [section 26(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561218) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM6332084"></a>
+
+#### 29A Further prescribed information to be made available to clients of discretionary investment management service
+
+(1) An authorised financial adviser who provides a personalised DIMS to a retail client must, at the request of the client or at the prescribed times or on the occurrence of the prescribed events, make available to the client the information that is required to be made available under this section by the regulations.
+
+(2) The information must be made available in the prescribed manner.
+
+(3) The information must, if required by the regulations, be presented, calculated, or prepared in accordance with the frameworks and methodologies specified in notices issued by the FMA under [subpart 4](../2013/69-financial-markets-conduct-act-2013.md#DLM4091832) of Part 9 of the Financial Markets Conduct Act 2013 (if any).
+
+<details><summary>Amendment history</summary>
+
+- Section 29A: inserted, on 1 December 2014, by [section 27](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561219) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM1584667"></a>
 
@@ -1369,12 +1494,13 @@ Any advertisement advertising financial adviser services by an authorised financ
 
 - (a) [sections 33 to 35](#DLM1584672) apply to all financial adviser services:
 - (b) [section 36](#DLM1629608) applies to a class service provided to a retail client:
-- (c) [sections 37](#DLM1584676), [38](#DLM1584677), [45](#DLM1584684), and [45A](#DLM3083120) apply to an authorised financial adviser, irrespective of the type of service:
+- (c) [sections 37 to 45A](#DLM1584676) apply to an authorised financial adviser:
 - (d) [sections 46 to 48](#DLM1584686) apply to a QFE and (in some cases) members of a QFE group, irrespective of the type of service.
 
 <details><summary>Amendment history</summary>
 
 - Section 32: substituted, on 1 July 2010, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 32(2)(c): replaced, on 1 December 2014, by [section 28](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561221) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1398,9 +1524,12 @@ Any advertisement advertising financial adviser services by an authorised financ
 - (b) the nature of the service provided and the circumstances in which the service is provided; and
 - (c) the type of financial adviser.
 
+(3) This section does not apply to a service to the extent that [section 40](#DLM1584679) (which relates to discretionary investment management services) applies to the service.
+
 <details><summary>Amendment history</summary>
 
 - Section 33: substituted, on 1 July 2010, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 33(3): inserted, on 1 December 2014, by [section 29](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561222) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1454,13 +1583,13 @@ An authorised financial adviser must comply with the code.
 
 <a id="DLM1584677"></a>
 
-#### 38 Authorised financial adviser must not recommend acquisition of securities if offer for subscription illegal
+#### 38 Authorised financial adviser must not recommend acquisition of FMCA financial products if offer contravenes financial markets legislation
 
-(1) An authorised financial adviser (**A**) must not recommend to a person that that person acquire securities if—
+(1) An authorised financial adviser (**A**) must not recommend to a person that that person acquire FMCA financial products if,—
 
-- (a) when the securities were or are offered for subscription, the offer was or is illegal; and
-- (b) the illegality has not been remedied; and
-- (c) A knows or ought to know that, when the securities were or are offered for subscription, the offer was or is illegal.
+- (a) when the FMCA financial products were or are offered under a regulated offer, the offer contravened or contravenes any financial markets legislation; and
+- (b) the contravention has not been remedied; and
+- (c) A knows or ought to know that, when the FMCA financial products were or are offered, the offer contravened or contravenes any financial markets legislation.
 
 (2) A person who contravenes subsection (1) commits an offence (*see* [section 121](#DLM1584779)).
 
@@ -1468,82 +1597,116 @@ An authorised financial adviser must comply with the code.
 
 <details><summary>Amendment history</summary>
 
-- Section 38 heading: amended, on 1 July 2010, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 38(1): amended, on 1 July 2010, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 38: replaced, on 1 December 2014, by [section 30](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561228) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
 <a id="DLM1584678"></a>
 
-#### 39 Authorised financial adviser must pay client’s money into separate trust account
+#### 39 Duties when providing discretionary investment management service to retail clients
+
+An authorised financial adviser, when providing a personalised DIMS to a retail client, must—
+
+- (a) act honestly in providing that service; and
+- (b) in exercising any powers under or performing any duties under the client agreement or investment authority for the service, act in the best interest of the client; and
+- (c) not make use of information acquired through providing that service in order to—
+  - (i) gain an improper advantage for the adviser or any other person; or
+  - (ii) cause detriment to the client.
 
 <details><summary>Amendment history</summary>
 
-- Section 39: repealed, on 1 July 2010, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 39: replaced, on 1 December 2014, by [section 31](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561231) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM1584679"></a>
 
-#### 40 Authorised financial adviser must account for client’s money or property
+#### 40 Duty to comply with professional standard of care in providing discretionary investment management service to retail clients
+
+An authorised financial adviser who provides a personalised DIMS to a retail client must, in exercising any power or performing any duties under the client agreement or investment authority for the service, exercise the care, diligence, and skill that a prudent person engaged in that profession would exercise in the same circumstances.
 
 <details><summary>Amendment history</summary>
 
-- Section 40: repealed, on 1 July 2010, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 40: replaced, on 1 December 2014, by [section 31](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561231) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM1584680"></a>
 
-#### 41 Authorised financial adviser must keep records of client’s money and other property
+#### 41 Need for client agreement with retail client for discretionary investment management services
+
+(1) An authorised financial adviser must ensure that there is a client agreement governing a personalised DIMS provided to a retail client.
+
+(2) The client agreement must be entered into at the same time as or before the investment authority is granted by the client.
+
+(3) The authorised financial adviser must provide the discretionary investment management service to the client in accordance with that client agreement and an investment authority that complies with [section 43](#DLM1584682).
 
 <details><summary>Amendment history</summary>
 
-- Section 41: repealed, on 1 July 2010, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 41: replaced, on 1 December 2014, by [section 31](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561231) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM1584681"></a>
 
-#### 42 Restrictions on use of client’s money or property
+#### 42 Contents, form, and effect of client agreement
+
+(1) A client agreement required by [section 41](#DLM1584680) must provide adequately for the matters prescribed by regulations.
+
+(2) The client agreement is treated as containing any provision that is implied into it by or under this Act.
+
+(3) The client agreement must be in writing and be contained in 1 or more documents that are legally enforceable as between the retail client and the authorised financial adviser (or the business on whose behalf the authorised financial adviser is providing the service).
+
+(4) The client agreement has no effect to the extent that it contravenes, or is inconsistent with, this Act or any term implied into it by or under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 42: repealed, on 1 July 2010, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 42: replaced, on 1 December 2014, by [section 31](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561231) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM1584682"></a>
 
-#### 43 Protection of client’s money or property held on trust
+#### 43 Requirement for agreed investment authority with retail client
+
+(1) An authorised financial adviser must ensure that there is a written investment authority granted by the client for a personalised DIMS provided to a retail client.
+
+(2) The authorised financial adviser must ensure that the investment authority—
+
+- (a) clearly discloses the scope of the investment authority, including any limits on the nature or type of investments and on the proportion of each type of asset invested in; or
+- (b) if there are no limits on any of the matters referred to in paragraph (a), or the authority can be changed without the prior written consent of the client, clearly discloses that fact.
+
+(3) The investment authority must provide for the matters set out in this section in accordance with the frameworks and methodologies specified in notices issued by the FMA under [subpart 4](../2013/69-financial-markets-conduct-act-2013.md#DLM4091832) of Part 9 of the Financial Markets Conduct Act 2013 (if any).
 
 <details><summary>Amendment history</summary>
 
-- Section 43: repealed, on 1 July 2010, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 43: replaced, on 1 December 2014, by [section 31](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561231) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM1584683"></a>
 
-#### 44 Meaning of received or held
+#### 44 Custodial duties under discretionary investment management service provided to retail client
+
+(1) An authorised financial adviser who provides a personalised DIMS to a retail client must ensure that the client money and client property that is held under the service is held on behalf of the client by 1 or more persons that meet the custodianship requirements set out in subsection (2).
+
+(2) A custodian of the client money and client property—
+
+- (a) must be a separate body corporate that the financial adviser believes, on reasonable grounds, to be appropriate to hold, and safeguard, the money or property; and
+- (b) may be an associated person of the financial adviser (or the business on whose behalf the financial adviser is providing the service), other than by virtue of the custodianship, only if—
+  - (i) that is permitted by conditions of the authorisation of the authorised financial adviser; and
+  - (ii) those conditions are observed.
+
+(3) This section does not apply—
+
+- (a) to the extent that money or property is held directly by the client:
+- (b) in the prescribed circumstances.
 
 <details><summary>Amendment history</summary>
 
-- Section 44: repealed, on 1 July 2010, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 44: replaced, on 1 December 2014, by [section 31](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561231) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM1584684"></a>
 
@@ -1735,12 +1898,13 @@ An application to be authorised must be—
 
 #### 54 Eligibility to be authorised
 
-A person (**A**) is eligible to be authorised if—
+A person (**A**) is eligible to be authorised for a financial adviser service if—
 
 - (a) the FMA is satisfied that—
   - (i) A is registered or complies with [section 13(a) and (b)](97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109510) of the FSP Act; and
   - (ii) A is a person of good character; and
   - (iii) A meets the levels of competency, knowledge, and skills specified in the code for an authorised financial adviser; and
+  - (iiia) A meets the eligibility criteria (if any) that are prescribed by the regulations for that kind of financial adviser service; and
   - (iv) A is not debarred from applying for authorisation; and
 - (b) the FMA—
   - (i) is not aware, after making any inquiries that it considers appropriate, that A has been convicted by a court in New Zealand or elsewhere of an offence punishable by imprisonment for a term of 6 months or more; or
@@ -1748,7 +1912,9 @@ A person (**A**) is eligible to be authorised if—
 
 <details><summary>Amendment history</summary>
 
+- Section 54: amended, on 1 December 2014, by [section 32(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561238) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 54(a): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 54(a)(iiia): inserted, on 1 December 2014, by [section 32(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561238) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 54(b): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 54(b)(i): amended, on 1 July 2010, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 54(b)(ii): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -1762,11 +1928,13 @@ A person (**A**) is eligible to be authorised if—
 (1) If an applicant for authorisation is eligible, the FMA must authorise that person in respect of 1 or more of the following for a specified period:
 
 - (a) providing any financial adviser service, or specified kinds of financial adviser services, in relation to any category 1 product, specified category 1 products, or specified classes of category 1 product:
-- (b) providing a discretionary investment management service on behalf of clients, generally or in specified cases, in relation to any category 1 product, specified category 1 products, or specified classes of category 1 product:
+- (b) providing a personalised DIMS, generally or in specified cases, in relation to any category 1 product, specified category 1 products, or specified classes of category 1 product:
 - (c) providing investment planning services generally or in specified cases:
 - (d) providing, in any case that is specified in the regulations for the purposes of this paragraph, services of the kind referred to in paragraph (a) or (b) or both, but in relation to any category 2 product, specified category 2 products, or specified classes of category 2 products.
 
-(2) The authorisation may be subject to terms and conditions relating to financial adviser services or broking services or to both.
+(1A) If the scope of discretionary investment management services that may be authorised under this Act is limited by the regulations, a new or renewed authorisation for that service under subsection (1)(b) must not exceed that prescribed scope.
+
+(2) The authorisation may be subject to terms and conditions relating to financial adviser services or broking services or to both (and may apply to services provided by an authorised financial adviser even if the adviser is providing that service as, or on behalf of the business of, a DIMS licensee under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503)).
 
 (3) If the FMA approves the application, the FMA must notify the applicant in writing of—
 
@@ -1778,7 +1946,7 @@ A person (**A**) is eligible to be authorised if—
 
 (5) If an applicant for authorisation is not eligible, the FMA must—
 
-- (a) decline the application; and
+- (a) decline the application (in whole or in part); and
 - (b) notify the applicant in writing of—
   - (i) the decision and the reasons for it; and
   - (ii) the applicant’s right of appeal against the decision.
@@ -1790,9 +1958,13 @@ A person (**A**) is eligible to be authorised if—
 - Section 55: substituted, on 1 July 2010, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 55 heading: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 55(1): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 55(1)(b): amended, on 1 December 2014, by [section 33(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561239) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 55(1A): inserted, on 1 December 2014, by [section 33(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561239) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 55(2): amended, on 1 December 2014, by [section 33(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561239) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 55(3): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 55(4): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 55(5): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 55(5)(a): amended, on 1 December 2014, by [section 33(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561239) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1941,6 +2113,8 @@ A person (**A**) is eligible to be authorised if—
 
 (5) The FMA may publicly notify the action it takes under subsection (2) as it sees fit.
 
+(6) The FMA may act under this section in respect of the authorisation in whole or in part.
+
 <details><summary>Amendment history</summary>
 
 - Section 59 heading: amended, on 1 May 2011, by [section 84(5)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -1951,6 +2125,7 @@ A person (**A**) is eligible to be authorised if—
 - Section 59(3): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 59(4): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 59(5): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 59(6): inserted, on 1 December 2014, by [section 34](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561240) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2717,7 +2892,7 @@ Corporations Act 2001 s 766E(1) (Aust)
   - (i) discharging any duties or exercising any powers of the statutory officer, the Crown organisation, or the Reserve Bank of New Zealand under any enactment; or
   - (ii) doing anything that is incidental to the discharge of the functions of the statutory officer, the Crown organisation, or the Reserve Bank of New Zealand under any enactment:
 - (c) an operator of a designated settlement system under [section 156N](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the Reserve Bank of New Zealand Act 1989 providing a relevant service by the receipt, holding, payment, or transfer of money or property in accordance with the rules of that settlement system:
-- (d) a person providing a relevant service in the course of carrying on the business of dealing in futures contracts within the scope of an authorisation under [section 38(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 or an approval under section 38(1)(b) of that Act:
+- (d) a person providing a relevant service in the course of acting as a derivatives issuer under a licence under [Part 6](../2013/69-financial-markets-conduct-act-2013.md#DLM4091561) of the Financial Markets Conduct Act 2013:
 - (e) an employer providing a relevant service to an employee in connection with a financial product made available through the person's workplace:
 - (f) any other person providing a relevant service in circumstances exempted under the regulations.
 
@@ -2728,6 +2903,7 @@ Corporations Act 2001 s 766E(1) (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 77C: inserted, on 1 July 2010, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 77C(1)(d): replaced, on 1 December 2014, by [section 36](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561249) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2935,19 +3111,19 @@ Disclosure under a disclosure obligation must not be misleading, deceptive, or c
 
 <a id="DLM3083756"></a>
 
-#### 77O Broker must not receive client money if offer for subscription illegal
+#### 77O Broker must not receive client money if offer contravenes financial markets legislation
 
-(1) A broker (**A**) must not receive client money or client property from a person for the acquisition of securities if—
+(1) A broker (**A**) must not receive client money or client property from a person for the acquisition of FMCA financial products if,—
 
-- (a) when the securities were or are offered for subscription, the offer was or is illegal; and
-- (b) the illegality has not been remedied; and
-- (c) A knows or ought to know that, when the securities were or are offered for subscription, the offer was or is illegal.
+- (a) when the FMCA financial products were or are offered under a regulated offer, the offer contravened or contravenes any financial markets legislation; and
+- (b) the contravention has not been remedied; and
+- (c) A knows or ought to know that, when the FMCA financial products were or are offered, the offer contravened or contravenes any financial markets legislation.
 
 (2) Contravention of this section may give rise to an offence (*see* [section 134B](#DLM3083869)).
 
 <details><summary>Amendment history</summary>
 
-- Section 77O: inserted, on 1 July 2010, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 77O: replaced, on 1 December 2014, by [section 40](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561254) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2970,6 +3146,8 @@ Disclosure under a disclosure obligation must not be misleading, deceptive, or c
   - (i) a trust account of the broker or of a related person or entity specified in the regulations; or
   - (ii) (if [section 44](#DLM1584683) of this Act or [section 445](../2013/69-financial-markets-conduct-act-2013.md#DLM4091654) of the Financial Markets Conduct Act 2013 applies) a trust account of a person permitted to hold the money under that section.
 
+(1A) A broker must ensure that the client money and client property are held separate from money or property held by or for the broker, or other person referred to in subsection (1)(b)(i) or (ii), on its own account.
+
 (1B) A broker must comply with any prescribed duties and other requirements in relation to the client money and client property held on trust under this section.
 
 (2) Contravention of this section may give rise to an offence (*see* [section 134C](#DLM3083870)).
@@ -2980,6 +3158,7 @@ Disclosure under a disclosure obligation must not be misleading, deceptive, or c
 - Section 77P heading: amended, on 1 April 2014, by [section 42(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561259) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 77P(1): amended, on 1 April 2014, by [section 42(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561259) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 77P(1)(b): replaced, on 1 April 2014, by [section 42(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561259) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 77P(1A): inserted, on 1 December 2014, by [section 42(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561259) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 77P(1B): inserted, on 1 April 2014, by [section 42(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561259) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
@@ -3355,10 +3534,13 @@ The FMA must fund the code committee.
 
 (5) Despite subsection (1), the code may provide for different minimum standards for individuals training to be authorised financial advisers.
 
+(6) The code may specify that minimum standards apply to services provided by an authorised financial adviser even if the adviser is providing that service as, or on behalf of the business of, a DIMS licensee under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503).
+
 <details><summary>Amendment history</summary>
 
 - Section 86(4): added, on 1 July 2010, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 86(5): added, on 1 July 2010, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 86(6): inserted, on 1 December 2014, by [section 48](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561267) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -3995,12 +4177,13 @@ A person who knowingly or recklessly contravenes [section 35(1)](#DLM1584674) or
 
 <a id="DLM1584779"></a>
 
-#### 121 Offence of recommending offer of securities when subscription illegal
+#### 121 Offence of recommending offer that contravenes financial markets legislation
 
 A person who contravenes [section 38(1)](#DLM1584677) commits an offence and is liable on conviction to a fine not exceeding $100,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 121 heading: amended, on 1 December 2014, by [section 50](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561269) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 121 heading: amended, on 1 July 2010, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 121: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -4240,7 +4423,7 @@ An entity, being the QFE of a QFE group or a partner entity, has a defence to an
 
 <a id="DLM3083869"></a>
 
-#### 134B Offence of receiving client money if offer for subscription illegal
+#### 134B Offence of receiving client money if offer contravenes financial markets legislation
 
 A person who contravenes [section 77O](#DLM3083756) commits an offence and is liable on conviction to a fine,—
 
@@ -4250,6 +4433,7 @@ A person who contravenes [section 77O](#DLM3083756) commits an offence and is li
 <details><summary>Amendment history</summary>
 
 - Section 134B: inserted, on 1 July 2010, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 134B heading: amended, on 1 December 2014, by [section 51](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561270) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 134B: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -4432,11 +4616,12 @@ A person who fails to comply with a direction of the FMA given under [section 49
 
 <a id="DLM3083891"></a>
 
-### Subpart 4 Injunctions, banning orders, and other remedies
+### Subpart 4 Injunctions and other remedies
 
 <details><summary>Amendment history</summary>
 
 - Subpart 4: inserted, on 1 July 2010, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Subpart 4 heading: amended, on 1 December 2014, by [section 54](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561274) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -4503,73 +4688,43 @@ A person who fails to comply with a direction of the FMA given under [section 49
 
 #### 137C When court may make banning order
 
-The High Court may, on application by the FMA, make an order (a **banning order**) against a person if the court is satisfied that—
-
-- (a) the person has been convicted of an offence against any of the following sections:
-  - (i) [section 118](#DLM1584776) (misleading or deceptive conduct by financial adviser or broker):
-  - (ii) [section 119](#DLM1584777) (misleading, deceptive, or confusing advertisement by financial adviser or broker):
-  - (iii) [section 134B](#DLM3083869) (receiving client money if offer for subscription illegal); or
-- (b) the person has been convicted of an offence against [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or [59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 or a pecuniary penalty order has been made against the person under that Act; or
-- (ba) the person has been convicted of an offence against [section 51](../2011/5-financial-markets-authority-act-2011.md#DLM3565221) or [61](../2011/5-financial-markets-authority-act-2011.md#DLM3231753) of the Financial Markets Authority Act 2011; or
-- (c) the person has been convicted of a crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961; or
-- (d) the person has persistently contravened this Act or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); or
-- (e) the person has been prohibited in an overseas jurisdiction from carrying on activities that the court is satisfied are substantially similar to any of the activities referred to in [section 137D](#DLM3083899).
-
-1988 No 234 [s 43K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 137C: inserted, on 1 July 2010, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 137C: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 137C(b): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 137C(ba): inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 137C: repealed, on 1 December 2014, by [section 55](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561275) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3083899"></a>
 
 #### 137D Terms of banning orders
 
-A banning order may prohibit or restrict the person against whom it is made from doing all or any of the following things, without the leave of the High Court, for a period stated in the order of 10 years or less:
-
-- (a) providing financial adviser services or broking services:
-- (b) being a director or promoter of, or in any way, whether directly or indirectly, being concerned or taking part in the management of, any incorporated or unincorporated body that provides financial adviser services or broking services (other than an overseas company, or an incorporated or unincorporated body, that does not carry on business in New Zealand):
-- (c) contributing, as employee or agent, to the provision of financial adviser services or broking services.
-
-1988 No 234 [s 43L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 137D: inserted, on 1 July 2010, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 137D: repealed, on 1 December 2014, by [section 55](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561275) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3084400"></a>
 
 #### 137E Offence of contravening banning order
 
-(1) A person who acts in contravention of a banning order commits an offence and is liable on conviction,—
-
-- (a) in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both:
-- (b) in the case of a body corporate, to a fine not exceeding $300,000.
-
-(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a charging document may be filed at any time in respect of an offence under this section.
-
-1988 No 234 [ss 43E(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [43M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 137E: inserted, on 1 July 2010, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 137E(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 137E(2): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 137E: repealed, on 1 December 2014, by [section 55](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561275) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 ### Orders to preserve assets to satisfy claims
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 2010, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Heading: repealed, on 1 December 2014, by [section 55](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561275) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -4577,134 +4732,76 @@ A banning order may prohibit or restrict the person against whom it is made from
 
 #### 137F When High Court may prohibit payment or transfer of money, securities, or other property
 
-(1) This section applies if—
-
-- (a) an investigation is being carried out under the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004) in relation to an act or omission by a person, being an act or omission that constitutes or may constitute a contravention of this Act; or
-- (b) a prosecution has begun against a person for a contravention of this Act.
-
-(2) The High Court may, on application by the FMA or by an aggrieved person, make 1 or more of the orders listed in [section 137G](#DLM3084411) if the court considers it necessary or desirable to do so for the purpose of protecting the interests of an aggrieved person.
-
-(3) In this section and [section 137G](#DLM3084411),—
-
-**aggrieved person** means any person to whom a relevant person is liable
-
-**associated person** has the same meaning as in [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
-
-**liable** means liable, or may be or become liable, to pay money (whether in respect of a debt, by way of damages or compensation, or otherwise) or to account for securities or other property
-
-**relevant person** means a person referred to in subsection (1).
-
-1988 No 234 [s 43P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 137F: inserted, on 1 July 2010, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 137F(1)(a): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 137F(2): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 137F: repealed, on 1 December 2014, by [section 55](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561275) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3084411"></a>
 
 #### 137G What orders may be made
 
-(1) The orders that may be made under [section 137F](#DLM3084402) are—
-
-- (a) an order prohibiting the relevant person from transferring, charging, or otherwise dealing with money, securities, or other property held or controlled by the relevant person:
-- (b) an order prohibiting a person who is indebted to the relevant person or to an associated person of the relevant person from making a payment in total or partial discharge of the debt to, or to another person at the direction or request of, the person to whom the debt is owed:
-- (c) an order prohibiting a person holding money, securities, or other property, on behalf of the relevant person, or on behalf of an associated person of the relevant person, from paying all or any of the money, or transferring, or otherwise parting with possession of, the securities or other property, to, or to another person at the direction or request of, the person on whose behalf the money, securities, or other property, is or are held:
-- (d) an order prohibiting the taking or sending out of New Zealand by a person of money of the relevant person or of an associated person of the relevant person:
-- (e) an order prohibiting the taking, sending, or transfer by a person of securities or other property of the relevant person, or of an associated person of the relevant person, from a place in New Zealand to a place outside New Zealand (including the transfer of securities from a register in New Zealand to a register outside New Zealand):
-- (f) an order requiring the relevant person, or any person holding money, securities, or other property on behalf of the relevant person or an associated person of the relevant person, to pay or transfer money, securities, or other property to a specified person to be held on trust pending determination of the investigation or prosecution:
-- (g) an order appointing,—
-  - (i) if the relevant person is a natural person, a receiver or trustee, having any powers that the court orders, of the property or of part of the property of that person; or
-  - (ii) if the relevant person is a body corporate, a receiver or receiver and manager, having any powers that the court orders, of the property or of part of the property of that person:
-- (h) if the relevant person is a natural person, an order requiring that person to deliver up to the court his or her passport and any other documents that the court thinks fit:
-- (i) if the relevant person is a natural person, an order prohibiting that person from leaving New Zealand, without the consent of the court.
-
-(2) A reference in subsection (1)(e) or (g) to property of a person includes a reference to property that the person holds otherwise than as sole beneficial owner, for example,—
-
-- (a) as trustee for, as nominee for, or otherwise on behalf of or on account of, another person; or
-- (b) in a fiduciary capacity.
-
-(3) An order may be expressed to operate for a specified period or until the order is discharged by a further order under this section.
-
-1988 No 234 [s 43Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 137G: inserted, on 1 July 2010, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 137G: repealed, on 1 December 2014, by [section 55](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561275) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3084412"></a>
 
 #### 137H Interim orders
 
-(1) If an application is made to the High Court for an order under [section 137F](#DLM3084402), the court may, if in the opinion of the court it is desirable to do so, before considering the application, grant an interim order, being an order of the kind applied for that is expressed to have effect pending the determination of the application.
-
-(2) The court must not require the applicant or any other person, as a condition of granting an interim order under this section, to give an undertaking as to damages.
-
-(3) In determining an application for the grant of an interim order, the court must not take into account that the applicant is not required to give an undertaking as to damages.
-
-1988 No 234 [s 43R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 137H: inserted, on 1 July 2010, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 137H: repealed, on 1 December 2014, by [section 55](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561275) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3084413"></a>
 
 #### 137I Relationship with other law
 
-(1) Nothing in [sections 137G](#DLM3084411) and [137H](#DLM3084412) affects the powers that the court has apart from those sections.
-
-(2) This section has effect subject to the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298).
-
-1988 No 234 [s 43S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 137I: inserted, on 1 July 2010, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 137I: repealed, on 1 December 2014, by [section 55](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561275) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3084414"></a>
 
 #### 137J Offence of breaching orders
 
-(1) A person commits an offence who contravenes an order by the court under [sections 137G](#DLM3084411) or [137H](#DLM3084412) that is applicable to the person and is liable on conviction,—
-
-- (a) in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both:
-- (b) in the case of a body corporate, to a fine not exceeding $300,000.
-
-(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a charging document may be filed at any time in respect of an offence under this section.
-
-1988 No 234 [s 43T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 137J: inserted, on 1 July 2010, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 137J(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 137J(2): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 137J: repealed, on 1 December 2014, by [section 55](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561275) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
-### Pecuniary and compensatory orders for contravening wholesale certification requirement
+*\[Repealed\]*
+
+### Pecuniary and compensatory orders for contravening wholesale certification requirement or conduct obligations related to discretionary investment management service
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 1 July 2010, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Heading: amended, on 1 December 2014, by [section 56(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561276) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
 <a id="DLM3084416"></a>
 
-#### 137K Pecuniary order for contravening wholesale certification requirement
+#### 137K Pecuniary order for contravening wholesale certification requirement or conduct obligations related to discretionary investment management service
 
-(1) The High Court may, on application by the FMA, order a person to pay a pecuniary penalty to the Crown if the court is satisfied that the person has, without reasonable excuse, contravened a wholesale certification requirement under [section 5E](#DLM3082292).
+(1) The High Court may, on application by the FMA, order a person to pay a pecuniary penalty to the Crown if the court is satisfied that the person has, without reasonable excuse, contravened a wholesale certification requirement under [section 5E](#DLM3082292) or a conduct obligation under any of sections [39 to 44](#DLM1584678).
 
 (2) The amount of the pecuniary penalty must not, in respect of each act or omission, exceed $100,000 in the case of an individual or $300,000 in the case of an entity.
 
@@ -4717,12 +4814,15 @@ A banning order may prohibit or restrict the person against whom it is made from
 
 (4) A financial adviser or broker may not be liable to more than 1 pecuniary penalty in respect of the same conduct.
 
-(5) Proceedings under this section may be commenced at any time within 3 years after the contravention occurred.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 137K: inserted, on 1 July 2010, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 137K heading: amended, on 1 December 2014, by [section 56(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561276) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 137K(1): amended, on 1 December 2014, by [section 56(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561276) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 137K(1): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 137K(5): repealed, on 1 December 2014, by [section 56(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561276) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -4730,7 +4830,7 @@ A banning order may prohibit or restrict the person against whom it is made from
 
 #### 137L Compensation for contravention of wholesale certification requirement
 
-(1) If the court orders a person to pay a pecuniary penalty under [section 137K](#DLM3084416) in respect of the contravention of a wholesale certification requirement, the court may, in addition, order a person to pay compensation to any person who has suffered, or is likely to suffer, loss or damage as a result of the contravention (the **aggrieved person**).
+(1) If the court orders a person to pay a pecuniary penalty under [section 137K](#DLM3084416) in respect of the contravention of a wholesale certification requirement or a conduct obligation related to a discretionary investment management service, the court may, in addition, order a person to pay compensation to any person who has suffered, or is likely to suffer, loss or damage as a result of the contravention (the **aggrieved person**).
 
 (2) An application for orders under this section may be made by the FMA or any aggrieved person.
 
@@ -4743,6 +4843,7 @@ A banning order may prohibit or restrict the person against whom it is made from
 <details><summary>Amendment history</summary>
 
 - Section 137L: inserted, on 1 July 2010, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 137L(1): amended, on 1 December 2014, by [section 56(5)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561276) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 137L(2): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -4761,7 +4862,7 @@ A banning order may prohibit or restrict the person against whom it is made from
 
 The FMA may make an order (a **temporary banning order**) against a person in accordance with [sections 137N to 137R](#DLM3084421) if the FMA is satisfied that—
 
-- (a) the person has persistently contravened this Act or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); or
+- (a) the person has persistently contravened this Act or the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503); or
 - (b) the person has been prohibited in an overseas jurisdiction from carrying on activities that the FMA is satisfied are substantially similar to any of the activities referred to in [section 137N](#DLM3084421).
 
 1988 No 234 [s 42D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
@@ -4771,6 +4872,7 @@ The FMA may make an order (a **temporary banning order**) against a person in ac
 - Section 137M: inserted, on 1 July 2010, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 137M heading: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 137M: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 137M(a): amended, on 1 December 2014, by [section 57](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561277) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 137M(b): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -5219,6 +5321,8 @@ A standard condition, or a variation or revocation of a standard condition, that
 - (a) compliance with any obligation under this Act, the regulations, or the code:
 - (b) the obligation to register under the FSP Act by virtue of providing financial adviser services or broking services.
 
+(1A) To avoid doubt, an exemption may extend to exempt from compliance with any obligation under any provision that is implied into an agreement by the regulations.
+
 (2) The FMA must be satisfied, before it grants an exemption (except as provided in subsection (3)), that—
 
 - (a) the costs of compliance with the relevant obligation—
@@ -5238,6 +5342,7 @@ A standard condition, or a variation or revocation of a standard condition, that
 - Section 148: substituted, on 1 July 2010, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 148 heading: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 148(1): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 148(1A): inserted, on 1 December 2014, by [section 59](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561279) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 148(2): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 148(2)(b): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 148(3): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -5312,15 +5417,19 @@ A standard condition, or a variation or revocation of a standard condition, that
 
 <a id="DLM1584813"></a>
 
-#### 150 Commission may vary or revoke exemption
+#### 150 Implied provisions
+
+A provision that is implied into an agreement by the regulations—
+
+- (a) applies despite anything to the contrary in the agreement; and
+- (b) is enforceable by the parties or by any person on whom the provision confers, or purports to confer, a benefit; but
+- (c) applies subject to any exemption granted by the FMA under [section 148](#DLM1584811).
 
 <details><summary>Amendment history</summary>
 
-- Section 150: repealed, on 1 July 2010, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 150: replaced, on 1 December 2014, by [section 60](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561280) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
-
-*\[Repealed\]*
 
 ### Information sharing
 
@@ -5409,7 +5518,7 @@ A standard condition, or a variation or revocation of a standard condition, that
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister in accordance with subsections (4) to (8), make regulations—
 
 - (a) exempting any person, service, document, information, or product or class of persons, services, documents, information, or products from all or any of the provisions of this Act or the regulations, and prescribing the terms and conditions (if any) of the exemption:
-- (b) specifying the person that is the product provider in relation to a financial product other than a security, consumer credit contract, or contract of insurance:
+- (b) specifying the person that is the product provider in relation to a financial product other than an FMCA financial product, consumer credit contract, or contract of insurance:
 - (c) specifying a product as a category 1 product:
 - (d) specifying a product as a category 2 product:
 - (e) defining investment-linked contract of insurance, land investment product, and cash or term portfolio investment entity:
@@ -5466,6 +5575,7 @@ A standard condition, or a variation or revocation of a standard condition, that
 <details><summary>Amendment history</summary>
 
 - Section 154: substituted, on 1 July 2010, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 154(1)(b): amended, on 1 December 2014, by [section 61(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561282) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 154(1)(ga): inserted, on 1 April 2014, by [section 61(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561282) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 154(1)(gb): inserted, on 1 April 2014, by [section 61(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561282) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 154(1)(gc): inserted, on 1 April 2014, by [section 61(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561282) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
