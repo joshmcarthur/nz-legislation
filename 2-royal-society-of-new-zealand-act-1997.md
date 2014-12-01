@@ -9,9 +9,9 @@ assent: "1997-07-14"
 
 # Royal Society of New Zealand Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/private/1997/2/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/private/1997/2/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 14 July 1997
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-An Act —
+An Act—
 
 - (a) to continue the Royal Society of New Zealand by way of private Act; and
 - (b) to modernise and reorganise the structure of the Royal Society of New Zealand; and
@@ -810,13 +810,19 @@ The Society is deemed to be a local authority for the purposes of the National P
 
 #### 6 Superannuation for staff
 
-(1) For the purpose of providing superannuation or retiring allowances for any of the employees of the Society, the Council may, out of the funds of the Society, make payments to or subsidise any superannuation scheme that is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+(1) For the purpose of providing superannuation or retiring allowances for any of the employees of the Society, the Council may, out of the funds of the Society, make payments to or subsidise any retirement scheme (within the meaning of [section 6(1)](../../public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
 
 (2) Any person who, immediately before becoming an officer or employee of the Society, is a contributor to the Government Superannuation Fund under [Part 2](../../public/1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../../public/1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 is deemed to be, for the purposes of the [Government Superannuation Fund Act 1956](../../public/1956/47-superannuation-act-1956.md#DLM446000), employed in the Government service so long as that person continues to be an officer or employee of the Society; and that Act applies to that person in all respects as if that person’s service as such an officer or employee were Government service.
 
 (3) Subject to the [Government Superannuation Fund Act 1956](../../public/1956/47-superannuation-act-1956.md#DLM446000), nothing in subclause (2) entitles any such person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
 
 (4) For the purposes of applying the [Government Superannuation Fund Act 1956](../../public/1956/47-superannuation-act-1956.md#DLM446000), in accordance with subclause (2), to a person who is in the service of the Society as an officer or employee and is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to any such person who is in the service of the Society, means the Society.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 6(1): amended, on 1 December 2014, by [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM118055"></a>
 
@@ -947,5 +953,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../../public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 [Royal Society of New Zealand Amendment Act 2012](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223800) (2012 No 1)
