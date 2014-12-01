@@ -9,9 +9,9 @@ assent: "1965-09-17"
 
 # Building Societies Act 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 17 September 1965
 
@@ -65,7 +65,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **court** means a District Court in any case where District Courts have jurisdiction under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) in relation to this Act or to building societies; and in any other case means the High Court or a Judge thereof
 
-**debt security** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
+**debt security** has the same meaning as in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013
 
 **director** includes a member of a committee of management of a society, and any other person occupying the position of director, by whatever name called
 
@@ -101,8 +101,6 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **officer**, in relation to a society, includes a director, manager, or secretary
-
-**participatory security** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
 
 **permanent society** has the meaning assigned to it by [section 10](#DLM371378)
 
@@ -143,6 +141,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2: replaced, on 1 September 1987, by [section 2](../1987/175-building-societies-amendment-act-1987.md#DLM123666) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 2(1) **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [section 5(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739911) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **appropriate District Registrar of Companies**: repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 2(1) **debt security**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **financial statements**: inserted, on 1 April 2014, by [section 5(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739911) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **financial year**: replaced, on 1 April 2014, by [section 5(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739911) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -150,6 +149,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2(1) **land**: replaced, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 2(1) **licensed auditor**: repealed, on 1 April 2014, by [section 5(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739911) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **Minister**: replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 2(1) **participatory security**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **registered audit firm**: repealed, on 1 April 2014, by [section 5(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739911) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **security**: amended, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 2(2): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
@@ -2932,9 +2932,9 @@ No shares in the capital of a company into which a society has become converted 
 
 #### 113I Preservation of rights of terminating shareholders
 
-(1) Subject to subsection (3), and notwithstanding anything to the contrary contained in any scheme for conversion in relation to a society, every person who, immediately before the conversion date, was a holder of 1 or more shares in a society which becomes converted into a company pursuant to this Part, being a share or shares that was or were to terminate at the end of a given period or on the attainment of a specified result, shall be issued with debt or participatory securities of the company into which the society becomes converted corresponding in value to, and, subject to subsection (2), carrying the same rights and liabilities as, the shares of that class held by that person in the capital of the society.
+(1) Subject to subsection (3), and notwithstanding anything to the contrary contained in any scheme for conversion in relation to a society, every person who, immediately before the conversion date, was a holder of 1 or more shares in a society which becomes converted into a company pursuant to this Part, being a share or shares that was or were to terminate at the end of a given period or on the attainment of a specified result, shall be issued with debt securities of the company into which the society becomes converted corresponding in value to, and, subject to subsection (2), carrying the same rights and liabilities as, the shares of that class held by that person in the capital of the society.
 
-(2) No debt or participatory securities issued pursuant to subsection (1) shall confer on the holder of those securities—
+(2) No debt securities issued pursuant to subsection (1) shall confer on the holder of those securities—
 
 - (a) any right to vote at any meeting of the company:
 - (b) any right to receive notice of any meeting of the company:
@@ -2954,6 +2954,8 @@ No shares in the capital of a company into which a society has become converted 
 <details><summary>Amendment history</summary>
 
 - Section 113I: inserted, on 1 September 1987, by [section 26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113I(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 113I(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 113I(2)(a): amended, on 1 July 1994, by [section 6](../1993/111-building-societies-amendment-act-1993.md#DLM327420) of the Building Societies Amendment Act 1993 (1993 No 111).
 - Section 113I(2)(b): amended, on 1 July 1994, by [section 6](../1993/111-building-societies-amendment-act-1993.md#DLM327420) of the Building Societies Amendment Act 1993 (1993 No 111).
 
@@ -2963,9 +2965,9 @@ No shares in the capital of a company into which a society has become converted 
 
 #### 113J Terms and conditions of bonus balloting securities not to be substantially different from terms and conditions of bonus balloting shares
 
-(1) Subject to subsection (2), where a scheme for conversion of any society that is to become converted into a company pursuant to this Part provides for the conversion into debt or participatory securities of any bonus balloting shares issued by the society, the terms and conditions of those debt or participatory securities shall not be substantially different from the terms and conditions of those bonus balloting shares.
+(1) Subject to subsection (2), where a scheme for conversion of any society that is to become converted into a company pursuant to this Part provides for the conversion into debt securities of any bonus balloting shares issued by the society, the terms and conditions of those debt securities shall not be substantially different from the terms and conditions of those bonus balloting shares.
 
-(2) Nothing in subsection (1) shall require the issue of any debt or participatory securities which confer on the holder of those securities—
+(2) Nothing in subsection (1) shall require the issue of any debt securities which confer on the holder of those securities—
 
 - (a) any right to vote at any meeting of the company:
 - (b) any right to receive notice of any meeting of the company:
@@ -2975,7 +2977,7 @@ No shares in the capital of a company into which a society has become converted 
 (3) Subsection (1) shall not apply to any person—
 
 - (a) who has received a notice that complies with subsection (4); and
-- (b) who has consented in writing to the conversion of that person's shares into any debt or participatory securities the terms and conditions of which are substantially different from the terms and conditions of that person's bonus balloting shares.
+- (b) who has consented in writing to the conversion of that person's shares into any debt securities the terms and conditions of which are substantially different from the terms and conditions of that person's bonus balloting shares.
 
 (4) Every notice referred to in subsection (3) shall inform the person to whom it is addressed, in sufficient detail as to enable that person to make an informed assessment as to the nature of the interests into which his or her shares may be converted,—
 
@@ -2985,8 +2987,11 @@ No shares in the capital of a company into which a society has become converted 
 <details><summary>Amendment history</summary>
 
 - Section 113J: inserted, on 1 September 1987, by [section 26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113J(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 113J(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 113J(2)(a): amended, on 1 July 1994, by [section 7](../1993/111-building-societies-amendment-act-1993.md#DLM327421) of the Building Societies Amendment Act 1993 (1993 No 111).
 - Section 113J(2)(b): amended, on 1 July 1994, by [section 7](../1993/111-building-societies-amendment-act-1993.md#DLM327421) of the Building Societies Amendment Act 1993 (1993 No 111).
+- Section 113J(3)(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -3641,7 +3646,7 @@ Building Societies Act 1962 s 110 (UK)
 
 (6) The Registrar shall give public notice of any cancellation or suspension, or any extension of a suspension, under this section and must register the cancellation, suspension, or extension of a suspension.
 
-(7) Where under this section the registration of a society is cancelled, or is suspended for a period exceeding 6 months, the society may appeal to the High Court or a Judge thereof; and on any such appeal the court or Judge, if it or he or she thinks fit just to do so, may set aside the cancellation or suspension.
+(7) Where under this section the registration of a society is cancelled, or is suspended for a period exceeding 6 months, the society may appeal to the High Court or a Judge thereof; and on any such appeal the court or Judge, if it or he or she thinks fit and just to do so, may set aside the cancellation or suspension.
 
 Building Societies Act 1962 s 113 (UK)
 
@@ -4222,6 +4227,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 5–15](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739911)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
