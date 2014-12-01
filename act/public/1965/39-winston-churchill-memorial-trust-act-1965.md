@@ -2,16 +2,16 @@
 title: "Winston Churchill Memorial Trust Act 1965"
 work: "act/public/1965/39"
 number: "1965 No 39"
-assent: "1965-10-06"
+assent: "1965-10-05"
 ---
 
 <a id="DLM373160"></a>
 
 # Winston Churchill Memorial Trust Act 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/39/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/39/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 6 October 1965
 
@@ -35,7 +35,7 @@ This Act may be cited as the Winston Churchill Memorial Trust Act 1965.
 
 #### 2 Interpretation
 
-In this Act, unless the context otherwise requires—
+In this Act, unless the context otherwise requires,—
 
 **Board** means the Winston Churchill Memorial Trust Board established by this Act
 
@@ -439,11 +439,12 @@ The Board shall establish and maintain a place or office at which notices and ot
 
 (2) The Board may pay to its officers and servants from the Board's income such salaries and allowances as it thinks fit.
 
-(3) For the purpose of providing superannuation or retiring allowances for its officers, the Board may make payments to or subsidise any superannuation scheme which is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+(3) For the purpose of providing superannuation or retiring allowances for its officers, the Board may make payments to or subsidise any retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
 
 <details><summary>Amendment history</summary>
 
 - Section 27(3): replaced, on 1 April 1991, by [section 80](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226616) of the National Provident Fund Restructuring Act 1990 (1990 No 126).
+- Section 27(3): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -504,6 +505,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
