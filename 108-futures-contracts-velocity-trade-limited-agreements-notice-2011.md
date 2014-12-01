@@ -10,9 +10,23 @@ gazetted: "2011-04-21"
 
 # Futures Contracts (Velocity Trade Limited Agreements) Notice 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/108-futures-contracts-velocity-trade-limited-agreements-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/108-futures-contracts-velocity-trade-limited-agreements-notice-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/108-futures-contracts-velocity-trade-limited-agreements-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/108/en/2011-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/108-futures-contracts-velocity-trade-limited-agreements-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/108-futures-contracts-velocity-trade-limited-agreements-notice-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/108-futures-contracts-velocity-trade-limited-agreements-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/108/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 37(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
+**Version as at:** 1 December 2014
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Futures Contracts (Velocity Trade Limited Agreements) Notice 2011: revoked, on 1 December 2014, pursuant to [section 4(1)(b)](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+Pursuant to [section 37(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
 **Notice**
 
@@ -47,7 +61,7 @@ This notice comes into force on the day after the date of its notification in th
 
 **Velocity Trade** means Velocity Trade Limited.
 
-(2) Any term or expression that is defined in the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) and used, but not defined, in this notice has the same meaning as in the Act.
+(2) Any term or expression that is defined in the Act and used, but not defined, in this notice has the same meaning as in the Act.
 
 <a id="DLM3675815"></a>
 
@@ -77,8 +91,26 @@ This notice, which comes into force on the day after the date of its notificatio
 - the declaration provides certainty in the market as, although the products have the characteristics of a futures contract, there is doubt about whether under New Zealand law various derivative products (in particular, those where the underlying asset is a company share or security) should be treated as securities, and so regulated under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or as futures contracts, and so regulated under the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md):
 - the declaration enables the products to be regulated in the same manner as futures contracts under New Zealand law.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 21 April 2011.
 
-This notice is administered by the Securities Commission.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Futures Contracts (Velocity Trade Limited Agreements) Notice 2011 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 4(1)(b)](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110)
