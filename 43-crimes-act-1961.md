@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2014-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 May 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 1 November 1961
 
@@ -5773,9 +5773,9 @@ Every one who is guilty of obtaining by deception or causing loss by deception i
 
 #### 242 False statement by promoter, etc
 
-(1) Every one is liable to imprisonment for a term not exceeding 10 years who, in respect of any body, whether incorporated or unincorporated and whether formed or intended to be formed, makes or concurs in making or publishes any false statement, whether in any prospectus, account, or otherwise, with intent—
+(1) Every one is liable to imprisonment for a term not exceeding 10 years who, in respect of any body, whether incorporated or unincorporated and whether formed or intended to be formed, makes or concurs in making or publishes any false statement with intent—
 
-- (a) to induce any person, whether ascertained or not, to subscribe to any security within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); or
+- (a) to induce any person, whether ascertained or not, to acquire any financial product within the meaning of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503); or
 - (b) to deceive or cause loss to any person, whether ascertained or not; or
 - (c) to induce any person, whether ascertained or not, to entrust or advance any property to any other person.
 
@@ -5789,6 +5789,8 @@ Every one who is guilty of obtaining by deception or causing loss by deception i
 <details><summary>Amendment history</summary>
 
 - Section 242: replaced, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 242(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 242(1)(a): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -9786,6 +9788,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 [Crimes Amendment Act 2013](../2013/27-crimes-amendment-act-2013.md#DLM5189013) (2013 No 27)
 
