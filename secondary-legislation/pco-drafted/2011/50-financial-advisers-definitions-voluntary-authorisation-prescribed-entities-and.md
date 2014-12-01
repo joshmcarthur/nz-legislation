@@ -10,9 +10,9 @@ gazetted: "2011-03-24"
 
 # Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/50/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/50/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 Anand Satyanand, Governor-General
 
@@ -110,12 +110,13 @@ These regulations come into force on 1 April 2011.
 
 **specified unit** means a unit in a specified PIE or in a fund of a specified PIE.
 
-(3) Unless the context otherwise requires, any term or expression that is defined in the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) and used, but not defined, in this regulation has the same meaning as in the Securities Act 1978 or the Securities Regulations 2009.
+(3) Unless the context otherwise requires, any term or expression that is defined in the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503) or the regulations made under that Act and used, but not defined, in this regulation has the same meaning as in that Act or those regulations.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4(2) **PIE call fund unit** paragraph (a): amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/109-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2014 (LI 2014/109).
-- Regulation 4(2)  **specified PIE** paragraph (b): amended, on 1 July 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/212-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2011 (SR 2011/212).
+- Regulation 4(2) **specified PIE** paragraph (b): amended, on 1 July 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/212-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2011 (SR 2011/212).
+- Regulation 4(3): replaced, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -128,25 +129,14 @@ These regulations come into force on 1 April 2011.
 - (a) a pure risk contract of insurance; or
 - (b) a life insurance policy (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978) issued before 1 January 2009.
 
-(2) In subclause (1), **pure risk contract of insurance** means a contract of insurance—
+(2) In subclause (1), **pure risk contract of insurance** has the meaning set out in [section 9(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090921) of the Financial Markets Conduct Act 2013.
 
-- (a) for the payment of money on the happening of a contingency not dependent on the continuance of human life; and
-- (b) that does not, and never will, have a value on its cancellation or surrender that is greater than the value of—
-  - (i) an unexpired premium relating to a period after the date of cancellation or surrender; or
-  - (ii) the sum of the premiums paid to the insurer.
-
-(3) Subclause (2)(b)(ii) is revoked on the close of 30 June 2016.
-
-2016-07-01
-
-[Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Regulations 2011](#DLM3598400)
-
-Regulation 5(2)(b)(ii) and regulation 7B are revoked on the close of 30 June 2016.
+(3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5(2): substituted, on 1 July 2011, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/212-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2011 (SR 2011/212).
-- Regulation 5(3): added, on 1 July 2011, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/212-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2011 (SR 2011/212).
+- Regulation 5(2): replaced, on 1 December 2014, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/330-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations (No 2) 2014 (LI 2014/330).
+- Regulation 5(3): revoked, on 1 December 2014, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/330-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations (No 2) 2014 (LI 2014/330).
 
 </details>
 
@@ -169,8 +159,8 @@ Regulation 5(2)(b)(ii) and regulation 7B are revoked on the close of 30 June 201
 
 (2) In subclause (1), a person is an **associated person** of a scheme promoter if that person and the scheme promoter are—
 
-- (a) associated persons within the description of that term in [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 (whether or not that Act otherwise applies to those persons); or
-- (b) related bodies corporate within the description of that term in [section 5B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 (whether or not that Act otherwise applies to those bodies corporate); or
+- (a) associated persons within the meaning of [section 12(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090933) of the Financial Markets Conduct Act 2013 (whether or not that Act otherwise applies to those persons); or
+- (b) related bodies corporate within the meaning of [section 12(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090933) of the Financial Markets Conduct Act 2013 (whether or not that Act otherwise applies to those bodies corporate); or
 - (c) persons who are partners to whom the [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139100) applies; or
 - (d) parties to an agreement, arrangement, or understanding (whether express or implied), whether or not legally enforceable, under which the person acts for, with, or for the benefit of (whether directly or indirectly) the scheme promoter.
 
@@ -185,18 +175,24 @@ Regulation 5(2)(b)(ii) and regulation 7B are revoked on the close of 30 June 201
 - (a) a person who is instrumental in the formulation of the land investment product; and
 - (b) where a body corporate is a scheme promoter, every person who is a director of that body corporate.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2)(a): replaced, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Regulation 6(2)(b): replaced, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
 <a id="DLM3598437"></a>
 
 #### 7 FSCU share is category 2 product
 
-(1) For the purposes of paragraph (k) of the definition of category 2 product in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act, an FSCU share is a category 2 product.
+<details><summary>Amendment history</summary>
 
-(2) In subclause (1), **FSCU share** means a share referred to in [section 107](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60804) of the Friendly Societies and Credit Unions Act 1982, and issued by a credit union, under which—
+- Regulation 7: revoked, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-- (a) the member has a right to demand repayment of the value of the share in full at any time; and
-- (b) the credit union has an obligation to repay the value of the share in full in accordance with [section 107(4)](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60804) of the Friendly Societies and Credit Unions Act 1982; and
-- (c) the rate of dividend or interest payable or any other benefit provided does not alter as a result of the demand being made; and
-- (d) no fee or other amount is payable as a result of the principal sum not having been held by the credit union for a particular period of time.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM5271915"></a>
 
@@ -255,7 +251,7 @@ For the purposes of paragraph (k) of the definition of category 2 product in [se
 - (c) *\[Revoked\]*
 - (d) no fee or other amount is payable as a result of the amount demanded not having been held by the issuer for a particular period of time.
 
-(3) Paragraphs (a) to (d) of subclause (2) may, in the case of a specified unit, be subject to the rights and requirements set out in paragraph (a)(i) to (viii) of the definition of PIE call fund unit in [regulation 4(2)](#DLM3598411) to the extent that they are described in the investment statement for the specified units.
+(3) Paragraphs (a) to (d) of subclause (2) may, in the case of a specified unit, be subject to the rights and requirements set out in paragraph (a)(i) to (viii) of the definition of PIE call fund unit in [regulation 4(2)](#DLM3598411) to the extent that they are described in the investment statement or terms of issue for the specified units.
 
 (4) This regulation is revoked on the close of 30 June 2016.
 
@@ -263,6 +259,7 @@ For the purposes of paragraph (k) of the definition of category 2 product in [se
 
 - Regulation 7B: inserted, on 1 July 2011, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/212-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2011 (SR 2011/212).
 - Regulation 7B(2)(c): revoked, on 1 April 2014, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/109-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2014 (LI 2014/109).
+- Regulation 7B(3): amended, on 1 December 2014, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/330-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations (No 2) 2014 (LI 2014/330).
 
 </details>
 
@@ -333,10 +330,20 @@ Cases specified for the purposes of [section 55(1)(d)](https://github.com/joshmc
 
 (1) A body corporate is exempt from the application of the Act in respect of a relevant service provided to an employee of—
 
-- (a) a related body corporate; or
+- (a) a related entity; or
 - (b) a limited partnership if the body corporate and the general partner are related bodies corporate.
 
 (2) For the purposes of subclause (1), **relevant service** (which is defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act) is limited to a service provided in connection with a financial product made available through an employee's workplace.
+
+(3) In this regulation, a body corporate is **related** to an entity or another body corporate if it is related to it within the meaning of [section 12(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090933) of the Financial Markets Conduct Act 2013, where, if subclause (1)(a) applies, a reference to “another body corporate” is taken to be a reference to “an entity”.
+
+(4) In this regulation, **entity** has the meaning given in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: replaced, on 1 December 2014, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/330-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations (No 2) 2014 (LI 2014/330).
+
+</details>
 
 <a id="DLM3910725"></a>
 
@@ -378,7 +385,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations (No 2) 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/330-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) (LI 2014/330)
+
 [Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/109-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) (LI 2014/109)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 [Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/241-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) (SR 2013/241)
 
