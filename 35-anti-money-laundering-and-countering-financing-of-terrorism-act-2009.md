@@ -9,15 +9,15 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 December 2014
 
 **Assent:** 16 October 2009
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -195,7 +195,7 @@ In this Act, unless the context otherwise requires,—
   - (ii) through which a facility holder may conduct 2 or more transactions; and
 - (b) without limiting paragraph (a), includes—
   - (i) a life insurance policy:
-  - (ii) membership of a superannuation scheme:
+  - (ii) membership of a superannuation scheme, workplace savings scheme, or KiwiSaver scheme:
   - (iii) the provision, by a reporting entity, of facilities for safe custody, including (without limitation) a safety deposit box:
   - (iv) an account or arrangement declared by regulations to be a facility for the purposes of this Act; but
 - (c) excludes an account or arrangement declared by regulations not to be a facility for the purposes of this Act
@@ -204,7 +204,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) means the person in whose name the facility is established; or
 - (b) if that facility is a life insurance policy, means any person who for the time being is the legal holder of that policy; or
-- (c) if that facility consists of membership of a superannuation scheme, means any person who is a member of the scheme within the meaning of member in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989
+- (c) if that facility consists of membership of a superannuation scheme, workplace savings scheme, or KiwiSaver scheme, means the product holder of the managed investment product in the scheme (within the meanings of product holder and managed investment product in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013)
 
 **financial institution**—
 
@@ -246,6 +246,8 @@ In this Act, unless the context otherwise requires,—
 **individual** means a natural person, other than a deceased natural person
 
 **intermediary institution**, in relation to a wire transfer, is a person that participates in a transfer of funds that takes place through more than 1 institution but is not an ordering institution or a beneficiary institution
+
+**KiwiSaver scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **law enforcement purposes** means—
 
@@ -334,6 +336,8 @@ In this Act, unless the context otherwise requires,—
 
 **shell bank** has the meaning set out in [section 39(2)](#DLM2140887)
 
+**superannuation scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
 **suspicious property report** has the same meaning as in [section 4(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152400) of the Terrorism Suppression Act 2002
 
 **suspicious transaction report** means a report made under [section 40](#DLM2140892)
@@ -365,12 +369,19 @@ In this Act, unless the context otherwise requires,—
   - (ii) credit and debit card transactions if the credit or debit card number accompanies the transaction; and
   - (iii) any other transfer or transaction or class of transfers or transactions declared by regulations not to be a wire transfer for the purposes of this Act.
 
+**workplace savings scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
 <details><summary>Amendment history</summary>
 
 - Section 5 **designated business group** paragraph (d)(v): amended, on 12 December 2012, by [section 4](../2012/98-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2012.md#DLM4989301) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
+- Section 5 **facility** paragraph (b)(ii): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 **facility holder** paragraph (c): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **financial institution** paragraph (a)(xii): substituted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 5 **government agency** paragraph (d): replaced, on 5 December 2013, by [section 4](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621507) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
+- Section 5 **KiwiSaver scheme**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **life insurance policy**: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5 **superannuation scheme**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 **workplace savings scheme**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -548,7 +559,7 @@ A reporting entity must also obtain—
 
 (2) The following are customers for the purposes of subsection (1):
 
-- (a) a company that is listed on an exchange registered under [Part 2B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988:
+- (a) a listed issuer (within the meaning of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503)) that is the issuer of quoted voting products (within the meaning of that Act):
 - (b) a government department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
 - (c) a local authority as defined in [section 5](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002:
 - (d) the New Zealand Police:
@@ -565,6 +576,7 @@ A reporting entity must also obtain—
 <details><summary>Amendment history</summary>
 
 - Section 18(1)(c): amended, on 5 December 2013, by [section 6](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621510) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
+- Section 18(2)(a): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1114,8 +1126,15 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
   - (iii) the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400):
   - (iv) the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496):
   - (v) the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
-  - (vi) the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
-  - (vii) the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md).
+  - (vi) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503).
+  - (vii) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 48(b)(vi): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 48(b)(vii): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM2140903"></a>
 
@@ -2365,8 +2384,15 @@ In this subpart, unless the context otherwise requires,—
 (1) The AML/CFT supervisors are as follows:
 
 - (a) for registered banks, life insurers, and non-bank deposit takers, the Reserve Bank of New Zealand (**Reserve Bank**) is the relevant AML/CFT supervisor:
-- (b) for issuers of securities, trustee companies, futures dealers, collective investment schemes, brokers, and financial advisers, the Financial Markets Authority is the relevant AML/CFT supervisor:
+- (b) for persons referred to in subsection (1A) (other than banks, life insurers, and non-bank deposit takers), the Financial Markets Authority is the relevant AML/CFT supervisor:
 - (c) for casinos, non-deposit-taking lenders, money changers, and other reporting entities that are not covered by paragraph (a) or (b), the Department of Internal Affairs is the relevant AML/CFT supervisor.
+
+(1A) For the purposes of subsection (1)(b), the persons are any of the following:
+
+- (a) persons registered, or required to be registered, under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) by virtue of providing any of the services referred to in—
+  - (i) [section 5(1)(a), (ab), (d), or (i) to (id)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of that Act; or
+  - (ii) [section 5(1)(k)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of that Act (but only to the extent that it relates to the service of trading in financial products on behalf of other persons):
+- (b) statutory supervisors within the meaning of [section 5](../2003/112-retirement-villages-act-2003.md#DLM220373) of the Retirement Villages Act 2003.
 
 (2) If the products or services provided by a particular reporting entity are covered by more than 1 AML/CFT supervisor,—
 
@@ -2385,7 +2411,8 @@ In this subpart, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 130(1)(a): amended, on 5 December 2013, by [section 9](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621513) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
-- Section 130(1)(b): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 130(1)(b): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 130(1A): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2505,9 +2532,9 @@ The functions of an AML/CFT supervisor are to—
 
 (3) The Reserve Bank may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under this Act as an AML/CFT supervisor for the purpose of exercising its powers or performing its functions and duties under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363).
 
-(4) The Financial Markets Authority may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), and the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) for the purpose of exercising its powers or performing its functions and duties under this Act as an AML/CFT supervisor.
+(4) The Financial Markets Authority may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), and the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) for the purpose of exercising its powers or performing its functions and duties under this Act as an AML/CFT supervisor.
 
-(5) The Financial Markets Authority may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under this Act as an AML/CFT supervisor for the purpose of exercising its powers or performing its functions and duties under the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), and the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md).
+(5) The Financial Markets Authority may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under this Act as an AML/CFT supervisor for the purpose of exercising its powers or performing its functions and duties under the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), and the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md).
 
 (6) The Department of Internal Affairs may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) for the purpose of exercising its powers or performing its functions and duties under this Act as an AML/CFT supervisor.
 
@@ -2516,7 +2543,9 @@ The functions of an AML/CFT supervisor are to—
 <details><summary>Amendment history</summary>
 
 - Section 137(4): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 137(4): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 137(5): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 137(5): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2551,13 +2580,15 @@ The Commissioner, the New Zealand Customs Service, or an AML/CFT supervisor may 
 - (h) the [New Zealand Security Intelligence Service Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md):
 - (i) the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md):
 - (j) the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
-- (k) the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
-- (l) the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md):
+- (k) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
+- (l) *\[Repealed\]*
 - (m) the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490).
 
 <details><summary>Amendment history</summary>
 
 - Section 140(2)(da): inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 140(2)(k): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 140(2)(l): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2805,13 +2836,25 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013](../../../secondary-legislation/pco-drafted/2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211162) [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013](../../../secondary-legislation/pco-drafted/2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211350)
 
-Any regulation made under section 54 expire on the day that is 5 years after the date on which regulation come into force.
+Any regulation made under section 154 expires on the day that is 5 years after the date on which regulation come into force.
 
 2019-12-02
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2014](../../../secondary-legislation/pco-drafted/2014/323-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM6287220)
 
-Any regulation made under section 154(5) expire on the day that is 5 years after the date on which regulation come into force.
+Any regulation made under section 154(5) expires on the day that is 5 years after the date on which regulation come into force.
+
+2020-10-16
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2015](../../../secondary-legislation/pco-drafted/2015/236-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#DLM6620400)
+
+Any regulation made under section 154 expires on the day that is 5 years after the date on which regulation come into force.
+
+2022-11-01
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/259-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md)
+
+Any regulation made under section 154 expires on the day that is 5 years after the date on which regulation come into force.
 
 <details><summary>Amendment history</summary>
 
@@ -3044,8 +3087,6 @@ Definition of **cash**: omit “except in Part 5 of this Act,”.
 
 > - (ba) the enforcement or intended enforcement of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009; or
 
-.
-
 <a id="DLM2141087"></a>
 
 #### Criminal Proceeds (Recovery) Act 2009 (2009 No 8)
@@ -3053,8 +3094,6 @@ Definition of **cash**: omit “except in Part 5 of this Act,”.
 Definition of **financial institution** in [section 5(1)](8-criminal-proceeds-recovery-act-2009.md#DLM1451012): repeal and substitute:
 
 > **financial institution** means either a person within the meaning of financial institution as defined in section 3 of the Financial Transactions Reporting Act 1996 or as defined in section 5 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009
-
-.
 
 <a id="DLM2141091"></a>
 
@@ -3064,13 +3103,9 @@ Definition of **financial institution** in [section 5(1)](8-criminal-proceeds-re
 
 > - (ii) subpart 6 of Part 2 and sections 114 and 115 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009; and
 
-.
-
 [Section 166C(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md): insert after paragraph (b):
 
 > - (ba) Anti-Money Laundering and Countering Financing of Terrorism Act 2009:
-
-.
 
 <a id="DLM2141092"></a>
 
@@ -3084,37 +3119,25 @@ Paragraph (b) of the Long Title: repeal.
 
 > - (ia) that the transaction or proposed transaction is or may be relevant to the enforcement of the Terrorism Suppression Act 2002; or
 
-.
-
 [Section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md): insert after paragraph (a):
 
 > - (ab) that the transaction or proposed transaction is or may be relevant to the enforcement of the Terrorism Suppression Act 2002; or
-
-.
 
 [Section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md): insert after paragraph (a):
 
 > - (ab) the enforcement of the Terrorism Suppression Act 2002:
 
-.
-
 [Section 22(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md): insert after subparagraph (i):
 
 > - (ia) that the transaction or proposed transaction is or may be relevant to the enforcement of the Terrorism Suppression Act 2002; or
-
-.
 
 [Section 24(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md): insert after subparagraph (i):
 
 > - (ia) that the transaction or proposed transaction is or may be relevant to the enforcement of the Terrorism Suppression Act 2002; or
 
-.
-
 Section 28: insert after paragraph (d):
 
 > - (da) the enforcement of the Terrorism Suppression Act 2002:
-
-.
 
 [Section 56(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md): omit “Parts 2 and 5 of this Act” and substitute “Part 2”.
 
@@ -3126,8 +3149,6 @@ Section 28: insert after paragraph (d):
 
 > - (ba) the enforcement or intended enforcement of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009; or
 
-.
-
 <a id="DLM2141095"></a>
 
 #### Mutual Assistance in Criminal Matters Act 1992 (1992 No 86)
@@ -3135,8 +3156,6 @@ Section 28: insert after paragraph (d):
 Definition of **financial institution** in [section 2(1)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273063): repeal and substitute:
 
 > **financial institution** means either a person within the meaning of financial institution as defined in section 3 of the Financial Transactions Reporting Act 1996 or as defined in section 5 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009
-
-.
 
 <a id="DLM2441200"></a>
 
@@ -3179,13 +3198,9 @@ Section 47A(1)(a): insert after subparagraph (i):
 
 > - (ia) subpart 6 of Part 2 and sections 114 and 115 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009; or
 
-.
-
 [Section 47C(5)](../2002/34-terrorism-suppression-act-2002.md#DLM153305): insert after paragraph (a):
 
 > - (ab) Anti-Money Laundering and Countering Financing of Terrorism Act 2009:
-
-.
 
 [Schedule 5](../2002/34-terrorism-suppression-act-2002.md#DLM154177): insert “or reporting entity” after “financial institution” in each place where it appears.
 
@@ -3205,7 +3220,7 @@ This is a reprint of the Anti-Money Laundering and Countering Financing of Terro
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -3214,6 +3229,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621500) (2013 No 106)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
