@@ -9,9 +9,9 @@ assent: "2001-09-26"
 
 # Dairy Industry Restructuring Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 26 September 2001
 
@@ -218,11 +218,11 @@ The purpose of this Act is to—
 
 **LIC board** means the board of directors of LIC
 
-**listed** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
+**licensed market** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **marae** includes the area of land on which all buildings such as wharenui (meeting houses), wharekai (dining rooms), ablution blocks, and any other associated buildings are situated
 
-**market maker in co-operative shares** means a person who is continuously active in making bids and offers on co-operative shares on the registered market on which those shares are listed during the periods that the registered market is in operation
+**market maker in co-operative shares** means a person who is continuously active in making bids and offers on co-operative shares on the licensed market on which those shares are quoted during the periods that the licensed market is in operation
 
 **milk price manual** means the manual that must be maintained by new co-op under [section 150F](#DLM4640158)
 
@@ -267,7 +267,7 @@ The purpose of this Act is to—
 - (a) the European Communities, the United States of America, and the Dominican Republic, a period of 12 months beginning on 1 January and ending on 31 December; and
 - (b) Japan, a period of 12 months beginning on 1 April and ending on 31 March in the following year
 
-**registered market** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
+**quoted** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **relative**, in relation to any person, means—
 
@@ -279,7 +279,7 @@ The purpose of this Act is to—
 - (f) a grandparent of that person:
 - (g) a parent, step-parent, brother, or sister, including a stepbrother or stepsister, of that person's spouse, civil union partner, or de facto partner
 
-**relevant interest** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
+**relevant interest** has the same meaning as in [sections 235 to 238](../2013/69-financial-markets-conduct-act-2013.md#DLM4091299) of the Financial Markets Conduct Act 2013
 
 **season** means a period of 12 months beginning on 1 June in a year and ending on 31 May in the following year
 
@@ -295,7 +295,7 @@ The purpose of this Act is to—
 
 **tariff quota** includes trade restrictions with similar effect to a tariff quota
 
-**trade** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, and for the avoidance of doubt includes exchange
+**trade** has the same meaning as in [section 241(3)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091310) of the Financial Markets Conduct Act 2013, and for the avoidance of doubt includes exchange
 
 **transacting shareholder** has the meaning given by [section 4](../1996/24-co-operative-companies-act-1996.md#DLM376828) of the Co-operative Companies Act 1996
 
@@ -304,7 +304,7 @@ The purpose of this Act is to—
 (2) A person is an **associated person** of another person if—
 
 - (a) they are both bodies corporate and they consist substantially of the same members or shareholders or are under the control of the same persons; or
-- (b) either of them has the power, directly or indirectly, to exercise, or control the exercise of, the rights to vote attached to 25% or more of the voting securities of the other; or
+- (b) either of them has the power, directly or indirectly, to exercise, or control the exercise of, the rights to vote attached to 25% or more of the voting products (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) of the other; or
 - (c) one is a director of the other; or
 - (d) either of them is able, directly or indirectly, to exert a substantial degree of influence over the activities of the other.
 
@@ -326,9 +326,10 @@ The purpose of this Act is to—
 - Section 5(1) **initial licence**: amended, on 15 December 2007, by [section 4(5)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) **interim licence**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) **interim period**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
-- Section 5(1) **listed**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 5(1) **market maker in co-operative shares**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 5(1) **licensed market**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1) **listed**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) **marae**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **market maker in co-operative shares**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) **milk price manual**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) **milksolids**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) **Ministry**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
@@ -340,12 +341,14 @@ The purpose of this Act is to—
 - Section 5(1) **peak notes**: repealed, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) **person eligible to hold an export licence**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) **publicly available**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 5(1) **registered market**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 5(1) **quoted**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1) **registered market**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) **relative**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 5(1) **relevant interest**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 5(1) **relevant interest**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) **specified subpart 5 provisions**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 5(1) **trade**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 5(1) **trade**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) **quota year**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(2)(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1772,7 +1775,7 @@ The intention of this subpart is to promote the following principles:
 
 (5) [Sections 106 to 109](#DLM109199) regulate the supply of milk to new co-op.
 
-(5A) [Sections 109A to 109J](#DLM4639265) provide for the disapplication of specified provisions in this subpart (being provisions that relate to the requirement for new co-op to issue and accept the surrender of co-operative shares) if there is in place a regime for trading co–operative shares on a registered market and there is established a fund (the new co-op fund) the securities of which are listed on a registered market.
+(5A) [Sections 109A to 109J](#DLM4639265) provide for the disapplication of specified provisions in this subpart (being provisions that relate to the requirement for new co-op to issue and accept the surrender of co-operative shares) if there is in place a regime for trading co-operative shares on a licensed market and there is established a fund (the new co-op fund) the securities of which are quoted on a licensed market.
 
 (5B) [Sections 109K to 109M](#DLM4639276) regulate the conduct of new co-op in relation to the trading of co-operative shares and the functioning of the new co-op fund.
 
@@ -1796,6 +1799,7 @@ The intention of this subpart is to promote the following principles:
 <details><summary>Amendment history</summary>
 
 - Section 72(5A): inserted, on 27 July 2012, by [section 5](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371945) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 72(5A): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 72(5B): inserted, on 27 July 2012, by [section 5](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371945) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 72(6): repealed, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
@@ -2371,16 +2375,13 @@ If new co-op accepts a notice of withdrawal from a shareholding farmer outside a
 
 (3) New co-op may not issue capital notes under [section 101](#DLM109186) if,—
 
-- (a) during the month immediately before the capital notes are to be issued, capital notes that are the same as the capital notes to be issued were not traded through a registered exchange’s securities market (within the meaning of section 2(1) of the Securities Markets Act 1988); or
-- (b) capital notes that are the same as the capital notes to be issued have not been listed continuously on that registered exchange’s securities market for 6 months or more.
+- (a) during the month immediately before the capital notes are to be issued, capital notes of the same class as the capital notes to be issued have not been traded on a licensed market; or
+- (b) capital notes of the same class as the capital notes to be issued have not been quoted continuously on the licensed market for 6 months or more.
 
 <details><summary>Amendment history</summary>
 
 - Section 102: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
-- Section 102(3)(a): amended, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 102(3)(a): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
-- Section 102(3)(b): amended, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 102(3)(b): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 102(3): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2473,11 +2474,18 @@ New co-op must ensure that redeemable preference shares issued by it under [sect
 - (a) are the same as the terms that apply to a shareholding farmer in the same circumstances; or
 - (b) differ from the terms that apply to a shareholding farmer in different circumstances only to reflect the different circumstances.
 
-(2) New co-op must ensure that the terms and effect of securities offered or issued in new co-op are the same for new entrants as for shareholding farmers.
+(2) New co-op must ensure that the terms and effect of financial products offered or issued in new co-op are the same for new entrants as for shareholding farmers.
 
-(3) In this section, **securities** has the same meaning as in [section 2D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
+(3) In this section, **financial products** has the same meaning as in [section 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4090909) of the Financial Markets Conduct Act 2013.
 
 (4) New co-op must not treat a shareholding farmer who exercises an entitlement under this subpart any less favourably than a shareholding farmer who does not do so.
+
+<details><summary>Amendment history</summary>
+
+- Section 106(2): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 106(3): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM109501"></a>
 
@@ -2593,10 +2601,10 @@ The Minister must recommend that an Order in Council be made under [section 109B
 
 (1) The preconditions for making an Order in Council under [section 109B](#DLM4639266) are the following:
 
-- (a) co-operative shares are listed on a registered market that provides for the shares to be traded by shareholding farmers; and
+- (a) co-operative shares are quoted on a licensed market that provides for the shares to be traded by shareholding farmers; and
 - (b) there is established a fund (the new co-op fund) that satisfies the following requirements:
   - (i) the securities issued in respect of the fund (the new co-op fund securities)—
-    - (A) are listed on a registered market that provides for the securities to be traded by the public; and
+    - (A) are quoted on a licensed market that provides for the securities to be traded by the public; and
     - (B) entitle the holders of those securities to receive distributions equal to the distributions they would receive if they were holders of co-operative shares; and
   - (ii) the rules of the fund permit shareholding farmers to exchange co-operative shares for an equal number of new co-op fund securities, and vice versa; and
   - (iii) the manager of the fund has issued, or has entered into binding obligations to issue, new co-op fund securities for consideration of not less than $500 million; and
@@ -2604,12 +2612,15 @@ The Minister must recommend that an Order in Council be made under [section 109B
 
 (2) The chief executive, subject to being satisfied as to the sufficiency and authenticity of the certificate in question,—
 
-- (a) must confirm to the Minister that the precondition in subsection (1)(a) has been met if the chief executive has received from the registered exchange in question a certificate verifying the matters set out in subsection (1)(a):
+- (a) must confirm to the Minister that the precondition in subsection (1)(a) has been met if the chief executive has received from the licensed market operator in question a certificate verifying the matters set out in subsection (1)(a):
 - (b) must confirm to the Minister that the precondition in subsection (1)(b) has been met if the chief executive has received from the board of new co-op a certificate verifying the matters set out in subsection (1)(b).
 
 <details><summary>Amendment history</summary>
 
 - Section 109D: inserted, on 27 July 2012, by [section 7](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371956) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 109D(1)(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 109D(1)(b)(i)(A): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 109D(2)(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2635,8 +2646,8 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 
 (1) New co-op must without delay give written notice to the chief executive if—
 
-- (a) co-operative shares are no longer able to be traded on a registered market by shareholding farmers (other than in the case of a temporary halt in, or suspension of, trading in the shares); or
-- (b) new co-op fund securities have ceased to be listed on a registered market that provides for the securities to be traded by the public; or
+- (a) co-operative shares are no longer able to be traded on a licensed market by shareholding farmers (other than in the case of a temporary halt in, or suspension of, trading in the shares); or
+- (b) new co-op fund securities have ceased to be quoted on a licensed market that provides for the securities to be traded by the public; or
 - (c) the new co-op fund has been wound up; or
 - (d) an event occurs that creates a binding obligation to wind up the new co-op fund including, without limitation,—
   - (i) an order by a court, a regulatory body, or any other person; or
@@ -2650,6 +2661,8 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 <details><summary>Amendment history</summary>
 
 - Section 109F: inserted, on 27 July 2012, by [section 7](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371956) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 109F(1)(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 109F(1)(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 109F(3): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
@@ -2699,8 +2712,8 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 
 (2) The Minister must recommend that the order be made if the Minister is satisfied, on written confirmation from the chief executive, that—
 
-- (a) co-operative shares are no longer able to be traded on a registered market by shareholding farmers (other than in the case of a temporary halt in, or suspension of, trading in the shares); or
-- (b) new co-op fund securities have ceased to be listed on a registered market that provides for the securities to be traded by the public; or
+- (a) co-operative shares are no longer able to be traded on a licensed market by shareholding farmers (other than in the case of a temporary halt in, or suspension of, trading in the shares); or
+- (b) new co-op fund securities have ceased to be quoted on a licensed market that provides for the securities to be traded by the public; or
 - (c) the new co-op fund has been wound up; or
 - (d) an event has occurred that creates a binding obligation to wind up the new co-op fund including, without limitation,—
   - (i) an order by a court, a regulatory body, or any other person; or
@@ -2717,6 +2730,8 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 <details><summary>Amendment history</summary>
 
 - Section 109I: inserted, on 27 July 2012, by [section 7](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371956) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 109I(2)(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 109I(2)(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2726,8 +2741,8 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 
 (1) At any time while the specified subpart 5 provisions do not apply, the chief executive may give new co-op a notice that complies with subsection (2) requiring new co-op to verify in writing, with documentary proof, that—
 
-- (a) co-operative shares continue to be listed on a registered market that provides for the shares to be traded by shareholding farmers:
-- (b) new co-op fund securities continue to be listed on a registered market that provides for the securities to be traded by the public:
+- (a) co-operative shares continue to be quoted on a licensed market that provides for the shares to be traded by shareholding farmers:
+- (b) new co-op fund securities continue to be quoted on a licensed market that provides for the securities to be traded by the public:
 - (c) the new co-op fund has not been wound up:
 - (d) no event has occurred that creates a binding obligation to wind up the new co-op fund.
 
@@ -2747,6 +2762,8 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 <details><summary>Amendment history</summary>
 
 - Section 109J: inserted, on 27 July 2012, by [section 7](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371956) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 109J(1)(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 109J(1)(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 109J(4): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
@@ -2767,7 +2784,7 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 
 #### 109L New co-op's obligations in relation to market in co-operative shares and to new co-op fund
 
-(1) New co-op must ensure that there are 1 or more market makers in co-operative shares operating during the periods of operation of the registered market on which the co-operative shares are listed.
+(1) New co-op must ensure that there are 1 or more market makers in co-operative shares operating during the periods of operation of the licensed market on which the co-operative shares are quoted.
 
 (2) New co-op must ensure that the holders of new co-op fund securities have the following rights:
 
@@ -2779,6 +2796,7 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 <details><summary>Amendment history</summary>
 
 - Section 109L: inserted, on 27 July 2012, by [section 7](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371956) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 109L(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2974,12 +2992,13 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 - (b) prescribe when and how the information must be published; and
 - (c) prescribe the form of statutory declaration and who must provide it under [section 117(4)](#DLM109521).
 
-(2) Disclosure of information required by regulations made under subsection (1) is not an offer nor an advertisement under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
+(2) Nothing in [Part 3](../2013/69-financial-markets-conduct-act-2013.md#DLM4090967) of the Financial Markets Conduct Act 2013 applies to the disclosure of information required by regulations made under subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section 116(1)(a)(ii): repealed, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 116(1)(a)(iii): repealed, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 116(2): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -4362,7 +4381,7 @@ For the avoidance of doubt,—
 
 (5) New co-op fund securities acquired under this section are required to be exchanged for co-operative shares immediately on acquisition if the number of new co-op fund securities acquired, when aggregated with other new co-op fund securities and co-operative shares held by new co-op at the time of the acquisition, exceeds 5% of all co-operative shares issued by new co-op, excluding any co-operative shares deemed to be cancelled under [section 66(1)](../1993/105-companies-act-1993.md#DLM320196) of the Companies Act 1993 or [section 161C(3)](#DLM4642783).
 
-(6) Within 10 working days after the acquisition of new co-op fund securities, the board of new co-op must ensure that notice of the acquisition is delivered to each registered market on which co-operative shares are listed.
+(6) Within 10 working days after the acquisition of new co-op fund securities, the board of new co-op must ensure that notice of the acquisition is delivered to each licensed market on which co-operative shares are quoted.
 
 (7) If the board of new co-op fails to comply with subsection (6), every director of new co-op commits an offence as if the board of new co-op had failed to comply with [section 58(3)](../1993/105-companies-act-1993.md#DLM320179) of the Companies Act 1993.
 
@@ -4405,7 +4424,7 @@ For the avoidance of doubt,—
   - (i) [section 61(1), (4), and (8)](#DLM109134):
   - (ii) [section 63(1)(b) and (c)](#DLM109137):
   - (iii) [section 63(5)](#DLM109137) (except paragraph (c)):
-  - (iv) [section 63(8):](#DLM109137)
+  - (iv) [section 63(8)](#DLM109137)
   - (v) [section 65(1)(a)(i)](#DLM109139):
   - (vi) [section 65(2A)](#DLM109139):
 - (i) a reference to a shareholder in the following provisions were a reference to a shareholder of new co-op and a holder of new co-op fund securities:
@@ -4415,14 +4434,17 @@ For the avoidance of doubt,—
 - (k) “Without limiting [sections 60](#DLM109133) and [61](#DLM109134),” were inserted at the beginning of [sections 63(1)](#DLM109137) and [65(1)](#DLM109139):
 - (l) the first reference to the board of the company in [section 65(1)](#DLM109139) were a reference to new co-op and the subsequent reference to it in that section were a reference to the board of new co-op:
 - (m) “from its shareholders” in [section 65(1)](#DLM109139) were deleted:
-- (n) the reference in [section 65(2)](#DLM109139) to each stock exchange on which the shares of the company are listed were a reference to each registered market on which co-operative shares are listed and each registered market on which new co-op fund securities are listed:
+- (n) the reference in [section 65(2)](#DLM109139) to each stock exchange on which the shares of the company are listed were a reference to each licensed market on which co-operative shares are quoted and each licensed market on which new co-op fund securities are quoted:
 - (o) “in the same class” in [section 65(1)(b)](#DLM109139) were deleted:
 - (p) “its” in [section 67(1)](#DLM109141) were deleted:
-- (q) a reference to stock exchange were a reference to registered market.
+- (q) a reference to stock exchange were a reference to licensed market.
 
 <details><summary>Amendment history</summary>
 
 - Section 161B: inserted, on 27 July 2012, by [section 16](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372006) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 161B(6): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 161B(8)(n): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 161B(8)(q): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -4459,7 +4481,7 @@ For the avoidance of doubt,—
 (1) New co-op may give financial assistance for the purpose of, or in connection with, the purchase of a co-operative share if—
 
 - (a) the financial assistance is given in relation to the establishment and operation of—
-  - (i) the registered market on which co-operative shares are able to be traded by shareholding farmers; or
+  - (i) the licensed market on which co-operative shares are able to be traded by shareholding farmers; or
   - (ii) the new co-op fund; and
 - (b) the financial assistance is given to any of the following:
   - (i) a custodian of co-operative shares:
@@ -4480,6 +4502,7 @@ For the avoidance of doubt,—
 <details><summary>Amendment history</summary>
 
 - Section 161D: inserted, on 27 July 2012, by [section 16](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372006) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 161D(1)(a)(i): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -5275,6 +5298,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
+
 Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
@@ -5291,8 +5316,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 
 [Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010](../2010/11-dairy-industry-restructuring-raw-milk-pricing-methods-act-2010.md#DLM2477300) (2010 No 11)
 
-Securities Markets Amendment Act 2009 (2009 No 54): [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md)
-
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
 [Dairy Industry Restructuring Amendment Act 2007](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062940) (2007 No 107)
@@ -5306,7 +5329,5 @@ Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-
 Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 Supreme Court Act 2003 (2003 No 53): [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
-
-Securities Markets Amendment Act 2002 (2002 No 44): [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md)
 
 Dairy Industry Restructuring Act 2001 (2001 No 51): [section 109A](#DLM4639265)
