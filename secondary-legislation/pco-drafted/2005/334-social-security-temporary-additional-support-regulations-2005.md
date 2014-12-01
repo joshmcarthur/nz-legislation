@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Social Security (Temporary Additional Support) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 Silvia Cartwright, Governor-General
 
@@ -390,7 +390,7 @@ In these regulations, unless the context otherwise requires,—
 
 **net value**, in relation to a member’s interest, means the value of the member’s interest once any other appropriate debits and credits have been made to account for things like fees, permitted withdrawals or permitted proposed withdrawals, and positive and negative returns
 
-**non-KiwiSaver scheme** means a scheme that is not a KiwiSaver scheme, but is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
+**non-KiwiSaver scheme** means a scheme that is registered as a superannuation scheme under [subpart 2 of Part 4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091105) of the Financial Markets Conduct Act 2013
 
 **permitted**, in relation to a withdrawal or proposed withdrawal, means that the withdrawal is, or the proposed withdrawal if it were provided would be, permitted under the provisions of the scheme
 
@@ -410,7 +410,7 @@ In these regulations, unless the context otherwise requires,—
     - (B) any employment covered by the scheme; and
 - (b) may, but need not, be, or be accompanied by another provision of the scheme that is, a standard withdrawals or transfer clause
 
-**scheme** means a superannuation scheme (for example, a KiwiSaver scheme or a non-KiwiSaver scheme)
+**scheme** means a retirement scheme within the meaning of [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013 (for example, a KiwiSaver scheme or a non-KiwiSaver scheme)
 
 **specified non-KiwiSaver scheme** means a non-KiwiSaver scheme the provisions of which include a qualifying lock-in clause
 
@@ -429,6 +429,8 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 8B: inserted, on 1 May 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/70-social-security-temporary-additional-support-amendment-regulations-no-2-2008.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2008 (SR 2008/70).
+- Regulation 8B(5) **non-KiwiSaver scheme**: replaced, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Regulation 8B(5) **scheme**: replaced, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1075,6 +1077,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 [Social Security (Temporary Additional Support) Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/40-social-security-temporary-additional-support-amendment-regulations-2014.md) (LI 2014/40)
 
