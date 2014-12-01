@@ -9,9 +9,9 @@ assent: "2011-09-19"
 
 # Local Government Borrowing Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/77-local-government-borrowing-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/77-local-government-borrowing-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/77-local-government-borrowing-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/77/en/2014-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/77-local-government-borrowing-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/77-local-government-borrowing-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/77-local-government-borrowing-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/77/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 19 September 2011
 
@@ -104,13 +104,25 @@ The Funding Agency is not an NBDT (a non-bank deposit taker) for the purposes of
 
 </details>
 
-### Application of Securities Act 1978
+### Application of Financial Markets Conduct Act 2013
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM3620722"></a>
 
-#### 8 Securities Act 1978 applies to Funding Agency as if it were local authority
+#### 8 Financial Markets Conduct Act 2013 applies to Funding Agency as if it were local authority
 
-The [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) applies to the Funding Agency as if it were a local authority.
+The [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) applies to the Funding Agency as if it were a local authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 8: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 ### Application of Local Government Act 2002
 
@@ -229,3 +241,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Non-bank Deposit Takers Act 2013 (2013 No 104): [section 92(2)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
