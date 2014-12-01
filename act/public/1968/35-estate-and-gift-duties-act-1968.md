@@ -2,16 +2,16 @@
 title: "Estate and Gift Duties Act 1968"
 work: "act/public/1968/35"
 number: "1968 No 35"
-assent: "1968-11-25"
+assent: "1968-11-24"
 ---
 
 <a id="DLM385591"></a>
 
 # Estate and Gift Duties Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 25 November 1968
 
@@ -61,7 +61,9 @@ An Act to consolidate and amend the law relating to estate duty and gift duty
 
 - (a) any fund, plan, or scheme under the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) or the National Provident Fund Act 1950:
 - (b) any fund, plan, or scheme established for the purpose of providing superannuation benefits, or death benefits, or superannuation and death benefits, in respect of the employees of an employer or any class or classes of those employees:
-- (c) any superannuation fund established for the benefit of contributors thereto otherwise than as employees of any employer, and  registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md):
+- (c) any registered scheme within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013 that—
+  - (i) is a superannuation scheme, workplace savings scheme, or KiwiSaver scheme within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013; and
+  - (ii) is established for the benefit of contributors to the scheme otherwise than as employees of any employer
 - (d) *\[Repealed\]*
 
 **interest on gift duty** means interest payable in accordance with [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 on unpaid or overpaid gift duty
@@ -95,7 +97,7 @@ but does not include a disclaimer of an interest under a disposition made *inter
 
 - (a) any person becoming entitled to any beneficial interest under a gift; or
 - (b) any person to whom property passes under a gift to be held for the purpose of creating a charitable trust, or for the establishment of any society or institution exclusively for charitable purposes, or to aid any such trust, society, or institution; or
-- (c) any trust, society, or institution which receives a gift—
+- (c) any trust, society, or institution which receives a gift;—
 
 and includes a body corporate and, unless the context otherwise requires, the administrator of a deceased donee
 
@@ -124,7 +126,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 provided that where the consideration in money or money's worth is inadequate, the contract shall be deemed to be voluntary to the extent of that inadequacy only.
 
-(3) For the purposes of this Act—
+(3) For the purposes of this Act,—
 
 - (a) persons are connected by blood relationship if within the fourth degree of relationship:
 - (b) persons are connected by marriage, civil union or de facto relationship if one is in a marriage, civil union or de facto relationship with the other or with a person who is connected by blood relationship to the other:
@@ -144,8 +146,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 - Section 2(1) **foreign assets**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
 - Section 2(1) **general power of appointment**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
 - Section 2(1) **group superannuation scheme** paragraph (a): amended, on 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Section 2(1) **group superannuation scheme** paragraph (c): amended, on 1 April 1990, by section 32(3) of the Superannuation Schemes Act 1989 (1989 No 10).
-- Section 2(1) **group superannuation scheme** paragraph (c): amended, on 22 March 1989, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (1989 No 10).
+- Section 2(1) **group superannuation scheme** paragraph (c): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **group superannuation scheme** paragraph (d): repealed, on 6 August 1976, by section 11(3) of the Superannuation Schemes Act 1976 (1976 No 3).
 - Section 2(1) **infant child of the deceased**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
 - Section 2(1) **interest on gift duty**: inserted, on 26 July 1996, by [section 2(1)](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393714) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
@@ -1101,10 +1102,7 @@ Subject to this Act, a duty (in this Act referred to as gift duty) shall be paya
 
 Gift duty shall be charged and assessed on each dutiable gift in accordance with the following formula:
 
-|  |  |
-| --- | --- |
-| a | × c |
-| b |  |
+(a ÷ b) × c
 
 where—
 
@@ -1297,7 +1295,7 @@ For gift duty purposes, and subject to [sections 68 to 70](#DLM386788), the valu
 
 #### 68D Valuation of debt due to donor or controlled company
 
-(1) In this section, **controlled company** means a company that immediately before a gift is made is controlled by or on behalf of—
+(1) In this section, **controlled company** means a company that, immediately before a gift is made, is controlled by or on behalf of—
 
 - (a) the donor; or
 - (b) a person connected with the donor by blood relationship, marriage, civil union or de facto relationship or adoption; or
@@ -1305,7 +1303,7 @@ For gift duty purposes, and subject to [sections 68 to 70](#DLM386788), the valu
 
 (2) For the purpose of subsection (1), control may be direct or indirect, or may be through the holding of a majority of shares in the company or any other company, or in any other manner whatsoever.
 
-(3) Subsection (4) applies if a dutiable gift is made in respect of a debt which is owed to a donor or a controlled company by—
+(3) Subsection (4) applies if a dutiable gift is made in respect of a debt that is owed to a donor or a controlled company by—
 
 - (a) a person connected with the donor by blood relationship, marriage, civil union or de facto relationship or adoption; or
 - (b) a controlled company; or
@@ -1315,7 +1313,7 @@ For gift duty purposes, and subject to [sections 68 to 70](#DLM386788), the valu
 
 (4) For the purpose of gift duty, the value of the debt is determined without taking into account that all or part of the debt may not be payable on or before the date of its valuation.
 
-(5) This section does not apply to a debt if the Commissioner is satisfied that the donor or the controlled company and the debtor were at all times dealing with each other in such a manner and on such terms as would be expected if the debtor were not the person, controlled company or trustee referred to in subsection (3).
+(5) This section does not apply to a debt if the Commissioner is satisfied that the donor or the controlled company and the debtor were at all times dealing with each other in such a manner and on such terms as would be expected if the debtor were not the person, controlled company, or trustee referred to in subsection (3).
 
 <details><summary>Amendment history</summary>
 
@@ -1346,14 +1344,14 @@ For gift duty purposes, and subject to [sections 68 to 70](#DLM386788), the valu
 
 #### 68F Valuation of annuities and life interests
 
-(1) For the purpose of gift duty—
+(1) For the purpose of gift duty,—
 
 - (a) the life expectation of a person is treated as the period specified in table A or table B of [Schedule 2](#DLM387476), appropriate to the sex and age of the person; and
 - (b) the expectation of widowhood of a widow is treated as the period specified in table C of [Schedule 2](#DLM387476), appropriate to the age of the widow.
 
 (2) Despite subsection (1), the Commissioner must determine the life expectation or widowhood of a person suffering from a mortal illness in such manner as the Commissioner thinks fit.
 
-(3) For the purpose of gift duty, the value of an annuity or other interest for the life of a person or for any other period, or the value of an interest expectant on death of a person or on any other event, is calculated on the basis of compound interest at the rate of 5% per annum with annual rests, and tables A, B, C and D of [Schedule 2](#DLM387476) are to be used as far as they are applicable.
+(3) For the purpose of gift duty, the value of an annuity or other interest for the life of a person or for any other period, or the value of an interest expectant on death of a person or on any other event, is calculated on the basis of compound interest at the rate of 5% per annum with annual rests, and tables A, B, C, and D of [Schedule 2](#DLM387476) are to be used as far as they are applicable.
 
 <details><summary>Amendment history</summary>
 
@@ -1392,7 +1390,7 @@ In valuing property for gift duty purposes, no deduction shall be allowed in res
 
 #### 70 No deduction to be made in respect of benefit to donor
 
-(1) For the purposes of this section—
+(1) For the purposes of this section,—
 
 **ascertainable** means ascertainable as at the date of the disposition to the satisfaction of the Commissioner
 
@@ -1563,7 +1561,7 @@ the election shall not constitute a dutiable gift.
 <details><summary>Amendment history</summary>
 
 - Section 74: replaced, on 13 March 1992, by section 2(1) of the Estate and Gift Duties Amendment Act 1992 (1992 No 3).
-- Section 74(a): amended, on 1 April 2007, by [section 3(2)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8) .
+- Section 74(a): amended, on 1 April 2007, by [section 3(2)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
 - Section 74(a): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
 - Section 74(b): amended, on 1 April 2007, by [section 3(2)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
 
@@ -1573,7 +1571,7 @@ the election shall not constitute a dutiable gift.
 
 #### 74A Exemption for gifts between members of consolidated group
 
-No gift shall constitute a dutiable gift where the donor and the donee are at the time the gift is made members of the same consolidated group within the meaning of the consolidation rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
+No gift shall constitute a dutiable gift where the donor and the donee are, at the time the gift is made, members of the same consolidated group within the meaning of the consolidation rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
 <details><summary>Amendment history</summary>
 
@@ -1819,9 +1817,9 @@ shall not constitute a dutiable gift.
 
 (1) This section applies upon the making of regulations to dissolve the New Zealand Raspberry Marketing Council, the Raspberry Marketing Export Authority and the District Raspberry Marketing Committees established under the Raspberry Marketing Regulations 1979.
 
-(2) In this section, **current grower**, **district committee** and **grower** have the meaning set out in the [Raspberry Marketing Authorities (Dissolution) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/223-raspberry-marketing-authorities-dissolution-regulations-1999.md).
+(2) In this section, **current grower**, **district committee**, and **grower** have the meaning set out in the [Raspberry Marketing Authorities (Dissolution) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/223-raspberry-marketing-authorities-dissolution-regulations-1999.md).
 
-(3) When the [Raspberry Marketing Authorities (Dissolution) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/223-raspberry-marketing-authorities-dissolution-regulations-1999.md) are made, the making and coming into force does not constitute a dutiable gift to district committees, growers or current growers.
+(3) When the [Raspberry Marketing Authorities (Dissolution) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/223-raspberry-marketing-authorities-dissolution-regulations-1999.md) are made, the making and coming into force does not constitute a dutiable gift to district committees, growers, or current growers.
 
 (4) When the Cold Storage Nelson Limited shares owned by the Nelson Raspberry Marketing Committee vest in Rubus Investments Nelson Limited, the vesting does not constitute a dutiable gift to Rubus Investments Nelson Limited.
 
@@ -1839,10 +1837,7 @@ shall not constitute a dutiable gift.
 
 When the donor of a dutiable gift to which [section 70](#DLM387114) applies (in this section referred to as the original gift) subsequently makes a dutiable gift of the whole or any part of the benefit or advantage (as defined in that section) created or reserved on the making of the original gift, there shall be deducted from the gift duty otherwise payable in respect of that subsequent gift (so far as that gift duty extends) an amount calculated in accordance with the following formula:
 
-|  |  |
-| --- | --- |
-| a | × c |
-| b |  |
+(a ÷ b) × c
 
 where—
 
@@ -1942,13 +1937,13 @@ If an instrument is presented to the Commissioner, and he or she is of the opini
 
 (5) If the Commissioner is of the opinion that no gift duty is payable, he or she shall give notice accordingly to the person to whom an assessment would be required to be given under subsection (4).
 
-(6) The Commissioner may assess by way of composition the gift duty the Commissioner considers is proper in the circumstances if it is difficult, impracticable or would cause undue delay or expense to determine the exact amount of gift duty payable because of complex or uncertain facts, or any other cause.
+(6) The Commissioner may assess by way of composition the gift duty the Commissioner considers is proper in the circumstances if it is difficult, impracticable, or would cause undue delay or expense to determine the exact amount of gift duty payable because of complex or uncertain facts, or any other cause.
 
 (6A) The Commissioner may accept payment of the sum assessed by way of composition in full discharge of all claims for that duty.
 
 (6B) A composition is not a good discharge from duty if it has been procured by fraud or by failure to disclose material facts.
 
-(7) Except as provided by [Part 8A](../1994/166-tax-administration-act-1994.md#DLM355922) of the Tax Administration Act 1994 (which applies in relation to challenges to assessments of tax)—
+(7) Except as provided by [Part 8A](../1994/166-tax-administration-act-1994.md#DLM355922) of the Tax Administration Act 1994 (which applies in relation to challenges to assessments of tax),—
 
 - (a) no assessment or amended assessment of gift duty, penalty on gift duty, or interest on gift duty shall be disputed in any court or in any proceedings (including proceedings before a Taxation Review Authority); and
 - (b) every assessment or amended assessment referred to in paragraph (a) shall be final and conclusive in favour of the Crown.
@@ -2023,7 +2018,7 @@ If an instrument is presented to the Commissioner, and he or she is of the opini
 
 (2) Without excluding the liability of the donor, gift duty shall also constitute a debt due and payable to the Crown by the donee, or, where there is more than 1 donee under the same dutiable gift, by each of the donees in proportion to the value of his or her interest in the dutiable gift:
 
-provided that where the interest of a donee is a future interest he or she shall not become personally liable until it becomes an interest in possession.
+provided that, where the interest of a donee is a future interest, he or she shall not become personally liable until it becomes an interest in possession.
 
 (3) Where a gift has been made by way of trust for any donee, the gift duty shall, without excluding the liability of the donor or the donee, also constitute a debt due and payable to the Crown by the trustee in his or her capacity as trustee.
 
@@ -2087,7 +2082,7 @@ provided that where the interest of a donee is a future interest he or she shall
 
 (3) If property has been sold under a High Court order, the High Court may, on the application of the purchaser or the Commissioner, make an order vesting the property in the purchaser.
 
-(4) A vesting order made by the High Court has the same effect as if all persons entitled to the property had been free from disability and had executed all proper conveyances, transfers and assignments of the property specified in the order, and in the case of land, an interest in land or a mining privilege, lease or licence under the Mining Act 1971, the purchaser's title must be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) or the Mining Act 1971 accordingly.
+(4) A vesting order made by the High Court has the same effect as if all persons entitled to the property had been free from disability and had executed all proper conveyances, transfers and assignments of the property specified in the order and, in the case of land, an interest in land or a mining privilege, lease or licence under the Mining Act 1971, the purchaser's title must be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) or the Mining Act 1971 accordingly.
 
 <details><summary>Amendment history</summary>
 
@@ -2768,7 +2763,7 @@ the gift duty refunded under that paragraph shall not be included in the dutiabl
 
 </details>
 
-| **Value of item b in section 62** |  | Rate<br>Note: **Excess** means excess of the value in complete dollars |
+| **Value of item b in section 62** |  | **Rate**<br>Note: **Excess** means excess of the value in complete dollars |
 | --- | --- | --- |
 | Not exceeding $27,000 |  | Nil |
 | Exceeding | Not exceeding |  |
@@ -2973,6 +2968,8 @@ Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): [section 27](../2
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
+
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [section 245](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389086)
 
 Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24): [section 13](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691736)
@@ -3048,8 +3045,6 @@ Waikato Electricity Authority Amendment Act 1990 (1990 No 5 (L)): section 6
 Estate and Gift Duties Amendment Act (No 2) 1989 (1989 No 153)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
-
-Superannuation Schemes Act 1989 (1989 No 10): [sections 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), [32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
 
 Sport, Fitness, and Leisure Act 1987 (1987 No 13): [section 40(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/13-recreation-and-sport-act-1987.md)
 
