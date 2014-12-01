@@ -9,9 +9,9 @@ assent: "2001-12-14"
 
 # Public Trust Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/100-public-trust-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/100-public-trust-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/100-public-trust-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/100/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/100-public-trust-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/100-public-trust-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/100-public-trust-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/100/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 14 December 2001
 
@@ -1175,11 +1175,14 @@ Public Trust must, in respect of every group investment fund,—
 
 (4) Subsection (1) is subject to [section 67](#DLM123784), in a case where a group investment fund's investments consist principally of investments in real property.
 
+(5) In this section, **stock exchange** has the same meaning as in [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993.
+
 1957 No 36 s 42C(1), (2), (5)
 
 <details><summary>Amendment history</summary>
 
 - Section 66(2)(b): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 66(5): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1237,6 +1240,7 @@ If an amount is withdrawn from a group investment fund,—
 
 - (a) it makes initial disclosure to persons with a present interest in that money in accordance with regulations made under this Act; or
 - (b) regulations made under this Act dispense with the requirement for initial disclosure; or
+- (ba) a product disclosure statement in relation to the investment of that money in the fund has been lodged in accordance with the requirements of [Part 3](../2013/69-financial-markets-conduct-act-2013.md#DLM4090967) of the Financial Markets Conduct Act 2013 and regulations made under that Act; or
 - (c) an investment statement in relation to the investment of that money in the fund has been issued in accordance with the requirements of [sections 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 and regulations made under that Act.
 
 (3) Public Trust must make ongoing disclosure of any management fee charged or retained in accordance with regulations made under this Act.
@@ -1244,6 +1248,12 @@ If an amount is withdrawn from a group investment fund,—
 (4) The ongoing disclosure must be made at the time of the issue by Public Trust of the financial statements of the estate in question, or at such other time as may be prescribed by regulations.
 
 1957 No 36 s 42D
+
+<details><summary>Amendment history</summary>
+
+- Section 71(2)(ba): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM123790"></a>
 
@@ -1265,6 +1275,22 @@ Where any investments and funds comprising a group investment fund are employed 
 <details><summary>Amendment history</summary>
 
 - Section 72B: inserted, on 1 October 2007, by [section 230](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401680) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+</details>
+
+<a id="DLM6344222"></a>
+
+#### 72C Public Trust may not make regulated offer of managed investment products in certain group investment funds
+
+(1) Public Trust may not make a regulated offer of managed investment products in a group investment fund established by it under this Part if the fund was established after the date on which this section comes into force.
+
+(2) Nothing in subsection (1) affects the rights, powers, and duties of Public Trust under [sections 61 to 72B](#DLM123776).
+
+(3) In this section, **regulated offer** and **managed investment products** have the same meanings as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 72C: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2868,16 +2894,23 @@ A transferred employee is not entitled to receive any payment or any other benef
 
 ### Application of Securities Act 1978
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
 <a id="DLM124523"></a>
 
 #### 166 Application of Securities Act 1978
 
-(1) For the purposes of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), Public Trust is to be treated as a government department until the expiry of 3 months after the appointed day.
+<details><summary>Amendment history</summary>
 
-(2) Despite subsection (1),—
+- Section 166: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-- (a) Public Trust is entitled, during the 3-month period, to deliver for registration under that Act any prospectus, trust deed, or deed of participation, and the Registrar may register the prospectus or deed; and
-- (b) once registered, all the provisions of that Act then apply to the securities offered in the registered prospectus or deed.
+</details>
+
+*\[Repealed\]*
 
 ### Amount of reserves to be paid to the Crown
 
@@ -3504,6 +3537,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Crown Entities Amendment Act 2013 (2013 No 51): [sections 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977), [72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162)
 
