@@ -9,17 +9,21 @@ assent: "2006-10-24"
 
 # Securities Amendment Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/46-securities-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/46-securities-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/46/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/46-securities-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/46-securities-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/46/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 February 2008
+**Version as at:** 1 December 2014
 
 **Assent:** 24 October 2006
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
-This Act is administered by the Ministry of Economic Development.
+<details><summary>Amendment history</summary>
+
+- Securities Amendment Act 2006: repealed, on 1 December 2014, pursuant to [section 4(1)(a)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -39,7 +43,7 @@ This Act is the Securities Amendment Act 2006.
 
 - (a) new section 27(1)(b) of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) as substituted by section [5](#DLM382657):
 - (b) section [19](#DLM383020):
-- (c) in the Schedule, the repeal of sections [382(1)(c)](../1993/105-companies-act-1993.md#DLM323249) and [383(1)(d)](../1993/105-companies-act-1993.md#DLM323252) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+- (c) in the [Schedule](#DLM383051), the repeal of sections [382(1)(c)](../1993/105-companies-act-1993.md#DLM323249) and [383(1)(d)](../1993/105-companies-act-1993.md#DLM323252) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
 SR 2007/369 2008-02-29
 
@@ -697,7 +701,7 @@ Section [83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 #### 25 Related amendments
 
-The enactments specified in the Schedule are amended in the manner set out in that schedule.
+The enactments specified in the [Schedule](#DLM383051) are amended in the manner set out in that schedule.
 
 <a id="DLM383051"></a>
 
@@ -841,7 +845,7 @@ Section [58(g)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200060) a
 
 ###### [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 No 87)
 
-Part [2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of the Schedule 1: insert in their appropriate alphabetical order:
+Part 2 of the [Schedule 1](../1957/87-summary-proceedings-act-1957.md#DLM314307): insert in their appropriate alphabetical order:
 
 |  |  |  |
 | --- | --- | --- |
@@ -853,16 +857,18 @@ Part [2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of the Schedule 1
 |  | 44J | persons automatically banned from management |
 |  | 44P | offence of contravening order to preserve assets |
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Securities Amendment Act 2006. It incorporates all the amendments to the Securities Amendment Act 2006 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Amendment Act 2006 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 4(1)(a)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110)
 
 [Securities Amendment Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/369-securities-amendment-act-2006-commencement-order-2007.md#DLM1061132) (SR 2007/369)
