@@ -9,11 +9,21 @@ assent: "2007-09-19"
 
 # Securities Amendment Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/79-securities-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/79-securities-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/79-securities-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/79/en/2007-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/79-securities-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/79-securities-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/79-securities-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/79/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2014
 
 **Assent:** 19 September 2007
 
-This Act is administered by the Ministry of Economic Development.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Securities Amendment Act 2007: repealed, on 1 December 2014, pursuant to [section 4(1)(a)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -51,8 +61,16 @@ Paragraph (a) of the definition of Registrar in section 2(1) is amended by omitt
 
 Section 57A(2)(c) is amended by omitting “District Registrar of Companies at Wellington” and substituting “Registrar”.
 
-**Legislative history**
+**Eprint notes**
 
-11 September 2007 Divided from Statutes Amendment Bill (Bill 107-2) by committee of the whole House
+### 1 General
 
-11 September 2007 Third reading
+This is an eprint of the Securities Amendment Act 2007 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 4(1)(a)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110)
