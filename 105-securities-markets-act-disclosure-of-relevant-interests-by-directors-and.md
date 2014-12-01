@@ -10,15 +10,21 @@ gazetted: "2004-04-30"
 
 # Securities Markets Act (Disclosure of Relevant Interests by Directors and Officers) Exemption Notice 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/105-securities-markets-act-disclosure-of-relevant-interests-by-directors-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/105-securities-markets-act-disclosure-of-relevant-interests-by-directors-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/105-securities-markets-act-disclosure-of-relevant-interests-by-directors-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/105/en/2014-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/105-securities-markets-act-disclosure-of-relevant-interests-by-directors-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/105-securities-markets-act-disclosure-of-relevant-interests-by-directors-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/105-securities-markets-act-disclosure-of-relevant-interests-by-directors-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/105/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2014
+**Version as at:** 1 December 2014
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Securities Markets Act (Disclosure of Relevant Interests by Directors and Officers) Exemption Notice 2004: revoked, on 1 December 2014, by [clause 3](#DLM254891).
+
+</details>
 
 Pursuant to [section 48(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -297,3 +303,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Securities Markets Act (Disclosure of Relevant Interests by Directors and Officers) Exemption Amendment Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/130-securities-markets-act-disclosure-of-relevant-interests-by-directors-and.md) (LI 2014/130)
 
 [Securities Markets Act (Disclosure of Relevant Interests by Directors and Officers) Exemption Amendment Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/112-securities-markets-act-disclosure-of-relevant-interests-by-directors-and.md) (SR 2009/112)
+
+Securities Markets Act (Disclosure of Relevant Interests by Directors and Officers) Exemption Notice 2004 (SR 2004/105): [clause 3](#DLM254891)
