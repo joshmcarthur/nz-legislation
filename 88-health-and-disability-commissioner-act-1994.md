@@ -9,15 +9,15 @@ assent: "1994-10-20"
 
 # Health and Disability Commissioner Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 December 2014
 
 **Assent:** 20 October 1994
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -1030,7 +1030,7 @@ Each agency or person to whom a complaint is referred under [section 34](#DLM333
 
 (1) The Commissioner may not, under [section 45(2)(f)](#DLM333992), refer 1 or more health care providers or disability services providers to the Director of Proceedings for a decision as to whether proceedings should be instituted or action taken in respect of a person unless the Commissioner has given that person an opportunity to comment on that proposed referral.
 
-(2) The Commissioner must have regard to any relevant factors of the kind specified in subsection (3) when the Commissioner considers whether or not to refer, under [section 45(2)(f)](#DLM333992) 1 or more health care providers or disability services providers to the Director of Proceedings for a decision as to whether proceedings should be instituted or any action taken.
+(2) The Commissioner must have regard to any relevant factors of the kind specified in subsection (3) when the Commissioner considers whether or not to refer, under [section 45(2)(f)](#DLM333992), 1 or more health care providers or disability services providers to the Director of Proceedings for a decision as to whether proceedings should be instituted or any action taken.
 
 (3) The kinds of factors referred to in subsection (2) are—
 
@@ -1323,7 +1323,7 @@ but shall have no greater rights than parties to the proceedings in respect of t
 
 #### 56 Proof of exceptions
 
-Where by any provision of the Code conduct is excepted from conduct that is in breach of the Code, the onus of proving the exception in any proceedings under this Part lies upon the defendant.
+Where, by any provision of the Code, conduct is excepted from conduct that is in breach of the Code, the onus of proving the exception in any proceedings under this Part lies upon the defendant.
 
 1993 No 82 [s 85](../1993/82-human-rights-act-1993.md#DLM304900)
 
@@ -1455,7 +1455,7 @@ fees, allowances, and expenses as if the parties or their representatives and th
 
 (1) The Commissioner may from time to time, by notice in writing, require any person who in the Commissioner’s opinion is able to give information relating to any matter under investigation by the Commissioner to furnish such information, and to produce such documents or things in the possession or under the control of that person, as in the opinion of the Commissioner are relevant to the subject matter of the investigation.
 
-(2) The Commissioner may summon before him or her and examine on oath any person who in the Commissioner’s opinion is able to give information relating to the matter under investigation, and may for that purpose administer an oath to any person so summoned.
+(2) The Commissioner may summon before him or her and examine on oath any person who, in the Commissioner’s opinion is able to give information relating to the matter under investigation, and may, for that purpose, administer an oath to any person so summoned.
 
 (3) Every such examination by the Commissioner shall be deemed to be a judicial proceeding within the meaning of [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961 (which relates to perjury).
 
@@ -1901,7 +1901,7 @@ Psychologists Act 1981
 
 #### 4 Superannuation or retiring allowances
 
-(1) For the purpose of providing superannuation or retiring allowances for the Commissioner, the Commissioner may, out of the funds of the Commissioner, make payments to or subsidise any superannuation scheme that is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+(1) For the purpose of providing superannuation or retiring allowances for the Commissioner, the Commissioner may, out of the funds of the Commissioner, make payments to or subsidise any retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
 
 (2) Notwithstanding anything in this Act, any person who, immediately before being appointed as the Commissioner or, as the case may be, becoming an employee of the Commissioner, is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 shall be deemed to be, for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), employed in the Government service so long as that person continues to hold office as the Commissioner or, as the case may be, to be an employee of the Commissioner; and that Act shall apply to that person in all respects as if that person’s service as the Commissioner or, as the case may be, as such an employee were Government service.
 
@@ -1913,6 +1913,7 @@ Psychologists Act 1981
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 4(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 2 clause 4(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 2 clause 4(5): added, on 18 September 2004, by [section 21(2)](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM207421) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Schedule 2 clause 4(5): amended, on 1 July 2012, by [section 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
@@ -2053,7 +2054,7 @@ This is a reprint of the Health and Disability Commissioner Act 1994 that incorp
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -2062,6 +2063,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Health and Disability Commissioner Amendment Act 2013](../2013/120-health-and-disability-commissioner-amendment-act-2013.md#DLM5622500) (2013 No 120)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Mental Health Commission Amendment Act 2012 (2012 No 42): [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md)
 
