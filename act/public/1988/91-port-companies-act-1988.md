@@ -9,9 +9,9 @@ assent: "1988-04-29"
 
 # Port Companies Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/91-port-companies-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/91-port-companies-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/91-port-companies-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/91/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/91-port-companies-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/91-port-companies-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/91-port-companies-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/91/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 29 April 1988
 
@@ -45,11 +45,11 @@ An Act to promote and improve efficiency, economy, and performance in the manage
 
 **council-controlled organisation** means a council-controlled organisation within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-**debt security** has the same meaning as in the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+**debt security** has the same meaning as in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013
 
 **directorate**, in relation to any port company, means the board of directors of the port company
 
-**equity security** has the same meaning as in the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+**equity security** has the same meaning as in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013
 
 **financial statements**, in relation to a port company, means—
 
@@ -107,6 +107,8 @@ An Act to promote and improve efficiency, economy, and performance in the manage
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **council-controlled organisation**: inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **debt security**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) **equity security**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **financial statements**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **local authority trading enterprise**: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -309,12 +311,11 @@ Every completed statement of corporate intent and every modification that is ado
 
 #### 13 Circumstances in which statement of corporate intent not required
 
-Upon the listing of the shares of a port company on a registered exchange's securities market (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988), the port company shall no longer be required to comply with [sections 8 to 12](#DLM132150) and the current statement of corporate intent shall cease to be of continuing effect.
+Upon the quotation of the shares of a port company on a licensed market (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013), the port company shall no longer be required to comply with [sections 8 to 12](#DLM132150) and the current statement of corporate intent shall cease to be of continuing effect.
 
 <details><summary>Amendment history</summary>
 
-- Section 13: amended, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 13: amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 13: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1078,15 +1079,13 @@ Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-a
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
-Securities Markets Amendment Act 2009 (2009 No 54): [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md)
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
-
-Securities Markets Amendment Act 2002 (2002 No 44): [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md)
 
 Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-2001.md#DLM88957)
 
