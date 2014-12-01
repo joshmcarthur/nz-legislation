@@ -9,9 +9,9 @@ assent: "1997-10-28"
 
 # National Provident Fund Restructuring Amendment Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/83/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/83/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 December 2014
 
 **Assent:** 28 October 1997
 
@@ -263,9 +263,15 @@ No amendment to a trust deed authorised by this Part limits or affects a judgmen
 
 (2) The trust deed for a pension scheme may contain different terms for different classes of beneficiaries.
 
-(3) Each trust deed must specify the matters required to be specified by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), as appropriate.
+(3) *\[Repealed\]*
 
 (4) This section is subject to section [26](#DLM413680) (approval of the Minister).
+
+<details><summary>Amendment history</summary>
+
+- Section 17(3): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM413669"></a>
 
@@ -316,10 +322,16 @@ The provisions set out in Schedule [1](#DLM413689) apply to a new pension scheme
 
 (4) In preparing a draft amalgamation proposal, the Board must ensure that, as far as practicable, the trust deed for the new scheme to be established as a result of the amalgamation proposal—
 
-- (a) Has terms that are not materially and adversely different from the terms in the trust deeds for the existing schemes concerned in so far as those terms affect any member or beneficiary of those schemes; and
-- (b) Specifies the matters required to be specified by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), as appropriate.
+- (a) Has terms that are not materially and adversely different from the terms in the trust deeds for the existing schemes concerned in so far as those terms affect any member or beneficiary of those schemes.
+- (b) *\[Repealed\]*
 
 (5) Subsection [(4)](#DLM413672) is subject to subsection [(3)](#DLM413672).
+
+<details><summary>Amendment history</summary>
+
+- Section 20(4)(b): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM413673"></a>
 
@@ -433,7 +445,13 @@ and for whom it has a current address, a notice that explains the amendment or p
 
 (2) No consents from a member or beneficiary of an existing scheme, or from any other person or organisation, are required in relation to an amalgamation proposal or the transfer of a member or beneficiary from an existing scheme to another scheme as provided for in this Act.
 
-(3) This section applies notwithstanding the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) or any other enactment or rule of law or a provision of a trust deed for an existing scheme.
+(3) This section applies notwithstanding any enactment or rule of law or a provision of a trust deed for an existing scheme.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(3): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM413683"></a>
 
@@ -453,9 +471,16 @@ A certificate required by this Act to be given by the Board to the Minister on a
 
 #### 30 Act to prevail over other laws
 
-(1) This Act has effect notwithstanding any provision of the principal Act, the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), or any other enactment or rule of law.
+(1) This Act has effect notwithstanding any provision of the principal Act or any other enactment or rule of law.
 
-(2) A provision included in a trust deed or in an amalgamation proposal under this Act has effect, and may be implemented at any time by the Board, notwithstanding any provision of the principal Act, the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), or any other enactment or rule of law.
+(2) A provision included in a trust deed or in an amalgamation proposal under this Act has effect, and may be implemented at any time by the Board, notwithstanding any provision of the principal Act or any other enactment or rule of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 30(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM413686"></a>
 
@@ -504,8 +529,14 @@ A pension scheme is deemed to be an existing scheme for the purposes of sections
 A pension scheme is deemed to consist of a trust fund for the purposes of—
 
 - (a) The definition of **unclaimed money** in section [2](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225569) of the principal Act; and
-- (b) Sections [18](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225885), [31](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226005), [32](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226006), [51](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226059), and [64](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226082) of the principal Act; and
-- (c) Paragraph (h) of the definition of **unit trust** in section 2 of the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md).
+- (b) Sections [18](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225885), [31](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226005), [32](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226006), [51](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226059), and [64](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226082) of the principal Act.
+- (c) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3(c): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM413693"></a>
 
@@ -614,9 +645,9 @@ and, for the purposes of determining the application of those sections in relati
 <details><summary>Amendment history</summary>
 
 - Clause 8 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
-- Schedule 2 clause 8(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 2 clause 8(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 2 clause 8(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 2 clause 8(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 2 clause 8(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 2 clause 8(c): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -656,6 +687,8 @@ This eprint is not an official version of the legislation under [section 18](htt
 
 ### 3 Amendments incorporated in this eprint
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
+
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
