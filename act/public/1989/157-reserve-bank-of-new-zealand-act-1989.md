@@ -9,9 +9,9 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2014-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 20 December 1989
 
@@ -73,6 +73,8 @@ Title
 
 **banking group** has the meaning given to it in the Orders in Council made under [section 81](#DLM200387)
 
+**debt security** has the same meaning as in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013
+
 **Deputy Chief Executive** means, if 1 person is appointed under this Act as the Deputy Governor of the Bank, that person, and if 2 persons are appointed under this Act as Deputy Governors of the Bank, the Deputy Governor designated by the Board as the Deputy Chief Executive
 
 **Deputy Governor** means, if 1 person is appointed under this Act as the Deputy Governor of the Bank, that person, and if 2 persons are appointed under this Act as Deputy Governors, each of those persons
@@ -101,6 +103,8 @@ Title
 - (c) a registered bank; and
 - (d) a specified person or class of persons (including a body or bodies of persons, whether incorporated or not) who is or are declared by the Governor-General, by Order in Council, to be a financial institution or institutions for the purposes of this Act
 
+**financial product** has the same meaning as in [section 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4090909) of the Financial Markets Conduct Act 2013
+
 **financial year** has the meaning given to it by [section 157](#DLM202068)
 
 **FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
@@ -111,7 +115,7 @@ Title
 - (b) promissory notes and bills of exchange payable otherwise than in New Zealand currency:
 - (c) a right to receive payment in the currency of a country other than New Zealand:
 - (d) an obligation to make payment in the currency of a country other than New Zealand:
-- (e) a security in respect of which any amount payable is payable in a country other than New Zealand or in a foreign currency
+- (e) a debt security in respect of which any amount payable is payable in a country other than New Zealand or in a foreign currency
 
 **Governor** means the Governor of the Bank appointed under this Act
 
@@ -125,6 +129,8 @@ Title
 - (b) in the case of an overseas person that is an unincorporated body, the country in which that body has its head office or principal place of business
 
 **licensed insurer** has the same meaning as in [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010
+
+**managed investment scheme** has the same meaning as in [section 9](../2013/69-financial-markets-conduct-act-2013.md#DLM4090921) of the Financial Markets Conduct Act 2013
 
 **Minister** means the Treasurer, or other Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or particular provisions of this Act
 
@@ -188,8 +194,6 @@ Title
   - (i) any of those words as part of any other word:
   - (ii) a translation of those words into another language (whether or not the translation of those words is part of any other word)
 
-**security** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
-
 **settlement system** has the meaning set out in [section 156M](#DLM202023)
 
 **significant influence**, in relation to a registered bank, means—
@@ -227,8 +231,8 @@ Title
 
 (3) For the purposes of [section 77A](#DLM200374), **transaction** includes the—
 
-- (a) sale or transfer of property or securities; and
-- (b) issue or allotment of securities; and
+- (a) sale or transfer of property or financial products; and
+- (b) issue or allotment of financial products; and
 - (c) entering into, or giving effect to a provision in, a contract or arrangement; and
 - (d) arriving at, or giving effect to, an understanding.
 
@@ -243,18 +247,22 @@ Title
 
 - Section 2(1) **banking group**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **clearing house**: repealed, on 24 November 2009, by [section 4(1)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474018) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 2(1) **debt security**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **designated payment system**: repealed, on 24 November 2009, by [section 4(2)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474018) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) **designated settlement system**: inserted, on 24 November 2009, by [section 4(2)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474018) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) **director**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **disclosure statement**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **financial institution** paragraph (a): replaced, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) **financial institution** paragraph (d): amended, on 1 November 2006, by [section 4](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM384892) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
+- Section 2(1) **financial product**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **financial year**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 2(1) **foreign exchange** paragraph (e): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **holding company**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **home country supervisor**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **home jurisdiction**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **licensed insurer**: inserted, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 2(1) **managed investment scheme**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **Minister**: replaced, on 25 June 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/20-treasurer-statutory-references-act-1997.md) of the Treasurer (Statutory References) Act 1997 (1997 No 20).
 - Section 2(1) **net income**: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **New Zealand chief executive officer**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
@@ -270,6 +278,7 @@ Title
 - Section 2(1) **payment system**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **qualifying interest**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **restricted word**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **security**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **settlement system**: inserted, on 24 November 2009, by [section 4(5)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474018) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) **significant influence**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **specified operator**: inserted, on 24 November 2009, by [section 4(5)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474018) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
@@ -282,6 +291,8 @@ Title
 - Section 2(1) **voting security**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(2): replaced, on 21 August 2003, by [section 3(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(3): inserted, on 21 August 2003, by [section 3(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(3)(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(3)(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(4): inserted, on 21 August 2003, by [section 3(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
@@ -733,15 +744,26 @@ The Bank may provide settlement account services for financial institutions on s
 
 <a id="DLM200024"></a>
 
-#### 35 Securities registry services
+#### 35 Financial products registry services
 
-(1) The Bank may provide securities registry services for any person including services in connection with—
+(1) The Bank may provide financial products registry services for any person including services in connection with—
 
-- (a) the issue, registration, exchange, transfer, or replacement of securities:
-- (b) the calling and acceptance of tenders for securities:
-- (c) the making or receiving of payment in respect of any security.
+- (a) the issue, registration, exchange, transfer, or replacement of financial products:
+- (b) the calling and acceptance of tenders for financial products:
+- (c) the making or receiving of payment in respect of any financial product.
 
-(2) Securities registry services may be provided for such remuneration, and on such terms and conditions, as may be agreed by the Bank and the person for whom they are provided.
+(2) Financial products registry services may be provided for such remuneration, and on such terms and conditions, as may be agreed by the Bank and the person for whom they are provided.
+
+<details><summary>Amendment history</summary>
+
+- Section 35 heading: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 35(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 35(1)(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 35(1)(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 35(1)(c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 35(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM200025"></a>
 
@@ -795,7 +817,7 @@ Every financial institution commits an offence against this Act if, without lawf
 Without limiting [section 5](#DLM199886) or any other provision of this Act, the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902), or the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100), the Bank has power, whether in New Zealand or elsewhere, to—
 
 - (a) carry on the business of banking:
-- (b) issue securities:
+- (b) issue financial products:
 - (c) give a fixed or floating charge over all or any part of the undertaking or property of the Bank:
 - (d) if the Bank ceases to carry out any function, make provision, whether or not it is in the Bank's interest to do so, for the benefit of employees of the Bank, or former employees, or their dependants:
 - (e) enter into agreements or arrangements and obtain assurances necessary or desirable for carrying out its functions and exercising its powers:
@@ -805,6 +827,7 @@ Without limiting [section 5](#DLM199886) or any other provision of this Act, the
 
 - Section 39: amended, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 39: amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 39(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -898,7 +921,7 @@ Without limiting [section 5](#DLM199886) or any other provision of this Act, the
 - (g) is a person who is convicted of any offence punishable by imprisonment for a term of less than 2 years and is sentenced to imprisonment for that offence; or
 - (h) *\[Repealed\]*
 - (i) *\[Repealed\]*
-- (j) is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508).
+- (j) is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508).
 - (k) *\[Repealed\]*
 
 (2) The Governor, the Deputy Governor, or a Deputy Governor, as the case may be, shall be deemed to have resigned office if that person is prohibited from continuing to hold office under this section.
@@ -911,6 +934,7 @@ Without limiting [section 5](#DLM199886) or any other provision of this Act, the
 - Section 46(1)(h): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 46(1)(i): repealed, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 46(1)(j): replaced, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 46(1)(j): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 46(1)(j): amended, on 10 September 2008, by [section 15(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404056) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 46(1)(k): repealed, on 10 September 2008, by [section 15(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404056) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
@@ -1219,7 +1243,7 @@ No person shall be appointed, or reappointed, to the office of non-executive dir
 - (e) is a person who is convicted of any offence punishable by imprisonment for a term of less than 2 years and is sentenced to imprisonment for that offence; or
 - (f) *\[Repealed\]*
 - (g) *\[Repealed\]*
-- (h) is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508).
+- (h) is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508).
 - (i) *\[Repealed\]*
 
 1964 No 134 s 5; 1986 No 131 s 5
@@ -1231,6 +1255,7 @@ No person shall be appointed, or reappointed, to the office of non-executive dir
 - Section 58(f): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 58(g): repealed, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 58(h): replaced, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 58(h): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 58(i): repealed, on 10 September 2008, by [section 15(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404056) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
 </details>
@@ -1444,7 +1469,7 @@ A resolution is as valid and effectual as if it had been passed at a meeting of 
 - (c) any person who is authorised by the Bank under [section 65](#DLM200085) to use a name or title that includes a restricted word but only to the extent that the person is acting within the scope of that authorisation; or
 - (d) any person who is exempted under [section 66](#DLM200089) but only to the extent that the person is acting within the scope of that exemption.
 
-(3) Despite subsection (2)(b), a registered bank must not use, without an authorisation from the Bank under [section 65(1)(e)](#DLM200085), a name or title that includes a restricted word in respect of a unit trust of which the registered bank is a trustee or a manager within the meaning of the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md).
+(3) Despite subsection (2)(b), a registered bank must not use, without an authorisation from the Bank under [section 65(1)(e)](#DLM200085), a name or title that includes a restricted word in respect of a managed investment scheme of which the registered bank is a supervisor or a manager within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
 
 (4) Subsection (2)(b) does not extend to a person carrying on any activity by means of, or through the agency of, a registered bank.
 
@@ -1457,6 +1482,7 @@ A resolution is as valid and effectual as if it had been passed at a meeting of 
 <details><summary>Amendment history</summary>
 
 - Section 64: replaced, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 64(3): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1472,7 +1498,7 @@ A resolution is as valid and effectual as if it had been passed at a meeting of 
   - (i) any registered bank; or
   - (ii) any person connected with a registered bank:
 - (d) an associated person of a registered bank:
-- (e) a registered bank or an associated person of a registered bank that intends to use a name or title that includes a restricted word in respect of a unit trust of which the registered bank or the associated person is a trustee or manager within the meaning of the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md):
+- (e) a registered bank or an associated person of a registered bank that intends to use a name or title that includes a restricted word in respect of a managed investment scheme of which the registered bank or the associated person is a supervisor or a manager within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013:
 - (f) a person that is not a financial institution.
 
 (2) In the case of an authorisation under subsection (1)(a), the Bank must—
@@ -1504,6 +1530,7 @@ A resolution is as valid and effectual as if it had been passed at a meeting of 
 <details><summary>Amendment history</summary>
 
 - Section 65: replaced, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 65(1)(e): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -5266,7 +5293,7 @@ Nothing in any Act, other than this Act or the [Official Information Act 1982](.
 - (a) promoting the maintenance of a sound and efficient financial system; and
 - (b) avoiding significant damage to the financial system that could result from the failure of a participant in a settlement system.
 
-(2) The powers conferred on the Minister responsible for the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and the FMA by this Part must be exercised for the purposes of—
+(2) The powers conferred on the Minister responsible for the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) and the FMA by this Part must be exercised for the purposes of—
 
 - (a) promoting the integrity and effectiveness of settlement systems and related markets in New Zealand; and
 - (b) enhancing the confidence of investors and other market participants in settlement systems and related markets in New Zealand.
@@ -5276,6 +5303,7 @@ Nothing in any Act, other than this Act or the [Official Information Act 1982](.
 <details><summary>Amendment history</summary>
 
 - Section 156K: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156K(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 156K(2): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -5318,7 +5346,7 @@ For the purposes of this Part, the FMA may exercise its powers under subpart 1 o
 - (a) the Bank; and
 - (b) the FMA
 
-**Minister responsible for the Securities Act 1978** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+**Minister responsible for the Financial Markets Conduct Act 2013** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503)
 
 **netted balance** means any amount calculated in accordance with the netting provisions of the rules of a designated settlement system as the net debit payable by, or on behalf of, a participant in the designated settlement system to, or on behalf of, another participant in that system for all or any claims or obligations to which those rules apply
 
@@ -5385,6 +5413,8 @@ For the purposes of this Part, the FMA may exercise its powers under subpart 1 o
 - Section 156M: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 156M(1) **Commission**: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 156M(1) **joint regulators** paragraph (b): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 156M(1) **Minister responsible for the Financial Markets Conduct Act 2013**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 156M(1) **Minister responsible for the Securities Act 1978**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -5400,7 +5430,7 @@ For the purposes of this Part, the FMA may exercise its powers under subpart 1 o
 
 #### 156N Designation of settlement system
 
-(1) The Governor-General may, by Order in Council, on the advice of both the Minister and the Minister responsible for the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) given in accordance with a joint recommendation of the joint regulators, declare any settlement system to be a designated settlement system.
+(1) The Governor-General may, by Order in Council, on the advice of both the Minister and the Minister responsible for the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) given in accordance with a joint recommendation of the joint regulators, declare any settlement system to be a designated settlement system.
 
 (2) The order must specify—
 
@@ -5428,6 +5458,7 @@ For the purposes of this Part, the FMA may exercise its powers under subpart 1 o
 <details><summary>Amendment history</summary>
 
 - Section 156N: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156N(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 156N(5): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 156N(6)(a): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
@@ -5473,7 +5504,7 @@ The procedure set out in [sections 156Y to 156ZA](#DLM202051) must be followed b
 - (d) anything in [sections 156K](#DLM202002), [156M](#DLM202023), and [156ZB to 156ZQ](#DLM202057) that may or must be done by both of the joint regulators may or must be done by the Bank alone; and
 - (e) except as set out in subsection (2), in performing its functions and duties and exercising its powers under [sections 156K](#DLM202002), [156M](#DLM202023), and [156ZB to 156ZQ](#DLM202057), the Bank does not have to consult with, advise, or give notice to, the FMA; and
 - (f) [section 156L](#DLM3747436) does not apply; and
-- (g) the advice of the Minister responsible for the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) is not required under [section 156ZD](#DLM202062) or [156ZE](#DLM202064); and
+- (g) the advice of the Minister responsible for the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) is not required under [section 156ZD](#DLM202062) or [156ZE](#DLM202064); and
 - (h) this Part must be interpreted with all necessary modifications in order to give effect to this section.
 
 (2) However, if the Bank intends to recommend, in accordance with [section 156ZD](#DLM202062) (applied as set out in subsection (1)), that a designated settlement system's designation is varied so that it is no longer specified to be a pure payment system, the Bank must consult with the FMA before making that recommendation.
@@ -5492,6 +5523,7 @@ The procedure set out in [sections 156Y to 156ZA](#DLM202051) must be followed b
 
 - Section 156P: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 156P(1)(e): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 156P(1)(g): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 156P(2): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -5708,13 +5740,14 @@ If the rules of a designated settlement system provide for netting, any netting 
 - (a) be accompanied by a copy of the rules of the settlement system; and
 - (b) be accompanied by any information required by either or both of the joint regulators; and
 - (c) set out the contact details and the name or title of the person who is proposed to act as the contact person of the settlement system; and
-- (d) be accompanied by the application fee (if any) that is jointly determined by the joint regulators and approved by both the Minister and the Minister responsible for the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) by notice in the *Gazette*.
+- (d) be accompanied by the application fee (if any) that is jointly determined by the joint regulators and approved by both the Minister and the Minister responsible for the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) by notice in the *Gazette*.
 
 (4) The joint regulators may, together, produce guidelines relating to the application procedure.
 
 <details><summary>Amendment history</summary>
 
 - Section 156Y: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156Y(3)(d): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -5752,7 +5785,7 @@ If the rules of a designated settlement system provide for netting, any netting 
 
 (1) After considering an application, the joint regulators must, together, either—
 
-- (a) make a joint recommendation to both the Minister and the Minister responsible for the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) that the settlement system to which the application relates be declared to be a designated settlement system under [section 156N](#DLM202025); or
+- (a) make a joint recommendation to both the Minister and the Minister responsible for the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) that the settlement system to which the application relates be declared to be a designated settlement system under [section 156N](#DLM202025); or
 - (b) refuse to make that recommendation.
 
 (2) If subsection (1)(b) applies, the joint regulators must together give notice in writing to the applicant stating—
@@ -5763,6 +5796,7 @@ If the rules of a designated settlement system provide for netting, any netting 
 <details><summary>Amendment history</summary>
 
 - Section 156ZA: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156ZA(1)(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -5824,7 +5858,7 @@ If the rules of a designated settlement system provide for netting, any netting 
 
 #### 156ZD Variation of designation
 
-The Governor-General may, by Order in Council, on the advice of both the Minister and the Minister responsible for the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) given in accordance with a joint recommendation of the joint regulators, vary any designation made under [section 156N](#DLM202025)—
+The Governor-General may, by Order in Council, on the advice of both the Minister and the Minister responsible for the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) given in accordance with a joint recommendation of the joint regulators, vary any designation made under [section 156N](#DLM202025)—
 
 - (a) by amending any of the matters referred to in [section 156N(2)(b) to (d) and (3)(b) to (d)](#DLM202025); or
 - (b) by making the designation subject to a requirement that an amendment be made to the documents that evidence the rules of the settlement system that is the subject of the designation; or
@@ -5834,6 +5868,7 @@ The Governor-General may, by Order in Council, on the advice of both the Ministe
 <details><summary>Amendment history</summary>
 
 - Section 156ZD: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156ZD: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -5841,11 +5876,12 @@ The Governor-General may, by Order in Council, on the advice of both the Ministe
 
 #### 156ZE Revocation of designation
 
-The Governor-General may, by Order in Council, on the advice of both the Minister and the Minister responsible for the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) given in accordance with a joint recommendation of the joint regulators, revoke any designation made under [section 156N](#DLM202025).
+The Governor-General may, by Order in Council, on the advice of both the Minister and the Minister responsible for the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) given in accordance with a joint recommendation of the joint regulators, revoke any designation made under [section 156N](#DLM202025).
 
 <details><summary>Amendment history</summary>
 
 - Section 156ZE: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156ZE: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -5869,11 +5905,12 @@ The variation or revocation of a designation made under [section 156N](#DLM20202
 
 (2) A joint regulator must, as soon as practicable, advise the other joint regulator if it receives an application.
 
-(3) An application must be accompanied by the application fee (if any) that is jointly determined by the joint regulators and approved by both the Minister and the Minister responsible for the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) by notice in the *Gazette*.
+(3) An application must be accompanied by the application fee (if any) that is jointly determined by the joint regulators and approved by both the Minister and the Minister responsible for the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) by notice in the *Gazette*.
 
 <details><summary>Amendment history</summary>
 
 - Section 156ZG: inserted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156ZG(3): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -7372,7 +7409,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (c) providing for the furnishing of information and the production of books or documents to the Minister or the Bank or any other person for any of the purposes of any such regulations (whether or not the effect of doing so may be to require the furnishing of information, or the production of books or documents, that will reveal the identity or affairs of any particular person); and providing for the verification of any such information; and providing that any such books or documents may be copied, and may be retained or impounded, by any person or persons to whom they are produced:
 - (d) authorising the Minister or the Bank or any other person to exercise any discretionary power or authority for the purposes of any such regulations:
 - (e) providing for the delegation of any of the powers or functions of the Minister (including the power of delegation) or the Bank under any such regulations:
-- (f) providing for and regulating the issue, registration, transfer, control, and redemption of any securities issued by the Bank:
+- (f) providing for and regulating the issue, registration, transfer, control, and redemption of any financial products issued by the Bank:
 - (fa) prescribing information for the purposes of [section 69(2A)(c)](#DLM200340):
 - (g) pescribing forms for the purposes of this Act or of any such regulations, in any case where a form is not prescribed by this Act:
 - (h) providing for and regulating the giving or service of notices for the purposes of this Act or of any such regulations, and the effect of such notices:
@@ -7384,6 +7421,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
+- Section 173(f): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 173(fa): inserted, on 4 September 2013, by [section 5](../2013/62-reserve-bank-of-new-zealand-amendment-act-2013.md#DLM5560808) of the Reserve Bank of New Zealand Amendment Act 2013 (2013 No 62).
 
 </details>
@@ -8017,13 +8055,15 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
 Non-bank Deposit Takers Act 2013 (2013 No 104): [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128)
 
 [Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456802) (2013 No 103)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
-Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 [Reserve Bank of New Zealand Amendment Act 2013](../2013/62-reserve-bank-of-new-zealand-amendment-act-2013.md#DLM5560800) (2013 No 62)
 
