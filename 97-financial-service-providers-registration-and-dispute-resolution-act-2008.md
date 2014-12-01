@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 29 September 2008
 
@@ -134,7 +134,7 @@ In this Act, unless the context otherwise requires,—
 
 **creditor** has the same meaning as in [section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of the Credit Contracts and Consumer Finance Act 2003
 
-**director** has the meaning given by [section 126](../1993/105-companies-act-1993.md#DLM320630) of the Companies Act 1993, but also includes, in relation to a body that is not a company, a person who occupies a position comparable to that of a director (such as a trustee or a partner)
+**director** has the meaning given by [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **document** means—
 
@@ -232,6 +232,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **credit contract** paragraph (b)(ii): repealed, on 1 July 2014, by [section 6(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109812) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 **credit contract** paragraph (b)(iii): amended, on 1 July 2014, by [section 6(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109812) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 **creditor**: inserted, on 1 July 2014, by [section 6(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109812) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 4 **director**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4 **financial adviser service**: amended, on 1 July 2010, by [section 7(4)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 **FMA**: inserted, on 1 July 2014, by [section 6(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109812) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 **incorporated law firm**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
@@ -253,7 +254,7 @@ In this Act, unless the context otherwise requires,—
 
 #### 5 Meaning of financial service
 
-In this Act, **financial service** means any of the following financial services:
+(1) In this Act, **financial service** means any of the following financial services:
 
 - (a) a financial adviser service:
 - (ab) a broking service (including a custodial service):
@@ -264,29 +265,40 @@ In this Act, **financial service** means any of the following financial services
 - (f) operating a money or value transfer service:
 - (g) issuing and managing means of payment (for example, credit and debit cards, cheques, travellers’ cheques, money orders, bankers’ drafts, and electronic money):
 - (h) giving financial guarantees:
-- (i) participating in an offer of securities to the public in either of the following capacities (within the meaning of those terms under [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978):
-  - (i) as an issuer of the securities:
-  - (ii) as a promoter:
-- (ia) acting in any of the following capacities (within the meaning of those terms under [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978) in respect of securities offered to the public:
-  - (i) as a trustee:
-  - (ia) as a statutory supervisor:
-  - (ii) as a unit trustee:
-  - (iii) as a superannuation trustee:
-  - (iv) as a manager:
+- (i) participating in an FMC offer as the issuer or offeror of the financial products:
+- (ia) acting in any of the following capacities in respect of regulated products or financial products offered under an FMC offer:
+  - (i) as an issuer:
+  - (ii) as a supervisor:
+  - (iii) as an investment manager:
+- (ib) a licensed market service:
+- (ic) acting as a custodian in respect of a registered scheme or a discretionary investment management service provided by a DIMS licensee:
+- (id) operating a financial product market:
 - (j) changing foreign currency:
-- (k) entering into derivative transactions, or trading in money market instruments, foreign exchange, interest rate and index instruments, transferable securities (including shares), and futures contracts on behalf of another person:
+- (k) trading financial products or foreign exchange on behalf of other persons:
 - (l) providing forward foreign exchange contracts:
 - (m) acting as an insurer:
 - (n) providing any other financial service that is prescribed for the purposes of New Zealand complying with the FATF Recommendations, other recommendations by FATF, or other similar international obligations that are consistent with the purpose of this Act.
 
+(2) In this section, **custodian**, **DIMS licensee**, **discretionary investment management service**, **financial product**, **financial product market**, **investment manager**, **issuer**, **licensed market service**, **offeror**, **registered scheme**, **regulated products**, and **supervisor** have the same meanings as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
+
+(3) In this section, **FMC offer** means any of the following kinds of offers:
+
+- (a) a regulated offer within the meaning of [section 41](../2013/69-financial-markets-conduct-act-2013.md#DLM4090971) of the Financial Markets Conduct Act 2013:
+- (b) an offer of financial products referred to in [clause 19](../2013/69-financial-markets-conduct-act-2013.md#DLM4702326) or [21](../2013/69-financial-markets-conduct-act-2013.md#DLM4092423) of Schedule 1 of that Act.
+
 <details><summary>Amendment history</summary>
 
-- Section 5(ab): inserted, on 1 July 2010, by [section 8(1)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053639) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 5(ab): amended, on 1 April 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5(i): replaced, on 1 July 2010, by [section 8(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053639) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 5(ia): inserted, on 1 July 2010, by [section 8(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053639) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 5(ia)(ia): inserted, on 1 October 2011, by [section 61(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651293) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
-- Section 5(m): replaced, on 1 July 2010, by [section 8(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053639) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 5(1)(ab): inserted, on 1 July 2010, by [section 8(1)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053639) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 5(1)(ab): amended, on 1 April 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)(i): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)(ia): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)(ib): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)(ic): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)(id): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)(k): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)(m): replaced, on 1 July 2010, by [section 8(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053639) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 5(2): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(3): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -307,13 +319,13 @@ In this Act, **in the business of providing a financial service** means carrying
 - (a) a lawyer, incorporated law firm, conveyancing practitioner, chartered accountant, tax agent, or real estate agent providing a service in the ordinary course of business of the relevant kind:
 - (b) a government department listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
 - (c) the Reserve Bank of New Zealand (and any subsidiaries):
-- (d) the statutory entities listed in [Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113) of the Crown Entities Act 2004:
+- (d) the statutory entities listed in [Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113) of the Crown Entities Act 2004 (other than Public Trust):
 - (e) a person engaged in terminating the business of a financial service provider after that provider has been deregistered:
 - (f) a non-profit organisation in respect of free financial services:
 - (g) *\[Repealed\]*
 - (h) an executor, administrator, or trustee in respect of services provided in the administration of an estate or a trustee in respect of services provided to beneficiaries of a family trust:
 - (i) a nominated representative (within the meaning of the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)) while acting in that capacity:
-- (j) an employer while providing services to enable employees of the employer to obtain rights or benefits under a registered superannuation scheme (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989) or a KiwiSaver scheme (as defined in [section 4(1)](../2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006), being a scheme in which that employer participates for the benefit of its employees:
+- (j) an employer while providing services to enable employees of the employer to obtain rights or benefits under a retirement scheme (as defined in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013), being a scheme in which that employer participates for the benefit of its employees:
 - (k) any person exempted, under regulations made under this Act or by or under any other enactment, from the application of this Act or from the requirement to register under this Act (to the extent of the relevant exemption).
 
 (3) If subsection (2) applies to a person (**A**), it applies equally to any controlling owner, director, employee, agent, or other person while acting in the course of, and for the purposes of, A's business to the same extent as it applies to A.
@@ -323,7 +335,9 @@ In this Act, **in the business of providing a financial service** means carrying
 <details><summary>Amendment history</summary>
 
 - Section 7: replaced, on 1 July 2010, by [section 9](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053640) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 7(2)(d): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 7(2)(g): repealed, on 1 July 2014, by [section 8](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109823) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 7(2)(j): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -474,8 +488,12 @@ A person is qualified to be registered as a financial service provider if—
 (2) The following persons are disqualified:
 
 - (a) an undischarged bankrupt:
-- (b) a person prohibited from being a director or promoter of, or concerned in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
-- (c) a person subject to a management banning order under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508), or subject to an order under [section 108](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213193) of the Credit Contracts and Consumer Finance Act 2003:
+- (b) a person prohibited from being a director or promoter of, or concerned in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
+- (c) a person subject to a management banning order under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508), or subject to an order under [section 108](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213193) of the Credit Contracts and Consumer Finance Act 2003:
+- (ca) a person who is prohibited from 1 or more of the following under an order made, or a notice given, under a law of a country, State, or territory outside New Zealand that is prescribed for the purposes of [section 151(2)(eb)](../1993/105-companies-act-1993.md#DLM320690) of the Companies Act 1993:
+  - (i) being a director of a body corporate incorporated outside New Zealand (an **overseas company**):
+  - (ii) being a promoter of an overseas company:
+  - (iii) being concerned in or taking part in the management of an overseas company:
 - (d) a person who has been convicted of an offence against [section 11](#DLM1109507), [12](#DLM1109508), or [41](#DLM1109550) within the past 5 years:
 - (e) a person who has been convicted of an offence under [sections 217 to 266](../1961/43-crimes-act-1961.md#DLM329886) of the Crimes Act 1961 within the past 5 years:
 - (ea) a person who has been convicted within the past 5 years, in a country other than New Zealand, of an offence that is substantially similar to an offence specified in paragraph (e):
@@ -486,6 +504,9 @@ A person is qualified to be registered as a financial service provider if—
 
 <details><summary>Amendment history</summary>
 
+- Section 14(2)(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 14(2)(c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 14(2)(ca): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 14(2)(ea): inserted, on 1 July 2014, by [section 13(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109828) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 14(2)(f): amended, on 1 July 2014, by [section 13(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109828) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
@@ -1253,7 +1274,7 @@ Unless the High Court orders otherwise, a decision or direction appealed against
 (1) The Governor-General may, by Order in Council on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
 - (aa) declaring a class of contract to be a contract of insurance for the purposes of this Act:
-- (a) prescribing a financial service for the purposes of [section 5(n)](#DLM1109499):
+- (a) prescribing a financial service for the purposes of [section 5(1)(n)](#DLM1109499):
 - (ab) exempting any service or person or class of service or persons from the application of this Act, and prescribing the terms and conditions (if any) of the exemption:
 - (b) specifying information or documents to be included in, or provided with, applications, and requiring documents to be signed by specified persons:
 - (c) prescribing procedures, requirements, and other matters, not inconsistent with this Part or with the purposes described in [section 26](#DLM1109529), relating to the register, including matters that relate to—
@@ -1288,6 +1309,7 @@ Unless the High Court orders otherwise, a decision or direction appealed against
 
 - Section 44(1): amended, on 1 July 2010, by [section 24(1)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053662) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 44(1)(aa): inserted, on 1 July 2010, by [section 24(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053662) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 44(1)(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 44(1)(ab): inserted, on 1 July 2010, by [section 24(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053662) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 44(1A): inserted, on 1 July 2010, by [section 24(4)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053662) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 44(3): amended, on 1 July 2010, by [section 24(5)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053662) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
@@ -1343,19 +1365,18 @@ The purpose of this Part is to promote confidence in financial service providers
 
 (2) A **member**, in relation to an approved dispute resolution scheme, is a financial service provider who may be the subject of a complaint to that scheme.
 
-(3) However, this obligation does not apply—
+(3) However, this obligation does not apply to—
 
-- (a) to a financial service provider if—
-  - (i) it is in the business of providing financial services only because it is an issuer or promoter participating in 1 or more offers of securities to the public; and
-  - (ii) doing so is not its only or principal business; or
-- (b) to a financial service provider if it is exempted from the obligation by or under any other Act or by regulations made under [section 79](#DLM1109605).
+- (a) a financial service provider in relation to providing a financial service referred to in [section 5(1)(i) or (ia)(i)](#DLM1109499) if providing that service is not the provider's only or principal business; or
+- (b) a financial service provider in relation to the financial service of operating a financial product market (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013); or
+- (c) a financial service provider (whether generally or in respect of a particular financial service or class of financial service) if it is exempted from the obligation by or under any other Act or by regulations made under [section 79](#DLM1109605).
 
 <details><summary>Amendment history</summary>
 
 - Section 48(1): amended, on 1 July 2014, by [section 28(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109851) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 48(1): amended, on 1 July 2010, by [section 26(1)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053664) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 48(2): amended, on 1 July 2014, by [section 28(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109851) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 48(3): inserted, on 1 July 2010, by [section 26(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053664) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 48(3): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1368,13 +1389,15 @@ The purpose of this Part is to promote confidence in financial service providers
 (2) The following persons who receive a financial service are wholesale clients in respect of that financial service:
 
 - (a) a person who is in the business of providing any financial service and receives the financial service in the course of that business:
-- (b) a person whose principal business is the investment of money or who, in the course of and for the purposes of the person's business, habitually invests money:
+- (b) *\[Repealed\]*
 - (c) an entity to which at least 1 of the following applied at the end of each of the last 2 completed accounting periods:
   - (i) at the balance date, the net assets of the entity exceeded $1 million:
   - (ii) the turnover of the entity for the accounting period exceeded $1 million:
-- (d) a related body corporate (within the meaning of [section 5B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988) of an entity to which paragraph (c) applies:
-- (e) a local authority, a Crown entity, a State enterprise, the Reserve Bank of New Zealand, and the National Provident Fund (and a company appointed under [clause 3(1)(b)](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226640) of Schedule 4 of the National Provident Fund Restructuring Act 1990):
-- (f) a person who falls within 1 or more of the categories listed in [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [5(2CB)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or 5(2CBA) of the Securities Act 1978 if the service relates to securities that may be offered to that person, or that have been subscribed for by that person, in a private offer of securities:
+- (d) a related body corporate (within the meaning of [section 12(2)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090933) of the Financial Markets Conduct Act 2013) of an entity to which paragraph (c) applies:
+- (e) a person who is a wholesale investor (within the meaning of [clause 3(2)](../2013/69-financial-markets-conduct-act-2013.md#DLM4092370) of Schedule 1 of the Financial Markets Conduct Act 2013, except that the relevant time for the purpose of applying that schedule under this paragraph must be treated as the time immediately before the service is received by the client):
+- (f) a person who is, in relation to an offer of financial products, a wholesale investor (within the meaning of [clause 3](../2013/69-financial-markets-conduct-act-2013.md#DLM4092370) of Schedule 1 of the Financial Markets Conduct Act 2013), if the service relates to that offer or to financial products that have been acquired by that person under that offer:
+- (fa) a person who is, in relation to an offer of financial products, a close business associate of the offeror (within the meaning of [clause 4](../2013/69-financial-markets-conduct-act-2013.md#DLM4092374) of Schedule 1 of the Financial Markets Conduct Act 2013), if the service relates to that offer or to financial products that have been acquired by that person under that offer:
+- (fb) a person who is, in relation to an offer of financial products, a relative of the offeror or of a director of the offeror (within the meaning of [clause 5](../2013/69-financial-markets-conduct-act-2013.md#DLM4092378) of Schedule 1 of the Financial Markets Conduct Act 2013), if the service relates to that offer or to financial products that have been acquired by that person under that offer:
 - (g) an eligible investor under [section 49A](#DLM3080331):
 - (h) if the financial service is a financial adviser service or a broking service, a person who is a wholesale client in respect of that service under the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md).
 
@@ -1385,16 +1408,18 @@ The purpose of this Part is to promote confidence in financial service providers
 **entity**—
 
 - (a) includes a body corporate and an unincorporated body (including partners in a partnership, members of a joint venture, or the trustees of a trust) and the sole trustee of a trust acting in his, her, or its capacity as trustee of that trust; but
-- (b) does not include an individual
-
-**private offer of securities** means an offer of securities that—
-
-- (a) does not constitute an offer of securities to the public under [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978; or
-- (b) is exempt from [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (other than [sections 38B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)) of that Act under [section 5(2CB)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or 5(2CBA) of that Act.
+- (b) does not include an individual.
 
 <details><summary>Amendment history</summary>
 
 - Section 49: replaced, on 1 July 2010, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 49(2)(b): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(2)(d): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(2)(e): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(2)(f): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(2)(fa): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(2)(fb): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(4) **private offer of securities**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2281,12 +2306,13 @@ This schedule identifies—
 | --- | --- | --- |
 | Financial Markets Authority | Authorised financial advisers and qualifying financial entities | [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) |
 | Reserve Bank of New Zealand | Registered banks | [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) |
-| Financial Markets Authority | Licensed trustees in respect of debt securities, licensed statutory supervisors in respect of participatory securities, and licensed unit trustees | [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) |
+| Financial Markets Authority | Licensed supervisors in respect of debt securities and managed investment schemes | [Financial Markets Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) |
 | Reserve Bank of New Zealand | Licensed insurers | [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100) |
 | Financial Markets Authority | Persons who hold, or are authorised bodies under, a market services licence | [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 2: amended, on 1 April 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 2: amended, on 7 September 2013, by [section 242](../2010/111-insurance-prudential-supervision-act-2010.md#DLM3005143) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Schedule 2: amended, on 1 October 2011, by [section 61(3)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651293) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
