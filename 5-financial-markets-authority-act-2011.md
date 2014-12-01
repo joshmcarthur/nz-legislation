@@ -9,9 +9,9 @@ assent: "2011-04-18"
 
 # Financial Markets Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 18 April 2011
 
@@ -60,7 +60,7 @@ In this Act, unless the context otherwise requires,—
 
 **chairperson** means the chairperson of the board of the FMA
 
-**dealings in securities** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
+**dealing**, in relation to financial products, has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **document** has the same meaning as in [section 4](../2006/69-evidence-act-2006.md#DLM393471) of the Evidence Act 2006
 
@@ -75,21 +75,28 @@ In this Act, unless the context otherwise requires,—
 
 **financial markets participant**—
 
-- (a) means a person who is, or is required to be, registered, licensed, appointed, accredited, or authorised under, or for the purposes of, any of the Acts listed in [Part 1](#DLM3232236) of Schedule 1 or any of the enactments made under those Acts (or would be required to be so registered, licensed, appointed, accredited, or authorised but for an exemption granted or provided by or under any of those Acts); and
+- (a) means a person who is, or is required to be, registered, licensed, appointed, accredited, or authorised under, or for the purposes of, any of the Acts listed in [Part 1](#DLM6330252) of Schedule 1 or any of the enactments made under those Acts (or would be required to be so registered, licensed, appointed, accredited, or authorised but for an exemption granted or provided by or under any of those Acts); and
 - (b) includes any of the following:
-  - (i) a person who participates in an offer of securities to the public as an issuer or a promoter (within the meaning of those terms in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978):
-  - (ii) a person who acts, in respect of securities offered to the public, as a trustee, a unit trustee, a superannuation trustee, a statutory supervisor, a manager, an expert, or a qualified auditor (within the meaning of those terms in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978):
-  - (iii) a public issuer (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988):
+  - (i) a person who participates in a regulated offer as an issuer or offeror:
+  - (ii) a person who participates in an offer of financial products as an issuer or offeror and who is required to give a disclosure document under [clause 26](../2013/69-financial-markets-conduct-act-2013.md#DLM4092435) of Schedule 1 of the Financial Markets Conduct Act 2013:
+  - (iii) a person who acts, in respect of regulated products, as a supervisor, a manager, an investment manager, an administration manager, a custodian, or a qualified auditor (within the meaning of those terms in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013):
+  - (iiia) a listed issuer (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013):
   - (iv) an FMC reporting entity (within the meaning of [section 451](../2013/69-financial-markets-conduct-act-2013.md#DLM4702241) of the Financial Markets Conduct Act 2013); and
 - (c) also includes any of the following:
-  - (i) a body corporate that is related to a person referred to in paragraph (a) or (b) (within the meaning of [section 5B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988); or
+  - (i) a body corporate that is related to a person referred to in paragraph (a) or (b) (within the meaning of [section 12(2)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090933) of the Financial Markets Conduct Act 2013); or
   - (ii) a director or senior manager of a person referred to in paragraph (a) or (b) (within the meaning of those terms in [section 4](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 but applied even if the person referred to in those paragraphs is not a financial service provider); or
   - (iii) a person who was previously a person referred to in any of paragraphs (a), (b), or (c)(i) or (ii), in respect of any action, event, or circumstance while the person was such a person; but
 - (d) does not include any class or classes of persons declared by the Governor-General by Order in Council not to be financial markets participants
 
+**financial products** has the same meaning as in [section 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4090909) of the Financial Markets Conduct Act 2013
+
 **financial service** has the same meaning as in [section 5](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
 **FMA** means the Financial Markets Authority established by [Part 2](#DLM3231062)
+
+**involved in a contravention** has the same meaning as in [section 533](../2013/69-financial-markets-conduct-act-2013.md#DLM4702283) of the Financial Markets Conduct Act 2013
+
+**issuer** has the same meaning as in [section 11(1)(b)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090929) of the Financial Markets Conduct Act 2013
 
 **law enforcement or regulatory agency** means any of the following:
 
@@ -110,15 +117,36 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
+**offeror** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
 **overseas regulator** means a body in another country that performs functions that correspond with, or are similar to, any of those conferred on the FMA
 
-**securities** has the same meaning as in [section 2D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
+**product holder** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
+**regulated offer** has the same meaning as in [section 41(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090971) of the Financial Markets Conduct Act 2013
+
+**regulated product** has the same meaning as in [section 41(2)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090971) of the Financial Markets Conduct Act 2013.
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **dealing**: inserted, on 1 December 2014, by [section 63(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 **dealings in securities**: repealed, on 1 December 2014, by [section 63(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4 **financial markets participant** paragraph (a): amended, on 1 July 2012, by [section 82](21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 4 **financial markets participant** paragraph (b)(i): replaced, on 1 December 2014, by [section 63(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 **financial markets participant** paragraph (b)(ii): replaced, on 1 December 2014, by [section 63(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 **financial markets participant** paragraph (b)(iii): replaced, on 1 December 2014, by [section 63(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 **financial markets participant** paragraph (b)(iiia): inserted, on 1 December 2014, by [section 63(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4 **financial markets participant** paragraph (b)(iv): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 **financial markets participant** paragraph (c)(i): replaced, on 1 December 2014, by [section 63(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 **financial products**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 **involved in a contravention**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 **issuer**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4 **law enforcement or regulatory agency** paragraph (i): inserted, on 1 July 2012, by [section 82](21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 4 **offeror**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 **product holder**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 **regulated offer**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 **regulated product**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 **securities**: repealed, on 1 December 2014, by [section 63(5)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -627,9 +655,9 @@ In any proceeding under this Act or any other enactment, a certificate purportin
 
 - (a) person A; and
 - (b) the shareholders, members, and creditors of person A; and
-- (c) if person A is an issuer, any security holders of securities issued by person A.
+- (c) if person A is an issuer, any product holders of financial products issued by person A.
 
-(4) In subsection (3)(c), **issuer** and **security holders** have the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
+(4) *\[Repealed\]*
 
 (5) The FMA must, when considering whether exercising a power under this section is in the public interest, have regard to—
 
@@ -643,6 +671,8 @@ In any proceeding under this Act or any other enactment, a certificate purportin
 <details><summary>Amendment history</summary>
 
 - Section 34(2)(b): amended, on 1 April 2014, by [section 66(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561308) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 34(3)(c): replaced, on 1 December 2014, by [section 66(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561308) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 34(4): repealed, on 1 December 2014, by [section 66(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561308) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -920,7 +950,7 @@ If the FMA applies for the leave of the High Court to commence proceedings under
 
 - (a) prominently disclose a copy of the warning on 1 or more Internet sites maintained by or on behalf of the relevant person or any of those associated persons:
 - (b) ensure that every restricted communication of the kind that is specified in the order and that is distributed by or on behalf of the relevant person or any of those associated persons contains a copy of the warning in a prominent position or is accompanied by a copy of the warning:
-- (c) ensure that any offer document of the kind that is specified in the order contains, or is amended to contain, a copy of the warning in a prominent position or is accompanied by a copy of the warning:
+- (c) ensure that any disclosure document or other offer document of the kind that is specified in the order contains, or is amended to contain, a copy of the warning in a prominent position or is accompanied by a copy of the warning:
 - (d) ensure that any document of the kind that is specified in the order and that is required by any provision of the financial markets legislation to be given by the relevant person, or any of those associated persons, to another person contains, or is amended to contain, a copy of the warning in a prominent position or is accompanied by a copy of the warning.
 
 (2) The FMA may make an order under subsection (1) on the terms and conditions (if any) that it thinks fit.
@@ -949,17 +979,20 @@ If the FMA applies for the leave of the High Court to commence proceedings under
 
 - (a) **relevant person** means—
   - (i) a person who is or has been a financial markets participant; or
-  - (ii) a person who is or has engaged in conduct that involves dealings in securities:
+  - (ii) a person who is or has engaged in conduct that involves dealings in financial products:
 - (b) **disclosure document**—
   - (i) has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013; and
   - (ii) includes a register entry (within the meaning of that Act):
-- (c) **offer document** means a document that contains or refers to an offer to acquire or dispose of securities:
+- (c) **offer document** means a document that contains or refers to an offer to acquire or dispose of financial products:
 - (d) **offer**, **restricted communication**, **associated person**, and **distributed** have the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
 
 <details><summary>Amendment history</summary>
 
 - Section 49(1)(b): replaced, on 1 April 2014, by [section 70(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561316) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(1)(c): amended, on 1 December 2014, by [section 70(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561316) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(7)(a)(ii): amended, on 1 December 2014, by [section 70(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561316) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 49(7)(b): replaced, on 1 April 2014, by [section 70(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561316) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(7)(c): amended, on 1 December 2014, by [section 70(5)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561316) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 49(7)(d): replaced, on 1 April 2014, by [section 70(6)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561316) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
@@ -1658,7 +1691,7 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 
 [s 4](#DLM3231030)
 
-<a id="DLM3232236"></a>
+<a id="DLM6330252"></a>
 
 ##### Part 1
 
@@ -1666,29 +1699,21 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 
 [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
 
+[Financial Markets Authority Act 2011](#DLM3231004)
+
+[Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503)
+
+[Financial Markets Supervisors Act 2011](10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100)
+
 [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
 
-[Parts 4](../2006/40-kiwisaver-act-2006.md#DLM379122) and [5](../2006/40-kiwisaver-act-2006.md#DLM379444) and [Schedules 1](../2006/40-kiwisaver-act-2006.md#DLM379487) and [2](../2006/40-kiwisaver-act-2006.md#DLM379715) of the KiwiSaver Act 2006
+[Part 4](../2006/40-kiwisaver-act-2006.md#DLM379122) and [Schedule 1](../2006/40-kiwisaver-act-2006.md#DLM379487) of the KiwiSaver Act 2006
 
 [Sections 45U](../1989/44-public-finance-act-1989.md#DLM4576397) and [45V](../1989/44-public-finance-act-1989.md#DLM4577903) of the Public Finance Act 1989
 
-[Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
-
-[Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
-
-[Securities Transfer Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md)
-
-[Securities Trustees and Statutory Supervisors Act 2011](10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100)
-
-[Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
-[Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md)
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1: amended, on 1 July 2012, by [section 82](21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
-- Schedule 1 Part 1: amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
-- Schedule 1 Part 1: amended, on 1 October 2011, by [section 60(2)](10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3639907) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Schedule 1 Part 1: replaced, on 1 December 2014, by [section 72(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561326) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1720,8 +1745,11 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 
 [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179)
 
+[Trustee Companies Management Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md)
+
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 1 December 2014, by [section 72(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561326) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 Part 2: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
@@ -3829,14 +3857,10 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
-Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [sections 62](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561284), [64](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561306), [65](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561307), [66(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561308), [67–69](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561309), [70(1), (4), and (6)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561316), [71](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561325)
-
-Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [sections 63–72](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 245](../2012/24-search-and-surveillance-act-2012.md#DLM4356305)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](81-criminal-procedure-act-2011.md#DLM3360714)
 
 Auditor Regulation Act 2011 (2011 No 21): [section 82](21-auditor-regulation-act-2011.md#DLM3231525)
-
-Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [section 60(2)](10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3639907)
