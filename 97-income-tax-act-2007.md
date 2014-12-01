@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2014-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 1 November 2007
 
@@ -40539,7 +40539,7 @@ business , full reinsurance , income year , life insurance , life insurance poli
 
 **Fund must be registered**
 
-(3) At all times in the income year, the fund must be registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+(3) At all times in the income year, the fund must be registered as a superannuation scheme or a workplace savings scheme on the register of managed investment schemes (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
 
 **Trustee cannot be a life insurance company**
 
@@ -40591,9 +40591,11 @@ business , full reinsurance , income year , life insurance , life insurance poli
 - (a) the fund complies with subsections (3) to (8) for an income year:
 - (b) the fund ceases to comply with the subsections for an income year.
 
-**Objection under Superannuation Schemes Act**
+**Objection against FMA decision**
 
-(13) A person dissatisfied with the FMA's decision may appeal against the decision under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 and has no right of objection under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
+(13) A person dissatisfied with the FMA's decision may appeal against the decision to the High Court and has no right of objection under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
+
+(13A) A decision against which an appeal is lodged under subsection (13) continues in force unless the High Court orders otherwise.
 
 **Meaning of related by employment**
 
@@ -40608,7 +40610,7 @@ associated , company , employee , employer , income year , life insurance , life
 
 <details><summary>Amendment history</summary>
 
-- Section EY 11(3): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section EY 11(3): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section EY 11(5) heading: substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 57(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123502) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EY 11(5): substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 57(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123502) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EY 11(7) heading: amended (with effect on 1 April 2008), on 6 October 2009, by [section 188(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178512) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -40620,7 +40622,9 @@ associated , company , employee , employer , income year , life insurance , life
 - Section EY 11(11): amended (with effect on 1 April 2008), on 6 October 2009, by [section 188(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178512) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 11(12) heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section EY 11(12): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section EY 11(13): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section EY 11(13) heading: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section EY 11(13): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section EY 11(13A): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section EY 11 list of defined terms **superannuation contribution**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 188(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178512) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -59801,7 +59805,7 @@ category B income , income , investor class , investor interest , life fund PIE 
 
 - (a) has 100 shareholders or more; and
 - (b) has resolved to become a company listed on a recognised exchange in New Zealand if it were to obtain the required consents; and
-- (c) has applied to the Securities Commission or the FMA for an exemption to disclose in a prospectus its intention to become a listed company; and
+- (c) has applied to the Securities Commission or the FMA for an exemption to disclose in a product disclosure statement its intention to become a listed company; and
 - (d) satisfies the Commissioner that the company would apply to become a listed company if it were to obtain the required consents.
 
 **Two-year period**
@@ -59826,6 +59830,7 @@ Commissioner , company , listed company , listed PIE , New Zealand , PIE , recog
 <details><summary>Amendment history</summary>
 
 - Section HM 18: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 18(1)(c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section HM 18(1)(c): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section HM 18(3) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 48(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516247) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 18(3): added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 48(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516247) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -59875,7 +59880,7 @@ amount , company , director , FDP credit , imputation credit , income , investor
 
 (2) A foreign investment zero-rate PIE is resident in New Zealand for the purposes of [section HM 8](#DLM2888721) if it—
 
-- (a) is a unit trust to which the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) applies; and
+- (a) is a unit trust; and
 - (b) has a trustee who is resident in New Zealand.
 
 amount , foreign investment zero-rate PIE , foreign- sourced amount , income , resident in New Zealand , trustee , unit trust
@@ -59883,6 +59888,7 @@ amount , foreign investment zero-rate PIE , foreign- sourced amount , income , r
 <details><summary>Amendment history</summary>
 
 - Section HM 19B: inserted, on 29 August 2011, by [section 62](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819647) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 19B(2)(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -70651,7 +70657,7 @@ civil union partner , de facto partner , family scheme income , income year , no
 - (l) a monetary benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) that is exempt income:
 - (m) a pension or allowance under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) that is exempt income:
 - (n) a payment that is exempt income under [section CW 33(1)(c), (e), or (f)](#DLM1513240) (Allowances and benefits):
-- (o) an amount that is declared not to be income for the purposes of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) by a regulation under [section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
+- (o) an amount that is declared not to be income for the purposes of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) by a regulation under [section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
 - (p) included in the family scheme income of the person under another section:
 - (q) expressly excluded from the family scheme income of the person under another section:
 - (r) a payment—
@@ -90260,7 +90266,7 @@ amount , amount of tax , Commissioner , imputation credit , Maori authority cred
   - (i) to repay a student loan under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903):
   - (ii) to pay fees and expenses related to tertiary education:
   - (iii) to buy a home if the person does not own one:
-  - (iv) that the person would be permitted to make if the scheme were a KiwiSaver scheme under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371):
+  - (iv) that the person would be permitted to make if the scheme were a KiwiSaver scheme:
   - (v) in circumstances set out in the distribution rules that have been approved under subsection (1)(c)(i):
 - (c) the entity may require the person to provide information to ensure that the requirements relating to a withdrawal are met.
 
@@ -90272,6 +90278,7 @@ Commissioner , income year , portfolio investment entity , retirement savings sc
 
 - Section RH 3: inserted, on 1 April 2008, by [section 545](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172926) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RH 3(2)(b)(i): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section RH 3(2)(b)(iv): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -93001,7 +93008,7 @@ In this Act, unless the context requires otherwise,—
 - (a) meet all the requirements set out in [schedule 28](#DLM1695106) (Requirements for complying fund rules); and
 - (b) do not detract from those requirements
 
-**complying superannuation fund** means a superannuation fund that is approved as a complying superannuation fund under [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989
+**complying superannuation fund** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **complying trust** is defined in [section HC 10](#DLM1517274) (Complying trusts)
 
@@ -93298,7 +93305,7 @@ In this Act, unless the context requires otherwise,—
 
 **deferred military pay** is defined in [section CW 24(2)](#DLM1513215) (Deferred military pay for active service) for the purposes of that section
 
-**defined benefit fund** means a superannuation scheme, registered under the Superannuation Schemes Act 1989, that must comply with section 15(1)(a) of that Act
+**defined benefit fund** means a superannuation scheme or workplace savings scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) that operates on the principle of unallocated funding
 
 **dependent child**, for a child and a person,—
 
@@ -94727,7 +94734,7 @@ In this Act, unless the context requires otherwise,—
 
 **KiwiSaver contributions** means a contribution required to be deducted under Part 3, [subpart 1](../2006/40-kiwisaver-act-2006.md#DLM379030) of the KiwiSaver Act 2006
 
-**KiwiSaver scheme** means a KiwiSaver scheme, as defined in [section 4](../2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006
+**KiwiSaver scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **Kyoto unit**
 
@@ -96224,7 +96231,7 @@ In this Act, unless the context requires otherwise,—
 
 **public unit trust** means—
 
-- (a) a unit trust that offers securities to the public under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and that has 100 or more unit holders, treating all associated persons as 1 person, who are—
+- (a) a unit trust in respect of which regulated offers are made under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) and that has 100 or more unit holders, treating all associated persons as 1 person, who are—
   - (i) unit trust managers who hold units in the ordinary course of their activities in relation to the unit trust; or
   - (ii) persons with an interest of 25% or less in the unit trust, treating all associated persons as 1 person; or
   - (iii) persons with an interest of 25% or more in the unit trust, treating all associated persons as 1 person, if their interest is 25% or more because of unusual or temporary circumstances, such as the recent establishment or forthcoming termination of the unit trust, and if the unit trust would meet the requirements of any of paragraphs (b), (c), (d), and (e); or
@@ -96234,8 +96241,8 @@ In this Act, unless the context requires otherwise,—
   - (iii) a life insurance company:
   - (iv) a superannuation fund:
   - (v) a unit trust manager, trustee, or person nominated by the manager or the trustee who holds units in the ordinary course of management activities in relation to the unit trust:
-  - (vi) a person with an interest of 25% or less in the unit trust, treating all associated persons as 1 person, if the unit trust offers securities to the public under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
-  - (vii) a person with an interest of 25% or more in the unit trust, treating all associated persons as 1 person, if their interest is 25% or more because of unusual or temporary circumstances, such as the recent establishment or forthcoming termination of the unit trust, and if the unit trust would meet the requirements of any of paragraphs (a), (c), (d), and (e), and if the unit trust offers securities to the public under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); or
+  - (vi) a person with an interest of 25% or less in the unit trust, treating all associated persons as 1 person, if regulated offers in respect of the unit trust are made under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
+  - (vii) a person with an interest of 25% or more in the unit trust, treating all associated persons as 1 person, if their interest is 25% or more because of unusual or temporary circumstances, such as the recent establishment or forthcoming termination of the unit trust, and if the unit trust would meet the requirements of any of paragraphs (a), (c), (d), and (e), and if regulated offers in respect of the unit trust are made under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503); or
 - (c) a unit trust that has less than 100 unit holders if it could reasonably be regarded as a widely-held investment vehicle for direct investment by members of the public despite its number of unit holders or investors; or
 - (d) a unit trust that has less than 100 unit holders if it has less than 100 unit holders or investors because of unusual or temporary circumstances, such as its recent establishment or forthcoming termination, and if it would otherwise meet the requirements of any of paragraphs (a), (b), (c), and (e); or
 - (e) a unit trust that has less than 100 unit holders if it could reasonably be regarded as a vehicle mainly for investment by widely-held vehicles for direct investment that are 1 or more of the following:
@@ -96386,12 +96393,7 @@ In this Act, unless the context requires otherwise,—
   - (v) being the trustee of a trust under which a relative has benefited or is eligible to benefit:
 - (b) is defined in [section HC 36(5)](#DLM1517363) for the purposes of only that section:
 - (bb) in the definition of **look-through company**, means a person connected with another person by any of the means described in paragraph (a)(i) to (iv):
-- (c) for the purposes of the definition of **relative** in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, means a person connected with another person by—
-  - (i) being within the fourth degree of blood relationship to the other:
-  - (ii) being in a marriage, civil union, or de facto relationship with the other:
-  - (iii) being in a marriage, civil union, or de facto relationship with a person who is within the fourth degree of blood relationship to the other:
-  - (iv) being adopted as a child of the other or as a child of a person who is within the third degree of relationship to the other:
-  - (v) being the trustee of a trust under which a relative of the other person has benefited or is eligible to benefit
+- (c) *\[Repealed\]*
 
 **relevant balance date** is defined in [section GB 45](#DLM1517034) (Arrangements involving money not at risk) for the purposes of that section
 
@@ -96998,10 +97000,10 @@ In this Act, unless the context requires otherwise,—
 - (a) means a disposition of property to or for the benefit of a superannuation scheme in consideration for which fully adequate consideration in money or money’ worth does not pass from the scheme to a person; and
 - (b) does not include a benefit that may pass from the scheme to a person under the terms of the scheme
 
-**superannuation fund**—
+**superannuation fund** means—
 
-- (a) means a superannuation scheme registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) or a KiwiSaver scheme that is registered under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371); and
-- (b) for a superannuation fund that is a trust, means the trustees of the fund
+- (a) a retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013); and
+- (b) for a retirement scheme that is a trust, the trustees of the retirement scheme
 
 **superannuation policy** is defined in [section DZ 2(3)](#DLM1514206) (Life insurers acquiring property before 1 April 1988) for the purposes of that section and [section EZ 1](#DLM1515974) (Life insurers acquiring property before 1 April 1988)
 
@@ -97574,7 +97576,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **compensation**: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(3)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **complying fund calculation period**: repealed, on 1 April 2009, by [section 56(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765011) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **complying fund rules**: replaced, on 1 April 2012, by [section 13(2)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741021) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
-- Section YA 1 **complying superannuation fund**: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section YA 1 **complying superannuation fund**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 **compulsory employer contribution**: inserted, on 1 April 2008, by [section 135(2)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 **consideration** paragraph (aa): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(28)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **consideration** paragraph (b)(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(11)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -97615,6 +97617,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **deductible output tax**: inserted, on 1 April 2011, by [section 132(9)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **deductible output tax** paragraph (a)(iii): amended (with effect on 1 April 2011), on 2 November 2012, by [section 154(6)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **deductible output tax** paragraph (a)(iv): inserted (with effect on 1 April 2011), on 2 November 2012, by [section 154(6)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **defined benefit fund**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 **dependent child**: substituted, on 24 August 2010 (applying for the 2008–09 and later income years), by [section 7(1)](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170220) of the Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104).
 - Section YA 1 **derivative instrument**: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 557(41)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **derived from New Zealand**: repealed, on 21 December 2010, by [section 132(10)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -97835,6 +97838,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **jurisdictional income ratio**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(104)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **jurisdictional income ratio**: amended (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by [section 130(8)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **KiwiSaver calculation period**: repealed, on 1 April 2009, by [section 56(3)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765011) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section YA 1 **KiwiSaver scheme**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 **Kyoto unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(105)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **land investment company**: substituted (with effect on 1 April 2010), on 21 December 2010, (applying for the 2010–11 and later income years) by [section 132(22)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **land investment company** paragraph (c): amended (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by [section 130(9)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -98124,6 +98128,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **public authority** paragraph (b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **public authority** paragraph (d): amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 **public authority** paragraph (e): inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section YA 1 **public unit trust** paragraph (a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section YA 1 **public unit trust** paragraph (b)(vi): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section YA 1 **public unit trust** paragraph (b)(vii): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 **qualifying electoral candidate**: inserted, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section YA 1 **qualifying event**: repealed, on 6 October 2009, by [section 557(173)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **quarterly FDR hedging ratio**: inserted, on 17 July 2013, by [section 98(34)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -98155,7 +98162,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **relative** paragraph (a): amended, on 1 April 2010, by [section 118(23)(a)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **relative** paragraph (b): amended, on 1 April 2010, by [section 118(23)(b)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **relative** paragraph (bb): inserted, on 2 November 2012 (applying for income years beginning on or after the date on which the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985802) receives the Royal assent), by [section 154(35)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section YA 1 **relative** paragraph (c): added, on 1 April 2010, by [section 118(23)(c)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **relative** paragraph (c): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 **replacement ETS unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(181)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **replacement forest land emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(181)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **replacement forest land emissions unit** paragraph (a): substituted (with effect on 1 January 2009), on 7 September 2010, by [section 117(22)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -98236,6 +98243,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **subsidy claim form** paragraph (b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **subsidy claim form** paragraph (f): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **substituting debenture**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(204)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **superannuation fund**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 **superannuation scheme** paragraph (a)(ii): repealed, on 1 April 2008, by [section 135(7)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 **superannuation scheme** paragraph (a)(iv): amended, on 2 November 2012, by [section 154(38)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **superannuation scheme** paragraph (a)(v): amended, on 1 April 2014, by [section 127(53)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -102659,8 +102667,8 @@ expenditure related to the acquisition of land
 **KiwiSaver rules**
 
 - (1) The first requirement is that the rules are the same, though modified as necessary, as the rules for KiwiSaver schemes set out in—
-  - (a) [sections 101G](../2006/40-kiwisaver-act-2006.md#DLM1233489) and [196](../2006/40-kiwisaver-act-2006.md#DLM379433) of the KiwiSaver Act 2006; and
-  - (b) schedule 1, [clauses 2](../2006/40-kiwisaver-act-2006.md#DLM379489), [4(1) to (4)](../2006/40-kiwisaver-act-2006.md#DLM379491), [7](../2006/40-kiwisaver-act-2006.md#DLM379496), [9](../2006/40-kiwisaver-act-2006.md#DLM379700), and [17](../2006/40-kiwisaver-act-2006.md#DLM379713) of that Act.
+  - (a) [sections 101G](../2006/40-kiwisaver-act-2006.md#DLM1233489) and [127](../2006/40-kiwisaver-act-2006.md#DLM379139) of the KiwiSaver Act 2006; and
+  - (b) schedule 1, [clauses 2](../2006/40-kiwisaver-act-2006.md#DLM379489), [4(1) to (4)](../2006/40-kiwisaver-act-2006.md#DLM379491), [4(6)](../2006/40-kiwisaver-act-2006.md#DLM378380), [7](../2006/40-kiwisaver-act-2006.md#DLM379496), [9](../2006/40-kiwisaver-act-2006.md#DLM379700), and [17](../2006/40-kiwisaver-act-2006.md#DLM379713) of that Act.
 
 **Withdrawals**
 
@@ -102712,6 +102720,7 @@ expenditure related to the acquisition of land
 
 <details><summary>Amendment history</summary>
 
+- Schedule 28: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 28: amended, on 1 April 2013 (applying for the payments of salary or wages for pay periods beginning on or after that date), by [section 166(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985958) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Schedule 28: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Schedule 28: amended (with effect on 1 April 2009), on 6 October 2009, by [section 587](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178929) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -122165,6 +122174,8 @@ Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [sectio
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193)
 
 Income Tax (Minimum Family Tax Credit) Order 2013 (SR 2013/438): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/438-income-tax-minimum-family-tax-credit-order-2013.md)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [Part 1](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165806), [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435)
 
