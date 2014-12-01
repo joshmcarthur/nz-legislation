@@ -10,9 +10,23 @@ gazetted: "2012-03-29"
 
 # Futures Contracts (Financial Transmission Rights) Notice 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/62-futures-contracts-financial-transmission-rights-notice-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/62-futures-contracts-financial-transmission-rights-notice-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/62-futures-contracts-financial-transmission-rights-notice-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/62/en/2012-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/62-futures-contracts-financial-transmission-rights-notice-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/62-futures-contracts-financial-transmission-rights-notice-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/62-futures-contracts-financial-transmission-rights-notice-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/62/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 37(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, the Financial Markets Authority gives the following notice (to which is appended a statement of reasons of the Financial Markets Authority).
+**Version as at:** 1 December 2014
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Futures Contracts (Financial Transmission Rights) Notice 2012: revoked, on 1 December 2014, pursuant to [section 4(1)(b)](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+Pursuant to [section 37(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), the Financial Markets Authority gives the following notice (to which is appended a statement of reasons of the Financial Markets Authority).
 
 **Notice**
 
@@ -65,8 +79,26 @@ The Financial Markets Authority considers that it is appropriate to make the dec
 - because FTRs relate to the differential between 2 prices, rather than the price of electricity, the contracts are purely synthetic and can never be settled by actual delivery. The fact that contracts are, or can be, cash-settled is a key characteristic of futures contracts:
 - if FTRs are not futures contracts, they may be regulated as securities under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md). The disclosure requirements (about the clearing manager) under the Securities Act 1978 do not provide the best regulatory solution for FTRs. The treatment of FTRs as futures contracts under the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) provides a more appropriate regulatory regime for them than treating them as securities under the Securities Act 1978. The declaration enables FTRs to be regulated as futures contracts and provides legal certainty in the market about the regulatory treatment that will be applied to them.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 29 March 2012.
 
-This notice is administered by the Financial Markets Authority.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Futures Contracts (Financial Transmission Rights) Notice 2012 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 4(1)(b)](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110)
