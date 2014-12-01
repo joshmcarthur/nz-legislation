@@ -10,9 +10,9 @@ gazetted: "2006-11-30"
 
 # KiwiSaver Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2012-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2012
+**Version as at:** 1 December 2014
 
 Anand Satyanand, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 27th day of November 2006
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -64,48 +64,87 @@ In these regulations, unless the context otherwise requires,—
 
 </details>
 
+<a id="DLM6357503"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM6357537) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 1 December 2014, by [regulation 4](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287757) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
+
+</details>
+
 ### Applications for approval as exempt employers
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 December 2014, by [regulation 5](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287759) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
+
+</details>
 
 <a id="DLM418394"></a>
 
 #### 4 Purpose of regulation on exempt employer applications
 
-The purpose of [regulation 5](#DLM418395) is to prescribe requirements for documents provided in each application for approval of an employer as an exempt employer under [section 29](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378867) of the Act.
+<details><summary>Amendment history</summary>
+
+- Regulation 4: revoked, on 1 December 2014, by [regulation 5](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287759) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM418395"></a>
 
 #### 5 Documents must provide supporting evidence with cross-references
 
-The documents provided in the application must—
+<details><summary>Amendment history</summary>
 
-- (a) include all supporting evidence that demonstrates the scheme complies with the rules in [section 25](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378858) of the Act; and
-- (b) contain, or have attached, a statement that provides cross-references, for each rule in [section 25](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378858), to the relevant page or provisions of the supporting evidence that demonstrates compliance with that rule.
+- Regulation 5: revoked, on 1 December 2014, by [regulation 5](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287759) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
+
+</details>
+
+*\[Revoked\]*
 
 ### Requirements for annual report and annual return on KiwiSaver scheme
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 December 2014, by [regulation 6](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287760) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
+
+</details>
 
 <a id="DLM4376400"></a>
 
 #### 5A Purpose of regulation on requirements for annual report
 
-The purpose of [regulation 5B](#DLM4376401) is to prescribe the information, statements, certificates, and documents that must be contained in, or attached to, the annual report required under [section 123](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379134) of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 5A: inserted, on 31 March 2012, by [regulation 4](../2012/32-kiwisaver-amendment-regulations-2012.md#DLM4310207) of the KiwiSaver Amendment Regulations 2012 (SR 2012/32).
+- Regulation 5A: revoked, on 1 December 2014, by [regulation 6](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287760) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM4376401"></a>
 
 #### 5B What is required in annual report
 
-(1) The information, statements, certificates, and documents specified in [Schedule 1A](#DLM4376402) are prescribed for the purposes of [section 123(3)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379134) of the Act.
+<details><summary>Amendment history</summary>
 
-(2) The annual report must contain or, if that is impractical, have attached to it the information, statements, certificates, and documents specified in [Schedule 1A](#DLM4376402) that are applicable.
+- Regulation 5B: revoked, on 1 December 2014, by [regulation 6](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287760) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
+
+</details>
+
+*\[Revoked\]*
+
+### Requirements for annual return on KiwiSaver scheme
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5B: inserted, on 31 March 2012, by [regulation 4](../2012/32-kiwisaver-amendment-regulations-2012.md#DLM4310207) of the KiwiSaver Amendment Regulations 2012 (SR 2012/32).
+- Heading: inserted, on 1 December 2014, by [regulation 7](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287761) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 
 </details>
 
@@ -113,11 +152,12 @@ The purpose of [regulation 5B](#DLM4376401) is to prescribe the information, sta
 
 #### 6 Purpose of annual return regulations
 
-[Regulations 8](#DLM418399) and [9](#DLM418800) provide for the annual return required under [section 125](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379136) of the Act.
+[Regulations 8](#DLM418399) and [9](#DLM418800) provide for the annual return required under [section 124](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379135) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6: substituted, on 19 December 2007, by [section 113](../../../act/public/2007/110-taxation-kiwisaver-act-2007.md#DLM1107372) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Regulation 6: amended, on 1 December 2014, by [regulation 8](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287763) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 
 </details>
 
@@ -137,13 +177,14 @@ The purpose of [regulation 5B](#DLM4376401) is to prescribe the information, sta
 
 #### 8 When annual return must be provided to FMA and to what period it must relate
 
-(1) The trustees of a KiwiSaver scheme must provide the annual return for the scheme to the FMA on or before 31 May 2008, and 31 May in each subsequent year.
+(1) The manager of a KiwiSaver scheme must provide the annual return for the scheme to the FMA on or before 31 May 2008, and 31 May in each subsequent year.
 
 (2) The annual return must relate to the 12-month period ending on the immediately preceding 31 March.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 8 heading: amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 8(1): amended, on 1 December 2014, by [regulation 9](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287764) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 - Regulation 8(1): amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -152,7 +193,7 @@ The purpose of [regulation 5B](#DLM4376401) is to prescribe the information, sta
 
 #### 9 What is required in annual return
 
-(1) The annual return must be—
+(1) The annual return must be,—
 
 - (a) for a KiwiSaver scheme that is not a default KiwiSaver scheme, in [form 1](#DLM418845) of Schedule 1; and
 - (b) for a default KiwiSaver scheme, in [form 2](#DLM418846) of Schedule 1.
@@ -163,14 +204,17 @@ The purpose of [regulation 5B](#DLM4376401) is to prescribe the information, sta
 - (b) if the scheme was registered as a KiwiSaver scheme for only part of the 12-month period to which the annual return relates, needs to be included only for that part; and
 - (c) need not include information—
   - (i) about an identifiable individual; or
-  - (ii) that is not in the possession or control of the trustees, the manager, or the administration manager of the scheme; or
-  - (iii) that is not readily ascertainable from information that is in the possession or control of the trustees, the manager, or the administration manager.
+  - (ii) that is not in the possession or control of the supervisor, the manager, or the administration manager of the scheme; or
+  - (iii) that is not readily ascertainable from information that is in the possession or control of the supervisor, the manager, or the administration manager.
 
 (3) The annual return must have attached a certificate by the provider of the KiwiSaver scheme that the information contained in the annual return is correct to the best of the provider's knowledge and belief (subject to subclause (2)).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 9(1): amended, on 1 December 2014, by [regulation 10(1)](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287765) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
+- Regulation 9(2)(c)(ii): amended, on 1 December 2014, by [regulation 10(2)](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287765) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 - Regulation 9(2)(c)(ii): amended, on 1 May 2011, by [section 56](../../../act/public/2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Regulation 9(2)(c)(iii): amended, on 1 December 2014, by [regulation 10(2)](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287765) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 - Regulation 9(2)(c)(iii): amended, on 1 May 2011, by [section 56](../../../act/public/2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Regulation 9(3): amended, on 1 May 2011, by [section 56](../../../act/public/2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 
@@ -184,13 +228,14 @@ The purpose of [regulation 5B](#DLM4376401) is to prescribe the information, sta
 
 (1) [Regulations 11](#DLM418804) and [12](#DLM418806) deal with the FMA's function under the Act and a court’s function under the KiwiSaver scheme rules of considering whether a KiwiSaver scheme complies with [clause 2](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379489) of the KiwiSaver scheme rules (which requires fees not to be unreasonable) (the **fees assessment**).
 
-(2) The purpose of these regulations is to prescribe a process for the FMA's fees assessment and the matters to which the FMA or a court must have regard in carrying out a fees assessment (*see* [section 127](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379139) of the Act and [clause 2](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379489) of the KiwiSaver scheme rules).
+(2) The purpose of these regulations is to prescribe a process for the FMA's fees assessment and the matters to which the FMA or a court must have regard in carrying out a fees assessment (*see* [section 118](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379129) of the Act and [clause 2](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379489) of the KiwiSaver scheme rules).
 
 (3) Neither [regulation 11](#DLM418804) nor [regulation 12](#DLM418806) prevents the FMA or the court from considering any other matter that the FMA or the court considers relevant.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 10(1): amended, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 10(2): amended, on 1 December 2014, by [regulation 11](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287766) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 - Regulation 10(2): amended, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Regulation 10(2): amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Regulation 10(3): amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -300,44 +345,62 @@ Each scheme provider agreement must cover the following matters (without limitin
 
 #### 17 Purpose of regulation on application of Financial Transactions Reporting Act 1996
 
-(1) [Section 204](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379441) of the Act exempts certain cases from [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996, but requires the provider to make reasonable efforts to verify a person’s identity at the time the person becomes a member of a KiwiSaver scheme.
+(1) [Section 128](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379140) of the Act exempts certain cases from [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996, but requires the provider to make reasonable efforts to verify a person’s identity at the time the person becomes a member of a KiwiSaver scheme.
 
 (2) The purpose of [regulation 18](#DLM418815) is to determine what must be treated as those reasonable efforts (without limiting what else might constitute those reasonable efforts).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 17(1): amended, on 1 December 2014, by [regulation 12](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287767) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
+
+</details>
+
 <a id="DLM418815"></a>
 
-#### 18 What must be treated as reasonable efforts under section 204 of Act
+#### 18 What must be treated as reasonable efforts under section 128 of Act
 
-(1) A provider makes reasonable efforts for the purposes of [section 204(3)(a)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379441) of the Act as set out in the following table:
+(1) A provider makes reasonable efforts for the purposes of [section 128(3)(a)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379140) of the Act as set out in the following table:
 
 | **Steps for provider** | **When step constitutes reasonable efforts** |
 | --- | --- |
 | *Step 1*: make a request to the member that—<br>- (a) sets out what the member needs to do for the provider to verify his or her identity (eg, provide documentary evidence); and<br>- (b) is in writing; and<br>- (c) is sent by post to the address provided by the Commissioner under [section 51(3)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378899) of the Act (or if only an electronic address is provided, by email to that address); and<br>- (d) is sent as soon as practicable after the address is provided. | Until the member complies with the request, the provider has made reasonable efforts.<br>If the member complies with the request at any time (whether before or after any time for compliance set out in the request), the provider must do step 2. |
 | *Step 2*: verify the identity of the member as soon as practicable after the member complies with the request. | If the provider does step 2, the provider has made reasonable efforts. |
 
-(2) A reference in the steps in subclause (1) to **verifying identity** means verifying that identity in the way that would be required under [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996 if it were not for the exemption in [section 204(2)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379441) of the Act.
+(2) A reference in the steps in subclause (1) to **verifying identity** means verifying that identity in the way that would be required under [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996 if it were not for the exemption in [section 128(2)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379140) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18 heading: amended, on 1 December 2014, by [regulation 13(1)](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287768) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
+- Regulation 18(1): amended, on 1 December 2014, by [regulation 13(2)](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287768) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
+- Regulation 18(2): amended, on 1 December 2014, by [regulation 13(3)](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287768) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
+
+</details>
 
 ### Fees
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 December 2014, by [regulation 14](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287769) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
+
+</details>
 
 <a id="DLM418818"></a>
 
 #### 19 Fees
 
-(1) The fees set out in [Schedule 2](#DLM418847) must be paid to the FMA for the matters to which they relate.
-
-(2) The fees are inclusive of goods and services tax.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 19(1): amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 19: revoked, on 1 December 2014, by [regulation 14](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287769) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 
 </details>
+
+*\[Revoked\]*
 
 ### Fee subsidy
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 1 July 2007, by [regulation 4](../2007/152-kiwisaver-amendment-regulations-2007.md#DLM439239) of the KiwiSaver Amendment Regulations 2007 (SR 2007/152).
+- Heading: revoked, on 1 December 2014, by [regulation 15](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287770) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 
 </details>
 
@@ -345,32 +408,13 @@ Each scheme provider agreement must cover the following matters (without limitin
 
 #### 20 Fee subsidy
 
-(1) This regulation applies for a person if––
-
-- (a) the person is an employee who is a member of a KiwiSaver scheme, and is subject to the automatic enrolment rules before 1 April 2009:
-- (b) the person is an employee who is a member of a KiwiSaver scheme, and opts in under [section 34(1)(b)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378873) of the Act before 1 April 2009:
-- (c) a KiwiSaver scheme provider receives a valid application for membership for the person before 1 April 2009.
-
-(2) The chief executive of the Department must pay a fee subsidy of $20 for the person on each of the dates for the person provided in subclause (3).
-
-(3) For the person,––
-
-- (a) if 1 or 3 fee subsidy instalments have been paid before 1 April 2009, the date for the purpose of subclause (2) is 6 months after the last fee subsidy instalment:
-- (b) if no fee subsidy instalment has been paid before 1 April 2009, the dates for the purpose of subclause (2) are––
-  - (i) the date on which the Crown contribution made under [section 226](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379476) of the Act is payable in respect of the person; and
-  - (ii) 6 months after the date described in subparagraph (i).
-
-(4) Each payment of the fee subsidy must be paid to the provider of the person's KiwiSaver scheme.
-
-(5) The provider must use the contribution allocation for the person to credit each payment of the fee subsidy across the investment products of the KiwiSaver scheme to which the member has subscribed or been allocated.
-
-(6) However, if the person has subscribed or been allocated to more than 1 investment product of a KiwiSaver scheme and 1 or more of those investment products contain unvested employer contributions or any other contributions that are not fully vested in the member, the provider must, to the extent practicable, credit the fee subsidy on a pro rata basis across only the investment products that do not contain those sorts of contributions.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 20: substituted, on 1 April 2009, by [section 58](../../../act/public/2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765016) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Regulation 20: revoked, on 1 December 2014, by [regulation 15](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287770) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 
 </details>
+
+*\[Revoked\]*
 
 ### Mortgage diversion facility
 
@@ -597,7 +641,7 @@ For the purposes of [regulation 30](#DLM1141414), a notice complies with this re
 
 <details><summary>Amendment history</summary>
 
-- Heading: replaced, on 1 November 2012, by [regulation 4](../2012/282-kiwisaver-amendment-regulations-no-2-2012.md#DLM4697312) of the KiwiSaver Amendment Regulations (No 2) 2012 (SR 2012/282).
+- Heading: revoked, on 1 December 2014, by [regulation 16](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287771) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 
 </details>
 
@@ -605,31 +649,61 @@ For the purposes of [regulation 30](#DLM1141414), a notice complies with this re
 
 #### 32 Implied term as to no external financial advantages
 
-(1) The following clause is an implied term of the trust deed of every KiwiSaver scheme and overrides any express terms of the trust deed to the contrary.
+<details><summary>Amendment history</summary>
 
-> #### No external financial advantages
->
-> (1) The trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) must ensure that the entire value, benefit, or other return derived in respect of the member's accumulation is credited to the member's accumulation and is not received as an external financial advantage.
->
-> (2) In this clause, an **external financial advantage**—
->
-> - (a) means any direct or indirect financial advantage payable to or derived by the member or any associated person of the member (within the meaning of [subpart YB](../../../act/public/2007/97-income-tax-act-2007.md#DLM1522997) of the Income Tax Act 2007); and
-> - (b) includes the value of a reduction or an avoidance of a financial liability (such as a financial advantage obtained by using any part of the member's accumulation to offset, or to reduce the interest payable on, a loan); and
-> - (c) to avoid doubt, excludes permitted withdrawals.
->
-> (3) This clause does not prevent minor financial advantages that are incidental or secondary to a KiwiSaver scheme membership from being provided to or in respect of a member, including such advantages in the form of—
->
-> - (a) an inducement or incentive or other form of reward to contribute to, or be a member of, the KiwiSaver scheme; or
-> - (b) a reduction or rebate of the fees or commission payable to a financial adviser, or for financial adviser services, that takes into account the member's accumulation; or
-> - (c) rewards such as discounts on fees payable in respect of non-KiwiSaver services or products.
+- Regulation 32: revoked, on 1 December 2014, by [regulation 16](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287771) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 
-(2) Subclause (1) applies whether or not the trust deed for a KiwiSaver scheme was entered into before the date on which this regulation comes into force.
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM6357537"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 3A](#DLM6357503)
 
 <details><summary>Amendment history</summary>
 
-- Section 32: replaced, on 1 November 2012, by [regulation 4](../2012/282-kiwisaver-amendment-regulations-no-2-2012.md#DLM4697312) of the KiwiSaver Amendment Regulations (No 2) 2012 (SR 2012/282).
+- Schedule 1AA: inserted, on 1 December 2014, by [regulation 17](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287729) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 
 </details>
+
+### Provisions relating to KiwiSaver Amendment Regulations 2014
+
+<a id="DLM6357539"></a>
+
+#### 1 Transitional and savings provisions for pre-transition KiwiSaver schemes
+
+**Annual reports**
+
+(1) [Regulations 5A](#DLM4376400) and [5B](#DLM4376401) and [Schedule 1A](#DLM4376402), as in force immediately before the commencement of the [2014 amendment regulations](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287749), continue to apply to pre-transition KiwiSaver schemes for the purpose of any requirement to produce an annual report under [section 123](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379134) of the Act (as in force immediately before 1 December 2014 and to the extent saved by [Schedule 1](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293761) of the Financial Markets Conduct Regulations 2014) as if[regulations 6](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287760) and [18](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287772) of the 2014 amendment regulations had not been made.
+
+(2) However, in Schedule 1A, [clause 5(1)(b)](#DLM4376407),—
+
+- (a) the reference to matters prescribed under [section 228(1)(p)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379479) of the Act must be treated as a reference to matters prescribed under section 228(1)(j) of the Act (including matters that continue in force as if made under that section); and
+- (b) the reference to guidelines published by the FMA under [section 127](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379139) of the Act must be treated as including any guidance published by the FMA that relates to the matters in [section 118](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379129) of the Act.
+
+**Fees**
+
+(3) During the transitional period, [regulation 19](#DLM418818) and [Schedule 2](#DLM418847) (other than the item relating to [section 131](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379148) of the Act), as in force immediately before the commencement of the [2014 amendment regulations](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287749), continue to apply in respect of pre-transition KiwiSaver schemes as if [regulations 14](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287769) and [20](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287773) of the 2014 amendment regulations had not been made.
+
+**Trustee references**
+
+(4) During the transitional period, the following references (as inserted by the [2014 amendment regulations](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287749)) must, in relation to a pre-transition KiwiSaver scheme, be treated as a reference to the trustees of the scheme:
+
+- (a) the reference to a manager in [regulation 8(1)](#DLM418399):
+- (b) the references to a supervisor in [regulation 9(2)(c)(ii) and (iii)](#DLM418800).
+
+(5) During the transitional period, the references in [Schedule 1](#DLM418844) to supervisor fees (as inserted by the [2014 amendment regulations](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287749)) must, in relation to a pre-transition KiwiSaver scheme, be treated as a reference to trustee fees.
+
+**Interpretation**
+
+(6) In this clause,—
+
+**2014 amendment regulations** means the [KiwiSaver Amendment Regulations 2014](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287773)
+
+**pre-transition KiwiSaver schemes** and **transitional period** have the meanings set out in [clause 2(1)](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293764) of Schedule 1 of the Financial Markets Conduct Regulations 2014.
 
 <a id="DLM4376402"></a>
 
@@ -639,7 +713,7 @@ For the purposes of [regulation 30](#DLM1141414), a notice complies with this re
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1A: inserted, on 31 March 2012, by [regulation 5](../2012/32-kiwisaver-amendment-regulations-2012.md#DLM4310210) of the KiwiSaver Amendment Regulations 2012 (SR 2012/32).
+- Schedule 1A: revoked, on 1 December 2014, by [regulation 18](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287772) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 
 </details>
 
@@ -647,106 +721,73 @@ For the purposes of [regulation 30](#DLM1141414), a notice complies with this re
 
 #### 1 Description of scheme
 
-(1) The following details, as are applicable, relating to the scheme as at the end of the period covered by the annual report:
+<details><summary>Amendment history</summary>
 
-- (a) the name of the scheme:
-- (b) the name of the manager of the scheme:
-- (c) the name of the trustee of the scheme:
-- (d) the name of every promoter of the scheme:
-- (e) the name of every administration manager of the scheme:
-- (f) the name of every investment manager of the scheme:
-- (g) the names of every registrar, custodian, and auditor of the scheme.
+- Schedule 1A clause 1: revoked, on 1 December 2014, by [regulation 18](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287772) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 
-(2) The registration date of the most recent prospectus for the scheme that has been registered under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM4376404"></a>
 
 #### 2 Key information
 
-(1) A brief description of the investment performance of the scheme (or, if the scheme has more than 1 fund, for each fund in the scheme) for the financial year covered by the annual report, and the basis upon which the performance information has been calculated.
+<details><summary>Amendment history</summary>
 
-(2) The total amount of fees (specifying direct and indirect fees separately) that were charged by each of the persons or class of persons specified in clause 2 of the KiwiSaver scheme rules during the financial year covered by the annual report.
+- Schedule 1A clause 2: revoked, on 1 December 2014, by [regulation 18](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287772) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 
-(3) A statement of the numerical changes in the membership of the scheme during the financial year covered by the annual report, specifying the totals required at letters A, B, C, I, and M in table 2 of [form 1](#DLM418845) of Schedule 1.
+</details>
 
-(4) The number of members of the scheme who during the financial year covered by the annual report made a withdrawal and, in each case, the total amount withdrawn by those members—
-
-- (a) for the purchase of a first home under clause 8 of the KiwiSaver scheme rules:
-- (b) on the grounds of significant financial hardship under clause 10 of the KiwiSaver scheme rules:
-- (c) on the grounds of serious illness under clause 12 of the KiwiSaver scheme rules:
-- (d) on the grounds of permanent emigration under clause 14 of the KiwiSaver scheme rules.
-
-(5) The total amount of each type of contribution received by the provider for the financial year covered by the annual report, and the number of members credited with each type.
-
-(6) The total amount of members’ accumulations at the end of the financial year covered by the annual report, and the number of members with accumulations.
-
-(7) The number of members of the scheme who during the financial year covered by the annual report transferred money from an Australian complying superannuation scheme, and the total amount transferred in by all those members.
+*\[Revoked\]*
 
 <a id="DLM4376405"></a>
 
 #### 3 Changes relating to scheme
 
-(1) A summary of all changes that were made during the period covered by the annual report to—
+<details><summary>Amendment history</summary>
 
-- (a) the trust deed:
-- (b) the terms of the offer of interests in the scheme:
-- (c) the investment objectives and policy for the scheme or, if the scheme has more than 1 fund, for each fund of the scheme.
+- Schedule 1A clause 3: revoked, on 1 December 2014, by [regulation 18](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287772) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 
-(2) Details, as are applicable, of any changes during the period covered by the annual report in relation to—
+</details>
 
-- (a) the manager and any directors of the manager:
-- (b) the trustee or, in the case of a corporate trustee, any directors of the trustee:
-- (c) the promoter of the scheme:
-- (d) the administration manager or investment manager of the scheme:
-- (e) the registrar, custodian, or auditor of the scheme.
+*\[Revoked\]*
 
 <a id="DLM4376406"></a>
 
 #### 4 Financial statements and auditorʼs report
 
-(1) A reference to the financial statements for the scheme that comply with, and have been registered under, the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) for the period covered by the annual report, and the date of registration.
+<details><summary>Amendment history</summary>
 
-(2) The date of the auditor’s report on those financial statements, and a statement as to whether or not the report referred to a fundamental uncertainty or was qualified in any respect and, if so, an explanation of that uncertainty or qualification.
+- Schedule 1A clause 4: revoked, on 1 December 2014, by [regulation 18](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287772) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 
-(3) Either—
+</details>
 
-- (a) a reference to the summary financial statements that have been included in the prospectus for the scheme for the period covered by the annual report; or
-- (b) summary financial statements that meet,—
-  - (i) in the case of a restricted scheme, the requirements specified in clause 5 of [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009:
-  - (ii) in any other case, the requirements of clause 7 of [Schedule 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009.
-
-(4) A statement to the effect that the most recent prospectus, and financial statements and other documents of, or relating to, the scheme, are filed on a public register at the Companies Office of the Ministry of Economic Development and available for public inspection (including at http://www.business.govt.nz/companies).
-
-(5) A statement describing member’s rights to receive, on request, a copy of the most recent financial statements, auditor’s report, an estimate of the member’s benefits, or a copy of the most recent registered prospectus relating to the scheme.
+*\[Revoked\]*
 
 <a id="DLM4376407"></a>
 
 #### 5 Statement by trustee or manager
 
-(1) A statement by the trustee (in the case of a restricted scheme) or the manager (in the case of any other KiwiSaver scheme)—
+<details><summary>Amendment history</summary>
 
-- (a) as to whether or not—
-  - (i) all the benefits required to be paid from the scheme in accordance with the terms of the trust deed and the KiwiSaver scheme rules have been paid:
-  - (ii) the market value of the assets of the scheme at the close of the financial year equalled or exceeded the total value of benefits that would have been payable had all members of the scheme ceased to be members at that date and had provision been made for the continued payment of all benefits being paid to members and other beneficiaries as at the close of the financial year:
-  - (iii) there is a scheme provider agreement between the Commissioner and the provider of the scheme that remained in force throughout the period covered by the annual report:
-- (b) that, if there has been an increase in a fee referred to in clause 2 of the KiwiSaver scheme rules during the year, the fee as increased is not unreasonable in the trustee’s or manager’s opinion (as the case may be), having regard to any matters prescribed under [section 228(1)(p)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379479) of the Act and any guidelines published by the FMA under [section 127](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379139) of the Act:
-- (c) that contributions received in respect of each member, including contributions paid by way of the Commissioner in respect of that member, have been applied in accordance with the trust deed and the [Act](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378371).
+- Schedule 1A clause 5: revoked, on 1 December 2014, by [regulation 18](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287772) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 
-(2) In the case of a restricted scheme, a statement by the trustee as to whether or not more than 10% of the market value of the assets of the scheme is invested directly or indirectly (in a way it would be reasonable for the trustees to be aware of) in any employer who is a party to the scheme or in any company or entity associated with any such employer and if so, details of all such investments held during the year.
+</details>
 
-(3) In the case of any KiwiSaver scheme not referred to in subclause (2), a statement by the trustee as to whether or not, in respect of the relevant financial year, the trustee is satisfied that the manager has not breached an issuer obligation (as defined in [section 4(1)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) of the Securities Trustees and Statutory Supervisors Act 2011) in a material respect.
+*\[Revoked\]*
 
 <a id="DLM4376408"></a>
 
 #### 6 Inquiries and complaints
 
-(1) The names, or descriptions, and contact details (which must include an address and a business telephone number) of the officers, employees, or agents of the trustee (in the case of a restricted scheme) or manager (in the case of any other KiwiSaver scheme) to whom inquiries about the scheme may be made.
+<details><summary>Amendment history</summary>
 
-(2) The names, or descriptions, and contact details (which must include an address and a business telephone number) of the officers, employees, or agents of the trustee or manager (as the case may be) to whom complaints regarding the scheme may be made.
+- Schedule 1A clause 6: revoked, on 1 December 2014, by [regulation 18](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287772) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 
-(3) A statement explaining how to make a complaint about the trustee or manager (as the case may be), and the names and contact details (which must include an address and a business telephone number) of the persons to whom such a complaint may be made.
+</details>
 
-(4) A statement explaining how to make a complaint to an approved dispute resolution scheme about the manager or the trustee, and the name and contact details (which must include an address and a business telephone number) of the relevant dispute resolution scheme.
+*\[Revoked\]*
 
 <a id="DLM418844"></a>
 
@@ -780,7 +821,7 @@ Annual return for year ended 31 March \[*year*\]
 | Employer contributions | \[*number*\] | \[*amount*\] |  |
 | Crown contributions ([section 226](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379476)) and fee subsidies | \[*number*\] | \[*amount*\] |  |
 | Transfers of members’ accumulations into scheme from other KiwiSaver schemes | \[*number*\] | \[*amount*\] |  |
-| Transfers of members’ accummulations into scheme from registered superannuation schemes | \[*number*\] | \[*amount*\] |  |
+| Transfers of members’ accumulations into scheme from other retirement schemes | \[*number*\] | \[*amount*\] |  |
 | Transfers of members’ accumulations into scheme from Australian superannuation schemes | \[*number*\] | \[*amount*\] |  |
 | Lump sum contributions | \[*number*\] | \[*amount*\] |  |
 | Other voluntary contributions over [section 64](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379037) contribution rate | \[*number*\] | \[*amount*\] |  |
@@ -801,7 +842,7 @@ Annual return for year ended 31 March \[*year*\]
 | Invalid enrolment withdrawals | \[*number*\] | \[*amount*\] |  |
 | Administration fees |  | \[*amount*\] |  |
 | Investment management fees |  | \[*amount*\] |  |
-| Trustee fees |  | \[*amount*\] |  |
+| Supervisor fees and (in the case of a restricted scheme) trustee fees |  | \[*amount*\] |  |
 | Insurance premiums |  | \[*amount*\] |  |
 | Other scheme expenses |  | \[*amount*\] |  |
 | Taxation |  | \[*amount*\] |  |
@@ -812,6 +853,7 @@ Annual return for year ended 31 March \[*year*\]
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 1 table 1: amended, on 1 December 2014, by [regulation 19](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287731) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 - Schedule 1 form 1 table 1: amended, on 31 March 2012, by [regulation 6](../2012/32-kiwisaver-amendment-regulations-2012.md#DLM4310211) of the KiwiSaver Amendment Regulations 2012 (SR 2012/32).
 
 </details>
@@ -827,7 +869,7 @@ Annual return for year ended 31 March \[*year*\]
 | Members restarting contributions after stopping contributions for any other reason | \[*number*\] |  |
 | Members transferring into scheme from other KiwiSaver schemes | \[*number*\] |  |
 | Members transferring into scheme from Australian superannuation schemes | \[*number*\] |  |
-| Members transferring into scheme from registered superannuation schemes | \[*number*\] |  |
+| Members transferring into scheme from other retirement schemes | \[*number*\] |  |
 | *Total entries for annual return year* |  | \[***B:*** *total entries*\] |
 | **Categories of membership exits for annual return year** |  |  |
 | KiwiSaver end payment date exits | \[*number*\] |  |
@@ -858,6 +900,7 @@ Annual return for year ended 31 March \[*year*\]
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 1 table 2: amended, on 1 December 2014, by [regulation 19](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287731) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 - Schedule 1 form 1 table 2: amended, on 31 March 2012, by [regulation 6](../2012/32-kiwisaver-amendment-regulations-2012.md#DLM4310211) of the KiwiSaver Amendment Regulations 2012 (SR 2012/32).
 
 </details>
@@ -970,7 +1013,7 @@ Annual return for year ended 31 March \[*year*\]
 | Employer contributions | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
 | Crown contributions ([section 226](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379476)) and fee subsidies | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
 | Transfers of members’ accumulations into scheme from other KiwiSaver schemes |  |  |  | \[*number*\] | \[*amount*\] |  |
-| Transfers of members’ accumulations into scheme from registered superannuation schemes | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
+| Transfers of members’ accumulations into scheme from other retirement schemes | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
 | Transfers of members’ accumulations into scheme from Australian superannuation schemes | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
 | Lump sum contributions | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
 | Other voluntary contributions over [section 64](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379037) contribution rate | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
@@ -992,7 +1035,7 @@ Annual return for year ended 31 March \[*year*\]
 | Invalid enrolment withdrawals and late opt-outs | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
 | Administration fees |  | \[*amount*\] |  |  | \[*amount*\] |  |
 | Investment management fees |  | \[*amount*\] |  |  | \[*amount*\] |  |
-| Trustee fees |  | \[*amount*\] |  |  | \[*amount*\] |  |
+| Supervisor fees and (in the case of a restricted scheme) trustee fees |  | \[*amount*\] |  |  | \[*amount*\] |  |
 | Insurance premiums |  | \[*amount*\] |  |  | \[*amount*\] |  |
 | Taxation |  | \[*amount*\] |  |  | \[*amount*\] |  |
 | Other scheme expenses |  | \[*amount*\] |  |  | \[*amount*\] |  |
@@ -1002,6 +1045,7 @@ Annual return for year ended 31 March \[*year*\]
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 2 table 1: amended, on 1 December 2014, by [regulation 19](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287731) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 - Schedule 1 form 2 table 1: amended, on 31 March 2012, by [regulation 6](../2012/32-kiwisaver-amendment-regulations-2012.md#DLM4310211) of the KiwiSaver Amendment Regulations 2012 (SR 2012/32).
 
 </details>
@@ -1017,7 +1061,7 @@ Annual return for year ended 31 March \[*year*\]
 | Members restarting contributions after stopping contributions for any other reason | \[*number*\] |  | \[*number*\] |  |
 | Members transferring into scheme from other KiwiSaver schemes |  |  | \[*number*\] |  |
 | Members transferring into scheme from Australian superannuation schemes | \[*number*\] |  | \[*number*\] |  |
-| Members transferring into scheme from registered superannuation schemes |  |  | \[*number*\] |  |
+| Members transferring into scheme from other retirement schemes |  |  | \[*number*\] |  |
 | *Total entries for annual return year* |  | \[***B:*** *total entries*\] |  | \[***B2:*** *total entries*\] |
 | **Categories of membership exits for annual return year** |  |  |  |  |
 | KiwiSaver end payment date exits | \[*number*\] |  | \[*number*\] |  |
@@ -1049,6 +1093,7 @@ Annual return for year ended 31 March \[*year*\]
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 2 table 2: amended, on 1 December 2014, by [regulation 19](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287731) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 - Schedule 1 form 2 table 2: amended, on 31 March 2012, by [regulation 6](../2012/32-kiwisaver-amendment-regulations-2012.md#DLM4310211) of the KiwiSaver Amendment Regulations 2012 (SR 2012/32).
 
 </details>
@@ -1162,76 +1207,35 @@ Annual return for year ended 31 March \[*year*\]
 
 [r 19](#DLM418818)
 
-| **Matter** | **Fee** |
-| --- | --- |
-| On application to register a Kiwisaver scheme under [section 131](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379148) of the Act | $100 |
-| For an application for approval of a transfer under [section 119G](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM3718011) of the Act | $100 for each half-hour spent by the FMA considering the application |
-| For lodging an amendment to a trust deed of a Kiwisaver scheme under [section 129](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379144) of the Act | $50 |
-| For providing an annual report under [section 123](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379134) of the Act | $100 if net assets of the scheme are less than $3,000,000 |
-|  | $350 if net assets of the scheme are $3,000,000 or greater |
-| For requesting consent to the reversion of assets to an employer for the purposes of [section 129B](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM3720109) or [130](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379145) of the Act | $100 for each half-hour spent by the FMA considering the request |
-| On application under [section 168(c)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379195) of the Act for cancellation of registration of a Kiwisaver scheme | $250 |
-| For filing, under [section 174](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379404) of the Act, the final accounts of a Kiwisaver scheme that is wound up | $250 |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2: amended, on 1 May 2011, by [section 56](../../../act/public/2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Schedule 2: amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Schedule 2: revoked, on 1 December 2014, by [regulation 20](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287773) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 
 </details>
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 30 November 2006.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 November 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Regulations 2006 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
-
-[KiwiSaver Amendment Regulations (No 2) 2012](../2012/282-kiwisaver-amendment-regulations-no-2-2012.md#DLM4697305) (SR 2012/282)
+[KiwiSaver Amendment Regulations 2014](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287749) (LI 2014/338)
 
 [KiwiSaver Amendment Regulations 2012](../2012/32-kiwisaver-amendment-regulations-2012.md#DLM4310200) (SR 2012/32)
 
@@ -1243,12 +1247,8 @@ Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009
 
 Taxation (Budget Tax Measures) Act 2009 (2009 No 14): [sections 7](../../../act/public/2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095420), [8](../../../act/public/2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095421)
 
-Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [section 58](../../../act/public/2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765016)
-
 KiwiSaver Amendment Regulations (No 2) 2008 (SR 2008/307)
 
 Taxation (KiwiSaver) Act 2007 (2007 No 110): [sections 113–118](../../../act/public/2007/110-taxation-kiwisaver-act-2007.md#DLM1107372)
 
 [KiwiSaver Amendment Regulations 2007](../2007/152-kiwisaver-amendment-regulations-2007.md#DLM439230) (SR 2007/152)
-
-KiwiSaver Regulations 2006 (SR 2006/358): [regulation 32(4)](#DLM1142404)
