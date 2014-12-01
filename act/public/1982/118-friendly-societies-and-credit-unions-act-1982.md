@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 1 December 1982
 
@@ -1566,8 +1566,8 @@ Friendly Societies Act 1912 s 31 (NSW)
 
 (2) Subject to this Act, every dispute between—
 
-- (a) a member , or person claiming through a member (unless that member or person is a trustee appointed under [section 33(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978) or under the rules of a registered society or branch, and the society or branch or an officer thereof; or
-- (b) any person aggrieved who has ceased to be a member of a registered society or branch, or any person claiming through such person aggrieved (unless that person aggrieved or other person claiming through that person is a trustee appointed under [section 33(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978), and the society or branch or an officer thereof; or
+- (a) a member, or a person claiming through a member (unless that member or person is a supervisor appointed for the purposes of [subpart 1](../2013/69-financial-markets-conduct-act-2013.md#DLM4091079) of Part 4 of the Financial Markets Conduct Act 2013) or under the rules of a registered society or branch, and the society or branch or an officer of the society or branch; or
+- (b) any person aggrieved who has ceased to be a member of a registered society or branch, or any person claiming through such person aggrieved (unless that person aggrieved or other person claiming through that person is a supervisor appointed for the purposes of [subpart 1](../2013/69-financial-markets-conduct-act-2013.md#DLM4091079) of Part 4 of the Financial Markets Conduct Act 2013), and the society or branch or an officer of the society or branch; or
 - (c) any registered branch of any society or branch and the society or branch of which it is a branch; or
 - (d) an officer of any such registered branch and the society or branch of which that registered branch is a branch; or
 - (e) any 2 or more registered branches of any society or branch or any officers thereof respectively,—
@@ -1580,8 +1580,8 @@ shall be decided in the manner directed by the rules of the society or branch (i
 
 <details><summary>Amendment history</summary>
 
-- Section 78(2)(a): amended, on 15 April 2004, by [section 3(1)](../2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md#DLM244508) of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
-- Section 78(2)(b): amended, on 15 April 2004, by [section 3(2)](../2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md#DLM244508) of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
+- Section 78(2)(a): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 78(2)(b): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2087,7 +2087,7 @@ Credit Union Act 1969 s 28 (NSW)
 - (a) any person, society, or body of persons (whether corporate or unincorporate) specified in [Schedule 5](#DLM61377); or
 - (b) any person, society, or body of persons (whether corporate or unincorporate) lawfully carrying on the business of banking; or
 - (c) any building society registered under the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767); or
-- (d) any unit trust within the meaning of the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md); or
+- (d) *\[Repealed\]*
 - (e) the members of any fund in existence as at the commencement of this Act, being a fund which may otherwise be trading or carrying on business as a credit union but which is an integral part of an associated commercial or trading activity involving those members.
 
 (2) [Schedule 5](#DLM61377) may, from time to time by the Governor-General by Order in Council, be amended by adding, omitting, or amending the name of any person, society, or body of persons (whether corporate or unincorporate).
@@ -2097,6 +2097,12 @@ Credit Union Act 1969 s 28 (NSW)
 provided that the prohibition effected by this subsection shall not apply to any person, society, or body of persons using the words “savings society” or “loan society” or any cognate term or derivative of those words in reference to itself as at the commencement of this Act.
 
 Credit Union Act 1969 s 28(3) (NSW)
+
+<details><summary>Amendment history</summary>
+
+- Section 99(1)(d): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM60284"></a>
 
@@ -2308,14 +2314,12 @@ Credit Unions Act 1979 s 7 (UK)
 
 (4) In the event of a credit union incurring losses that exceed its retained earnings and reserves, the value of the credit union securities must be written down accordingly.
 
-(5) To avoid doubt,—
-
-- (a) an offer of securities under subsection (1) is an offer to the public and subject to the provisions of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
-- (b) credit union securities do not include shares under [section 107](#DLM60804).
+(5) To avoid doubt, credit union securities do not include shares under [section 107](#DLM60804).
 
 <details><summary>Amendment history</summary>
 
 - Section 107A: inserted, on 31 August 2012, by [section 5](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444314) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 107A(5): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2345,13 +2349,15 @@ A credit union may borrow money if the borrowing is authorised by, and in accord
 
 <a id="DLM60809"></a>
 
-#### 109A Power of credit union to appoint trustee for debt securities
+#### 109A Power of credit union to appoint supervisor for debt securities
 
-Regardless of anything to the contrary in the rules of a credit union, a credit union may appoint a trustee and sign or amend a trust deed for the purposes of [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
+(1) A credit union may appoint a supervisor and sign or amend a trust deed for the purposes of [subpart 1](../2013/69-financial-markets-conduct-act-2013.md#DLM4091079) of Part 4 of the Financial Markets Conduct Act 2013.
+
+(2) This section applies regardless of anything to the contrary in the rules of a credit union.
 
 <details><summary>Amendment history</summary>
 
-- Section 109A: inserted, on 15 April 2004, by [section 4](../2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md#DLM244509) of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
+- Section 109A: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2385,7 +2391,7 @@ A credit union may make loans to members for such purposes and upon such securit
 
 (1) All property belonging to a credit union shall vest in the trustees for the time being of the credit union for the use and benefit of its members, and of all persons claiming through the members according to the rules of the credit union.
 
-(1A) However, regardless of the rules of a credit union, if a trustee has been appointed in respect of a security under [section 33(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, then that trustee may exercise any rights it has under that Act in respect of the property of the credit union.
+(1A) However, regardless of the rules of a credit union, if a supervisor has been appointed in respect of a debt security for the purposes of [subpart 1](../2013/69-financial-markets-conduct-act-2013.md#DLM4091079) of Part 4 of the Financial Markets Conduct Act 2013, then that supervisor may exercise any rights it has under that Act in respect of the property of the credit union.
 
 (2) Upon the death, resignation, or removal of a trustee of a credit union the property vested in that trustee shall, without conveyance, transfer, or assignment, vest (subject to the same trusts) in the succeeding trustees of that credit union, either solely or together with any surviving or continuing trustees, and until the appointment of succeeding trustees pursuant to [section 28(2)](#DLM59848) (as applied by [section 104](#DLM60294)), in the surviving or continuing trustees only, or in the executors or administrators of the last surviving or continuing trustee.
 
@@ -2399,7 +2405,7 @@ A credit union may make loans to members for such purposes and upon such securit
 
 <details><summary>Amendment history</summary>
 
-- Section 112(1A): inserted, on 15 April 2004, by [section 5](../2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md#DLM244511) of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
+- Section 112(1A): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -3795,6 +3801,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 64–85](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 [Friendly Societies and Credit Unions Amendment Act 2012](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444306) (2012 No 64)
 
