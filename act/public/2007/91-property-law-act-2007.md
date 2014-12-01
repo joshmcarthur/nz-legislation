@@ -9,9 +9,9 @@ assent: "2007-10-04"
 
 # Property Law Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 July 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 4 October 2007
 
@@ -3038,7 +3038,7 @@ A person to whom a report must be sent on request under [section 165](#DLM969342
 - (a) the current mortgagor is a company or an overseas company; and
 - (b) a mortgagee or other person who is required to prepare a report under [section 162](#DLM969339) or [163](#DLM969340) considers that the company or overseas company, or any director of the company or overseas company, has committed an offence that is material to the possession of the mortgaged land or goods by the mortgagee against—
   - (i) the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
-  - (ii) the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); or
+  - (ii) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503); or
   - (iii) the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); or
   - (iv) *\[Repealed\]*
   - (v) the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508).
@@ -3053,6 +3053,7 @@ A person to whom a report must be sent on request under [section 165](#DLM969342
 
 <details><summary>Amendment history</summary>
 
+- Section 167(1)(b)(ii): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 167(1)(b)(iv): repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 167(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -8567,6 +8568,8 @@ Te Urewera Act 2014 (2014 No 51): [section 138](../2014/51-te-urewera-act-2014.m
 Auctioneers Act 2013 (2013 No 148): [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
