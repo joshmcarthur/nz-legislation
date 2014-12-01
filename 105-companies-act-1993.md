@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2014-09-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 September 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 28 September 1993
 
@@ -114,6 +114,8 @@ in relation to shares held by that shareholder, and whether by means of a purcha
 
 **financial markets participant** has the same meaning as in [section 4](../2011/5-financial-markets-authority-act-2011.md#DLM3231030) of the Financial Markets Authority Act 2011
 
+**financial product** has the same meaning as in [section 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4090909) of the Financial Markets Conduct Act 2013
+
 **financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
 
 **FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
@@ -131,6 +133,10 @@ in relation to shares held by that shareholder, and whether by means of a purcha
 **interests register** means the register kept under [section 189(1)(c)](#DLM320862)
 
 **licensed insurer** has the same meaning as in [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010
+
+**licensed market** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
+**listed issuer** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **major transaction** has the meaning set out in [section 129(2)](#DLM320644)
 
@@ -173,8 +179,6 @@ in relation to shares held by that shareholder, and whether by means of a purcha
 
 **secured creditor**, in relation to a company, means a person entitled to a charge on or over property owned by that company
 
-**securities** has the same meaning as in the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
-
 **share** has the meaning set out in [section 35](#DLM320142)
 
 **share register** means the share register required to be kept under [section 87](#DLM320447)
@@ -188,6 +192,11 @@ in relation to shares held by that shareholder, and whether by means of a purcha
 **special resolution** means a resolution approved by a majority of 75% or, if a higher majority is required by the constitution, that higher majority, of the votes of those shareholders entitled to vote and voting on the question
 
 **spouse**, in relation to a person (**A**), includes a person with whom A has a de facto relationship (whether that person is of the same or a different sex) and a civil union partner
+
+**stock exchange** means—
+
+- (a) a licensed market; or
+- (b) a financial product market that is authorised to operate in an overseas jurisdiction in accordance with the laws of that jurisdiction
 
 **subsidiary** has the meaning set out in [section 5](#DLM319999)
 
@@ -240,17 +249,22 @@ and **related company** has a corresponding meaning.
 - Section 2(1) **designated settlement system**: inserted, on 24 November 2009, by [section 16](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166011) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) **exempt company**: repealed, on 1 April 2014, by [section 24(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **financial markets participant**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 2(1) **financial product**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **financial statements**: replaced, on 1 April 2014, by [section 24(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 24(6)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **group financial statements**: replaced, on 1 April 2014, by [section 24(4)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **group of companies**: repealed, on 1 April 2014, by [section 24(5)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **licensed insurer**: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 2(1) **licensed market**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) **listed issuer**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **receiver**: inserted, on 1 November 2007, by [section 4(1)](../2006/56-companies-amendment-act-2006.md#DLM387953) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 2(1) **relative** paragraph (a): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **relative** paragraph (b): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **relative** paragraph (ba): inserted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) **securities**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **spouse**: replaced, on 1 November 2007, by [section 4(2)](../2006/56-companies-amendment-act-2006.md#DLM387953) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 2(1) **stock exchange**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(3)(b): amended, on 15 April 2004, by [section 3](../2004/24-companies-amendment-act-no-2-2004.md#DLM244126) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 - Section 2(4): repealed, on 5 December 2013, by [section 4](../2013/111-companies-amendment-act-2013.md#DLM5620807) of the Companies Amendment Act 2013 (2013 No 111).
@@ -829,7 +843,7 @@ A share in a company is personal property.
 
 #### 40 Contracts for issue of shares
 
-A contract or deed under which a company is or may be required to issue shares, whether on the exercise of an option or on the conversion of securities or otherwise, is an illegal contract for the purposes of the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) unless—
+A contract or deed under which a company is or may be required to issue shares, whether on the exercise of an option or on the conversion of financial products or otherwise, is an illegal contract for the purposes of the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) unless—
 
 - (a) the board is entitled to issue the shares; and
 - (b) either—
@@ -842,6 +856,7 @@ A contract or deed under which a company is or may be required to issue shares, 
 <details><summary>Amendment history</summary>
 
 - Section 40: replaced, on 3 May 2001, by [section 4](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90178) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 40: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -912,7 +927,13 @@ Subject to this Act and the constitution of the company, the board of a company 
 
 #### 46 Consideration for issue of shares
 
-The consideration for which a share is issued may take any form and may be cash, promissory notes, contracts for future services, real or personal property, or other securities of the company.
+The consideration for which a share is issued may take any form and may be cash, promissory notes, contracts for future services, real or personal property, or other financial products of the company.
+
+<details><summary>Amendment history</summary>
+
+- Section 46: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM320162"></a>
 
@@ -971,10 +992,16 @@ A shareholder is not liable to pay or provide any consideration in respect of an
 
 (8) Nothing in this section applies to the issue of shares in a company on—
 
-- (a) the conversion of any convertible securities; or
+- (a) the conversion of any convertible financial products; or
 - (b) the exercise of any option to acquire shares in the company.
 
 (9) If the board of a company fails to comply with subsection (5), every director of the company commits an offence and is liable, on conviction, to the penalty set out in [section 374(2)](#DLM323235).
+
+<details><summary>Amendment history</summary>
+
+- Section 47(8)(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM320165"></a>
 
@@ -988,21 +1015,21 @@ A shareholder is not liable to pay or provide any consideration in respect of an
 
 <a id="DLM320166"></a>
 
-#### 49 Consideration in relation to issue of options and convertible securities
+#### 49 Consideration in relation to issue of options and convertible financial products
 
-(1) Before the board of a company issues any securities that are convertible into shares in the company or any options to acquire shares in the company, the board must—
+(1) Before the board of a company issues any financial products that are convertible into shares in the company or any options to acquire shares in the company, the board must—
 
-- (a) decide the consideration for which the convertible securities or options, and, in either case, the shares will be issued and the terms on which they will be issued; and
+- (a) decide the consideration for which the convertible financial products or options, and, in either case, the shares will be issued and the terms on which they will be issued; and
 - (b) if the shares are to be issued other than for cash, determine the reasonable present cash value of the consideration for the issue; and
-- (c) resolve that, in its opinion, the consideration for and terms of the issue of the convertible securities or options, and, in either case, the shares are fair and reasonable to the company and to all existing shareholders; and
+- (c) resolve that, in its opinion, the consideration for and terms of the issue of the convertible financial products or options, and, in either case, the shares are fair and reasonable to the company and to all existing shareholders; and
 - (d) if the shares are to be issued other than for cash, resolve that, in its opinion, the present cash value of the consideration to be provided is not less than the amount to be credited for the issue of the shares.
 
 (2) The directors who vote in favour of a resolution required by subsection (1) must sign a certificate—
 
-- (a) stating the consideration for, and the terms of, the issue of the convertible securities or options, and, in either case, the shares; and
+- (a) stating the consideration for, and the terms of, the issue of the convertible financial products or options, and, in either case, the shares; and
 - (b) describing the consideration in sufficient detail to identify it; and
 - (c) where a present cash value has been determined in accordance with subsection (1)(b), stating that value and the basis for assessing it; and
-- (d) stating that, in their opinion, the consideration for and terms of issue of the convertible securities or options, and, in either case, the shares are fair and reasonable to the company and to all existing shareholders; and
+- (d) stating that, in their opinion, the consideration for and terms of issue of the convertible financial products or options, and, in either case, the shares are fair and reasonable to the company and to all existing shareholders; and
 - (e) if the shares are to be issued other than for cash, stating that, in their opinion, the present cash value of the consideration to be provided is not less than the amount to be credited for the issue of the shares.
 
 (3) The board must deliver a copy of a certificate that complies with subsection (2) to the Registrar for registration within 10 working days after it is given.
@@ -1012,6 +1039,17 @@ A shareholder is not liable to pay or provide any consideration in respect of an
 (5) A director who fails to comply with subsection (2) commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
 
 (6) If the board of a company fails to comply with subsection (3), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
+
+<details><summary>Amendment history</summary>
+
+- Section 49 heading: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(1)(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(1)(c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(2)(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(2)(d): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM320167"></a>
 
@@ -1266,8 +1304,8 @@ the reduction of liability effected by the amalgamation is to be treated for the
 
 (7) Nothing in subsections (5) and (6) applies to an offer to a shareholder by a company if—
 
-- (a) the company is a party to a listing agreement with a registered exchange (within the meaning of section 2(1) of the Securities Markets Act 1988); and
-- (b) the offer is to acquire fewer of the shares quoted on the registered exchange's securities market than is the minimum holding of shares in the company determined by that exchange.
+- (a) the company is a listed issuer; and
+- (b) the offer is to acquire fewer of the quoted shares of the company than the minimum holding of those shares in the company determined by the operator of the relevant licensed market.
 
 (8) A shareholder or the company may apply to the court for an order restraining the proposed acquisition on the grounds that—
 
@@ -1283,8 +1321,7 @@ the reduction of liability effected by the amalgamation is to be treated for the
 
 <details><summary>Amendment history</summary>
 
-- Section 61(7): replaced, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
-- Section 61(7)(b): amended, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 61(7): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1489,16 +1526,20 @@ For the purposes of [section 61](#DLM320184), a disclosure document is a documen
 
 (1) Subject to subsection (2), [section 47](#DLM320164) shall apply to the transfer of a share held by a company in itself as if the transfer were the issue of the share under [section 42](#DLM320156) or [section 44](#DLM320159).
 
-(2) [Section 47(2)](#DLM320164) shall not apply to the transfer of a share held by a company in itself if the share is transferred by means of a system that is approved under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) of the Securities Transfer Act 1991.
+(2) [Section 47(2)](#DLM320164) shall not apply to the transfer of a share held by a company in itself if the share is transferred by means of a system that is approved under [section 376](../2013/69-financial-markets-conduct-act-2013.md#DLM4091546) of the Financial Markets Conduct Act 2013.
 
 (3) Subject to subsection (1), the transfer of a share by a company in itself shall not be subject to any provisions in this Act or the company's constitution relating to the issue of shares, except to the extent the company's constitution expressly applies those provisions.
 
-(4) A company shall not grant an option to acquire a share it holds in itself or enter into any obligations to transfer such a share where the company has received notice in writing of a takeover offer made under the takeovers code in force under the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508) or, in the case of a company that is a party to a listing agreement with a stock exchange, where the exchange makes a public release to the sharemarket that a takeover offer for more than 20% of the company's shares is to be made.
+(4) A company must not grant an option to acquire a share it holds in itself or enter into any obligations to transfer such a share if—
+
+- (a) the company has received notice in writing of a takeover offer made under the [Takeovers Code](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10106) in force under the Takeovers Act 1993; or
+- (b) in the case of shares that are quoted on a stock exchange, the stock exchange makes a public release that a takeover offer for more than 20% of the quoted shares is to be made.
 
 <details><summary>Amendment history</summary>
 
 - Section 67C: inserted, on 1 July 1994, by section 3 of the Companies Act 1993 Amendment Act (No 2) 1994 (1994 No 82).
-- Section 67C(4): amended, on 25 October 2006, by [section 30(1)](../2006/48-takeovers-amendment-act-2006.md#DLM384843) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 67C(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 67C(4): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1902,13 +1943,13 @@ For the purposes of [section 78](#DLM320432), a disclosure document is a documen
 
 #### 85 Transfer of shares under approved system
 
-(1) Where shares in a company are transferred under a system of transfer approved under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) of the Securities Transfer Act 1991, the company may refuse to complete or delay the registration of the transfer of the shares if—
+(1) Where shares in a company are transferred under a system of transfer approved under [section 376](../2013/69-financial-markets-conduct-act-2013.md#DLM4091546) of the Financial Markets Conduct Act 2013, the company may refuse to complete or delay the registration of the transfer of the shares if—
 
 - (a) the board resolves, within 30 working days of such date as may be specified for the purpose in the Order in Council approving the system, to refuse or delay registration of the transfer, and the resolution sets out in full the reasons for doing so; and
 - (b) notice of the resolution, including those reasons, is sent to the transferor and to the transferee within 5 working days of the resolution being passed by the board; and
 - (c) either—
   - (i) the Act or the constitution expressly permits the board to refuse or delay registration for the reasons stated; or
-  - (ii) any identification number assigned to the shares or issued to the holder of the shares under a system of transfer approved under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) of the Securities Transfer Act 1991 is not recorded on the form of transfer of the shares or otherwise communicated in writing to the company by or on behalf of the transferor.
+  - (ii) any identification number assigned to the shares or issued to the holder of the shares under a system of transfer approved under [section 376](../2013/69-financial-markets-conduct-act-2013.md#DLM4091546) of the Financial Markets Conduct Act 2013 is not recorded on the form of transfer of the shares or otherwise communicated in writing to the company by or on behalf of the transferor.
 
 (1A) If shares in a company are transferred in accordance with the rules of a designated settlement system, the company may refuse to complete or delay the registration of the transfer of the shares if—
 
@@ -1916,15 +1957,18 @@ For the purposes of [section 78](#DLM320432), a disclosure document is a documen
 - (b) notice of the resolution, including those reasons, is sent to the transferor and to the transferee within 5 working days of the resolution being passed by the board; and
 - (c) this Act or the constitution of the company expressly permits the board to refuse or delay registration for the reasons stated.
 
-(2) Subject to subsections (1) and (1A), if a company fails to enter or cause to be entered the name of the transferee on the share register on a transfer of shares effected in accordance with the rules of a designated settlement system, or under a system approved under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) of the Securities Transfer Act 1991,—
+(2) Subject to subsections (1) and (1A), if a company fails to enter or cause to be entered the name of the transferee on the share register on a transfer of shares effected in accordance with the rules of a designated settlement system, or under a system approved under [section 376](../2013/69-financial-markets-conduct-act-2013.md#DLM4091546) of the Financial Markets Conduct Act 2013,—
 
 - (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231); and
 - (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235).
 
 <details><summary>Amendment history</summary>
 
+- Section 85(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 85(1)(c): replaced, on 3 May 2001, by [section 5](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90180) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 85(1)(c)(ii): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 85(1A): inserted, on 24 November 2009, by [section 17(1)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166014) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 85(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 85(2): amended, on 24 November 2009, by [section 17(2)(a)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166014) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 85(2): amended, on 24 November 2009, by [section 17(2)(b)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166014) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
@@ -2067,7 +2111,7 @@ No notice of a trust, whether express, implied, or constructive, may be entered 
 - (b) the class of shares held by that person; and
 - (c) the number of shares held by that person.
 
-(2) Nothing in subsections (1) or (5) applies in relation to a company the shares in which can be transferred in accordance with the rules of a designated settlement system, or under a system authorised or approved under the [Securities Transfer Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md), that does not require a share certificate for the transfer of shares.
+(2) Nothing in subsections (1) or (5) applies in relation to a company the shares in which can be transferred in accordance with the rules of a designated settlement system, or under a system approved under [section 376](../2013/69-financial-markets-conduct-act-2013.md#DLM4091546) of the Financial Markets Conduct Act 2013, that does not require a share certificate for the transfer of shares.
 
 (3) A shareholder in a company, not being a company to which subsection (1) or subsection (2) applies, may apply to the company for a certificate relating to some or all of the shareholder's shares in the company.
 
@@ -2083,7 +2127,7 @@ No notice of a trust, whether express, implied, or constructive, may be entered 
 
 (6) Subject to subsection (1), where shares to which a share certificate relates are to be transferred, and the share certificate is sent to the company to enable the registration of the transfer, the share certificate must be cancelled and no further share certificate issued except at the request of the transferee.
 
-(6A) Nothing in this section (except subsection (2)) limits or affects [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
+(6A) Nothing in this section (except subsection (2)) limits or affects [section 100](../2013/69-financial-markets-conduct-act-2013.md#DLM4702197) of the Financial Markets Conduct Act 2013.
 
 (7) If a company fails to comply with subsection (1) or subsection (4),—
 
@@ -2093,7 +2137,9 @@ No notice of a trust, whether express, implied, or constructive, may be entered 
 <details><summary>Amendment history</summary>
 
 - Section 95(2): replaced, on 24 November 2009, by [section 18](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166015) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 95(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 95(6A): inserted, on 1 July 1994, by section 13 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 95(6A): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -3264,7 +3310,7 @@ that director has a relevant interest in the share.
 (1) For the purposes of [section 148](#DLM320685), no account shall be taken of a relevant interest of a person in a share if—
 
 - (a) the ordinary business of the person who has the relevant interest consists of, or includes, the lending of money or the provision of financial services, or both, and that person has the relevant interest only as security given for the purposes of a transaction entered into in the ordinary course of the business of that person; or
-- (b) that person has the relevant interest by reason only of acting for another person to acquire or dispose of that share on behalf of the other person in the ordinary course of business of a sharebroker and that person is a person authorised to undertake trading activities on a stock exchange; or
+- (b) that person is authorised to undertake trading activities on a licensed market and has the relevant interest by reason only of acting for another person to acquire or dispose of that share on behalf of the other person in the ordinary course of business of carrying out those trading activities; or
 - (c) that person has the relevant interest solely by reason of being appointed as a proxy to vote at a particular meeting of members, or of a class of members, of the company and the instrument of that person's appointment is produced before the start of the meeting in accordance with [clause 6(4)](#DLM323297) of Schedule 1 or by a time specified in the company's constitution, as the case may be; or
 - (d) that person—
   - (i) is a trustee corporation or a nominee company; and
@@ -3275,7 +3321,7 @@ that director has a relevant interest in the share.
 
 <details><summary>Amendment history</summary>
 
-- Section 147(1)(b): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 147(1)(b): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -3301,24 +3347,31 @@ that director has a relevant interest in the share.
 
 #### 149 Restrictions on share dealing by directors
 
-(1) If a director of a company has information in his or her capacity as a director or employee of the company or a related company, being information that would not otherwise be available to him or her, but which is information material to an assessment of the value of shares or other securities issued by the company or a related company, the director may acquire or dispose of those shares or securities only if,—
+(1) If a director of a company has information in his or her capacity as a director or employee of the company or a related company, being information that would not otherwise be available to him or her, but which is information material to an assessment of the value of shares or other financial products issued by the company or a related company, the director may acquire or dispose of those shares or financial products only if,—
 
-- (a) in the case of an acquisition, the consideration given for the acquisition is not less than the fair value of the shares or securities; or
-- (b) in the case of a disposition, the consideration received for the disposition is not more than the fair value of the shares or securities.
+- (a) in the case of an acquisition, the consideration given for the acquisition is not less than the fair value of the shares or financial products; or
+- (b) in the case of a disposition, the consideration received for the disposition is not more than the fair value of the shares or financial products.
 
-(2) For the purposes of subsection (1), the fair value of shares or securities is to be determined on the basis of all information known to the director or publicly available at the time.
+(2) For the purposes of subsection (1), the fair value of shares or financial products is to be determined on the basis of all information known to the director or publicly available at the time.
 
-(3) Subsection (1) does not apply in relation to a share or security that is acquired or disposed of by a director only as a nominee for the company or a related company.
+(3) Subsection (1) does not apply in relation to a share or financial product that is acquired or disposed of by a director only as a nominee for the company or a related company.
 
-(4) Where a director acquires shares or securities in contravention of subsection (1)(a), the director is liable to the person from whom the shares or securities were acquired for the amount by which the fair value of the shares or securities exceeds the amount paid by the director.
+(4) Where a director acquires shares or financial products in contravention of subsection (1)(a), the director is liable to the person from whom the shares or financial products were acquired for the amount by which the fair value of the shares or financial products exceeds the amount paid by the director.
 
-(5) Where a director disposes of shares or securities in contravention of subsection (1)(b), the director is liable to the person to whom the shares or securities were disposed of for the amount by which the consideration received by the director exceeds the fair value of the shares or securities.
+(5) Where a director disposes of shares or financial products in contravention of subsection (1)(b), the director is liable to the person to whom the shares or financial products were disposed of for the amount by which the consideration received by the director exceeds the fair value of the shares or financial products.
 
-(6) Nothing in this section applies in relation to a company to which [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 applies.
+(6) Nothing in this section applies to financial products that are quoted on a licensed market.
 
 <details><summary>Amendment history</summary>
 
-- Section 149(6): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 149(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 149(1)(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 149(1)(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 149(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 149(3): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 149(4): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 149(5): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 149(6): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -3345,7 +3398,7 @@ A company must have at least 1 director.
 - (d) *\[Repealed\]*
 - (e) a person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under [section 382](#DLM323249) or [section 383](#DLM323252) or [section 385](#DLM323259):
 - (eaa) a person who is prohibited from being a general partner or promoter of, or being concerned or taking part in the management of, a limited partnership under [section 103A](../2008/1-limited-partnerships-act-2008.md#DLM6252154), [103B](../2008/1-limited-partnerships-act-2008.md#DLM6252156), [103D](../2008/1-limited-partnerships-act-2008.md#DLM6252159), or [103E](../2008/1-limited-partnerships-act-2008.md#DLM6252161) of the Limited Partnerships Act 2008:
-- (ea) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
+- (ea) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
 - (eb) a person who is prohibited from 1 or more of the following under an order made, or a notice given, under a law of a prescribed country, State, or territory outside New Zealand:
   - (i) being a director of an overseas company:
   - (ii) being a promoter of an overseas company:
@@ -3368,6 +3421,7 @@ A company must have at least 1 director.
 - Section 151(2)(d): repealed, on 5 December 2013, by [section 7](../2013/111-companies-amendment-act-2013.md#DLM5620810) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 151(2)(eaa): inserted, on 1 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 151(2)(ea): inserted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 151(2)(ea): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 151(2)(eb): inserted, on 18 June 2007, by [section 5(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392158) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 151(2)(ec): inserted, on 1 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 
@@ -5682,15 +5736,17 @@ On the date shown in a certificate of amalgamation,—
 
 shall, in the absence of evidence to the contrary, be sufficient evidence that the property has become the property of the amalgamated company.
 
-(3) Without limiting subsection (1) or subsection (2), where any security issued by any person or any rights or interests in property of any person become, by virtue of this Part, the property of an amalgamated company, that person, on presentation of a certificate signed on behalf of the board of the amalgamated company, stating that that security or any such rights or interests have, by virtue of this Part, become the property of the amalgamated company, shall, notwithstanding any other enactment or rule of law or the provisions of any instrument, register the amalgamated company as the holder of that security or as the person entitled to such rights or interests, as the case may be.
+(3) Without limiting subsection (1) or subsection (2), where any financial product issued by any person or any rights or interests in property of any person become, by virtue of this Part, the property of an amalgamated company, that person, on presentation of a certificate signed on behalf of the board of the amalgamated company, stating that that financial product or any such rights or interests have, by virtue of this Part, become the property of the amalgamated company, shall, notwithstanding any other enactment or rule of law or the provisions of any instrument, register the amalgamated company as the holder of that financial product or as the person entitled to such rights or interests, as the case may be.
 
-(4) In subsection (3), **security** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
+(4) *\[Repealed\]*
 
 (5) Except as provided in this section, nothing in this Part derogates from the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
 
 <details><summary>Amendment history</summary>
 
 - Section 225A: inserted, on 1 July 1994, by section 27 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 225A(3): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 225A(4): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -5964,7 +6020,7 @@ The [takeovers code](../../../secondary-legislation/pco-drafted/2000/210-takeove
 (1) Without limiting [section 236](#DLM321187), the court may, for the purpose of giving effect to any arrangement or amalgamation or compromise approved under that section, either by the order approving the arrangement or amalgamation or compromise, or by any subsequent order, provide for, and prescribe terms and conditions relating to,—
 
 - (a) the transfer or vesting of real or personal property, assets, rights, powers, interests, liabilities, contracts, and engagements:
-- (b) the issue of shares, securities, or policies of any kind:
+- (b) the issue of shares, financial products, or policies of any kind:
 - (c) the continuation of legal proceedings:
 - (d) the liquidation of any company:
 - (e) the provisions to be made for persons who voted against the arrangement or amalgamation or compromise at any meeting called in accordance with any order made under subsection (2)(b) of that section or who appeared before the court in opposition to the application to approve the arrangement or amalgamation or compromise:
@@ -5973,6 +6029,12 @@ The [takeovers code](../../../secondary-legislation/pco-drafted/2000/210-takeove
 (2) Within 10 working days of an order being made by the court, the board of the company must ensure that a copy of the order is delivered to the Registrar for registration.
 
 (3) If the board of a company fails to comply with subsection (2), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
+
+<details><summary>Amendment history</summary>
+
+- Section 237(1)(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM321189"></a>
 
@@ -6748,8 +6810,8 @@ Corporations Act 2001 s 438D(2) (Aust)
 - (a) a past or present director, officer, or shareholder of the company has committed an offence in relation to the company; or
 - (b) an offence material to the administration has been committed by the company or any director, officer, or shareholder of the company under this Act or any of the following Acts:
   - (i) the Crimes Act 1961:
-  - (ii) the Securities Act 1978:
-  - (iii) the Securities Markets Act 1988:
+  - (ii) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
+  - (iii) *\[Repealed\]*
   - (iv) *\[Repealed\]*
   - (v) the Takeovers Act 1993; or
 - (c) a person who has taken part in the formation, promotion, administration, management, or liquidation of the company—
@@ -6769,6 +6831,8 @@ Corporations Act 2001 s 438D (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 239AI: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239AI(1)(b)(ii): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 239AI(1)(b)(iii): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 239AI(1)(b)(iv): repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
@@ -6875,8 +6939,6 @@ The administrator must call—
 
 (3) In this section,—
 
-**promoter** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
-
 **related creditor** means a creditor who is a related entity of the company in administration
 
 **related entity** means, in relation to the company in administration,—
@@ -6899,6 +6961,7 @@ Corporations Act 2001 s 600A (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 239AM: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239AM(3) **promoter**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -9534,8 +9597,6 @@ forthwith call a meeting of the creditors of the company for the purpose specifi
 
 (3) In this section,—
 
-**promoter** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
-
 **related creditor** means a creditor who is a related entity of the company in liquidation
 
 **related entity** means, in relation to the company in liquidation,—
@@ -9558,6 +9619,7 @@ Corporations Act 2001 s 600A (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 245A: inserted, on 1 November 2007, by [section 18](../2006/56-companies-amendment-act-2006.md#DLM389221) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 245A(3) **promoter**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -9910,8 +9972,8 @@ on such terms and conditions as the court thinks fit.
 (1) A liquidator of a company who considers that an offence that is material to the liquidation has been committed by the company or any director of the company against this Act or any of the following Acts must report that fact to the Registrar:
 
 - (a) the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381):
-- (b) the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
-- (c) the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md):
+- (b) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
+- (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
 - (e) the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
 - (f) the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100).
@@ -9927,6 +9989,8 @@ on such terms and conditions as the court thinks fit.
 <details><summary>Amendment history</summary>
 
 - Section 258A: replaced, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 258A(1)(b): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 258A(1)(c): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 258A(1)(d): repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
@@ -10098,10 +10162,11 @@ to do any of the things specified in subsection (3).
 - (a) the examination must be recorded in writing; and
 - (b) the person examined must sign the record.
 
-(4) Subject to any directions by the court, a record of an examination under this section is admissible in evidence in any proceedings under this Part, [section 383](#DLM323252), [section 60A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, [section 43F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, or [section 44F](107-takeovers-act-1993.md#DLM326702) of the Takeovers Act 1993.
+(4) Subject to any directions by the court, a record of an examination under this section is admissible in evidence in any proceedings under this Part, [section 383](#DLM323252), [subpart 6 of Part 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4091747) of the Financial Markets Conduct Act 2013, or [section 44F](107-takeovers-act-1993.md#DLM326702) of the Takeovers Act 1993.
 
 <details><summary>Amendment history</summary>
 
+- Section 266(4): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 266(4): amended, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 
 </details>
@@ -10360,7 +10425,7 @@ The expenses and remuneration of the liquidator are payable out of the assets of
 - (j) *\[Repealed\]*
 - (k) a person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under [section 382](#DLM323249) or [section 383](#DLM323252) or [section 385](#DLM323259):
 - (kaa) a person who is prohibited from being a general partner or promoter of, or being concerned or taking part in the management of, a limited partnership under [section 103A](../2008/1-limited-partnerships-act-2008.md#DLM6252154), [103B](../2008/1-limited-partnerships-act-2008.md#DLM6252156), [103D](../2008/1-limited-partnerships-act-2008.md#DLM6252159), or [103E](../2008/1-limited-partnerships-act-2008.md#DLM6252161) of the Limited Partnerships Act 2008:
-- (ka) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
+- (ka) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
 - (l) a person who is prohibited under [section 299(1)(c)](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006 from acting as a director or taking part directly or indirectly in the management of any company or class of company:
 - (m) a person who is prohibited from being administrator or deed administrator under [section 239ADV](#DLM321634).
 
@@ -10381,6 +10446,7 @@ The expenses and remuneration of the liquidator are payable out of the assets of
 - Section 280(1)(j): repealed, on 5 December 2013, by [section 8](../2013/111-companies-amendment-act-2013.md#DLM5620811) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 280(1)(kaa): inserted, on 1 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 280(1)(ka): inserted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 280(1)(ka): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 280(1)(l): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 280(1)(m): inserted, on 1 November 2007, by [section 24(2)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 280(1A): inserted, on 1 November 2007, by [section 24(3)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
@@ -12990,7 +13056,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 
 (2) The Registrar may use any information, or a copy of any document, provided to him or her by the FMA under [section 30](../2011/5-financial-markets-authority-act-2011.md#DLM3231705) of the Financial Markets Authority Act 2011 in the Registrar's exercise or performance of the Registrar's functions, powers, or duties.
 
-(3) In this section, **Registrar's functions, powers, or duties** means his or her functions, powers, or duties under this Act or any other enactment (including functions, powers, or duties as the Registrar under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) and the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)).
+(3) In this section, **Registrar's functions, powers, or duties** means his or her functions, powers, or duties under this Act or any other enactment (including functions, powers, or duties as the Registrar under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) and the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503)).
 
 (4) This section applies despite anything to the contrary in any contract, deed, or document.
 
@@ -12999,6 +13065,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 <details><summary>Amendment history</summary>
 
 - Section 371A: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 371A(3): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -13043,7 +13110,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 
 - (1) [section 25(5)(a)](#DLM320129) (which relates to the use of a company name):
 - (2) [section 47(7)](#DLM320164) (which relates to the consideration for which shares are issued):
-- (3) [section 49(5)](#DLM320166) (which relates to the consideration for which convertible securities, options, and shares are issued):
+- (3) [section 49(5)](#DLM320166) (which relates to the consideration for which convertible financial products, options, and shares are issued):
 - (4) [section 52(5)](#DLM320170) (which relates to distributions to shareholders):
 - (5) [section 60(7)](#DLM320183) (which relates to offers to shareholders to acquire shares):
 - (6) [section 61(9)](#DLM320184) (which relates to the procedure for making a certain type of offer to shareholders):
@@ -13122,6 +13189,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 <details><summary>Amendment history</summary>
 
 - Section 373(1)(2): amended, on 1 July 1994, by section 46 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 373(1)(3): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 373(1)(8A): inserted, on 11 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 373(1)(27A): inserted, on 1 November 2007, by [section 39(1)](../2006/56-companies-amendment-act-2006.md#DLM389294) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 373(1)(27A): amended, on 11 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
@@ -13173,7 +13241,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (4) [section 43(2)](#DLM320157) (which relates to the obligation of the board to deliver a notice of the issue of shares):
 - (5) [section 44(6)](#DLM320159) (which relates to the issue of shares with the approval of shareholders):
 - (6) [section 47(9)](#DLM320164) (which relates to the consideration for which shares are issued):
-- (7) [section 49(6)](#DLM320166) (which relates to the consideration for which convertible securities, options, and shares are issued):
+- (7) [section 49(6)](#DLM320166) (which relates to the consideration for which convertible financial products, options, and shares are issued):
 - (8) [section 58(4)](#DLM320179) (which relates to the acquisition by a company of its own shares):
 - (9) [section 87(4)(b)](#DLM320447) (which relates to the obligation to keep a share register):
 - (10) [section 88(5)(b)](#DLM320448) (which relates to the place where the share register must be kept):
@@ -13211,6 +13279,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - Section 374(1)(c): amended, on 11 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 374(2)(1): repealed, on 1 July 1994, by section 47 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 374(2)(5): amended, on 11 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 374(2)(7): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 374(2)(15): replaced, on 1 April 2014, by [section 40(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 374(2)(16): replaced, on 1 April 2014, by [section 40(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 374(2)(16A): repealed, on 1 April 2014, by [section 40(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -13414,7 +13483,7 @@ that person shall not, during the period of 5 years after the conviction or the 
 - (a) a person has been convicted under [section 373(4)](#DLM323231) of an offence in connection with the promotion, formation, or management of a company, or has been convicted of a crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961; or
 - (b) a person has committed an offence for which the person is liable (whether convicted or not) under this Part; or
 - (c) a person has, while a director of a company and whether convicted or not,—
-  - (i) persistently failed to comply with this Act or the Companies Act 1955, the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508), or the takeovers code in force under that Act or, if the company has failed to so comply, persistently failed to take reasonable steps to obtain compliance with those Acts or the code; or
+  - (i) persistently failed to comply with this Act, the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508), or the takeovers code in force under that Act or, if the company has failed to so comply, persistently failed to take reasonable steps to obtain compliance with those Acts or the code; or
   - (ii) been guilty of fraud in relation to the company or of a breach of duty to the company or a shareholder; or
   - (iii) acted in a reckless or incompetent manner in the performance of his or her duties as director; or
 - (ca) a person has been prohibited in a country, State, or territory outside New Zealand from carrying on activities that the court is satisfied are substantially similar to being a director or promoter of or being concerned or taking part in the management of a body corporate; or
@@ -13441,7 +13510,7 @@ the court may make an order that the person must not, without the leave of the c
 
 (4) An order may be made under this section even though the person concerned may be criminally liable in respect of the matters on the ground of which the order is to be made.
 
-(4A) If conduct by a person constitutes grounds for making an order under any 1 or more of this section, [section 43F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, [section 44F](107-takeovers-act-1993.md#DLM326702) of the Takeovers Act 1993, and [section 60A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, proceedings may be brought against that person under any 1 or more of those provisions, but no person is liable to more than 1 order under those provisions for the same conduct.
+(4A) If conduct by a person constitutes grounds for making an order under any 1 or more of this section, [section 44F](107-takeovers-act-1993.md#DLM326702) of the Takeovers Act 1993, and [subpart 6](../2013/69-financial-markets-conduct-act-2013.md#DLM4091747) of Part 8 of the Financial Markets Conduct Act 2013, proceedings may be brought against that person under any 1 or more of those provisions, but no person is liable to more than 1 order under those provisions for the same conduct.
 
 (5) The Registrar of the court must, as soon as practicable after the making of an order under this section, give notice to the Registrar that the order has been made and the Registrar must give notice in the *Gazette* of the name of the person against whom the order is made.
 
@@ -13456,6 +13525,7 @@ the court may make an order that the person must not, without the leave of the c
 - Section 383(1): amended, on 1 April 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 383(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 383(1)(c)(i): replaced, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 383(1)(c)(i): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 383(1)(ca): inserted, on 22 November 2006, by [section 14](../2006/62-companies-amendment-act-no-2-2006.md#DLM392174) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 383(1)(d): repealed, on 29 February 2008, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 383(1A): inserted, on 1 April 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -13463,6 +13533,7 @@ the court may make an order that the person must not, without the leave of the c
 - Section 383(3A): inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 383(3B): inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 383(4A): inserted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 383(4A): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -14273,7 +14344,7 @@ Except as provided in this schedule, and subject to the constitution of the comp
 - (b) [section 42](#DLM320156) (which relates to the issue of shares):
 - (c) [section 44](#DLM320159) (which relates to shareholder approval to the issue of shares):
 - (d) [section 47](#DLM320164) (which relates to the consideration for the issue of shares):
-- (da) [section 49](#DLM320166) (which relates to the consideration for the issue of options and convertible securities):
+- (da) [section 49](#DLM320166) (which relates to the consideration for the issue of options and convertible financial products):
 - (e) [section 52](#DLM320170) (which relates to distributions):
 - (f) [section 54](#DLM320174) (which relates to the issue of shares in lieu of dividends):
 - (g) [section 55](#DLM320175) (which relates to shareholder discounts):
@@ -14295,6 +14366,7 @@ Except as provided in this schedule, and subject to the constitution of the comp
 <details><summary>Amendment history</summary>
 
 - Schedule 2 paragraph (da): inserted, on 15 April 2004, by [section 23](../2004/24-companies-amendment-act-no-2-2004.md#DLM244151) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Schedule 2 paragraph (da): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -14397,10 +14469,10 @@ Except as provided in this schedule, the board may regulate its own procedure.
   - (viii) the total number of shares purchased or otherwise acquired by the company:
   - (ix) the total number of shares redeemed by the company:
 - (g) the full names and residential addresses of the directors of the company:
-- (h) if the company is a party to a listing agreement with a registered exchange (within the meaning of section 2(1) of the Securities Markets Act 1988), the names and addresses of, and the number of shares held by,—
+- (h) in respect of shares of the company that are quoted on a stock exchange, the names and addresses of, and the number of shares held by,—
   - (i) the persons holding the 10 largest numbers of shares; or
   - (ii) if there is more than 1 class of shares, the persons holding the 10 largest numbers of shares in each class:
-- (i) if the company is not a party to a listing agreement with a registered exchange (within the meaning of section 2(1) of the Securities Markets Act 1988), the following information relating to past and present shareholders of the company:
+- (i) in respect of shares of the company that are not quoted on a stock exchange, the following information relating to past and present shareholders of the company:
   - (i) the names and addresses of all the shareholders of the company:
   - (ii) the names and addresses of all persons who ceased to be shareholders of the company—
     - (A) since the date of the last annual return; or
@@ -14421,6 +14493,9 @@ Except as provided in this schedule, the board may regulate its own procedure.
 
   the financial statements or group financial statements of the company were required to be registered or lodged under any Act or the company was a code company within the meaning of [section 2A](107-takeovers-act-1993.md#DLM4721602) of the Takeovers Act 1993:
 
+- (ja) a statement as to whether the company at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products under a regulated offer (as defined in [section 41](../2013/69-financial-markets-conduct-act-2013.md#DLM4090971) of the Financial Markets Conduct Act 2013):
+- (jb) a statement as to whether the company at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products for which a disclosure document was required to be provided under [clause 26 of Schedule 1](../2013/69-financial-markets-conduct-act-2013.md#DLM4092435) of the Financial Markets Conduct Act 2013, and, if so, the exclusion under that schedule that the offeror relied on:
+- (jc) a statement as to whether the company at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products and has knowingly relied on an exclusion under [clause 3(2)(b) or (3)](../2013/69-financial-markets-conduct-act-2013.md#DLM4092370), [4(3)](../2013/69-financial-markets-conduct-act-2013.md#DLM4092374), [8](../2013/69-financial-markets-conduct-act-2013.md#DLM4092389), [10](../2013/69-financial-markets-conduct-act-2013.md#DLM4092398), [11](../2013/69-financial-markets-conduct-act-2013.md#DLM4092405), [12](../2013/69-financial-markets-conduct-act-2013.md#DLM4092407), [15](../2013/69-financial-markets-conduct-act-2013.md#DLM4092415), [16](../2013/69-financial-markets-conduct-act-2013.md#DLM4092417), or [19](../2013/69-financial-markets-conduct-act-2013.md#DLM4702326) of Schedule 1 of the Financial Markets Conduct Act 2013, and, if so, which of those exclusions the offeror relied on:
 - (k) in the case of a company that has passed a resolution under [section 207I](#DLM6041583) or [207J](#DLM6041584), the text and date of the resolution:
 - (ka) in the case of a company in respect of which a notice has been given under section 207K, the text and date of the notice:
 - (l) the date of the last annual meeting of the company held under this Act or, if the company avoided the need for an annual meeting by doing everything required to be done at that meeting by passing a resolution under [section 122](#DLM320619), the date on which the resolution was passed.
@@ -14436,8 +14511,8 @@ The information required under paragraph (i) need relate only to persons who hav
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 paragraph (h): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
-- Schedule 4 paragraph (i): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Schedule 4 paragraph (h): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 4 paragraph (i): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 4 paragraph (i)(ii)(B): replaced, on 5 December 2013, by [section 12(1)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
 - Schedule 4 paragraph (i)(ii)(C): repealed, on 5 December 2013, by [section 12(1)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
 - Schedule 4 paragraph (i)(ii)(D): repealed, on 5 December 2013, by [section 12(1)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
@@ -14450,6 +14525,9 @@ The information required under paragraph (i) need relate only to persons who hav
 - Schedule 4 paragraph (j)(ii): replaced, on 5 December 2013, by [section 12(3)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
 - Schedule 4 paragraph (j)(iii): repealed, on 5 December 2013, by [section 12(3)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
 - Schedule 4 paragraph (j)(iv): repealed, on 5 December 2013, by [section 12(3)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
+- Schedule 4 paragraph (ja): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 4 paragraph (jb): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 4 paragraph (jc): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 4 paragraph (k): replaced, on 1 April 2014, by [section 43(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740291) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Schedule 4 paragraph (ka): inserted, on 1 April 2014, by [section 43(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740291) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Schedule 4 paragraph (m): repealed, on 5 December 2013, by [section 12(4)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
@@ -15177,8 +15255,6 @@ New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): 
 
 Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md)
 
-Securities Markets Amendment Act 2009 (2009 No 54): [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md)
-
 Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53): [sections 16–19](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166011)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 862](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179067)
@@ -15205,8 +15281,6 @@ Insolvency (Cross-border) Act 2006 (2006 No 57): [section 13](../2006/57-insolve
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
-Takeovers Amendment Act 2006 (2006 No 48): [section 30(1)](../2006/48-takeovers-amendment-act-2006.md#DLM384843)
-
 Securities Amendment Act 2006 (2006 No 46): [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
@@ -15218,8 +15292,6 @@ Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 [Companies Amendment Act 2004](../2004/10-companies-amendment-act-2004.md#DLM240251) (2004 No 10)
 
 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46): section 48(1)
-
-Securities Markets Amendment Act 2002 (2002 No 44): [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md)
 
 Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
 
