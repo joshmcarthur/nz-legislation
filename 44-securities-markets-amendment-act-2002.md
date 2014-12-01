@@ -9,17 +9,21 @@ assent: "2002-11-26"
 
 # Securities Markets Amendment Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/44-securities-markets-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/44-securities-markets-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/44/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/44-securities-markets-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/44-securities-markets-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/44/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 December 2014
 
 **Assent:** 26 November 2002
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
-This Act is administered in the Ministry of Commerce.
+<details><summary>Amendment history</summary>
+
+- Securities Markets Amendment Act 2002: repealed, on 1 December 2014, pursuant to [section 4(1)(b)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -2058,19 +2062,19 @@ Omit from paragraph (a) of the definition of annual report in clause [18(6)](../
 
 Omit from paragraph (a) of the definition of half-yearly report in clause [18(6)](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10760) of Schedule 2 of the Schedule the words “of the Stock Exchange” and substitute the words “of the registered exchange”.
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Securities Markets Amendment Act 2002. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+This is an eprint of the Securities Markets Amendment Act 2002 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 4(1)(b)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110)
 
 Securities Markets Amendment Act 2011 (2011 No 7): [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md)
 
