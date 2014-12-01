@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Crown Research Institutes Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/47-crown-research-institutes-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/47/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/47-crown-research-institutes-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/47/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 15 June 1992
 
@@ -573,7 +573,7 @@ Nothing in this Act shall be construed as requiring the inclusion in any stateme
 - (a) any estate or interest in any land, including all rights of occupation of land or buildings:
 - (b) all buildings, vehicles, plant, equipment, and machinery, and any rights therein:
 - (c) all livestock, products from livestock, and crops:
-- (d) all securities within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
+- (d) all financial products within the meaning of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
 - (e) all rights of any kind, including rights under Acts, deeds, agreements, or licences, and all applications, objections, submissions, and appeals in respect of such rights:
 - (f) all patents, trade marks, designs, copyright, plant variety rights, and other intellectual property rights of any kind whether enforceable by Act or rule of law:
 - (g) goodwill, and any business undertaking
@@ -583,7 +583,7 @@ Nothing in this Act shall be construed as requiring the inclusion in any stateme
 **liabilities** includes—
 
 - (a) liabilities and obligations under any Act or agreement; and
-- (b) deposits and other debt securities within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); and
+- (b) deposits and other debt securities within the meaning of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503); and
 - (c) contingent liabilities
 
 **rights** includes powers, privileges, interests, licences, approvals, consents, designations, permissions, dispensations, authorisations, benefits, and equities of any kind, whether actual, contingent, or prospective
@@ -606,7 +606,9 @@ Nothing in this Act shall be construed as requiring the inclusion in any stateme
 
 <details><summary>Amendment history</summary>
 
+- Section 23(1) **assets** paragraph (d): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 23(1) **Crown Research Institute**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 23(1) **liabilities** paragraph (b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1079,7 +1081,7 @@ A failure by a Crown Research Institute to comply with any provision contained i
 
 #### Crown Minerals Act 1991 (1991 No 70)
 
-*Amendment(s) incorporated in the [Act(s)](../1991/70-crown-minerals-act-1991.md#DLM5227207).*
+*Amendment(s) incorporated in the [Act(s)](../1991/70-crown-minerals-act-1991.md#DLM246773).*
 
 <a id="DLM3549314"></a>
 
@@ -1240,6 +1242,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Crown Entities Amendment Act 2013 (2013 No 51): [sections 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977), [72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162)
 
