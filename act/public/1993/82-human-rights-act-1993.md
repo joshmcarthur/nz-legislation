@@ -9,17 +9,17 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 December 2014
 
 **Assent:** 10 August 1993
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -1270,10 +1270,10 @@ by reason of any of the prohibited grounds of discrimination.
 
 <details><summary>Amendment history</summary>
 
-- Section 36(2A): inserted, on 10 September 2008, by [section 4(1)](../2008/65-human-rights-amendment-act-2008.md#DLM1582305) of the Human Rights Amendment Act 2008  (2008 No 65).
-- Section 36(3): substituted, on 10 September 2008, by [section 4(2)](../2008/65-human-rights-amendment-act-2008.md#DLM1582305) of the Human Rights Amendment Act 2008  (2008 No 65).
-- Section 36(4): added, on 10 September 2008, by [section 4(2)](../2008/65-human-rights-amendment-act-2008.md#DLM1582305) of the Human Rights Amendment Act 2008  (2008 No 65).
-- Section 36(5): added, on 10 September 2008, by [section 4(2)](../2008/65-human-rights-amendment-act-2008.md#DLM1582305) of the Human Rights Amendment Act 2008  (2008 No 65).
+- Section 36(2A): inserted, on 10 September 2008, by [section 4(1)](../2008/65-human-rights-amendment-act-2008.md#DLM1582305) of the Human Rights Amendment Act 2008 (2008 No 65).
+- Section 36(3): substituted, on 10 September 2008, by [section 4(2)](../2008/65-human-rights-amendment-act-2008.md#DLM1582305) of the Human Rights Amendment Act 2008 (2008 No 65).
+- Section 36(4): added, on 10 September 2008, by [section 4(2)](../2008/65-human-rights-amendment-act-2008.md#DLM1582305) of the Human Rights Amendment Act 2008 (2008 No 65).
+- Section 36(5): added, on 10 September 2008, by [section 4(2)](../2008/65-human-rights-amendment-act-2008.md#DLM1582305) of the Human Rights Amendment Act 2008 (2008 No 65).
 
 </details>
 
@@ -1311,9 +1311,9 @@ by reason of any of the prohibited grounds of discrimination.
 
 <details><summary>Amendment history</summary>
 
-- Section 37(1A): inserted, on 10 September 2008, by [section 5(1)](../2008/65-human-rights-amendment-act-2008.md#DLM1582306) of the Human Rights Amendment Act 2008  (2008 No 65).
-- Section 37(2A): inserted, on 10 September 2008, by [section 5(2)](../2008/65-human-rights-amendment-act-2008.md#DLM1582306) of the Human Rights Amendment Act 2008  (2008 No 65).
-- Section 37(2B): inserted, on 10 September 2008, by [section 5(2)](../2008/65-human-rights-amendment-act-2008.md#DLM1582306) of the Human Rights Amendment Act 2008  (2008 No 65).
+- Section 37(1A): inserted, on 10 September 2008, by [section 5(1)](../2008/65-human-rights-amendment-act-2008.md#DLM1582306) of the Human Rights Amendment Act 2008 (2008 No 65).
+- Section 37(2A): inserted, on 10 September 2008, by [section 5(2)](../2008/65-human-rights-amendment-act-2008.md#DLM1582306) of the Human Rights Amendment Act 2008 (2008 No 65).
+- Section 37(2B): inserted, on 10 September 2008, by [section 5(2)](../2008/65-human-rights-amendment-act-2008.md#DLM1582306) of the Human Rights Amendment Act 2008 (2008 No 65).
 
 </details>
 
@@ -1359,7 +1359,7 @@ by reason of any of the prohibited grounds of discrimination.
 
 <details><summary>Amendment history</summary>
 
-- Section 39(2A): inserted, on 10 September 2008, by [section 6](../2008/65-human-rights-amendment-act-2008.md#DLM1582307) of the Human Rights Amendment Act 2008  (2008 No 65).
+- Section 39(2A): inserted, on 10 September 2008, by [section 6](../2008/65-human-rights-amendment-act-2008.md#DLM1582307) of the Human Rights Amendment Act 2008 (2008 No 65).
 
 </details>
 
@@ -1405,8 +1405,8 @@ by reason of any of the prohibited grounds of discrimination.
 
 <details><summary>Amendment history</summary>
 
-- Section 41(7): added, on 10 September 2008, by [section 7](../2008/65-human-rights-amendment-act-2008.md#DLM1582308) of the Human Rights Amendment Act 2008  (2008 No 65).
-- Section 41(8): added, on 10 September 2008, by [section 7](../2008/65-human-rights-amendment-act-2008.md#DLM1582308) of the Human Rights Amendment Act 2008  (2008 No 65).
+- Section 41(7): added, on 10 September 2008, by [section 7](../2008/65-human-rights-amendment-act-2008.md#DLM1582308) of the Human Rights Amendment Act 2008 (2008 No 65).
+- Section 41(8): added, on 10 September 2008, by [section 7](../2008/65-human-rights-amendment-act-2008.md#DLM1582308) of the Human Rights Amendment Act 2008 (2008 No 65).
 
 </details>
 
@@ -1610,7 +1610,7 @@ Nothing in [section 53](#DLM304632) shall apply to accommodation in any hostel o
 
 <details><summary>Amendment history</summary>
 
-- Section 56(3): added, on 10 September 2008, by [section 8](../2008/65-human-rights-amendment-act-2008.md#DLM1582310) of the Human Rights Amendment Act 2008  (2008 No 65).
+- Section 56(3): added, on 10 September 2008, by [section 8](../2008/65-human-rights-amendment-act-2008.md#DLM1582310) of the Human Rights Amendment Act 2008 (2008 No 65).
 
 </details>
 
@@ -1669,8 +1669,8 @@ Equal Opportunity Act 1984 s 28(5) (Vic)
 
 <details><summary>Amendment history</summary>
 
-- Section 60(1): amended, on 10 September 2008, by [section 9(a)](../2008/65-human-rights-amendment-act-2008.md#DLM1582311) of the Human Rights Amendment Act 2008  (2008 No 65).
-- Section 60(1): amended, on 10 September 2008, by [section 9(b)](../2008/65-human-rights-amendment-act-2008.md#DLM1582311) of the Human Rights Amendment Act 2008  (2008 No 65).
+- Section 60(1): amended, on 10 September 2008, by [section 9(a)](../2008/65-human-rights-amendment-act-2008.md#DLM1582311) of the Human Rights Amendment Act 2008 (2008 No 65).
+- Section 60(1): amended, on 10 September 2008, by [section 9(b)](../2008/65-human-rights-amendment-act-2008.md#DLM1582311) of the Human Rights Amendment Act 2008 (2008 No 65).
 
 </details>
 
@@ -1874,14 +1874,14 @@ by reason of the disability or age of those members, if the different treatment�
   - (ii) where no such data is available in respect of persons with a disability, reputable medical or actuarial advice or opinion, upon which it is reasonable to rely, whether or not contained in an underwriting manual; and
 - (d) is reasonable having regard to the applicability of the data or advice or opinion, and of any other relevant factors, to the particular circumstances.
 
-(5) Nothing in [section 22](#DLM304483) or [section 44](#DLM304621) shall prevent the provisions of a superannuation scheme, or the trustees of the scheme, from—
+(5) Nothing in [section 22](#DLM304483) or [section 44](#DLM304621) shall prevent the provisions of a superannuation scheme, or the trustees, the supervisor, or the manager of the scheme, from—
 
 - (a) requiring an applicant for membership of the scheme to be under a specified maximum age; or
 - (b) permitting a member of the scheme to elect to make increased or reduced contributions to the scheme either temporarily or indefinitely; or
 - (c) specifying an age of eligibility for each type of benefit provided for members of the scheme; or
-- (d) subject to [section 9C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989, requiring persons who become members of the scheme on or after 1 January 1995 to leave the scheme on reaching the age at which persons of that age ordinarily qualify for national superannuation under [section 7](../2001/84-new-zealand-superannuation-act-2001.md#DLM113987) of the New Zealand Superannuation and Retirement Income Act 2001; or
+- (d) subject to [section 183](../2013/69-financial-markets-conduct-act-2013.md#DLM4091190) of the Financial Markets Conduct Act 2013, requiring persons who become members of the scheme on or after 1 January 1995 to leave the scheme on reaching the age at which persons of that age ordinarily qualify for national superannuation under [section 7](../2001/84-new-zealand-superannuation-act-2001.md#DLM113987) of the New Zealand Superannuation and Retirement Income Act 2001; or
 - (e) providing benefits on the death or disability of members of the scheme that decrease in value as the age of members increases; or
-- (f) providing benefits for members of the scheme that differ in nature and amount according to the member's period of membership (including any period deemed by the trustees of the scheme to be membership) of the scheme and of any scheme replaced by that scheme, and, in the case of a superannuation scheme provided by an employer, of any scheme to which the employer has paid contributions on behalf of the employee.
+- (f) providing benefits for members of the scheme that differ in nature and amount according to the member's period of membership (including any period deemed by the trustees, the supervisor, or the manager of the scheme to be membership) of the scheme and of any scheme replaced by that scheme, and, in the case of a superannuation scheme provided by an employer, of any scheme to which the employer has paid contributions on behalf of the employee.
 
 (6) In assessing for the purposes of this section whether it is reasonable to rely on any data or advice or opinion and whether different treatment is reasonable, the Commission or the Complaints Division may—
 
@@ -1891,8 +1891,11 @@ by reason of the disability or age of those members, if the different treatment�
 <details><summary>Amendment history</summary>
 
 - Section 70(1): amended, on 9 December 1994, by [section 6](../1994/138-human-rights-amendment-act-1994.md#DLM345613) of the Human Rights Amendment Act 1994 (1994 No 138).
+- Section 70(5): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 70(5)(d): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 70(5)(d): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 70(5)(d): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 70(5)(f): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 70(6)(b): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -1915,13 +1918,14 @@ The Commission shall from time to time, after consultation with the FMA, report 
 
 #### 72 Power to vary trust deeds
 
-(1) Notwithstanding any Act or rule of law or the provisions of the instrument or conditions governing any superannuation scheme, the trustees of the scheme may make such amendments to that instrument or those conditions as are necessary or desirable to give effect to the provisions of [sections 22](#DLM304483), [44](#DLM304621), and [70](#DLM304664).
+(1) Notwithstanding any Act or rule of law or the provisions of the instrument or conditions governing any superannuation scheme, the trustees of the scheme, or the manager of the scheme with the supervisor's consent, may make such amendments to that instrument or those conditions as are necessary or desirable to give effect to the provisions of [sections 22](#DLM304483), [44](#DLM304621), and [70](#DLM304664).
 
 (2) Every amendment to the provisions of an instrument or conditions governing any superannuation scheme made under subsection (1) on or after the commencement of the [Human Rights Amendment Act 1994](../1994/138-human-rights-amendment-act-1994.md#DLM345299) must be made by deed.
 
 <details><summary>Amendment history</summary>
 
 - Section 72: substituted, on 9 December 1994, by [section 7](../1994/138-human-rights-amendment-act-1994.md#DLM345614) of the Human Rights Amendment Act 1994 (1994 No 138).
+- Section 72(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -4620,7 +4624,7 @@ No act or omission that occurred before 1 January 2002 is capable of being in br
 
 #### 6 Superannuation or retiring allowances
 
-(1) For the purpose of providing superannuation or retiring allowances for the Commissioners, the Commission may, out of the funds of the Commission, make payments to or subsidise any superannuation scheme that is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+(1) For the purpose of providing superannuation or retiring allowances for the Commissioners, the Commission may, out of the funds of the Commission, make payments to or subsidise any retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
 
 (2) Despite anything in this Act, any person who, immediately before being appointed as a Commissioner or the general manager or, as the case may be, becoming an employee of the Commission, is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 is deemed to be, for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), employed in the Government service so long as that person continues to hold office as a Commissioner or the general manager or, as the case may be, to be an employee of the Commission, and that Act applies to that person in all respects as if that person's service as a Commissioner or the general manager or, as the case may be, as an employee of that kind were Government service.
 
@@ -4628,6 +4632,7 @@ No act or omission that occurred before 1 January 2002 is capable of being in br
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 6(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 clause 6(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -4831,7 +4836,7 @@ In this schedule, unless the context otherwise requires,—
 
 #### 6 Superannuation or retiring allowances
 
-(1) For the purpose of providing superannuation or retiring allowances for the Director, the Office may, out of the funds of the Office, make payments to or subsidise any superannuation scheme that is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+(1) For the purpose of providing superannuation or retiring allowances for the Director, the Office may, out of the funds of the Office, make payments to or subsidise any retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
 
 (2) Despite anything in this Act, any person who, immediately before being appointed as the Director or, as the case may be, becoming an employee of the Office, is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 is deemed to be, for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), employed in the Government service so long as that person continues to hold office as the Director or, as the case may be, to be an employee of the Office, and that Act applies to that person in all respects as if that person's service as the Director or, as the case may be, as an employee of that kind were Government service.
 
@@ -4839,6 +4844,7 @@ In this schedule, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 6(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 2 clause 6(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -4935,7 +4941,7 @@ This Act may be cited as the [Human Rights Amendment Act 1994](../1994/138-human
 
 #### 2 Application of principal Act to superannuation schemes providing benefits on account of marital status
 
-(1) Notwithstanding any rule of law, nothing in section 22 or section 44 or section 70 of the principal Act shall prevent, or be taken ever to have prevented, the provisions of a superannuation scheme, or the trustees of the scheme, from providing, on the death of a member of the scheme, a benefit for either—
+(1) Notwithstanding any rule of law, nothing in section 22 or section 44 or section 70 of the principal Act shall prevent, or be taken ever to have prevented, the provisions of a superannuation scheme, or the trustees, the supervisor, or the manager of the scheme, from providing, on the death of a member of the scheme, a benefit for either—
 
 - (a) the spouse of that member; or
 - (b) the civil union partner or de facto partner of that member,—
@@ -4948,16 +4954,19 @@ without providing a similar or corresponding or equivalent benefit on the death 
 
 (4) Nothing in section 153(1) of the principal Act limits or affects this section.
 
-(5) Nothing in this section applies to the provision of benefits under a superannuation scheme or by the trustees of a scheme in respect of any person who, at any time on or after 1 January 1996, becomes a member of the scheme unless,—
+(5) Nothing in this section applies to the provision of benefits under a superannuation scheme or by the trustees, the supervisor, or the manager of a scheme in respect of any person who, at any time on or after 1 January 1996, becomes a member of the scheme unless,—
 
-- (a) immediately before becoming a member, that person was a member of another superannuation scheme that provides or provided, or the trustees of which provide or provided, benefits of a kind referred to in paragraph (a) or paragraph (b) of subsection (1); and
+- (a) immediately before becoming a member, that person was a member of another superannuation scheme that provides or provided, or the trustees, the supervisor, or the manager of which provide or provided, benefits of a kind referred to in paragraph (a) or paragraph (b) of subsection (1); and
 - (b) that person became a member of the first-mentioned scheme as a result of a requirement, or the exercise of a right, to leave that other scheme by reason of any merger, takeover, or restructuring of, or reorganisation of the business of, that person's employer.
 
 (6) Nothing in this section affects the validity of any amendment to the instrument or conditions governing a superannuation scheme made pursuant to section 72 of the principal Act before the commencement of this Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1)(b): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(5): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(5)(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -4999,50 +5008,23 @@ without providing a similar or corresponding or equivalent benefit on the death 
 
 </details>
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Human Rights Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Human Rights Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
