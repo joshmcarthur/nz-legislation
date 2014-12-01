@@ -2,6 +2,7 @@
 title: "Securities Markets (Disclosure of Relevant Interests by Directors and Officers) Amendment Regulations (No 2) 2004"
 work: "secondary-legislation/pco-drafted/2004/90"
 number: "SR 2004/90"
+made: "2007-07-04"
 gazetted: "2004-04-08"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2004-04-08"
 
 # Securities Markets (Disclosure of Relevant Interests by Directors and Officers) Amendment Regulations (No 2) 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/90-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/90-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/90-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/90/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/90-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/90-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/90-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/90/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Economic Development.
+**Version as at:** 1 December 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+These regulations are administered in the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Securities Markets (Disclosure of Relevant Interests by Directors and Officers) Amendment Regulations (No 2) 2004: revoked, on 1 December 2014, pursuant to [section 5(f)](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561111) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 Pursuant to section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Commerce (made after consulting with the Securities Commission), makes the following regulations.
 
@@ -31,7 +42,7 @@ These regulations come into force on 3 May 2004.
 
 <a id="DLM253612"></a>
 
-#### 3 New regulations [6 to 6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/382-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) and heading substituted
+#### 3 New regulations 6 to 6C and heading substituted
 
 The principal regulations are amended by revoking regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/382-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md), and substituting the following regulations and heading:
 
@@ -76,7 +87,7 @@ The principal regulations are amended by inserting, before regulation [7](https:
 
 <a id="DLM253622"></a>
 
-#### 5 New regulation [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/382-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) substituted
+#### 5 New regulation 9 substituted
 
 The principal regulations are amended by revoking regulation [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/382-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md), and substituting the following regulation:
 
@@ -106,7 +117,7 @@ Regulation [19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM253627"></a>
 
-#### 8 New regulations [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/382-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) and [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/382-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) added
+#### 8 New regulations 22 and 23 added
 
 The principal regulations are amended by adding the following regulations:
 
@@ -180,12 +191,26 @@ Acting for Clerk of the Executive Council.
 
 These regulations, which come into force on 3 May 2004, amend the [Securities Markets (Disclosure of Relevant Interests by Directors and Officers) Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/382-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) by—
 
-- • providing for different disclosure requirements (which do not include transaction details) for directors or officers who are making an initial disclosure of relevant interests, as opposed to an ongoing disclosure of relevant interests. As used in these regulations, the term initial disclosure refers to a disclosure triggered by 1 of the 3 events set out in section [19T(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md); and
-- • providing a new category of exemption for relevant interests that are merely technical interests in relation to a director or officer who is acting as the representative of the governing body of a body corporate at a meeting of the members of that body corporate; and
-- • providing a new exemption from the disclosure requirements for persons who are directors or officers of public issuers whose primary listing is outside New Zealand and who only maintain a secondary listing in New Zealand; and
-- • providing a new exemption, for a period of 12 months, from the disclosure requirements for persons who are directors or officers of public issuers that are incorporated outside New Zealand, are listed on the Australian securities exchange, and also maintain a primary listing in New Zealand. The exemption only applies until 2 May 2005 and the director and officer of these public issuers must make a full disclosure of their relevant interests before that date; and
-- • replacing the disclosure notice set out in the Schedule.
+- providing for different disclosure requirements (which do not include transaction details) for directors or officers who are making an initial disclosure of relevant interests, as opposed to an ongoing disclosure of relevant interests. As used in these regulations, the term initial disclosure refers to a disclosure triggered by 1 of the 3 events set out in section [19T(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md); and
+- providing a new category of exemption for relevant interests that are merely technical interests in relation to a director or officer who is acting as the representative of the governing body of a body corporate at a meeting of the members of that body corporate; and
+- providing a new exemption from the disclosure requirements for persons who are directors or officers of public issuers whose primary listing is outside New Zealand and who only maintain a secondary listing in New Zealand; and
+- providing a new exemption, for a period of 12 months, from the disclosure requirements for persons who are directors or officers of public issuers that are incorporated outside New Zealand, are listed on the Australian securities exchange, and also maintain a primary listing in New Zealand. The exemption only applies until 2 May 2005 and the director and officer of these public issuers must make a full disclosure of their relevant interests before that date; and
+- replacing the disclosure notice set out in the Schedule.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 8 April 2004.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Securities Markets (Disclosure of Relevant Interests by Directors and Officers) Amendment Regulations (No 2) 2004 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 5(f)](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561111)
