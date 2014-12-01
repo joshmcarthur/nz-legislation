@@ -9,9 +9,9 @@ assent: "1963-10-22"
 
 # New Zealand Maori Arts and Crafts Institute Act 1963
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/51/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/51/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 **Former title:** Rotorua Maori Arts and Crafts Institute Act 1963
 
@@ -337,11 +337,12 @@ The Institute shall have all such powers, rights and authorities as may reasonab
 
 (2) The Institute may pay to its officers and servants such salaries and allowances as it thinks fit.
 
-(3) For the purpose of providing superannuation or retiring allowances for its officers or servants, the Institute may make payments to or subsidise any superannuation scheme which is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+(3) For the purpose of providing superannuation or retiring allowances for its officers or servants, the Institute may make payments to or subsidise any retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
 
 <details><summary>Amendment history</summary>
 
 - Section 18(3): replaced, on 1 April 1991, by [section 80](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226616) of the National Provident Fund Restructuring Act 1990 (1990 No 126).
+- Section 18(3): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -491,6 +492,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
