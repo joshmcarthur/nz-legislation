@@ -9,9 +9,9 @@ assent: "1993-05-10"
 
 # Health Sector (Transfers) Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/23/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/23/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 December 2014
 
 **Former title:** Health Reforms (Transitional Provisions) Act 1993
 
@@ -19,7 +19,7 @@ assent: "1993-05-10"
 
 **Commencement:** See section 1(2), (3), (4)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -71,7 +71,7 @@ Title
 
 - (a) any estate or interest in any land, including all rights of occupation of land or buildings:
 - (b) all buildings, vehicles, plant, equipment, and machinery, and any rights therein:
-- (c) all securities within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
+- (c) all financial products within the meaning of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
 - (d) all rights of any kind, including rights under Acts and agreements, and all applications, objections, submissions, and appeals in respect of such rights:
 - (e) all patents, trade marks, designs, copyright, plant variety rights, and other intellectual property rights of any kind whether enforceable by Act or rule of law:
 - (f) goodwill, and any business undertaking:
@@ -108,12 +108,12 @@ Title
 
 **HPA** means the Health Promotion Agency established by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
-**HQSC** means the Health Quality and Safety Commission established under section 59A of the New Zealand Public Health and Disability Act 2000
+**HQSC** means the Health Quality and Safety Commission established under [section 59A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
 **liabilities** includes—
 
 - (a) liabilities and obligations under any Act or agreement; and
-- (b) debt securities within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); and
+- (b) debt securities within the meaning of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503); and
 - (c) contingent liabilities; and
 - (d) interests of any kind in any of the foregoing
 
@@ -168,6 +168,7 @@ and the word **transferred** has a corresponding meaning
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **assets** paragraph (c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **CHFA**: repealed, on 1 July 2012, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 2(1) **Crown endowment**: inserted, on 1 January 2001, by [section 5(2)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) **Crown endowment land**: inserted, on 1 January 2001, by [section 5(2)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
@@ -176,6 +177,7 @@ and the word **transferred** has a corresponding meaning
 - Section 2(1) **Health Benefits Limited**: inserted, on 1 January 2001, by [section 5(2)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) **HPA**: inserted, on 1 July 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 2(1) **HQSC**: inserted, on 9 November 2010, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 2(1) **liabilities** paragraph (b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **predecessor in title**: inserted, on 1 January 2001, by [section 5(2)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) **publicly-owned health and disability organisation**: inserted, on 1 January 2001, by [section 5(2)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) **publicly-owned health and disability organisation**: amended, on 1 July 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
@@ -2076,7 +2078,7 @@ This is a reprint of the Health Sector (Transfers) Act 1993 that incorporates al
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -2085,6 +2087,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
