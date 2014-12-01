@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/223/en/2013-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/223/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2013
+**Version as at:** 1 December 2014
 
 Anand Satyanand, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 27th day of June 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -67,10 +67,27 @@ In these regulations, unless the context otherwise requires,—
 
 **financial activity** means any financial activity referred to in paragraph (a)(i) to (xiii) of the definition of financial institution in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act
 
+**pre-transition KiwiSaver scheme** means a KiwiSaver scheme that continues to be registered in the KiwiSaver schemes register under [clause 18(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702396) of Schedule 4 of the Financial Markets Conduct Act 2013
+
+**pre-transition superannuation scheme** means a superannuation scheme that continues to be registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) under [clause 18(1)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702396) of Schedule 4 of the Financial Markets Conduct Act 2013
+
 **relevant service** means,—
 
 - (a) in relation to a financial institution, services provided by the financial institution in the course of carrying out a financial activity; and
-- (b) in relation to a reporting entity that is not a financial institution, services provided by the reporting entity in the course of carrying out an activity (including, to avoid doubt, a financial activity) that attracts any obligations under the Act or any regulations made under the Act.
+- (b) in relation to a reporting entity that is not a financial institution, services provided by the reporting entity in the course of carrying out an activity (including, to avoid doubt, a financial activity) that attracts any obligations under the Act or any regulations made under the Act
+
+**superannuation scheme**—
+
+- (a) has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013; and
+- (b) includes a pre-transition KiwiSaver scheme and a pre-transition superannuation scheme.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 **pre-transition KiwiSaver scheme**: inserted, on 1 December 2014, by [regulation 4](../2014/323-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM6287228) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2014 (LI 2014/323).
+- Regulation 4 **pre-transition superannuation scheme**: inserted, on 1 December 2014, by [regulation 4](../2014/323-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM6287228) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2014 (LI 2014/323).
+- Regulation 4 **superannuation scheme**: inserted, on 1 December 2014, by [regulation 4](../2014/323-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM6287228) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2014 (LI 2014/323).
+
+</details>
 
 ### Classes of transactions
 
@@ -318,9 +335,15 @@ An occasional transaction is exempt from [sections 16](../../../act/public/2009/
 
 #### 16 Relevant services provided to related entities
 
-(1) This regulation applies to a relevant service that is provided by a reporting entity to a person, where the reporting entity and the recipient of the service are related within the meaning of [section 5B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988.
+(1) This regulation applies to a relevant service that is provided by a reporting entity to a person, where the reporting entity and the recipient of the service are related within the meaning of [section 12(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090933) of the Financial Markets Conduct Act 2013.
 
 (2) A relevant service to which this regulation applies is exempt from all of the provisions of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(1): amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM3844325"></a>
 
@@ -384,16 +407,25 @@ An occasional transaction is exempt from [sections 16](../../../act/public/2009/
 
 #### 20 Relevant services provided in respect of certain superannuation schemes
 
-(1) Subclause (2) applies to a relevant service provided in respect of promoting, facilitating, or effecting the membership of a person in a superannuation scheme if the person's membership is facilitated, or to be facilitated, through his or her employer.
+(1) Subclause (2) applies to a relevant service provided in respect of promoting, facilitating, or effecting the membership of a person in a superannuation scheme, KiwiSaver scheme, or workplace savings scheme if the person's membership is facilitated, or to be facilitated, through his or her employer.
 
 (2) A relevant service to which this subclause applies is exempt from [sections 16(2) and (3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140854) and [24(2) and (3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140864) of the Act.
 
-(3) For the purposes of [section 14(d)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852) of the Act and in relation to eligible superannuation schemes, the following circumstances are specified as circumstances in which standard customer due diligence must be conducted:
+(3) For the purposes of [section 14(d)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852) of the Act and in relation to eligible superannuation schemes, KiwiSaver schemes, and workplace savings schemes, the following circumstances are specified as circumstances in which standard customer due diligence must be conducted:
 
-- (a) the first payment under an eligible superannuation scheme has become payable to a customer; and
+- (a) the first payment under an eligible superannuation scheme, KiwiSaver scheme, or workplace savings scheme has become payable to a customer; and
 - (b) by reason of the exemption granted by subclause (2), none of the actions described in [sections 16(2) and (3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140854) and [24(2) and (3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140864) of the Act has been taken in respect of the customer.
 
-(4) For the purposes of this regulation, **superannuation scheme** means a registered superannuation scheme within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989.
+(4) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20(1): amended, on 1 December 2014, by [regulation 5(1)](../2014/323-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM6287237) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2014 (LI 2014/323).
+- Regulation 20(3): amended, on 1 December 2014, by [regulation 5(2)](../2014/323-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM6287237) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2014 (LI 2014/323).
+- Regulation 20(3)(a): amended, on 1 December 2014, by [regulation 5(3)](../2014/323-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM6287237) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2014 (LI 2014/323).
+- Regulation 20(4): revoked, on 1 December 2014, by [regulation 5(4)](../2014/323-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM6287237) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2014 (LI 2014/323).
+
+</details>
 
 <a id="DLM5314219"></a>
 
@@ -403,11 +435,11 @@ An occasional transaction is exempt from [sections 16](../../../act/public/2009/
 
 (2) In this regulation,—
 
-**associated person** has the same meaning as in [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
+**associated person** has the same meaning as in [section 12(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090933) of the Financial Markets Conduct Act 2013
 
 **complying superannuation fund** and **Crown contribution** have the same meanings as in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006
 
-**employer superannuation scheme** means a registered superannuation scheme (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989) that—
+**employer superannuation scheme** means a superannuation scheme, KiwiSaver scheme, or workplace savings scheme that—
 
 - (a) is promoted by 1 employer and admission to the membership of which is conditional on either or both of the following:
   - (i) being an employee of that employer or an employee of an associated person of that employer:
@@ -431,6 +463,8 @@ An occasional transaction is exempt from [sections 16](../../../act/public/2009/
 <details><summary>Amendment history</summary>
 
 - Regulation 20A: inserted, on 30 June 2013, by [regulation 10](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211147) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
+- Regulation 20A(2) **associated person**: amended, on 1 December 2014, by [regulation 6(1)](../2014/323-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM6287238) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2014 (LI 2014/323).
+- Regulation 20A(2) **employer superannuation scheme**: amended, on 1 December 2014, by [regulation 6(2)](../2014/323-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM6287238) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2014 (LI 2014/323).
 
 </details>
 
@@ -512,53 +546,28 @@ The following regulations are revoked:
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 30 June 2011.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 30 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+[Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2014](../2014/323-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM6287220) (LI 2014/323)
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211162) (SR 2013/231)
