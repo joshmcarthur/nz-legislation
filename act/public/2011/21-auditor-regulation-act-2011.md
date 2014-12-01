@@ -9,9 +9,9 @@ assent: "2011-05-19"
 
 # Auditor Regulation Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/21-auditor-regulation-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/21/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/21-auditor-regulation-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/21/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 19 May 2011
 
@@ -133,7 +133,7 @@ The FMA's functions under this Act are as follows:
 
 **Auditor-General** has the same meaning as in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001
 
-**director** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
+**director** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **disciplinary body**,—
 
@@ -226,6 +226,7 @@ The FMA's functions under this Act are as follows:
 <details><summary>Amendment history</summary>
 
 - Section 6(1) **auditing and assurance standard**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **director**: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 6(1) **engagement partner**: amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **financial statements**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **FMC audit**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
