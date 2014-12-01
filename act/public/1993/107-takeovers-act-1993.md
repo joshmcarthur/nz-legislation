@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Takeovers Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2014-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 July 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 28 September 1993
 
@@ -74,7 +74,21 @@ Title
 - (b) information recorded by means of any article or device (for example, a disk) from which information is capable of being reproduced with or without the aid of any other article or device; and
 - (c) material subsequently derived from information recorded by that means
 
+**financial product**, in relation to a code company,—
+
+- (a) means—
+  - (i) an equity security within the meaning of [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013, whether or not the security carries voting rights:
+  - (ii) a debt security, within the meaning of [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013, that carries the right to vote at any annual or general meeting of the code company:
+  - (iii) a managed investment product, within the meaning of [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013, that carries the right to vote at any annual or general meeting of the code company; and
+- (b) includes a financial product that is convertible, at the option of the product holder, into a financial product of the type referred to in paragraph (a)(i), (ii), or (iii)
+
 **FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
+
+**licensed market** has the meaning set out in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
+**licensed market operator** has the meaning set out in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
+**listed issuer** has the meaning set out in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -85,28 +99,16 @@ Title
 - (a) means the Takeovers Panel established under [Part 1](#DLM325580); or
 - (b) for the purposes of determining any matter or class of matter specified in a determination under [section 7A](#DLM325594), means the division of the Panel specified in the determination in accordance with [section 7C(1)(a)](#DLM325806)
 
-**quoted**, in relation to securities of a person, means securities of the person that are approved for trading on a registered exchange's securities market (and, for the avoidance of doubt, securities do not cease to be quoted merely because trading in those securities is suspended)
-
-**registered exchange** has the meaning set out in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
-
-**registered exchange's securities market** has the meaning set out in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
+**quoted**, in relation to financial products of a person, means financial products of the person that are approved for trading on a licensed market (and, to avoid doubt, financial products do not cease to be quoted merely because trading in those financial products is suspended)
 
 **Registrar** means a person who for the time being holds the office of Registrar of Companies or Deputy Registrar of Companies in accordance with the [Companies Act 1993](105-companies-act-1993.md#DLM319569)
-
-**security**, in relation to a code company, means—
-
-- (a) an equity security within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, whether or not the security carries voting rights:
-- (b) a debt security within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 which carries the right to vote at any annual or general meeting of the code company:
-- (c) a participatory security within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 which carries the right to vote at any annual or general meeting of the code company,—
-
-and includes a security that is convertible, at the option of the security holder, into a security of the type referred to in paragraph (a) or paragraph (b) or paragraph (c)
 
 **takeovers code** means the regulations made under [section 19](#DLM325852)
 
 **voting right** means a currently exercisable right to cast a vote at meetings of shareholders of a company, not being a right to vote that is exercisable only in 1 or more of the following circumstances:
 
-- (a) during a period in which a payment or distribution (or part of a payment or distribution) in respect of the security that confers the voting right is in arrears or some other default exists:
-- (b) on a proposal that affects rights attached to the security that confers the voting right:
+- (a) during a period in which a payment or distribution (or part of a payment or distribution) in respect of the financial product that confers the voting right is in arrears or some other default exists:
+- (b) on a proposal that affects rights attached to the financial product that confers the voting right:
 - (c) on a proposal to put the company into liquidation:
 - (d) on a proposal for the disposal of the whole, or a material part, of the property, business, and undertaking of the company:
 - (e) during the liquidation of the company:
@@ -128,25 +130,28 @@ and includes a security that is convertible, at the option of the security holde
 - Section 2(1) **court**: replaced, on 1 December 2002, by [section 4(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162667) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 2(1) **director**: replaced, on 3 July 2014, by [section 31(2)](../2014/46-companies-amendment-act-2014.md#DLM4095000) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 2(1) **document**: replaced, on 1 December 2002, by [section 4(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162667) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 2(1) **financial product**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 2(1) **licensed market**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) **licensed market operator**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) **listed issuer**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **Minister**: replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) **overseas regulator**: inserted, on 1 December 2002, by [section 4(3)](../2002/45-takeovers-amendment-act-2002.md#DLM162667) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 2(1) **Panel**: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **public issuer**: repealed, on 25 October 2006, by [section 4(4)](../2006/48-takeovers-amendment-act-2006.md#DLM384523) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 2(1) **quoted**: inserted, on 25 October 2006, by [section 4(3)](../2006/48-takeovers-amendment-act-2006.md#DLM384523) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 2(1) **quoted**: amended, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 2(1) **registered exchange**: inserted, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 2(1) **quoted**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) **registered exchange**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **registered exchange's market**: repealed, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 2(1) **registered exchange's securities market**: inserted, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) **registered exchange's securities market**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **Registrar**: inserted, on 1 June 2001, by [section 4](../2001/30-takeovers-amendment-act-2001.md#DLM91714) of the Takeovers Amendment Act 2001 (2001 No 30).
 - Section 2(1) **Securities Commission**: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 2(1) **security**: amended, on 7 July 2010, by [section 4(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044605) of the Takeovers Amendment Act 2010 (2010 No 88).
-- Section 2(1) **security** paragraph (b): amended, on 7 July 2010, by [section 4(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044605) of the Takeovers Amendment Act 2010 (2010 No 88).
-- Section 2(1) **security** paragraph (c): amended, on 7 July 2010, by [section 4(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044605) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 2(1) **security**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **specified company**: repealed, on 7 July 2010, by [section 4(3)](../2010/88-takeovers-amendment-act-2010.md#DLM3044605) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 2(1) **stock exchange**: repealed, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 2(1) **takeovers code**: inserted, on 1 December 2002, by [section 4(3)](../2002/45-takeovers-amendment-act-2002.md#DLM162667) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 2(1) **voting right**: inserted, on 25 October 2006, by [section 4(3)](../2006/48-takeovers-amendment-act-2006.md#DLM384523) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 2(1) **voting right** paragraph (a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) **voting right** paragraph (b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(2): replaced, on 25 October 2006, by [section 4(5)](../2006/48-takeovers-amendment-act-2006.md#DLM384523) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
@@ -157,17 +162,19 @@ and includes a security that is convertible, at the option of the security holde
 
 (1) **Code company** means a company that—
 
-- (a) is a party to a listing agreement with a registered exchange and that has securities that confer voting rights quoted on the registered exchange's securities market; or
+- (a) is a listed issuer that has financial products that confer voting rights quoted on a licensed market; or
 - (b) was within paragraph (a) at any time during a period specified in the [takeovers code](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10106) (being a period not exceeding 12 months before any date or the occurrence of any event referred to in the code); or
 - (c) has 50 or more shareholders and 50 or more share parcels.
 
 (2) However, if, as a result of a transaction or an event regulated under the code, a company that previously satisfied subsection (1)(c) ceases to have 50 or more shareholders and 50 or more share parcels, that company continues to be a code company for the purposes of [Part 7](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10548) of the code.
 
-(3) In this section, **shareholder** means a shareholder holding a security that confers a voting right.
+(3) In this section, **shareholder** means a shareholder holding a financial product that confers a voting right.
 
 <details><summary>Amendment history</summary>
 
 - Section 2A: inserted, on 31 August 2012, by [section 5](../2012/68-takeovers-amendment-act-2012.md#DLM4444810) of the Takeovers Amendment Act 2012 (2012 No 68).
+- Section 2A(1)(a): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2A(3): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -557,6 +564,27 @@ The object of this Act is to—
 
 </details>
 
+<a id="DLM6346547"></a>
+
+#### 15C Sharing of information and documents with licensed market operators
+
+(1) The Panel may provide to a licensed market operator any information, or a copy of any document, that the Panel—
+
+- (a) holds in relation to the exercise of the Panel’s powers, or the performance of its functions and duties; and
+- (b) considers may assist the licensed market operator in the exercise of the operator’s powers, or the performance of its functions and duties, under any enactment or any market rules (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
+
+(2) The Panel may use any information, or a copy of any document, provided to it by a licensed market operator under [section 357](../2013/69-financial-markets-conduct-act-2013.md#DLM4091521) or [358](../2013/69-financial-markets-conduct-act-2013.md#DLM4091522) of the Financial Markets Conduct Act 2013 in the Panel’s exercise of its powers, or the performance of its functions and duties.
+
+(3) This section applies despite anything to the contrary in any contract, deed, or document.
+
+(4) Nothing in this section limits the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 15C: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
 <a id="DLM325844"></a>
 
 #### 16 Annual reports
@@ -634,9 +662,9 @@ The provisions set out in the [Schedule](#DLM326773) apply in respect of the Pan
 
 - (a) encouraging the efficient allocation of resources:
 - (b) encouraging competition for the control of code companies:
-- (c) assisting in ensuring that the holders of securities in a takeover are treated fairly:
+- (c) assisting in ensuring that the holders of financial products in a takeover are treated fairly:
 - (d) promoting the international competitiveness of New Zealand's capital markets:
-- (e) recognising that the holders of securities must ultimately decide for themselves the merits of a takeover offer:
+- (e) recognising that the holders of financial products must ultimately decide for themselves the merits of a takeover offer:
 - (f) maintaining a proper relation between the costs of compliance with the code and the benefits resulting from it.
 
 (2) In formulating recommendations concerning a takeovers code, it is for the Minister to determine the weight that should be given to any particular objective or objectives referred to in subsection (1).
@@ -649,6 +677,8 @@ The provisions set out in the [Schedule](#DLM326773) apply in respect of the Pan
 
 - Section 20(1): amended, on 1 December 2002, by [section 17(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162691) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 20(1)(b): amended, on 7 July 2010, by [section 9](../2010/88-takeovers-amendment-act-2010.md#DLM3044614) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 20(1)(c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 20(1)(e): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 20(2): replaced, on 1 December 2002, by [section 17(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162691) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 20(3): repealed, on 1 December 2002, by [section 17(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162691) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 20(4): repealed, on 1 December 2002, by [section 17(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162691) of the Takeovers Amendment Act 2002 (2002 No 45).
@@ -662,18 +692,22 @@ The provisions set out in the [Schedule](#DLM326773) apply in respect of the Pan
 Without limiting the matters that the Minister may consider, the Minister must, in formulating recommendations concerning a takeovers code, consider whether the code should provide—
 
 - (a) that advance notice and publicity should be given of takeovers:
-- (b) that in a takeover, the code company and its security holders should be fully informed:
-- (c) that in a takeover, offers should be made to all security holders, that the consideration offered should be the same for all security holders, and that all security holders should have the same opportunity for acceptance:
+- (b) that in a takeover, the code company and its financial product holders should be fully informed:
+- (c) that in a takeover, offers should be made to all financial product holders, that the consideration offered should be the same for all financial product holders, and that all financial product holders should have the same opportunity for acceptance:
 - (d) that incremental acquisitions and partial bids should be permitted:
-- (e) that there should be rules to determine the price or prices payable for the acquisition of securities in a takeover:
-- (f) for the compulsory acquisition of securities in a code company at the option of offerors or security holders, or both:
+- (e) that there should be rules to determine the price or prices payable for the acquisition of financial products in a takeover:
+- (f) for the compulsory acquisition of financial products in a code company at the option of offerors or financial product holders, or both:
 - (g) for the regulation of defensive tactics.
 
 <details><summary>Amendment history</summary>
 
 - Section 21 heading: amended, on 1 December 2002, by [section 18(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162692) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 21: amended, on 1 December 2002, by [section 18(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162692) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 21(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 21(b): amended, on 7 July 2010, by [section 10](../2010/88-takeovers-amendment-act-2010.md#DLM3044615) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 21(c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 21(e): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 21(f): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 21(f): amended, on 7 July 2010, by [section 10](../2010/88-takeovers-amendment-act-2010.md#DLM3044615) of the Takeovers Amendment Act 2010 (2010 No 88).
 
 </details>
@@ -685,15 +719,17 @@ Without limiting the matters that the Minister may consider, the Minister must, 
 Without limiting [section 19](#DLM325852), but subject to [section 23](#DLM325864), regulations under that section may—
 
 - (a) define the transactions or classes of transactions in relation to which the code applies and for that purpose define terms and expressions used in the code in such manner as it thinks fit:
-- (b) prescribe the requirements in relation to offers and the making of offers to acquire securities in a code company in a takeover including requirements as to the form and content of those offers, variations of those offers, the time during which those offers are to remain open for acceptance, the persons to whom those offers are to be made, and the manner of acceptance:
-- (c) prescribe the information, statements, certificates, and documents or other matters that must be supplied to a code company and the security holders of the code company in a takeover:
+- (b) prescribe the requirements in relation to offers and the making of offers to acquire financial products in a code company in a takeover including requirements as to the form and content of those offers, variations of those offers, the time during which those offers are to remain open for acceptance, the persons to whom those offers are to be made, and the manner of acceptance:
+- (c) prescribe the information, statements, certificates, and documents or other matters that must be supplied to a code company and the financial product holders of the code company in a takeover:
 - (d) prescribe requirements for the registration by the Registrar of Companies of documents in connection with a takeover:
 - (e) prescribe the duties and obligations of a code company and the directors of the code company and other persons in a takeover.
 
 <details><summary>Amendment history</summary>
 
 - Section 22: amended, on 1 December 2002, by [section 19](../2002/45-takeovers-amendment-act-2002.md#DLM162693) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 22(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 22(b): amended, on 7 July 2010, by [section 11](../2010/88-takeovers-amendment-act-2010.md#DLM3044616) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 22(c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 22(c): amended, on 7 July 2010, by [section 11](../2010/88-takeovers-amendment-act-2010.md#DLM3044616) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 22(e): amended, on 7 July 2010, by [section 11](../2010/88-takeovers-amendment-act-2010.md#DLM3044616) of the Takeovers Amendment Act 2010 (2010 No 88).
 
@@ -705,12 +741,14 @@ Without limiting [section 19](#DLM325852), but subject to [section 23](#DLM32586
 
 Nothing in the takeovers code shall require any person to comply with the code—
 
-- (a) by reason only of the fact that, on the coming into force of the code, a particular proportion of securities have been acquired in a code company, whether by that person or any other person, before the code comes into force; or
-- (b) by reason of the acquisition of securities in a code company, whether by that person or any other person, on or after the coming into force of the code, if the acquisition arises from the performance of a contractual obligation incurred, or the exercise of a right acquired, before the date on which an approved takeovers code comes into force.
+- (a) by reason only of the fact that, on the coming into force of the code, a particular proportion of financial products have been acquired in a code company, whether by that person or any other person, before the code comes into force; or
+- (b) by reason of the acquisition of financial products in a code company, whether by that person or any other person, on or after the coming into force of the code, if the acquisition arises from the performance of a contractual obligation incurred, or the exercise of a right acquired, before the date on which an approved takeovers code comes into force.
 
 <details><summary>Amendment history</summary>
 
+- Section 23(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 23(a): amended, on 7 July 2010, by [section 12](../2010/88-takeovers-amendment-act-2010.md#DLM3044617) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 23(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 23(b): amended, on 7 July 2010, by [section 12](../2010/88-takeovers-amendment-act-2010.md#DLM3044617) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 23(b): amended, on 1 December 2002, by [section 20](../2002/45-takeovers-amendment-act-2002.md#DLM162694) of the Takeovers Amendment Act 2002 (2002 No 45).
 
@@ -1503,25 +1541,31 @@ The Panel may decide whether to hold any meeting or any part of a meeting in pub
 
 For the purposes of [section 32](#DLM326180), a temporary restraining order is an order for 1 or more of the following:
 
-- (a) restraining a person from acquiring securities in the code company concerned or any interest in or rights relating to such securities:
-- (b) restraining a person from disposing of securities in the code company concerned or any interest in or rights relating to such securities:
-- (c) restraining a person from exercising the right to vote attaching to securities in the code company concerned or any other right relating to such securities:
+- (a) restraining a person from acquiring financial products in the code company concerned or any interest in or rights relating to such financial products:
+- (b) restraining a person from disposing of financial products in the code company concerned or any interest in or rights relating to such financial products:
+- (c) restraining a person from exercising the right to vote attaching to financial products in the code company concerned or any other right relating to such financial products:
 - (d) restraining a person from taking any action (including from making any statement or distributing any document) that is or that may reasonably be expected to constitute a contravention of the takeovers code (*see* [section 2(2)](#DLM325516) for the definition of contravention of the takeovers code):
-- (e) directing the code company concerned not to make any payments in respect of any securities:
-- (f) directing the code company concerned not to register the transfer or transmission of any securities:
-- (g) directing the code company concerned not to issue or allot securities to any person:
+- (e) directing the code company concerned not to make any payments in respect of any financial products:
+- (f) directing the code company concerned not to register the transfer or transmission of any financial products:
+- (g) directing the code company concerned not to issue or allot financial products to any person:
 - (h) for the purpose of securing compliance with any such order, an order directing a person to do or refrain from doing a specified act.
 
 <details><summary>Amendment history</summary>
 
 - Section 33 heading: amended, on 25 October 2006, by [section 12(1)](../2006/48-takeovers-amendment-act-2006.md#DLM384545) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 33: amended, on 25 October 2006, by [section 12(2)](../2006/48-takeovers-amendment-act-2006.md#DLM384545) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 33(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 33(a): amended, on 7 July 2010, by [section 13](../2010/88-takeovers-amendment-act-2010.md#DLM3044618) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 33(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 33(b): amended, on 7 July 2010, by [section 13](../2010/88-takeovers-amendment-act-2010.md#DLM3044618) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 33(c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 33(c): amended, on 7 July 2010, by [section 13](../2010/88-takeovers-amendment-act-2010.md#DLM3044618) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 33(d): replaced, on 25 October 2006, by [section 12(3)](../2006/48-takeovers-amendment-act-2006.md#DLM384545) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 33(e): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 33(e): amended, on 7 July 2010, by [section 13](../2010/88-takeovers-amendment-act-2010.md#DLM3044618) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 33(f): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 33(f): amended, on 7 July 2010, by [section 13](../2010/88-takeovers-amendment-act-2010.md#DLM3044618) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 33(g): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 33(g): amended, on 7 July 2010, by [section 13](../2010/88-takeovers-amendment-act-2010.md#DLM3044618) of the Takeovers Amendment Act 2010 (2010 No 88).
 
 </details>
@@ -1591,7 +1635,7 @@ No person is excused from answering any question or providing any information or
 
 - (a) subject to paragraph (b), is not admissible in—
   - (i) criminal proceedings against that person; or
-  - (ii) proceedings under this Act, the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) for a pecuniary penalty order against that person; but
+  - (ii) proceedings under this Act or the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) for a pecuniary penalty order against that person; but
 - (b) is admissible against that person in any proceeding in respect of the falsity of the person's testimony, for example, in a prosecution for perjury or for an offence under [section 44(1)](#DLM326383).
 
 (2) In addition,—
@@ -1602,6 +1646,7 @@ No person is excused from answering any question or providing any information or
 <details><summary>Amendment history</summary>
 
 - Section 33C: replaced, on 25 October 2006, by [section 14](../2006/48-takeovers-amendment-act-2006.md#DLM384548) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 33C(1)(a)(ii): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1756,14 +1801,14 @@ The court may, on application by any person in accordance with [section 35](#DLM
 
 A civil remedy order under [section 33I](#DLM326321) may—
 
-- (a) restrain the exercise of rights attaching to securities or declare an exercise of those rights to be void and of no effect:
-- (b) restrain the issue or allotment of securities or restrain any distribution due in relation to securities:
-- (c) restrain the acquisition or disposal of securities or of interests in or rights relating to them or restrain the registration of any transfer or transmission of securities:
-- (d) direct the disposal of securities or of interests in or rights relating to them (including the person or class of persons to which they must, or must not, be disposed of) and direct the payment of the proceeds of any disposal:
-- (e) require securities to be forfeited and require the public issuer to cancel the forfeited securities:
-- (f) cancel an agreement for the acquisition or disposal of securities or interests in or rights relating to them:
-- (g) vest securities or interests in or rights relating to them in a trustee for sale on the terms and conditions the court thinks fit:
-- (h) declare an agreement for the acquisition of securities or interests in or rights relating to them to be voidable at the option of the person from whom the securities or interests or rights were acquired:
+- (a) restrain the exercise of rights attaching to financial products or declare an exercise of those rights to be void and of no effect:
+- (b) restrain the issue or allotment of financial products or restrain any distribution due in relation to financial products:
+- (c) restrain the acquisition or disposal of financial products or of interests in or rights relating to them or restrain the registration of any transfer or transmission of financial products:
+- (d) direct the disposal of financial products or of interests in or rights relating to them (including the person or class of persons to which they must, or must not, be disposed of) and direct the payment of the proceeds of any disposal:
+- (e) require financial products to be forfeited and require the issuer to cancel the forfeited financial products:
+- (f) cancel an agreement for the acquisition or disposal of financial products or interests in or rights relating to them:
+- (g) vest financial products or interests in or rights relating to them in a trustee for sale on the terms and conditions the court thinks fit:
+- (h) declare an agreement for the acquisition of financial products or interests in or rights relating to them to be voidable at the option of the person from whom the financial products or interests or rights were acquired:
 - (i) if a contract is entered into in contravention of the takeovers code, or a contract contains a provision which, if given effect to, would contravene the takeovers code,—
   - (i) vary the contract, in such manner as the court thinks fit:
   - (ii) cancel the contract:
@@ -1776,6 +1821,14 @@ A civil remedy order under [section 33I](#DLM326321) may—
 <details><summary>Amendment history</summary>
 
 - Section 33J: inserted, on 25 October 2006, by [section 16](../2006/48-takeovers-amendment-act-2006.md#DLM384551) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 33J(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 33J(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 33J(c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 33J(d): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 33J(e): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 33J(f): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 33J(g): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 33J(h): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1841,13 +1894,14 @@ If the Panel applies for a pecuniary penalty order against a person under this A
 - (b) must make a declaration of contravention (*see* [sections 33N](#DLM326335) and [33O](#DLM326337)) if satisfied that the person has contravened the takeovers code; and
 - (c) may order the person to pay a pecuniary penalty that the court considers appropriate to the Crown (*see* [sections 33P](#DLM326339) and [33Q](#DLM326341)) if satisfied that the person has contravened the takeovers code, that the person knew or ought to have known of the conduct that constituted the contravention, and that the contravention—
   - (i) materially prejudices the interests of offerees, the code company, the offeror or acquirer, competing offerors, or any other person involved in or affected by a transaction or event that is or will be regulated by the takeovers code, or that is incidental or preliminary to a transaction or event of that kind; or
-  - (ii) is likely to materially damage the integrity or reputation of any of New Zealand's securities markets; or
+  - (ii) is likely to materially damage the integrity or reputation of any of New Zealand's financial markets; or
   - (iii) is otherwise serious.
 
 <details><summary>Amendment history</summary>
 
 - Section 33M: inserted, on 25 October 2006, by [section 16](../2006/48-takeovers-amendment-act-2006.md#DLM384551) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 33M(c)(i): amended, on 7 July 2010, by [section 14](../2010/88-takeovers-amendment-act-2010.md#DLM3044619) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 33M(c)(ii): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1904,7 +1958,7 @@ In determining an appropriate pecuniary penalty, the court must have regard to a
 
 - (a) the principles contained in the takeovers code; and
 - (b) the nature and extent of the contravention; and
-- (c) the likelihood, nature, and extent of any damage to the integrity or reputation of any of New Zealand's securities markets because of the contravention; and
+- (c) the likelihood, nature, and extent of any damage to the integrity or reputation of any of New Zealand's financial markets because of the contravention; and
 - (d) the nature and extent of any loss or damage suffered by a person referred to in [section 33M(c)(i)](#DLM326333) because of the contravention; and
 - (e) the circumstances in which the contravention took place; and
 - (f) whether or not the person in contravention has previously been found by the court in proceedings under this Act to have engaged in any similar conduct.
@@ -1912,6 +1966,7 @@ In determining an appropriate pecuniary penalty, the court must have regard to a
 <details><summary>Amendment history</summary>
 
 - Section 33Q: inserted, on 25 October 2006, by [section 16](../2006/48-takeovers-amendment-act-2006.md#DLM384551) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 33Q(c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1954,11 +2009,11 @@ If the court orders that a person pay a pecuniary penalty, and the proceedings w
 (1) Where the Panel makes a determination under [section 32(3)(b)](#DLM326180) (a determination that the Panel is not satisfied that a person has acted or is acting or intends to act in compliance with the takeovers code) the following persons may, subject to subsection (2), make an application to the court under [section 33F](#DLM326313), [33I](#DLM326321), or [33K](#DLM326327):
 
 - (a) the Panel:
-- (b) if the code company's securities are, or were at any material time, quoted on a registered exchange's securities market, that registered exchange:
+- (b) if the code company's financial products are, or were at any material time, quoted on a licensed market, the licensed market operator:
 - (c) the code company concerned:
-- (d) a member or security holder of the code company concerned:
-- (e) a person who was a member or security holder of the code company concerned at the time that the conduct to which the application relates occurred:
-- (f) a person who, at any time within the period of 6 months before the making of the application, has made an offer or offers to acquire securities in the code company in accordance with the takeovers code:
+- (d) a member or financial product holder of the code company concerned:
+- (e) a person who was a member or financial product holder of the code company concerned at the time that the conduct to which the application relates occurred:
+- (f) a person who, at any time within the period of 6 months before the making of the application, has made an offer or offers to acquire financial products in the code company in accordance with the takeovers code:
 - (g) with the leave of the court, any other person.
 
 (2) A person referred to in any of paragraphs (b) to (f) of subsection (1) is not entitled to make an application to the court unless—
@@ -1968,11 +2023,11 @@ If the court orders that a person pay a pecuniary penalty, and the proceedings w
 
 (3) Where a request is made to the Panel to hold a meeting under [section 32(1)](#DLM326180) and the Panel does not, within 14 days after receiving the request, make a determination under [section 32(3)](#DLM326180), the following persons may make an application to the court under [section 33F](#DLM326313), [33I](#DLM326321), or [33K](#DLM326327)—
 
-- (a) if the code company's securities are, or were at any material time, quoted on a registered exchange's securities market, that registered exchange:
+- (a) if the code company's financial products are, or were at any material time, quoted on a licensed market, the licensed market operator:
 - (b) the code company concerned:
-- (c) a member or security holder of the code company concerned:
-- (d) a person who was a member or security holder of the code company concerned at the time that the conduct to which the application relates occurred:
-- (e) a person who, at any time within the period of 6 months before the making of the application, has made an offer or offers to acquire securities in the code company in accordance with the takeovers code:
+- (c) a member or financial product holder of the code company concerned:
+- (d) a person who was a member or financial product holder of the code company concerned at the time that the conduct to which the application relates occurred:
+- (e) a person who, at any time within the period of 6 months before the making of the application, has made an offer or offers to acquire financial products in the code company in accordance with the takeovers code:
 - (f) with the leave of the court, any other person.
 
 (4) If the Panel makes a determination under [section 32(3)(b)](#DLM326180) (a determination that the Panel is not satisfied that a person has acted or is acting or intends to act in compliance with the takeovers code), the Panel may make an application to the court under [section 33M](#DLM326333).
@@ -1980,20 +2035,22 @@ If the court orders that a person pay a pecuniary penalty, and the proceedings w
 <details><summary>Amendment history</summary>
 
 - Section 35(1): amended, on 25 October 2006, by [section 17(1)](../2006/48-takeovers-amendment-act-2006.md#DLM384574) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 35(1)(b): amended, on 7 July 2010, by [section 16(1)](../2010/88-takeovers-amendment-act-2010.md#DLM3044621) of the Takeovers Amendment Act 2010 (2010 No 88).
-- Section 35(1)(b): amended, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 35(1)(b): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 35(1)(b): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 35(1)(c): amended, on 7 July 2010, by [section 16(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044621) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 35(1)(d): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 35(1)(d): amended, on 7 July 2010, by [section 16(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044621) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 35(1)(e): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 35(1)(e): amended, on 7 July 2010, by [section 16(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044621) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 35(1)(f): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 35(1)(f): amended, on 7 July 2010, by [section 16(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044621) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 35(3): amended, on 25 October 2006, by [section 17(2)](../2006/48-takeovers-amendment-act-2006.md#DLM384574) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 35(3)(a): amended, on 7 July 2010, by [section 16(3)](../2010/88-takeovers-amendment-act-2010.md#DLM3044621) of the Takeovers Amendment Act 2010 (2010 No 88).
-- Section 35(3)(a): amended, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 35(3)(a): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 35(3)(a): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 35(3)(b): amended, on 7 July 2010, by [section 16(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044621) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 35(3)(c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 35(3)(c): amended, on 7 July 2010, by [section 16(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044621) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 35(3)(d): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 35(3)(d): amended, on 7 July 2010, by [section 16(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044621) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 35(3)(e): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 35(3)(e): amended, on 7 July 2010, by [section 16(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044621) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 35(4): replaced, on 25 October 2006, by [section 17(3)](../2006/48-takeovers-amendment-act-2006.md#DLM384574) of the Takeovers Amendment Act 2006 (2006 No 48).
 
@@ -2085,12 +2142,12 @@ If the court orders that a person pay a pecuniary penalty, and the proceedings w
 
 <a id="DLM326368"></a>
 
-#### 42 Court may require person to give evidence or produce documents relating to interests in securities
+#### 42 Court may require person to give evidence or produce documents relating to interests in financial products
 
 (1) The court may, in any application under this subpart, for the purpose of ascertaining whether any person—
 
-- (a) has or had any direct or indirect interest in or right to any security in the code company concerned; or
-- (b) has or had any direct or indirect right to exercise any voting rights attaching to any such security,—
+- (a) has or had any direct or indirect interest in or right to any financial product in the code company concerned; or
+- (b) has or had any direct or indirect right to exercise any voting rights attaching to any such financial product,—
 
 order any person to—
 
@@ -2101,8 +2158,11 @@ order any person to—
 
 <details><summary>Amendment history</summary>
 
+- Section 42 heading: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 42(1): amended, on 25 October 2006, by [section 22(1)](../2006/48-takeovers-amendment-act-2006.md#DLM384580) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 42(1)(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 42(1)(a): amended, on 7 July 2010, by [section 17](../2010/88-takeovers-amendment-act-2010.md#DLM3044622) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 42(1)(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 42(2): amended, on 25 October 2006, by [section 22(2)](../2006/48-takeovers-amendment-act-2006.md#DLM384580) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
@@ -2119,11 +2179,12 @@ The court may make a civil remedy order of one kind against a person even though
 
 The court may make a compensatory order and a pecuniary penalty order for the same conduct.
 
-The court may make a civil remedy order requiring forfeiture of securities and declaring a previous exercise of voting rights attaching to those securities to be void.
+The court may make a civil remedy order requiring forfeiture of financial products and declaring a previous exercise of voting rights attaching to those financial products to be void.
 
 <details><summary>Amendment history</summary>
 
 - Section 43: replaced, on 25 October 2006, by [section 23](../2006/48-takeovers-amendment-act-2006.md#DLM384581) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 43 examples: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2251,16 +2312,19 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 
 - (a) a material aspect of the statement or information is false or the statement or information is materially misleading; and
 - (b) the statement or information is likely to—
-  - (i) induce a person to trade, or hold, the securities of a code company; or
-  - (ii) have the effect of increasing, reducing, maintaining, or stabilising the price for trading in those securities; or
+  - (i) induce a person to trade, or hold, the financial products of a code company; or
+  - (ii) have the effect of increasing, reducing, maintaining, or stabilising the price for trading in those financial products; or
   - (iii) induce a person to vote for, or to vote against, a transaction that is or is likely to be regulated by the takeovers code, or to abstain from voting in respect of that transaction.
 
-(2) In this section, **trade** means to acquire or dispose of securities.
+(2) In this section, **trade** means to acquire or dispose of financial products.
 
 <details><summary>Amendment history</summary>
 
 - Section 44B: inserted, on 29 February 2008, by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44B(1)(b)(i): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 44B(1)(b)(i): amended, on 7 July 2010, by [section 18](../2010/88-takeovers-amendment-act-2010.md#DLM3044623) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 44B(1)(b)(ii): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 44B(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2332,14 +2396,14 @@ The court may, on application by any person referred to in [section 35(1)(a) to 
 
 - (a) A has been convicted of an offence against either [section 44](#DLM326383) or [section 44C](#DLM326392) or a pecuniary penalty order has been made against A under this Act for a contravention of the takeovers code; or
 - (b) A has, while a director of an incorporated or unincorporated body,—
-  - (i) persistently contravened this Act, the [Companies Act 1993](105-companies-act-1993.md#DLM319569), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100), or the takeovers code; or
+  - (i) persistently contravened this Act, the [Companies Act 1993](105-companies-act-1993.md#DLM319569), the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the [Financial Markets Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100), or the takeovers code; or
   - (ii) if the incorporated or unincorporated body has so contravened, persistently failed to take all reasonable steps to obtain compliance with those Acts or the code; or
 - (c) A has been prohibited in an overseas jurisdiction from carrying on activities that the court is satisfied are substantially similar to any of the activities referred to in [section 44G](#DLM326704) in connection with a contravention of any law relating to takeovers.
 
 <details><summary>Amendment history</summary>
 
 - Section 44F: inserted, on 25 October 2006, by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 44F(b)(i): amended, on 1 October 2011, by [section 75](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651320) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 44F(b)(i): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2376,11 +2440,12 @@ An individual who acts in contravention of a management banning order under [sec
 
 #### 44I Only 1 management banning order may be made for same conduct
 
-If conduct by a person constitutes grounds for making an order under any 1 or more of [section 44F](#DLM326702) of this Act, [section 60A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, [section 43F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, and [section 383](105-companies-act-1993.md#DLM323252) of the Companies Act 1993, proceedings may be brought against that person under any 1 or more of those provisions, but no person is liable to more than 1 order under those provisions for the same conduct.
+If conduct by a person constitutes grounds for making an order under any 1 or more of [section 44F](#DLM326702) of this Act, [subpart 6](../2013/69-financial-markets-conduct-act-2013.md#DLM4091747) of Part 8 of the Financial Markets Conduct Act 2013, and [section 383](105-companies-act-1993.md#DLM323252) of the Companies Act 1993, proceedings may be brought against that person under any 1 or more of those provisions, but no person is liable to more than 1 order under those provisions for the same conduct.
 
 <details><summary>Amendment history</summary>
 
 - Section 44I: inserted, on 25 October 2006, by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44I: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2430,7 +2495,7 @@ If conduct by a person constitutes grounds for making an order under any 1 or mo
 
 <a id="DLM326716"></a>
 
-#### 44L When court may prohibit payment or transfer of money, securities, or other property
+#### 44L When court may prohibit payment or transfer of money, financial products, or other property
 
 (1) This section applies if—
 
@@ -2444,15 +2509,9 @@ If conduct by a person constitutes grounds for making an order under any 1 or mo
 
 **aggrieved person** means any person to whom a relevant person is liable
 
-**associated persons** are—
+**associated person** has the same meaning as in [section 12(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090933) of the Financial Markets Conduct Act 2013
 
-- (a) persons who are relatives within the meaning of the Income Tax Act 2007 or de facto partners; or
-- (b) persons who are partners to whom the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) applies; or
-- (c) bodies corporate that consist of substantially the same shareholders or are under the control of the same persons; or
-- (d) a body corporate and a person who has the power, directly or indirectly, to exercise, or control the exercise of, the right to vote attached to 25% or more of the voting securities of the body corporate; or
-- (e) a body corporate and a person who is a director or principal officer of the body corporate
-
-**liable** means liable, or may be or become liable, to pay money (whether in respect of a debt, by way of damages or compensation, or otherwise) or to account for securities or other property
+**liable** means liable, or may be or become liable, to pay money (whether in respect of a debt, by way of damages or compensation, or otherwise) or to account for financial products or other property
 
 **relevant person** means a person referred to in subsection (1).
 
@@ -2461,7 +2520,9 @@ Corporations Act 2001 s 1323(1) (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 44L: inserted, on 25 October 2006, by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 44L(3) **associated persons** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 44L heading: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 44L(3) **associated person**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 44L(3) **liable**: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2471,12 +2532,12 @@ Corporations Act 2001 s 1323(1) (Aust)
 
 (1) The orders that may be made under [section 44L](#DLM326716) are—
 
-- (a) an order prohibiting the relevant person from transferring, charging, or otherwise dealing with money, securities, or other property held or controlled by the relevant person:
+- (a) an order prohibiting the relevant person from transferring, charging, or otherwise dealing with money, financial products, or other property held or controlled by the relevant person:
 - (b) an order prohibiting a person who is indebted to the relevant person or to an associated person of the relevant person from making a payment in total or partial discharge of the debt to, or to another person at the direction or request of, the person to whom the debt is owed:
-- (c) an order prohibiting a person holding money, securities, or other property, on behalf of the relevant person, or on behalf of an associated person of the relevant person, from paying all or any of the money, or transferring, or otherwise parting with possession of, the securities or other property, to, or to another person at the direction or request of, the person on whose behalf the money, securities, or other property, is or are held:
+- (c) an order prohibiting a person holding money, financial products, or other property, on behalf of the relevant person, or on behalf of an associated person of the relevant person, from paying all or any of the money, or transferring, or otherwise parting with possession of, the financial products or other property, to, or to another person at the direction or request of, the person on whose behalf the money, financial products, or other property, is or are held:
 - (d) an order prohibiting the taking or sending out of New Zealand by a person of money of the relevant person or of an associated person of the relevant person:
-- (e) an order prohibiting the taking, sending, or transfer by a person of securities or other property of the relevant person, or of an associated person of the relevant person from a place in New Zealand to a place outside New Zealand (including the transfer of securities from a register in New Zealand to a register outside New Zealand):
-- (f) an order requiring the relevant person, or any person holding money, securities, or other property on behalf of the relevant person or an associated person of the relevant person, to pay or transfer money, securities, or other property to a specified person to be held on trust pending determination of the investigation, prosecution, or civil proceeding:
+- (e) an order prohibiting the taking, sending, or transfer by a person of financial products or other property of the relevant person, or of an associated person of the relevant person from a place in New Zealand to a place outside New Zealand (including the transfer of financial products from a register in New Zealand to a register outside New Zealand):
+- (f) an order requiring the relevant person, or any person holding money, financial products, or other property on behalf of the relevant person or an associated person of the relevant person, to pay or transfer money, financial products, or other property to a specified person to be held on trust pending determination of the investigation, prosecution, or civil proceeding:
 - (g) an order appointing,—
   - (i) if the relevant person is a natural person, a receiver or trustee, having any powers that the court orders, of the property or of part of the property of that person; or
   - (ii) if the relevant person is a body corporate, a receiver or receiver and manager, having any powers that the court orders, of the property or of part of the property of that person:
@@ -2495,6 +2556,10 @@ Corporations Act 2001 s 1323(1), (2A), (6) (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 44M: inserted, on 25 October 2006, by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44M(1)(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 44M(1)(c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 44M(1)(e): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 44M(1)(f): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2645,21 +2710,22 @@ The following persons are entitled to appear and be heard at the hearing of an a
 
 - (a) the applicant:
 - (b) the Panel:
-- (c) if the code company's securities are, or were at the material time, quoted on a registered exchange's securities market, that registered exchange:
+- (c) if the code company's financial products are, or were at any material time, quoted on a licensed market, the licensed market operator:
 - (d) the code company:
 - (e) a person who is alleged to have suffered, or to be likely to suffer, loss or damage because of an alleged contravention of this Act or the takeovers code (whether that person or another person makes the allegation):
-- (f) a person who was a security holder of the code company at the time that the conduct to which the application relates occurred:
-- (g) a person who, at any time within the period of 6 months before the making of the application, has made an offer or offers to acquire securities in the code company in accordance with the takeovers code:
+- (f) a person who was a financial product holder of the code company at the time that the conduct to which the application relates occurred:
+- (g) a person who, at any time within the period of 6 months before the making of the application, has made an offer or offers to acquire financial products in the code company in accordance with the takeovers code:
 - (h) a person directed to be given notice of the application:
 - (i) with the leave of the court, any other person.
 
 <details><summary>Amendment history</summary>
 
 - Section 44V: inserted, on 25 October 2006, by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 44V(c): amended, on 7 July 2010, by [section 19(1)](../2010/88-takeovers-amendment-act-2010.md#DLM3044624) of the Takeovers Amendment Act 2010 (2010 No 88).
-- Section 44V(c): amended, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 44V(c): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 44V(d): amended, on 7 July 2010, by [section 19(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044624) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 44V(f): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 44V(f): amended, on 7 July 2010, by [section 19(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044624) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 44V(g): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 44V(g): amended, on 7 July 2010, by [section 19(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044624) of the Takeovers Amendment Act 2010 (2010 No 88).
 
 </details>
@@ -3067,8 +3133,6 @@ Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcart
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
-Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [section 75](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651320)
-
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 [Takeovers Amendment Act 2010](../2010/88-takeovers-amendment-act-2010.md#DLM3044600) (2010 No 88)
@@ -3076,8 +3140,6 @@ Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financi
 Financial Advisers Amendment Act 2010 (2010 No 40): [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md)
 
 Securities Markets Amendment Act 2009 (2009 No 54): [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md)
-
-Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 [Takeovers Amendment Act 2006](../2006/48-takeovers-amendment-act-2006.md#DLM384516) (2006 No 48)
 
