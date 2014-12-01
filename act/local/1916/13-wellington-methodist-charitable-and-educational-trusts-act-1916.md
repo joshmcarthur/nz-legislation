@@ -9,15 +9,13 @@ assent: "1916-08-07"
 
 # Wellington Methodist Charitable and Educational Trusts Act 1916
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1916/13-wellington-methodist-charitable-and-educational-trusts-act-1916.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1916/13-wellington-methodist-charitable-and-educational-trusts-act-1916.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1916/13-wellington-methodist-charitable-and-educational-trusts-act-1916.md) · [Official version](https://www.legislation.govt.nz/act/local/1916/13/en/2009-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1916/13-wellington-methodist-charitable-and-educational-trusts-act-1916.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1916/13-wellington-methodist-charitable-and-educational-trusts-act-1916.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1916/13-wellington-methodist-charitable-and-educational-trusts-act-1916.md) · [Official version](https://www.legislation.govt.nz/act/local/1916/13/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 November 2009
+**Version as at:** 1 December 2014
 
 **Assent:** 7 August 1916
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 An Act to incorporate and confer certain Powers on the Trustees of the Wellington Methodist Charitable and Educational Endowments.
 
@@ -307,7 +305,7 @@ The Board shall be competent to take and receive in its corporate name, either b
 (1) All money held by the Board which it decides to invest shall be invested in the name of the Board in all or any of the following modes of investment:
 
 - (a) In investments authorised for the investment of trust funds by the provisions of Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md):
-- (b) I the securities of any company, whether incorporated in New Zealand or elsewhere, which are officially listed on a registered exchange's securities market (within the meaning of section 2(1) of the Securities Markets Act 1988 and which comprise—
+- (b) In the financial products of any company, whether incorporated in New Zealand or elsewhere, that is a listed issuer and which comprise—
   - (i) Ordinary or preference shares, stock, or debentures (including debenture stock and bonds and whether constituting a charge on assets or not); or
   - (ii) Secured or unsecured notes, whether registered or unregistered, and whether conveying the right of conversion to shares or not—
 
@@ -316,7 +314,7 @@ The Board shall be competent to take and receive in its corporate name, either b
   - (iii) Any shares, stock, debentures, or notes, not fully paid up, except such as are, by the terms of issue, required to be fully paid up within 12 months after the date of issue; and
   - (iv) Any notes, or any debentures, under or in respect of which any liability to make further advances or payments will remain after the expiration of 12 months after the date of acquisition.
 
-(2) An investment under paragraph [(b)](#DLM40559) of subsection (1) of this section shall not be made in the securities of any company—
+(2) An investment under paragraph [(b)](#DLM40559) of subsection (1) of this section shall not be made in the financial products of any company—
 
 - (a) Unless the company has a paid-up share capital of $1,000,000 or more; and
 - (b) If the company has not paid a dividend of at least 5 percent, in each complete financial year of the company the last day of which occurred within 5 years before the date of the investment, on all ordinary stock and shares issued by the company, excluding (in respect of the financial year of issue) any stock or shares issued in that financial year after the dividend was declared and any stock or shares on which (in terms of their issue) no dividend or dividends of less than 5 percent are payable in the financial year.
@@ -330,13 +328,17 @@ The Board shall be competent to take and receive in its corporate name, either b
 
 (5) The Board shall have power to exercise all of the options and other rights to which the Board may become entitled as the holder of any ordinary or preference shares, stock, debentures, or notes and to seek, exchange, vary, or transpose any investments from time to time held by the Board.
 
-(6) Nothing contained or implied in this section shall authorise the investment of any part of the said money in the shares or other securities of any company whose business and objects, in the judgment of the Board, conflict with the general rules and usage of the Methodist Church of New Zealand and which are likely to bring reproach upon the Church.
+(6) Nothing contained or implied in this section shall authorise the investment of any part of the said money in the shares or other financial products of any company whose business and objects, in the judgment of the Board, conflict with the general rules and usage of the Methodist Church of New Zealand and which are likely to bring reproach upon the Church.
+
+(7) In this section, **financial products** and **listed issuer** have the same meanings as in [section 6(1)](../../public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
 
 <details><summary>Amendment history</summary>
 
 - Section 31 was substituted, as from 19 July 1974, by section 4 Wellington Methodist Charitable and Educational Trusts Amendment Act 1974 (1974 No 2(P)).
-- Section 31(1)(b): amended, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Subsection (1)(b) was amended, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the words “a registered exchange's market (within the meaning of section 2(1) of the Securities Markets Act 1988” for the words “stock exchanges affiliated to the Stock Exchange Association of New Zealand”.
+- Section 31(1)(b): amended, on 1 December 2014, by [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 31(2): amended, on 1 December 2014, by [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 31(6): amended, on 1 December 2014, by [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 31(7): inserted, on 1 December 2014, by [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -400,18 +402,16 @@ All that piece of land in the Province of Wellington, containing 261 acres 1 roo
 
 ![Image](13-wellington-methodist-charitable-and-educational-trusts-act-1916/act_nzl_loc.1916_013_end_sch.second_frm.17_gph.18_v1.jpg) DECLARATION OF THE PRESIDENT OF THE CONFERENCE OF THE METHODIST CHURCH OF NEW ZEALAND AS TO ELECTION OF MEMBERS OF THE BOARD OF THE WELLINGTON CHARITABLE AND EDUCATIONAL ENDOWMENTS. I, THE UNDERSIGNED, President for the time being of the Conference of the Methodist Church of New Zealand, do hereby certify and declare that on the day of , 19 \[Here insert name or names, residence, and occupation of member or members now elected\], was \[were\] duly elected a member \[members\] of the above-named Board, and that the following persons are now the members of the said Board \[Here insert names, residences, and occupations of all members of the Board\]. Dated this day of , 19 . Signed: , President, Countersigned: , Secretary, of the Conference of the Methodist Church of New Zealand.
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Wellington Methodist Charitable and Educational Trusts Act 1916. It incorporates all the amendments to the Act as at 24 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+This is an eprint of the Wellington Methodist Charitable and Educational Trusts Act 1916 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
 
-Securities Markets Amendment Act 2009 (2009 No 54): [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md)
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
