@@ -9,9 +9,9 @@ assent: "1971-11-19"
 
 # Stamp and Cheque Duties Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/51/en/2014-07-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/51/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 July 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 19 November 1971
 
@@ -1410,12 +1410,12 @@ For the purposes of the NRWT rules of the [Income Tax Act 2007](../2007/97-incom
 
 - (a) the security is denominated in New Zealand dollars; and
 - (b) the issue of the security—
-  - (i) was an offer to the public for the purposes of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); and
+  - (i) was under a regulated offer for the purposes of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), an offer referred to in [clause 19](../2013/69-financial-markets-conduct-act-2013.md#DLM4702326) of Schedule 1 of that Act, or an offer to the public for the purposes of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); and
   - (ii) was not a private placement; and
 - (c) the security is not an asset-backed security; and
 - (d) the activities of the registrar and the paying agent for the security are carried on through a fixed establishment in New Zealand; and
 - (e) the security—
-  - (i) is listed on an exchange registered under the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md):
+  - (i) is quoted on a licensed market (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013):
   - (ii) is one of a number of securities meeting the requirements of subsection (2) that are traded in a market bringing together buyers and sellers of such securities.
 
 (2) A security meets the requirements of this subsection if, at or before the time of the payment of interest referred to in [section 86I](#DLM400872) in respect of the registered security,—
@@ -1431,6 +1431,8 @@ For the purposes of the NRWT rules of the [Income Tax Act 2007](../2007/97-incom
 <details><summary>Amendment history</summary>
 
 - Section 86IB: inserted, on 7 May 2012, by [section 149](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324226) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section 86IB(1)(b)(i): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 86IB(1)(e)(i): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2327,6 +2329,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Cheque Duty Repeal Act 2014 (2014 No 29): [sections 3(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415), [5(2), (3)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110417)
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [sections 149](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166156), [150](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256432)
 
