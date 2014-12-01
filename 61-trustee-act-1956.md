@@ -9,15 +9,15 @@ assent: "1956-10-25"
 
 # Trustee Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 December 2014
 
 **Assent:** 25 October 1956
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -1483,11 +1483,12 @@ Where any property settled by way of succession is employed in a business that t
 
 #### 42E Power to adjust interests in trust property of portfolio investment entity
 
-Where any property is employed in an activity that the trustee is empowered or authorised to carry on as a portfolio investment entity, the trustee may adjust the interests of the beneficiaries in the property in the way required by [section HL 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2007 despite any other provision in this Act, in the Superannuation Schemes Act 1989, or in any instrument creating the trust under which the property is held
+Where any property is employed in an activity that the trustee is empowered or authorised to carry on as a portfolio investment entity, the trustee may adjust the interests of the beneficiaries in the property in the way required by [section HL 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2007 despite any other provision in this Act, in the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or in any instrument creating the trust under which the property is held.
 
 <details><summary>Amendment history</summary>
 
 - Section 42E: inserted, on 1 October 2007, by [section 241](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401906) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 42E: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 42E: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), pursuant to [section ZA 1(1)](../2007/97-income-tax-act-2007.md#DLM1523174) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -1593,30 +1594,22 @@ then, subject to the provisions of subsection (3), the trustee desirous of being
 
 (3) The court may, upon any such application, make an order appointing some proper person as trustee in place of the trustee so desirous of being discharged from his trust, and direct any accounts and inquiries to be made, and make an order discharging the trustee from the trust and from all liability in respect thereof, and may make such order as to costs or otherwise as it thinks fit, and may exercise any of the powers contained in [Part 5](#DLM305525); and the person who upon the making of the order becomes trustee shall have the same rights and powers as he would have had if appointed by judgment in an action duly instituted.
 
-(4) If the court, on an application under subsection (2) by a trustee other than a securities trustee, appoints Public Trust as the replacement trustee, Public Trust must accept the appointment.
+(4) If the court, on an application under subsection (2) by a trustee other than a supervisor, appoints Public Trust as the replacement trustee, Public Trust must accept the appointment.
 
-(5) On an application under subsection (2) by a securities trustee for the appointment of Public Trust as the replacement trustee, the court may appoint Public Trust, and Public Trust must accept the appointment, only if—
+(5) In subsection (4), **supervisor** means a person appointed as a supervisor within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
 
-- (a) the retiring trustee has failed to obtain a replacement trustee after making reasonable endeavours to do so; and
-- (b) it is impracticable or difficult to obtain a replacement trustee without an order under this section; and
-- (c) the retiring trustee indemnifies Public Trust for its reasonable fees and expenses incurred in undertaking the appointment; and
-- (d) the retiring trustee has provided security to the satisfaction of the court for its indemnity under paragraph (c).
+(6) *\[Repealed\]*
 
-(6) For the purposes of subsection (5)(a), and without limiting the meaning of reasonable endeavours, a retiring trustee has not made reasonable endeavours to obtain a replacement trustee if it has not both—
-
-- (a) undertaken to indemnify the proposed replacement trustee for its reasonable fees and expenses in undertaking the appointment; and
-- (b) offered adequate security for its indemnity.
-
-(7) In subsections (4) and (5), **securities trustee** means a person appointed as a trustee in respect of a security (and, for this purpose, **security** and **trustee** have the same meanings as in [section 4(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) of the Securities Trustees and Statutory Supervisors Act 2011).
+(7) *\[Repealed\]*
 
 1908 No 200 s 102
 
 <details><summary>Amendment history</summary>
 
-- Section 46(4): replaced, on 14 May 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/21-trustee-public-trust-amendment-act-2013.md) of the Trustee (Public Trust) Amendment Act 2013 (2013 No 21).
-- Section 46(5): inserted, on 14 May 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/21-trustee-public-trust-amendment-act-2013.md) of the Trustee (Public Trust) Amendment Act 2013 (2013 No 21).
-- Section 46(6): inserted, on 14 May 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/21-trustee-public-trust-amendment-act-2013.md) of the Trustee (Public Trust) Amendment Act 2013 (2013 No 21).
-- Section 46(7): inserted, on 14 May 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/21-trustee-public-trust-amendment-act-2013.md) of the Trustee (Public Trust) Amendment Act 2013 (2013 No 21).
+- Section 46(4): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 46(5): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 46(6): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 46(7): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -3025,28 +3018,6 @@ This Act comes into force on 26 April 2005.
 
 (2) The amendments made to section 42(1)(b) of the principal Act by section 5 apply in respect of any trust coming into operation under section 42 of the principal Act, even if the trust came into operation before the commencement of this Act.
 
-**Trustee (Public Trust) Amendment Act 2013**
-
-2013-05-13
-
-see section 2
-
-#### 1 Title
-
-This Act is the [Trustee (Public Trust) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/21-trustee-public-trust-amendment-act-2013.md).
-
-#### 2 Commencement
-
-This Act comes into force on the day after the date on which it receives the Royal assent.
-
-#### 3 Principal Act
-
-This Act amends the Trustee Act 1956 (the **principal Act**).
-
-#### 5 Transitional provision
-
-Nothing in the amendment made under section 4 affects any proceeding commenced before section 4 comes into force, and any such proceeding must be decided as if the amendment had not been made.
-
 **Reprints notes**
 
 ### 1 General
@@ -3055,7 +3026,7 @@ This is a reprint of the Trustee Act 1956 that incorporates all the amendments t
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -3065,7 +3036,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
-[Trustee (Public Trust) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/21-trustee-public-trust-amendment-act-2013.md) (2013 No 21)
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
