@@ -9,9 +9,9 @@ assent: "1996-06-24"
 
 # New Zealand Antarctic Institute Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/38/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/38/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 24 June 1996
 
@@ -161,7 +161,7 @@ The provisions set out in [Schedule 1](#DLM391308) shall apply in respect of the
 - (a) New Zealand Antarctic Institute:
 - (b) Ross Dependency Research Committee:
 - (c) New Zealand Antarctic Programme:
-- (d) any other name that so resembles any name listed in paragraphs (a) to (c), as to be likely to mislead any person.
+- (d) any other name that so resembles any name listed in paragraphs (a) to (c) as to be likely to mislead any person.
 
 (2) No person other than the Institute and the Board shall, either alone or with any other person or persons,—
 
@@ -184,7 +184,7 @@ The provisions set out in [Schedule 1](#DLM391308) shall apply in respect of the
 
 #### 12 Transfer of Crown assets and liabilities relating to New Zealand Antarctic Programme
 
-(1) Notwithstanding any Act, rule of law, or agreement, the Minister may, on behalf of the Crown—
+(1) Notwithstanding any Act, rule of law, or agreement, the Minister may, on behalf of the Crown,—
 
 - (a) transfer to the Institute assets and liabilities of the Crown:
 - (b) authorise the Institute to act on behalf of the Crown in providing goods or services, or in managing assets or liabilities of the Crown:
@@ -216,7 +216,7 @@ for such consideration, and on such terms and conditions, as the Minister may ag
 
 #### 14 Power to transfer employees of Ministry
 
-(1) Notwithstanding anything in [section 61A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, where the Secretary of Foreign Affairs and Trade finds, in respect of any duties being carried out by the Ministry of Foreign Affairs and Trade, that those duties are no longer to be carried out by the Ministry and are to be carried out (in whole or in part) by the Institute, the Secretary may, subject to the relevant employment contract and to subsection (2), transfer from the Ministry to the Institute, all or any of the employees of the Ministry who are carrying out those duties.
+(1) Notwithstanding anything in [section 61A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, where the Secretary of Foreign Affairs and Trade finds, in respect of any duties being carried out by the Ministry of Foreign Affairs and Trade, that those duties are no longer to be carried out by the Ministry and are to be carried out (in whole or in part) by the Institute, the Secretary may, subject to the relevant employment contract and to subsection (2), transfer from the Ministry to the Institute all or any of the employees of the Ministry who are carrying out those duties.
 
 (2) Before transferring any employee under this section, the Secretary shall consult with the employee about the proposed transfer.
 
@@ -439,7 +439,7 @@ The enactments specified in [Schedule 2](#DLM391360) are hereby amended in the m
 
 #### 16 Superannuation or retiring allowances
 
-(1) For the purpose of providing a superannuation fund or retiring allowances for any members of the Board, the Institute may from time to time pay sums by way of subsidy or contribution into any superannuation scheme that is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+(1) For the purpose of providing a superannuation fund or retiring allowances for any members of the Board, the Institute may from time to time pay sums by way of subsidy or contribution into any retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
 
 (2) Notwithstanding anything in this Act, a person who, immediately before becoming an employee of the Institute by virtue of a transfer under [section 14(1)](#DLM391303) of this Act, was a contributor to the Government Superannuation Fund under the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) shall, for the purposes of that Act, be deemed to be employed in the Government service so long as that person continues to be an employee of the Institute; and that Act shall apply to that person in all respects as if that person's service with the Institute were Government service.
 
@@ -449,6 +449,7 @@ The enactments specified in [Schedule 2](#DLM391360) are hereby amended in the m
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 16(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 clause 16(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -606,6 +607,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Crown Entities Amendment Act 2013 (2013 No 51): [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162)
 
