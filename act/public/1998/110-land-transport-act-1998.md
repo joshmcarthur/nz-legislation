@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 April 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 8 December 1998
 
@@ -429,7 +429,7 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 - (a) in the case of a person who holds an alcohol interlock licence or a zero alcohol licence, that the breath of the person who underwent the test contains alcohol; or
 - (b) in the case of a person who is apparently younger than 20, that the breath of the person who underwent the test contains alcohol; or
-- (c) in the case of any other person, that the proportion of alcohol in the breath of the person who underwent the test exceeds 400 micrograms of alcohol per litre of breath
+- (c) in the case of any other person, that the proportion of alcohol in the breath of the person who underwent the test exceeds 250 micrograms of alcohol per litre of breath
 
 **premises**, in [sections 130](#DLM435134) and [131](#DLM435139), includes a vehicle, rail vehicle, carriage, box, or receptacle; but does not include a dwelling or Maori reservation constituted by or under the Maori Affairs Act 1953 or [Part 17](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292880) of Te Ture Whenua Maori Act 1993
 
@@ -817,6 +817,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **performance agreement**: repealed, on 1 December 2004, by [section 3(1)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) **permanent speed limit**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **positive**: inserted, on 7 August 2011, by [section 4(9)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **positive** paragraph (c): amended, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 2(1) **positive evidential breath test**: repealed, on 7 August 2011, by [section 4(9)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **premises**: amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **prescription medicine**: inserted, on 1 November 2009, by [section 5(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014910) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -1038,8 +1039,8 @@ A person must comply with the rules.
 
 A person may not drive or attempt to drive a motor vehicle while—
 
-- (a) the proportion of alcohol in the person's breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), exceeds 400 micrograms of alcohol per litre of breath; or
-- (b) the proportion of alcohol in the person's blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [section 73](#DLM434836), exceeds 80 milligrams of alcohol per 100 millilitres of blood; or
+- (a) the proportion of alcohol in the person's breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), exceeds 250 micrograms of alcohol per litre of breath; or
+- (b) the proportion of alcohol in the person's blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [section 73](#DLM434836), exceeds 50 milligrams of alcohol per 100 millilitres of blood; or
 - (c) if the person is younger than 20,—
   - (i) the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), contains alcohol; or
   - (ii) the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [73](#DLM434836), contains alcohol; or
@@ -1052,6 +1053,8 @@ A person may not drive or attempt to drive a motor vehicle while—
 <details><summary>Amendment history</summary>
 
 - Section 11: amended, on 22 June 2005, by [section 9](../2005/77-land-transport-amendment-act-2005.md#DLM352368) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 11(a): amended, on 1 December 2014, by [section 4(1)](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735713) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 11(b): amended, on 1 December 2014, by [section 4(2)](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735713) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 11(c): substituted, on 7 August 2011, by [section 6(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231147) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 11(d): inserted, on 10 September 2012, by [section 6(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231147) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
@@ -3707,7 +3710,16 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 (1) A person commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person's breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), exceeds 400 micrograms of alcohol per litre of breath.
 
+(1A) A person commits an infringement offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person's breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), exceeds 250 micrograms of alcohol per litre of breath but does not exceed 400 micrograms of alcohol per litre of breath.
+
 (2) A person commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person's blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [section 73](#DLM434836), exceeds 80 milligrams of alcohol per 100 millilitres of blood.
+
+(2A) A person commits an infringement offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person's blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72(1)(b) to (e)](#DLM434833) or [73](#DLM434836), exceeds 50 milligrams of alcohol per 100 millilitres of blood but does not exceed 80 milligrams of alcohol per 100 millilitres of blood.
+
+(2B) A person commits an infringement offence if—
+
+- (a) the person fails or refuses to undergo an evidential breath test after having been required to do so under [section 69](#DLM434828); and
+- (b) analysis of a blood specimen subsequently taken from the person under [section 72(1)(a)](#DLM434833) indicates that the person drove or attempted to drive a motor vehicle on a road while the proportion of alcohol in the person's blood exceeded 50 milligrams of alcohol per 100 millilitres of blood but did not exceed 80 milligrams of alcohol per 100 millilitres of blood.
 
 (3) If a person is convicted of a first or second offence against subsection (1) or subsection (2),—
 
@@ -3729,6 +3741,9 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 <details><summary>Amendment history</summary>
 
+- Section 56(1A): inserted, on 1 December 2014, by [section 5(1)](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735714) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 56(2A): inserted, on 1 December 2014, by [section 5(2)](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735714) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 56(2B): inserted, on 1 December 2014, by [section 5(2)](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735714) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 56(4): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 56(4A): inserted, on 16 January 2006, by [section 31(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352565) of the Land Transport Amendment Act 2005 (2005 No 77).
 
@@ -3766,18 +3781,18 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 #### 57AA Contravention of specified breath or blood alcohol limit by holder of alcohol interlock licence or zero alcohol licence
 
-(1) A person who holds an alcohol interlock licence or a zero alcohol licence commits an offence if the person drives or attempts to drive a motor vehicle on a road while the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), contains alcohol but the proportion of alcohol does not exceed 400 micrograms of alcohol per litre of breath.
+(1) A person who holds an alcohol interlock licence or a zero alcohol licence commits an offence if the person drives or attempts to drive a motor vehicle on a road while the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), contains alcohol but the proportion of alcohol does not exceed 250 micrograms of alcohol per litre of breath.
 
-(2) A person who holds an alcohol interlock licence or a zero alcohol licence commits an offence if the person drives or attempts to drive a motor vehicle on a road while the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [73](#DLM434836), contains alcohol but the proportion of alcohol does not exceed 80 milligrams of alcohol per 100 millilitres of blood.
+(2) A person who holds an alcohol interlock licence or a zero alcohol licence commits an offence if the person drives or attempts to drive a motor vehicle on a road while the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [73](#DLM434836), contains alcohol but the proportion of alcohol does not exceed 50 milligrams of alcohol per 100 millilitres of blood.
 
 (3) If a person is convicted of an offence against subsection (1) or (2),—
 
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $2,250; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 3 months or more.
 
-(4) A person who holds an alcohol interlock licence or a zero alcohol licence commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), exceeds 400 micrograms of alcohol per litre of breath.
+(4) A person who holds an alcohol interlock licence or a zero alcohol licence commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), exceeds 250 micrograms of alcohol per litre of breath.
 
-(5) A person who holds an alcohol interlock licence or a zero alcohol licence commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [73](#DLM434836), exceeds 80 milligrams of alcohol per 100 millilitres of blood.
+(5) A person who holds an alcohol interlock licence or a zero alcohol licence commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [73](#DLM434836), exceeds 50 milligrams of alcohol per 100 millilitres of blood.
 
 (6) If a person is convicted of an offence against subsection (4) or (5),—
 
@@ -3789,9 +3804,13 @@ A court may impose a fine for an infringement offence, other than an overloading
 <details><summary>Amendment history</summary>
 
 - Section 57AA: inserted, on 10 September 2012, by [section 26](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231188) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 57AA(1): amended, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 57AA(1): amended, on 1 July 2013, pursuant to [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 57AA(2): amended, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 57AA(2): amended, on 1 July 2013, pursuant to [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 57AA(4): amended, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 57AA(4): amended, on 1 July 2013, pursuant to [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 57AA(5): amended, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 57AA(5): amended, on 1 July 2013, pursuant to [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -3922,6 +3941,13 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 (3A) Subsection (3)(b) does not apply if an order is made under [section 65](#DLM434820).
 
+(3B) Subsection (3C) applies to a person who—
+
+- (a) is required to permit a blood specimen to be taken under [section 72(1)(a), (b), or (e)](#DLM434833); and
+- (b) when required, on a previous occasion, to permit a blood specimen to be taken under [section 72(1)(a), (b), or (e)](#DLM434833), was medically or physically unable to provide a blood specimen.
+
+(3C) A person described in subsection (3B) who is medically or physically unable to provide a blood specimen is presumed, in the absence of proof to the contrary, to have refused to permit a blood specimen to be taken.
+
 (4) For the purposes of this section, a conviction for an offence against a provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) corresponding to an offence specified in subsection (3) is to be treated as a conviction for an offence specified in that subsection.
 
 (5) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
@@ -3937,6 +3963,8 @@ A court may impose a fine for an infringement offence, other than an overloading
 - Section 60(1)(d): added, on 1 November 2009, by [section 10(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014932) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 60(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 60(3A): inserted, on 16 January 2006, by [section 33(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352567) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 60(3B): inserted, on 1 December 2014, by [section 6](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735715) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 60(3C): inserted, on 1 December 2014, by [section 6](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735715) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 
 </details>
 
@@ -4059,6 +4087,8 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 (1) It is a defence to proceedings for an offence against [section 60](#DLM434802) (which relates to failing or refusing to supply a blood specimen) if the court is satisfied, on the evidence of a medical practitioner, that the taking of a blood specimen from the defendant would have been prejudicial to the defendant's health.
 
+(1AA) Subsection (1) is subject to [section 60(3B) and (3C)](#DLM434802).
+
 (1A) It is a defence to proceedings for an offence against [section 57A(1)](#DLM2507342) or [62(1B)](#DLM434811) if the court is satisfied that the person has consumed the relevant qualifying drug—
 
 - (a) in accordance with—
@@ -4078,11 +4108,11 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (a) the breath screening test or evidential breath test indicated that,—
   - (i) in the case of a person apparently younger than 20, the person’s breath did not contain alcohol; or
   - (ii) in the case of a person who holds an alcohol interlock licence or a zero alcohol licence, the person's breath did not contain alcohol; or
-  - (iii) in any other case, the proportion of alcohol in the person’s breath did not exceed 400 micrograms of alcohol per litre of breath; or
+  - (iii) in any other case, the proportion of alcohol in the person’s breath did not exceed 250 micrograms of alcohol per litre of breath; or
 - (b) any evidence given in respect of the results of a blood test indicates that,—
   - (i) in the case of a person apparently younger than 20, the person’s blood did not contain alcohol; or
   - (ii) in the case of a person who holds an alcohol interlock licence or a zero alcohol licence, the person's blood did not contain alcohol; or
-  - (iii) in any other case, the proportion of alcohol in the person’s blood did not exceed 80 milligrams of alcohol per 100 millilitres of blood.
+  - (iii) in any other case, the proportion of alcohol in the person’s blood did not exceed 50 milligrams of alcohol per 100 millilitres of blood.
 
 (3A) It is no defence to proceedings for an offence against [section 60](#DLM434802) (which relates to failing or refusing to supply a blood specimen) that—
 
@@ -4104,12 +4134,15 @@ A court may impose a fine for an infringement offence, other than an overloading
 <details><summary>Amendment history</summary>
 
 - Section 64(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 64(1AA): inserted, on 1 December 2014, by [section 7](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM6158701) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 64(1A): inserted, on 1 November 2009, by [section 13](../2009/17-land-transport-amendment-act-2009.md#DLM2014934) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 64(1A): amended, on 1 November 2009, by [section 15(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475706) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 64(1A)(a)(ii): amended, on 1 November 2009, by [section 15(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475706) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 64(1B): inserted, on 1 November 2009, by [section 13](../2009/17-land-transport-amendment-act-2009.md#DLM2014934) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 64(2): amended, on 29 December 2001, by [section 5(1)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128657) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 64(3): substituted, on 7 August 2011, by [section 28](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231191) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 64(3)(a)(iii): amended, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 64(3)(b)(iii): amended, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 64(3A): inserted, on 22 June 2005, by [section 35](../2005/77-land-transport-amendment-act-2005.md#DLM352569) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 64(4)(a): amended, on 29 December 2001, by [section 5(2)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128657) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 
@@ -4246,7 +4279,28 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 #### 67 Blood test fee
 
-(1) A person who, having undergone a blood test, is convicted of an offence against any of [sections 56(2)](#DLM434692), [57(2)](#DLM434696), [57A](#DLM2507342), 57AA, [58](#DLM434697), [61(1)(b)](#DLM434807), 61(2), and [62](#DLM434811) is liable to pay the blood test fee that applied on the day on which the offence was committed and any associated medical expenses; and the blood test fee and any associated medical expenses are deemed to be a fine imposed on the conviction of the person for the offence.
+(1) The following persons who undergo a blood test are liable to pay the blood test fee that applied on the date of that test and any associated medical expenses:
+
+- (a) any person who—
+  - (i) elects or is required to undergo the blood test under [section 70A(1)](#DLM434830) or [72(1)](#DLM434833); and
+  - (ii) before undergoing the blood test is advised in accordance with [section 69(4A)(d)](#DLM434828), [72(1D)](#DLM434833), or [72(1E)](#DLM434833):
+- (b) any person who undergoes a blood test under [section 73](#DLM434836).
+
+(1A) Subsection (1) does not apply if the result of the blood test indicates that the person has committed an infringement offence against [section 56(2B)](#DLM434692).
+
+(1B) The blood test fee and any associated medical expenses payable by a person under subsection (1),—
+
+- (a) in the case of a person who is convicted of an offence against any of [sections 56(2)](#DLM434692), [57(2)](#DLM434696), [57AA](#DLM4738719), [57A](#DLM2507342), [58](#DLM434697), [61(1)(b)](#DLM434807), [61(2)](#DLM434807), and [62](#DLM434811), are deemed to be a fine imposed on the conviction of the person for that offence; and
+- (b) in all other cases, are recoverable from the person as a debt due to the Crown.
+
+(1C) An enforcement officer may waive or refund the blood test fee and any associated medical expenses payable or paid by a person under subsection (1) if—
+
+- (a) the result of the blood test does not indicate that the person contravened a specified blood-alcohol limit; and
+- (b) the blood test—
+  - (i) was taken under [section 72(1)(a)](#DLM434833) and the enforcement officer is satisfied, on the evidence of a medical practitioner, that the person's failure or refusal to undergo an evidential breath test was because of—
+    - (A) a pre-existing medical condition or pre-existing disability that precluded undergoing the test; or
+    - (B) an injury, sustained in a motor vehicle accident that gave rise to the obligation to undergo the test; or
+  - (ii) was taken under [section 73](#DLM434836).
 
 (2) For the purposes of subsection (1), the Minister of Police may from time to time, by notice in the *Gazette*, prescribe a fee for each type of blood test that is carried out under this Act.
 
@@ -4256,11 +4310,10 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 <details><summary>Amendment history</summary>
 
-- Section 67(1): amended, on 10 May 2011, by [section 31](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231196) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 67(1): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 67(1): amended, on 1 November 2009, by [section 14(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014935) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 67(1): amended, on 1 November 2009, by [section 14(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014935) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 67(1): amended, on 1 November 2009, by [section 14(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014935) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 67(1): replaced, on 1 December 2014, by [section 8](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735716) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 67(1A): inserted, on 1 December 2014, by [section 8](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735716) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 67(1B): inserted, on 1 December 2014, by [section 8](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735716) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 67(1C): inserted, on 1 December 2014, by [section 8](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735716) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 67(2): substituted, on 1 November 2009, by [section 14(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2014935) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 67(3): added, on 1 November 2009, by [section 14(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2014935) of the Land Transport Amendment Act 2009 (2009 No 17).
 
@@ -4298,7 +4351,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 - (a) in the case of a person who holds an alcohol interlock licence or a zero alcohol licence, the person has undergone a breath screening test under [section 68](#DLM434827) and it appears to the officer that the breath of the person who underwent the test contains alcohol; or
 - (aa) in the case of a person who is apparently younger than 20, the person has undergone a breath screening test under [section 68](#DLM434827) and it appears to the officer that the breath of the person who underwent the test contains alcohol; or
-- (ab) in the case of any other person, the person has undergone a breath screening test under [section 68](#DLM434827) and it appears to the officer that the proportion of alcohol in the breath of the person who underwent the test exceeds 400 micrograms of alcohol per litre of breath; or
+- (ab) in the case of any other person, the person has undergone a breath screening test under [section 68](#DLM434827) and it appears to the officer that the proportion of alcohol in the breath of the person who underwent the test exceeds 250 micrograms of alcohol per litre of breath; or
 - (b) *\[Repealed\]*
 - (c) the person fails or refuses to undergo a breath screening test without delay after having been required to do so by the officer under [section 68](#DLM434827); or
 - (d) the person could be required to undergo a breath screening test without delay under [section 68](#DLM434827) but cannot be tested because either a breath screening device is not readily available or for any reason a breath screening test cannot then be carried out, and there is good cause to suspect that the person has consumed drink.
@@ -4316,6 +4369,13 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (b) has been arrested under subsection (6) and taken to or detained at a place,—
 
 an enforcement officer may require the person to undergo without delay at that place an evidential breath test (whether or not the person has already undergone a breath screening test).
+
+(4A) An enforcement officer who requires a person to undergo an evidential breath test under subsection (4) must, without delay, advise the person—
+
+- (a) that if the person fails or refuses to undergo the evidential breath test, the person will be required to permit the taking of a blood specimen under [section 72(1)(a)](#DLM434833); and
+- (b) that if the result of a blood test indicates the presence of alcohol in the person’s blood the person may be issued with an infringement offence notice or charged with an offence, depending on the proportion of alcohol; and
+- (c) of the infringement fee payable for a breach of [section 56(2B)](#DLM434692); and
+- (d) that the person may be liable to pay a blood test fee and associated medical costs, whether or not the result of the blood test establishes that the person has committed an offence against this Act.
 
 (5) A person must—
 
@@ -4335,7 +4395,9 @@ an enforcement officer may require the person to undergo without delay at that p
 - Section 69(1)(a): substituted, on 7 August 2011, by [section 32(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231197) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 69(1)(aa): inserted, on 7 August 2011, by [section 32(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231197) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 69(1)(ab): inserted, on 7 August 2011, by [section 32(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231197) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 69(1)(ab): amended, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 69(1)(b): repealed, on 7 August 2011, by [section 32(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231197) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 69(4A): inserted, on 1 December 2014, by [section 9](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735717) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 
 </details>
 
@@ -4351,13 +4413,19 @@ an enforcement officer may require the person to undergo without delay at that p
 
 #### 70A Right to elect blood test
 
-(1) If the result of a person's evidential breath test appears to be positive, the person has the right, within 10 minutes of being advised by an enforcement officer of the matters specified in [section 77(3)(a)](#DLM434850) (which sets out the conditions of the admissibility of the test), to elect to have a blood test to assess the proportion of alcohol in his or her blood.
+(1) A person has the right, within 10 minutes of being advised by an enforcement officer of the matters specified in [section 77(3)(a)](#DLM434850) (which sets out the conditions of the admissibility of the test), to elect to have a blood test to assess the proportion of alcohol in his or her blood, if the result of that person's evidential breath test appears to be positive, and—
 
-(2) This section is for the avoidance of doubt.
+- (a) the result of the person's evidential breath test indicates that the proportion of alcohol in the person's breath exceeds 400 micrograms of alcohol per litre of breath; or
+- (b) the person is apparently younger than 20; or
+- (c) the person holds an alcohol interlock licence or a zero alcohol licence.
+
+(2) A person does not have the right to elect to have a blood test to assess the proportion of alcohol in his or her blood if the result of the person's positive evidential breath test indicates that the proportion of alcohol in the person's breath exceeds 250 micrograms of alcohol per litre of breath but does not exceed 400 micrograms of alcohol per litre of breath.
+
+(3) Subsection (2) does not apply to a person who is apparently younger than 20 or who holds an alcohol interlock licence or a zero alcohol licence.
 
 <details><summary>Amendment history</summary>
 
-- Section 70A: inserted, on 29 December 2001, by [section 6](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128658) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 70A: replaced, on 1 December 2014, by [section 10](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735718) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 
 </details>
 
@@ -4365,7 +4433,7 @@ an enforcement officer may require the person to undergo without delay at that p
 
 #### 71 Meaning of apparently younger than 20
 
-(1) For the purposes of [section 69(1)(b)](#DLM434828), an enforcement officer is entitled to regard a person as being **younger than 20** if—
+(1) For the purposes of [section 69(1)(aa)](#DLM434828), an enforcement officer is entitled to regard a person as being **younger than 20** if—
 
 - (a) the person produces a driver licence showing that the person is younger than 20; or
 - (b) the person produces a driver licence showing that the person is 20 or older, but the officer has good cause to suspect that the licence has been issued to some other person or is invalid or that the person who produced the licence is younger than 20; or
@@ -4374,6 +4442,12 @@ an enforcement officer may require the person to undergo without delay at that p
 (2) An enforcement officer is not obliged to take any further steps, other than requiring the production of a driver licence, to ascertain the age of a person for the purposes of [section 69](#DLM434828).
 
 1962 No 135 [s 58B(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 71(1): amended, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+
+</details>
 
 <a id="DLM2507824"></a>
 
@@ -4420,11 +4494,17 @@ an enforcement officer may require the person to undergo without delay at that p
   - (ii) the person has refused to be examined by a medical practitioner for the purposes of this paragraph; or
 - (e) the person does not complete a compulsory impairment test in a manner satisfactory to an enforcement officer, who is trained to give the test, when required to do so by an enforcement officer under [section 71A](#DLM2507824).
 
+(1AA) Subsection (1)(b) does not apply in the case of a person (other than a person who is apparently younger than 20 or who holds an alcohol interlock licence or a zero alcohol licence) if the result of the evidential breath test under [section 69(4)](#DLM434828) indicates that the proportion of alcohol in the person's breath exceeds 250 micrograms of alcohol per litre of breath but does not exceed 400 micrograms of alcohol per litre of breath.
+
 (1A) Subsection (1)(e) only applies if an enforcement officer has good cause to suspect that the person has consumed a drug or drugs.
 
 (1B) Subsection (1)(e) applies regardless of whether the person has failed any breath screening tests under [section 68](#DLM434827) or evidential breath tests under [section 69](#DLM434828) and regardless of the outcome of any such tests.
 
 (1C) An enforcement officer may exercise the powers in subsections (1) and (2) in addition to any breath screening tests under [section 68](#DLM434827) or evidential breath tests under [section 69](#DLM434828).
+
+(1D) An enforcement officer who advises a person of the matters specified in [section 77(3)(a)](#DLM434850) (which sets out the conditions of the admissibility of an evidential breath test) must also, without delay, advise the person that if the person elects to have a blood test the person may be liable to pay a blood test fee and associated medical costs, whether or not the result of that blood test establishes that the person has committed an offence against this Act.
+
+(1E) An enforcement officer who requires a person to permit the taking of a blood specimen under subsection (1)(c), (d), or (e) must advise the person that the person may be liable to pay a blood test fee and associated medical costs, whether or not the result of the blood test establishes that the person has committed an offence against this Act.
 
 (2) A person who has been required by an enforcement officer under subsection (1) to permit the taking of a blood specimen must, without delay after being requested to do so by a medical practitioner or medical officer, permit that practitioner or medical officer to take a blood specimen from that person.
 
@@ -4450,9 +4530,12 @@ an enforcement officer may require the person to undergo without delay at that p
 - Section 72(1)(d)(ii): amended, on 1 November 2009, by [section 16(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014938) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 72(1)(d)(ii): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 72(1)(e): added, on 1 November 2009, by [section 16(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014938) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 72(1AA): inserted, on 1 December 2014, by [section 11(1)](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735720) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 72(1A): inserted, on 1 November 2009, by [section 16(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014938) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 72(1B): inserted, on 1 November 2009, by [section 16(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014938) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 72(1C): inserted, on 1 November 2009, by [section 16(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014938) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 72(1D): inserted, on 1 December 2014, by [section 11(2)](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735720) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 72(1E): inserted, on 1 December 2014, by [section 11(2)](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735720) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 72(2): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 72(3): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 72(4): amended, on 5 November 2011, by [section 33(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231198) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -4566,7 +4649,8 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 - (a) be made in writing to the Commissioner not later than 28 days after—
   - (i) the date on which a summons in respect of an offence against this Act (which offence is an offence arising out of the circumstances in respect of which the blood specimen was taken) is served on the defendant; or
   - (ii) if the defendant is arrested under a warrant under [section 34](../2011/81-criminal-procedure-act-2011.md#DLM3360077) of the Criminal Procedure Act 2011 in respect of any such offence, the date on which the defendant is so arrested; or
-  - (iii) in any case to which subparagraph (i) or subparagraph (ii) does not apply, the date on which the defendant is first charged in court with any such offence; and
+  - (iia) in the case of an infringement offence, the date on which the defendant is served with an infringement notice in respect of the infringement offence; or
+  - (iii) in any case to which subparagraph (i), (ii), or (iia) does not apply, the date on which the defendant is first charged in court with any such offence; and
 - (b) state the full name and address and the occupation of the person and the date of the alleged offence; and
 - (c) identify the private analyst to whom the part of the blood specimen is to be sent and the address of the private analyst.
 
@@ -4587,6 +4671,8 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 - Section 74(5)(b)(ii): substituted, on 5 November 2011, by [section 35(7)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(6): amended, on 5 November 2011, by [section 35(8)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(7)(a)(ii): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 74(7)(a)(iia): inserted, on 1 December 2014, by [section 12](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735721) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 74(7)(a)(iii): replaced, on 1 December 2014, by [section 12](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735721) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 74(8): amended, on 5 November 2011, by [section 35(9)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -4715,14 +4801,24 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 
 (2) For the purposes of proceedings for an offence against this Act arising out of the circumstances in respect of which a blood specimen was taken from the defendant under [section 72](#DLM434833) or [section 73](#DLM434836), it is to be conclusively presumed that the proportion of alcohol in the defendant's blood at the time of the alleged offence was the same as the proportion of alcohol in the blood specimen taken from the defendant.
 
-(3) Except as provided in subsection (4), the result of a positive evidential breath test is not admissible in evidence in proceedings for an offence against any of [sections 56 to 62](#DLM434692) if—
+(3) Except as provided in subsections (3B) and (4), the result of a positive evidential breath test is not admissible in evidence in proceedings for an offence against any of [sections 56 to 62](#DLM434692) if—
 
-- (a) the person who underwent the test is not advised by an enforcement officer, without delay after the result of the test is ascertained, that the test was positive and that, if the person does not request a blood test within 10 minutes,—
-  - (i) in the case of a positive test that indicates that the proportion of alcohol in the person's breath exceeds 400 micrograms of alcohol per litre of breath, the test could of itself be conclusive evidence to lead to that person's conviction for an offence against this Act; or
-  - (ii) in the case of a positive test that indicates that the proportion of alcohol in the person's breath exceeds 150 but does not exceed 400 micrograms of alcohol per litre of breath, the test could of itself, unless the person is 20 or older, or holds an alcohol interlock licence or a zero alcohol licence, be conclusive evidence to lead to that person's conviction for an offence against this Act; or
+- (a) the person who underwent the test is not advised by an enforcement officer, without delay after the result of the test is ascertained,—
+  - (i) that the test was positive; and
+  - (ii) of the consequences specified in subsection (3A), so far as applicable, if he or she does not request a blood test within 10 minutes; or
 - (b) the person who underwent the test—
   - (i) advises an enforcement officer, within 10 minutes of being advised of the matters specified in paragraph (a), that the person wishes to undergo a blood test; and
   - (ii) complies with [section 72(2)](#DLM434833).
+
+(3A) The consequences referred to in subsection (3)(a)(ii) are—
+
+- (a) that the positive test could of itself be conclusive evidence to lead to that person's conviction for an offence against this Act if—
+  - (i) the test indicates that the proportion of alcohol in the person's breath exceeds 400 micrograms of alcohol per litre of breath; or
+  - (ii) the person is younger than 20 and the proportion of alcohol in the person's breath exceeds 150 micrograms of alcohol per litre of breath; or
+  - (iii) the person holds an alcohol interlock licence or a zero alcohol licence:
+- (b) that the positive test could of itself be conclusive evidence that the person has committed an infringement offence against this Act if the person is younger than 20 and the test indicates that the person's breath contains alcohol but the proportion of alcohol does not exceed 150 micrograms of alcohol per litre of breath.
+
+(3B) Subsection (3) does not apply if the result of a positive evidential breath test indicates that the proportion of alcohol in a person's breath (other than a person who is apparently younger than 20 or who holds an alcohol interlock licence or a zero alcohol licence) exceeds 250 micrograms of alcohol per litre of breath, but does not exceed 400 micrograms of alcohol per litre of breath.
 
 (4) Subsection (3)(a) does not apply if the person who underwent the test fails or refuses to remain at the place where the person underwent the test until the person can be advised of the result of the test.
 
@@ -4734,10 +4830,9 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 
 <details><summary>Amendment history</summary>
 
-- Section 77(3)(a): amended, on 29 December 2001, by [section 9(1)(a)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128663) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
-- Section 77(3)(a)(i): amended, on 29 December 2001, by [section 9(1)(b)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128663) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
-- Section 77(3)(a)(ii): amended, on 10 September 2012, by [section 38](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231203) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 77(3)(a)(ii): amended, on 29 December 2001, by [section 9(1)(b)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128663) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 77(3): replaced, on 1 December 2014, by [section 13](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735722) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 77(3A): inserted, on 1 December 2014, by [section 13](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735722) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 77(3B): inserted, on 1 December 2014, by [section 13](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735722) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 77(5): repealed, on 29 December 2001, by [section 9(2)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128663) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 
 </details>
@@ -4777,7 +4872,7 @@ but this subsection does not apply in respect of a specimen destroyed under the 
   - (iii) was suitable for analysis and that analysis was carried out but, for specified reasons, the results of the analysis are not available; or
 - (c) the blood specimen received by the private analyst relating to the defendant has been analysed and found to contain,—
   - (i) in the case of a defendant who (at the time of the commission of the offence) was younger than 20 or held an alcohol interlock licence or a zero alcohol licence, no alcohol; or
-  - (ii) in any other case, not more than 80 milligrams of alcohol per 100 millilitres of blood; or
+  - (ii) in any other case, not more than 50 milligrams of alcohol per 100 millilitres of blood; or
 - (d) the blood specimen received by the private analyst relating to the defendant has been analysed and found to contain 20 milligrams or more of alcohol per 100 millilitres of blood more or less than the proportion of alcohol per 100 millilitres of blood specified in the certificate referred to in [section 75(5)](#DLM434844); or
 - (e) if a certificate certifies that there is evidence of a qualifying drug, the defendant’s blood specimen has been received and analysed by the private analyst and found to contain no evidence of a qualifying drug.
 
@@ -4795,6 +4890,7 @@ but this subsection does not apply in respect of a specimen destroyed under the 
 - Section 79(3): amended, on 1 November 2009, by [section 20(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014943) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 79(3)(b): amended, on 5 November 2011, by [section 39(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231204) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79(4)(c)(i): substituted, on 5 November 2011, by [section 39(5)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231204) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79(4)(c)(ii): amended, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 79(4)(d): amended, on 1 November 2009, by [section 20(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014943) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 79(4)(e): added, on 1 November 2009, by [section 20(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014943) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 79(4)(e): amended, on 1 November 2009, by [section 16](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475707) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
@@ -7536,7 +7632,7 @@ must release the vehicle to that person immediately.
 - (c) take possession of all ignition or other keys of the vehicle, and for that purpose require that person to deliver up immediately all such keys:
 - (d) take such steps as may be necessary to render the vehicle immobile or to remove it to a place where it does not constitute a traffic hazard.
 
-(3) The period for which an enforcement officer forbids a person to drive under subsection (2)(a) must, where the result of an evidential breath test undergone by the person indicates that the proportion of alcohol in the person's breath exceeds 400 micrograms of alcohol per litre of breath, be a period of 12 hours, unless the enforcement officer is satisfied that there is good reason for imposing a shorter prohibition.
+(3) The period for which an enforcement officer forbids a person to drive under subsection (2)(a) must, where the person has undergone an evidential breath test and it appears to the enforcement officer that the test is positive, be a period of 12 hours, unless the enforcement officer is satisfied that there is good reason for imposing a shorter prohibition.
 
 (4) An enforcement officer may arrest without warrant a person who fails to comply with a direction given under this section or does or attempts to do any act that is for the time being forbidden under this section.
 
@@ -7547,6 +7643,7 @@ must release the vehicle to that person immediately.
 - Section 121 heading: amended, on 10 May 2011, by [section 70](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231246) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 121(1)(a)(i): substituted, on 1 November 2009, by [section 23](../2009/17-land-transport-amendment-act-2009.md#DLM2014947) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 121(1)(a)(ii): amended, on 1 October 2007, by [section 68](../2005/77-land-transport-amendment-act-2005.md#DLM352957) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 121(3): amended, on 1 December 2014, by [section 14](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735723) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 
 </details>
 
@@ -9145,7 +9242,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 - (a) is 60 demerit points in the case of—
   - (i) an offence against any of [sections 35(1)](#DLM434650), [36(1)](#DLM434651), [38(1)](#DLM434659), and [39(1)](#DLM434662) (which relate to reckless or dangerous driving, careless or inconsiderate driving causing injury or death, and failing to stop after an accident):
-  - (ii) an offence against any of [sections 56(1)](#DLM434692), 56(2), [57A](#DLM2507342), [58(1)](#DLM434697), [60(1)](#DLM434802), [61(1)](#DLM434807), 61(2), [62(1)](#DLM434811), and 62(1B) (which relate to offences involving alcohol or drugs):
+  - (ii) an offence against any of [sections 56](#DLM434692), [57](#DLM434696), [57A](#DLM2507342), [58(1)](#DLM434697), [60(1)](#DLM434802), [61(1)](#DLM434807), 61(2), [62(1)](#DLM434811), and 62(1B) (which relate to offences involving alcohol or drugs):
   - (iii) an offence against [section 33(1)](#DLM434645) (which relates to applying for or obtaining a driver licence while disqualified from doing so):
   - (iv) a first or second offence against [section 32(1)](#DLM434641) (which relates to offences involving driving while disqualified or contrary to a limited licence or contrary to an alcohol interlock licence or a zero alcohol licence or while a licence is suspended or revoked) where the court does not order that the defendant be disqualified:
 - (b) is 50 demerit points in the case of any other offence.
@@ -9164,6 +9261,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 167(1)(mb): inserted, on 1 October 2007, by [section 78(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352972) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)(mc): inserted, on 1 November 2009, by [section 25](../2009/17-land-transport-amendment-act-2009.md#DLM2014949) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 167(1)(mc): amended, on 1 November 2009, by [section 34](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475709) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 167(2)(a)(ii): amended, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 167(2)(a)(ii): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 167(2)(a)(ii): amended, on 1 November 2009, by [section 39(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475710) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 167(2)(a)(iv): amended, on 10 May 2011, by [section 87(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231272) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -10069,11 +10167,11 @@ The functions of the Minister under this Act are—
 
 (2) A blood, breath, saliva, urine, perspiration, or eye vapour specimen taken under this section must be labelled that it was taken for statistical or research purposes, and evidence as to the proportion of alcohol or of a drug found in that specimen is not admissible in any civil or criminal proceedings in any court or in proceedings before a person acting judicially.
 
-(2A) A constable or Police employee may, for research purposes, examine a breath specimen taken under [section 68](#DLM434827) or a blood specimen taken under [section 72](#DLM434833) or [73](#DLM434836) to determine the alcohol level of any driver involved in a serious injury or fatal accident who the constable or Police employee believes has been drinking.
+(2A) *\[Repealed\]*
 
-(2B) If the breath screening test of the breath specimen examined under subsection (2A) produces a result between 250 micrograms and 400 micrograms of alcohol per litre of breath (both measures inclusive), the constable or Police employee (as the case may be) must forward the result and the relevant crash report to the Secretary.
+(2B) *\[Repealed\]*
 
-(2C) If the blood test of the blood specimen examined under subsection (2A) produces a result between 50 milligrams of alcohol per 100 millilitres of blood and 80 milligrams of alcohol per 100 millilitres of blood (both measures inclusive), the enforcement officer must forward the result and the relevant crash report to the Secretary.
+(2C) *\[Repealed\]*
 
 (3) Subsections (5) and (6) of [section 73](#DLM434836) apply to every blood, breath, saliva, urine, perspiration, or eye vapour specimen taken under this section as if the specimen had been taken under that section.
 
@@ -10085,9 +10183,9 @@ The functions of the Minister under this Act are—
 
 - Section 209(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 209(2): amended, on 1 August 2007, by [section 216](../2006/69-evidence-act-2006.md#DLM394552) of the Evidence Act 2006 (2006 No 69).
-- Section 209(2A): inserted, on 7 August 2011, by [section 91](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231280) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 209(2B): inserted, on 7 August 2011, by [section 91](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231280) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 209(2C): inserted, on 7 August 2011, by [section 91](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231280) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 209(2A): repealed, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 209(2B): repealed, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 209(2C): repealed, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 209(4): added, on 1 August 2007, by [section 216](../2006/69-evidence-act-2006.md#DLM394552) of the Evidence Act 2006 (2006 No 69).
 
 </details>
@@ -11630,6 +11728,12 @@ An enforcement authority may, in relation to infringement offences against regul
 
 (8) The repeal of any Act of Parliament passed for the purpose of expressly validating or confirming relevant regulations under subsection (2) or (3) does not, unless there is any express provision to the contrary, affect the validity or confirmation of the relevant regulations in question.
 
+2016-01-01
+
+[Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2014](../../../secondary-legislation/pco-drafted/2014/378-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6323158)
+
+These Regulations deemed expired on close of 31 December 2015 unless confirmed prior to that date. See s 270(3).
+
 <details><summary>Amendment history</summary>
 
 - Section 270: added, on 29 June 2009, by [section 32(16)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -12146,6 +12250,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport Amendment Act (No 2) 2014](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735703) (2014 No 57)
 
 [Land Transport Amendment Act 2014](../2014/22-land-transport-amendment-act-2014.md#DLM5438701) (2014 No 22)
 
