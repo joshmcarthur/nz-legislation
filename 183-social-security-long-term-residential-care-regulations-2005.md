@@ -10,9 +10,9 @@ gazetted: "2005-06-30"
 
 # Social Security (Long-term Residential Care) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 Silvia Cartwright, Governor-General
 
@@ -434,7 +434,9 @@ For the purposes of a means assessment as to assets conducted under [section 146
   - (iii) the Crown; and
 - (b) not intended to be legally binding on the parties, but recording their intentions on a package of measures related to Vietnam veterans and other veterans.
 
-(1D) In subclause (1)(i),—
+(1D) In this subclause and in subclause (1)(i),—
+
+**benefit** means any lump sum, annuity, pension, allowance, refund, or other payment arising from membership of a superannuation scheme
 
 **expected time of retirement** means the member's expected age or date of retirement as defined in the provisions of the scheme
 
@@ -458,7 +460,7 @@ For the purposes of a means assessment as to assets conducted under [section 146
 
 **specified non-KiwiSaver scheme** or **scheme** means a scheme that is not a KiwiSaver scheme, but—
 
-- (a) is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); and
+- (a) is registered as a superannuation scheme under [subpart 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091105) of Part 4 of the Financial Markets Conduct Act 2013; and
 - (b) whose provisions include a qualifying lock-in clause
 
 **standard withdrawals clause** means a provision of the scheme that permits a member of the scheme to make or receive a withdrawal from the scheme in circumstances that are, or are essentially, the same as those specified in all or any of the following clauses of [Schedule 1](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379487) of the KiwiSaver Act 2006:
@@ -469,7 +471,7 @@ For the purposes of a means assessment as to assets conducted under [section 146
 
 **withdrawal**, in relation to a member,—
 
-- (a) includes any benefit (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989) provided from, and debited against the member's interest in, the scheme; but
+- (a) includes any benefit provided from, and debited against the member's interest in, the scheme; but
 - (b) does not include a permitted withdrawal or permitted proposed withdrawal that is a transfer (with or without the member's consent) from the scheme to a KiwiSaver scheme or to another non-KiwiSaver scheme.
 
 (1DA) In subclause (1)(lc),—
@@ -526,6 +528,10 @@ For the purposes of a means assessment as to assets conducted under [section 146
 - Regulation 10(1B): inserted, on 15 December 2006, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/378-social-security-long-term-residential-care-amendment-regulations-no-3-2006.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2006 (SR 2006/378).
 - Regulation 10(1C): inserted, on 27 April 2007, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/97-social-security-long-term-residential-care-amendment-regulations-no-2-2007.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2007 (SR 2007/97).
 - Regulation 10(1D): inserted, on 1 May 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/69-social-security-long-term-residential-care-amendment-regulations-no-2-2008.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2008 (SR 2008/69).
+- Regulation 10(1D): amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Regulation 10(1D) **benefit**: inserted, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Regulation 10(1D) **specified non-KiwiSaver scheme** or **scheme** paragraph (a): replaced, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Regulation 10(1D) **withdrawal** paragraph (a): amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Regulation 10(1DA): inserted, on 17 February 2012, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/5-social-security-long-term-residential-care-amendment-regulations-2012.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2012 (SR 2012/5).
 - Regulation 10(1DB): inserted, on 17 February 2012, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/5-social-security-long-term-residential-care-amendment-regulations-2012.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2012 (SR 2012/5).
 - Regulation 10(1DC): inserted, on 30 March 2012, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/44-social-security-long-term-residential-care-amendment-regulations-no-3-2012.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2012 (SR 2012/44).
@@ -634,6 +640,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Social Security (Long-term Residential Care) Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/34-social-security-long-term-residential-care-amendment-regulations-2014.md) (LI 2014/34)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [section 66(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
 
