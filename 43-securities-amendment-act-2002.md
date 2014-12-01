@@ -9,15 +9,21 @@ assent: "2002-11-26"
 
 # Securities Amendment Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/43-securities-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/43-securities-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/43/en/2009-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/43-securities-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/43-securities-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/43/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 March 2009
+**Version as at:** 1 December 2014
 
 **Assent:** 26 November 2002
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Securities Amendment Act 2002: repealed, on 1 December 2014, pursuant to [section 4(1)(a)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -930,16 +936,18 @@ The principal Act is amended by repealing Part [III](https://github.com/joshmcar
 
 Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) of the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) is amended by inserting in the definition of the term unit trust, after the words “whether made before or after the commencement of this Act,”, the words “that is established under New Zealand law and”.
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Securities Amendment Act 2002. It incorporates all the amendments to the Act as at 12 March 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Amendment Act 2002 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 4(1)(a)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110)
 
 [Securities Amendment Act 2002 Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/10-securities-amendment-act-2002-commencement-order-2009.md#DLM1827200) (SR 2009/10)
