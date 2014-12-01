@@ -9,9 +9,9 @@ assent: "1972-10-20"
 
 # New Zealand Council for Educational Research Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/35/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/35/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 20 October 1972
 
@@ -246,7 +246,7 @@ The Council shall have all such powers as may be reasonably necessary or expedie
 
 (1A) Notwithstanding anything in subsection (1), the remuneration payable to the chief executive officer of the Council shall be determined from time to time by the State Services Commission.
 
-(2) For the purpose of providing superannuation or retiring allowances for its officers and servants, the Council may, out of its own funds, make payments to subsidise or contribute to any superannuation scheme which is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+(2) For the purpose of providing superannuation or retiring allowances for its officers and servants, the Council may, out of its own funds, make payments to subsidise or contribute to any retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
 
 1945 No 26 s 10(c)
 
@@ -254,6 +254,7 @@ The Council shall have all such powers as may be reasonably necessary or expedie
 
 - Section 15(1A): inserted, on 1 April 1988, by [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 - Section 15(2): replaced, on 1 April 1991, by [section 80](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226616) of the National Provident Fund Restructuring Act 1990 (1990 No 126).
+- Section 15(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -602,6 +603,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 12](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404050)
 
