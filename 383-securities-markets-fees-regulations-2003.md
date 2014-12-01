@@ -10,9 +10,9 @@ gazetted: "2003-12-18"
 
 # Securities Markets (Fees) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/383-securities-markets-fees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/383-securities-markets-fees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/383-securities-markets-fees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/383/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/383-securities-markets-fees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/383-securities-markets-fees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/383-securities-markets-fees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/383/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 Dame Sian Elias, Administrator of the Government
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Securities Markets (Fees) Regulations 2003: revoked, on 1 December 2014, by [section 5(g)](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561111) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 Pursuant to [section 49(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Commerce made after consultation with the Securities Commission, makes the following regulations.
 
@@ -178,5 +184,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Financial Markets Conduct (Changes to Financial Markets Authority Fees) Regulations 2014 (LI 2014/111): [Part 4](../2014/111-financial-markets-conduct-changes-to-financial-markets-authority-fees.md#DLM5999759)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 5(g)](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561111)
 
 Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793), [84(4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794)
