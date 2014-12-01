@@ -10,7 +10,9 @@ gazetted: "2010-02-04"
 
 # Securities Transfer (Approval of Austraclear New Zealand Electronic Registries Interface System) Order 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/4-securities-transfer-approval-of-austraclear-new-zealand-electronic-registries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/4-securities-transfer-approval-of-austraclear-new-zealand-electronic-registries.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/4-securities-transfer-approval-of-austraclear-new-zealand-electronic-registries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/4/en/2010-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/4-securities-transfer-approval-of-austraclear-new-zealand-electronic-registries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/4-securities-transfer-approval-of-austraclear-new-zealand-electronic-registries.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/4-securities-transfer-approval-of-austraclear-new-zealand-electronic-registries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/4/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2014
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 1st day of February 2010
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) of the Securities Transfer Act 1991, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the advice of the Minister of Commerce given in accordance with a recommendation of the Securities Commission, makes the following order.
 
@@ -40,13 +48,26 @@ This order comes into force on the 28th day after the date of its notification i
 
 #### 3 Interpretation
 
-In this order, unless the context otherwise requires, terms and expressions have the same meaning as in the [Securities Transfer Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md).
+In this order, unless the context otherwise requires, terms and expressions have the same meaning as in the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503).
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM2643307"></a>
 
-#### 4 Approval of system for electronic transfer of securities
+#### 4 Approval of system for electronic transfer of financial products
 
-The system known as the Austraclear New Zealand Electronic Registries Interface System, the essential requirements of which are described in the [Schedule](#DLM2643308), is approved for the transfer of securities.
+The system known as the Austraclear New Zealand Electronic Registries Interface System, the essential requirements of which are described in the [Schedule](#DLM2643308), is approved for the transfer of financial products to which [subpart 9](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091535) of Part 5 of the Financial Markets Conduct Act 2013 applies.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4 heading: amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Clause 4: amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM2643308"></a>
 
@@ -87,7 +108,15 @@ For the purposes of the description of the Austraclear New Zealand Electronic Re
 
 **rules** means the rules of Austraclear NZ
 
+**security** means a financial product to which [subpart 9](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091535) of Part 5 of the Financial Markets Conduct Act 2013 applies
+
 **uplift**, in relation to securities, means the transfer from NZCSD of the legal title to securities in accordance with instructions from a member to Austraclear NZ.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 1 **security**: inserted, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM2643336"></a>
 
@@ -133,7 +162,7 @@ The Austraclear New Zealand Electronic Registries Interface System is the system
 - (o) the rules provide that only members who fit at least 1 of the following categories may electronically lodge another person's securities:
   - (i) registered banks, subsidiaries and holding companies of registered banks, and other subsidiaries of holding companies of registered banks:
   - (ii) trustee corporations (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956):
-  - (iii) persons subject to the conduct rules of an exchange registered under [Part 2B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988:
+  - (iii) persons subject to the market rules of a licensed market (within the meaning of [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013):
   - (iv) an issuer of FINEWISS securities who is registering a FINEWISS security for which they are the issuer:
 - (p) the rules provide that members must indemnify issuers and any person out of whose registry account a security was wrongfully transferred against all losses, damages, costs, and expenses suffered or incurred as a result of an inaccurate or wrongful lodge effected by the member through an electronic security transfer function provided by Austraclear NZ:
 - (q) the rules provide that no person is eligible to be a member or to remain a member unless the Reserve Bank is satisfied that that person has the capacity to meet its present and future obligations under the rules, having regard to—
@@ -144,20 +173,32 @@ The Austraclear New Zealand Electronic Registries Interface System is the system
   - (v) any other considerations that in the opinion of the Reserve Bank relate to the standing of the person and the integrity of Austraclear NZ:
 - (r) NZCSD's capacity, rights, powers, and privileges are restricted by its constitution to those necessary to carry out its sole function of acting as custodian trustee for Austraclear NZ in accordance with the rules.
 
+<details><summary>Amendment history</summary>
+
+- Schedule clause 2(o)(iii): amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM2643338"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force 28 days after the date of its notification in the *Gazette*, approves the system operated by the Reserve Bank of New Zealand known as the Austraclear New Zealand Electronic Registries Interface System as a system for the transfer of securities for the purposes of the [Securities Transfer Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md).
-
-[Section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) of that Act provides that securities may be transferred in accordance with a system of transfer that is wholly or partly electronic and that is approved by the Governor-General by Order in Council.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 4 February 2010.
 
-This order is administered by the Ministry of Economic Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Securities Transfer (Approval of Austraclear New Zealand Electronic Registries Interface System) Order 2010 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
