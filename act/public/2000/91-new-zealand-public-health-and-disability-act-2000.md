@@ -9,9 +9,9 @@ assent: "2000-12-14"
 
 # New Zealand Public Health and Disability Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 14 December 2000
 
@@ -591,14 +591,14 @@ to consider matters specified by the Minister and to report to the Minister or a
 - (b) [section 60(1)](../2004/115-crown-entities-act-2004.md#DLM329991) (applications by board members to restrain action):
 - (c) [sections 62 to 72](../2004/115-crown-entities-act-2004.md#DLM329995) (conflicts of interest):
 - (d) [sections 73 to 76](../2004/115-crown-entities-act-2004.md#DLM330308) (delegations):
-- (e) [section 78](../2004/115-crown-entities-act-2004.md#DLM330314) (provisions in [Schedule 5](../2004/115-crown-entities-act-2004.md#DLM331131)):
+- (e) [section 78](../2004/115-crown-entities-act-2004.md#DLM330314) (provisions in [Schedule 5](../2004/115-crown-entities-act-2004.md#DLM1992925)):
 - (f) [section 96](../2004/115-crown-entities-act-2004.md#DLM330341) (acquisition of subsidiaries):
 - (g) [section 100](../2004/115-crown-entities-act-2004.md#DLM330345) (acquisition of shares or other interests):
 - (h) [sections 116](../2004/115-crown-entities-act-2004.md#DLM330366) and [117](../2004/115-crown-entities-act-2004.md#DLM330367) (employment of employees and chief executives):
 - (i) [sections 120 to 126](../2004/115-crown-entities-act-2004.md#DLM330372) (immunities, indemnities, and insurance):
 - (j) [section 161](../2004/115-crown-entities-act-2004.md#DLM330566) (in relation to shares and interests covered by [section 28](../2004/115-crown-entities-act-2004.md#DLM329954)):
 - (k) *\[Repealed\]*
-- (l) [Schedule 5](../2004/115-crown-entities-act-2004.md#DLM331131) (board procedure for statutory entities).
+- (l) [Schedule 5](../2004/115-crown-entities-act-2004.md#DLM1992925) (board procedure for statutory entities).
 
 <details><summary>Amendment history</summary>
 
@@ -1222,7 +1222,7 @@ The board of a DHB must, within 3 months of the commencement of this Act, establ
 
 (2) [Schedule 4](#DLM82542) applies to each community and public health advisory committee, disability support advisory committee, and hospital advisory committee.
 
-(3) [Section 78](../2004/115-crown-entities-act-2004.md#DLM330314) and [Schedule 5](../2004/115-crown-entities-act-2004.md#DLM331131) of the Crown Entities Act 2004 do not apply to the board of a DHB.
+(3) [Section 78](../2004/115-crown-entities-act-2004.md#DLM330314) and [Schedule 5](../2004/115-crown-entities-act-2004.md#DLM1992925) of the Crown Entities Act 2004 do not apply to the board of a DHB.
 
 <details><summary>Amendment history</summary>
 
@@ -4010,11 +4010,12 @@ The following provisions apply when all or any part of a meeting of a board is r
 
 (1) [Sections 160](../2004/115-crown-entities-act-2004.md#DLM330565) and [163](../2004/115-crown-entities-act-2004.md#DLM330568) of the Crown Entities Act 2004 set out the circumstances in which a DHB may give a guarantee to, or indemnify, another person.
 
-(2) [Sections 160](../2004/115-crown-entities-act-2004.md#DLM330565) and [164](../2004/115-crown-entities-act-2004.md#DLM330569) of the Crown Entities Act 2004 set out the circumstances in which a DHB may enter into or amend the terms of a derivative transaction.
+(2) [Sections 160](../2004/115-crown-entities-act-2004.md#DLM330565) and [164](../2004/115-crown-entities-act-2004.md#DLM330569) of the Crown Entities Act 2004 set out the circumstances in which a DHB may enter into or amend the terms of an agreement constituting a derivative.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 45A: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 45A(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -6234,6 +6235,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#DLM1566190)
 
