@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 December 2014
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -700,7 +700,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - (d) any amount deemed to be a dividend paid by any person, to the person who is the employee in question, under [section GB 25](../2007/97-income-tax-act-2007.md#DLM1516963) of the Income Tax Act 2007; or
 - (e) any redundancy payment; or
 - (f) any retiring allowance; or
-- (g) any pension from a superannuation scheme or pension fund not registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); or
+- (g) any pension from a superannuation scheme, or pension fund, that is not a retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) nor a superannuation scheme registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); or
 - (h) any pension that is paid in the circumstances set out in any of the following provisions:
   - (i) section DF 4 of the Income Tax Act 1994 or [section DC 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or [section DC 2](../2007/97-income-tax-act-2007.md#DLM1513760) of the Income Tax Act 2007:
   - (ii) section DF 8A or section DF 8B of the Income Tax Act 1994 or [section DC 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or [section DC 3](../2007/97-income-tax-act-2007.md#DLM1513762) of the Income Tax Act 2007:
@@ -718,7 +718,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 11(1)(aa): inserted, on 1 July 2002, by [section 6](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134910) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 11(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 11(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 11(1)(g): amended, on 1 July 2005, by [section 4](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347065) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 11(1)(g): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 11(1)(h): added, on 1 July 2005, by [section 4](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347065) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 11(1)(h)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 11(1)(h)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -7635,7 +7635,7 @@ A person who commits an offence against this Act or any regulations made under i
 (5) Nothing in subsection (4) applies to—
 
 - (a) any money paid on a claim by the person under an insurance contract (other than an accident insurance contract under the Accident Insurance Act 1998) taken out by the person:
-- (b) any payment from a registered superannuation scheme:
+- (b) any payment from a retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013):
 - (c) *\[Repealed\]*
 - (d) any damages awarded under any Act.
 
@@ -7643,6 +7643,7 @@ A person who commits an offence against this Act or any regulations made under i
 
 <details><summary>Amendment history</summary>
 
+- Section 321(5)(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 321(5)(c): repealed, on 30 June 2002, by [section 187](../2002/9-sentencing-act-2002.md#DLM137268) of the Sentencing Act 2002 (2002 No 9).
 
 </details>
@@ -12831,6 +12832,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Accident Compensation Amendment Act (No 2) 2013](../2013/105-accident-compensation-amendment-act-no-2-2013.md#DLM4607200) (2013 No 105)
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Crown Entities Amendment Act 2013 (2013 No 51): [sections 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977), [72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162)
 
