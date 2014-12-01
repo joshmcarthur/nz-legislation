@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Retirement Villages Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 30 October 2003
 
@@ -116,6 +116,8 @@ In this Act, unless the context otherwise requires,—
 
 **facilities**, in relation to a retirement village, means facilities of a shared or communal kind provided in the retirement village for the benefit of residents of the retirement village and includes recreational facilities and amenities
 
+**financial product** has the same meaning as in [section 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4090909) of the Financial Markets Conduct Act 2013
+
 **financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
 
 **former resident** means a person—
@@ -181,7 +183,7 @@ In this Act, unless the context otherwise requires,—
 
 **retirement village** has the meaning specified in [section 6](#DLM220831)
 
-**security interest**, in relation to a retirement village, means an interest that a person (other than as an intending resident or resident of the retirement village or a person whose occupation right agreement has terminated) has in all or any part of the retirement village as a consequence of the person holding a debt security or participatory security (within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)) over that part of the retirement village
+**security interest**, in relation to a retirement village, means an interest that a person has in all or any part of the retirement village as a consequence of a mortgage (within the meaning of the [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961)) over that part of the retirement village
 
 **services** means services provided at a retirement village of 1 or more of the following kinds:
 
@@ -206,11 +208,13 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [section 113](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740612) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5 **applicable financial reporting standard**: inserted, on 1 April 2014, by [section 113](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740612) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5 **balance date**: inserted, on 1 April 2014, by [section 113](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740612) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 5 **financial product**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **financial statements**: inserted, on 1 April 2014, by [section 113](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740612) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5 **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 113](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740612) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5 **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 5 **qualified auditor**: inserted, on 1 April 2014, by [section 113](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740612) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5 **resident** paragraph (c): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 5 **security interest**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -971,7 +975,7 @@ An operator of a retirement village commits an offence and is liable on convicti
 
 #### 38 Operator must appoint statutory supervisor
 
-(1) The operator of a retirement village must appoint a statutory supervisor who holds a licence under the [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) that covers the village, unless the operator has obtained an exemption under [section 41](#DLM220887).
+(1) The operator of a retirement village must appoint a statutory supervisor who holds a licence under the [Financial Markets Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) that covers supervision of the village, unless the operator has obtained an exemption under [section 41](#DLM220887).
 
 (2) The statutory supervisor must be appointed under a deed of supervision between the operator and the statutory supervisor, on the terms and conditions set out in that document.
 
@@ -981,6 +985,7 @@ An operator of a retirement village commits an offence and is liable on convicti
 
 <details><summary>Amendment history</summary>
 
+- Section 38(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 38(1): amended, on 1 October 2011, by [section 65(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651299) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 - Section 38(4): repealed, on 1 October 2011, by [section 65(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651299) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 
@@ -997,11 +1002,12 @@ An operator of a retirement village commits an offence and is liable on convicti
 
 (2) In the case of termination or election not to renew by the statutory supervisor, the Registrar's consent is not necessary if the statutory supervisor has given the operator 1 year's notice.
 
-(3) This section does not apply to the termination of the appointment of a statutory supervisor by the operator under [section 23](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651195) or [38](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651244) of the Securities Trustees and Statutory Supervisors Act 2011.
+(3) This section does not apply to the termination of the appointment of a statutory supervisor by the operator under [section 23](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651195) or [38](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651244) of the Financial Markets Supervisors Act 2011.
 
 <details><summary>Amendment history</summary>
 
 - Section 39(3): added, on 1 October 2011, by [section 66](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651300) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 39(3): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1052,9 +1058,46 @@ A statutory supervisor must—
 
 - (a) direct the operator to supply all residents (or their nominated representatives) with the information that the statutory supervisor may specify; or
 - (b) direct the operator to operate the retirement village in a specified manner; or
-- (c) apply to the court under [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 which applies with all necessary modifications.
+- (c) apply to the court for an order under [section 43A](#DLM6344314).
 
 (2) The statutory supervisor may direct that an advertisement that the statutory supervisor considers is inconsistent with this Act or regulations made under this Act, or the disclosure statement, occupation right agreement, or code of practice, not be published or distributed to the public.
+
+<details><summary>Amendment history</summary>
+
+- Section 43(1)(c): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM6344314"></a>
+
+#### 43A Court may make orders
+
+(1) The court may, on application by a statutory supervisor under [section 43(1)(c)](#DLM220889) and after giving the operator and any other person that the court thinks fit the opportunity to be heard, make 1 or more of the orders listed in subsection (2).
+
+(2) The orders may—
+
+- (a) amend the provisions of the deed of supervision:
+- (b) impose restrictions on the activities of the operator (including restrictions on advertising) that the court thinks are necessary to protect the interests of the residents:
+- (c) direct that no offer of occupation of the kind specified in the order be made while the order is in force:
+- (d) direct the operator to convene a meeting of the residents (and give any other directions it thinks fit relating to the conduct of that meeting) for the purpose of—
+  - (i) having placed before the residents by the statutory supervisor the information or proposal that the court or the statutory supervisor thinks necessary or appropriate and that relates to the residents' interests; and
+  - (ii) obtaining the opinions or directions of the residents:
+- (e) give directions in relation to the conduct of any meeting convened in accordance with paragraph (d):
+- (f) stay any civil actions or civil proceedings before the court by or against the statutory supervisor or the operator:
+- (g) restrain the transfer of an interest in all or any part of the retirement village:
+- (h) appoint a receiver or manager of the property that constitutes the retirement village (with any powers that the court orders):
+- (i) remove a receiver or manager of the property that constitutes the retirement village:
+- (j) give any other directions that the court considers necessary to protect the interests of the residents or the public.
+
+(3) The court may vary or cancel an order made under this section.
+
+(4) In exercising its powers under this section, the court must have regard to the interests of all creditors of the operator.
+
+<details><summary>Amendment history</summary>
+
+- Section 43A: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM220890"></a>
 
@@ -2114,7 +2157,7 @@ If a deed of participation relating to the supervision of a retirement village t
 
 #### 107 Acts not to apply
 
-(1) Neither the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) nor the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277)—
+(1) Neither [Parts 3](../2013/69-financial-markets-conduct-act-2013.md#DLM4090967) and [4](../2013/69-financial-markets-conduct-act-2013.md#DLM4091073) of the Financial Markets Conduct Act 2013 nor the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277)—
 
 - (a) applies to—
   - (i) any offer of occupation; or
@@ -2122,12 +2165,19 @@ If a deed of participation relating to the supervision of a retirement village t
   - (iii) any advertisement for occupation of a retirement village; or
 - (b) applies to any rights or obligations on a resident or operator of a retirement village acting in that capacity.
 
-(2) To avoid doubt, subsection (1) does not exempt any person from the application of any provision of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)—
+(2) Subsection (1) does not exempt any person from the application of any provision of [Parts 3](../2013/69-financial-markets-conduct-act-2013.md#DLM4090967) and [4](../2013/69-financial-markets-conduct-act-2013.md#DLM4091073) of the Financial Markets Conduct Act 2013—
 
-- (a) in relation to the offer of any securities (other than a security arising out of a matter referred to in subsection (1)(a)),—
+- (a) in relation to the offer of any financial products (other than a financial product arising out of a matter referred to in subsection (1)(a))—
   - (i) in the retirement village; or
   - (ii) by any operator of a retirement village; or
-- (b) in relation to an offer of securities to any person who is already a resident and who is not obliged to subscribe to the securities by an occupation right agreement.
+- (b) in relation to an offer of financial products to any person who is already a resident and who is not obliged to acquire the products by an occupation right agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 107(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 107(2): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM220979"></a>
 
@@ -2754,6 +2804,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 113–116](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740612)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
