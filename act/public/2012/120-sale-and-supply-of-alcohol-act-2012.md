@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 18 December 2012
 
@@ -1283,7 +1283,15 @@ An extract of any register or record kept by the secretary of the licensing auth
 - (b) he or she took all reasonable and proper steps to ensure that the company complied with the provision; or
 - (c) in the circumstances he or she could not reasonably have been expected to take steps to ensure that the company complied with the provision.
 
+(7) In this section, **stock exchange** has the same meaning as in [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993.
+
 1989 No 63 [s 225](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 69(7): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM3339552"></a>
 
@@ -3373,10 +3381,6 @@ Where any person has neglected or omitted to do any act or thing in the precise 
 (6) A decision takes effect on the date stated in the decision (or, if no date is stated, on the date the decision is given).
 
 1989 No 63 [s 113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
-
-<a id="DLM3951570"></a>
-
-### Subpart
 
 <a id="DLM3951571"></a>
 
@@ -6309,10 +6313,6 @@ For the purposes of [Parts 1 to 4](../1987/174-local-government-official-informa
 
 1989 No 63 [s 219ZF](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
 
-<a id="DLM3951589"></a>
-
-### Subpart
-
 <a id="DLM3951590"></a>
 
 ### Subpart 3 Other matters
@@ -7220,7 +7220,7 @@ Definition of **occupier** in [regulation 28](https://github.com/joshmcarthur/nz
 
 [Regulation 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/46-new-zealand-railways-corporation-staff-regulations-1982.md): insert in its appropriate alphabetical order:
 
-> **alcohol** has the meaning given by section 5 of the Sale and Supply of Alcohol Act 2012 as
+> **alcohol** has the meaning given by section 5 of the Sale and Supply of Alcohol Act 2012
 
 .
 
@@ -7257,3 +7257,5 @@ Auctioneers Act 2013 (2013 No 148): [section 28(3)](../2013/148-auctioneers-act-
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
