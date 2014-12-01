@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets (Repeals and Amendments) Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/70/en/2014-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/70/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 13 September 2013
 
@@ -41,11 +41,12 @@ This Act is the Financial Markets (Repeals and Amendments) Act 2013.
 
 (3) To the extent that it is not previously brought into force under subsection (1) or (2), the rest of this Act comes into force on 1 April 2017.
 
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+(4) In this section, **provision** includes any item, or any part of an item, in the [Schedule](#DLM5561604).
 
 <details><summary>Amendment history</summary>
 
 - Section 2(2): sections 6–9, 10, 11, 13, 35, 37–39, 41, 42(1)–(3), 43–47, 49, 52, 53, 58, 61(2)–(10), 42(4) (other than as far as it relates to new subsection (1A)), 62, 64, 65, 66(1), 67–69, 70(1), (4), and (6), 71, 150 (but only for the purpose of the items that are coming into force under paragraph (f)), and items in the Schedule brought into force, on 1 April 2014, by [clause 3](../../../secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md#DLM5945616) of the Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51).
+- Section 2(2): the remaining provisions that have not earlier been brought into force, except the amendment in Part 1 of the Schedule inserting, by substitution, a new section 3(1)(h) of the Financial Transactions Reporting Act 1996, brought into force, on 1 December 2014, by [clause 3](../../../secondary-legislation/pco-drafted/2014/325-financial-markets-legislation-phase-2-commencement-order-2014.md#DLM6286006) of the Financial Markets Legislation (Phase 2) Commencement Order 2014 (LI 2014/325).
 
 </details>
 
@@ -5457,6 +5458,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Markets Legislation (Phase 2) Commencement Order 2014 (LI 2014/325): [clause 3](../../../secondary-legislation/pco-drafted/2014/325-financial-markets-legislation-phase-2-commencement-order-2014.md#DLM6286006)
 
 Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51): [clause 3](../../../secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md#DLM5945616)
 
