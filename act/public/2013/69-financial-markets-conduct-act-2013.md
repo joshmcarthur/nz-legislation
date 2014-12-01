@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 13 September 2013
 
@@ -47,6 +47,7 @@ This Act is the Financial Markets Conduct Act 2013.
 
 - Section 2(2): Part 1, Part 2 (other than sections 23–27 and 34–37), those provisions of Part 6 not already in force (other than sections 388, 389, 422(a), 429(a) and (b), and subpart 6), Part 7, Part 8 (other than sections 470–473, 510 and 511), section 597 (but only for the purpose of the provisions of Schedule 4 that are coming into force under paragraph (h)), clauses 1, 2, 6, 8, 9, 10, 12–14, 15, 19, 21 (other than paragraph (b)), 25–29, 48 and 49 of Schedule 1, clauses 1–3, 13(2) and (3), 14, 51, 58, and 59 of Schedule 4 brought into force, on 1 April 2014, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md#DLM5945615) of the Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51).
 - Section 2(2): sections 23 to 27 brought into force, on 17 June 2014, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md#DLM5945615) of the Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51).
+- Section 2(2): the remaining provisions that have not earlier been brought into force, except section 310, section 597 in so far as it relates to clause 42(7) and (8) of Schedule 4, and clause 42(7) and (8) of Schedule 4, brought into force, on 1 December 2014, by [clause 2](../../../secondary-legislation/pco-drafted/2014/325-financial-markets-legislation-phase-2-commencement-order-2014.md#DLM6286005) of the Financial Markets Legislation (Phase 2) Commencement Order 2014 (LI 2014/325).
 
 </details>
 
@@ -11045,8 +11046,8 @@ The transitional provisions in [Schedule 4](#DLM4702346) have effect for the pur
 
 In this Part,—
 
-- (a) [clauses 3 to 11](#DLM4092370) specify that offers to particular persons do not require disclosure under [Part 3](#DLM4092455) of this Act (although disclosure to other persons may be required):
-- (b) [clauses 12 to 24](#DLM4092407) specify that certain offers as a whole do not require disclosure under [Part 3](#DLM4092455) of this Act, whether as a result of the nature of the offer (for example, a small offer) or the nature of the issuer (for example, an offer by the Crown):
+- (a) [clauses 3 to 11](#DLM4092370) specify that offers to particular persons do not require disclosure under [Part 3](#DLM4090967) of this Act (although disclosure to other persons may be required):
+- (b) [clauses 12 to 24](#DLM4092407) specify that certain offers as a whole do not require disclosure under [Part 3](#DLM4090967) of this Act, whether as a result of the nature of the offer (for example, a small offer) or the nature of the issuer (for example, an offer by the Crown):
 - (c) [clauses 25 to 29](#DLM4092434) provide for limited disclosure and other requirements, and for restrictions, in relation to the exclusions.
 
 <a id="DLM4092368"></a>
@@ -12647,7 +12648,7 @@ OIC LI 2014/325 2016-12-01
 
 [Financial Markets Conduct Act 2013](#DLM4090503)
 
-clause 27 bought into force on 1 December 2014 by OIC 2014/325 therefore expiry and repeal date has been changed (see cl 27(5) above
+clause 27 bought into force on 1 December 2014 by OIC 2014/325 therefore expiry and repeal date has been changed (see cl 27(5) above)
 
 <a id="DLM4702409"></a>
 
@@ -12688,7 +12689,7 @@ OIC LI 2014/325 2016-12-01
 
 [Financial Markets Conduct Act 2013](#DLM4090503)
 
-clause 28 bought into force on 1 December 2014 by OIC 2014/325 therefore expiry and repeal date has been changed (see above cl 28(5)
+clause 28 bought into force on 1 December 2014 by OIC 2014/325 therefore expiry and repeal date has been changed (see above cl 28(5))
 
 <a id="DLM4702410"></a>
 
@@ -13181,6 +13182,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Markets Legislation (Phase 2) Commencement Order 2014 (LI 2014/325): [clause 2](../../../secondary-legislation/pco-drafted/2014/325-financial-markets-legislation-phase-2-commencement-order-2014.md#DLM6286005)
 
 Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51): [clause 2](../../../secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md#DLM5945615)
 
