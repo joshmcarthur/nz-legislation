@@ -9,9 +9,9 @@ assent: "2003-05-05"
 
 # Masterton Trust Lands Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2003/1-masterton-trust-lands-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/local/2003/1/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2003/1-masterton-trust-lands-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/local/2003/1/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 5 May 2003
 
@@ -444,7 +444,7 @@ Every person who is a parliamentary elector in respect of any electorate (whethe
 
 #### 28 Ouster of office
 
-(1) Upon proof by affidavit that a member is, or has become, or was at the date of appointment or election, incapable of holding his or her office under this Act, the District Court in the Trust district, may call upon the person holding the office of member to show cause why he or she should not be adjudged to be ousted of the office.
+(1) Upon proof by affidavit that a member is, or has become, or was at the date of appointment or election, incapable of holding his or her office under this Act, the District Court in the Trust district may call upon the person holding the office of member to show cause why he or she should not be adjudged to be ousted of the office.
 
 (2) If it appears to the court that the person is or was incapable of holding office, the court may adjudge that person to be ousted of office, and that person is ousted of office accordingly.
 
@@ -812,11 +812,17 @@ must be given twice before the date of the subsequent meeting, the first such no
 
 #### 8 Superannuation and retirement gratuities
 
-(1) For the purpose of providing superannuation or retiring allowances for its employees, the Trust may, out of its funds, make payments to or subsidise any superannuation scheme which is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+(1) For the purpose of providing superannuation or retiring allowances for its employees, the Trust may, out of its funds, make payments to or subsidise any retirement scheme (within the meaning of [section 6(1)](../../public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
 
 (2) The Trust is deemed to be a local authority for the purposes of [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/27-finance-act-no-2-1941.md) of the Finance Act (No 2) 1941.
 
 1966 No 27 (L) s 21
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 8(1): amended, on 1 December 2014, by [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM87727"></a>
 
@@ -954,5 +960,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../../public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
