@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 24 December 2002
 
@@ -125,7 +125,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **enforcement officer** means a person appointed by a local authority to exercise the powers of an enforcement officer in relation to offences against, and infringement offences under, this Act, including enforcement of the bylaws of the local authority
 
-**equity security** has the meaning given to it in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
+**equity security** has the same meaning as in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013
 
 **financial year** means a period of 12 months ending on 30 June
 
@@ -306,7 +306,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - Section 5(1) **community outcomes**: replaced, on 5 December 2012, by [section 5(4)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **development contribution**: amended, on 5 December 2012, by [section 5(5)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **development contribution policy**: amended, on 5 December 2012, by [section 5(6)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
-- Section 5(1) **equity security**: inserted, on 27 November 2010, by [section 4(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922414) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 5(1) **equity security**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5(1) **good-quality**: inserted, on 5 December 2012, by [section 5(9)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **governing body**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -2476,7 +2476,7 @@ Nothing in this Act requires the inclusion in any statement of intent, annual re
 
 #### 71A Application of Part to listed companies
 
-(1) This section applies to a council-controlled organisation if the shares of any of the following are listed on a stock exchange:
+(1) This section applies to a council-controlled organisation if the shares of any of the following are quoted on a licensed market (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013):
 
 - (a) the council-controlled organisation:
 - (b) a holding company of the council-controlled organisation:
@@ -2497,6 +2497,7 @@ Nothing in this Act requires the inclusion in any statement of intent, annual re
 <details><summary>Amendment history</summary>
 
 - Section 71A: inserted, on 7 July 2004, by [section 7](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303198) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Section 71A(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -4094,19 +4095,19 @@ Nothing in [sections 117 to 119](#DLM172900) affects the ability of any person t
 
 <a id="DLM172907"></a>
 
-#### 122 Prospectuses and loan documents to contain statement that the Crown does not guarantee securities or loan
+#### 122 Disclosure document and loan documents to contain statement that the Crown does not guarantee financial products or loan
 
-(1) If a local authority is named as the issuer or a promoter in any registered prospectus within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), that prospectus must, unless the securities being offered pursuant to the prospectus are expressly guaranteed by the Crown under the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), contain a statement that the securities being offered pursuant to the prospectus are not guaranteed by the Crown.
+(1) If a local authority is named as the issuer, or is otherwise named with its consent, in a disclosure document, that disclosure document must, unless the financial products being offered under the disclosure document are expressly guaranteed by the Crown under the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), contain a statement that the financial products being offered under the disclosure document are not guaranteed by the Crown.
 
-(2) If a local authority enters into any loan agreement or incidental arrangement, that agreement or arrangement must include a statement that the loan or other liability under the incidental arrangement is not guaranteed by the Crown.
+(2) In subsection (1), **disclosure document** means a product disclosure statement (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) or a disclosure document under [clause 26](../2013/69-financial-markets-conduct-act-2013.md#DLM4092435) of Schedule 1 of that Act.
 
-(3) Subsection (2) does not apply in relation to liability for any sum of a kind described in [section 49](../1989/44-public-finance-act-1989.md#DLM162737) of the Public Finance Act 1989.
+(3) If a local authority enters into any loan agreement or incidental arrangement, that agreement or arrangement must include a statement that the loan or other liability under the incidental arrangement is not guaranteed by the Crown.
 
-1974 No 66 [s 122ZP](../1974/66-local-government-act-1974.md#DLM418736)
+(4) Subsection (3) does not apply in relation to liability for any sum of a kind described in [section 49](../1989/44-public-finance-act-1989.md#DLM162737) of the Public Finance Act 1989.
 
 <details><summary>Amendment history</summary>
 
-- Section 122(3): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 122: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -12605,7 +12606,7 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
     - (A) the appropriate provisions of the [Local Authorities (Members' Interests) Act 1968](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002); and
     - (B) [sections 99](../1961/43-crimes-act-1961.md#DLM328730), [105](../1961/43-crimes-act-1961.md#DLM328753), and [105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961; and
     - (C) the [Secret Commissions Act 1910](../1910/40-secret-commissions-act-1910.md#DLM177642); and
-    - (D) the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); and
+    - (D) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503); and
 - (d) the fixing of the date and time of the first meeting of the local authority, or the adoption of a schedule of meetings; and
 - (e) the election of the deputy mayor or deputy chairperson in accordance with [clause 17](#DLM175671).
 
@@ -12613,6 +12614,7 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7 clause 21(5)(c)(ii)(D): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 7 clause 21(5)(d): amended, on 7 July 2004, by [section 26(6)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
 </details>
@@ -19385,6 +19387,8 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [se
 [Local Government Act 2002 Amendment Act 2013](../2013/124-local-government-act-2002-amendment-act-2013.md#DLM5623500) (2013 No 124)
 
 Maritime Transport Amendment Act 2013 (2013 No 84): [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
