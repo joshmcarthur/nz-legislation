@@ -10,7 +10,15 @@ gazetted: "2014-05-01"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/142-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/142-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/142-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/142/en/2014-04-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/142-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/142-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/142-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/142/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Ministry of Justice.
 
 Pursuant to [section 157(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009, the Minister of Justice gives the following notice,—
 
@@ -114,13 +122,21 @@ Please refer to the Explanatory Note for more details.
 ## Part 2 Superannuation schemes allowing contributions during unpaid leave of absence
 
 - (1) As the Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt specified services that allow regular leave of absence contributions from all provisions of the Act.
-- (2) I also exempt persons promoting or operating a superannuation scheme that has been granted an exemption pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Act from the following condition in the exemption: that any mechanism for voluntary contributions other than through payroll must be removed from the trust deed, to the extent that the trust deed may allow (or be amended to allow) regular leave of absence contributions.
+- (2) I also exempt persons promoting or operating a superannuation scheme, KiwiSaver scheme, or workplace savings scheme that has been granted an exemption pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Act from the following condition in the exemption: that any mechanism for voluntary contributions other than through payroll must be removed from the trust deed, to the extent that the trust deed may allow (or be amended to allow) regular leave of absence contributions.
 - (3) For the purposes of this ministerial exemption,—
+
+  **pre-transition KiwiSaver scheme** means a KiwiSaver scheme that continues to be registered in the KiwiSaver schemes register under [clause 18(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702396) of Schedule 4 of the Financial Markets Conduct Act 2013
+
+  **pre-transition superannuation scheme** means a superannuation scheme that continues to be registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) under [clause 18(1)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702396) of Schedule 4 of the Financial Markets Conduct Act 2013
 
   **regular leave of absence contributions** means contributions made by a member to a scheme during a permitted period of unpaid leave of absence
 
-  **specified service** means a service provided in respect of promoting or operating a superannuation scheme that would be exempt from the Act, by reason of complying with [regulation 20A](../2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5314219) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011 (the **exemption regulations**), but for the fact that the scheme allows regular leave of absence contributions and so does not comply with clause (d) of the definition of limited employer superannuation scheme in regulation 20A of the exemption regulations.
+  **specified service** means a service provided in respect of promoting or operating a superannuation scheme, KiwiSaver scheme, or workplace savings scheme that would be exempt from the Act, by reason of complying with [regulation 20A](../2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5314219) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011 (the **exemption regulations**), but for the fact that the scheme allows regular leave of absence contributions and so does not comply with clause (d) of the definition of limited employer superannuation scheme in regulation 20A of the exemption regulations.
 
+  **superannuation scheme**—
+
+  - (a) has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013; and
+  - (b) includes a pre-transition KiwiSaver scheme and a pre-transition superannuation scheme
 - (4) This exemption is subject to the conditions set out in clauses 5 to 7.
 - (5) The conditions in relation to the regular leave of absence contributions are that—
   - (a) the employer or the scheme’s administrator collects those contributions; and
@@ -150,20 +166,38 @@ Please refer to the Explanatory Note for more details.
 
 Please refer to the Explanatory Note for more details.
 
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 clause 2: amended, on 1 December 2014, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/358-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2014 (LI 2014/358).
+- Schedule Part 2 clause 3 **pre-transition KiwiSaver scheme**: inserted, on 1 December 2014, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/358-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2014 (LI 2014/358).
+- Schedule Part 2 clause 3 **pre-transition superannuation scheme**: inserted, on 1 December 2014, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/358-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2014 (LI 2014/358).
+- Schedule Part 2 clause 3 **specified service**: amended, on 1 December 2014, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/358-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2014 (LI 2014/358).
+- Schedule Part 2 clause 3 **superannuation scheme**: inserted, on 1 December 2014, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/358-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2014 (LI 2014/358).
+
+</details>
+
 Dated at Wellington this 28th day of April 2014.
 
 Judith Collins,<br>Minister of Justice.
-
-<a id="DLM5941264"></a>
-
-## Explanatory note
-
-*This note is not part of the notice, but is intended to indicate its general effect.*
-
-This notice, which comes into force on the day after the date of its notification in the *Gazette*, satisfies the publication requirement under [section 157(5)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**) for class exemptions that the Minister grants under section 157(1) of the Act. Each part of the [Schedule](#DLM5941225) sets out a class exemption. A class exemption applies on and from the date, and expires on the date, specified in the Part of the Schedule that sets out its particulars. When a class exemption expires, the relevant Part of the Schedule is revoked.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 1 May 2014.
 
-This notice is administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2014 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/358-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) (LI 2014/358)
