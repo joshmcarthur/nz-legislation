@@ -10,9 +10,9 @@ gazetted: "2011-08-25"
 
 # Social Security (Income and Cash Assets Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/287/en/2014-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/287/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 June 2014
+**Version as at:** 1 December 2014
 
 Anand Satyanand, Governor-General
 
@@ -624,7 +624,7 @@ In this Part, unless the context otherwise requires,—
 
 **net value**, in relation to a member’s interest, means the value of the member’s interest once any other appropriate debits and credits have been made to account for things like fees, permitted withdrawals or permitted proposed withdrawals, and positive and negative returns
 
-**non-KiwiSaver scheme** means a scheme that is not a KiwiSaver scheme, but is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
+**non-KiwiSaver scheme** means a scheme that is registered as a superannuation scheme under [subpart 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091105) of Part 4 of the Financial Markets Conduct Act 2013
 
 **permitted**, in relation to a withdrawal or proposed withdrawal from a scheme, means that the withdrawal is, or the proposed withdrawal if it were provided would be, permitted under the provisions of the scheme
 
@@ -643,7 +643,7 @@ In this Part, unless the context otherwise requires,—
   - (iii) before reaching the expected time of retirement, he or she leaves any employment covered by the scheme; and
 - (b) may, but need not, be, or be accompanied by another provision of the scheme that is, a standard withdrawals clause
 
-**scheme** means a superannuation scheme (for example, a KiwiSaver scheme or a non-KiwiSaver scheme)
+**scheme** means a retirement scheme within the meaning of [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013 (for example, a KiwiSaver scheme or a non-KiwiSaver scheme)
 
 **specified non-KiwiSaver scheme** means a non-KiwiSaver scheme the provisions of which include a qualifying lock-in clause
 
@@ -660,6 +660,13 @@ In this Part, unless the context otherwise requires,—
 - (c) for the purposes of [regulations 33(2)](#DLM3923092) and [34(2)](#DLM3923094), does not include a withdrawal made or received in accordance with a standard withdrawals clause.
 
 SR 2008/68 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/68-social-security-income-and-cash-assets-exemptions-superannuation-schemes.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32 **non-KiwiSaver scheme**: replaced, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Regulation 32 **scheme**: replaced, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM3923092"></a>
 
@@ -1019,7 +1026,7 @@ Date of notification in *Gazette*: 25 August 2011.
 
 ### 1 General
 
-This is a reprint of the Social Security (Income and Cash Assets Exemptions) Regulations 2011 that incorporates all the amendments to those regulations as at the date of the last amendment to it.
+This is a reprint of the Social Security (Income and Cash Assets Exemptions) Regulations 2011 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
 ### 2 Legal status
 
@@ -1036,6 +1043,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/38-social-security-income-and-cash-assets-exemptions-amendment-regulations-2014.md) (LI 2014/38)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 [Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/21-social-security-income-and-cash-assets-exemptions-amendment-regulations-2013.md) (SR 2013/21)
 
