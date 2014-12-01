@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2013-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2013
+**Version as at:** 1 December 2014
 
 Michael Hardie Boys, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 31st day of March 1999
 
 Present:<br>The Right Hon W F Birch presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -79,7 +79,7 @@ Pursuant to [section 167](../../../act/public/1998/110-land-transport-act-1998.m
 For the purposes of the definition of the term overloading offence in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Act, an **overloading offence** is an offence—
 
 - (a) referred to in [section 43](../../../act/public/1998/110-land-transport-act-1998.md#DLM434669) of the Act; or
-- (b) specified in [Schedule 1A](#DLM280187) or [Part 3](#DLM280504) of Schedule 1B.
+- (b) specified in [Schedule 1A](#DLM280187) or [Part 3](#DLM2093802) of Schedule 1B.
 
 <details><summary>Amendment history</summary>
 
@@ -135,9 +135,9 @@ For the purposes of the definition of the term overloading offence in [section 2
 
 (4) *\[Revoked\]*
 
-(5) The infringement fee for a breach of section 2.6(8) of Land Transport Rule: Tyres and Wheels 2001 is specified by the scale in [Part 2](#DLM280502) of Schedule 1B.
+(5) The infringement fee for a breach of section 2.6(8) of Land Transport Rule: Tyres and Wheels 2001 is specified by the scale in [Part 2](#DLM2093801) of Schedule 1B.
 
-(6) The infringement fee for a breach of [section 43](../../../act/public/1998/110-land-transport-act-1998.md#DLM434669) of the Land Transport Act 1998 or section 8 of Land Transport Rule: Vehicle Dimensions and Mass 2002, if that breach consists of an overloading offence, is specified by the scale in the applicable table in [Part 3](#DLM280504) of Schedule 1B.
+(6) The infringement fee for a breach of [section 43](../../../act/public/1998/110-land-transport-act-1998.md#DLM434669) of the Land Transport Act 1998 or section 8 of Land Transport Rule: Vehicle Dimensions and Mass 2002, if that breach consists of an overloading offence, is specified by the scale in the applicable table in [Part 3](#DLM2093802) of Schedule 1B.
 
 (7) If expenses are incurred by an enforcement authority in respect of the movement or proposed movement under [section 113(2)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435099) of the Land Transport Act 1998 of the vehicle involved in the offence (whether or not the vehicle is in fact moved), the infringement fee is the total of—
 
@@ -335,6 +335,9 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [52(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) | Failing to comply with direction to stop heavy motor vehicle or to drive heavy motor vehicle to weighing device | — | — | 1,000 | — |
 | [53(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434687) | Obstruction, etc, in relation to inspection of vehicle required to have evidence of vehicle inspection or certificate of loading | — | — | 370 | — |
 | [55A(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM4738716) | Person who tampers with, or attempts to tamper with, an alcohol interlock device, or uses an alcohol interlock device in contravention of an order made under [section 65A](../../../act/public/1998/110-land-transport-act-1998.md#DLM4738730) of the Act | — | — | 1,000 | — |
+| [56(1A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692) | Driving or attempting to drive with breath-alcohol concentration exceeding 250 micrograms but not exceeding 400 micrograms of alcohol per litre of breath | — | — | 200 | — |
+| [56(2A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692) | Driving or attempting to drive with blood-alcohol concentration exceeding 50 milligrams but not exceeding 80 milligrams of alcohol per 100 millilitres of blood | — | — | 200 | — |
+| [56(2B)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692) | Driving or attempting to drive with blood-alcohol concentration exceeding 50 milligrams but not exceeding 80 milligrams of alcohol per 100 millilitres of blood, and failing or refusing to undergo evidential breath test when required | — | — | 700 | — |
 | [57(1A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696) | Person younger than 20 who drives or attempts to drive if his or her breath contains alcohol but the proportion of alcohol does not exceed 150 micrograms of alcohol per litre of breath | — | — | 200 | — |
 | [57(2A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696) | Person younger than 20 who drives or attempts to drive if his or her blood contains alcohol but the proportion of alcohol does not exceed 30 milligrams of alcohol per 100 millilitres of blood | — | — | 200 | — |
 | [79M](../../../act/public/1998/110-land-transport-act-1998.md#DLM434870) | Failure to pay passenger service fares | — | — | 150 | — |
@@ -999,6 +1002,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 December 2014, by [section 16](../../../act/public/2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735726) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Schedule 1: amended, on 1 November 2013, by [regulation 4](../2013/406-land-transport-offences-and-penalties-amendment-regulations-no-2-2013.md#DLM5635124) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2013 (SR 2013/406).
 - Schedule 1: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Schedule 1: amended, on 1 June 2013, by [regulation 4](../2013/104-land-transport-offences-and-penalties-amendment-regulations-2013.md#DLM4693403) of the Land Transport (Offences and Penalties) Amendment Regulations 2013 (SR 2013/104).
@@ -1309,6 +1313,9 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 |  |  | [52(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) |  | Failure to stop on request or signal of an enforcement officer, or on being followed by motor vehicle displaying flashing blue, or blue and red, lights or sounding a siren, as required by [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Land Transport Act 1998 | 35 |
 |  |  | [52(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) |  | Failure to remain stopped for an enforcement officer, as required under [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Land Transport Act 1998 | 35 |
 |  |  | [52(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) |  | Driving or attempting to drive when forbidden by an enforcement officer under [section 121](../../../act/public/1998/110-land-transport-act-1998.md#DLM435116) of the Land Transport Act 1998 | 35 |
+|  |  | [56(1A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692) |  | Driving or attempting to drive with breath-alcohol concentration exceeding 250 micrograms but not exceeding 400 micrograms of alcohol per litre of breath | 50 |
+|  |  | [56(2A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692) |  | Driving or attempting to drive with blood-alcohol concentration exceeding 50 milligrams but not exceeding 80 milligrams of alcohol per 100 millilitres of blood | 50 |
+|  |  | [56(2B)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692) |  | Driving or attempting to drive with blood-alcohol concentration exceeding 50 milligrams but not exceeding 80 milligrams of alcohol per 100 millilitres of blood, and failing or refusing to undergo evidential breath test when required | 50 |
 |  |  | [57(1), (1A), (2), or (2A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696) |  | Person younger than 20 driving or attempting to drive with excessive breath alcohol or blood alcohol concentration | 50 |
 |  |  | [57AA(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM4738719) |  | Holder of alcohol interlock licence or zero alcohol licence contravenes specified breath or blood alcohol limit | 50 |
 |  |  | [59(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434801) |  | Failure or refusal— |  |
@@ -1370,6 +1377,7 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1 item 1: amended, on 1 December 2014, by [section 16](../../../act/public/2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735726) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Schedule 2 Part 1 item 1: amended, on 1 October 2012, by [regulation 5(2)](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678908) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
 - Schedule 2 Part 1 item 1: amended, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 2 Part 1 item 1: amended, on 7 August 2011, by [section 100(1)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -2207,7 +2215,7 @@ Every notice appealed against continues in force pending the determination of th
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 1 April 1999.
 
@@ -2219,13 +2227,15 @@ This is a reprint of the Land Transport (Offences and Penalties) Regulations 199
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport Amendment Act (No 2) 2014 (2014 No 57): [section 16](../../../act/public/2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735726)
 
 [Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2013](../2013/406-land-transport-offences-and-penalties-amendment-regulations-no-2-2013.md#DLM5635117) (SR 2013/406)
 
