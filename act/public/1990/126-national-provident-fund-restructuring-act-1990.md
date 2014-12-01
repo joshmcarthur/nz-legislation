@@ -9,15 +9,15 @@ assent: "1990-09-07"
 
 # National Provident Fund Restructuring Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/126/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/126/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 December 2014
 
 **Assent:** 7 September 1990
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -71,7 +71,7 @@ In this Act, unless the context otherwise requires,—
 
 **DBP contributors scheme** means the scheme to be established under [section 41(2)(b)](#DLM226040)
 
-**debt security** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
+**debt security** has the same meaning as in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013
 
 **dedicated reserves** means the amounts (other than amounts that are free reserves) that are shown in the records of the Board as at the beginning of the transfer day as being reserves attributable to a particular scheme or schemes
 
@@ -87,7 +87,7 @@ In this Act, unless the context otherwise requires,—
 
 **employer** means any person who pays, or is liable to pay, to any person (being an employee within the meaning of this section) any earnings as an employee
 
-**equity security** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
+**equity security** has the same meaning as in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013
 
 **existing investment arrangement** means any investment arrangement that is referred to in [Part 2](#DLM226627) of Schedule 1
 
@@ -127,6 +127,8 @@ In this Act, unless the context otherwise requires,—
 - (b) includes any body that, immediately before the repeal of the Local Authorities Loans Act 1956 on 1 July 1998, was a local authority within the meaning of Part 1 of that Act, whether by virtue of section 2 of that Act, or of any Order in Council under that Act, or by virtue of any other Act; and
 - (c) includes any body that is declared by an enactment to be a local authority for the purposes of the National Provident Fund Act 1950 or this Act
 
+**managed investment product** has the same meaning as in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013
+
 **management**,—
 
 - (a) in relation to any existing scheme, includes administration, and management of the investments, of the scheme:
@@ -138,7 +140,7 @@ and **manage** and **manager** have corresponding meanings
 **market value** means—
 
 - (a) for the purpose of [Schedule 2](#DLM226629), the market value calculated according to the accounting policies applied by the Board in the 1989–1990 financial period, or such other criteria as may be agreed between the Minister and the Board:
-- (b) for any other purpose, the market value calculated according to the same criteria as those applied by the Board in the preparation under [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 of the most recent annual reports for the existing schemes, or such other criteria as may be agreed between the Minister and the Board at the time that the calculation is made
+- (b) for any other purpose, the market value calculated according to the same criteria as those applied by the Board in the preparation of the most recent annual reports for the existing schemes, or such other criteria as may be agreed between the Minister and the Board at the time that the calculation is made
 
 **member**, in relation to a scheme, means a natural person who has been admitted to membership of the scheme and who is, or may become, entitled to benefits under the scheme
 
@@ -167,11 +169,13 @@ and **manage** and **manager** have corresponding meanings
 
 **proposal** means the proposal approved by the Governor-General by Order in Council under [section 9](#DLM225870), as amended in accordance with [section 10](#DLM225871) or [section 10A](#DLM225872), but does not include the proposed trust deeds referred to in [section 7(1)](#DLM225868)
 
+**registered scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
 **rights** means all rights, powers, privileges, and immunities, whether actual, contingent, or prospective
 
 **solicitor** means a person enrolled as a barrister and solicitor of the court under or by virtue of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
-**superannuation scheme** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989, and includes each existing scheme
+**superannuation scheme** means a retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013), and includes each existing scheme
 
 **transfer day** means 1 April 1991
 
@@ -190,10 +194,16 @@ and **manage** and **manager** have corresponding meanings
 <details><summary>Amendment history</summary>
 
 - Section 2 **actuary**: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 2 **debt security**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2 **equity security**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2 **existing scheme** or **scheme** paragraph (b): amended, on 29 October 1997, by [section 3](../1997/83-national-provident-fund-restructuring-amendment-act-1997.md#DLM413643) of the National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).
 - Section 2 **Government Actuary**: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2 **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2 **managed investment product**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2 **market value** paragraph (b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2 **proposal**: amended, on 8 May 1992, by [section 2](../1992/38-national-provident-fund-restructuring-amendment-act-1992.md#DLM261098) of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).
+- Section 2 **registered scheme**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2 **superannuation scheme**: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -455,7 +465,13 @@ For the avoidance of doubt, it is hereby declared that, on and after 1 October 1
 
 (2) Except as expressly provided by this Act or the proposal, the continuity and operation of the Board shall in no way be affected, nor shall any property, powers, authorities, or liabilities of the Board, or any legal or other proceedings instituted or to be instituted by or against the Board, be affected by this Act or the proposal.
 
-(3) Subject to the provisions of this Act, and to the terms of any trust deed in respect of an existing scheme, the Board shall have the same responsibilities regarding that scheme as a trustee of a superannuation scheme registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+(3) Subject to the provisions of this Act, and to the terms of any trust deed in respect of an existing scheme, the Board shall have the same responsibilities regarding that scheme as a trustee of a registered scheme that is a restricted scheme under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503).
+
+<details><summary>Amendment history</summary>
+
+- Section 20(3): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM225888"></a>
 
@@ -515,7 +531,15 @@ Nothing effected or authorised by any Part of this Act—
 (3) The participatory securities referred to in subsection (1)(b)—
 
 - (a) shall be of such class and number as is determined in accordance with the proposal; and
-- (b) shall be deemed to be participatory securities for the purpose of [section 3](../1985/141-goods-and-services-tax-act-1985.md#DLM81823) of the Goods and Services Tax Act 1985.
+- (b) shall be deemed to be participatory securities for the purpose of [section 3](../1985/141-goods-and-services-tax-act-1985.md#DLM81823) of the Goods and Services Tax Act 1985; and
+- (c) to avoid doubt, are managed investment products on and after the global asset trust is treated as a registered scheme under [section 59A](#DLM6344746).
+
+<details><summary>Amendment history</summary>
+
+- Section 24(3)(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 24(3)(c): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM225894"></a>
 
@@ -523,7 +547,7 @@ Nothing effected or authorised by any Part of this Act—
 
 (1) The global asset trust established in accordance with the proposal shall—
 
-- (a) be deemed for the purposes of any enactment to be registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) as a superannuation scheme; and
+- (a) be treated as a registered scheme under [section 59A](#DLM6344746); and
 - (b) for the purposes of the Acts specified in the [Schedule](../1994/166-tax-administration-act-1994.md#DLM359333) of the Tax Administration Act 1994 and any other enactment that imposes or provides for the collection of a tax, duty, levy, or other charge, be one superannuation scheme notwithstanding that it may have separate pools and different classes of units; and
 - (c) be deemed to be a superannuation scheme for the purposes of [section EW 5(14)](../2007/97-income-tax-act-2007.md#DLM1515242) or paragraph (b) of the definition of excepted financial arrangement in [section EZ 48](../2007/97-income-tax-act-2007.md#DLM1516137) of the Income Tax Act 2007.
 
@@ -531,6 +555,7 @@ Nothing effected or authorised by any Part of this Act—
 
 <details><summary>Amendment history</summary>
 
+- Section 25(1)(a): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 25(1)(b): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 25(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(1)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -882,7 +907,7 @@ Every amount payable by a person to the Board in respect of an existing scheme u
 
 - (a) first, the DBP annuitants scheme, which shall have only annuitants as members; and
 - (b) secondly, the DBP contributors scheme, which shall have only contributors as members; and
-- (c) each such scheme shall be deemed to be registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+- (c) *\[Repealed\]*
 
 (3) For the purposes of this section, the term **annuitants** means—
 
@@ -891,17 +916,29 @@ Every amount payable by a person to the Board in respect of an existing scheme u
 
 (4) For the purposes of this section, the term **contributors** means all persons (other than annuitants) who were, immediately before the transfer day, members of a defined benefit scheme.
 
+<details><summary>Amendment history</summary>
+
+- Section 41(2)(c): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
 <a id="DLM226043"></a>
 
 #### 42 Provisions in trust deeds for DBP annuitants scheme and DBP contributors scheme
 
 (1) The trust deeds to be prepared for the DBP annuitants scheme and the DBP contributors scheme pursuant to [section 45](#DLM226047) shall contain, unless the Minister and the Board otherwise agree, provisions to the effect of the provisions set out in [Schedule 5](#DLM226650).
 
-(2) Notwithstanding [section 9B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989, members or other beneficiaries of the DBP contributors scheme may be transferred to the DBP annuitants scheme in accordance with the provisions of the trust deeds for those schemes.
+(2) Despite [sections 178 to 182](../2013/69-financial-markets-conduct-act-2013.md#DLM4091179) of the Financial Markets Conduct Act 2013, members or other beneficiaries of the DBP contributors scheme may be transferred to the DBP annuitants scheme in accordance with the provisions of the trust deeds for those schemes.
 
 (3) The Minister may require any provision included in the trust deeds for the DBP annuitants scheme or the DBP contributors scheme pursuant to [section 56](#DLM226067) to be in such form as the Minister directs.
 
 (4) Where a provision that is included in a trust deed pursuant to subsection (1) or any other section of this Act imposes obligations or restrictions on the Crown, the Crown shall comply with that provision as if it were a party to the trust deed.
+
+<details><summary>Amendment history</summary>
+
+- Section 42(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM226044"></a>
 
@@ -910,7 +947,13 @@ Every amount payable by a person to the Board in respect of an existing scheme u
 On the transfer day the aircrew superannuation scheme shall be deemed to—
 
 - (a) have become a separate superannuation scheme; and
-- (b) be registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+- (b) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 43(b): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM226045"></a>
 
@@ -973,11 +1016,12 @@ the Board shall give notice to that effect to the Minister, with a statement of 
 
 (1A) The Board shall, as soon as practicable after the commencement of the [National Provident Fund Restructuring Amendment Act 1991](../1991/114-national-provident-fund-restructuring-amendment-act-1991.md#DLM250124), prepare a trust deed for every old public scheme.
 
-(2) Each trust deed shall specify the matters required to be specified by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 45(1A): inserted, on 7 November 1991, by [section 5](../1991/114-national-provident-fund-restructuring-amendment-act-1991.md#DLM250134) of the National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).
+- Section 45(2): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -996,7 +1040,7 @@ The Board may, in incorporating the existing terms and conditions of a scheme in
 - (a) in order to reflect the restructuring of the Board or the Fund or the existing schemes that is carried out in accordance with the provisions of this Act; or
 - (b) in order to ensure consistency with any new provisions that are included in the trust deed pursuant to [section 48](#DLM226052); or
 - (ba) in the case of an old public scheme, in order to reflect the practice of the Board in relation to that scheme immediately before the transfer day (whether or not the practice was authorised by those terms and conditions or by any Act or rule of law); or
-- (c) in order to ensure consistency with any provisions that are implied in the trust deed of a registered superannuation scheme by  [sections 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), [9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), and [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989.
+- (c) in order to ensure consistency with any provisions that are implied in the trust deed of a registered superannuation scheme by [sections 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), [9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), and [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989.
 
 <details><summary>Amendment history</summary>
 
@@ -1040,7 +1084,7 @@ The Board may, in incorporating the existing terms and conditions of a scheme in
 - (a) the Board has supplied to the Minister a certificate confirming that the trust deed—
   - (i) incorporates any terms and conditions required by [section 46](#DLM226049) to be incorporated in the trust deed; and
   - (ii) does not include any provision that is additional to the existing terms and conditions, or that is different from the existing terms and conditions, other than as authorised by this Act; and
-  - (iii) complies with [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989, and does not contain any provision that is contrary to those implied by  [sections 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), [9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), and [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of that Act; and
+  - (iii) complies with [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989, and does not contain any provision that is contrary to those implied by [sections 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), [9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), and [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of that Act; and
 - (b) the Minister is satisfied—
   - (i) that, subject to [sections 5](#DLM225866), [41](#DLM226040), [42](#DLM226043), [44](#DLM226045), [50 to 56](#DLM226056), [60 to 66](#DLM226076), and [69](#DLM226091), the trust deed is fair and equitable to all members and other beneficiaries of the scheme; and
   - (ii) that any provision included in accordance with any of [sections 41](#DLM226040), [42](#DLM226043), [44](#DLM226045), [50 to 56](#DLM226056), [60 to 66](#DLM226076), and [69](#DLM226091) complies with any requirement specified in those sections.
@@ -1100,17 +1144,20 @@ The Board may, in incorporating the existing terms and conditions of a scheme in
 
 #### 53 Investments of existing schemes
 
-(1) The trust deed for each existing scheme shall provide that the property of the scheme may be invested only in the global asset trust, whether by way of debt securities or participatory securities or otherwise.
+(1) The trust deed for each existing scheme shall provide that the property of the scheme may be invested only in the global asset trust, whether by way of debt securities or managed investment products or otherwise.
 
-(2) The property of an old public scheme may be invested only in the global asset trust, whether by way of debt securities or participatory securities or otherwise.
+(2) The property of an old public scheme may be invested only in the global asset trust, whether by way of debt securities or managed investment products or otherwise.
 
 (3) This section does not prevent the Board as trustee of an existing scheme depositing money of that scheme into a bank account (which may be a bank account for 1 or more existing schemes) to the extent necessary or desirable for the operation of the scheme.
 
-(4) Nothing in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 or the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) relating to the investment of trust funds shall apply in respect of the trust deed for an existing scheme or the investment of the property of the scheme.
+(4) Nothing in the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) relating to the investment of trust funds shall apply in respect of the trust deed for an existing scheme or the investment of the property of the scheme.
 
 <details><summary>Amendment history</summary>
 
 - Section 53: substituted (with effect on 1 April 1991), on 7 November 1991 (subsection (2) applying in relation to an old public scheme only until a trust deed is executed for that scheme), by [section 8(1)](../1991/114-national-provident-fund-restructuring-amendment-act-1991.md#DLM250137) of the National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).
+- Section 53(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 53(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 53(4): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1162,15 +1209,17 @@ Notwithstanding any other Act, any trust deed prepared in respect of an existing
 
 (1) Where a trust deed is executed in respect of an existing scheme,—
 
-- (a) each of the provisions set out in [sections 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), [9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), and [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 shall be implied in the trust deed; and
+- (a) *\[Repealed\]*
 - (b) the existing scheme shall be treated, for the purposes of that Act, as a trust established by its trust deed, rather than an arrangement constituted under an Act of the Parliament of New Zealand; and
 - (c) from the date of execution of that trust deed, the terms and conditions of that scheme shall be those contained or implied in that trust deed, as amended from time to time.
 
-(2) In the application of the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) in relation to an existing scheme, the references in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) and [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of that Act to [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of that Act shall be read as references to [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of that Act.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 57: substituted (with effect on 7 September 1990), on 8 May 1992, by [section 7(1)](../1992/38-national-provident-fund-restructuring-amendment-act-1992.md#DLM261603) of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).
+- Section 57(1)(a): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 57(2): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1197,6 +1246,52 @@ Notwithstanding any other Act, any trust deed prepared in respect of an existing
 
 - (a) shall be relieved of any obligation to give the notice; and
 - (b) shall be under no liability arising from the notice not having been given.
+
+### Application of Financial Markets Conduct Act 2013
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM6344746"></a>
+
+#### 59A Application of Financial Markets Conduct Act 2013
+
+(1) The [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) applies to the global asset trust, an existing scheme, and any other scheme established under this Act (each called a **scheme** in this section) on and after the effective date for the scheme in accordance with [clause 19](../2013/69-financial-markets-conduct-act-2013.md#DLM4702397) of Schedule 4 of that Act (or any later date on which the scheme is established) as follows:
+
+- (a) the scheme must be treated, for the purposes of that Act, as a trust established and governed by a trust deed that is interpreted and administered in accordance with New Zealand law, rather than under this Act; and
+- (b) the scheme must be treated for the purposes of that Act and any other enactment as if it is registered on the register of managed investment schemes under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) as a restricted scheme that is a superannuation scheme; and
+- (c) the Board is the manager of the scheme for the purposes of that Act; and
+- (d) the following provisions of [Part 4](../2013/69-financial-markets-conduct-act-2013.md#DLM4091073) of that Act, but no other provisions of that Part, apply in respect of the scheme:
+  - (i) [section 133](../2013/69-financial-markets-conduct-act-2013.md#DLM4091123), but only in respect of the requirement under [section 127](../2013/69-financial-markets-conduct-act-2013.md#DLM4091112) that its governing document comply with the provisions of [sections 135 to 137](../2013/69-financial-markets-conduct-act-2013.md#DLM4091126) that apply to it:
+  - (ii) [sections 135](../2013/69-financial-markets-conduct-act-2013.md#DLM4091126) (other than subsection (1)(a), (d), (g), (j), and (k)) to [141](../2013/69-financial-markets-conduct-act-2013.md#DLM4091132) (governing documents), except that the documents referred to in section 141 must be lodged with the FMA rather than the Registrar:
+  - (iii) [sections 142 to 147](../2013/69-financial-markets-conduct-act-2013.md#DLM4091134), and [151](../2013/69-financial-markets-conduct-act-2013.md#DLM4091144) (manager functions and duties), but subject to paragraphs (e) and (f):
+  - (iv) [section 169](../2013/69-financial-markets-conduct-act-2013.md#DLM4091166) (actuarial examinations):
+  - (v) [section 171](../2013/69-financial-markets-conduct-act-2013.md#DLM4091169) (limits on reversion of scheme property in certain schemes to non-scheme participant contributor):
+  - (vi) [sections 178 to 181](../2013/69-financial-markets-conduct-act-2013.md#DLM4091179) (transfer of scheme participants):
+  - (vii) [section 183](../2013/69-financial-markets-conduct-act-2013.md#DLM4091190) (deferred benefits):
+  - (viii) [sections 205](../2013/69-financial-markets-conduct-act-2013.md#DLM4091224), [206](../2013/69-financial-markets-conduct-act-2013.md#DLM4091225), and [212 to 214](../2013/69-financial-markets-conduct-act-2013.md#DLM4091232) (intervention in debt securities offered under regulated offer or registered schemes):
+  - (ix) [subpart 4](../2013/69-financial-markets-conduct-act-2013.md#DLM4091238) (registers and keeping copies of documents):
+  - (x) [section 228](../2013/69-financial-markets-conduct-act-2013.md#DLM4091278), in respect of the provisions of [Part 4](../2013/69-financial-markets-conduct-act-2013.md#DLM4091073) that apply to it; and
+- (e) the duty on the manager under [section 143(1)(b)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091135) of that Act applies only after taking account of the Crown's interest as guarantor of the benefits and liabilities under the existing scheme and investment arrangements; and
+- (f) the duty under [section 144](../2013/69-financial-markets-conduct-act-2013.md#DLM4091136) of that Act is subject to [section 53](#DLM226061) of this Act.
+
+(2) On and after the effective date for an existing scheme, every reference in the trust deed of the scheme to—
+
+- (a) participatory securities must be read as a reference to managed investment products; and
+- (b) a registered superannuation scheme or a superannuation scheme registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) must be read as a reference to a retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
+
+(3) This Act continues to apply to a scheme, as if it had not been amended by the [Financial Markets (Repeals and Amendments) Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) (except in respect of this subsection and subsection (4)), until the effective date for the scheme.
+
+(4) [Schedule 4](../2013/69-financial-markets-conduct-act-2013.md#DLM4702346) of the Financial Markets Conduct Act 2013 applies to the global asset trust and an existing scheme (other than [clauses 21 to 25](../2013/69-financial-markets-conduct-act-2013.md#DLM4702401), [27](../2013/69-financial-markets-conduct-act-2013.md#DLM4702408) and [28](../2013/69-financial-markets-conduct-act-2013.md#DLM5155381), [30](../2013/69-financial-markets-conduct-act-2013.md#DLM4702411), and [31](../2013/69-financial-markets-conduct-act-2013.md#DLM4702413) of that schedule).
+
+<details><summary>Amendment history</summary>
+
+- Section 59A: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM226074"></a>
 
@@ -2628,9 +2723,15 @@ No amendment to a trust deed authorised by this Part limits or affects a judgmen
 
 (2) The trust deed for a pension scheme may contain different terms for different classes of beneficiaries.
 
-(3) Each trust deed must specify the matters required to be specified by section 7 of the Superannuation Schemes Act 1989, as appropriate.
+(3) *\[Repealed\]*
 
 (4) This section is subject to section 26 (approval of the Minister).
+
+<details><summary>Amendment history</summary>
+
+- Section 17(3): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM3696070"></a>
 
@@ -2682,9 +2783,15 @@ The provisions set out in Schedule 1 apply to a new pension scheme.
 (4) In preparing a draft amalgamation proposal, the Board must ensure that, as far as practicable, the trust deed for the new scheme to be established as a result of the amalgamation proposal—
 
 - (a) has terms that are not materially and adversely different from the terms in the trust deeds for the existing schemes concerned in so far as those terms affect any member or beneficiary of those schemes; and
-- (b) specifies the matters required to be specified by section 7 of the Superannuation Schemes Act 1989, as appropriate.
+- (b) *\[Repealed\]*
 
 (5) Subsection (4) is subject to subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 20(4)(b): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM3696074"></a>
 
@@ -2798,7 +2905,13 @@ and for whom it has a current address, a notice that explains the amendment or p
 
 (2) No consents from a member or beneficiary of an existing scheme, or from any other person or organisation, are required in relation to an amalgamation proposal or the transfer of a member or beneficiary from an existing scheme to another scheme as provided for in this Act.
 
-(3) This section applies notwithstanding the Superannuation Schemes Act 1989 or any other enactment or rule of law or a provision of a trust deed for an existing scheme.
+(3) This section applies notwithstanding any enactment or rule of law or a provision of a trust deed for an existing scheme.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(3): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM3696084"></a>
 
@@ -2818,9 +2931,16 @@ A certificate required by this Act to be given by the Board to the Minister on a
 
 #### 30 Act to prevail over other laws
 
-(1) This Act has effect notwithstanding any provision of the principal Act, the Superannuation Schemes Act 1989, or any other enactment or rule of law.
+(1) This Act has effect notwithstanding any provision of the principal Act or any other enactment or rule of law.
 
-(2) A provision included in a trust deed or in an amalgamation proposal under this Act has effect, and may be implemented at any time by the Board, notwithstanding any provision of the principal Act, the Superannuation Schemes Act 1989, or any other enactment or rule of law.
+(2) A provision included in a trust deed or in an amalgamation proposal under this Act has effect, and may be implemented at any time by the Board, notwithstanding any provision of the principal Act or any other enactment or rule of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 30(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM3696087"></a>
 
@@ -2858,7 +2978,13 @@ A pension scheme is deemed to consist of a trust fund for the purposes of—
 
 - (a) the definition of unclaimed money in section 2 of the principal Act; and
 - (b) sections 18, 31, 32, 51, and 64 of the principal Act; and
-- (c) paragraph (h) of the definition of unit trust in section 2 of the Unit Trusts Act 1960.
+- (c) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3(c): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM3696637"></a>
 
@@ -3003,13 +3129,15 @@ This is a reprint of the National Provident Fund Restructuring Act 1990 that inc
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
