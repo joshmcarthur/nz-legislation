@@ -10,7 +10,9 @@ gazetted: "2010-11-25"
 
 # Financial Service Providers (Exemptions) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/423/en/2010-11-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/423/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2014
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 22nd day of November 2010
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 44(1)(ab)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109552) and [79(1)(a)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109605) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Commerce in accordance with [section 44(1A)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109552) of that Act, and on the recommendation of the Minister of Consumer Affairs in accordance with [section 79(1A)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109605) of that Act, makes the following regulations.
 
@@ -83,10 +91,18 @@ A director of a promoter of securities is exempt from the application of the Act
 
 (1) A body corporate is exempt from the application of the Act in respect of a relevant service provided to—
 
-- (a) a related body corporate; or
+- (a) a related entity; or
 - (b) a limited partnership if the body corporate and the general partner are related bodies corporate.
 
-(2) In this regulation, a body corporate is **related** to another body corporate if it is related to it within the meaning of [section 5B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988.
+(2) In this regulation, a body corporate is **related** to an entity or another body corporate if it is related to it within the meaning of [section 12(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090933) of the Financial Markets Conduct Act 2013, where, if subclause (1)(a) applies, a reference to “another body corporate” is taken to be a reference to “an entity”.
+
+(3) In this regulation, **entity** has the meaning given in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: replaced, on 1 December 2014, by [regulation 4](../2014/336-financial-service-providers-exemptions-amendment-regulations-2014.md#DLM6286508) of the Financial Service Providers (Exemptions) Amendment Regulations 2014 (LI 2014/336).
+
+</details>
 
 <a id="DLM3362949"></a>
 
@@ -106,7 +122,7 @@ A director of a promoter of securities is exempt from the application of the Act
 - (a) the individual adviser is registered; and
 - (b) the sole adviser practice's name or trading name is stated on the register as the individual adviser's trading name or principal; and
 - (c) the sole adviser practice provides only the types of financial services for which the individual adviser is registered; and
-- (d) the sole adviser practice is a member of an approved dispute resolution scheme or the reserve scheme (if section 48 would have applied to the sole adviser practice if it were not exempted from the Act by this regulation).
+- (d) the sole adviser practice is a member of an approved dispute resolution scheme or the reserve scheme (if [section 48](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1585427) would have applied to the sole adviser practice if it were not exempted from the Act by this regulation).
 
 <a id="DLM3362952"></a>
 
@@ -193,6 +209,23 @@ The New Zealand Police is exempt from the application of the Act.
 - (a) to the board of trustees of the National Provident Fund, to the Government Superannuation Fund Authority, or to any other Crown organisation; or
 - (b) on behalf of any person in paragraph (a) (unless that person is not itself exempt from the application of the Act in respect of those services).
 
+<a id="DLM6344110"></a>
+
+#### 14A Exemption for The Tindall Foundation
+
+(1) The Tindall Foundation is exempt from the application of the Act in respect of a financial service referred to in [section 5(e)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act.
+
+(2) However, the exemption applies only if The Tindall Foundation—
+
+- (a) is exempted from the application of all of the provisions of the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700); and
+- (b) does not provide credit under a consumer credit contract (as defined in [section 11](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212749) of the Credit Contracts and Consumer Finance Act 2003).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14A: inserted, on 1 December 2014, by [regulation 5](../2014/336-financial-service-providers-exemptions-amendment-regulations-2014.md#DLM6286512) of the Financial Service Providers (Exemptions) Amendment Regulations 2014 (LI 2014/336).
+
+</details>
+
 <a id="DLM3362961"></a>
 
 ## Part 2 Exemption from obligation to be member of dispute resolution scheme
@@ -214,33 +247,24 @@ The New Zealand Police is exempt from the application of the Act.
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3362965"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 December 2010, provide various exemptions from the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) (the **Act**).
-
-The Act applies to persons who are in the business of providing a financial service. Those persons are required to register under the Act and, as a qualification for registration, be a member of an approved dispute resolution scheme or the reserve scheme if required by [section 48](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1585427) of the Act.
-
-*Part 1* of these regulations exempts specified classes of persons from the application of the Act (and so from the requirement to register as a financial service provider). In brief, the exemptions are for—
-
-- directors of promoters participating in offers of securities to the public:
-- financial services provided between related bodies corporate (including financial services provided to a limited partnership if the general partner and the service provider are related bodies corporate):
-- sole adviser practices (which are bodies corporate for which there is only 1 individual financial adviser who is also the only director, or 1 of only 2 directors, of that body corporate) if the relevant individual adviser is registered as a financial service provider. The sole adviser practice still needs to be a member of an approved dispute resolution scheme or the reserve scheme as a condition of the exemption:
-- individual trustees of a trust and superannuation trustees of a superannuation scheme if the trustees are collectively registered as an unincorporated body. In some cases, the Act may otherwise require trustees of a trust to individually register (rather than register collectively as an unincorporated body):
-- loyalty schemes. In some cases, the Act may otherwise apply to a person who carries on a business of providing a loyalty scheme that constitutes a means of payment. Loyalty schemes are schemes operated to encourage the purchase of goods or services from a business. For a payment facility issued under a loyalty scheme to be exempt, the customer must not be able to withdraw cash from the facility and the scheme must be for goods or services from a non-financial service business:
-- gift facilities, such as gift vouchers and cards. In some cases, the Act may otherwise apply to a person who carries on a business of providing a gift facility that constitutes a means of payment. To be exempt, the facility must be marketed solely as a gift product, the facility must be for goods or services from a non-financial service business, the facility must not be re-loadable, and the customer must not be able to withdraw cash from the facility:
-- credit provided by retailers or other non-financial service businesses on an interim basis (that is, until the credit contract is assigned to another provider within 1 working day):
-- Lloyd's underwriters (but in this case, the underwriting members of Lloyd's are required to be, either individually or collectively, members of an approved dispute resolution scheme or the reserve scheme):
-- individual members of angel organisations (which are organisations directed at facilitating the provision of capital from investor members to innovative or start-up businesses) advising other members. There is likely to be other angel or venture capital investing to which the Act does not apply and so this exemption is directed at a limited range of cases only:
-- the New Zealand Police, the National Provident Fund, and Annuitas Management Limited.
-
-*Part 2* of the regulations exempts non-cash payment facilities (such as Snapper cards and taxi chit services), if they are conducted on a relatively small scale, from the obligation to be a member of an approved dispute resolution scheme or the reserve scheme. For a facility to be exempt, the maximum amount available for payments under the facility must be $1,000 for individuals (unless they are not using it for personal, domestic, or household uses) and $15,000 in other cases. The total maximum amount that may be available for payments by all users of the facility at any one time is $15 million.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 25 November 2010.
 
-These regulations are administered by the Ministry of Economic Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Service Providers (Exemptions) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Financial Service Providers (Exemptions) Amendment Regulations 2014](../2014/336-financial-service-providers-exemptions-amendment-regulations-2014.md#DLM6286517) (LI 2014/336)
