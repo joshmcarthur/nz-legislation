@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 4 August 1908
 
@@ -878,7 +878,7 @@ The Governor-General in Council may from time to time appoint special sittings o
 - (b) applications to the court under the [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276):
 - (c) appeals against determinations of the Commerce Commission:
 - (d) proceedings under any of the provisions of [sections 80](../1986/5-commerce-act-1986.md#DLM89442), [81](../1986/5-commerce-act-1986.md#DLM89466), [82](../1986/5-commerce-act-1986.md#DLM89467), and [89](../1986/5-commerce-act-1986.md#DLM89495) of the Commerce Act 1986:
-- (e) cases stated by the Financial Markets Authority, and civil proceedings under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md):
+- (e) cases stated by the Financial Markets Authority, and civil proceedings under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
 - (f) the following proceedings in relation to companies registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
   - (i) applications for directions by liquidators and receivers:
   - (ii) defended applications under [section 174](../1993/105-companies-act-1993.md#DLM320835) of the Companies Act 1993:
@@ -902,8 +902,8 @@ The Governor-General in Council may from time to time appoint special sittings o
 
 - Section 24B: inserted, on 6 November 1986, by section 4 of the Judicature Amendment Act 1986 (1986 No 93).
 - Section 24B(1)(b): amended, on 1 July 1997, pursuant to [section 20](../1996/99-arbitration-act-1996.md#DLM405710) of the Arbitration Act 1996 (1996 No 99).
+- Section 24B(1)(e): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 24B(1)(e): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 24B(1)(e): amended, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Section 24B(1)(f): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 24B(2): replaced, on 10 July 1987, by section 2 of the Judicature Amendment Act (No 2) 1987 (1987 No 147).
 
@@ -1172,12 +1172,13 @@ Notwithstanding anything in [section 19A](#DLM145752), no proceeding entered on 
 
 #### 26G Superannuation or retiring allowances of Associate Judges
 
-For the purpose of providing a superannuation fund or retiring allowance for persons appointed as Associate Judges, sums by way of subsidy or contribution may from time to time be paid under [Part 5B](../1956/47-superannuation-act-1956.md#DLM447512) of the Government Superannuation Fund Act 1956 or to any registered superannuation scheme in accordance with a determination of the Remuneration Authority.
+For the purpose of providing a superannuation fund or retiring allowance for persons appointed as Associate Judges, sums by way of subsidy or contribution may from time to time be paid under [Part 5B](../1956/47-superannuation-act-1956.md#DLM447512) of the Government Superannuation Fund Act 1956 or to any retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) in accordance with a determination of the Remuneration Authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 26G: replaced, on 4 June 1998, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
 - Section 26G heading: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26G: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 26G: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 26G: amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
@@ -30146,6 +30147,8 @@ Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-a
 
 [High Court Amendment Rules (No 3) 2013](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618660) (SR 2013/425)
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
+
 [High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502035) (SR 2013/351)
 
 [High Court Amendment Rules (No 2) 2013](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192044) (SR 2013/214)
@@ -30205,8 +30208,6 @@ Court Martial Act 2007 (2007 No 101): [section 87](../2007/101-court-martial-act
 Insolvency (Cross-border) Act 2006 (2006 No 57): [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
-
-Securities Markets Amendment Act 2006 (2006 No 47): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md)
 
 [Judicature Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) (2006 No 16)
 
