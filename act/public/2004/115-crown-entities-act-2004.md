@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 21 December 2004
 
@@ -369,7 +369,7 @@ This Act binds the Crown.
 - (c) employees and compliance with the requirements of being a good employer and providing equal employment opportunities:
 - (d) how Crown entities deal with third parties.
 
-(3) [Part 4](#DLM330504) deals with the accountability of Crown entities to Parliament and the Crown, and sets out rules on planning, financial statements, reporting, acquisition of securities, borrowing, derivatives, payment of net surpluses to the Crown, capital charges, and taxation.
+(3) [Part 4](#DLM330504) deals with the accountability of Crown entities to Parliament and the Crown, and sets out rules on planning, financial statements, reporting, acquisition of financial products, borrowing, payment of net surpluses to the Crown, capital charges, and taxation.
 
 (4) [Part 5](#DLM330584) contains miscellaneous, transitional, and savings provisions.
 
@@ -380,6 +380,12 @@ This Act binds the Crown.
 (7) [Schedule 5](#DLM1992925) sets out the board procedure for statutory entities (other than corporations sole).
 
 (8) Subsections (1) to (7) are only a guide to the general scheme and effect of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(3): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM329924"></a>
 
@@ -523,8 +529,8 @@ In [sections 15 to 23](#DLM329929), unless the context otherwise requires,—
 
 - (a) means an act that a natural person of full age and capacity can do (whether or not the act is something that is also authorised by an Act); and
 - (b) includes entry into a contract for, or relating to,—
-  - (i) acquisition of securities or borrowing:
-  - (ii) a derivative transaction:
+  - (i) acquisition of financial products or borrowing:
+  - (ii) *\[Repealed\]*
   - (iii) the purchase, leasing, or sale of, or other dealings with, property:
   - (iv) the employment, or engagement of the services, of a person
 
@@ -532,6 +538,13 @@ In [sections 15 to 23](#DLM329929), unless the context otherwise requires,—
 
 - (a) means the other party to the transaction, if the act of the statutory entity is a transaction; and
 - (b) includes a person who has acquired property, rights, or interests from a statutory entity.
+
+<details><summary>Amendment history</summary>
+
+- Section 24 **natural person act** paragraph (b)(i): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 24 **natural person act** paragraph (b)(ii): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 ### Role and accountability of members
 
@@ -666,7 +679,7 @@ The role of the monitor is, in relation to the monitored statutory entity,—
 (2) The following persons are disqualified from being members:
 
 - (a) a person who is an undischarged bankrupt:
-- (b) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
+- (b) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
 - (c) a person who is subject to a property order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
 - (d) a person in respect of whom a personal order has been made under that Act that reflects adversely on the person's—
   - (i) competence to manage his or her own affairs in relation to his or her property; or
@@ -680,6 +693,7 @@ The role of the monitor is, in relation to the monitored statutory entity,—
 <details><summary>Amendment history</summary>
 
 - Section 30(2)(b): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 30(2)(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2291,14 +2305,19 @@ The address for service in respect of a statutory entity is the address of the h
 - (b) its Crown entity subsidiaries, other than multi-parent subsidiaries; and
 - (c) any entity that is its subsidiary for the purpose of any financial reporting standard that applies to the Crown entity under generally accepted accounting practice
 
-**debt security** has the meaning set out in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
+**debt security** has the same meaning as in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013
 
-**derivative transaction** means—
+**derivative**—
 
-- (a) a transaction that is a rate swap transaction, swap option, basis swap, forward rate transaction, interest rate option, foreign exchange transaction, cap transaction, floor transaction, collar transaction, currency swap transaction, cross-currency rate swap transaction, currency option, commodity swap, commodity option, equity or equity index swap, equity or equity index option, bond option, credit protection transaction, credit swap, credit default swap, credit default option, total return swap, credit spread transaction, forward purchase or sale of a security, or commodity or other financial instrument or interest (including an agreement or option that relates to any of these transactions); or
-- (b) a transaction that is similar to any transaction referred to in paragraph (a) that—
-  - (i) is currently, or in the future becomes, recurrently entered into in the financial markets; and
-  - (ii) is a forward, swap, future, option, or other derivative on 1 or more rates, currencies, commodities, equity securities or other equity instruments, debt securities or other debt instruments, economic indices or measures of economic risk or value, environmental or climatic variable, or other benchmarks against which payments or deliveries are to be made
+- (a) has the same meaning as in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013; and
+- (b) includes a foreign exchange transaction
+
+**financial product** means any of the following:
+
+- (a) an equity security (within the meaning given in the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503)):
+- (b) a debt security:
+- (c) a managed investment product within the meaning of that Act (except a managed investment product in a superannuation scheme, a workplace savings scheme, or a KiwiSaver scheme):
+- (d) a derivative
 
 **financial year** means,—
 
@@ -2333,8 +2352,6 @@ The address for service in respect of a statutory entity is the address of the h
 - (b) that is directly funded (in whole or in part) by the Crown in accordance with an appropriation for the purpose, or by grants distributed under any Act, or by levies, fees, or charges prescribed by or under any Act; and
 - (c) that is not exempted for that financial year under [section 149F](#DLM6176678)
 
-**security** has the meaning set out in [section 2D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 except that it does not include the things referred to in subsection (1)(d) to (f) of that section
-
 **working day** has the meaning set out in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989.
 
 (2) Any term or expression that is defined in the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) and used, but not defined, in this Part has the same meaning as in the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
@@ -2342,10 +2359,15 @@ The address for service in respect of a statutory entity is the address of the h
 <details><summary>Amendment history</summary>
 
 - Section 136(1) **Crown entity group** paragraph (b): replaced, on 1 July 2014, by [section 47(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326983) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 136(1) **debt security**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 136(1) **derivative**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 136(1) **derivative transaction**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 136(1) **financial product**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 136(1) **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 136(1) **next Budget day**: inserted, on 1 July 2014, by [section 47(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326983) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 136(1) **pre-Budget period**: inserted, on 1 July 2014, by [section 47(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326983) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 136(1) **reportable class of outputs**: inserted, on 1 July 2014, by [section 47(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326983) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 136(1) **security**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -3363,17 +3385,29 @@ The statement of responsibility must—
 
 1989 No 44 [s 24](../1989/44-public-finance-act-1989.md#DLM161643)
 
-### Acquisition of securities, borrowing, guarantees, indemnities, and derivative transactions
+### Acquisition of financial products, borrowing, guarantees, indemnities, and derivatives
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM330564"></a>
 
-#### 159 Application of acquisition of securities, borrowing, guarantees, indemnities, and derivative transactions rules
+#### 159 Application of acquisition of financial products, borrowing, guarantees, indemnities, and derivatives rules
 
 [Sections 160 to 164](#DLM330565) apply on and after 1 April 2005.
 
+<details><summary>Amendment history</summary>
+
+- Section 159 heading: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
 <a id="DLM330565"></a>
 
-#### 160 Further provision relating to acquisition of securities, borrowing, guarantees, indemnities, and derivative transactions rules
+#### 160 Further provision relating to acquisition of financial products, borrowing, guarantees, indemnities, and derivatives rules
 
 (1) [Sections 161 to 164](#DLM330566) apply subject to—
 
@@ -3386,19 +3420,36 @@ The statement of responsibility must—
 
 (3) The Minister of Finance must notify in the *Gazette* an approval given under subsection (1)(b).
 
+<details><summary>Amendment history</summary>
+
+- Section 160 heading: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
 <a id="DLM330566"></a>
 
-#### 161 Restrictions on acquisition of securities
+#### 161 Restrictions on acquisition of financial products
 
-(1) A Crown entity must not acquire securities other than—
+(1) A Crown entity must not acquire financial products other than—
 
 - (a) a debt security denominated in New Zealand dollars that is issued by a registered bank, or by any other entity, that satisfies a credit-rating test that is specified in either regulations made under this Part or a notice in the *Gazette* published by the Minister of Finance:
 - (b) a public security:
 - (c) as provided in [section 160](#DLM330565).
 
-(2) This section does not apply to any money, security, or credit balance in a bank account held by a Crown entity on trust for any purpose or for another person.
+(2) This section does not apply to any money, financial product, or credit balance in a bank account held by a Crown entity on trust for any purpose or for another person.
+
+(2A) This section does not apply to derivatives.
 
 (3) This section does not prohibit a Crown entity from acquiring subsidiaries or shares if [section 96](#DLM330341) or, as the case may be, [section 100](#DLM330345) allows the acquisition.
+
+<details><summary>Amendment history</summary>
+
+- Section 161 heading: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 161(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 161(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 161(2A): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM330567"></a>
 
@@ -3432,7 +3483,13 @@ A Crown entity must not borrow from any person, or amend the terms of any borrow
 
 #### 164 Restrictions on use of derivatives
 
-A Crown entity must not enter into a derivative transaction, or amend the terms of that transaction, other than as provided in [section 160](#DLM330565).
+A Crown entity must not enter into an agreement constituting a derivative, or amend the terms of that agreement, other than as provided in [section 160](#DLM330565).
+
+<details><summary>Amendment history</summary>
+
+- Section 164: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 ### Miscellaneous
 
@@ -3568,18 +3625,26 @@ A responsible Minister may set standards, terms, and conditions in respect of an
 
 - (a) requiring Crown entities to include information in a statement of intent or annual report that is additional to the information required by this Act:
 - (b) providing for the establishment, maintenance, and operation of bank accounts by Crown entities:
-- (c) prescribing the nature and extent of the acquisition of securities that may be undertaken by Crown entities, the securities that Crown entities may acquire, and any other matters relating to the acquisition:
+- (c) prescribing the nature and extent of the acquisition of financial products that may be undertaken by Crown entities, the financial products that Crown entities may acquire, the persons with whom a Crown entity may enter into agreements that constitute financial products, and any other matters relating to the acquisition of financial products or entering into those agreements:
 - (d) prescribing the nature and extent of borrowing that may be undertaken by Crown entities, the persons from whom a Crown entity may borrow, and any other matters relating to borrowing by Crown entities:
 - (e) authorising the giving of any guarantees or indemnities:
-- (f) prescribing the nature and extent of derivative transactions that may be entered into by Crown entities, the persons with whom a Crown entity may enter into those transactions, and any other matters relating to those transactions in respect of Crown entities:
+- (f) *\[Repealed\]*
 - (g) specifying credit-rating tests for the purpose of this Part:
 - (h) prescribing capital charge rules for the purposes of [section 166](#DLM330572), including (without limitation) the amount of a capital charge or the method of calculating the amount of a capital charge, the procedures for notifying a statutory entity of the capital charge payable, the frequency of its payment, how the assets of a statutory entity must be valued in calculating the capital charge, and the cost-of-capital rate or formula for determining the cost-of-capital rate for a statutory entity:
-- (i) amending [Schedule 1](#DLM331113) or [Schedule 2](#DLM331125) to remove or add any exemptions from the acquisition of securities, borrowing, guarantees, or derivatives rules in [sections 161 to 164](#DLM330566):
+- (i) amending [Schedule 1](#DLM331113) or [Schedule 2](#DLM331125) to remove or add any exemptions from the acquisition of financial products, borrowing, guarantees, or derivatives rules in [sections 161 to 164](#DLM330566):
 - (j) amending [Schedule 1](#DLM331113) or [Schedule 2](#DLM331125) to add any exemption from the requirement to pay a net surplus to the Crown in [section 165](#DLM330571):
 - (k) prescribing offences in respect of the contravention of any regulations made under this Act, and prescribing penalties not exceeding $2,000 in respect of those offences:
 - (l) providing for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect.
 
 (2) The regulations in subsection (1) may be made in respect of all or any Crown entities or categories or types of Crown entities.
+
+<details><summary>Amendment history</summary>
+
+- Section 173(1)(c): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 173(1)(f): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 173(1)(i): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM330581"></a>
 
@@ -3933,7 +3998,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 
 ### Part 1 Crown agents
 
-| **Name** | **Exemption from acquisition of securities, borrowing, guarantee, and derivative rules**<br>[s 161](#DLM330566) | [s 162](#DLM330567) | [s 163](#DLM330568) | [s 164](#DLM330569) | **Exemption from [section 165](#DLM330571) (net surplus payable to Crown)** |
+| **Name** | **Exemption from acquisition of financial products, borrowing, guarantee, and derivative rules**<br>[s 161](#DLM330566) | [s 162](#DLM330567) | [s 163](#DLM330568) | [s 164](#DLM330569) | **Exemption from [section 165](#DLM330571) (net surplus payable to Crown)** |
 | --- | --- | --- | --- | --- | --- |
 | Accident Compensation Corporation | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
 | Callaghan Innovation | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
@@ -3966,6 +4031,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1 table heading: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 Part 1 Callaghan Innovation: inserted, on 1 February 2013, by [section 21](../2012/94-callaghan-innovation-act-2012.md#DLM4732765) of the Callaghan Innovation Act 2012 (2012 No 94).
 - Schedule 1 Part 1 Career Services: repealed, on 30 August 2011, by [section 47(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Schedule 1 Part 1 Careers New Zealand: inserted, on 30 August 2011, by [section 47(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
@@ -3993,7 +4059,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 
 ### Part 2 Autonomous Crown entities
 
-| **Name** | **Exemption from acquisition of securities, borrowing, guarantee, and derivative rules**<br>[s 161](#DLM330566) | [s 162](#DLM330567) | [s 163](#DLM330568) | [s 164](#DLM330569) | **Exemption from [section 165](#DLM330571) (net surplus payable to Crown)** |
+| **Name** | **Exemption from acquisition of financial products, borrowing, guarantee, and derivative rules**<br>[s 161](#DLM330566) | [s 162](#DLM330567) | [s 163](#DLM330568) | [s 164](#DLM330569) | **Exemption from [section 165](#DLM330571) (net surplus payable to Crown)** |
 | --- | --- | --- | --- | --- | --- |
 | Arts Council of New Zealand Toi Aotearoa |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
 | Broadcasting Commission |  |  |  |  |  |
@@ -4016,6 +4082,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2 table heading: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 Part 2 Alcohol Advisory Council of New Zealand: repealed, on 1 July 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Schedule 1 Part 2 Charities Commission: repealed, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Schedule 1 Part 2 Environmental Risk Management Authority: repealed, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
@@ -4030,7 +4097,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 
 ### Part 3 Independent Crown entities
 
-| **Name** | **Exemption from acquisition of securities, borrowing, guarantee, and derivative rules**<br>[s 161](#DLM330566) | [s 162](#DLM330567) | [s 163](#DLM330568) | [s 164](#DLM330569) | **Exemption from [section 165](#DLM330571) (net surplus payable to Crown)** |
+| **Name** | **Exemption from acquisition of financial products, borrowing, guarantee, and derivative rules**<br>[s 161](#DLM330566) | [s 162](#DLM330567) | [s 163](#DLM330568) | [s 164](#DLM330569) | **Exemption from [section 165](#DLM330571) (net surplus payable to Crown)** |
 | --- | --- | --- | --- | --- | --- |
 | Broadcasting Standards Authority |  |  |  |  |  |
 | Children's Commissioner |  |  |  |  |  |
@@ -4052,6 +4119,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 3 table heading: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 Part 3 Accounting Standards Review Board: repealed, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Schedule 1 Part 3 Drug Free Sport New Zealand: inserted, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
 - Schedule 1 Part 3 Electricity Authority: inserted, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
@@ -4075,7 +4143,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 
 Note: A tick alongside the name of a Crown entity company means that the Crown entity company is granted an exemption from the section of this Act that appears above the tick.
 
-| **Name** | **Exemption from acquisition of securities, borrowing, guarantee, and derivative rules**<br>[s 161](#DLM330566) | [s 162](#DLM330567) | [s 163](#DLM330568) | [s 164](#DLM330569) | **Exemption from [section 165](#DLM330571) (net surplus payable to Crown)** |
+| **Name** | **Exemption from acquisition of financial products, borrowing, guarantee, and derivative rules**<br>[s 161](#DLM330566) | [s 162](#DLM330567) | [s 163](#DLM330568) | [s 164](#DLM330569) | **Exemption from [section 165](#DLM330571) (net surplus payable to Crown)** |
 | --- | --- | --- | --- | --- | --- |
 | Crown Irrigation Investments Limited | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |  |  |  |  |
 | Crown Research Institutes | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |
@@ -4085,6 +4153,7 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 table heading: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 2: amended, on 8 August 2013, by [clause 3](../../../secondary-legislation/pco-drafted/2013/290-crown-entities-crown-irrigation-investments-limited-order-2013.md#DLM5314106) of the Crown Entities (Crown Irrigation Investments Limited) Order 2013 (SR 2013/290).
 - Schedule 2: amended, on 24 December 2009, by [clause 3](../../../secondary-legislation/pco-drafted/2009/353-crown-entities-new-zealand-fast-forward-fund-limited-order-2009.md#DLM2540010) of the Crown Entities (New Zealand Fast Forward Fund Limited) Order 2009 (SR 2009/353).
 
@@ -4116,8 +4185,8 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 | [Section 155](#DLM330557), with the variation specified in [section 87(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 | Statement of responsibility for financial statements |
 | [Section 157](#DLM330559) | Variation of reporting requirements of multi-parent subsidiaries |
 | [Section 158](#DLM330562) | Bank accounts |
-| [Section 159](#DLM330564) | Application of acquisition of securities, borrowing, guarantees, indemnities, and derivative transactions rules |
-| [Sections 160 to 164](#DLM330565) | Restrictions on acquisition of securities, borrowing, guarantees, indemnities, and derivative transactions |
+| [Section 159](#DLM330564) | Application of acquisition of financial products, borrowing, guarantees, indemnities, and derivatives rules |
+| [Sections 160 to 164](#DLM330565) | Restrictions on acquisition of financial products, borrowing, guarantees, indemnities, and derivatives |
 | [Section 167](#DLM330573) | Gifts |
 | [Section 168(1) and (2)](#DLM330574), except that the reference to [section 154](#DLM330556) must be read as a reference to [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 | Accounting records |
 | [Section 173](#DLM330580) | Regulations |
@@ -4129,6 +4198,7 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 3: amended, on 18 July 2013, by [section 40](../2013/51-crown-entities-amendment-act-2013.md#DLM5326975) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
@@ -4833,6 +4903,8 @@ Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [sect
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 [Crown Entities Amendment Act 2013](../2013/51-crown-entities-amendment-act-2013.md#DLM5326902) (2013 No 51)
 
