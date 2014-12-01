@@ -9,9 +9,9 @@ assent: "2003-05-07"
 
 # Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/21/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/21/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 7 May 2003
 
@@ -898,7 +898,7 @@ The statement of intent must identify and state the matters on which the Service
 - (a) consider any comments; and
 - (b) provide a second draft to the responsible Ministers and the chairperson of Te Pūtahi Paoho.
 
-(4) When the responsible Ministers, the chairperson of Te Pūtahi Paoho, and the board have agreed on the text of the draft statement of intent in the course of the process under this clause,—
+(4) When the responsible Ministers, the chairperson of Te Pūtahi Paoho, and the board have agreed on the text of the draft statement of intent in the course of the process under this section,—
 
 - (a) the responsible Ministers and chairperson of Te Pūtahi Paoho must sign and date the agreed statement of intent; and
 - (b) the chairperson of the board, on behalf of the board, must also sign the statement of intent.
@@ -1081,7 +1081,7 @@ The purpose of an output agreement is—
 
 #### 43 Financial report
 
-(1) The board must, not later that 90 days after the end of the financial year, prepare and send to the Auditor-General the financial report—
+(1) The board must, no later that 90 days after the end of the financial year, prepare and send to the Auditor-General the financial report—
 
 - (a) containing the information required by [section 41(1)(c)](#DLM194515); and
 - (b) signed and dated by the chairperson on behalf of the board.
@@ -1347,7 +1347,7 @@ Except as provided in this Act, Te Pūtahi Paoho may regulate its own procedure.
 
 (1) Te Pūtahi Paoho must elect one of its members as its chairperson and another member as its deputy chairperson.
 
-(2) The chairperson of Te Pūtahi Paoho (and the deputy chairperson, when acting as the chairperson) must at all times, act with the authority of Te Pūtahi Paoho and in accordance with its directions.
+(2) The chairperson of Te Pūtahi Paoho (and the deputy chairperson, when acting as the chairperson) must at all times act with the authority of Te Pūtahi Paoho and in accordance with its directions.
 
 (3) The deputy chairperson, when acting as the chairperson, has and may exercise all the powers, and perform the functions and duties, of the chairperson.
 
@@ -1576,7 +1576,7 @@ Each party to a dispute, and every representative of a party allowed by the medi
 
 (1) A mediator must be paid remuneration (by way of fees and allowances) as agreed to by the parties to the dispute.
 
-(2) If the parties to a dispute cannot agree on the mediator's remuneration, the President of the Arbitrators' and Mediators' Institute of New Zealand Incorporated (or a person authorised by the President to do so), as the case may be, must—
+(2) If the parties to a dispute cannot agree on the mediator's remuneration, the President of the Arbitrators' and Mediators' Institute of New Zealand Incorporated or a person authorised by the President to do so, as the case may be, must—
 
 - (a) fix an amount or several amounts that must be paid to the mediator as remuneration; and
 - (b) specify the amount (if any) that each party must pay.
@@ -1631,7 +1631,7 @@ The criteria of governance experience and key competencies that must be taken in
 (2) The following persons are disqualified from being a director:
 
 - (a) a person who is an undischarged bankrupt:
-- (b) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
+- (b) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
 - (c) a person who is subject to a property order made under [section 10](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583), [section 11](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126585), [section 12](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587), [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009), or [section 31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988, or whose property is managed by a trustee corporation under [section 32](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) of that Act:
 - (d) a person who has been convicted of an offence punishable by imprisonment for a term of 2 years or more, or who has been sentenced to imprisonment for any other offence, unless that person has obtained a pardon or served the sentence or otherwise suffered the penalty imposed on the person:
 - (e) a person who has failed to disclose all interests in accordance with [clause 4(4)(a)](#DLM194901).
@@ -1639,6 +1639,7 @@ The criteria of governance experience and key competencies that must be taken in
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 2(2)(b): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Schedule 2 clause 2(2)(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2362,7 +2363,7 @@ The Service must, if it employs personnel,—
 - (g) recognition of the employment requirements of women and ethnic or minority groups; and
 - (h) recognition of the employment requirements of persons with disabilities.
 
-(2) For the purposes of the Act an **equal employment opportunities programme** is a programme aimed at identifying and eliminating all aspects of policies, procedures and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or group of persons.
+(2) For the purposes of the Act, an **equal employment opportunities programme** is a programme aimed at identifying and eliminating all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or group of persons.
 
 <details><summary>Amendment history</summary>
 
@@ -2389,6 +2390,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 [Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662100) (2013 No 99)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
