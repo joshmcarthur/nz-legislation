@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Real Estate Agents (Duties of Licensees) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/281-real-estate-agents-duties-of-licensees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/281-real-estate-agents-duties-of-licensees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/281-real-estate-agents-duties-of-licensees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/281/en/2014-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/281-real-estate-agents-duties-of-licensees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/281-real-estate-agents-duties-of-licensees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/281-real-estate-agents-duties-of-licensees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/281/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2014
+**Version as at:** 1 December 2014
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -166,7 +166,7 @@ A **related person** is defined in [section 137](../../../act/public/2008/66-rea
 - (f) a child, grandchild, brother, sister, nephew, or niece of the licensee or of any person referred to in paragraph (d) or (e):
 - (g) any other child who is being, or is to be, cared for on a continuous basis by the licensee or any person referred to in paragraph (d) or (e):
 - (h) a grandparent, parent, uncle, or aunt of the licensee or of any person referred to in paragraph (d) or (e):
-- (i) an entity that has an interest in the licensee or an entity (not being an entity listed on the New Zealand Stock Exchange) in which the licensee has an interest.
+- (i) an entity that has an interest in the licensee or an entity in which the licensee has an interest (except where either interest is in quoted financial products within the meanings given for those terms in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
 
 ###### (Back page)
 
@@ -222,6 +222,7 @@ Signature(s):
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 2: amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule form 2: amended, on 31 July 2014, by [regulation 4](../2014/195-real-estate-agents-duties-of-licensees-amendment-regulations-2014.md#DLM6152338) of the Real Estate Agents (Duties of Licensees) Amendment Regulations 2014 (LI 2014/195).
 
 </details>
@@ -249,3 +250,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Real Estate Agents (Duties of Licensees) Amendment Regulations 2014](../2014/195-real-estate-agents-duties-of-licensees-amendment-regulations-2014.md#DLM6152331) (LI 2014/195)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
