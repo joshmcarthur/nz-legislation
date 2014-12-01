@@ -9,11 +9,21 @@ assent: "1997-07-28"
 
 # Securities Amendment Act (No 2) 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/54-securities-amendment-act-no-2-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/54-securities-amendment-act-no-2-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/54-securities-amendment-act-no-2-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/54/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/54-securities-amendment-act-no-2-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/54-securities-amendment-act-no-2-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/54-securities-amendment-act-no-2-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/54/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2014
 
 **Assent:** 28 July 1997
 
-This Act is administered in the Ministry of Commerce
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Securities Amendment Act (No 2) 1997: repealed, on 1 December 2014, pursuant to [section 4(1)(a)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 An Act to amend the Securities Act 1978
 
@@ -129,3 +139,17 @@ Section [47(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 > (2) Without limiting subsection (1), a contract referred to in that subsection is not a gaming or wagering contract for the purposes of any enactment or rule of law.
 >
 > (3) A contravention of this Part does not affect the validity or enforceability of a contract referred to in subsection (1).
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Securities Amendment Act (No 2) 1997 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 4(1)(a)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110)
