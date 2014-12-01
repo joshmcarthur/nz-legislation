@@ -2,6 +2,7 @@
 title: "Superannuation Schemes (Fees) Amendment Regulations 2001"
 work: "secondary-legislation/pco-drafted/2001/358"
 number: "SR 2001/358"
+made: "2001-11-26"
 gazetted: "2001-11-29"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2001-11-29"
 
 # Superannuation Schemes (Fees) Amendment Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/358-superannuation-schemes-fees-amendment-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/358-superannuation-schemes-fees-amendment-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/358-superannuation-schemes-fees-amendment-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/358/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/358-superannuation-schemes-fees-amendment-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/358-superannuation-schemes-fees-amendment-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/358-superannuation-schemes-fees-amendment-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/358/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Economic Development.
+**Version as at:** 1 December 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Superannuation Schemes (Fees) Amendment Regulations 2001: revoked, on 1 December 2014, pursuant to [section 5(p)](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561111) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 Pursuant to section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -78,6 +89,20 @@ Clerk of the Executive Council.
 
 These regulations, which come into force on 1 January 2002, amend the fees payable to the Government Actuary in respect of registered superannuation schemes and miscellaneous matters.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 29 November 2001.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Superannuation Schemes (Fees) Amendment Regulations 2001 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 5(p)](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561111)
