@@ -9,15 +9,15 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 December 2014
 
 **Assent:** 30 March 1988
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -1647,7 +1647,7 @@ Each chief executive of a department or departmental agency is responsible for�
 
 (1) The Commissioner may arrange for a State services employee to be seconded elsewhere in the State services (with the agreement of the employee and the relevant chief executives) for the purpose of developing senior leadership and management capability in the State services.
 
-(2) [Sections 60](#DLM129739), [61](#DLM129740), and [65](#DLM129755) do not apply to the secondment.
+(2) [Sections 60](#DLM5478469), [61](#DLM5478470), and [65](#DLM5478483) do not apply to the secondment.
 
 <details><summary>Amendment history</summary>
 
@@ -1924,9 +1924,9 @@ The Commissioner has the following functions in relation to this subpart:
 
 #### 57A Agencies must comply with minimum standards except in particular circumstances
 
-(1) An agency (including its employees and individuals working as contractors or secondees in relation to a function, duty, or power of the agency) must comply with any standards that apply to it under [section 57](#DLM129724).
+(1) An agency (including its employees and individuals working as contractors or secondees in relation to a function, duty, or power of the agency) must comply with any standards that apply to it under [section 57](#DLM5478454).
 
-(2) However, an agency referred to in [section 57(1)(b) to (d)](#DLM129724) may derogate from a particular standard if the agency has—
+(2) However, an agency referred to in [section 57(1)(b) to (d)](#DLM5478454) may derogate from a particular standard if the agency has—
 
 - (a) obtained the prior written approval of its responsible Minister to the derogation; and
 - (b) sent a copy of the approval to the Commissioner.
@@ -1944,7 +1944,7 @@ The Commissioner has the following functions in relation to this subpart:
 
 #### 57B Breaches of minimum standards
 
-The Commissioner may advise the responsible Minister if, in the opinion of the Commissioner, a serious breach of any minimum standard applied to an agency under [section 57](#DLM129724) has occurred, or is likely to occur.
+The Commissioner may advise the responsible Minister if, in the opinion of the Commissioner, a serious breach of any minimum standard applied to an agency under [section 57](#DLM5478454) has occurred, or is likely to occur.
 
 <details><summary>Amendment history</summary>
 
@@ -1956,7 +1956,7 @@ The Commissioner may advise the responsible Minister if, in the opinion of the C
 
 #### 57C Commissioner's powers when setting and enforcing minimum standards
 
-(1) The Commissioner may, when acting under [sections 57 to 57B](#DLM129724) in respect of any agency referred to in [section 57(1)(b) to (d)](#DLM129724), exercise the powers in [sections 7 to 9](#DLM129454) that the Commissioner may exercise in respect of departments, including the powers in [section 25](#DLM129500).
+(1) The Commissioner may, when acting under [sections 57 to 57B](#DLM5478454) in respect of any agency referred to in [section 57(1)(b) to (d)](#DLM5478454), exercise the powers in [sections 7 to 9](#DLM129454) that the Commissioner may exercise in respect of departments, including the powers in [section 25](#DLM129500).
 
 (2) *\[Repealed\]*
 
@@ -1975,7 +1975,7 @@ The Commissioner may advise the responsible Minister if, in the opinion of the C
 
 (2) *\[Repealed\]*
 
-(3) For the purposes of this section and [section 56](#DLM129719), an **equal employment opportunities programme** means a programme that is aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect to the employment of any persons or group of persons.
+(3) For the purposes of this section and [section 56](#DLM5478449), an **equal employment opportunities programme** means a programme that is aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect to the employment of any persons or group of persons.
 
 1988 No 20 [s 6(g)](#DLM129446)
 
@@ -2705,7 +2705,7 @@ Education service chief executives and employees are immune from liability in ci
 
 - (a) representatives of the employers whose employees will be bound by the code of conduct, which representatives shall be employers, or organisations of employers, of persons employed in the education service; and
 - (b) the organisations of employees employed in the education service that represent the employees who will be bound by the code of conduct; and
-- (c) the Commissioner, and must have regard to any code of conduct issued by the Commissioner under [section 57](#DLM129724).
+- (c) the Commissioner, and must have regard to any code of conduct issued by the Commissioner under [section 57](#DLM5478454).
 
 (4) Nothing in this section prevents the prescribing by an employer of standards of integrity or conduct that are to apply to that employer's employees (being standards which are not inconsistent with any code of conduct issued by the chief executive of the Ministry under this section and which apply in relation to employees of that employer).
 
@@ -3173,11 +3173,12 @@ For the purposes of [sections 84A](#DLM130353) and [84B](#DLM130357),—
 - (a) any tertiary education institution:
 - (b) any employer within the meaning of this section
 
-**superannuation scheme** or **scheme** has the same meaning as in the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+**superannuation scheme** or **scheme** means any retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
 
 <details><summary>Amendment history</summary>
 
 - Section 84: substituted, on 25 January 2005, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 84 **superannuation scheme** or **scheme**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -3204,7 +3205,7 @@ An employer in the State services may—
 
 An employer in the State services may contribute to a superannuation scheme for the purpose of providing retirement benefits to its officers or employees (or both) only if—
 
-- (a) the scheme is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); and
+- (a) *\[Repealed\]*
 - (b) the scheme provides that the sum of all benefits (including any lump sum payments, annuities, and other benefits) payable from the scheme in respect of any member of the scheme will not exceed the sum of—
   - (i) contributions paid by or on behalf of a member and investment earnings on the contributions; and
   - (ii) any allocations to the member from surplus funds held within the scheme; and
@@ -3218,7 +3219,7 @@ An employer in the State services may contribute to a superannuation scheme for 
 
 <details><summary>Amendment history</summary>
 
-- Section 84B: substituted, on 25 January 2005, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 84B(a): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -3562,7 +3563,7 @@ Without limiting the provisions of the Acts Interpretation Act 1924, it is hereb
 
 ## Schedule 1 Departments of the Public Service
 
-ss 2(1), [27](#DLM129505)
+[ss 2(1)](#DLM129117), [27](#DLM129505)
 
 <details><summary>Amendment history</summary>
 
@@ -4257,20 +4258,6 @@ Sections 30H and 30I of the State Sector Act 1988 apply to things coming into fo
 
 (3) The statements of intent for 2012–2015 for the former departments and ministries must be taken to be the Statement of Intent for 2012–2015 for the Ministry of Business, Innovation, and Employment.
 
-#### 8 Transitional provision relating to Ministry of Consumer Affairs
-
-(1) The purpose of this clause is to provide a transitional period relating to certain functions, duties, and powers of the Ministry of Consumer Affairs, which was, until 1 July 2012, part of the Ministry of Economic Development.
-
-(2) References in the following regulations to the Ministry of Consumer Affairs must be read as if they were references to the Ministry of Business, Innovation, and Employment:
-
-- (a) regulations 17 and 18(1) of the Financial Service Providers (Dispute Resolution—Reserve Scheme Fees) Rules 2010:
-- (b) the definition of reserve scheme governance contract in regulation 3 of the Financial Service Providers (Appointment of Reserve Scheme) Order 2010:
-- (c) paragraph (d) of the definition of competent organisation in regulation 16, and forms 2, 6, and 8 of Schedule 5 of the Weights and Measures Regulations 1999.
-
-(3) The reference in regulation 35A(5)(b) of the Disputes Tribunals Rules 1989 to the head of the Ministry of Consumer Affairs must be read as if it were a reference to the chief executive of the Ministry of Business, Innovation, and Employment.
-
-(4) This clause expires on 30 June 2014.
-
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 17 May 2012.
@@ -4283,7 +4270,7 @@ This is a reprint of the State Sector Act 1988 that incorporates all the amendme
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -4292,6 +4279,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [State Sector Amendment Act (No 2) 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/133-state-sector-amendment-act-no-2-2013.md) (2013 No 133)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 [State Sector Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) (2013 No 49)
 
