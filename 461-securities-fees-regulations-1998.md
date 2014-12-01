@@ -10,9 +10,9 @@ gazetted: "1998-12-22"
 
 # Securities (Fees) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/461-securities-fees-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/461-securities-fees-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/461-securities-fees-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/461/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/461-securities-fees-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/461-securities-fees-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/461-securities-fees-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/461/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 Michael Hardie Boys, Governor-General
 
@@ -20,13 +20,19 @@ Michael Hardie Boys, Governor-General
 
 At Wellington this 18th day of December 1998
 
-Present:<br> The Right Hon Jenny Shipley presiding in Council
+Present:<br>The Right Hon Jenny Shipley presiding in Council
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Securities (Fees) Regulations 1998: revoked, on 1 December 2014, by [section 5(e)](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561111) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 Pursuant to [section 70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -82,7 +88,7 @@ The fees and amounts set out below are payable in respect of the following matte
 (2) The fees set out in subclause (1) apply in respect of—
 
 - (a) an application for an exemption under [section 70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978:
-- (b) an application for approval to act as a trustee or statutory supervisor under [section 48(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978:
+- (b) an application for approval to act as a trustee or statutory supervisor under [section 48(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
 - (c) *\[Revoked\]*
 - (d) *\[Revoked\]*
 
@@ -160,6 +166,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Financial Markets Conduct (Changes to Financial Markets Authority Fees) Regulations 2014 (LI 2014/111): [Part 3](../2014/111-financial-markets-conduct-changes-to-financial-markets-authority-fees.md#DLM5999755)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 5(e)](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561111)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
