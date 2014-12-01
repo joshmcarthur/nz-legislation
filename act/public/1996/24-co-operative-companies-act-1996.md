@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Co-operative Companies Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/24-co-operative-companies-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/24-co-operative-companies-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/24-co-operative-companies-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/24/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/24-co-operative-companies-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/24-co-operative-companies-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/24-co-operative-companies-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/24/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 4 June 1996
 
@@ -531,13 +531,16 @@ the shareholder may, by notice in writing, require the company to accept the sur
 
 (2) Subject to subsection (1), the transfer of a share held by a company in itself shall not be subject to any provisions in this Act, the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the company's constitution relating to the issue of shares, except to the extent the company's constitution expressly applies those provisions.
 
-(3) A company shall not grant an option to acquire a share it holds in itself or enter into any obligations to transfer such a share where the company has received notice in writing of a takeover offer made under the takeovers code in force under the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508) or, in the case of a company that is a party to a listing agreement with a stock exchange, where the exchange makes a public release to the sharemarket that a takeover offer for more than 20% of the company's shares is to be made.
+(3) A company must not grant an option to acquire a share it holds in itself or enter into any obligations to transfer such a share if—
+
+- (a) the company has received notice in writing of a takeover offer made under the [Takeovers Code](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10106) in force under the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508); or
+- (b) in the case of shares that are quoted on a stock exchange, the stock exchange makes a public release that a takeover offer for more than 20% of the quoted shares is to be made.
 
 1993 No 105 [s 67C](../1993/105-companies-act-1993.md#DLM320405); 1994 No 82 s 3
 
 <details><summary>Amendment history</summary>
 
-- Section 26(3): amended, on 25 October 2006, by [section 30(2)](../2006/48-takeovers-amendment-act-2006.md#DLM384843) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 26(3): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -584,11 +587,11 @@ Nothing in [sections 18 to 23](#DLM376847) limits or affects the acquisition or 
 
 1949 No 22 s 16
 
-### Application of Companies Act 1993 and Securities Act 1978
+### Application of Companies Act 1993
 
 <details><summary>Amendment history</summary>
 
-- Heading: amended, on 15 April 2004, by [section 3](../2004/25-co-operative-companies-amendment-act-2004.md#DLM244161) of the Co-operative Companies Amendment Act 2004 (2004 No 25).
+- Heading: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -628,15 +631,13 @@ The application of the [Companies Act 1993](../1993/105-companies-act-1993.md#DL
 
 #### 29A Modification of application of Securities Act 1978
 
-(1) [Section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 does not apply in respect of any equity security offered by a co-operative company to any person who is or is to be a transacting shareholder.
-
-(2) In this section, **equity security** and **offered** have the same meanings as in the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
-
 <details><summary>Amendment history</summary>
 
-- Section 29A: inserted, on 15 April 2004, by [section 5](../2004/25-co-operative-companies-amendment-act-2004.md#DLM244163) of the Co-operative Companies Amendment Act 2004 (2004 No 25).
+- Section 29A: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM376870"></a>
 
@@ -1230,9 +1231,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
-Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
@@ -1241,8 +1244,6 @@ Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69): [section 12
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 Companies Amendment Act (No 2) 2006 (2006 No 62): [section 17](../2006/62-companies-amendment-act-no-2-2006.md#DLM392177)
-
-Takeovers Amendment Act 2006 (2006 No 48): [section 30(2)](../2006/48-takeovers-amendment-act-2006.md#DLM384843)
 
 [Co-operative Companies Amendment Act 2004](../2004/25-co-operative-companies-amendment-act-2004.md#DLM244155) (2004 No 25)
 
