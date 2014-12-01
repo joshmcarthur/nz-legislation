@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # State-Owned Enterprises Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 18 December 1986
 
@@ -255,7 +255,7 @@ Nothing in this Act shall permit the Crown to act in a manner that is inconsiste
 
 - (a) the bonds shall not confer any rights to vote at meetings of shareholders:
 - (b) the bonds shall be transferable in the manner provided by the rules:
-- (c) for the purposes of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) the bonds shall be deemed to be ordinary shares, and the holder of any bonds shall be deemed to be a shareholder:
+- (c) for the purposes of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) the bonds shall be deemed to be ordinary shares, and the holder of any bonds shall be deemed to be a shareholder:
 - (d) for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)—
   - (i) the bonds shall be deemed to be ordinary shares and the holder of any bonds shall be deemed to be a shareholder:
   - (ii) every sum distributed by a company named in [Schedule 2](#DLM98602)  in any manner and under any name to a holder of bonds shall be deemed to be a **dividend** for the purposes of [subpart CD](../2007/97-income-tax-act-2007.md#DLM1512538) of the Income Tax Act 2007:
@@ -266,6 +266,7 @@ Nothing in this Act shall permit the Crown to act in a manner that is inconsiste
 
 - Section 12(1): amended (with effect on 1 April 1987), on 1 July 1987, by section 4(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Section 12(2)(a): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 12(2)(c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 12(2)(c): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 12(2)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 12(2)(d)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -394,15 +395,15 @@ and any board to whom such a notice is given shall comply with the notice.
 
 (3) The board of a State enterprise shall not be obliged by subsection (1) to supply to any Minister any information relating to an individual employee or customer of the State enterprise, or of any subsidiary of it, or any other person, if the information supplied would enable the identification of the person concerned.
 
-(4) Notwithstanding the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) or any other Act or rule of law, the board of a State enterprise may direct an officer or employee of the State enterprise to comply with a request under subsection (1) and the officer or employee shall comply with the request on being directed to do so.
+(4) Notwithstanding the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) or any other Act or rule of law, the board of a State enterprise may direct an officer or employee of the State enterprise to comply with a request under subsection (1) and the officer or employee shall comply with the request on being directed to do so.
 
-(5) No member of a board of a State enterprise and no officer or employee of a State enterprise who acts in accordance with a request or direction under this section is liable to any person under the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) or any other Act or rule of law by reason of acting in accordance with that request or direction.
+(5) No member of a board of a State enterprise and no officer or employee of a State enterprise who acts in accordance with a request or direction under this section is liable to any person under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) or any other Act or rule of law by reason of acting in accordance with that request or direction.
 
 <details><summary>Amendment history</summary>
 
 - Section 18: substituted, on 28 March 1990, by section 2(1) of the State-Owned Enterprises Amendment Act 1990 (1990 No 23).
-- Section 18(4): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
-- Section 18(5): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 18(4): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 18(5): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -770,7 +771,7 @@ The submission in respect of any land or interest in land of a claim under [sect
 - (a) any estate or interest in any land, including all rights of occupation of land or buildings:
 - (b) all buildings, vehicles, plant, equipment, and machinery, and any rights therein:
 - (c) all livestock, products from livestock, and crops:
-- (d) all securities within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
+- (d) all financial products within the meaning of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
 - (e) all rights of any kind, including rights under Acts, deeds, agreements, or licences, and any kind of consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), and all applications for and objections against applications for such rights:
 - (f) all patents, trade marks, designs, copyright, and other intellectual property rights whether enforceable by Act or rule of law:
 - (g) goodwill, and any business undertaking:
@@ -779,7 +780,7 @@ The submission in respect of any land or interest in land of a claim under [sect
 **liabilities** includes—
 
 - (a) liabilities and obligations under any Act or agreement; and
-- (b) deposits and other debt securities within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); and
+- (b) deposits and other debt securities within the meaning of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503); and
 - (c) contingent liabilities
 
 **rights** includes powers, privileges, interests, licences, approvals, consents, benefits, and equities of any kind, whether actual, contingent, or prospective
@@ -803,7 +804,9 @@ The submission in respect of any land or interest in land of a claim under [sect
 <details><summary>Amendment history</summary>
 
 - Section 29(1): amended, on 10 April 1992, by [section 10(1)](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261074) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+- Section 29(1) **assets** paragraph (d): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 29(1) **assets** paragraph (e): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 29(1) **liabilities** paragraph (b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 29(1) **transfer** paragraph (b): amended, on 10 April 1992, by [section 10(2)](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261074) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
 
 </details>
@@ -1574,7 +1577,7 @@ The [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) shall have effect in 
 - (d) [sections 86](../1948/64-land-act-1948.md#DLM252120), [87](../1948/64-land-act-1948.md#DLM252121), [87A](../1948/64-land-act-1948.md#DLM252126), [88 to 91](../1948/64-land-act-1948.md#DLM252136), [91A](../1948/64-land-act-1948.md#DLM252149), and [92 to 105](../1948/64-land-act-1948.md#DLM252151):
 - (e) [sections 111 to 115](../1948/64-land-act-1948.md#DLM252193), and [121](../1948/64-land-act-1948.md#DLM252435):
 - (f) [sections 122 to 124](../1948/64-land-act-1948.md#DLM252438), [124A](../1948/64-land-act-1948.md#DLM252460), [125](../1948/64-land-act-1948.md#DLM252462), [126](../1948/64-land-act-1948.md#DLM252466), [127](../1948/64-land-act-1948.md#DLM252473), [131](../1948/64-land-act-1948.md#DLM252480), [132](../1948/64-land-act-1948.md#DLM252488), [132A](../1948/64-land-act-1948.md#DLM252491), and [133 to 151](../1948/64-land-act-1948.md#DLM252494):
-- (g) [sections 153 to 158](../1948/64-land-act-1948.md#DLM252738), [160](../1948/64-land-act-1948.md#DLM252762), [164A](../1948/64-land-act-1948.md#DLM252772), [164B](../1948/64-land-act-1948.md#DLM252774), [170](../1948/64-land-act-1948.md#DLM253201), [170A](../1948/64-land-act-1948.md#DLM253203), [170B](../1948/64-land-act-1948.md#DLM253205), [171](../1948/64-land-act-1948.md#DLM253212), [174](../1948/64-land-act-1948.md#DLM253217), and [183](../1948/64-land-act-1948.md#DLM253242).”
+- (g) [sections 153 to 158](../1948/64-land-act-1948.md#DLM252738), [160](../1948/64-land-act-1948.md#DLM252762), [164A](../1948/64-land-act-1948.md#DLM252772), [164B](../1948/64-land-act-1948.md#DLM252774), [170](../1948/64-land-act-1948.md#DLM253201), [170A](../1948/64-land-act-1948.md#DLM253203), [170B](../1948/64-land-act-1948.md#DLM253205), [171](../1948/64-land-act-1948.md#DLM253212), [174](../1948/64-land-act-1948.md#DLM253217), and [183](../1948/64-land-act-1948.md#DLM253242).
 
 <a id="DLM98932"></a>
 
@@ -1620,7 +1623,7 @@ Section 11(2) of the Post Office Act 1959 shall have effect as if, after the wor
 
 #### 23
 
-Sections 12 to 15, 20, 40, 42, 46, 70, 74(1), 74(3), 75, 76, and 77(2) of the Post Office Act 1959 shall have effect as if every reference therein to the Post Office, Postmaster-General, or Director-General were a reference to New Zealand Post Limited.”
+Sections 12 to 15, 20, 40, 42, 46, 70, 74(1), 74(3), 75, 76, and 77(2) of the Post Office Act 1959 shall have effect as if every reference therein to the Post Office, Postmaster-General, or Director-General were a reference to New Zealand Post Limited.
 
 <a id="DLM98941"></a>
 
@@ -2399,6 +2402,8 @@ Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-a
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
+
 State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): [clause 3](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651234)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
@@ -2422,8 +2427,6 @@ State-Owned Enterprises (AgriQuality Limited) Order 2004 (SR 2004/87): [clause 3
 Television New Zealand Act 2003 (2003 No 1): [section 30](../2003/1-television-new-zealand-act-2003.md#DLM184021)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
-
-Securities Markets Amendment Act 2002 (2002 No 44): [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md)
 
 Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-2001.md#DLM88957)
 
