@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 December 2014
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -990,7 +990,7 @@ The Fund consists of—
 
 (3) The Guardians must ensure that the accounts are not overdrawn at any time.
 
-(4) The [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (except [sections 65I](../1989/44-public-finance-act-1989.md#DLM162921), 65ZH(1)(g) and (h), [79](../1989/44-public-finance-act-1989.md#DLM163149), and [80](../1989/44-public-finance-act-1989.md#DLM163151)) applies to the accounts with necessary modifications.
+(4) The [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (except [sections 65I](../1989/44-public-finance-act-1989.md#DLM162921), [65ZH(1)(g) and (h)](../1989/44-public-finance-act-1989.md#DLM6185120), [79](../1989/44-public-finance-act-1989.md#DLM163149), and [80](../1989/44-public-finance-act-1989.md#DLM163151)) applies to the accounts with necessary modifications.
 
 (5) Money in the accounts is public money for the purpose of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808). Other Fund money is not public money for that purpose.
 
@@ -2874,13 +2874,19 @@ United Future New Zealand
 
 #### 1 Superannuation or retiring allowances
 
-(1) For the purpose of providing a superannuation fund or retiring allowance for the Commissioner, sums by way of subsidy or contribution may be paid into any superannuation scheme that is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) and approved by the Minister of Finance for the purposes of this clause.
+(1) For the purpose of providing a superannuation fund or retiring allowance for the Commissioner, sums by way of subsidy or contribution may be paid into any retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) that is approved by the Minister of Finance for the purposes of this clause.
 
 (2) Despite anything in this clause, any person who, immediately before being appointed as the Commissioner or as an employee of the Commissioner, is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 is considered, for the purposes of that Act, to be employed in the Government service so long as that person continues to hold office as the Commissioner or as an employee of the Commissioner, and that Act applies to that person in all respects as if service as or for the Commissioner were Government service.
 
 (3) Subject to the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), nothing in subclause (2) entitles a person to become a contributor to the Government Superannuation Fund after the person has ceased to be a contributor.
 
 (4) For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), in accordance with subclause (2), to a person who holds office as the Commissioner or as an employee of the Commissioner and is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to any such person, means the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 1(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 ### Delegations
 
@@ -2982,6 +2988,8 @@ Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39): [cla
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Crown Entities Amendment Act 2013 (2013 No 51): [sections 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977), [72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162)
 
