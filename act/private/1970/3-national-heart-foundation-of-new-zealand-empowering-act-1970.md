@@ -9,17 +9,17 @@ assent: "1970-11-21"
 
 # National Heart Foundation of New Zealand Empowering Act 1970
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1970/3-national-heart-foundation-of-new-zealand-empowering-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1970/3-national-heart-foundation-of-new-zealand-empowering-act-1970.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1970/3-national-heart-foundation-of-new-zealand-empowering-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/private/1970/3/en/2009-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1970/3-national-heart-foundation-of-new-zealand-empowering-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1970/3-national-heart-foundation-of-new-zealand-empowering-act-1970.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1970/3-national-heart-foundation-of-new-zealand-empowering-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/private/1970/3/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 November 2009
+**Version as at:** 1 December 2014
 
 **Assent:** 21 November 1970
 
 **Commencement:** 21 November 1970
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 An Act to provide for the investment of the moneys of The National Heart Foundation of New Zealand in investments other than those prescribed by its constitution
 
@@ -53,17 +53,17 @@ This Act may be cited as The National Heart Foundation of New Zealand Empowering
 
 #### 3 Investment of Foundation's funds
 
-(1) Without restricting the powers conferred on the Council by the constitution of the Foundation to invest and reinvest in securities authorised by law for the investment of trust funds upon such terms as the Council shall think fit the whole or any part of the moneys of the Foundation not required for the immediate purposes of the Foundation, it is hereby declared that the Council may, subject to the restrictions specified in subsections (2) to (4), invest any such moneys in the securities of any company, whether incorporated in New Zealand or elsewhere, which are officially listed on a registered exchange's securities market (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 and which comprise—
+(1) Without restricting the powers conferred on the Council by the constitution of the Foundation to invest and reinvest in securities authorised by law for the investment of trust funds upon such terms as the Council shall think fit the whole or any part of the moneys of the Foundation not required for the immediate purposes of the Foundation, it is hereby declared that the Council may, subject to the restrictions specified in subsections (2) to (4), invest any such moneys in quoted financial products of any company whether incorporated in New Zealand or elsewhere and that comprise—
 
 - (a) ordinary or preference shares, stock, or debentures (including debenture stock and bonds and whether constituting a charge on assets or not); or
 - (b) secured or unsecured notes, whether registered or unregistered, and whether conveying the right of conversion to shares or not.
 
-(2) The securities mentioned in subsection (1) do not include:
+(2) The financial products mentioned in subsection (1) do not include:
 
 - (a) any shares, stock, debentures, or notes, not fully paid up, except such as are, by the terms of issue, required to be fully paid up within 12 months of the date of issue; or
 - (b) any notes, or any debentures, under or in respect of which any liability to make further advances or payments will remain after the expiration of 12 months from the date of acquisition.
 
-(3) An investment under subsection (1) shall not be made in the securities of any company—
+(3) An investment under subsection (1) shall not be made in the financial products of any company—
 
 - (a) unless the company has a paid-up share capital of $1,000,000 or more; and
 - (b) if the company has not paid a dividend of at least 5%, in each complete financial year of the company the last day of which occurred within 5 years before the date of the investment, on all ordinary stock and shares issued by the company, excluding (in respect of the financial year of issue) any stock or shares issued in that financial year after the dividend was declared and any stock or shares on which (in terms of their issue) no dividend or dividends of less than 5% are payable in the financial year; and for the purposes of this paragraph a company formed to take over the whole of the business of another company or other companies shall be deemed to have paid the requisite dividend in any financial year, if such a dividend was paid by each such other company in each financial year of that company any part of which fell within the relevant financial year of the company taking over the business.
@@ -75,10 +75,14 @@ This Act may be cited as The National Heart Foundation of New Zealand Empowering
 
 (5) The Council shall have power to exercise all of the options and other rights to which the Foundation may become entitled as the holder of any ordinary or preference shares, stock, debentures, or notes and to sell, exchange, vary, or transpose any investments from time to time held by the Foundation.
 
+(6) In this section, **quoted** and **financial products** have the same meanings as in [section 6(1)](../../public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
+
 <details><summary>Amendment history</summary>
 
-- Section 3(1): amended, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 3(1): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 3(1): amended, on 1 December 2014, by [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 3(2): amended, on 1 December 2014, by [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 3(3): amended, on 1 December 2014, by [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 3(6): inserted, on 1 December 2014, by [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -88,51 +92,20 @@ This Act may be cited as The National Heart Foundation of New Zealand Empowering
 
 This Act is hereby declared to be a private Act.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of The National Heart Foundation of New Zealand Empowering Act 1970. The reprint incorporates all the amendments to the Act as at 24 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the The National Heart Foundation of New Zealand Empowering Act 1970 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
-
-Securities Markets Amendment Act 2009 (2009 No 54): [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md)
-
-Securities Markets Amendment Act 2002 (2002 No 44): [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md)
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
