@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Films, Videos, and Publications Classification Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2014-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 May 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 26 August 1993
 
@@ -3984,7 +3984,7 @@ For the purposes of [section 16](#DLM313442), the Chief Censor shall, from time 
 
 #### 5 Superannuation or retiring allowances
 
-(1) For the purpose of providing superannuation or retiring allowances for the Chief Censor or the Deputy Chief Censor, the Classification Office may, out of the funds of the Classification Office, make payments to or subsidise any superannuation scheme that is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+(1) For the purpose of providing superannuation or retiring allowances for the Chief Censor or the Deputy Chief Censor, the Classification Office may, out of the funds of the Classification Office, make payments to or subsidise any retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
 
 (2) Notwithstanding anything in this Act, any person who, immediately before being appointed as the Chief Censor or the Deputy Chief Censor or, as the case may be, becoming an employee of the Classification Office, is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 shall be deemed to be, for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), employed in the Government service so long as that person continues to hold office as the Chief Censor or the Deputy Chief Censor or, as the case may be, to be an employee of the Classification Office; and that Act shall apply to that person in all respects as if that person's service as the Chief Censor or the Deputy Chief Censor or, as the case may be, as such an employee were Government service.
 
@@ -3995,6 +3995,7 @@ For the purposes of [section 16](#DLM313442), the Chief Censor shall, from time 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 5(1): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 5(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -4377,6 +4378,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
