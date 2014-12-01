@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Receiverships Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 28 September 1993
 
@@ -209,7 +209,7 @@ whether or not the person appointed is empowered to sell any of the property in 
 - (i) a person in respect of whom an order has been made under [section 37(6)](#DLM327767):
 - (ia) *\[Repealed\]*
 - (j) *\[Repealed\]*
-- (k) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
+- (k) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](105-companies-act-1993.md#DLM319569), or the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
 - (l) a person who is prohibited under [section 299(1)(b)](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006 from acting as a director or taking part directly or indirectly in the management of any company or class of company:
 - (m) a person who is disqualified from acting as a receiver by the instrument that confers the power to appoint a receiver.
 
@@ -222,6 +222,7 @@ whether or not the person appointed is empowered to sell any of the property in 
 - Section 5(1)(ia): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 5(1)(j): repealed, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 5(1)(k): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 5(1)(k): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1)(l): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 5(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -596,7 +597,7 @@ A person to whom a report must be sent in accordance with [section 26](#DLM32773
 
 - (a) *\[Repealed\]*
 - (aa) the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
-- (b) the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); or
+- (b) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503); or
 - (c) the [Companies Act 1993](105-companies-act-1993.md#DLM319569); or
 - (d) *\[Repealed\]*
 - (e) the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508)—
@@ -604,6 +605,13 @@ A person to whom a report must be sent in accordance with [section 26](#DLM32773
 must report that fact to the Registrar.
 
 (1A) A report made under subsection (1), and any communications between the receiver and Registrar relating to that report, are protected by absolute privilege.
+
+(1B) If a report is made under subsection (1) in respect of a financial markets participant (within the meaning of [section 4](../2011/5-financial-markets-authority-act-2011.md#DLM3231030) of the Financial Markets Authority Act 2011), the Registrar may supply a copy of the report to the Financial Markets Authority (the **FMA**).
+
+(1C) Any communications between—
+
+- (a) the Registrar and the FMA that relate to that report are protected by absolute privilege:
+- (b) the receiver and the FMA that relate to that report are protected by absolute privilege.
 
 (2) A receiver who fails to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
@@ -613,8 +621,11 @@ must report that fact to the Registrar.
 - Section 28(1): amended, on 1 May 2002, by [section 4(1)](../2001/24-receiverships-amendment-act-2001.md#DLM91097) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 28(1)(a): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 28(1)(aa): inserted, on 1 May 2002, by [section 4(2)](../2001/24-receiverships-amendment-act-2001.md#DLM91097) of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 28(1)(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 28(1)(d): repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 28(1A): inserted, on 1 May 2002, by [section 4(3)](../2001/24-receiverships-amendment-act-2001.md#DLM91097) of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 28(1B): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 28(1C): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 28(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1411,6 +1422,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
 
