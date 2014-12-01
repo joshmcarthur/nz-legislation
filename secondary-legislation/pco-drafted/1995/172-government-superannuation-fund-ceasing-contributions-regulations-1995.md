@@ -10,9 +10,9 @@ gazetted: "1995-08-31"
 
 # Government Superannuation Fund (Ceasing Contributions) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/172/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/172/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 December 2014
 
 Catherine A Tizard, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 28th day of August 1995
 
 Present:<br>The Right Hon D C McKinnon presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Treasury.
 
@@ -63,7 +63,7 @@ Pursuant to [section 97](../../../act/public/1956/47-superannuation-act-1956.md#
 
 **qualifying scheme**, in relation to a person, means a registered superannuation scheme (other than a scheme under the Act) that is to be subsidised for the benefit of the person by a contributing employer, or, in the case of a person who is a contributor under [Part 5A](../../../act/public/1956/47-superannuation-act-1956.md#DLM447398) or [Part 6](../../../act/public/1956/47-superannuation-act-1956.md#DLM447560) of the Act, out of public money in accordance with a determination of the Remuneration Authority
 
-**registered superannuation scheme** means any superannuation scheme that is registered under the Superannuation Schemes Act 1989
+**registered superannuation scheme** means any retirement scheme (within the meaning of [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013)
 
 **superannuable service**, in relation to any person, means—
 
@@ -77,6 +77,7 @@ Pursuant to [section 97](../../../act/public/1956/47-superannuation-act-1956.md#
 - Regulation 2(1) **cessation election**: amended, on 1 August 2005, by [regulation 3](../2005/146-government-superannuation-fund-ceasing-contributions-amendment-regulations-2005.md#DLM332211) of the Government Superannuation Fund (Ceasing Contributions) Amendment Regulations 2005 (SR 2005/146).
 - Regulation 2(1) **effective date**: substituted, on 2 October 2001, by [section 41(1)](../../../act/public/2001/47-government-superannuation-fund-amendment-act-2001.md#DLM99005) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Regulation 2(1) **qualifying scheme**: amended, on 1 April 2003, pursuant to [section 3(3)](../../../act/public/2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Regulation 2(1) **registered superannuation scheme**: amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -409,7 +410,7 @@ calculated at the effective date of the cessation election and increased in acco
 - (a) the person had ceased to be a member and retired and become entitled to a pension on the effective date of the cessation election; and
 - (b) for the purpose of the definition of pension percentage in [section 84(4)](../../../act/public/1956/47-superannuation-act-1956.md#DLM447598) of the Act, where the person's superannuable service at the date upon which the pension is first to be paid exceeds 20 years, P is calculated in accordance with the following formula:
 
-  ![Image](172-government-superannuation-fund-ceasing-contributions-regulations-1995/governmentr18.jpg)
+  \[(20 − y) ÷ 30\] + \[(x + y −20) ÷ 120\]
 
   where—
 
@@ -419,10 +420,7 @@ calculated at the effective date of the cessation election and increased in acco
 
   except that if y is greater than 20, then P shall be
 
-  |  |  |
-  | --- | --- |
-  | x |  |
-  | 120 | : |
+  x ÷ 120
 
 (4) If a person dies before becoming entitled to a pension, death benefits calculated in accordance with [section 86A](../../../act/public/1956/47-superannuation-act-1956.md#DLM447659) or [section 86B](../../../act/public/1956/47-superannuation-act-1956.md#DLM447666) or [section 86D](../../../act/public/1956/47-superannuation-act-1956.md#DLM447679) of the Act shall be payable (except that references in those sections to the rate of the retiring allowance to which the deceased member or person would have been entitled shall be read as if they were references to the rate of the deferred pension calculated in accordance with this regulation).
 
@@ -459,7 +457,7 @@ calculated at the effective date of the cessation election and increased in acco
 - (a) the person had ceased to be a member and retired and become entitled to a pension on the effective date of the cessation election; and
 - (b) for the purpose of the definition of pension percentage in [section 84(4)](../../../act/public/1956/47-superannuation-act-1956.md#DLM447598) of the Act, where the person's superannuable service at the date upon which the lump sum is to be paid exceeds 20 years, P is calculated in accordance with the following formula:
 
-  ![Image](172-government-superannuation-fund-ceasing-contributions-regulations-1995/governmentr18.jpg)
+  \[(20 − y) ÷ 30\] + \[(x + y − 20) ÷ 120\]
 
   where—
 
@@ -469,10 +467,7 @@ calculated at the effective date of the cessation election and increased in acco
 
   except that if y is greater than 20, then P shall be
 
-  |  |  |
-  | --- | --- |
-  | x |  |
-  | 120 | : |
+  x ÷ 120
 
 - (c) the person had become entitled to a pension on attaining the age of 50 or attaining 9 years' contributory service, whichever is the later.
 
@@ -517,7 +512,7 @@ calculated at the effective date of the cessation election and increased in acco
 (4) If a person dies before becoming entitled to a pension,—
 
 - (a) with less than 10 years' superannuable service, death benefits calculated in accordance with [section 61R(8)](../../../act/public/1956/47-superannuation-act-1956.md#DLM446956) (as applied by [section 88M](../../../act/public/1956/47-superannuation-act-1956.md#DLM447785)) of the Act shall be payable; or
-- (b) with more than 10 years' superannuable service, death benefits calculated in accordance with [section 61S(4)](../../../act/public/1956/47-superannuation-act-1956.md#DLM446976) (as applied by [section 88H](../../../act/public/1956/47-superannuation-act-1956.md#DLM447785)) of the Act shall be payable,—
+- (b) with more than 10 years' superannuable service, death benefits calculated in accordance with [section 61S(4)](../../../act/public/1956/47-superannuation-act-1956.md#DLM446976) (as applied by [section 88H](../../../act/public/1956/47-superannuation-act-1956.md#DLM447763)) of the Act shall be payable,—
 
 (except that references in that section to the rate of the retiring allowance to which the deceased contributor would have been entitled shall be read as if they were references to the rate of the deferred pension calculated in accordance with this regulation).
 
@@ -647,7 +642,7 @@ calculated at the effective date of the cessation election and increased in acco
 (4) The pension for the purposes of subclause (3) is calculated under [section 88T](../../../act/public/1956/47-superannuation-act-1956.md#DLM447815) of the Act as if—
 
 - (a) the person had ceased to be a member of the prisons service and retired and become entitled to a pension on the effective date of the cessation election; and
-- (b) [section 88R](../../../act/public/1956/47-superannuation-act-1956.md#DLM447810) of the Act applies in determining the contributor's contributory service;
+- (b) [section 88R](../../../act/public/1956/47-superannuation-act-1956.md#DLM447810) of the Act applies in determining the contributor's contributory service; and
 - (c) the person was aged 58 at the effective date of the cessation election for the purpose of the definition of appropriate percentage in  [section 88T(2A)](../../../act/public/1956/47-superannuation-act-1956.md#DLM447815) of the Act.
 
 (5) If the person dies before becoming entitled to the lump sum, the lump sum shall be payable to the person's spouse or partner or, if the person does not leave a spouse or partner, to that person's personal representatives in trust for the persons entitled to receive it under that person's will or under the Acts relating to the distribution of intestate estates.
@@ -958,54 +953,27 @@ For the purpose of calculating the refund payable under [section 88G(1)](../../.
 
 Diane Wilderspin,<br>Acting for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 31 August 1995.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Government Superannuation Fund (Ceasing Contributions) Regulations 1995. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Government Superannuation Fund (Ceasing Contributions) Regulations 1995 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
