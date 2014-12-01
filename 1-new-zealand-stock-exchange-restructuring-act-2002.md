@@ -9,15 +9,15 @@ assent: "2002-02-22"
 
 # New Zealand Stock Exchange Restructuring Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/1-new-zealand-stock-exchange-restructuring-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2002/1-new-zealand-stock-exchange-restructuring-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2002/1-new-zealand-stock-exchange-restructuring-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/private/2002/1/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/1-new-zealand-stock-exchange-restructuring-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2002/1-new-zealand-stock-exchange-restructuring-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2002/1-new-zealand-stock-exchange-restructuring-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/private/2002/1/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 December 2014
 
 **Assent:** 22 February 2002
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -53,7 +53,7 @@ This Act is the New Zealand Stock Exchange Restructuring Act 2002.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): [sections 17](#DLM120880) and [18](#DLM120881) brought into force, on 31 December 2002, by [clause 5](../../../secondary-legislation/pco-drafted/2002/377-new-zealand-stock-exchange-conduct-rules-control-limit-and-restructuring-day.md#DLM170196) of the New Zealand Stock Exchange (Conduct Rules, Control Limit, and Restructuring Day) Order 2002 (SR 2002/377).
+- Section 2(1): sections 17 and 18 brought into force, on 31 December 2002, by [clause 5](../../../secondary-legislation/pco-drafted/2002/377-new-zealand-stock-exchange-conduct-rules-control-limit-and-restructuring-day.md#DLM170196) of the New Zealand Stock Exchange (Conduct Rules, Control Limit, and Restructuring Day) Order 2002 (SR 2002/377).
 
 </details>
 
@@ -249,7 +249,7 @@ If there is sufficient support for a restructuring proposal,—
 
 (1) The chairman must before the restructuring day forward to the Secretary—
 
-- (a) the conduct rules of the stock exchange to be operated by the vesting entity; and
+- (a) the conduct rules of the stock exchange to be operated by the vesting entity.
 - (b) *\[Repealed\]*
 
 (2) The Governor-General may, by Order in Council made on the recommendation of the Minister, approve the conduct rules received by the Secretary.
@@ -298,7 +298,7 @@ If there is sufficient support for a restructuring proposal,—
 
 #### 12 Control limit on Company
 
-(1) There must be a control limit under [section 36S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 in respect of the Company on and from the restructuring day.
+(1) There must be a control limit under [section 344](../../public/2013/69-financial-markets-conduct-act-2013.md#DLM4091501) of the Financial Markets Conduct Act 2013 in respect of the Company on and from the commencement of this subsection.
 
 (2) *\[Repealed\]*
 
@@ -312,20 +312,21 @@ If there is sufficient support for a restructuring proposal,—
 
 (7) *\[Repealed\]*
 
-(8) An Order in Council made under this section is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(8) *\[Repealed\]*
 
-(9) Nothing in this section limits any takeovers code that is in force under [section 28](../../public/1993/107-takeovers-act-1993.md#DLM325874) of the Takeovers Act 1993 or any other enactment.
+(9) Nothing in this section limits any takeovers code that is in force under the [Takeovers Act 1993](../../public/1993/107-takeovers-act-1993.md#DLM325508) or any other enactment.
 
 <details><summary>Amendment history</summary>
 
-- Section 12(1): amended, on 1 December 2002, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 12(1): replaced, on 1 December 2014, by [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 12(2): repealed, on 1 December 2002, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 12(3): repealed, on 1 December 2002, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 12(4): repealed, on 1 December 2002, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 12(5): repealed, on 1 December 2002, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 12(6): repealed, on 1 December 2002, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 12(7): repealed, on 1 December 2002, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
-- Section 12(8): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 12(8): repealed, on 1 December 2014, by [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 12(9): amended, on 1 December 2014, by [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -454,13 +455,15 @@ This is a reprint of the New Zealand Stock Exchange Restructuring Act 2002 that 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
