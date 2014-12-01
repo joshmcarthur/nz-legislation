@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 28 April 1986
 
@@ -151,7 +151,7 @@ The purpose of this Act is to promote competition in markets for the long-term b
 - (a) a contract for, or in relation to,—
   - (i) the performance of work (including work of a professional nature), whether with or without the supply of goods; or
   - (ii) the provision of, or the use or enjoyment of facilities for, accommodation, amusement, the care of persons or animals or things, entertainment, instruction, parking, or recreation; or
-  - (iii) the conferring of rights, benefits, or privileges for which remuneration is payable in the form of a royalty, tribute, levy, or similar exaction:
+  - (iii) the conferring of rights, benefits, or privileges for which remuneration is payable in the form of a royalty, tribute, levy, or similar exaction; or
   - (iv) to avoid doubt, the supply of electricity, gas, telecommunications, or water, or the removal of waste water:
 - (b) a contract of insurance, including life assurance, and life reassurance:
 - (c) a contract between a bank and a customer of the bank:
@@ -534,7 +534,7 @@ Trade Practices Act 1974 s 4M (Aust)
 
 (4) *\[Repealed\]*
 
-(5) For the purpose of providing a superannuation fund or retiring allowance for members of the Commission, sums by way of subsidy or contribution may from time to time be paid into any superannuation scheme which is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+(5) For the purpose of providing a superannuation fund or retiring allowance for members of the Commission, sums by way of subsidy or contribution may from time to time be paid into any retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
 
 (6) *\[Repealed\]*
 
@@ -547,6 +547,7 @@ Trade Practices Act 1974 s 4M (Aust)
 - Section 10(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 10(4): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 10(5): substituted, on 1 April 1991, by [section 80](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226616) of the National Provident Fund Restructuring Act 1990 (1990 No 126).
+- Section 10(5): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 10(6): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -7739,7 +7740,7 @@ In this schedule, unless the context otherwise requires,—
 
 **Part 4 determination** means either of the following:
 
-- (a) a determination made under [section 52P](#DLM1685455):
+- (a) a determination made under [section 52P](#DLM1685455); or
 - (b) an input methodology published under [section 52W](#DLM1685463).
 
 <a id="DLM1690603"></a>
@@ -7992,6 +7993,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
 
