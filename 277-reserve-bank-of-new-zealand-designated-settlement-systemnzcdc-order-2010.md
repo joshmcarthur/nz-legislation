@@ -10,7 +10,9 @@ gazetted: "2010-09-02"
 
 # Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Order 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/277-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/277-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/277-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/277/en/2010-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/277-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/277-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/277-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/277/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2014
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 30th day of August 2010
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Reserve Bank of New Zealand.
 
 Pursuant to [section 156N](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the Reserve Bank of New Zealand Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the advice of the Minister of Finance and the Minister of Commerce given in accordance with a joint recommendation of the Reserve Bank of New Zealand and the Securities Commission, makes the following order.
 
@@ -55,9 +63,15 @@ In this order, unless the context otherwise requires,—
 - (a) the operation of the central counterparty clearing house by NZ Clearing; and
 - (b) the operation of the central product depository by NZ Depository; and
 - (c) the performance of the custodian trustee role by NZD Nominee; and
-- (d) a system for the transfer of legal title to securities, including by electronic means
+- (d) a system for the transfer of legal title to financial products, including by electronic means
 
 **NZD Nominee** means New Zealand Depository Nominee Limited, a wholly owned subsidiary of NZ Depository.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 **NZCDC settlement system** paragraph (d): amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM3180919"></a>
 
@@ -140,9 +154,9 @@ The designation of the NZCDC settlement system as a designated settlement system
   - (vii) of directors or senior managers of a system operator or of the NZCDC settlement system; and
 - (f) that the NZCDC contact person notifies the joint regulators a reasonable time before a new delegation or assignment of a system operator's material powers, discretions, rights, and obligations is made; and
 - (g) that each of the system operators obtains and maintains appropriate insurance having regard to its legal arrangements with third parties (including NZX Limited and its subsidiaries) and to its business, operations, and risks; and
-- (h) that each of the system operators takes reasonable steps to ensure that all participants who apply to lend securities through the securities lending facility that is operated as part of the NZCDC settlement system are aware that that lending—
+- (h) that each of the system operators takes reasonable steps to ensure that all participants who apply to lend financial products through the financial products lending facility that is operated as part of the NZCDC settlement system are aware that that lending—
   - (i) will be uncollateralised as between the participant and NZ Clearing; and
-  - (ii) may be to NZ Clearing in circumstances where NZ Clearing is borrowing securities to cover the obligations of another participant who failed to deliver securities when required to do so; and
+  - (ii) may be to NZ Clearing in circumstances where NZ Clearing is borrowing financial products to cover the obligations of another participant who failed to deliver financial products when required to do so; and
 - (i) that, at the intervals and for the reporting periods required by the joint regulators, NZCDC—
   - (i) publishes an audit report on the NZCDC settlement system; and
   - (ii) publishes a self-assessment carried out against the required standards; and
@@ -152,6 +166,13 @@ The designation of the NZCDC settlement system as a designated settlement system
     - (C) the operational performance of the NZCDC settlement system over the reporting period; and
     - (D) the governance of the NZCDC settlement system over the reporting period; and
     - (E) any changes that have been made to the financial resources policy or the risk management framework over the reporting period and the reasons for those changes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 1(h): amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule clause 1(h)(ii): amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM3180928"></a>
 
@@ -198,7 +219,7 @@ In this [schedule](#DLM3180926),—
   - (ii) insurance arrangements; and
 - (b) an addendum between NZCDC, NZ Clearing, NZ Depository, NZX Limited, and Tata Consultancy Services Limited dated 27 May 2010 to the software licence agreement between NZX Limited and Tata Consultancy Services Limited dated 22 October 2007; and
 - (c) the data licence agreement between NZX Limited, NZCDC, NZ Clearing, and NZ Depository dated 27 July 2010; and
-- (d) the arrangement between NZ Clearing, NZ Depository, and NZX Limited dated 27 July 2010 that relates to the sharing, use, and disclosure of information about their activities as (as applicable) system operators and the operator of securities markets; and
+- (d) the arrangement between NZ Clearing, NZ Depository, and NZX Limited dated 27 July 2010 that relates to the sharing, use, and disclosure of information about their activities as (as applicable) system operators and the operator of financial products markets; and
 - (e) the agreement between NZCDC, NZ Clearing, NZ Depository, and NZX Limited dated 27 July 2010 that relates to the secondment of senior managers and employees of NZX Limited to NZCDC, NZ Clearing, and NZ Depository
 
 **system operator** means—
@@ -208,29 +229,32 @@ In this [schedule](#DLM3180926),—
 - (c) NZ Depository:
 - (d) NZD Nominee.
 
+<details><summary>Amendment history</summary>
+
+- Schedule clause 2 **specified agreements** paragraph (d): amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3180946"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order comes into force on the day after the date of its notification in the *Gazette*.
-
-[Part 5C](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the Reserve Bank of New Zealand Act 1989 provides for the designation of settlement systems and gives statutory backing for finality of settlement and netting through a designated settlement system. Part 5C also makes the Reserve Bank and the Securities Commission joint regulators of designated settlement systems. Designation under Part 5C is an opt-in regime, requiring a person to apply for a settlement system to be designated.
-
-In this order, the NZCDC settlement system is declared to be a designated settlement system for the purposes of [Part 5C](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599). The order also specifies—
-
-- the documents that evidence the rules of the NZCDC settlement system:
-- the specified operator of the NZCDC settlement system:
-- that the specified operator of the NZCDC settlement system is an operator to whom [section 103A](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM2589604) of the Personal Property Securities Act 1999 applies:
-- the contact person for the NZCDC settlement system:
-- conditions to which the designation of the NZCDC settlement system as a designated settlement system is subject:
-- that New Zealand Clearing Limited and New Zealand Depository Limited are both operators of, and participants in, the NZCDC settlement system.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 2 September 2010.
 
-This order is administered by the Reserve Bank of New Zealand.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Order 2010 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
