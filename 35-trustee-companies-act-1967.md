@@ -9,15 +9,15 @@ assent: "1967-10-26"
 
 # Trustee Companies Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/35-trustee-companies-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/35-trustee-companies-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/35-trustee-companies-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/35/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/35-trustee-companies-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/35-trustee-companies-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/35-trustee-companies-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/35/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 1 December 2014
 
 **Assent:** 26 October 1967
 
 **Commencement:** 26 October 1967
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -188,10 +188,10 @@ In every case in which any trustee company is empowered to apply for administrat
 - (j) guardian *ad litem* for the purposes of proceedings in any court:
 - (k) attorney under any power of attorney, or agent without power of attorney, for any trustee, person, company, or corporation:
 - (l) agent for the purpose of resealing in New Zealand any probate or letters of administration (within the meaning of [Part 2](../1969/52-administration-act-1969.md#DLM393088) of the Administration Act 1969) granted outside New Zealand:
-- (m) statutory supervisor (as defined in the [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364)) in respect of a retirement village covered by the trustee company's licence under the [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100):
+- (m) statutory supervisor (as defined in the [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364)) in respect of a retirement village covered by the trustee company's licence under the [Financial Markets Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100):
 - (n) arbitrator or umpire for the purposes of the Arbitration Act 1908 or pursuant to any submission to arbitration by parties to any dispute:
 - (o) *\[Repealed\]*
-- (p) trustee or statutory supervisor (as defined in the [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100)) in respect of a security covered by the trustee company's licence under that Act:
+- (p) supervisor (as defined in [section 4(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) of the Financial Markets Supervisors Act 2011) in respect of a financial product or scheme the supervision of which is covered by the trustee company's licence under that Act:
 - (q) custodian trustee under [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956:
 - (r) share or debenture or note registrar for any company carrying on business in New Zealand:
 - (s) trustee or assignee for the benefit of creditors:
@@ -207,8 +207,9 @@ In every case in which any trustee company is empowered to apply for administrat
 - Section 7(2)(i): amended, on 1 October 1988, pursuant to [section 113](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128103) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
 - Section 7(2)(l): amended, on 1 January 1971, pursuant to [section 84(1)](../1969/52-administration-act-1969.md#DLM393346) of the Administration Act 1969 (1969 No 52).
 - Section 7(2)(m): replaced, on 1 October 2011, by [section 76(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651322) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 7(2)(m): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 7(2)(o): repealed, on 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) of the Local Government Act 2002 (2002 No 84).
-- Section 7(2)(p): replaced, on 1 October 2011, by [section 76(3)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651322) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 7(2)(p): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 7(2)(t): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 7(2)(u): replaced, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 
@@ -655,10 +656,13 @@ The trustee company which establishes a Group Investment Fund shall—
 
 (3) On a withdrawal from a Group Investment Fund, interest shall be allowed, in accordance with paragraph (a) of [section 30](#DLM381494), to the day of the month as at which a determination is made nearest to the date of the withdrawal.
 
+(4) In this section, **stock exchange** has the same meaning as in [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993.
+
 <details><summary>Amendment history</summary>
 
 - Section 31: replaced, on 19 March 1990, by section 2 of the Trustee Companies Amendment Act 1990 (1990 No 16).
 - Section 31(1)(b): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 31(4): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -707,6 +711,7 @@ The trustee company which establishes a Group Investment Fund shall—
 
 - (a) it makes initial disclosure to persons with a present interest in that money in accordance with regulations made under this Act; or
 - (b) regulations made under this Act dispense with the requirement for initial disclosure; or
+- (ba) a product disclosure statement in relation to the investment of that money in the fund has been lodged in accordance with the requirements of [Part 3](../2013/69-financial-markets-conduct-act-2013.md#DLM4090967) of the Financial Markets Conduct Act 2013 and regulations made under that Act; or
 - (c) an investment statement in relation to the investment of that money in the Fund has been issued in accordance with the requirements of [sections 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 and regulations made under that Act.
 
 (3) A trustee company must make ongoing disclosure of any management fee charged or retained in accordance with regulations made under this Act.
@@ -718,6 +723,7 @@ The trustee company which establishes a Group Investment Fund shall—
 <details><summary>Amendment history</summary>
 
 - Section 32A: inserted, on 1 July 2003, by [section 5(1)](../2002/48-trustee-companies-amendment-act-2002.md#DLM164226) of the Trustee Companies Amendment Act 2002 (2002 No 48).
+- Section 32A(2)(ba): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -741,6 +747,22 @@ Where any investments and funds comprising a Group Investment Fund are employed 
 <details><summary>Amendment history</summary>
 
 - Section 33B: inserted, on 1 October 2007, by [section 244](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401914) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+</details>
+
+<a id="DLM6347014"></a>
+
+#### 33C Trustee company may not make regulated offer of managed investment products in certain group investment funds
+
+(1) A trustee company may not make a regulated offer of managed investment products in a group investment fund established by it under this Part if the fund was established after the date on which this section comes into force.
+
+(2) Nothing in subsection (1) affects the rights, powers, and duties of a trustee company under [sections 29 to 33B](#DLM381491).
+
+(3) In this section, **regulated offer** and **managed investment products** have the same meanings as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 33C: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1017,7 +1039,7 @@ No trustee company to which this Part applies or to which this Part or the Trust
 
 #### 48 Repeals
 
-The enactments specified in [Schedule 3](#DLM381763) are hereby repealed.
+The enactments specified in [Schedule 3](#DLM3161606) are hereby repealed.
 
 <a id="DLM381750"></a>
 
@@ -1215,7 +1237,7 @@ This is a reprint of the Trustee Companies Act 1967 that incorporates all the am
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -1226,6 +1248,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Auctioneers Act 2013 (2013 No 148): [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
