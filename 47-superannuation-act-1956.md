@@ -2,16 +2,16 @@
 title: "Government Superannuation Fund Act 1956"
 work: "act/public/1956/47"
 number: "1956 No 47"
-assent: "1956-10-25"
+assent: "1956-10-24"
 ---
 
 <a id="DLM446000"></a>
 
 # Government Superannuation Fund Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 December 2014
 
 **Former title:** Superannuation Act 1956
 
@@ -799,14 +799,14 @@ The following must from time to time be paid out of the Fund:
 
 - (a) borrow money (neither on behalf of the Authority nor in respect of the Fund); nor
 - (b) mortgage or charge any of the real or personal property of the Fund, whether present or future, as security; nor
-- (c) enter into a derivative transaction, or amend the terms of that transaction, (where **derivative transaction** includes swaps, options, futures, and any combination of those things).
+- (c) enter into an agreement constituting a derivative (within the meaning of [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013) or amend the terms of that agreement.
 
 (2) The Minister's approval may be given for any class of transactions in subsection (1)(a) to (c).
 
 <details><summary>Amendment history</summary>
 
 - Section 15C: inserted, on 2 October 2001, by [section 7(1)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98825) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 15C(1)(c): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 15C(1)(c): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1323,15 +1323,13 @@ the question shall be determined by the Authority.
 
 <a id="DLM446389"></a>
 
-#### 19H Application of Superannuation Schemes Act 1989
+#### 19H Application of Part 4 of Financial Markets Conduct Act 2013
 
-(1) Each of the schemes shall continue to be registered as a superannuation scheme under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) and, subject to subsection (2), that Act shall apply accordingly.
-
-(2) Nothing in [sections 7 to 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 shall apply in respect of any of the schemes.
+Each of the schemes must be treated for the purposes of this Act and any other Act as if it is registered on the register of managed investment schemes under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) as a superannuation scheme, but [Part 4](../2013/69-financial-markets-conduct-act-2013.md#DLM4091073) of that Act otherwise does not apply to it.
 
 <details><summary>Amendment history</summary>
 
-- Section 19H: inserted, on 1 October 1995, by [section 4](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366233) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 19H: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1489,7 +1487,7 @@ provided also that, except with the consent of the Authority,—
 - (a) no person shall elect to contribute to the Fund in respect of any part of that period for which his employment was otherwise than on a full-time basis:
 - (b) no person who is employed otherwise than on a full-time basis shall elect to contribute to the Fund in respect of any part of that period, whether or not his service was on a full-time basis during that part of that period.
 
-(2) For the purposes of this section employment in the Post Office as a message-boy for any period in excess of 2 years shall be deemed to be service in the Government service.
+(2) For the purposes of this section, employment in the Post Office as a message-boy for any period in excess of 2 years shall be deemed to be service in the Government service.
 
 (3) Subject to the consent of the Authority in each case, employment as a probationer under section 78 of the Education Act 1914 for any period before 9 November 1920 (being the date of the passing of section 19 of the Education Amendment Act 1920) shall, to the extent to which the Authority determines in each case, be deemed for the purposes of this section to be service in the Government service.
 
@@ -2024,7 +2022,7 @@ where—
 
 #### 38 Computation of retiring allowances on average salary for last 5 years of service
 
-(1) For the purpose of computing the retiring allowance to be granted to a contributor his annual salary shall be deemed to be the average rate of salary on the basis of which he contributed to the Fund during the 5 years immediately preceding his retirement, or, if the length of his contributory service is less than 5 years, then during his contributory service:
+(1) For the purpose of computing the retiring allowance to be granted to a contributor, his annual salary shall be deemed to be the average rate of salary on the basis of which he contributed to the Fund during the 5 years immediately preceding his retirement, or, if the length of his contributory service is less than 5 years, then during his contributory service:
 
 provided that where by reason of age or infirmity the contributor's salary has been reduced (whether by reason of his transfer or appointment to another position or otherwise), his retiring allowance shall be computed on the average rate of salary on the basis of which he contributed to the Fund during the 5 years immediately preceding that reduction or transfer, or the 5 years immediately preceding his retirement, whichever of those average rates is the higher:
 
@@ -2134,7 +2132,7 @@ provided that the contributions payable by the contributor under [section 29](#D
 
 (3) Where the retirement of any contributor entitled to a refund under this section is compulsory for any reason other than misconduct, he shall be entitled, in addition to the refund, to receive a further sum by way of interest computed in the same manner as if the contributions from time to time paid by him (after deducting all sums from time to time received by him from the Fund) had been invested at compound interest with yearly rests at a rate calculated using a method that has been determined by the Authority, approved by the Minister, and published in the *Gazette*.
 
-(4) All such interest shall be computed as if all moneys paid into or out of the Fund during any financial year has been so paid on 30 June in that year; but interest shall be allowed as aforesaid for the broken period of the year in which the contributor retires.
+(4) All such interest shall be computed as if all moneys paid into or out of the Fund during any financial year have been so paid on 30 June in that year; but interest shall be allowed as aforesaid for the broken period of the year in which the contributor retires.
 
 (5) For the purposes of this Act no retirement of a contributor from the Government service shall be deemed to be compulsory merely because the contributor is deprived of the position held by him in that service if at any time within 3 months before the deprivation he has been offered and has failed or refused to accept some other position in the Government service which the controlling authority considers suitable for him at a salary not less than that of the position so held by him.
 
@@ -2517,7 +2515,7 @@ Any money payable out of the Fund under the foregoing provisions to the personal
 
 (1) Subject to the provisions of this section, for the purpose of computing the length of contributory service of any employee of the Cook Islands Public Service or the Niue Public Service or the Tokelau Public Service or of the Samoan Public Service, every complete continuous year of service in any of those Services shall be computed as 1 year and a half.
 
-(2) The foregoing provisions of this section shall not apply with respect to any period served by any such employee on or after 1 April 1931, unless after his having served for not less than 9 years in the Cook Islands Public Service or the Niue Public Service or the Tokelau Public Service or the Samoan Public Service, or partly is one of those Services and partly in 1 or more of the other Services, the Authority directs that this section shall so apply.
+(2) The foregoing provisions of this section shall not apply with respect to any period served by any such employee on or after 1 April 1931, unless after his having served for not less than 9 years in the Cook Islands Public Service or the Niue Public Service or the Tokelau Public Service or the Samoan Public Service, or partly in one of those Services and partly in 1 or more of the other Services, the Authority directs that this section shall so apply.
 
 (2A) The foregoing provisions of this section shall not apply to any period served by any contributor as an employee of either the Cook Islands Public Service or the Niue Public Service or the Tokelau Public Service or the Samoan Public Service after 31 March 1960:
 
@@ -2787,7 +2785,7 @@ provided also that every contributor who on 31 March 1957 was contributing in re
 
 (3) Every decision of the Authority under this section shall be final and conclusive.
 
-(4) Where an election is made under this section the Authority may direct that arrears of contributions in respect of any period during which the concession or benefit has been enjoyed by the contributor (whether before or after the commencement of this Act), shall be paid by him, together with compound interest thereon computed with yearly rests at such rate as the Authority determines, within such time and in such manner as the Authority may in any case allow.
+(4) Where an election is made under this section, the Authority may direct that arrears of contributions in respect of any period during which the concession or benefit has been enjoyed by the contributor (whether before or after the commencement of this Act) shall be paid by him, together with compound interest thereon computed with yearly rests at such rate as the Authority determines, within such time and in such manner as the Authority may in any case allow.
 
 (5) So long as any person who makes an election under this section continues to be a contributor to the Fund and to enjoy the concession or benefit he shall not be permitted to discontinue his contributions in respect of the concession or benefit.
 
@@ -3506,7 +3504,7 @@ where—
   - (i) a deferred pension; or
   - (ii) a deferred lump sum,—
 
-  in accordance with those regulations:
+  in accordance with those regulations; or
 
 - (c) if the contributor will not have attained the age of 50 years on the expiration of that period, elects to leave the contributor's contributions in the Fund, subject to the right to elect to take a refund under subsection (5).
 
@@ -3581,7 +3579,7 @@ where—
 
 - (a) elect to receive a refund of the contributor's contributions to the Fund (less any amounts already received by the contributor from the Fund) increased, in respect of contributions paid in respect of any period after 1 May 1985 under any Part of this Act other than [Part 2](#DLM446395), [Part 3](#DLM446995), or [Part 6](#DLM447560) by 0.25% for every month beginning on or after 1 May 1985 during which the person was a contributor under any Part of this Act other than Part 2, Part 3, or Part 6:
 - (b) if the contributor has not attained the age of 50 years, make an election that [section 61R(1)(c)](#DLM446956) shall apply in respect of the contributor and the contributor's contributions:
-- (c) if the contributor has not less than 10 years' contributory service, elect to have the transfer value of the contributor's contributions as determined in accordance with subsection (6), paid to any superannuation scheme nominated by the contributor that is approved by the Authority and is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md):
+- (c) if the contributor has not less than 10 years' contributory service, elect to have the transfer value of the contributor's contributions as determined in accordance with subsection (6), paid to any retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) that is nominated by the contributor and approved by the Authority:
 - (d) if the contributor has not less than 10 years' contributory service, elect, not more than 6 months after the date of the contributor's ceasing to be in Government service or such extended period as the Authority may allow, to leave the contributor's contributions in the Fund on the basis that the contributor may make a further election not sooner than 3 months before the contributor attains the age of 50 years to receive a retiring allowance which shall commence to be payable to the contributor on such date as the contributor may elect being a date on or after the day on which the contributor attains the age of 50 years and shall continue to be payable to the contributor during any period when the contributor is not contributing to the Fund.
 
 (2) Every election under subsection (1) may, subject to subsection (3), be revoked and the contributor may thereupon make an election under any other paragraph of that subsection.
@@ -3620,9 +3618,7 @@ whichever is the lesser, and the amount that would be included in any refund of 
 - Section 61S: inserted, on 29 March 1985, by [section 13](../1985/62-government-superannuation-fund-amendment-act-1985.md#DLM75686) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 61S(1)(a): replaced, on 25 December 1986, by [section 13](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100511) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 - Section 61S(1)(b): amended, on 1 July 1991, by [section 9(5)](../1990/77-government-superannuation-fund-amendment-act-no-2-1990.md#DLM214620) of the Government Superannuation Fund Amendment Act (No 2) 1990 (1990 No 77).
-- Section 61S(1)(c): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 61S(1)(c): amended, on 1 April 1990, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (1989 No 10).
-- Section 61S(1)(c): amended, on 22 March 1989, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (1989 No 10).
+- Section 61S(1)(c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 61S(1)(d): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 61S(1)(d): amended, on 1 April 1988, by [section 11(1)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128798) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 61S(3): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
@@ -3728,7 +3724,7 @@ subsection (3) of [section 21](#DLM446405); [sections 22](#DLM446406), [23](#DLM
 
 - (a) all references in this Act to the controlling authority shall be deemed to be references to the Chief of Defence Force:
 - (b) [section 25](#DLM446452) shall be read subject to the provisions of [section 66](#DLM447052) as if service for the purposes of the National Provident Fund Act 1950 were service in the Government service:
-- (c) [section 33](#DLM446508) shall not apply in the case of any reduction of a contributor's salary by reason of his ceasing to hold any rank higher than his substantive rank but in the case of every such reversion at any time after 3 September 1939, the contributor shall receive a refund, without interest, of the amount of his contributions to the Fund in respect of the excess of his salary over the salary for the rank to which he reverts (except in respect of any period before the said date), and the amount of that excess shall not be deemed to form part of his salary for the purposes of this Act:
+- (c) [section 33](#DLM446508) shall not apply in the case of any reduction of a contributor's salary by reason of his ceasing to hold any rank higher than his substantive rank but, in the case of every such reversion at any time after 3 September 1939, the contributor shall receive a refund, without interest, of the amount of his contributions to the Fund in respect of the excess of his salary over the salary for the rank to which he reverts (except in respect of any period before the said date), and the amount of that excess shall not be deemed to form part of his salary for the purposes of this Act:
 - (d) subsections (3) and (4) of [section 42](#DLM446601) shall not apply in the case of a contributor who retires only because his services are no longer required at the expiration of the period of his engagement unless the length of his contributory service as a permanent member is 12 years or more:
 
   provided that in the case of any contributor who was a permanent member on 24 November 1967 (being a contributor who on that date was serving under an engagement at the expiration of which he would have completed 8 years or more contributory service as a permanent member or who on or before that date had accepted the offer of further service under such an engagement), subsections (3) and (4) of the said [section 42](#DLM446601) shall apply as if section 7 of the Government Superannuation Fund Amendment Act 1967 had not been enacted.
@@ -3827,7 +3823,7 @@ provided that, in respect of any period before 10 July 1975, the minimum contrib
 
 (1) Every person who is or becomes a permanent member of the regular forces or a regular serviceman and is not a contributor to the Government Superannuation Fund shall become a contributor to that Fund on and after 1 April 1975 or the date of his becoming a permanent member or regular serviceman, whichever is the later:
 
-provided also that any person to whom this subsection applies, being a person whose age at the date of enlistment was not less than 35 years and who is not a contributor to the Government Superannuation Fund, may, with the consent of the Chief of Defence Force, elect in accordance with subsection (1A) not to become a contributor to that Fund.
+provided that any person to whom this subsection applies, being a person whose age at the date of enlistment was not less than 35 years and who is not a contributor to the Government Superannuation Fund, may, with the consent of the Chief of Defence Force, elect in accordance with subsection (1A) not to become a contributor to that Fund.
 
 (1A) Every such election shall be made within 6 months after the person concerned has become a permanent member of the regular forces or a regular serviceman, or within 6 months after the commencement of this subsection, whichever is the later:
 
@@ -3861,7 +3857,7 @@ not being in any case a date before the day on which he attains the age of 17 ye
 
 (1) Subject to the provisions of this Part, where any contributing member has served as a member of any of Her Majesty's forces for any period or periods before the commencement of his contributory service as a permanent member of the regular forces or regular serviceman, he may elect to contribute to the Fund in respect of the whole or any part of that period or those periods of previous service.
 
-(2) Every election under this section shall be made within 6 months after the contributing member has become a permanent member of the regular forces or regular serviceman, or with the consent of the Authority, at any time thereafter.
+(2) Every election under this section shall be made within 6 months after the contributing member has become a permanent member of the regular forces or regular serviceman or, with the consent of the Authority, at any time thereafter.
 
 (3) No election shall be made under this section so as to enable any contributing member—
 
@@ -4476,7 +4472,7 @@ Any contributor under this Part may, subject to regulations made under [section 
 
 (2) For the purposes of determining the amount of any refund of contributions payable to any contributor under subsection (1), the amount of the refund shall include any amount payable to the contributor under [section 35(1)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439041) of the Government Superannuation Fund Amendment Act 1976.
 
-(3) Where any contributor is entitled to receive a payment under subsection (1) and the contributor has not less than 10 years contributory service, the contributor may elect to decline the payment and to have the transfer value of the contributor's contributions (as determined in accordance with subsection (5)) paid to any superannuation scheme nominated by the contributor that is approved by the Authority and is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+(3) Where any contributor is entitled to receive a payment under subsection (1) and the contributor has not less than 10 years contributory service, the contributor may elect to decline the payment and to have the transfer value of the contributor's contributions (as determined in accordance with subsection (5)) paid to any retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) that is nominated by the contributor and approved by the Authority.
 
 (4) Any election under subsection (3) may be revoked, but shall be irrevocable once any payment has been accepted from the Fund pursuant to that election.
 
@@ -4514,9 +4510,7 @@ and the entitlement of the spouse or partner to the refund or annuity shall not 
 - Section 71K(1)(b): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 71K(1)(b): amended, on 1 July 1992, by [section 10](../1992/61-government-superannuation-fund-amendment-act-no-2-1992.md#DLM268523) of the Government Superannuation Fund Amendment Act (No 2) 1992 (1992 No 61).
 - Section 71K(1)(b): amended, on 1 April 1990, pursuant to [section 102(5)](../1990/28-defence-act-1990.md#DLM206942) of the Defence Act 1990 (1990 No 28).
-- Section 71K(3): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 71K(3): amended, on 1 April 1990, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (1989 No 10).
-- Section 71K(3): amended, on 22 March 1989, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (1989 No 10).
+- Section 71K(3): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 71K(6): inserted, on 1 April 1988, by [section 14](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM129101) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 71K(7): inserted, on 1 April 1988, by [section 14](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM129101) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 71K(8): inserted, on 1 April 1988, by [section 14](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM129101) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
@@ -4544,8 +4538,6 @@ and the entitlement of the spouse or partner to the refund or annuity shall not 
   >   - (ii) a refund of the contributor's contributions to the Fund including interest, as if the contributor had ceased service in the regular forces on the date of the contributor's death and become entitled to receive a refund of contributions under [section 71K(1)](#DLM447190)—
   >
   >   whichever is the greater:
-
-  .
 
 <details><summary>Amendment history</summary>
 
@@ -4634,7 +4626,7 @@ whichever is the earlier.
 - (a) as if the references in [section 61N(1)(a)](#DLM446932), section 61N(2)(a), and [section 61O to section 61S(1)(a)](#DLM446940) were references to [section 71K(1)](#DLM447190); and
 - (b) as if the reference in [section 61N(1)(b)](#DLM446932) to [section 61T(2)](#DLM446991) were a reference to [section 71S(2)](#DLM447245).
 
-(5) Where any contributor to whom subsection (4) applies dies, no annuity shall be payable under [sections 61N(1)(b)](#DLM446932) or 61N(2)(b) until such time as the contributor's annual retiring allowance would have been payable had the contributor survived and attained the age at which the contributor elected to receive the retiring allowance.
+(5) Where any contributor to whom subsection (4) applies dies, no annuity shall be payable under [section 61N(1)(b)](#DLM446932) or 61N(2)(b) until such time as the contributor's annual retiring allowance would have been payable had the contributor survived and attained the age at which the contributor elected to receive the retiring allowance.
 
 (6) For the purposes of calculating the amount of the retiring allowance payable to the contributor at the date at which the contributor has elected to receive the retiring allowance, and for the purposes of calculating any annuity, the contributor shall be deemed to have been receiving from the date of retirement an annual retiring allowance of an amount calculated from time to time according to the formula set out in subsection (7) or subsection (8) (as appropriate).
 
@@ -5906,7 +5898,7 @@ Any contributor under this Part may, subject to regulations made under [section 
 (1) Where the judicial service of any Judge ceases for any reason (other than the death of the Judge), the Judge may—
 
 - (a) elect to receive a refund of his or her contributions to the Judges Superannuation Account (less any amounts already received by the Judge from that Account) increased, in respect of contributions paid in respect of any period after 1 May 1985 under this Part or [Part 4](#DLM447249), by 0.25% for every month beginning on or after 1 May 1985 during which the Judge was a contributor under this Part or Part 4:
-- (b) if the Judge has not less than 10 years' judicial service, elect to have the transfer value of his or her contributions (as determined in accordance with [section 81S](#DLM447494)) paid to any superannuation scheme nominated by him or her that is approved by the Authority and is approved under the Superannuation Schemes Act 1976 and classified under that Act as an employee pension superannuation scheme or a personal pension superannuation scheme or is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md):
+- (b) if the Judge has not less than 10 years' judicial service, elect to have the transfer value of his or her contributions (as determined in accordance with [section 81S](#DLM447494)) paid to any retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) that is nominated by him or her and approved by the Authority:
 - (c) if the Judge has not less than 10 years' judicial service, elect, not more than 6 months after the date of ceasing judicial service or such extended period as the Authority may allow, to leave his or her contributions in the Judges Superannuation Account on the basis that—
   - (i) he or she may make a further election, not sooner than 3 months before he or she attains the age of 50 years, to receive a retiring allowance from such date as he or she may specify in the election, being a date on or after the day on which he or she attains the age of 50 years; and
   - (ii) the retiring allowance shall continue to be payable to him or her during any period when the Judge is not contributing to the Judges Superannuation Account.
@@ -5918,7 +5910,7 @@ Any contributor under this Part may, subject to regulations made under [section 
 <details><summary>Amendment history</summary>
 
 - Section 81P: inserted (with effect on 1 April 1988), on 8 May 1989, by [section 4](../1989/23-government-superannuation-fund-amendment-act-1989.md#DLM147082) of the Government Superannuation Fund Amendment Act 1989 (1989 No 23).
-- Section 81P(1)(b): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 81P(1)(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 81P(1)(c): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 81P(3): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 
@@ -7344,7 +7336,7 @@ where—
 - (a) the references in that section to Government service were references to service in the Police:
 - (b) the references in that section to [section 61L](#DLM446896) were references to [section 88F](#DLM447742).
 
-(2) Where any person makes an election under [section 61S(1)(b)](#DLM446976) (as applied by subsection (1)) [section 61R](#DLM446956) shall apply in respect of the contributor and the contributions as if—
+(2) Where any person makes an election under [section 61S(1)(b)](#DLM446976) (as applied by subsection (1)), [section 61R](#DLM446956) shall apply in respect of the contributor and the contributions as if—
 
 - (a) the references in that section to Government service were references to service in the Police:
 - (b) the references in that section to [section 61L](#DLM446896) were references to [section 88F](#DLM447742).
@@ -7764,7 +7756,7 @@ where—
 
 (1) [Section 61S](#DLM446976) shall apply to contributors under this Part, as if the references in that section to Government service were references to service in the prisons service.
 
-(2) Where any person makes an election under [section 61S(1)(b)](#DLM446976) (as applied by subsection (1)) [section 61R](#DLM446956) shall apply in respect of the contributor and the contributions as if the references in that section to Government service were references to service in the prisons service.
+(2) Where any person makes an election under [section 61S(1)(b)](#DLM446976) (as applied by subsection (1)), [section 61R](#DLM446956) shall apply in respect of the contributor and the contributions as if the references in that section to Government service were references to service in the prisons service.
 
 (3) Where any person makes an election under [section 61S(1)(b)](#DLM446976) (as applied by subsection (1)), [section 88R](#DLM447810) shall not apply in respect of any contributory service under this Part unless the person again becomes a contributor under this Part.
 
@@ -8033,7 +8025,7 @@ Where under any provision of this Act more persons than 1 have claims as spouses
 (1) Any contributor who becomes entitled to a retiring allowance under this Act may elect to surrender the right to receive a proportion of the retiring allowance and to receive instead payment out of the Fund of a sum equal to,—
 
 - (a) in the case of a contributor to the Fund under [Part 2A](#DLM446842), [Part 4](#DLM447249), [Part 5A](#DLM447398), [Part 6A](#DLM447722), or [Part 6B](#DLM447789), 12 times the amount by which the annual retiring allowance is reduced by the surrender:
-- (b) in the case of any other contributor (not being a contributor to whom [section 71M](#DLM447205) of this Act or [section 14](../1970/116-superannuation-amendment-act-1970.md#DLM395762) of the Government Superannuation Amendment Act 1970 applies or a person to whom an annual retiring allowance is payable under [Part 6](#DLM447560)), 10.8 times the amount by which the annual retiring allowance is reduced by the surrender.
+- (b) in the case of any other contributor (not being a contributor to whom [section 71M](#DLM447205) of this Act or [section 14](../1970/116-superannuation-amendment-act-1970.md#DLM395762) of the Government Superannuation Fund Amendment Act 1970 applies or a person to whom an annual retiring allowance is payable under [Part 6](#DLM447560)), 10.8 times the amount by which the annual retiring allowance is reduced by the surrender.
 
 (2) For the purposes of subsection (1) a contributor shall be deemed to be entitled to a retiring allowance under this Act in any case where he would have been so entitled if he had retired on the date of his election.
 
@@ -8836,7 +8828,7 @@ Signature of chargeholder:
 
 ## Schedule 2 Enactments repealed
 
-[s 99](#DLM448031)
+[s 99(1)](#DLM448031)
 
 <details><summary>Amendment history</summary>
 
@@ -9811,7 +9803,7 @@ The board may delegate any of the functions or powers of the board or the Author
 
 (3) For the purposes of applying the Government Superannuation Fund Act 1956 in accordance with subclause (1), **controlling authority**, in relation to that employee, means the board.
 
-(4) In this section, references to the board include references to a company referred to in [section 15B(5)(a) or (c)](#DLM446287).
+(4) In this clause, references to the board include references to a company referred to in [section 15B(5)(a) or (c)](#DLM446287).
 
 <details><summary>Amendment history</summary>
 
@@ -10405,14 +10397,8 @@ s 5
 |  |  |  |
 | --- | --- | --- |
 | 1 | Where the contributory service terminated before 15 June 1969. | 90% |
-| 2 | Where the contributory service commenced before 15 June 1969 and has not terminated by that date, and the case is not one to which clause 3 of this schedule applies. | The higher of—<br>- (a) 90%; and<br>- (b) 80% plus a percentage calculated in accordance with the following formula:<br>|  |
-  | --- |
-  | ![Image](47-superannuation-act-1956/act_nzl_pub.2005_105_end_sch_gph.5_v1.jpg) |<br>where—<br>*a* is the period of contributory service after 14 June 1969; and<br>*b* is the total period of contributory service,—<br>the calculation to be to the nearest whole number percent unless the application of the formula gives a figure exactly 0.5% below a whole number percent, in which case the calculation must be to the nearest whole number percent above. |
+| 2 | Where the contributory service commenced before 15 June 1969 and has not terminated by that date, and the case is not one to which clause 3 of this schedule applies. | The higher of—<br>- (a) 90%; and<br>- (b) 80% plus a percentage calculated in accordance with the following formula:<br>![This graphic contains a formula](47-superannuation-act-1956/act_nzl_pub.2005_105_end_sch_gph.5_v1.jpg)<br>where—<br>*a* is the period of contributory service after 14 June 1969; and<br>*b* is the total period of contributory service,—<br>the calculation to be to the nearest whole number percent unless the application of the formula gives a figure exactly 0.5% below a whole number percent, in which case the calculation must be to the nearest whole number percent above. |
 | 3 | Where—<br>- (a) the contributory service commences on or after 15 June 1969; or<br>- (b) the retiring allowance, annual allowance, or annuity is payable under Part 2A, Part 3A, Part 4, Part 5A, Part 6A, or Part 6B of the principal Act; or<br>- (ba) the annual retiring allowance, annual allowance, or annuity is payable under Part 6 of the principal Act as a result of a person ceasing to be a member after 30 June 1992; or<br>- (c) the retiring allowance, annual allowance, or annuity is payable to or in respect of any person in respect of whom an election has been made under section 16 or section 17 of the Government Superannuation Fund Amendment Act 1986. | 100%. |
-
-|  |
-| --- |
-| ![Image](47-superannuation-act-1956/act_nzl_pub.2005_105_end_sch_gph.5_v1.jpg) |
 
 ## Schedule 3 Date of qualification
 
@@ -11604,8 +11590,6 @@ see section 1(2)
 
   > (4) Part 2A shall apply in all respects to any permanent officer of the Niue Public Service who becomes a contributor to the Fund under this section.
 
-  :
-
 - (b) in respect of any permanent officer of the Tokelau Public Service, as if, on 21 October 1995, subsection (4) was repealed and the following subsection substituted:
 
   > (4) Part 2A shall apply in all respects to any permanent officer of the Tokelau Public Service who becomes a contributor to the Fund under this section.
@@ -11964,6 +11948,8 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [se
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
+
 Crown Entities Amendment Act 2013 (2013 No 51): [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162)
 
 Public Finance Amendment Act 2013 (2013 No 50): [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333)
@@ -12055,8 +12041,6 @@ State Sector Amendment Act (No 2) 1989 (1989 No 136): [section 31(1)](https://gi
 Public Finance Act 1989 (1989 No 44): [sections 83(7)](../1989/44-public-finance-act-1989.md#DLM163167), [86(1)](../1989/44-public-finance-act-1989.md#DLM163175)
 
 Government Superannuation Fund Amendment Act 1989 (1989 No 23)
-
-Superannuation Schemes Act 1989 (1989 No 10): [sections 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), [32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
 
 State Sector Act 1988 (1988 No 20): [sections 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
