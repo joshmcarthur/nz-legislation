@@ -10,9 +10,9 @@ gazetted: "2014-03-27"
 
 # Financial Markets Conduct (Fees) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/110/en/2014-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/110/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2014
+**Version as at:** 1 December 2014
 
 Jerry Mateparae, Governor-General
 
@@ -51,39 +51,63 @@ These regulations come into force on 1 April 2014.
 
 #### 3 Interpretation
 
-(1) In these regulations, unless the context otherwise requires,—
+In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503)
 
-**application** means an application referred to in Part 1 and **applicant** means the person who makes that application
+**crowd funding service** has the same meaning as in [regulation 185](326-financial-markets-conduct-regulations-2014.md#DLM6293529) of the Financial Markets Conduct Regulations 2014
 
-**crowd funding service** has the same meaning as in [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/50-financial-markets-conduct-phase-1-regulations-2014.md) of the Financial Markets Conduct (Phase 1) Regulations 2014
-
-**peer-to-peer lending service** has the same meaning as in [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/50-financial-markets-conduct-phase-1-regulations-2014.md) of the Financial Markets Conduct (Phase 1) Regulations 2014
+**peer-to-peer lending service** has the same meaning as in [regulation 185](326-financial-markets-conduct-regulations-2014.md#DLM6293529) of the Financial Markets Conduct Regulations 2014
 
 **vary**, in relation to the conditions of a licence, means to vary, revoke, add to, or substitute any of those conditions.
 
-(2) A reference in these regulations to a Part is a reference to a Part of the [Schedule](#DLM6001507) of these regulations.
+<details><summary>Amendment history</summary>
+
+- Regulation 3: replaced, on 1 December 2014, by [regulation 4](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299608) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
+
+</details>
 
 <a id="DLM6001521"></a>
 
-#### 4 Fees and costs payable
+#### 4 Application fees and costs
 
-The fees and costs set out in the [Schedule](#DLM6001507) are payable in respect of the matters set out in that schedule.
+(1) The fees and costs set out in [Schedule 1](#DLM6001507) are payable to the FMA by an applicant in respect of the matters set out in that schedule.
+
+(2) If [Part 1](#DLM6001510) of Schedule 1 specifies that a fee is to be charged on an hourly basis, the fee—
+
+- (a) must be determined in accordance with the table of hourly rates set out in [Part 2](#DLM6001512) of Schedule 1; and
+- (b) is payable for every hour and, on a pro rata basis, for every part-hour of work that is carried out.
+
+(3) If [Part 1](#DLM6001510) of Schedule 1 specifies that a fee is to be charged on an hourly basis for hours exceeding a specified number, the hourly fee—
+
+- (a) must be determined in accordance with the table of hourly rates set out in [Part 2](#DLM6001512) of Schedule 1; and
+- (b) is payable for every hour and, on a pro rata basis, for every part-hour of work that is carried out in excess of the specified number; but
+- (c) is payable only if the FMA has—
+  - (i) notified the applicant, in writing, that the hourly fee will or may be payable; and
+  - (ii) given the reasons why the number of hours spent on the application has exceeded, or is likely to exceed, the specified number.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4: replaced, on 1 December 2014, by [regulation 4](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299608) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
+
+</details>
 
 <a id="DLM6001559"></a>
 
-#### 5 Payment of fees and costs
+#### 5 Payment of application fees and costs
 
-(1) The fees in [Part 1](#DLM6001510) (except those that are payable on the hourly basis specified in [Part 2](#DLM6001512))—
+(1) The fees in [Part 1](#DLM6001510) of Schedule 1, other than those payable on an hourly basis, must accompany the relevant application.
 
-- (a) are payable by the applicant to the FMA; and
-- (b) must accompany the application.
+(2) All other fees and costs in [Schedule 1](#DLM6001507) are payable—
 
-(2) The fees in [Part 1](#DLM6001510) that are payable on the hourly basis specified in [Part 2](#DLM6001512) and the costs specified in [Part 3](#DLM6001517) are—
+- (a) on the issue of an invoice by or on behalf of the FMA; and
+- (b) within the time frame specified in the invoice.
 
-- (a) payable by the applicant to the FMA; and
-- (b) payable on an invoice issued by or on behalf of the FMA and within the time frame specified in that invoice.
+<details><summary>Amendment history</summary>
+
+- Regulation 5: replaced, on 1 December 2014, by [regulation 4](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299608) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
+
+</details>
 
 <a id="DLM6001560"></a>
 
@@ -101,15 +125,80 @@ The fees and costs set out in the [Schedule](#DLM6001507) are payable in respect
 
 <a id="DLM6001561"></a>
 
-#### 7 Fees inclusive of GST
+#### 7 Fees payable to FMA to be collected by Registrar
 
-The fees prescribed by these regulations are inclusive of goods and services tax.
+(1) A fee of $255.55 is payable to the Registrar on behalf of the FMA for lodging financial statements under [section 461H](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM6027081) of the Act.
+
+(2) The fee is payable on the lodgement of the statements by the person lodging the statements.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: replaced, on 1 December 2014, by [regulation 5](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299620) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
+
+</details>
+
+<a id="DLM6353399"></a>
+
+#### 8 Other fees payable to FMA
+
+(1) The fees set out in [Schedule 2](#DLM6356519) are payable to the FMA for the work carried out, by FMA members and employees in performing functions and providing services, in relation to the matters set out in that schedule.
+
+(2) If [Schedule 2](#DLM6356519) specifies that a fee is to be charged on an hourly basis, the fee is payable for every hour and, on a pro rata basis, for every part-hour of work that is carried out.
+
+(3) The fees in [Schedule 2](#DLM6356519) that are charged on an hourly basis are payable—
+
+- (a) on the issue of an invoice by or on behalf of the FMA; and
+- (b) within the time frame specified in the invoice.
+
+(4) All other fees in [Schedule 2](#DLM6356519) must accompany the relevant documents or request.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: inserted, on 1 December 2014, by [regulation 5](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299620) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
+
+</details>
+
+<a id="DLM6356500"></a>
+
+#### 9 Fees and charges payable to Registrar
+
+(1) The fees and charges in [Schedule 3](#DLM6356524) are payable in respect of the matters set out in that schedule.
+
+(2) The fees and charges are payable—
+
+- (a) to the Registrar:
+- (b) at the times prescribed in [Schedule 3](#DLM6356524):
+- (c) by the persons who lodge the relevant documents.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: inserted, on 1 December 2014, by [regulation 5](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299620) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
+
+</details>
+
+<a id="DLM6356501"></a>
+
+#### 10 Fees and charges inclusive of GST
+
+The fees and charges prescribed by these regulations are inclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10: inserted, on 1 December 2014, by [regulation 5](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299620) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
+
+</details>
 
 <a id="DLM6001507"></a>
 
-## Schedule Fees and costs
+## Schedule 1 Application fees and costs payable to FMA
 
 [r 4](#DLM6001521)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: replaced, on 1 December 2014, by [regulation 6(1)](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299625) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
+
+</details>
 
 <a id="DLM6001510"></a>
 
@@ -127,28 +216,36 @@ The fees prescribed by these regulations are inclusive of goods and services tax
 | 2 | Application under [section 404](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091585) of the Act to vary 1 or more conditions of a market services licence (except if the application is to vary 1 or more conditions of a market services licence so that the licence covers 1 or more types of market service in addition to the 1 or more types of market service already covered) | $115 plus fee charged on the hourly basis specified in [Part 2](#DLM6001512) |
 | 3 | Application under [section 404](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091585) of the Act to vary 1 or more conditions of a market services licence so that the licence covers 1 or more types of market service in addition to the 1 or more types of market service that it already covers | In respect of each additional type of market service, the same fee (including the fee charged on an hourly basis) as is payable under this Part for an application under [section 395](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091573) of the Act for a market services licence to cover that type of market service |
 | 4 | Application for an exemption under [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the Act | $115 plus fee charged on the hourly basis specified in [Part 2](#DLM6001512) |
+| 5 | Application under [section 315](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091465) of the Act for a licence to operate a financial product market | On the hourly basis specified in [Part 2](#DLM6001512) |
+| 6 | Application under [section 322](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091474) of the Act to vary the conditions of a licence to operate a financial product market | On the hourly basis specified in [Part 2](#DLM6001512) |
+| 7 | Application under [section 330](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091484) of the Act for approval of a market rule or market rule change | On the hourly basis specified in [Part 2](#DLM6001512) |
 | \*Each fee specified for an application for a licence to cover a type of market service applies regardless of whether the application is for 1 market services licence for each type of market service or 1 or more market services licences that cover more than 1 type of market service. |  |  |
 | \*\*The specified number of hours, in each case where this appears, refers to total hours of work carried out by members and employees of the FMA. |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 item 1: amended, on 1 August 2014, by [regulation 4](250-financial-markets-conduct-fees-amendment-regulations-2014.md#DLM6204308) of the Financial Markets Conduct (Fees) Amendment Regulations 2014 (LI 2014/250).
+- Schedule 1 Part 1 item 5: inserted, on 1 December 2014, by [regulation 6(2)](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299625) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
+- Schedule 1 Part 1 item 6: inserted, on 1 December 2014, by [regulation 6(2)](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299625) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
+- Schedule 1 Part 1 item 7: inserted, on 1 December 2014, by [regulation 6(2)](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299625) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
+
+</details>
 
 <a id="DLM6001512"></a>
 
 ### Part 2 Fees charged on an hourly basis
 
-Where [Part 1](#DLM6001510) refers to a fee charged on the hourly basis specified in this Part for hours exceeding a specified number, that fee—
+<details><summary>Amendment history</summary>
 
-- (a) is only payable if the FMA has notified the applicant, in writing, that the fee will or may be payable and given the reasons why the number of hours spent on the application has exceeded, or is likely to exceed, the specified number; and
-- (b) is only payable for hours or part-hours of work (in excess of the specified number) carried out in respect of the application by the persons referred to in the table of hourly rates; and
-- (c) must be determined as follows for each hour or, on a proportional basis, part-hour (in excess of the specified number) of such work carried out after the FMA has notified the applicant in accordance with paragraph (a):
+- Schedule 1 Part 2: replaced, on 1 December 2014, by [regulation 6(3)](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299625) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
 
-  |  |  |  |
-  | --- | --- | --- |
-  | **Table of hourly rates** |  |  |
-  | **Category** |  | **Fee** |
-  | (i) | For each hour of work carried out by a member of the FMA | $230.00 |
-  | (ii) | For each hour of work carried out by an employee of the FMA who is qualified in accountancy, auditing, business, commerce, economics, or law | $178.25 |
-  | (iii) | For each hour of work carried out by an employee of the FMA who the FMA is satisfied has a professional level of skills, training, or experience in financial markets matters of the kind to which the application relates | $178.25 |
+</details>
 
-Where [Part 1](#DLM6001510) specifies a fee charged on the hourly basis specified in this Part (not limited to hours exceeding a specified number), that fee must be determined in accordance with the table of hourly rates for each hour or, on a proportional basis, part-hour of work carried out in respect of the application by the persons referred to in that table.
+| **Category** | **Fee** |
+| --- | --- |
+| For each hour of work carried out by a member of the FMA | $230.00 |
+| For each hour of work carried out by an employee of the FMA who is qualified in accountancy, auditing, business, commerce, economics, or law | $178.25 |
+| For each hour of work carried out by an employee of the FMA who the FMA is satisfied has a professional level of skills, training, or experience in financial markets matters of the kind to which the application relates | $178.25 |
 
 <a id="DLM6001517"></a>
 
@@ -159,11 +256,88 @@ The FMA is authorised to require payment of costs incurred by the FMA in relatio
 - (a) obtaining expert advice or assistance:
 - (b) printing and publishing in connection with the application, including in publishing notices in the *Gazette*.
 
+<a id="DLM6356519"></a>
+
+## Schedule 2 Other fees payable to FMA
+
+[r 8](#DLM6353399)
+
 <details><summary>Amendment history</summary>
 
-- Schedule: amended, on 1 August 2014, by [regulation 4](250-financial-markets-conduct-fees-amendment-regulations-2014.md#DLM6204308) of the Financial Markets Conduct (Fees) Amendment Regulations 2014 (LI 2014/250).
+- Schedule 2: inserted, on 1 December 2014, by [regulation 7](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299628) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
 
 </details>
+
+<a id="DLM6356520"></a>
+
+### Part 1 Schedule of fees
+
+| **Section of the Act** | **Description** | **Fees** |
+| --- | --- | --- |
+| [109](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091087) | Request for consent to amend or replace trust deed | On the hourly basis specified in [Part 2](#DLM6356522) |
+| [122(2)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091103) | Request for consent to remove supervisor | On the hourly basis specified in [Part 2](#DLM6356522) |
+| [126(2)(e)(iii)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091111) | Request for certificate of compliance | On the hourly basis specified in [Part 2](#DLM6356522) |
+| [131(1)(c)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091116) | Request for consent to change the conditions of entry or the way in which conditions of entry are applied | On the hourly basis specified in [Part 2](#DLM6356522) |
+| [134(1)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091124) | Request to direct the removal of the registration of a registered scheme as a particular type of scheme | On the hourly basis specified in [Part 2](#DLM6356522) |
+| [134(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091124) | Request to direct the registration of a scheme as a particular type of scheme | On the hourly basis specified in [Part 2](#DLM6356522) |
+| [139(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091130) | Request for consent to amend or replace governing document | On the hourly basis specified in [Part 2](#DLM6356522) |
+| [140(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091131) | Request for consent to amend or replace governing document | On the hourly basis specified in [Part 2](#DLM6356522) |
+| [171(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091169) | Request for consent to allow scheme property to revert to contributor who is not a participant | On the hourly basis specified in [Part 2](#DLM6356522) |
+| [179(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091184) | Request for permission to transfer scheme participant without participant’s consent | On the hourly basis specified in [Part 2](#DLM6356522) |
+| [181(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091186) | Request for consent to transfer scheme participants to another scheme | On the hourly basis specified in [Part 2](#DLM6356522) |
+| [186(4)(c)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091194) | Request to appoint temporary manager | On the hourly basis specified in [Part 2](#DLM6356522) |
+| [190(2)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091199) | Request for consent to withhold information or retain copy of information | On the hourly basis specified in [Part 2](#DLM6356522) |
+| [193(2)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091207) | Request for consent to remove supervisor | On the hourly basis specified in [Part 2](#DLM6356522) |
+| [195(1)(c)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091212) | Request to direct that registration of a registered scheme be cancelled | On the hourly basis specified in [Part 2](#DLM6356522) |
+| [213(1)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091233) | Review of financial statements on winding up | $255.55 |
+| [213(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091233) | Request to extend period for compliance | On the hourly basis specified in [Part 2](#DLM6356522) |
+| [224(2)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091249) | Request to authorise non-compliance | On the hourly basis specified in [Part 2](#DLM6356522) |
+| [596](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM5155282) | Request to approve a scheme as a Schedule 3 scheme | $178.25 |
+| Sch 4, [cl 26(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702406) | Request for consent to amend or replace governing document | On the hourly basis specified in [Part 2](#DLM6356522) |
+| Sch 4, [cl 27(3)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702408) | Request for consent to rescind existing and execute new governing document | On the hourly basis specified in [Part 2](#DLM6356522) |
+| Sch 4, [cl 28(3)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702409) | Request for consent to rescind existing and execute new governing document | On the hourly basis specified in [Part 2](#DLM6356522) |
+
+<a id="DLM6356522"></a>
+
+### Part 2 Fees charged on an hourly basis
+
+| **Category** | **Fee** |
+| --- | --- |
+| For each hour of work carried out by a member of the FMA | $230.00 |
+| For each hour of work carried out by an employee of the FMA who is qualified in accountancy, auditing, business, commerce, economics, or law | $178.25 |
+| For each hour of work carried out by an employee of the FMA who the FMA is satisfied has a professional level of skills, training, or experience in financial markets matters of the kind to which the request relates | $178.25 |
+
+<a id="DLM6356524"></a>
+
+## Schedule 3 Registry fees
+
+[r 9](#DLM6356500)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: inserted, on 1 December 2014, by [regulation 7](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299628) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
+
+</details>
+
+In this schedule,—
+
+**fund** has the meaning given to it in [regulation 5(1)](326-financial-markets-conduct-regulations-2014.md#DLM6292909) of the Regulations
+
+**managed fund** has the meaning given to it in [regulation 5(1)](326-financial-markets-conduct-regulations-2014.md#DLM6292909) of the Regulations
+
+**Regulations** means the [Financial Markets Conduct Regulations 2014](326-financial-markets-conduct-regulations-2014.md#DLM6292900).
+
+| **Description of fee** |  | **Time when payable** |  | **Provision of Act** | **Provision of Regulations** |  | **Amount of fees** |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Offer document registration fee |  | Payable on the lodgement of a product disclosure statement (PDS) for a managed fund |  | [s 48(1)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090981) |  |  | $600 per fund covered by the PDS |
+|  | Payable on the lodgement of a PDS for a financial product (other than a managed investment product in a managed fund) |  | [s 48(1)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090981) |  |  | $2,700 |  |
+|  |  | Payable on the lodgement of a limited disclosure document for a managed fund |  | Sch 1, [cl 26(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702406) | [Sch 8](326-financial-markets-conduct-regulations-2014.md#DLM6294561) |  | $600 per fund covered by the limited disclosure document |
+|  |  | Payable on the lodgement of a limited disclosure document for a financial product (other than a managed investment product in a managed fund) |  | Sch 1, [cl 26(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702406) | [Sch 8](326-financial-markets-conduct-regulations-2014.md#DLM6294561) |  | $2,700 |
+| Annual confirmation fee |  | Payable on the lodgement of an annual confirmation for a managed fund |  | [s 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) | [r 52](326-financial-markets-conduct-regulations-2014.md#DLM6293164) |  | $600 per fund covered by the annual confirmation |
+|  |  | Payable on the lodgement of an annual confirmation for a financial product (other than a managed investment product in a managed fund) |  | [s 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) | [r 52](326-financial-markets-conduct-regulations-2014.md#DLM6293164) |  | $2,700 |
+| Managed investment scheme annual report fee |  | Payable on the lodgement of an annual report |  | [s 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) | [r 62](326-financial-markets-conduct-regulations-2014.md#DLM6293193) |  | $275 |
+| Managed investment scheme registration fee |  | Payable on application for registration of managed investment scheme |  | [s 126](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091111) |  |  | $775 |
+|  |  | Payable on the lodgement of a governing document for a managed investment scheme |  | Sch 4, [cl 22(1)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702402) |  |  | $775 |
 
 Michael Webster,<br>Clerk of the Executive Council.
 
@@ -186,5 +360,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299600) (LI 2014/327)
 
 [Financial Markets Conduct (Fees) Amendment Regulations 2014](250-financial-markets-conduct-fees-amendment-regulations-2014.md#DLM6204300) (LI 2014/250)
