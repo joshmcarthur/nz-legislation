@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 29 September 1989
 
@@ -3766,7 +3766,7 @@ The governing board of a board must not delegate any power to borrow money that 
 
 (1) [Sections 160](../2004/115-crown-entities-act-2004.md#DLM330565) and [164](../2004/115-crown-entities-act-2004.md#DLM330569) of the Crown Entities Act 2004 apply.
 
-(2) Therefore, a board must not enter into a derivative transaction, or amend the terms of that transaction, other than as provided in—
+(2) Therefore, a board must not enter into an agreement constituting a derivative, or amend the terms of that agreement, other than as provided in—
 
 - (a) any regulations made under [Part 4](../2004/115-crown-entities-act-2004.md#DLM330504) of that Act; or
 - (b) any approval given jointly by the Minister of Education and the Minister of Finance; or
@@ -3775,6 +3775,7 @@ The governing board of a board must not delegate any power to borrow money that 
 <details><summary>Amendment history</summary>
 
 - Section 67B: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 67B(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -5824,7 +5825,7 @@ are held in an election year before 1 May, no trustee shall go out of office und
 - (a) *\[Repealed\]*
 - (b) *\[Repealed\]*
 - (c) is an undischarged bankrupt; or
-- (d) is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508); or
+- (d) is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508); or
 - (da) *\[Repealed\]*
 - (db) is ineligible to be a trustee under [section 103A(2)](#DLM180802); or
 - (dc) is subject to a property order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
@@ -5857,6 +5858,7 @@ may not become an elected, appointed, or co-opted trustee.
 - Section 103(1)(b): repealed, on 10 September 2008, by [section 4(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404030) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 103(1)(c): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 103(1)(d): replaced, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 103(1)(d): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 103(1)(da): repealed, on 17 May 2006, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 103(1)(db): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 103(1)(dc): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -13817,7 +13819,7 @@ The submission in respect of any land or interest in land of a claim under [sect
 - (a) any estate or interest in any land, including all rights of occupation of land or buildings:
 - (b) all buildings, vehicles, plant, equipment, and machinery, and any rights therein:
 - (c) all livestock, products from livestock, and crops:
-- (d) all securities within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
+- (d) all financial products within the meaning of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
 - (e) all rights of any kind, including rights under Acts, deeds, agreements, or licences, planning rights, water rights, and clean air licences, and all applications for and objections against applications for such rights:
 - (f) all patents, trade marks, designs, copyright, and other intellectual property rights whether enforceable by Act or rule of law:
 - (g) goodwill, and any business undertaking:
@@ -13828,7 +13830,7 @@ The submission in respect of any land or interest in land of a claim under [sect
 **liabilities** includes—
 
 - (a) liabilities and obligations under any Act or agreement; and
-- (b) deposits and other debt securities within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); and
+- (b) deposits and other debt securities within the meaning of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503); and
 - (c) contingent liabilities
 
 **rights** includes powers, privileges, interests, licences, approvals, consents, benefits, and equities of any kind, whether actual, contingent, or prospective
@@ -13848,6 +13850,8 @@ The submission in respect of any land or interest in land of a claim under [sect
 <details><summary>Amendment history</summary>
 
 - Section 216: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 216(1) **assets** paragraph (d): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 216(1) **liabilities** paragraph (b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -21759,8 +21763,8 @@ Waimokoia School, Auckland
 
 - (a) means an act that a natural person of full age and capacity can do (whether or not the act is something that is also authorised by an Act); and
 - (b) includes entry into a contract for, or relating to,—
-  - (i) acquisition of securities or borrowing of money; or
-  - (ii) a derivative transaction; or
+  - (i) acquisition of financial products (within the meaning of [section 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4090909) of the Financial Markets Conduct Act 2013) or borrowing of money; or
+  - (ii) *\[Repealed\]*
   - (iii) the purchase, leasing, or sale of, or other dealings with, property; or
   - (iv) the employment, or engagement of the services, of a person.
 
@@ -21773,6 +21777,8 @@ Waimokoia School, Auckland
 <details><summary>Amendment history</summary>
 
 - Schedule 6 clause 1C: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 6 clause 1C(2) **natural person act** paragraph (b)(i): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 6 clause 1C(2) **natural person act** paragraph (b)(ii): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -23746,6 +23752,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): [sections 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md), [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md), [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
