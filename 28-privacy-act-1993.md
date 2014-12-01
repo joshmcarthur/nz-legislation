@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 17 May 1993
 
@@ -2153,7 +2153,7 @@ neither the Commissioner nor any employee of the Commissioner shall require the 
 
 (4) Anything said or any information supplied or any document or thing produced by any person in the course of any inquiry by or proceedings before the Commissioner under this Act shall be privileged in the same manner as if the inquiry or proceedings were proceedings in a court.
 
-(5) For the purposes of [clause 3](105-companies-act-1993.md#DLM323292) of Part 2 of Schedule 1 of the Defamation Act 1992, any report made under this Act by the Commissioner shall be deemed to be an official report made by a person holding an inquiry under the authority of the Parliament of New Zealand.
+(5) For the purposes of [clause 3](../1992/105-defamation-act-1992.md#DLM281290) of Part 2 of Schedule 1 of the Defamation Act 1992, any report made under this Act by the Commissioner shall be deemed to be an official report made by a person holding an inquiry under the authority of the Parliament of New Zealand.
 
 1975 No 9 [s 26](../1975/9-ombudsmen-act-1975.md#DLM431174); 1982 No 164 s 5; 1991 No 126 s 29
 
@@ -3954,7 +3954,7 @@ The person who, immediately before the commencement of this section, was holding
 
 #### 4 Superannuation or retiring allowances
 
-(1) For the purpose of providing superannuation or retiring allowances for the Commissioner or Deputy Commissioner, the Commissioner may, out of the funds of the Commissioner, make payments to or subsidise any superannuation scheme that is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+(1) For the purpose of providing superannuation or retiring allowances for the Commissioner or Deputy Commissioner, the Commissioner may, out of the funds of the Commissioner, make payments to or subsidise any retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
 
 (2) Notwithstanding anything in this Act, any person who, immediately before being appointed as the Commissioner or the Deputy Commissioner or, as the case may be, becoming an employee of the Commissioner, is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 shall be deemed to be, for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), employed in the Government service so long as that person continues to hold office as the Commissioner or the Deputy Commissioner or, as the case may be, to be an employee of the Commissioner; and that Act shall apply to that person in all respects as if that person's service as the Commissioner or the Deputy Commissioner or, as the case may be, as such an employee were Government service.
 
@@ -3964,6 +3964,7 @@ The person who, immediately before the commencement of this section, was holding
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 4(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 clause 4(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -4099,6 +4100,7 @@ The income of the Commissioner shall be exempt from income tax.
 | Electoral Act 1993 | [Sections 100](87-electoral-act-1993.md#DLM309131), [101](87-electoral-act-1993.md#DLM309133), [103](87-electoral-act-1993.md#DLM309138), [104](87-electoral-act-1993.md#DLM309140), [105](87-electoral-act-1993.md#DLM309141), [106](87-electoral-act-1993.md#DLM309142), [107](87-electoral-act-1993.md#DLM309143), [108](87-electoral-act-1993.md#DLM309144), [109](87-electoral-act-1993.md#DLM309145), [204V](87-electoral-act-1993.md#DLM3486984), [205R](87-electoral-act-1993.md#DLM1867460), [206Q](87-electoral-act-1993.md#DLM1867482), [206ZH](87-electoral-act-1993.md#DLM3489733), [209E](87-electoral-act-1993.md#DLM1868343), and [210F](87-electoral-act-1993.md#DLM1868352) |
 | Electoral Referendum Act 2010 | [Sections 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md) and [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md) |
 | Electricity Act 1992 | [Section 124](../1992/122-electricity-act-1992.md#DLM283131) |
+| Financial Markets Conduct Act 2013 | [Section 215](../2013/69-financial-markets-conduct-act-2013.md#DLM4091239) and [clauses 1](../2013/69-financial-markets-conduct-act-2013.md#DLM4092499) and [4](../2013/69-financial-markets-conduct-act-2013.md#DLM4092504) of Schedule 2 |
 | Financial Service Providers (Registration and Dispute Resolution) Act 2008 | [Section 24](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109527) |
 | Fisheries Act 1996 | [Sections 98](../1996/88-fisheries-act-1996.md#DLM396955) and [124](../1996/88-fisheries-act-1996.md#DLM397621) |
 | Friendly Societies and Credit Unions Act 1982 | [Sections 5](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59817), [40](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59863), and [130](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60858) |
@@ -4129,8 +4131,6 @@ The income of the Commissioner shall be exempt from income tax.
 | Registered Architects Act 2005 | [Sections 18 to 23](../2005/38-registered-architects-act-2005.md#DLM344014) |
 | Sale of Liquor Act 1989 | [Sections 220](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) and [221](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) |
 | Secondhand Dealers and Pawnbrokers Act 2004 | [Section 78](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305662) |
-| Securities Act 1978 | [Section 43N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) |
-| Securities Act 1978 | [Section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) |
 | Social Workers Registration Act 2003 | [Part 7](../2003/17-social-workers-registration-act-2003.md#DLM190616) |
 | Te Ture Whenua Maori Act 1993 | [Section 263](4-te-ture-whenua-maori-act-1993.md#DLM292186) |
 | Trade Marks Act 2002 | [Section 181](../2002/49-trade-marks-act-2002.md#DLM165221) |
@@ -4139,6 +4139,7 @@ The income of the Commissioner shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 2 Part 1: amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Schedule 2 Part 1: amended, on 30 April 2014, by [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375) of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
 - Schedule 2 Part 1: amended, on 16 December 2013, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/95-health-and-safety-in-employment-amendment-act-2013.md) of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).
@@ -4147,7 +4148,6 @@ The income of the Commissioner shall be exempt from income tax.
 - Schedule 2 Part 1: amended, on 31 August 2012, by [section 19](../2012/59-animal-products-amendment-act-2012.md#DLM4443803) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Schedule 2 Part 1: amended, on 31 August 2012, by [section 21](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Schedule 2 Part 1: amended, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
-- Schedule 2 Part 1: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Schedule 2 Part 1: amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Schedule 2 Part 1: amended, on 1 April 2011, by [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
 - Schedule 2 Part 1: amended, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
@@ -4186,7 +4186,6 @@ The income of the Commissioner shall be exempt from income tax.
 - Schedule 2 Part 1: amended, on 1 November 1999, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Schedule 2 Part 1: amended, on 1 September 1999, by [section 125](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Schedule 2 Part 1: amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
-- Schedule 2 Part 1: amended, on 19 November 1998, by [clause 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/327-privacy-second-schedule-order-1998.md) of the Privacy (Second Schedule) Order 1998 (SR 1998/327).
 - Schedule 2 Part 1: amended, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
 - Schedule 2 Part 1: amended, on 3 September 1996, by section 7 of the Privacy Amendment Act 1996 (1996 No 142).
 - Schedule 2 Part 1: amended, on 1 July 1996, by [section 79](../1996/13-dog-control-act-1996.md#DLM375484) of the Dog Control Act 1996 (1996 No 13).
@@ -4775,6 +4774,8 @@ Health and Safety in Employment Amendment Act 2013 (2013 No 95): [section 26](ht
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
+
 Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
 
 Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#DLM1566190)
@@ -4810,8 +4811,6 @@ Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 59(2)](../2
 [Privacy Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/44-privacy-amendment-act-2011.md) (2011 No 44)
 
 Auditor Regulation Act 2011 (2011 No 21): [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525)
-
-Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 Legal Services Act 2011 (2011 No 4): [section 144](../2011/4-legal-services-act-2011.md#DLM3143015)
 
@@ -4978,8 +4977,6 @@ Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94): [
 Sale of Liquor Amendment Act 1999 (1999 No 92): [section 125](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md)
 
 Land Transport Act 1998 (1998 No 110): [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)
-
-[Privacy (Second Schedule) Order 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/327-privacy-second-schedule-order-1998.md) (SR 1998/327)
 
 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md)
 
