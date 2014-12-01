@@ -9,15 +9,15 @@ assent: "2006-11-07"
 
 # Sports Anti-Doping Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/58-sports-anti-doping-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/58/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/58-sports-anti-doping-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/58/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 December 2014
 
 **Assent:** 7 November 2006
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -144,7 +144,7 @@ Except as expressly provided otherwise in this or any other Act, Drug Free Sport
 
 #### 11 Superannuation fund or retiring allowances
 
-(1) For the purpose of providing a superannuation fund or retiring allowances for any of its members, Drug Free Sport NZ may pay sums of money by way of a subsidy or a contribution into any superannuation scheme that is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+(1) For the purpose of providing a superannuation fund or retiring allowances for any of its members, Drug Free Sport NZ may pay sums of money by way of a subsidy or a contribution into any retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
 
 (2) Any person who, immediately before becoming an employee of Drug Free Sport NZ, is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 is deemed, for the purposes of that Act, to be employed in the Government service so long as he or she continues to be an employee of Drug Free Sport NZ.
 
@@ -153,6 +153,12 @@ Except as expressly provided otherwise in this or any other Act, Drug Free Sport
 (4) Subsection (2) does not entitle a person to become a contributor to the Government Superannuation Fund if that person has ceased to be a contributor.
 
 (5) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), Drug Free Sport NZ is the controlling authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM390140"></a>
 
@@ -812,13 +818,15 @@ This is a reprint of the Sports Anti-Doping Act 2006 that incorporates all the a
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
