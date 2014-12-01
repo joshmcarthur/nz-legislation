@@ -9,11 +9,19 @@ assent: "2009-09-12"
 
 # Crown Retail Deposit Guarantee Scheme Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/30/en/2009-09-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/30/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2014
 
 **Assent:** 12 September 2009
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Treasury.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -43,11 +51,17 @@ In this Act, unless the context otherwise requires,—
 
 **Crown Wholesale Funding Guarantee Facility** means the wholesale funding guarantee facility announced by the Minister of Finance on or about 1 November 2008 relating to guarantees under [section 65ZD](../1989/44-public-finance-act-1989.md#DLM162971) of the Public Finance Act 1989
 
-**debt security** has the meaning given in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
+**debt security** has the same meaning as in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013
 
 **eligible entity** means an entity of a type specified under [section 5(1)(a)](#DLM2335741) that satisfies the criteria specified for it under section 5(1)(b)
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 3 **debt security**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM2335739"></a>
 
@@ -152,10 +166,20 @@ Any money paid by the Crown under a guarantee and any expenses incurred by the C
 
 (2) To avoid doubt, the giving of guarantees under the Crown Retail Deposit Guarantee Scheme and the Crown Wholesale Funding Guarantee Facility is declared to be, and to always have been, a lawful exercise of the powers in [section 65ZD](../1989/44-public-finance-act-1989.md#DLM162971) of the Public Finance Act 1989.
 
-**Legislative history**
+**Reprints notes**
 
-2009-09-08 Introduction (Bill 79–1), first reading, second reading, committee of the whole House, third reading
+### 1 General
 
-2009-09-12 Royal assent
+This is a reprint of the Crown Retail Deposit Guarantee Scheme Act 2009 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-This Act is administered by the Treasury.
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
