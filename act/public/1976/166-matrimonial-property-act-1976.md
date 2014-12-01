@@ -9,9 +9,9 @@ assent: "1976-12-14"
 
 # Property (Relationships) Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2014-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 July 2014
+**Version as at:** 1 December 2014
 
 **Former title:** Matrimonial Property Act 1976
 
@@ -3458,13 +3458,14 @@ Subject to any rules of procedure made for the purposes of this Act, in any proc
 - (a) that person is beneficially entitled to, or is beneficially entitled to an interest in, any equity securities in that company (whether or not the whole or any part of the legal ownership of the equity securities is vested in that person); or
 - (b) that person holds a controlling interest in another company (**company B**) that holds equity securities in company A.
 
-(4) For the purposes of subsections (2) and (3), **equity security** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
+(4) For the purposes of subsections (2) and (3), **equity security** has the same meaning as in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013.
 
 <details><summary>Amendment history</summary>
 
 - Section 44D: inserted, on 1 February 2002, by [section 51](../2001/5-property-relationships-amendment-act-2001.md#DLM87278) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 44D(1)(a): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 44D(1)(b): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 44D(4): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -5090,6 +5091,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Property (Relationships) Amendment Act (No 2) 2013](../2013/82-property-relationships-amendment-act-no-2-2013.md#DLM5617403) (2013 No 82)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 [Property (Relationships) Amendment Act 2013](../2013/48-property-relationships-amendment-act-2013.md#DLM5301304) (2013 No 48)
 
