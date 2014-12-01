@@ -10,9 +10,9 @@ gazetted: "2008-08-14"
 
 # Gas Governance (Compliance) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/253/en/2014-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/253/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2014
+**Version as at:** 1 December 2014
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -1208,11 +1208,17 @@ The functions of the Rulings Panel are to—
 The following persons are disqualified from being the member of the Rulings Panel:
 
 - (a) a person who is an undischarged bankrupt:
-- (b) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508):
+- (b) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569), or the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508):
 - (c) a person who is subject to an order made under [section 10](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583), [11](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126585), [12](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587), [30](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009), or [31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988, or whose property is managed by a trustee corporation under [section 32](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) of that Act:
 - (d) a person who has been convicted of an offence punishable by imprisonment for a term of 2 years or more or who has been sentenced to imprisonment for any other offence, unless that person has obtained a pardon or served the sentence or otherwise suffered the penalty imposed on the person:
 - (e) a person who may not be appointed as the member of the Panel under [regulation 70(1)](#DLM1453021) or who has failed to disclose all interests under [regulation 71](#DLM1453022):
 - (f) a person who is not a natural person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63(b): amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM1453015"></a>
 
@@ -1543,6 +1549,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Gas Governance (Compliance) Amendment Regulations 2013](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795752) (SR 2013/495)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
