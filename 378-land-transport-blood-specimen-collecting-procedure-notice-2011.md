@@ -10,7 +10,21 @@ gazetted: "2011-10-13"
 
 # Land Transport (Blood Specimen Collecting Procedure) Notice 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/378-land-transport-blood-specimen-collecting-procedure-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/378-land-transport-blood-specimen-collecting-procedure-notice-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/378-land-transport-blood-specimen-collecting-procedure-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/378/en/2011-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/378-land-transport-blood-specimen-collecting-procedure-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/378-land-transport-blood-specimen-collecting-procedure-notice-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/378-land-transport-blood-specimen-collecting-procedure-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/378/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the New Zealand Police.
+
+<details><summary>Amendment history</summary>
+
+- Land Transport (Blood Specimen Collecting Procedure) Notice 2011: revoked, on 1 December 2014, by [clause 12](../2014/319-land-transport-blood-specimen-collecting-instrument-and-procedure-notice-2014.md#DLM6285955) of the Land Transport (Blood Specimen Collecting Instrument and Procedure) Notice 2014 (LI 2014/319).
+
+</details>
 
 Pursuant to [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998, the Minister of Police gives the following notice.
 
@@ -87,8 +101,24 @@ This notice, which comes into force on 5 November 2011, is given under the [Land
 
 This notice prescribes the relevant blood specimen collecting procedure for the purposes of [sections 72 to 74](../../../act/public/1998/110-land-transport-act-1998.md#DLM434833) of the Act, as amended by the [Land Transport (Road Safety and Other Matters) Amendment Act 2011](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231100).
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 13 October 2011.
 
-This notice is administered by the New Zealand Police.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Land Transport (Blood Specimen Collecting Procedure) Notice 2011 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Land Transport (Blood Specimen Collecting Instrument and Procedure) Notice 2014 (LI 2014/319): [clause 12](../2014/319-land-transport-blood-specimen-collecting-instrument-and-procedure-notice-2014.md#DLM6285955)
