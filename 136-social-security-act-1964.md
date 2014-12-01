@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2014-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 4 December 1964
 
@@ -561,7 +561,7 @@ and used for paying or reimbursing those costs
 
 - (a) meets the residential qualification for New Zealand superannuation set out in the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); and
 - (b) is aged 60 years or more and whose spouse or partner (if any), being a spouse or partner whose age is less than that of the person whose income is being determined, is aged 60 years or more; and
-- (c) is in receipt of a pension under a superannuation scheme registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) or of payments under an annuity paid in respect of a policy of life insurance—
+- (c) is in receipt of a pension under a retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) or of payments under an annuity paid in respect of a policy of life insurance—
   - (i) offered or entered into in New Zealand by a life insurer (as that term is defined in paragraph (a) of the definition of life insurer in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007); or
   - (ii) offered or entered into outside of New Zealand by a life insurer (as so defined) that is resident in New Zealand within the meaning of [section YD 1](../2007/97-income-tax-act-2007.md#DLM1523134) or [YD 2](../2007/97-income-tax-act-2007.md#DLM1523137) (excluding section YD 2(2)) of the Income Tax Act 2007; and
 - (d) commenced to receive payments of that pension or under that annuity—
@@ -856,6 +856,7 @@ and used for paying or reimbursing those costs
 - Section 3(3)(a): replaced, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 3(3)(a): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 3(3)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 3(3)(c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 3(3)(c)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(3)(c)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(3)(d)(ii): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
@@ -5443,9 +5444,9 @@ The purpose of [sections 61E to 61EC](#DLM362802) and [Schedule 18](#DLM366918) 
 - (a) means—
   - (i) money saved with a bank or other institution, money invested with a bank or other institution, or money banked with a bank or other institution:
   - (ii) money invested in securities, bonds, or debentures, or advanced on mortgage:
-  - (iia) money withdrawn from a KiwiSaver scheme registered under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371):
+  - (iia) money withdrawn from a KiwiSaver scheme registered under [subpart 2](../2006/40-kiwisaver-act-2006.md#DLM379125) of Part 4 of the Financial Markets Conduct Act 2013:
   - (iii) money invested in shares in a partnership or limited liability company or other incorporated or unincorporated body; but
-- (ab) does not include any contributions to, or any member's interest in, any KiwiSaver scheme that is registered under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371); and
+- (ab) does not include any contributions to, or any member's interest in, any KiwiSaver scheme that is registered under [subpart 2](../2006/40-kiwisaver-act-2006.md#DLM379125) of Part 4 of the Financial Markets Conduct Act 2013; and
 - (b) does not include any specified item or amount of cash assets, or cash assets of a specified kind, that is declared not to be cash assets for the purposes of this Act by regulations made under [section 132](#DLM365893)
 
 **deferred payment disposition** means a contract under which a person sells or agrees to sell property or provides or agrees to provide services (whether or not possession of the property is given, or the services are provided, before all money payable under the contract has been paid) in consideration of a promise by another person to pay, or to procure the payment of, in the future and in respect of the sale or provision, a sum or sums of money exceeding in aggregate the cash price of the property or services
@@ -5513,7 +5514,9 @@ and **owned** has a corresponding meaning
 - Section 61E(1) **cash assets**: replaced, on 26 September 2002, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 61E(1) **cash assets** paragraph (a)(i): replaced, on 15 April 2005, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 61E(1) **cash assets** paragraph (a)(iia): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
+- Section 61E(1) **cash assets** paragraph (a)(iia): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 61E(1) **cash assets** paragraph (ab): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
+- Section 61E(1) **cash assets** paragraph (ab): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 61E(1) **deferred payment disposition**: replaced, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 61E(1) **mortgage security** paragraph (b): amended, on 1 July 1994, pursuant to [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 61E(1) **owner** paragraph (ba): inserted, on 1 July 2005, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
@@ -5857,12 +5860,6 @@ by increasing the amount of any benefit, allowance, lump sum payment, subsidy ra
 (6) The validity of any Order in Council made under this section shall not be affected by reason only of the repeal of an Act of Parliament validating and confirming it.
 
 (7) In this section, **subsidy rate** means the first percentage figure set out in any particular clause of [Part 2](#DLM366981) of Schedule 18.
-
-2015-03-05
-
-[War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/60-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2014.md)
-
-This order deemed expired on 5March 2015 (on the close of 12 months after it was presented to the House) unless expressly validated and confirmed by an Act passed before that date.
 
 <details><summary>Amendment history</summary>
 
@@ -14886,9 +14883,9 @@ For the purpose of a means assessment as to assets conducted under [section 146]
 - (c) the value of any *ex gratia* payment by the Government of New Zealand or the Government of any other country to the person because the person or his or her spouse or partner was a prisoner of war or civilian internee of Japan during the Second World War:
 - (d) the value of any pre-paid funeral of the person or of the person's spouse or partner, up to a value of $10,000 (or such other amount as may be prescribed by regulations made under [section 155](#DLM366354)) for each:
 - (e) a lump sum paid to the person under [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) of the Accident Compensation Act 2001, or a lump sum payment of an independence allowance under Part 13 of the Accident Insurance Act 1998 or Part 4 of Schedule 1 of that Act; but this exemption applies only in the first 12 months after the payment is made:
-- (ea) any contributions to, or any member's interest in, any KiwiSaver scheme that is registered under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371), except the following:
+- (ea) any contributions to, or any member's interest in, any KiwiSaver scheme that is registered under [subpart 2](../2006/40-kiwisaver-act-2006.md#DLM379125) of Part 4 of the Financial Markets Conduct Act 2013, except the following:
   - (i) money withdrawn from such a scheme:
-  - (ii) money that the member is entitled to withdraw from the scheme under [clause 4(3)](../2006/40-kiwisaver-act-2006.md#DLM379491) of the KiwiSaver scheme rules under that Act:
+  - (ii) money that the member is entitled to withdraw from the scheme under [clause 4(3)](../2006/40-kiwisaver-act-2006.md#DLM379491) of the KiwiSaver scheme rules under the KiwiSaver Act 2006:
   - (iii) money that the member has applied to withdraw and that would be a permitted withdrawal under those rules:
 - (f) any assets, or amount of assets, of the person or his or her spouse or partner declared by regulations made under [section 155](#DLM366354) to be exempt assets.
 
@@ -14898,6 +14895,8 @@ For the purpose of a means assessment as to assets conducted under [section 146]
 - Schedule 27 Part 2 clause 4 **assets** paragraph (c): repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 Part 2 clause 4 **exempt assets** paragraph (e): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Schedule 27 Part 2 clause 4 **exempt assets** paragraph (ea): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
+- Schedule 27 clause 4 **exempt assets** paragraph (ea): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 27 clause 4 **exempt assets** paragraph (ea)(ii): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -16907,6 +16906,8 @@ Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [sect
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97): [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [section 161](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166175)
 
