@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Personal Property Securities Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2014-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 June 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 14 October 1999
 
@@ -341,8 +341,6 @@ An office computer.
 - (a) means the payment of money, the provision of credit, or the giving of value secured by a security interest, occurring after the security agreement has been signed, or assented to by letter, telegram, cable, telex message, facsimile, electronic mail, or other similar means of communication, whether or not provided or given under an obligation; and
 - (b) includes advances, reasonable costs incurred, and expenditures made for the protection, maintenance, preservation, or repair of the collateral, or for the enforcement of the security interest
 
-**futures contract** has the same meaning as in [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
-
 **goods**—
 
 - (a) means tangible personal property; and
@@ -369,7 +367,7 @@ Trademarks, patents, and copyright.
 **investment security**—
 
 - (a) means—
-  - (i) a writing (whether or not in the form of a security certificate) that is recognised in the place in which it is issued or dealt with as evidencing a futures contract, or a warrant or option or share, right to participate, or other interest in property or an enterprise, or that evidences an obligation of the issuer, and that, in the ordinary course of business, is transferred or withdrawn by—
+  - (i) a writing (whether or not in the form of a security certificate) that is recognised in the place in which it is issued or dealt with as evidencing a derivative (within the meaning of [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013), or a warrant or option or share, right to participate, or other interest in property or an enterprise, or that evidences an obligation of the issuer, and that, in the ordinary course of business, is transferred or withdrawn by—
     - (A) delivery with any necessary endorsement, assignment, or registration in the records of the issuer or agent of the issuer, or by compliance with restrictions on transfer or withdrawal; or
     - (B) an entry in the records of a clearing house or securities depository; or
     - (C) an entry in the records maintained for that purpose by or on behalf of the issuer; or
@@ -554,9 +552,10 @@ A loan by a bank for the purchase of a car where the loan is secured over the ca
 - Section 16(1) **Court** or **court**: inserted, on 15 December 2005, by [section 3](../2005/110-personal-property-securities-amendment-act-2005.md#DLM362254) of the Personal Property Securities Amendment Act 2005 (2005 No 110).
 - Section 16(1) **dealer**: repealed, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 16(1) **emissions unit**: substituted, on 24 November 2009, by [section 4](../2009/55-personal-property-securities-amendment-act-2009.md#DLM2498318) of the Personal Property Securities Amendment Act 2009 (2009 No 55).
-- Section 16(1) **futures contract**: amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 16(1) **futures contract**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 16(1) **greenhouse gas**: inserted, on 24 November 2009, by [section 4(2)](../2009/55-personal-property-securities-amendment-act-2009.md#DLM2498318) of the Personal Property Securities Amendment Act 2009 (2009 No 55).
 - Section 16(1) **investment security** paragraph (a): substituted, on 26 September 2008, by [section 81(3)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131412) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 16(1) **investment security** paragraph (a)(i): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 16(1) **registered trader**: inserted, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 16(1) **related company**: inserted, on 15 April 2004, by [section 5](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244539) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
 - Section 16(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
@@ -589,7 +588,7 @@ Personal Property Security Act 1993 s 3(1) (Saskatchewan)
 For the avoidance of doubt, a beneficial interest in personal property held by a creditor (the **senior creditor**) of a person who has been adjudged bankrupt or put into liquidation (the **insolvent debtor**) is not a security interest if—
 
 - (a) the personal property is property that has been distributed by the Official Assignee under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) or by a liquidator under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) to another creditor of the insolvent debtor (the **subordinated creditor**); and
-- (b) the beneficial interest was created or provided for under the terms of a security (as defined in [section 2D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978) that is held by the subordinated creditor; and
+- (b) the beneficial interest was created or provided for under the terms of a financial product (within the meaning of [section 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4090909) of the Financial Markets Conduct Act 2013) that is held by the subordinated creditor; and
 - (c) under those terms, the subordinated creditor must hold the personal property on trust for the senior creditor; and
 - (d) the purpose of those terms is to postpone or subordinate the right of the subordinated creditor to the performance of all or any part of an obligation of the insolvent debtor to the right of the senior creditor to the performance of all or any part of another obligation of the insolvent debtor.
 
@@ -597,6 +596,7 @@ For the avoidance of doubt, a beneficial interest in personal property held by a
 
 - Section 17A: inserted, on 15 April 2004, by [section 6](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244542) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
 - Section 17A(a): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 17A(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -4410,6 +4410,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630)
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
+
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 [Personal Property Securities Amendment Act 2011](../2011/42-personal-property-securities-amendment-act-2011.md#DLM3558105) (2011 No 42)
@@ -4437,8 +4439,6 @@ Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2
 Motor Vehicle Sales Act 2003 (2003 No 12): [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
-
-Securities Markets Amendment Act 2002 (2002 No 44): [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md)
 
 [Personal Property Securities Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/60-personal-property-securities-act-commencement-order-2002.md#DLM115708) (SR 2002/60)
 
