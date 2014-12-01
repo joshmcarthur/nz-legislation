@@ -9,9 +9,9 @@ assent: "1992-06-25"
 
 # Energy Companies Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/56-energy-companies-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/56-energy-companies-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/56-energy-companies-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/56/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/56-energy-companies-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/56-energy-companies-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/56-energy-companies-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/56/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 25 June 1992
 
@@ -82,7 +82,7 @@ An Act—
 
 **constituent local authority**, in relation to a Board, means a local authority the whole or any part of whose district is situated within the district of that Board
 
-**debt security** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
+**debt security** has the same meaning as in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013
 
 **directorate**, in relation to an energy company, means the board of directors of that energy company
 
@@ -104,7 +104,7 @@ An Act—
 - (b) a gas undertaking:
 - (c) the undertaking of a Board
 
-**equity security** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
+**equity security** has the same meaning as in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4091662) of the Financial Markets Conduct Act 2013
 
 **establishing authority** means—
 
@@ -193,6 +193,8 @@ and includes a security that, in accordance with the terms of the security, is c
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **debt security**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) **equity security**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **financial statements**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **gas**: amended, on 1 April 1993, by [section 58(2)](124-gas-act-1992.md#DLM286566) of the Gas Act 1992 (1992 No 124).
 - Section 2(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -260,7 +262,7 @@ Subject to [section 8](#DLM267719), the interim trustees holding office in respe
 - (b) a bankrupt who has not obtained an order of discharge, or whose order of discharge is suspended for a term not yet expired, or is subject to conditions not yet fulfilled:
 - (c) a person to whom an order made under [section 299](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006 applies:
 - (d) a person in respect of whom a composition or arrangement with that person's creditors is in force:
-- (e) a person who is subject to a property order made under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or [section 31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1989:
+- (e) a person who is subject to a property order made under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or [section 31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988:
 - (f) a person who is convicted of an offence punishable by imprisonment for a term of 2 years or more, unless that person has obtained a pardon or has served the sentence or otherwise suffered the sentence imposed on that person:
 - (g) a person who is convicted of any offence punishable by imprisonment for a term of less than 2 years and is sentenced to imprisonment for that offence, unless that person has obtained a pardon or has served the sentence:
 - (h) a person who is disqualified from being appointed or holding office as a director of a company by virtue of paragraph (ba) or paragraph (c) or paragraph (d) or paragraph (e) of [section 151(2)](../1993/105-companies-act-1993.md#DLM320690) of the Companies Act 1993:
@@ -903,8 +905,8 @@ Nothing in this Act shall be construed as requiring the inclusion, in any statem
 (1) While an approved person holds equity securities in an energy company,—
 
 - (a) the approved person shall cause to be kept proper accounts relating to the equity securities so held; and
-- (b) the approved person shall, within 5 months after the end of each financial year of the approved person, cause to be prepared, with respect to the affairs of the approved person as they relate to those equity securities, a yearly statement of financial position, a profit and loss account, and a statement of cash flows, together with such other statements of account as may be necessary to give a true and fair view of the financial position of the approved person as it relates to those equity securities; and
-- (c) as soon as practicable after the preparation of the yearly statement of financial position, profit and loss account, and statements in accordance with paragraph (b), the approved person shall submit them to an auditor for audit; and
+- (b) the approved person shall, within 5 months after the end of each financial year of the approved person, cause to be prepared, with respect to the affairs of the approved person as they relate to those equity securities, a yearly statement of financial position, a statement of financial performance, and a statement of cash flows, together with such other statements of account as may be necessary to give a true and fair view of the financial position of the approved person as it relates to those equity securities; and
+- (c) as soon as practicable after the preparation of the yearly statement of financial position, a statement of financial performance, and statements in accordance with paragraph (b), the approved person shall submit them to an auditor for audit; and
 - (d) the approved person shall make available to the public—
   - (i) the auditor's report prepared under paragraph (c); and
   - (ii) the statement of financial position and account to which the report relates,—
@@ -1498,7 +1500,7 @@ For the purposes of [sections 36](#DLM267755), [37](#DLM267756), [39 to 46](#DLM
 - (d) section 7(2)(b) of the Local Government Official Information and Meetings Amendment Act 1991:
 - (e) [section 92](#DLM268388).
 
-(2) The enactments specified in [Schedule 1](#DLM268396) are hereby consequentially amended in the manner indicated in that schedule.
+(2) The enactments specified in [Schedule 1](#DLM2706243) are hereby consequentially amended in the manner indicated in that schedule.
 
 (3) The repeal, by subsection (1), of the Waikato Electricity Authority Amendment Act 1990 shall not affect the amendment made by section 6 of that Act.
 
@@ -2075,6 +2077,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
