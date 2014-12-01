@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 6 September 2006
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Inland Revenue Department and the Ministry of Business, Innovation, and Employment.
+This Act is administered by the Inland Revenue Department, the Ministry of Business, Innovation, and Employment, and the Treasury.
 
 <a id="DLM378375"></a>
 
@@ -54,7 +54,13 @@ This Act is the KiwiSaver Act 2006.
 
 (1) The purpose of this Act is to encourage a long-term savings habit and asset accumulation by individuals who are not in a position to enjoy standards of living in retirement similar to those in pre-retirement. The Act aims to increase individuals’ well-being and financial independence, particularly in retirement, and to provide retirement benefits.
 
-(2) To that end, this Act enables the establishment of schemes (**KiwiSaver schemes**) to facilitate individuals’ savings, principally through the workplace.
+(2) To that end, this Act provides for schemes (**KiwiSaver schemes**) to facilitate individuals’ savings, principally through the workplace.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(2): amended, on 1 December 2014, by [section 74](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561330) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM378380"></a>
 
@@ -67,10 +73,7 @@ This Act is the KiwiSaver Act 2006.
 - (a) the person’s last known street address or post office box number:
 - (b) the person’s last known electronic address, if the person consents to notices under this Act being given to the person’s electronic address
 
-**administration manager**,—
-
-- (a) in relation to a restricted KiwiSaver scheme, means a person to whom the trustees have contracted some or all of the administration of the scheme; and
-- (b) in relation to any other KiwiSaver scheme, means a person to whom the manager has contracted some or all of the administration of the scheme
+**administration manager** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **Australian complying superannuation scheme** means an entity that is a complying superannuation fund for the purposes of Part 5, Division 2 of the Superannuation Industry (Supervision) Act 1993 (Aust) and that is regulated by the Australian Prudential Regulation Authority
 
@@ -80,7 +83,7 @@ This Act is the KiwiSaver Act 2006.
 
 **Commissioner** means the Commissioner of Inland Revenue as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
-**complying superannuation fund** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+**complying superannuation fund** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **contribution** means any contribution to a KiwiSaver scheme, including an employer contribution and a Crown contribution
 
@@ -104,16 +107,16 @@ This Act is the KiwiSaver Act 2006.
 
 **deduction rate** means the rate at which deductions must be made under [section 66](#DLM379040) or [66A](#DLM1233453), as the case may be
 
-**default investment product**, in relation to a default KiwiSaver scheme, means the investment product specified as the default investment product of the scheme under an instrument of appointment to which [section 177](#DLM379408) applies
+**default investment product**, in relation to a default KiwiSaver scheme, means the investment product specified as the default investment product of the scheme under an instrument of appointment to which [section 132](#DLM379149) applies
 
-**default KiwiSaver provider** means a manager that is appointed under [section 177](#DLM379408) as the provider of a default investment product of a default KiwiSaver scheme
+**default KiwiSaver provider** means a manager that is appointed under [section 132](#DLM379149) as the provider of a default investment product of a default KiwiSaver scheme
 
-**default KiwiSaver scheme** means a scheme specified as the default KiwiSaver scheme under an instrument of appointment to which [section 177](#DLM379408) applies
+**default KiwiSaver scheme** means a scheme specified as the default KiwiSaver scheme under an instrument of appointment to which [section 132](#DLM379149) applies
 
 **defined benefit scheme member** means an employee in relation to whom the employer pays, credits, or provides for amounts (**defined benefit contributions**), and—
 
-- (a) the defined benefit contributions are employer’s superannuation contributions made to, or amounts credited from within, a registered superannuation scheme (the **contributions scheme**) to fund the agreed benefits for the employee, and—
-  - (i) the contributions scheme was registered before 17 May 2007, or the contributions scheme is one (a **succeeding scheme**) for which there is, due to all relevant members transferring to the succeeding scheme by virtue of [section 9BAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989, a prior registered superannuation scheme (a **prior scheme**) and that prior scheme or another prior scheme for the contributions scheme were registered before 17 May 2007; and
+- (a) the defined benefit contributions are employer’s superannuation contributions made to, or amounts credited from within, a superannuation scheme (the **contributions scheme**) to fund the agreed benefits for the employee, and—
+  - (i) the contributions scheme was registered before 17 May 2007, or the contributions scheme is one (a **succeeding scheme**) for which there is, due to all relevant members transferring to the succeeding scheme by virtue of [section 9BAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989, [section 119G](#DLM3718011) of this Act, or [section 179(2)(b)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091184) of the Financial Markets Conduct Act 2013, a prior registered superannuation scheme (a **prior scheme**) and that prior scheme or another prior scheme for the contributions scheme were registered before 17 May 2007; and
   - (ii) the employer provided access to eligible employees to the contributions scheme or a prior scheme for the contributions scheme before 17 May 2007; and
   - (iii) the employee—
     - (A) is employed by the employer before 1 April 2008, and the employer makes or has agreed with the employee before 1 April 2008 to make defined benefit contributions to the contributions scheme or a prior scheme for the contributions scheme; or
@@ -122,9 +125,7 @@ This Act is the KiwiSaver Act 2006.
 - (b) the defined benefit contributions are made in respect of a retirement benefit for the employee that is calculated by reference to their salary or wages; and
 - (c) the employer is required to make the defined benefit contribution by statute, trust deed, or under an employment contract (including a collective agreement)
 
-**defined contribution scheme** means a scheme in which contributions are allocated to members on an individual basis
-
-**department** means the department of State that, with the authority of the Prime Minister, is responsible for the administration of [Part 4](#DLM379122) and [Schedules 1](#DLM379487) and [2](#DLM379715)
+**department** means the department of State that, with the authority of the Prime Minister, is responsible for the administration of [Part 4](#DLM379122) and [Schedule 1](#DLM379487)
 
 **employee** means a natural person who receives, or is entitled to receive, salary or wages
 
@@ -157,7 +158,10 @@ This Act is the KiwiSaver Act 2006.
 
 **ESCT rules** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**exempt employer** means an employer who has been approved under [section 30](#DLM378868) as an exempt employer
+**exempt employer** means an employer—
+
+- (a) who was approved as an exempt employer under [section 30](#DLM378868) (before its repeal), or who has been approved to succeed to exempt employer status under [section 152](#DLM379172); and
+- (b) whose approval has not been revoked
 
 **fee**—
 
@@ -167,9 +171,7 @@ This Act is the KiwiSaver Act 2006.
   - (ii) management of the member’s funds in the KiwiSaver scheme:
   - (ii) the transfer of the member’s account or the member’s funds in the KiwiSaver scheme to different sections of the KiwiSaver scheme or to a different KiwiSaver scheme; and
 - (c) includes any other fee or charge prescribed to be a fee for the purposes of this Act; but
-- (d) does not include a fee referred to in [section 200](#DLM379437) or charged under regulations made under [section 228(c)](#DLM379479) except in the context of those provisions
-
-**fee subsidy** means a Crown subsidy for fees that are payable by a member or a class of members of a KiwiSaver scheme as prescribed under [section 228(n) or (o)](#DLM379479)
+- (d) does not include a fee referred to in [section 67](../2013/69-financial-markets-conduct-act-2013.md#DLM4091015) of the Financial Markets Authority Act 2011 or charged under regulations made under [section 228(1)(a)](#DLM379479) except in the context of those provisions
 
 **FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
 
@@ -181,59 +183,40 @@ This Act is the KiwiSaver Act 2006.
 
 **inactive account**, in relation to a member of a KiwiSaver scheme, means a member’s account in respect of which no contribution has been received for at least 2 years
 
-**independent trustee**, in relation to a restricted KiwiSaver scheme, means—
-
-- (a) a trustee, including a corporate trustee that is not a trustee corporation, that—
-  - (i) is not a promoter of the scheme; and
-  - (ii) is not a related company of a corporate trustee that is an investment manager, promoter, or another trustee of the scheme; and
-  - (iii) *\[Repealed\]*
-  - (iv) is not a director of, employee of, or shareholder in, any of the persons referred to in subparagraphs (i) to (iii); and
-  - (v) is not a member of the scheme; and
-  - (vi) is not a representative in any capacity of an organisation (such as a trade union) that represents the interests of 1 or more members of the scheme; and
-  - (vii) is not a representative in any capacity of an organisation that represents the interests of 1 or more employer contributors to the scheme; and
-  - (viii) in the case of a corporate trustee, has no director that would fail to meet any of the requirements described in subparagraphs (i) to (vii) if that person were a trustee; or
-- (b) a trustee corporation that has a director that would meet any of the requirements described in paragraph (a)(i) to (vii) if that person were a trustee
-
 **information pack** means an information pack that is supplied by the Commissioner under [section 40](#DLM378882) and contains the matters required by [section 41](#DLM378883)
 
-**investment manager**,—
-
-- (a) in relation to a restricted KiwiSaver scheme, means a person to whom the trustees have contracted the investment of some or all of the funds of the scheme; and
-- (b) in relation to any other KiwiSaver scheme, means a person to whom the manager has contracted the investment of some or all of the funds of the scheme
-
-**investment statement**, in relation to a KiwiSaver scheme, has the meaning given to it by [section 38C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
+**investment manager** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **KiwiSaver deduction notice** means a notice given by an employee to his or her employer under [section 22](#DLM378854) or [34](#DLM378873) that requires deductions of contributions to be made from his or her salary or wages
 
-**KiwiSaver scheme** means a scheme that is registered in the KiwiSaver schemes register but does not include a scheme that is included in the register only under [section 161](#DLM379185)
+**KiwiSaver scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
-**KiwiSaver scheme rules** means the provisions implied in the trust deed of a KiwiSaver scheme under [section 126](#DLM379138) and [Schedule 1](#DLM379487)
+**KiwiSaver scheme rules** means the provisions implied in the trust deed of a KiwiSaver scheme under [section 116](#DLM379126) and [Schedule 1](#DLM379487)
 
-**KiwiSaver schemes register** means the register established under [section 156](#DLM379180)
+**managed investment scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
-**manager** means the person designated or appointed under the trust deed as manager of a KiwiSaver scheme other than a restricted scheme
+**manager** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **member**, in relation to a scheme, means a natural person who has been admitted to membership of the scheme and who is, or may become, entitled to benefits under the scheme
 
 **member’s account**, in relation to a member of a KiwiSaver scheme, includes any account held by that member in the KiwiSaver scheme
 
-**member’s accumulation**, in relation to a member of a KiwiSaver scheme or a member of a registered superannuation scheme, means the net value of the total of—
+**member's accumulation**, in relation to a member of a scheme, means the net value of the total of—
 
 - (a) the member’s contributions; and
-- (ab) an amount that was transferred from an Australian complying superannuation scheme and contributed to a KiwiSaver scheme; and
 - (b) any vested employer contributions in respect of the member; and
-- (c) any fee subsidies paid in respect of the member; and
+- (c) any fee subsidies paid in respect of the member under regulations made under [section 228(1)(n) or (o)](#DLM379479) before the revocation of those regulations; and
 - (d) the Crown contribution paid in respect of the member
 
-**member’s interest**, in relation to a member of a KiwiSaver scheme or a member of a registered superannuation scheme, means the net value of the total of—
+**member's interest**, in relation to a member of a scheme, means the net value of the total of—
 
 - (a) the member’s accumulation; and
 - (b) any unvested employer contributions
 
-**Minister** means—
+**Minister**, in [Part 4](#DLM379122), [sections 228](#DLM379479) and [230](#DLM379481), and [Schedule 1](#DLM379487),—
 
-- (a) the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of [Part 4](#DLM379122) and [Schedules 1](#DLM379487) and [2](#DLM379715); or
-- (b) for the purposes of [sections 177 to 182](#DLM379408), the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for making an appointment under section 177 (or, if more than 1 Minister is authorised to act jointly, the Ministers who are jointly responsible for making an appointment under section 177)
+- (a) means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of [Part 4](#DLM379122) and [Schedule 1](#DLM379487); and
+- (b) includes, for the purposes of [subpart 2](#DLM379125) of Part 4 (and any regulations made under [section 228](#DLM379479) or [230](#DLM379481) for the purposes of a matter dealt with in that subpart), any Ministers of the Crown who are jointly responsible for making an appointment under [section 132](#DLM379149) (if more than 1 Minister is authorised to act jointly)
 
 **net value** means,—
 
@@ -245,10 +228,6 @@ This Act is the KiwiSaver Act 2006.
 **New Zealand resident** means a person resident in New Zealand under [section YD 1](../2007/97-income-tax-act-2007.md#DLM1523134) or [YD 2](../2007/97-income-tax-act-2007.md#DLM1523137) (excluding section YD 2(2)) of the Income Tax Act 2007
 
 **New Zealand superannuation qualification age** means the age specified in [section 7(1)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113987) of the New Zealand Superannuation and Retirement Income Act 2001, irrespective of whether or not the particular person qualifies for New Zealand superannuation at that or any other age
-
-**nominated person**, in relation to trustees, means a person nominated by the trustees and eligible to act as a nominated person under [section 116H](#DLM3708810)
-
-**nominee**, in relation to a nominated person, means a person appointed by the nominated person and eligible to act as a nominee under [section 116I](#DLM3708811)
 
 **non-deduction notice** means a notice described in [section 112B](#DLM4869313)
 
@@ -274,19 +253,19 @@ This Act is the KiwiSaver Act 2006.
 
 **private domestic worker** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**promoter** has the same meaning as in the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+**product disclosure statement** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **provider** has the meaning given by [section 5](#DLM378819)
 
 **provisionally allocated** means provisionally allocated to a KiwiSaver scheme under [section 50](#DLM378898)
 
-**registered superannuation scheme** means a superannuation scheme registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
-**related company** has the same meaning as in the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
+**register of managed investment schemes** means the register of managed investment schemes kept under [Schedule 2](../2013/69-financial-markets-conduct-act-2013.md#DLM4092497) of the Financial Markets Conduct Act 2013
 
 **remittance certificate** means a PAYE payment form as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**restricted KiwiSaver scheme** or **restricted scheme** means a KiwiSaver scheme identified as a restricted scheme on the KiwiSaver schemes register
+**restricted scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
+**retirement scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **salary or wages**, in relation to any person, means salary or wages as defined in [section RD 5(1)(a) to (c)](../2007/97-income-tax-act-2007.md#DLM1519947) of the Income Tax Act 2007 (whether the salary or wages are primary or secondary employment earnings) except that, in this Act,—
 
@@ -304,25 +283,17 @@ This Act is the KiwiSaver Act 2006.
   - (i) otherwise excluded under paragraph (a) of this definition; or
   - (ii) the amount is a **redundancy payment** for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
 
+**scheme** means any type or form of managed investment scheme
+
+**superannuation scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
+**supervisor** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
 **tax file number** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**trust deed**, in relation to a KiwiSaver scheme or a registered superannuation scheme,—
+**trust deed**, in relation to a scheme, means the governing document of the scheme within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
-- (a) means the trust deed that sets out the trusts governing the scheme, as amended from time to time; and
-- (b) includes a participation agreement and any other document that, under the terms of the relevant trust deed, forms part of or determines a term of the trust deed
-
-**trustee corporation** —
-
-- (a) means the Public Trust or the Maori Trustee or any corporation authorised by any Act of the Parliament of New Zealand to administer the estates of deceased persons and other trust estates; and
-- (b) includes any wholly-owned subsidiary of the trustee corporation that is guaranteed by the trustee corporation
-
-**trustees**,—
-
-- (a) in relation to a restricted KiwiSaver scheme, means the independent trustee referred to in [section 116A](#DLM3708800) and any other trustee who is designated or appointed as trustee of the scheme under the trust deed or the successor of that person; and
-- (b) in relation to any other KiwiSaver scheme, means the person who is designated or appointed as trustee of the scheme under the trust deed or the successor of that person; and
-- (c) in relation to any other superannuation scheme, has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989
-
-**umbrella trust**, in relation to a KiwiSaver scheme, or a registered superannuation scheme, means an umbrella trust of the type referred to in [section 148](#DLM379168) as in force immediately before its repeal by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011.
+**workplace savings scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
 
 (2) References in a provision to a period **after the Commissioner receives the first contribution** in respect of a person are references to the expiry of the relevant number of days or months after the date on which the first amount of contribution is received, or treated as received, by the Commissioner for the person in the current context of the provision, ignoring any earlier contribution received in a prior context (for example, a prior automatic enrolment and opt out of the person).
 
@@ -332,18 +303,24 @@ This Act is the KiwiSaver Act 2006.
 
 <details><summary>Amendment history</summary>
 
-- Section 4(1) **administration manager**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) **administration manager**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **Australian complying superannuation scheme**: inserted, on 1 July 2013, by [section 176(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546428) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 4(1) **benefit**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 4(1) **complying superannuation fund**: inserted, on 1 July 2007, by [section 221](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401663) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 4(1) **complying superannuation fund**: amended, on 1 April 2008, pursuant to [section ZA 1(1)](../2007/97-income-tax-act-2007.md#DLM1523174) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) **complying superannuation fund**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **Crown contribution**: substituted, on 1 July 2007, by [section 58](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408512) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 4(1) **Crown contribution** paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 715(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) **Crown contribution** paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 715(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) **CYPFA guardian**: inserted, on 1 July 2014, by [section 4(2)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110701) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
 - Section 4(1) **deduction rate**: substituted, on 1 April 2008, by [section 27(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) **default investment product**: amended, on 1 December 2014, by [section 75(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **default KiwiSaver provider**: amended, on 1 December 2014, by [section 75(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **default KiwiSaver provider**: amended, on 1 May 2011, by [section 4(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) **default KiwiSaver scheme**: amended, on 1 December 2014, by [section 75(5)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **defined benefit scheme member**: inserted, on 1 April 2008, by [section 27(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) **defined benefit scheme member** paragraph (a): amended, on 1 December 2014, by [section 75(6)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **defined benefit scheme member** paragraph (a)(i): amended, on 1 December 2014, by [section 75(7)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **defined contribution scheme**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **department**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **employer**: substituted (with effect on 1 July 2007), on 19 December 2007, by [section 27(4)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **employer** paragraph (b): amended, on 1 April 2008, by [section 27(5)(a)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **employer** paragraph (c): amended, on 1 April 2008, by [section 27(5)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -352,31 +329,41 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **employer’s superannuation contribution**: inserted, on 1 April 2008, by [section 27(7)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **employment**: substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **ESCT rules**: inserted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) **exempt employer**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **fee** paragraph (d): amended, on 1 December 2014, by [section 75(8)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **fee subsidy**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 4(1) **Government Actuary**: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 4(1) **guardian**: inserted, on 7 September 2010, by [section 176(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546428) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 4(1) **guardian**: amended, on 1 July 2014, by [section 4(1)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110701) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
-- Section 4(1) **independent trustee**: amended, on 1 May 2011, by [section 4(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 4(1) **independent trustee** paragraph (a)(i): amended, on 19 December 2007, by [section 27(8)(a)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) **independent trustee** paragraph (a)(ii): substituted, on 19 December 2007, by [section 27(8)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) **independent trustee** paragraph (a)(iii): repealed, on 19 December 2007, by [section 27(8)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) **independent trustee** paragraph (a)(viii): amended, on 19 December 2007, by [section 27(8)(c)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) **independent trustee** paragraph (b): amended (with effect on 1 July 2007), on 19 December 2007, by [section 27(8)(d)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) **investment manager**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 4(1) **KiwiSaver scheme**: amended, on 1 May 2011, by [section 4(3)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 4(1) **KiwiSaver scheme**: amended, on 1 April 2008, by [section 27(9)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) **manager**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 4(1) **member's accumulation** paragraph (ab): inserted, on 1 July 2013, by section 176(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 4(1) **independent trustee**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **investment manager**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **investment statement**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **KiwiSaver scheme**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **KiwiSaver scheme rules**: amended, on 1 December 2014, by [section 75(9)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **KiwiSaver schemes register**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **managed investment scheme**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **manager**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **member's accumulation**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **member's interest**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **Minister**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **New Zealand resident**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 4(1) **nominated person**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 4(1) **nominee**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) **nominated person**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **nominee**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **non-deduction notice**: inserted (with effect on 1 July 2012), on 2 November 2012, by [section 228](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505232) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 4(1) **pay period**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **PAYE period**: substituted (with effect on 1 April 2009), on 6 October 2009, by [section 715(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) **PAYE rules**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **private domestic worker**: substituted, on 1 April 2008, by [section 27(12)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) **product disclosure statement**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **promoter**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **register of managed investment schemes**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **registered superannuation scheme**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **related company**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **remittance certificate**: substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 4(1) **restricted KiwiSaver scheme** or **restricted scheme**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) **restricted KiwiSaver scheme** or **restricted scheme**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **restricted scheme**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **retirement scheme**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **salary or wages**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **salary or wages** paragraph (a): substituted, on 1 April 2008, by [section 27(13)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **salary or wages** paragraph (a)(i): amended (with effect on 5 January 2010), on 17 July 2013, by [section 147(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166149) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -386,11 +373,16 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **salary or wages** paragraph (a)(v)(B): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 4(1) **salary or wages** paragraph (b): substituted, on 1 April 2008, by [section 27(13)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **salary or wages** paragraph (b)(ii): amended (with effect on 1 April 2013), on 17 July 2013, by [section 147(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166149) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 4(1) **scheme**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **SSCWT rules**: repealed, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) **superannuation scheme**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **supervisor**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **tax file number**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 4(1) **trust deed**: substituted, on 1 May 2011, by [section 4(4)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 4(1) **trustees**: substituted, on 1 May 2011, by [section 4(5)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 4(1) **umbrella trust**: amended, on 1 May 2011, by [section 4(6)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) **trust deed**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **trustee corporation**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **trustees**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **umbrella trust**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **workplace savings scheme**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(2): substituted, on 1 April 2008, by [section 27(14)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -399,20 +391,19 @@ This Act is the KiwiSaver Act 2006.
 
 #### 5 Meaning of provider
 
-(1) For the purpose of anything that must or may be done by or to or in relation to a provider of a restricted KiwiSaver scheme or a complying superannuation fund under this Act, **provider**, unless the context otherwise requires, means—
+(1) For the purpose of anything that must or may be done by or to or in relation to a scheme, **provider**, unless the context otherwise requires,—
 
-- (a) the trustees of the scheme; or
-- (b) in a case in which the trustees of the scheme have made a lawful delegation to do any thing to another person (for example, an administration manager), that person.
+- (a) means the person who is the manager of the scheme; and
+- (b) in the case of a restricted scheme, includes any person to whom the manager has made a lawful delegation to do any thing (for example, an administration manager).
 
-(1A) For the purpose of anything that must or may be done by or to or in relation to a provider of any other KiwiSaver scheme under this Act, **provider**, unless the context otherwise requires, means the manager of the scheme.
+(1A) *\[Repealed\]*
 
 (2) Subsection (1)(b) does not apply if a person who may or must do something to or in relation to a provider has not been given notice of, and could not reasonably be expected to know about, the delegation.
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1): amended, on 1 May 2011, by [section 5(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638148) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 5(1): amended (with effect on 1 July 2007), on 19 December 2007, by [section 28](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107213) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 5(1A): inserted, on 1 May 2011, by [section 5(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638148) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 5(1): replaced, on 1 December 2014, by [section 76](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561372) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1A): repealed, on 1 December 2014, by [section 76](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561372) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -466,17 +457,23 @@ This Act binds the Crown.
 
 (2) [Part 3](#DLM379029) provides for the deduction and treatment of KiwiSaver contributions.
 
-(3) [Part 4](#DLM379122) regulates KiwiSaver schemes.
+(3) [Part 4](#DLM379122) contains additional governance provisions relating to KiwiSaver schemes.
 
 (4) [Schedule 1](#DLM379487) sets out the KiwiSaver scheme rules. These are some of the main terms and conditions of KiwiSaver schemes, and are implied in the trust deeds of those schemes.
 
-(5) [Part 5](#DLM379444) and [Schedules 2](#DLM379715) and [3](#DLM1434100) contain miscellaneous provisions.
+(5) [Part 5](#DLM379444) contains miscellaneous provisions.
 
-(6) This Act also contains some of the rules that apply to complying superannuation funds. However, other rules about those funds are contained in the Income Tax Act 2007 and the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+(6) This Act also contains some of the rules that apply to complying superannuation funds. However, other rules about those funds are contained in the Income Tax Act 2007.
+
+(7) Also, other rules about KiwiSaver schemes and complying superannuation funds are contained in the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) (for example, rules about registration, governance, and offers of interests).
 
 <details><summary>Amendment history</summary>
 
+- Section 8(3): amended, on 1 December 2014, by [section 77(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561373) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 8(5): amended, on 1 December 2014, by [section 77(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561373) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 8(6): added, on 1 April 2008, by [section 30](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107215) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 8(6): amended, on 1 December 2014, by [section 77(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561373) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 8(7): inserted, on 1 December 2014, by [section 77(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561373) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -497,7 +494,13 @@ This Act binds the Crown.
 - (a) the operation of the automatic enrolment rules when an employee starts new employment, with the effect that a person becomes subject to automatic deductions from his or her salary or wages, but may opt out within specified time limits; or
 - (b) opting in (whether as an employee who becomes liable for automatic deduction of contributions from his or her salary or wages or otherwise).
 
-(2) This subpart also provides for employers to be exempt employers, with the effect that the automatic enrolment rules will not apply to their employees when they start new employment.
+(2) [Subpart 4](#DLM379179) of Part 4 also provides for employers to be exempt employers, with the effect that the automatic enrolment rules will not apply to their employees when they start new employment.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(2): amended, on 1 December 2014, by [section 78](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561374) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 ### Automatic enrolment rules
 
@@ -682,8 +685,8 @@ Every employee to whom the automatic enrolment rules apply when starting new emp
 - (a) an employee gives an opt-out notice outside the time limit in [section 16](#DLM378847); and
 - (b) 1 or more of the following applies:
   - (i) the employer did not supply the employee with an information pack within 7 days of the employee starting new employment with the employer; or
-  - (ii) the Commissioner did not send an investment statement under [section 50(3)(c)](#DLM378898); or
-  - (iii) the employer did not supply an investment statement under [section 43](#DLM378885) (if an employer’s choice of KiwiSaver scheme is effective); or
+  - (ii) the Commissioner did not send the product disclosure statement under [section 50(3)(c)](#DLM378898); or
+  - (iii) the employer did not supply the product disclosure statement under [section 43](#DLM378885) (if an employer’s choice of KiwiSaver scheme is effective); or
   - (iv) events outside the control of the employee meant that the opt-out notice could not be given within the time limit and, in the opinion of the Commissioner, it is reasonable that a late opt-out notice be accepted; or
   - (v) a mistake described in [section 59A(b)](#DLM1144698) has occurred.
 
@@ -693,6 +696,8 @@ Every employee to whom the automatic enrolment rules apply when starting new emp
 
 <details><summary>Amendment history</summary>
 
+- Section 18(1)(b)(ii): amended, on 1 December 2014, by [section 79](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561375) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 18(1)(b)(iii): amended, on 1 December 2014, by [section 79](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561375) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 18(1)(b)(iv): amended (with effect on 1 July 2007), on 19 December 2007, by [section 35(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107221) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 18(1)(b)(v): added (with effect on 1 July 2007), on 19 December 2007, by [section 35(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107221) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 18(2): amended (with effect on 1 July 2007), on 19 December 2007, by [section 35(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107221) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -789,220 +794,119 @@ For the purposes of [sections 22](#DLM378854) and [23](#DLM378855), a PAYE inter
 
 ### Exempt employers
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 December 2014, by [section 80](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561376) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
 <a id="DLM378857"></a>
 
 #### 24 Purpose of being exempt employer
 
-(1) A person who starts new employment with an exempt employer is exempt from the automatic enrolment rules.
+<details><summary>Amendment history</summary>
 
-(2) For the avoidance of doubt, subsection (1)—
+- Section 24: repealed, on 1 December 2014, by [section 80](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561376) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-- (a) does not prevent an employee of an exempt employer from opting in under this subpart; and
-- (b) does not prevent a person who is already a member of a KiwiSaver scheme from becoming liable for automatic deduction of contributions from the salary or wages paid in respect of employment with an exempt employer under [section 15(1)(a)(ii)](#DLM378846) or [36(1)(a)(ii)](#DLM378875).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM378858"></a>
 
 #### 25 Eligibility to be exempt employer
 
-(1) An employer is eligible to be approved as an exempt employer if the FMA is satisfied that the employer provides access to a superannuation scheme for its employees that complies with the following rules:
-
-- (a) every person who becomes, on or after the date of commencement of the automatic enrolment rules, a permanent employee (including a part-time employee) of that employer, and who is aged 18 or over but less than the New Zealand superannuation qualification age, must be eligible, in practice, at the time when the person so becomes an employee,—
-  - (i) to become a member of the scheme; and
-  - (ii) to transfer to the scheme the member’s accumulation in relation to other superannuation schemes (to the extent that transfers are available from those other superannuation schemes); and
-- (b) the scheme must be a registered superannuation scheme that is registered on or before 7 October 2009; and
-- (bb) *\[Repealed\]*
-- (c) the trust deed of the scheme must have the effect that each member who satisfies the scheme’s requirements for a withdrawal benefit, and who elects to withdraw from membership of the scheme, may transfer the member’s accumulation to another registered superannuation scheme or KiwiSaver scheme (to the extent that transfers are available to those other schemes); and
-- (d) the trust deed of the scheme must provide for an amount equal to at least 4% of annual gross base salary or wages to be contributed to, or otherwise credited within, the scheme in respect of each person who becomes, on or after the date of commencement of the automatic enrolment rules, a permanent employee of that employer and a member of the scheme.
-
-(2) However, subsection (1)(d) does not apply—
-
-- (a) to the extent that an employee is, in accordance with the terms of the scheme, temporarily relieved from contributions at that rate (for example, in the event of financial hardship); or
-- (b) if the scheme is a defined benefit scheme of a type that does not satisfy the 4% minimum amount rule in subsection (1)(d), and if the actuary of the scheme certifies, to the satisfaction of the FMA, that the value of each employee’s accrued benefits to be provided by the scheme is, as a matter of fact, increasing, during each membership period, by an amount at least equivalent to such minimum amount that would otherwise be required by this section and [section 26](#DLM378864).
-
-(3) In this section,—
-
-**defined benefit scheme** means a superannuation scheme that is not a defined contribution scheme
-
-**permanent employees** means employees—
-
-- (a) who are not employed in temporary employment (as described in [section 12](#DLM378834)); and
-- (b) to whom the automatic enrolment rules would apply, but for the application of this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 25(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 25(1)(b): substituted, on 6 October 2009, by [section 718](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401726) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 25(1)(b): amended (with effect on 7 October 2009), on 7 September 2010, by [section 178(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955224) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 25(1)(bb): repealed (with effect on 7 October 2009), on 7 September 2010, by [section 178(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955224) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 25(2)(b): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 25(3) **permanent employees**: substituted, on 21 May 2007, by [section 61](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408517) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 25: repealed, on 1 December 2014, by [section 80](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561376) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM378864"></a>
 
 #### 26 How 4% minimum amount may be calculated for exempt employer defined contribution schemes
 
-(1) For the purposes of [section 25(1)(d)](#DLM378858),—
-
-- (a) the minimum amount required by [section 25(1)(d)](#DLM378858) may be made up—
-  - (i) entirely of contributions by the employee; or
-  - (ii) entirely of contributions by an employer; or
-  - (iii) partially of contributions by the employee and partially of contributions by an employer; and
-- (b) the minimum amount required by [section 25(1)(d)](#DLM378858) must be treated as satisfied if the sum of the following amounts is equal to at least 4% of annual gross base salary or wages:
-  - (i) the minimum prescribed amount that the employee must contribute:
-  - (ii) the maximum prescribed amount that the employer would be required to contribute if the member were to contribute the maximum prescribed amount:
-- (c) any amount contributed to the scheme by an employer in respect of an employee does not count towards the minimum amount required by [section 25(1)(d)](#DLM378858) unless—
-  - (i) the employee is legally entitled to require the employer to contribute that amount on his or her behalf; and
-  - (ii) the trust deed of the scheme provides for the minimum amount required by [section 25(1)(d)](#DLM378858) to vest completely in the employee no later than the time when the employee begins his or her sixth year as a member of the scheme; and
-- (d) any amount contributed to the scheme by an employer in respect of an employee must be calculated, for the purposes of the minimum amount required by [section 25(1)(d)](#DLM378858), before any ESCT payable under the ESCT rules is deducted.
-
-(2) Subsection (1)(b) does not limit subsection (1)(c) or (d).
-
-**Example**
-
-**Example**
-
-Company A provides access to a superannuation scheme for its employees. The trust deed provides that employees, if they decide to become members, must contribute at either 1% or 3% of annual gross base salary. The employer is obliged to match the employee’s contributions (eg, if employee contributes 1%, company must contribute 1%).
-
-The scheme complies with the rule as to the 4% minimum contribution as follows:
-
-|  |  |
-| --- | --- |
-| Minimum amount employee member must contribute | 1% |
-| Maximum amount that employer must contribute in respect of employee member | 3% |
-|  | 4% |
-
 <details><summary>Amendment history</summary>
 
-- Section 26(1)(d): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26: repealed, on 1 December 2014, by [section 80](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561376) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM378865"></a>
 
 #### 27 Eligibility of employers who provide access to more than 1 scheme
 
-An employer who provides access to more than 1 superannuation scheme for its employees is eligible to be approved as an exempt employer if the FMA is satisfied that, if all of those schemes were considered as a whole (as if they were 1 scheme), the rules in [section 25](#DLM378858) would be complied with.
-
 <details><summary>Amendment history</summary>
 
-- Section 27: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 27: repealed, on 1 December 2014, by [section 80](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561376) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM378866"></a>
 
 #### 28 Eligibility of employers who have schemes established under master trusts
 
-An employer who provides access to a superannuation scheme for its employees that is established under a master trust is eligible to be approved as an exempt employer if the FMA is satisfied that the rules in [section 25](#DLM378858) would be complied with if the FMA considered only—
-
-- (a) the master trust in so far as it relates to the employer’s scheme; and
-- (b) the participation agreement executed between the employer and the trustees of the master trust in relation to the membership of the employer’s employees in the scheme; and
-- (c) anything else that the FMA decides is relevant to evidencing compliance with the rules in [section 25](#DLM378858), in respect of the employer’s employees.
-
 <details><summary>Amendment history</summary>
 
-- Section 28: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 28(b): amended (with effect on 1 July 2007), on 19 December 2007, by [section 37](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107225) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 28(c): added (with effect on 1 July 2007), on 19 December 2007, by [section 37](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107225) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 28(c): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 28: repealed, on 1 December 2014, by [section 80](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561376) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM378867"></a>
 
 #### 29 How to apply to be exempt employer
 
-(1) A person may make an application to the FMA for approval of an employer (the **current employer**) as an exempt employer if,––
-
-- (a) an application (the **old application**) was received by the Government Actuary on or before 19 November 2009; and
-- (b) as a result of the Government Actuary's consideration of that old application under [section 30](#DLM378868) an employer was approved as an exempt employer; and
-- (c) either that exempt employer is the current employer, or the current employer is a succeeding employer for that exempt employer.
-
-(2) The application must be accompanied by—
-
-- (a) information that satisfies the FMA that the scheme complies with the rules in [section 25](#DLM378858); and
-- (b) the names, addresses, and tax file numbers of each employer in respect of whom the application is made; and
-- (c) if the application is made in respect of an employer that is part of a group of companies, such details of the names, addresses, tax file numbers, and payroll arrangements of any other members of the group that the FMA may request.
-
-(3) In this section **succeeding employer** means, for an exempt employer,––
-
-- (a) an employer who succeeds the exempt employer due to a merger or acquisition of the exempt employer; and
-- (b) another employer who succeeds a succeeding employer for the exempt employer due to a merger or acquisition of that succeeding employer.
-
 <details><summary>Amendment history</summary>
 
-- Section 29(1): substituted (with effect on 7 October 2009), on 7 September 2010, by [section 179(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955225) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 29(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 29(2)(a): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 29(2)(c): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 29(3): added (with effect on 7 October 2009), on 7 September 2010, by [section 179(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955225) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 29: repealed, on 1 December 2014, by [section 80](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561376) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM378868"></a>
 
 #### 30 How applications to be exempt employer must be dealt with
 
-(1) The FMA must, within 28 days after receiving an application that may be made under [section 29(1)](#DLM378867) and the documents required under section 29(2) to accompany the application,—
-
-- (a) consider whether the FMA is satisfied that each employer in respect of whom the application is made is eligible to be approved as an exempt employer; and
-- (b) if so satisfied, approve the employer as an exempt employer and register the employer on the register of exempt employers.
-
-(2) The FMA must—
-
-- (a) give notice to the employer as soon as practicable after approving, or declining to approve, the employer as an exempt employer; and
-- (b) specify in that notice an effective date after which an employee who starts new employment with the employer will be exempt from the automatic enrolment rules (unless those rules do not otherwise apply).
-
 <details><summary>Amendment history</summary>
 
-- Section 30(1): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 30(1): amended (with effect on 7 October 2009), on 7 September 2010, by [section 180](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955227) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 30(1)(a): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 30(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 30: repealed, on 1 December 2014, by [section 80](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561376) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM378869"></a>
 
 #### 31 Revocation of exempt employer approval
 
-(1) The FMA may revoke an approval given under [section 30](#DLM378868) if—
-
-- (a) the FMA has given not less than 28 days’ notice to the employer that the FMA is considering whether to revoke the approval; and
-- (b) the FMA is satisfied on reasonable grounds that the employer no longer provides access to a scheme for its employees that complies with the rules in [section 25](#DLM378858).
-
-(2) The revocation may be on application by the employer or on the FMA's initiative.
-
-(3) The FMA must—
-
-- (a) give notice to the employer as soon as practicable after revoking the approval; and
-- (b) specify in that notice an effective revocation date after which an employee who starts new employment with the employer will be subject to the automatic enrolment rules (unless those rules do not otherwise apply); and
-- (c) remove the employer from the register of exempt employers.
-
 <details><summary>Amendment history</summary>
 
-- Section 31(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 31(1)(a): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 31(1)(b): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 31(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 31(3): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 31: repealed, on 1 December 2014, by [section 80](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561376) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM378870"></a>
 
 #### 32 FMA must give notice to Commissioner of exempt employers
 
-The FMA must give notice to the Commissioner as soon as practicable after an employer is approved under [section 30](#DLM378868) or an approval is revoked under [section 31](#DLM378869).
-
 <details><summary>Amendment history</summary>
 
-- Section 32 heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 32: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 32: repealed, on 1 December 2014, by [section 80](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561376) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 ### Opting in
 
@@ -1212,12 +1116,19 @@ Every information pack supplied by the Commissioner under this subpart must cont
 
 <a id="DLM378885"></a>
 
-#### 43 Employer must also supply investment statement for employer’s chosen KiwiSaver scheme (if any)
+#### 43 Employer must also supply product disclosure statement for employer’s chosen KiwiSaver scheme (if any)
 
 Every employer who supplies an information pack under [section 42](#DLM378884) must also, if an employer’s choice of KiwiSaver scheme is effective under [section 47](#DLM378894), supply to the employee at the same time—
 
-- (a) an investment statement for that scheme; and
+- (a) the product disclosure statement for the offer of interests in that scheme; and
 - (b) a statement that, if the employee does not choose his or her own KiwiSaver scheme, the employee will be allocated to the employer’s chosen KiwiSaver scheme (and not to one of the default KiwiSaver schemes by the Commissioner).
+
+<details><summary>Amendment history</summary>
+
+- Section 43 heading: amended, on 1 December 2014, by [section 81(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561377) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 43(a): amended, on 1 December 2014, by [section 81(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561377) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM378886"></a>
 
@@ -1297,25 +1208,33 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 - (d) more than 3 months have passed since the Commissioner received the first contribution in respect of the employee; and
 - (e) there is no relevant dispute under [section 212](#DLM379457) or [213](#DLM379458) in relation to [Part 2](#DLM378826) or [3](#DLM379029).
 
-(2) On the first day that this section applies, the employee is treated as having—
+(2) On the first day that this section applies to an employee, the employee is treated, for the purposes of this Act and the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), as having—
 
-- (a) offered to be a member of the employer’s chosen KiwiSaver scheme; and
-- (b) subscribed for securities in that scheme.
+- (a) been given a product disclosure statement for the offer of interests in the employer’s chosen KiwiSaver scheme; and
+- (b) immediately after, applied to become a member of that scheme; and
+- (c) become a member of that scheme.
 
-(3) The provider of the employer’s chosen KiwiSaver scheme must accept that offer and allot those securities.
+(3) The provider of the employer’s chosen KiwiSaver scheme must accept that application and register the employee as a member of the scheme.
 
 (4) The membership contract of the KiwiSaver scheme is binding on the employee and the provider, and enforceable as if it were a contract that was freely and voluntarily entered into.
 
-(5) The contract may be amended or replaced or otherwise terminated, and the allotment of any securities relating to the contract may be voided, in the same way as if the contract were freely and voluntarily entered into.
+(5) The contract may be varied, replaced, cancelled, or otherwise terminated, and the managed investment products may be returned,—
 
-(6) Subsection (5) is subject to [section 220(3)](#DLM379468).
+- (a) to the extent permitted by [section 131](#DLM379148); and
+- (b) except as provided by that section, in the same way as if the contract were freely and voluntarily entered into.
+
+(6) *\[Repealed\]*
 
 (7) The Commissioner must, as soon as practicable, give notice to the provider of the scheme of the employee’s name, address, date of birth (if known to the Commissioner), tax file number, and any other personal information that the Commissioner considers relevant.
 
 <details><summary>Amendment history</summary>
 
 - Section 48(1): substituted (with effect on 1 July 2007), on 19 December 2007, by [section 42](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107230) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 48(2): substituted (with effect on 1 July 2007), on 19 December 2007, by [section 42](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107230) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 48(2): replaced, on 1 December 2014, by [section 82](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561378) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 48(3): replaced, on 1 December 2014, by [section 82](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561378) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 48(4): replaced, on 1 December 2014, by [section 82](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561378) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 48(5): replaced, on 1 December 2014, by [section 82](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561378) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 48(6): repealed, on 1 December 2014, by [section 82](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561378) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1325,11 +1244,11 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 
 (1) A notice under [section 47(2)(b)](#DLM378894) does not affect any person who became a member of a KiwiSaver scheme while the scheme was the employer’s chosen KiwiSaver scheme.
 
-(2) However, subsection (1) does not limit [section 119G](#DLM3718011) (which provides for transfers without consent in certain circumstances).
+(2) However, subsection (1) does not limit [section 181](../2013/69-financial-markets-conduct-act-2013.md#DLM4091186) of the Financial Markets Conduct Act 2013 (which provides for transfers with FMA consent in certain circumstances).
 
 <details><summary>Amendment history</summary>
 
-- Section 49(2): amended, on 1 May 2011, by [section 7](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638151) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 49(2): amended, on 1 December 2014, by [section 83](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561379) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1337,7 +1256,7 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 
 <a id="DLM378898"></a>
 
-#### 50 Commissioner provisionally allocates certain people to default KiwiSaver schemes and sends investment statement
+#### 50 Commissioner provisionally allocates certain people to default KiwiSaver schemes and sends product disclosure statement
 
 (1) This section applies, in respect of a person who is an employee of an employer and their employment with that employer, when the Commissioner has received from the employer,—
 
@@ -1354,26 +1273,29 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 
 - (a) provisionally allocate, on a sequential basis, the person to a default investment product of a default KiwiSaver scheme that is nominated by the Commissioner; and
 - (b) give notice to the person of that allocation, including the name and address of the provider of the nominated default KiwiSaver scheme, and of the name of the default investment product of that scheme, to which the person has been provisionally allocated; and
-- (c) send to the person the investment statement relating to that product in that scheme; and
+- (c) send to the person the product disclosure statement relating to that product in that scheme; and
 - (d) give notice to the person of what will happen if the person does not choose his or her own KiwiSaver scheme.
 
 (4) Subsection (3) also applies, with necessary modifications, and as provided in [section 57](#DLM379023) in cases to which that section applies, to a person when—
 
 - (a) the Commissioner receives notice under [section 58](#DLM379027) of the person having ceased to be eligible to be a member of his or her employer’s chosen KiwiSaver scheme; or
-- (b) the Commissioner receives notice under section 173(1)(b) that the person must transfer to another scheme on a scheme's winding up and paragraph (bb) does not apply; or
-- (bb) a scheme winds up, if that winding up is after the Commissioner receives notice under section 173(1)(b) that the person must transfer to another scheme on the scheme's winding up; or
-- (c) the Commissioner receives notice under [section 210(2)](#DLM379453); or
+- (b) the Commissioner receives notice under [section 212(1)(b)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091232) of the Financial Markets Conduct Act 2013 (which relates to transfers to another scheme on a scheme’s winding up) and paragraph (ba) does not apply; or
+- (ba) a scheme winds up, if that winding up is after the Commissioner receives notice under that section; or
+- (c) the Commissioner receives notice under [section 131(1)](#DLM379148); or
 - (d) the Commissioner receives notice of any other situation where a person is not, or is no longer, eligible to become or be a member of a certain KiwiSaver scheme and needs to be allocated to a KiwiSaver scheme under this section in order to comply with this Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 50 heading: amended, on 1 December 2014, by [section 84(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561380) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 50(1): substituted (with effect on 1 July 2007), on 19 December 2007, by [section 43(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107231) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 50(3): amended (with effect on 1 July 2007), on 19 December 2007, by [section 43(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107231) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 50(3)(c): amended, on 1 December 2014, by [section 84(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561380) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 50(4): amended, on 21 December 2010, by [section 173(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123589) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 50(4)(a): amended, on 21 December 2010, by [section 173(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123589) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 50(4)(b): substituted, on 21 December 2010, by [section 173(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123589) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 50(4)(bb): inserted, on 21 December 2010, by [section 173(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123589) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 50(4)(c): amended, on 21 December 2010, by [section 173(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123589) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 50(4)(b): replaced, on 1 December 2014, by [section 84(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561380) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 50(4)(ba): inserted, on 1 December 2014, by [section 84(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561380) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 50(4)(bb): repealed, on 1 December 2014, by [section 84(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561380) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 50(4)(c): replaced, on 1 December 2014, by [section 84(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561380) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 50(4)(d): amended, on 21 December 2010, by [section 173(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123589) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
@@ -1410,15 +1332,26 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 
 #### 52 Effect of completion of allocation
 
-(1) A person whose allocation is completed under [section 51](#DLM378899) is treated as having offered to become a member of that default KiwiSaver scheme and as having subscribed for securities in that scheme.
+(1) A person whose allocation is completed under [section 51](#DLM378899) is treated, for the purposes of this Act and the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), as having—
 
-(2) The provider of the default KiwiSaver scheme to which the person has been allocated must accept that offer and allot those securities.
+- (a) been given a product disclosure statement for the offer of interests in the default KiwiSaver scheme; and
+- (b) immediately after, applied to become a member of that scheme; and
+- (c) become a member of that scheme.
+
+(2) The provider of the default KiwiSaver scheme to which the person has been allocated must accept that application and register the person as a member of the scheme.
 
 (3) The membership contract of the default KiwiSaver scheme is binding on the person and the provider, and enforceable as if it were a contract that was freely and voluntarily entered into.
 
-(4) The contract may be amended or replaced or otherwise terminated, and any allotment relating to the contract may be voided, in the same way as if the contract were freely and voluntarily entered into.
+(4) The contract may be varied, replaced, cancelled, or otherwise terminated, and the managed investment products may be returned,—
 
-(5) Subsection (4) is subject to [section 220(3)](#DLM379468).
+- (a) to the extent permitted by [section 131](#DLM379148); and
+- (b) except as provided in that section, in the same way as if the contract were freely and voluntarily entered into.
+
+<details><summary>Amendment history</summary>
+
+- Section 52: replaced, on 1 December 2014, by [section 85](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561381) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -1508,8 +1441,8 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 
 (6) The circumstances are that—
 
-- (a) the trustees (in the case of a restricted KiwiSaver scheme) have, or the manager (in the case of any other KiwiSaver scheme) has, under [section 119D](#DLM3718007), notified members of the old scheme of a proposal to transfer all of the members of the old scheme to another scheme; or
-- (b) the trustees have, under [section 173](#DLM379403), lodged a copy of a winding-up order or resolution with the FMA (in the case of a restricted KiwiSaver scheme) or notified the manager of a winding-up order or resolution (in the case of any other KiwiSaver scheme).
+- (a) members have been notified of a proposal to transfer all of the members of the old scheme to another scheme under [section 180](../2013/69-financial-markets-conduct-act-2013.md#DLM4091185) of the Financial Markets Conduct Act 2013; or
+- (b) a copy of a winding-up order or resolution of the old scheme has been given to the FMA under [section 212](../2013/69-financial-markets-conduct-act-2013.md#DLM4091232) of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -1519,7 +1452,7 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 - Section 56(3)(c)(v): repealed, on 19 December 2007, by [section 45](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107233) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 56(3)(c)(vi): added, on 1 July 2007, by [section 63](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408522) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 56(5): added, on 1 May 2011, by [section 8](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638152) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 56(6): added, on 1 May 2011, by [section 8](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638152) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 56(6): replaced, on 1 December 2014, by [section 86](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561383) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1532,12 +1465,12 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 (1) This section applies if a person has to transfer KiwiSaver schemes or from a complying superannuation fund to a KiwiSaver scheme, including if—
 
 - (a) the Commissioner has received a notice under [section 58](#DLM379027) that an employee has ceased to be eligible to be a member of an employer’s chosen scheme; or
-- (b) the Commissioner has received notice under [section 173(1)(b)](#DLM379403) that the person must transfer to another scheme on a scheme's winding up and paragraph (bb) does not apply; or
-- (bb) a scheme winds up, if that winding up is after the Commissioner has received notice under [section 173(1)(b)](#DLM379403) that the person must transfer to another scheme on the scheme's winding up; or
-- (c) the Commissioner has received a notice in respect of a member of a KiwiSaver scheme under [section 210(2)](#DLM379453); or
+- (b) the Commissioner receives notice under [section 212(1)(b)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091232) of the Financial Markets Conduct Act 2013 (which relates to transfers to another scheme on a scheme’s winding-up) and paragraph (ba) of this section does not apply; or
+- (ba) a scheme winds up, if that winding-up is after the Commissioner receives notice under [section 212(1)(b)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091232) of the Financial Markets Conduct Act 2013; or
+- (c) the Commissioner receives notice under [section 131(1)](#DLM379148); or
 - (d) the Commissioner has received notice in accordance with clauses 4(a) and 5(a) in [schedule 28](../2007/97-income-tax-act-2007.md#DLM1695106) of the Income Tax Act 2007.
 
-(2) However, this section does not apply if [section 119G](#DLM3718011) applies.
+(2) However, this section does not apply to a transfer to which [section 181](../2013/69-financial-markets-conduct-act-2013.md#DLM4091186) of the Financial Markets Conduct Act 2013 applies.
 
 (3) The person must be allocated to a new scheme in accordance with the principles in [section 44](#DLM378887), but excluding section 44(b) (which relates to allocation to an employer’s chosen KiwiSaver scheme).
 
@@ -1552,12 +1485,13 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 <details><summary>Amendment history</summary>
 
 - Section 57(1): amended, on 1 July 2007, by [section 226(a)](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401673) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 57(1)(b): substituted, on 21 December 2010, by [section 175](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123591) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 57(1)(bb): inserted, on 21 December 2010, by [section 175](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123591) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 57(1)(c): amended, on 1 July 2007, by [section 226(b)](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401673) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 57(1)(b): replaced, on 1 December 2014, by [section 87(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561384) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 57(1)(ba): inserted, on 1 December 2014, by [section 87(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561384) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 57(1)(bb): repealed, on 1 December 2014, by [section 87(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561384) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 57(1)(c): replaced, on 1 December 2014, by [section 87(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561384) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 57(1)(d): added, on 1 July 2007, by [section 226(c)](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401673) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 57(1)(d): amended (with effect on 1 April 2008), on 6 October 2009, by [section 719](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178973) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 57(2): amended, on 1 May 2011, by [section 9](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638153) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 57(2): amended, on 1 December 2014, by [section 87(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561384) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 57(3): amended (with effect on 1 July 2007), on 19 December 2007, by [section 46](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107234) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -2327,7 +2261,7 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 
 <details><summary>Amendment history</summary>
 
-- Section 94 : repealed, on 1 July 2007, by [section 65](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408524) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 94: repealed, on 1 July 2007, by [section 65](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408524) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 
 </details>
 
@@ -2585,8 +2519,8 @@ For the purposes of [section 101A(1)](#DLM1233469), the requirements are that th
 (5) **Other contributions** is the total of amounts that the employer pays or credits in relation to the employee for the period to which the payment of gross salary or wages relates, to the extent to which the amounts are—
 
 - (a) employer contributions made in the absence of this section:
-- (b) employer’s superannuation contributions made to, or amounts credited from within, (collectively, the **contributions**) a registered superannuation scheme (the **contributions scheme**), and—
-  - (i) the contributions scheme was registered before 17 May 2007, or the contributions scheme is one (a **succeeding scheme**) for which there is, due to all relevant members transferring to the succeeding scheme by virtue of [section 9BAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 or section 119G of this Act, a prior registered superannuation scheme (a **prior scheme**) and that prior scheme or another prior scheme for the contributions scheme were registered before 17 May 2007; and
+- (b) employer’s superannuation contributions made to, or amounts credited from within, (collectively, the **contributions**) a retirement scheme (the **contributions scheme**), and—
+  - (i) the contributions scheme was registered before 17 May 2007, or the contributions scheme is one (a **succeeding scheme**) for which there is, due to all relevant members transferring to the succeeding scheme by virtue of [section 9BAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 or [section 119G](#DLM3718011) of this Act or [section 179(2)(b)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091184) of the Financial Markets Conduct Act 2013, a prior registered superannuation scheme (a **prior scheme**) and that prior scheme or another prior scheme for the contributions scheme were registered before 17 May 2007; and
   - (ii) the employer provided access to eligible employees to the contributions scheme or a prior scheme for the contributions scheme before 17 May 2007; and
   - (iii) the employee is—
     - (A) employed by the employer before 1 April 2008, and the employer makes or has agreed with the employee before 1 April 2008 to make or credit the contributions to the contributions scheme or a prior scheme for the contributions scheme; or
@@ -2597,7 +2531,7 @@ For the purposes of [section 101A(1)](#DLM1233469), the requirements are that th
   - (i) whose employment is as a member of Parliament, a judicial officer, or a constable:
   - (ii) who is in a class of employees prescribed in regulations made under [section 230A](#DLM1146214).
 
-(6) **Hybrid schemes amount** is the amount given by subsection (7) for a registered superannuation scheme, employer and employee described in subsection (5)(b)(i) to (iii)—
+(6) **Hybrid schemes amount** is the amount given by subsection (7) for a retirement scheme, employer and employee described in subsection (5)(b)(i) to (iii)—
 
 - (a) which do not have an amount of other contributions for the period to which the payment of gross salary or wages relates; and
 - (b) for which relevant retirement benefits are calculated by adding to the employee’s total contributions a percentage of those contributions.
@@ -2609,7 +2543,7 @@ member’s contribution × vesting percentage.
 (8) In the formula,—
 
 - (a) **member’s contribution** is the amount of the employee’s contribution for the period to which the payment of gross salary or wages relates:
-- (b) **vesting percentage** is the percentage (inclusive of amounts payable under the ESCT rules) of the employee's total contributions to be added to those contributions 5 years after the employee first becomes a member of the registered superannuation scheme.
+- (b) **vesting percentage** is the percentage (inclusive of amounts payable under the ESCT rules) of the employee's total contributions to be added to those contributions 5 years after the employee first becomes a member of the retirement scheme.
 
 <details><summary>Amendment history</summary>
 
@@ -2617,10 +2551,14 @@ member’s contribution × vesting percentage.
 - Section 101D(4)(b): replaced, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by [section 234(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986038) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 101D(4)(c): replaced, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by [section 234(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986038) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 101D(4)(d): repealed, on 1 April 2009, by [section 48](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764999) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 101D(5)(b): amended, on 1 December 2014, by [section 88(1)(a)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561385) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 101D(5)(b)(i): amended, on 1 December 2014, by [section 88(1)(b)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561385) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 101D(5)(b)(i): amended, on 1 May 2011, by [section 10](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638154) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 101D(5)(b)(iii)(B): amended (with effect on 1 April 2008), on 6 October 2009, by [section 726(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401731) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 101D(5)(b)(iii)(C): added (with effect on 1 April 2008), on 6 October 2009, by [section 726(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401731) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 101D(5)(c)(i): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 101D(6): amended, on 1 December 2014, by [section 88(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561385) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 101D(8)(b): amended, on 1 December 2014, by [section 88(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561385) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 101D(8)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 726(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401731) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -2690,12 +2628,14 @@ member’s contribution × vesting percentage.
 
 For a payment of gross salary or wages to an employee, an employer does not have to pay a compulsory employer contribution for the employee, if, in respect of the payment of gross salary or wages, one of the following amounts is equal to or more than the relevant **CEC rate** in [section 101D(4)](#DLM1233474):
 
-- (a) the amount of **other contributions** that meets the requirements of [section 101D(5)(b)](#DLM1233474) divided by the employee's salary or wages (as defined for the relevant registered superannuation scheme):
-- (b) the **hybrid schemes amount** that meets the requirements of [section 101D(6) to (8)](#DLM1233474) divided by the employee's salary or wages (as defined for the relevant registered superannuation scheme).
+- (a) the amount of **other contributions** that meets the requirements of [section 101D(5)(b)](#DLM1233474) divided by the employee's salary or wages (as defined for the relevant retirement scheme):
+- (b) the **hybrid schemes amount** that meets the requirements of [section 101D(6) to (8)](#DLM1233474) divided by the employee's salary or wages (as defined for the relevant retirement scheme).
 
 <details><summary>Amendment history</summary>
 
 - Section 101FC: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 727](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401732) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 101FC(a): amended, on 1 December 2014, by [section 89](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561386) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 101FC(b): amended, on 1 December 2014, by [section 89](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561386) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2724,7 +2664,7 @@ For a payment of gross salary or wages to an employee, an employer does not have
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 April 2008, by [section 65](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107266) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Heading: repealed, on 1 December 2014, by [section 90](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561387) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2732,108 +2672,45 @@ For a payment of gross salary or wages to an employee, an employer does not have
 
 #### 101H Failure to pay: provider notice
 
-(1) This section applies if the provider of a complying superannuation fund knows that an employer has failed to pay to the provider an amount of compulsory employer contribution in accordance with this subpart.
-
-(2) The provider must, as soon as practicable, give a notice to the employer, requesting the payment of the amount of compulsory employer contribution. The provider must send to the FMA a copy of the notice.
-
-(3) If the employer does not pay the amount of compulsory employer contribution to the provider within 1 month of this section first applying for the amount, and the total of the amounts of compulsory employer contributions unpaid is more than $500, then the provider must immediately give a notice to the FMA.
-
-(4) A notice under subsection (3) must show the following:
-
-- (a) the name of the employer; and
-- (b) the amounts of compulsory employer contributions unpaid; and
-- (c) the employer’s name, address, and tax file number (if known); and
-- (d) specify the relevant employees to whom the failure to pay relates, their tax file numbers, and addresses; and
-- (e) the pay periods and relevant amounts for the employees to whom the failure to pay relates; and
-- (f) other information required by the FMA.
-
-(5) If the employer pays an amount of compulsory employer contribution remedying a failure to pay that was notified to the FMA under subsection (3), the provider must immediately give a notice to the FMA showing relevant details of the employer’s payment.
-
 <details><summary>Amendment history</summary>
 
-- Section 101H: inserted, on 1 April 2008, by [section 65](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107266) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 101H(2): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 101H(3): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 101H(4)(f): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 101H(5): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 101H: repealed, on 1 December 2014, by [section 90](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561387) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1953601"></a>
 
 #### 101I Failure to pay: FMA's duties
 
-(1) If the FMA receives a notice under [section 101H(3)](#DLM1233491), the FMA must decide the amount of compulsory employer contribution that an employer to which the notice relates has failed to pay for the relevant calendar months.
-
-(2) The FMA may use any power (with necessary modifications for complying superannuation funds) that the FMA has in respect of KiwiSaver schemes in the performance of the duty to decide imposed by subsection (1).
-
-(3) As soon as practicable, the FMA must give a notice to the employer showing the information described in subsection (4).
-
-(4) A notice under subsection (3) must—
-
-- (a) require the payment of the amount (the liable amount) that the FMA has decided, under subsection (1), that an employer has failed to pay to the provider; and
-- (b) specify the relevant calendar months and related amounts; and
-- (c) specify that the employer must pay the liable amount within 28 days after the notice is given; and
-- (d) specify the employer's name, address and tax file number (if known); and
-- (e) specify the relevant employees to whom the failure to pay relates, their tax file numbers, and addresses; and
-- (f) specify the pay periods and relevant amounts for the employees to whom the failure to pay relates; and
-- (g) inform the employer that failure to comply with the notice will result in the Commissioner receiving notice of the failure to comply; and
-- (h) show other information required by the Commissioner.
-
-(5) If the employer does not pay the liable amount in the period specified in subsection (4)(c) and the employer has not objected to the FMA's decision under subsection (1) within the time allowed under [section 186](#DLM379422), the FMA must immediately—
-
-- (a) give to the Commissioner a notice showing the information described in subsection (6); and
-- (b) send to the provider a copy of the notice.
-
-(6) A notice under subsection (5) must—
-
-- (a) state that the employer has failed to comply with notices under [section 101H(3)](#DLM1233491) and subsection (3); and
-- (b) show the information described in subsection (4); and
-- (c) specify the extent to which an amount of compulsory employer contributions remains unpaid for the liable amount; and
-- (d) specify the relevant employees to whom the unpaid amounts relate, their tax file numbers, and addresses; and
-- (e) specify the pay periods and relevant amounts for the employees to whom the unpaid amounts relate.
-
-(7) If the FMA makes a decision, upon an employer's objection to the FMA's decision under subsection (1), and the decision is that the employer to which the notice under [section 101H(3)](#DLM1233491) relates has failed to pay an amount of compulsory employer contribution for the relevant calendar months, the employer is treated as having not objected, and the FMA must immediately give the Commissioner the notice described in subsection (5).
-
 <details><summary>Amendment history</summary>
 
-- Section 101I: inserted, on 1 April 2009, by [section 66](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107291) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 101I heading: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 101I(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 101I(2): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 101I(3): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 101I(4)(a): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 101I(5): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 101I(5): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 101I(7): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 101I(7): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 101I: repealed, on 1 December 2014, by [section 90](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561387) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1953602"></a>
 
 #### 101J Failure to pay: Commissioner
 
-(1) If the Commissioner receives a notice under [section 101I(5)](#DLM1953601), the amount of compulsory employer contributions unpaid for the liable amount, specified in that notice, is treated as an amount due and payable by the employer to the Commissioner on the 20th working day after the Commissioner receives the notice under section 101I(5).
-
-(2) The Commissioner must send the employer a notice of the amount due and payable, and the due date, specified in subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 101J: inserted, on 1 April 2009, by [section 66](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107291) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 101J: repealed, on 1 December 2014, by [section 90](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561387) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1953603"></a>
 
 #### 101K Recovered amounts
 
-An amount of compulsory employer contribution for an employee's complying superannuation fund that is received by the FMA or the Commissioner by virtue of this subpart must be paid by them to the relevant provider. The relevant amount of compulsory employer contributions remaining unpaid for the relevant liable amount is consequentially reduced.
-
 <details><summary>Amendment history</summary>
 
-- Section 101K: inserted, on 1 April 2009, by [section 66](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107291) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 101K: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 101K: repealed, on 1 December 2014, by [section 90](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561387) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -3044,54 +2921,68 @@ The Commissioner must give notice to each affected employer known to the Commiss
 
 <a id="DLM379122"></a>
 
-## Part 4 KiwiSaver schemes
-
-<a id="DLM379123"></a>
-
-### Subpart 1 Preliminary provisions
-
-<a id="DLM379124"></a>
-
-#### 115 Interpretation
-
-In this Part, unless the context otherwise requires, any term or expression that is used but not defined in this Act but that is defined in the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)—
-
-- (a) has the meaning given to it by that Act; and
-- (b) has the same meaning in relation to a KiwiSaver scheme as it has in relation to a registered superannuation scheme.
-
-<a id="DLM379125"></a>
-
-### Subpart 2 Main features of KiwiSaver schemes
-
-<a id="DLM379126"></a>
-
-#### 116 Schemes eligible to be KiwiSaver scheme
-
-(1) A scheme is eligible to be a KiwiSaver scheme if—
-
-- (a) it is established and governed by a trust deed that is interpreted and administered in accordance with New Zealand law; and
-- (b) its principal purpose is to provide retirement benefits directly or indirectly to natural persons; and
-- (c) it is a defined contribution scheme; and
-- (d) the benefits provided by the scheme are fully funded as they accrue; and
-- (e) it has a manager; and
-- (f) it has a trustee.
-
-(2) *\[Repealed\]*
-
-(3) The provisions of the trust deed referred to in subsection (1)(a) may also govern a registered superannuation scheme.
-
-(4) This section is subject to the requirement for registration under [subpart 3](#DLM379146).
-
-(5) This section does not apply to a restricted KiwiSaver scheme.
+## Part 4 Additional governance provisions
 
 <details><summary>Amendment history</summary>
 
-- Section 116(1)(a): substituted, on 1 May 2011, by [section 11(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638155) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 116(1)(e): substituted, on 1 May 2011, by [section 11(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638155) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 116(1)(f): substituted, on 1 May 2011, by [section 11(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638155) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 116(2): repealed, on 1 May 2011, by [section 11(3)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638155) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 116(3): amended, on 1 May 2011, by [section 11(4)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638155) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 116(5): added, on 1 May 2011, by [section 11(5)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638155) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Part 4: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379124"></a>
+
+#### 115 Overview of Part
+
+This Part contains governance provisions relating to schemes that are additional to those contained in the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), and other matters related to the functions of the Financial Markets Authority, as follows:
+
+- (a) [subpart 1](#DLM379123) provides for implied terms in trust deeds and regulates other scheme matters:
+- (b) [subpart 2](#DLM379125) provides for default KiwiSaver schemes:
+- (c) [subpart 3](#DLM379146) provides for certain schemes to continue to be complying superannuation funds:
+- (d) [subpart 4](#DLM379179) provides for certain employers to continue to be exempt employers, with the effect that the automatic enrolment rules will not apply to their employees when they start new employment:
+- (e) [subpart 5](#DLM379190) contains miscellaneous matters.
+
+<details><summary>Amendment history</summary>
+
+- Section 115: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379123"></a>
+
+### Subpart 1 Implied terms and other regulation of schemes
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+### KiwiSaver scheme rules
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379126"></a>
+
+#### 116 KiwiSaver scheme rules are implied in trust deeds establishing KiwiSaver scheme
+
+(1) The provisions set out in [Schedule 1](#DLM379487) are to be known as the KiwiSaver scheme rules.
+
+(2) The KiwiSaver scheme rules set out in [Schedule 1](#DLM379487) are implied in every trust deed that establishes a KiwiSaver scheme in relation to the KiwiSaver scheme.
+
+(3) The KiwiSaver scheme rules—
+
+- (a) apply despite anything to the contrary in the trust deed; and
+- (b) are enforceable by the manager, the supervisor, or any member of the scheme.
+
+2006 No 40 s 126 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 116: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -3099,287 +2990,165 @@ In this Part, unless the context otherwise requires, any term or expression that
 
 #### 116A Requirements for restricted KiwiSaver schemes
 
-(1) A scheme that is identified on the KiwiSaver schemes register as a restricted KiwiSaver scheme must—
-
-- (a) meet the requirements of [section 116(1)(a) to (d)](#DLM379126); and
-- (b) have at least 1 independent trustee; and
-- (c) have—
-  - (i) at least 1 trustee who is a New Zealand resident; or
-  - (ii) if any of the trustees is a corporate trustee, at least 1 director of the corporate trustee who is a New Zealand resident; and
-- (d) restrict membership of the scheme, in its conditions of entry of members to the scheme and in the way in which those conditions are applied, to 1 or more of the classes of persons described in subsection (2).
-
-(2) The classes of persons are—
-
-- (a) persons who are employed by a particular employer:
-- (b) persons who are employed by a related body corporate (within the meaning of [section 5B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988) of a particular employer:
-- (c) persons who belong to a particular profession, calling, trade, or occupation:
-- (d) persons who belong to a particular association, society, or other body with a definable community of interest:
-- (e) persons who are immediate family members of, or wholly or partially financially dependent on, a person in 1 or more of the classes of persons described in paragraphs (a) to (d).
-
-(3) In subsection (2)(e), **immediate family member**, in relation to a person, means the persons's spouse, civil union partner, de facto partner, parent, child, step-parent, or stepchild.
-
-(4) A restricted scheme must obtain the prior written consent of the FMA before changing the conditions of entry of members to the scheme, or the way in which those conditions are applied, in a way that expands or is likely to expand the classes of persons who may become members of the scheme.
-
-(5) As soon as practicable after a restricted scheme ceases to comply with subsection (1)(c), the trustees of the scheme must notify the FMA of that fact.
-
 <details><summary>Amendment history</summary>
 
-- Section 116A: inserted, on 1 May 2011, by [section 12](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638156) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 116A: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3708802"></a>
 
 #### 116B Requirements for managers of KiwiSaver schemes
 
-(1) The manager of a KiwiSaver scheme is responsible for performing the following functions:
-
-- (a) offering interests in the scheme for subscription:
-- (b) issuing interests in the scheme:
-- (c) managing scheme investments and property:
-- (d) administering the scheme.
-
-(2) The manager—
-
-- (a) must be a company within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); and
-- (b) must have at least 1 director who is a New Zealand resident; and
-- (c) must be designated or appointed as manager of the scheme under the trust deed; and
-- (d) must be a party to the trust deed or bound to comply with the relevant provisions of the trust deed as if it were a party to the trust deed.
-
-(3) The manager has the same liability for its acts and omissions in the performance of its functions and duties, and the exercise of its powers, as it would if it performed those functions or duties, or exercised those powers, as a trustee.
-
-(4) As soon as practicable after a manager ceases to comply with subsection (2)(b), the manager must notify the FMA of that fact.
-
 <details><summary>Amendment history</summary>
 
-- Section 116B: inserted, on 1 May 2011, by [section 12](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638156) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 116B: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3708803"></a>
 
 #### 116C Duty of manager with respect to money received
 
-(1) This section applies to all money received by the manager, or an agent of the manager, in respect of contributions.
-
-(2) On receipt by the manager,—
-
-- (a) the manager must pay the money into a separate bank account; and
-- (b) the money is subject to the trusts governing the scheme that are set out in the trust deed.
-
-1960 No 99 [ss 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md), [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 116C: inserted, on 1 May 2011, by [section 12](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638156) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 116C: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3708804"></a>
 
 #### 116D Requirements for trustees of KiwiSaver schemes other than restricted schemes
 
-(1) A KiwiSaver scheme other than a restricted scheme must not have more than 1 trustee.
-
-(2) The trustee must hold a licence under the [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) that covers interests in the scheme.
-
-(3) The trustee must supervise the manager's performance of—
-
-- (a) the functions of the manager as set out in [section 116B(1)](#DLM3708802); and
-- (b) any other functions that the manager performs in relation to the scheme under the trust deed or an enactment.
-
-(4) The trustee must not delegate the function described in subsection (3).
-
 <details><summary>Amendment history</summary>
 
-- Section 116D: inserted, on 1 May 2011, by [section 12](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638156) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 116D(2): substituted, on 1 October 2011, by [section 62(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3639908) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 116D: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3708805"></a>
 
 #### 116E Removal of trustees of KiwiSaver schemes other than restricted schemes
 
-(1) The trustee of a KiwiSaver scheme other than a restricted scheme must not resign as trustee of the scheme unless—
-
-- (a) all functions and duties of the position have been performed; or
-- (ab) another person has been appointed to the position who holds a licence under the [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) that covers interests in the scheme, and that person has accepted the appointment; or
-- (b) the High Court consents.
-
-(2) Despite anything to the contrary in the trust deed, a manager must not discharge or remove a trustee unless the manager does so—
-
-- (a) under [section 23](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651195) or [38](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651244) of the Securities Trustees and Statutory Supervisors Act 2011; or
-- (b) with the approval of the High Court.
-
-1960 No 99 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 116E: inserted, on 1 May 2011, by [section 12](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638156) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 116E(1)(ab): inserted, on 1 October 2011, by [section 62(3)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3639908) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
-- Section 116E(2): substituted, on 1 October 2011, by [section 62(4)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3639908) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 116E: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3708806"></a>
 
 #### 116F Manager and trustee must be independent
 
-(1) This section applies to a KiwiSaver scheme other than a restricted scheme.
-
-(2) A person (**A**) must not act as trustee of the scheme, and another person (**B**) must not act as manager of the scheme, if A and B are associated persons (within the meaning of [subpart YB](../2007/97-income-tax-act-2007.md#DLM1522997) of the Income Tax Act 2007).
-
 <details><summary>Amendment history</summary>
 
-- Section 116F: inserted, on 1 May 2011, by [section 12](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638156) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 116F: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3708809"></a>
 
 #### 116G Investments and property of KiwiSaver schemes
 
-The investments and property of a KiwiSaver scheme must be vested in—
-
-- (a) the trustees; or
-- (b) 1 or more nominated persons of the trustees; or
-- (c) 1 or more nominees of a nominated person of the trustees.
-
 <details><summary>Amendment history</summary>
 
-- Section 116G: inserted, on 1 May 2011, by [section 12](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638156) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 116G: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3708810"></a>
 
 #### 116H Nomination of person
 
-(1) If authorised by the trust deed, the trustees of a KiwiSaver scheme may nominate, in writing, 1 or more persons in which are vested any of the investments or property of the scheme.
-
-(2) The following persons are not eligible to be nominated as, or to act as, a nominated person:
-
-- (a) the manager of the scheme:
-- (b) a person who is an associated person (within the meaning of [subpart YB](../2007/97-income-tax-act-2007.md#DLM1522997) of the Income Tax Act 2007) of the manager.
-
-(3) The trustees, in addition to their own obligations as trustees in relation to the scheme, are jointly and severally liable with the nominated person for the due and faithful performance and observance by the nominated person of all the duties and obligations imposed on the nominated person in relation to the scheme either by this Act or by law.
-
-1960 No 99 [ss 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md), [6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 116H: inserted, on 1 May 2011, by [section 12](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638156) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 116H: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3708811"></a>
 
 #### 116I Appointment of nominee by nominated person
 
-(1) If authorised in writing by the trustees, a nominated person may appoint 1 or more nominees in which are vested any of the investments or property of the scheme.
-
-(2) The following persons are not eligible to be appointed as, or to act as, a nominee:
-
-- (a) the manager of the scheme:
-- (b) a person who is an associated person (within the meaning of [subpart YB](../2007/97-income-tax-act-2007.md#DLM1522997) of the Income Tax Act 2007) of the manager.
-
-(3) The trustee and the nominated person that appointed the nominee, in addition to their own obligations in relation to the scheme, are jointly and severally liable with the nominee for the due and faithful performance and observance by the nominee of all the duties and obligations imposed on the nominee in relation to the scheme by this Act or by law.
-
-1960 No 99 [ss 6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md), [6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 116I: inserted, on 1 May 2011, by [section 12](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638156) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 116I: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3708812"></a>
 
 #### 116J Trust deed or other instrument must not exempt trustees, managers, or investment managers from liability
 
-(1) A provision in a trust deed or any other instrument is void to the extent that it would have the effect of exempting or indemnifying a trustee, a manager, or an investment manager from liability for breach of trust in the event of the trustee, manager, or investment manager failing to meet,—
-
-- (a) in the case of a trustee of a KiwiSaver scheme other than a restricted scheme, the standard of care set out in [clause 1A(b)](#DLM3725013) of Schedule 1:
-- (b) in the case of a manager, the standard of care set out in [clauses 1B(1)(b)](#DLM3725014) and [1E(2)](#DLM3725017) of Schedule 1:
-- (c) in the case of an investment manager, the standard of care set out in [clause 1E(2)](#DLM3725017) of Schedule 1:
-- (d) in the case of a trustee of a restricted KiwiSaver scheme,—
-  - (i) the standard of care set out in [clause 1E(2)](#DLM3725017) of Schedule 1; or
-  - (ii) the standard of care required of a trustee by law:
-- (e) in the case of an independent trustee of a restricted KiwiSaver scheme, the standard of care set out in [section 117(2)(a)](#DLM379127).
-
-(2) However, the trustees of a restricted KiwiSaver scheme, and the trustee and the manager of any other KiwiSaver scheme, are otherwise entitled to the same indemnities and relief as any trustee (within the meaning of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md)).
-
-1960 No 99 [s 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 116J: inserted, on 1 May 2011, by [section 12](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638156) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 116J: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3708813"></a>
 
 #### 116K Trustees of KiwiSaver schemes other than restricted schemes may apply to High Court for order relating to scheme
 
-(1) This section applies if the trustee of a KiwiSaver scheme other than a restricted scheme is satisfied that—
+<details><summary>Amendment history</summary>
 
-- (a) there is a significant risk that the interests of members of the scheme will be materially prejudiced; or
-- (b) the provisions of the trust deed are no longer adequate to give proper protection to members.
+- Section 116K: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-(2) The trustee may apply to the High Court for an order under this section.
+</details>
 
-(3) The court may direct that the application be served on any person that the court thinks fit.
+*\[Repealed\]*
 
-(4) On an application, the court, after giving the manager and any other person that the court thinks fit the opportunity to be heard, may make an order that—
-
-- (a) amends the provisions of the trust deed of the scheme:
-- (b) imposes restrictions on the activities of the trustee or the manager (including, in the case of the manager, restrictions on advertising) that the court thinks are necessary to protect the interests of members:
-- (c) stays any or all civil proceedings before any court by or against the trustee or the manager:
-- (d) restrains the payment under this Act of money by the manager or the trustee to members or a class of members:
-- (e) restrains the transfer under this Act of a member's accumulation from one KiwiSaver scheme to another:
-- (f) removes a person as manager of a scheme and appoints another person as manager of the scheme (with any powers that the court orders):
-- (g) gives any other directions that the court considers necessary to protect the interests of members, or the public.
-
-(5) The court may vary or cancel an order made under this section.
-
-(6) In exercising its powers under this section, the court must have regard to the interests of all creditors in respect of the scheme.
+### Provisions about unreasonable fees that apply to both KiwiSaver schemes and complying superannuation funds
 
 <details><summary>Amendment history</summary>
 
-- Section 116K: inserted, on 1 May 2011, by [section 12](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638156) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Heading: inserted, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
 <a id="DLM379127"></a>
 
-#### 117 Additional duty of independent trustees
+#### 117 Duty to give notice to FMA about fee increases
 
-(1) This section applies to a trustee of a restricted KiwiSaver scheme if—
+(1) Any person who increases a fee must give notice of the increase to the FMA before or as soon as is reasonably practicable after the increase takes effect if—
 
-- (a) the trustee is named as an independent trustee in an application or proposal submitted in relation to the KiwiSaver scheme under any of the sections specified in subsection (3) (unless a substitute has been appointed for that person in accordance with paragraph (c)); or
-- (b) the trustee is, in fact, an independent trustee in the event that no trustee is named as an independent trustee in an application or proposal submitted in relation to the KiwiSaver scheme under any of the sections specified in subsection (3) or none of the persons so named in the application or proposal, or their substitutes appointed under paragraph (c), continue to be trustees; or
-- (c) the trustee is appointed as a substitute for a person named as an independent trustee in an application or proposal submitted in relation to the KiwiSaver scheme under any of the sections specified in subsection (3) (or as a substitute for a person subsequently appointed) if the trustees notify the FMA of the appointment.
+- (a) the person is referred to in clause 2 of the KiwiSaver scheme rules (which relates to a requirement that fees not be unreasonable), and that clause applies to the fee; or
+- (b) (in the case of a complying superannuation fund) the person would be referred to in clause 2 of the KiwiSaver scheme rules, and that clause would apply to the fee, if the complying superannuation fund were a KiwiSaver scheme.
 
-(2) A trustee to whom this section applies—
+(2) Every person commits an offence, and is liable on conviction to a fine not exceeding the amount set out in subsection (4), who refuses or fails without reasonable excuse to give notice to the FMA of a fee increase as and when required by this section.
 
-- (a) must, in managing the affairs of the KiwiSaver scheme, exercise the care, diligence, and skill that a prudent person engaged in the profession or business of managing trusts would exercise in managing the affairs of others; and
-- (b) is liable in any civil proceedings for any act or omission as if that standard of care, diligence, and skill applied.
+(3) If any body corporate commits an offence under this section, every officer of the body corporate who knowingly authorises or permits the offence also commits the offence.
 
-(3) The sections referred to in subsection (1) are—
+(4) A person who is convicted of an offence under this section is liable,—
 
-- (a) [section 131(1) and (4)](#DLM379148); and
-- (b) [sections 131(2) and (3)](#DLM379148), [132](#DLM379149), [135](#DLM379153), and [148](#DLM379168) of this Act as in force immediately before their repeal by [section 31](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638414), [32](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638415), or [35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011.
+- (a) the first time that the person is convicted, to a fine not exceeding $25,000; and
+- (b) on every other occasion that the person is convicted, to a fine not exceeding $50,000.
+
+1989 No 10 [s 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); 2006 No 40 ss 189B, 199 as at October 2011
 
 <details><summary>Amendment history</summary>
 
-- Section 117(1): amended, on 1 May 2011, by [section 13(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638168) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 117(1)(a): amended, on 1 May 2011, by [section 13(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638168) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 117(1)(b): amended, on 1 May 2011, by [section 13(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638168) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 117(1)(c): amended, on 1 May 2011, by [section 13(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638168) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 117(1)(c): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 117(2)(a): amended, on 1 May 2011, by [section 13(3)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638168) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 117(3): added, on 1 May 2011, by [section 13(4)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638168) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 117: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -3387,90 +3156,52 @@ The investments and property of a KiwiSaver scheme must be vested in—
 
 #### 117A Restrictions on transactions
 
-(1) This section applies to a KiwiSaver scheme if the scheme has less than 20 members, treating all interests in the scheme held by persons associated under the 1988 version provisions of the Income Tax Act 2007 as being held by 1 person.
-
-(2) A transaction between a scheme’s provider, and a person associated (under the 1988 version provisions of the Income Tax Act 2007) with either a provider or a member must use arm’s length amounts of consideration.
-
-(3) Despite subsection (2),—
-
-- (a) the KiwiSaver scheme must not have more than 5% of its assets in investments related to or managed by—
-  - (i) a provider (other than in their capacity of provider):
-  - (ii) a member:
-  - (iii) a person associated (under the 1988 version provisions of the Income Tax Act 2007) with a provider or member; and
-- (b) the provider must not lend money or provide financial assistance to—
-  - (i) a member:
-  - (ii) a person associated (under the 1988 version provisions of the Income Tax Act 2007) with a provider or member.
-
 <details><summary>Amendment history</summary>
 
-- Section 117A: inserted, on 1 April 2008, by [section 69](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107297) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 117A: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
-### Application of Superannuation Schemes Act 1989 to KiwiSaver scheme
-
-<details><summary>Amendment history</summary>
-
-- Heading: repealed, on 1 May 2011, by [section 14](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638169) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
+*\[Repealed\]*
 
 <a id="DLM379129"></a>
 
-#### 118 KiwiSaver scheme must be treated as registered superannuation scheme for most purposes
+#### 118 Exercise of functions by FMA about unreasonable fees
 
-(1) A KiwiSaver scheme must, for the purposes of any other enactment (unless the enactment indicates otherwise), be treated as a registered superannuation scheme and, accordingly,—
+In considering whether a fee is unreasonable in relation to the provision of a KiwiSaver scheme or a complying superannuation fund, the FMA—
 
-- (a) a reference in an enactment to a scheme registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) includes a reference to a KiwiSaver scheme:
-- (b) a reference in an enactment to any person, right, obligation, duty, interest, property, funds, or any other matter that would apply in relation to a registered superannuation scheme applies with necessary modifications in relation to a KiwiSaver scheme.
+- (a) must have regard to any prescribed matter; and
+- (b) may have regard to any other matter that the FMA considers relevant; and
+- (c) may make decisions in accordance with any prescribed process.
 
-(2) Despite subsection (1), a KiwiSaver scheme—
-
-- (a) must not be treated as a registered superannuation scheme for the purposes of this Act or the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); and
-- (b) must instead be established, registered, and wound up in accordance with this Part and subject to the express provisions of this Part.
-
-(3) *\[Repealed\]*
+2006 No 40 s 127 as at October 2011
 
 <details><summary>Amendment history</summary>
 
-- Section 118(2): amended, on 1 May 2011, by [section 15(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638170) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 118(2)(a): amended, on 1 May 2011, by [section 15(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638170) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 118(3): repealed, on 1 May 2011, by [section 15(3)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638170) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-### Trust deeds
-
-<details><summary>Amendment history</summary>
-
-- Heading: inserted, on 1 May 2011, by [section 16](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638171) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 118: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
 <a id="DLM379130"></a>
 
-#### 119 Content of trust deeds
+#### 119 Powers of High Court in relation to unreasonable fees
 
-(1) The trust deed of a KiwiSaver scheme must specify the following matters:
+(1) If the High Court is satisfied, on the application of a member of a scheme or the FMA, that any of the persons referred to in [section 117(1)(a) or (b)](#DLM379127) has charged a fee that is unreasonable, it may order that the fee be annulled or reduced.
 
-- (a) the conditions of entry of members to the scheme:
-- (b) the conditions of termination of membership of the scheme:
-- (c) the contributions payable:
-- (d) the conditions under which benefits become payable and the way in which the benefits will be determined:
-- (e) the number of trustees, and provision for their appointment, removal from office, and retirement:
-- (f) the circumstances in which the scheme may be wound up and the way in which the assets of the scheme are to be distributed in the event of a winding-up:
-- (g) in the case of a KiwiSaver scheme other than a restricted scheme, provision for the appointment, removal from office, and retirement of the manager.
+(2) The High Court may make any other order it thinks fit for the purpose of giving effect to an order under subsection (1).
 
-(2) If other provisions of this Act expressly set out requirements in relation to the matters set out in subsection (1) (for example, by terms implied by the KiwiSaver scheme rules or provision for how a scheme must be wound up),—
+(3) An application for an order may be made within 1 year of the day that the fee is imposed or debited.
 
-- (a) the trust deed is subject to those provisions; and
-- (b) subsection (1) is satisfied by reference to the relevant provisions in this Act in respect of those matters.
+(4) In determining whether a fee is unreasonable for the purposes of this section, the High Court—
 
-1989 No 10 [s 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
+- (a) must have regard to any prescribed matter; and
+- (b) may have regard to any other matter it thinks fit.
+
+1989 No 10 [s 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); 2006 No 40 s 189C as at October 2011
 
 <details><summary>Amendment history</summary>
 
-- Section 119: substituted, on 1 May 2011, by [section 16](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638171) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 119: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -3478,410 +3209,297 @@ The investments and property of a KiwiSaver scheme must be vested in—
 
 #### 119A Implied provision as to amendments reducing accrued benefits, etc
 
-(1) There is implied in the trust deed of a KiwiSaver scheme a provision that an amendment requiring consent must not be made unless the trustees (in the case of a restricted KiwiSaver scheme) have, or the manager (in the case of any other KiwiSaver scheme) has, obtained the written consent of every member who would be adversely affected by the amendment.
-
-(2) In subsection (1), **amendment requiring consent** means an amendment of the trust deed that would have the effect of—
-
-- (a) reducing, postponing, or otherwise adversely affecting the benefits, whether vested, contingent, or discretionary, that may in due course flow from, or are attributable to, membership of the scheme up to the date the amendment is made; or
-- (b) removing a right of members to participate in the management of the scheme; or
-- (c) increasing the contributions, fees, or charges payable by a member; or
-- (d) providing for the reversion of any assets of the scheme to an employer to a greater extent than already provided for in the trust deed.
-
-1989 No 10 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 119A: inserted, on 1 May 2011, by [section 16](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638171) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 119A: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3718005"></a>
 
 #### 119B Application of sections 119C to 119I
 
-[Sections 119C to 119I](#DLM3718006) apply to transfers or proposed transfers between KiwiSaver schemes, other than transfers to which [subpart 3](#DLM379004) of Part 2 applies.
-
 <details><summary>Amendment history</summary>
 
-- Section 119B: inserted, on 1 May 2011, by [section 16](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638171) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 119B: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3718006"></a>
 
 #### 119C Implied provision as to transfer of members, etc
 
-(1) There is implied in the trust deed of a KiwiSaver scheme a provision that no member of the scheme will be transferred to another KiwiSaver scheme, or to another section of the same scheme, unless the trustees (in the case of a restricted KiwiSaver scheme) have, or the manager (in the case of any other KiwiSaver scheme) has, obtained the written consent of the member concerned.
-
-(2) This section is subject to [section 119G](#DLM3718011) and regulations made under [section 230](#DLM379481).
-
-1989 No 10 [s 9B(1), (1A), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 119C: inserted, on 1 May 2011, by [section 16](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638171) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 119C(2): amended, on 14 September 2013, by [section 91](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5566302) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 119C: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3718007"></a>
 
 #### 119D Procedural requirements in case of certain transfers
 
-(1) This section and [sections 119E to 119H](#DLM3718008) apply if it is proposed to transfer (whether at the same time or over an extended period) all or a substantial number of members from a KiwiSaver scheme to another KiwiSaver scheme.
-
-(2) The manager of each KiwiSaver scheme affected, other than a restricted scheme, must, at least 1 month before the date on which the manager requires members to give their written consent to a proposed transfer,—
-
-- (a) consult the trustee of the scheme on the proposed transfer; and
-- (b) notify the members described in subsection (4) in writing of—
-  - (i) the proposed transfer and its implications for members; and
-  - (ii) the date on which the proposed transfer is to occur; and
-  - (iii) the date by which the written consent of members to the proposed transfer must be received by the manager; and
-  - (iv) any comments concerning the proposed transfer made by the trustee as a result of consultation under paragraph (a); and
-  - (v) the fact that a copy of the notice has been forwarded to the FMA; and
-- (c) notify the FMA in writing of the matters described in paragraph (b)(i) to (iv).
-
-(3) The trustees of each restricted KiwiSaver scheme affected must, at least 1 month before the date on which they require members to give their written consent to a proposed transfer,—
-
-- (a) notify the members described in subsection (4) in writing of—
-  - (i) the proposed transfer and its implications for members; and
-  - (ii) the date on which the proposed transfer is to occur; and
-  - (iii) the date by which the written consent of members to the proposed transfer must be received by the trustees; and
-  - (iv) the fact that a copy of the notice has been forwarded to the FMA; and
-- (b) notify the FMA in writing of the matters described in paragraph (a)(i) to (iii).
-
-(4) The persons who must be notified under subsections (2)(b) and (3)(a) are all members of the scheme other than those members who, in the opinion of the FMA, are not likely to be materially affected by the proposed transfer.
-
-(5) Giving notice under this section does not derogate from the need to comply with any other provision of this Act.
-
-(6) For the purposes of this section and [section 119E](#DLM3718008), references to the transfer of members from one scheme to another include references to transfers of members from one section of a scheme to another section of the same scheme.
-
-1989 No 10 [s 9B(2)–(3), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 119D: inserted, on 1 May 2011, by [section 16](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638171) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 119D: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3718008"></a>
 
 #### 119E When requirements of section 119D not met
 
-For the purposes of [section 169](#DLM379196), and without limiting that section, it is a ground for the FMA to have reasonable cause to believe that a particular scheme to which members are transferred fails to meet the requirements of [section 119D](#DLM3718007) if,—
-
-- (a) over any 12-month period, either—
-  - (i) 20% or more of the members of another KiwiSaver scheme are transferred to the particular KiwiSaver scheme; or
-  - (ii) the number of members of the particular KiwiSaver scheme is increased by 20% or more by reason of a transfer of members from another KiwiSaver scheme; and
-- (b) the members of the particular KiwiSaver scheme who are described in [section 119D(4)](#DLM3718007) have not been notified of the transfer, or any notification given has not adequately set out the implications of the transfer.
-
-1989 No 10 [s 9B(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 119E: inserted, on 1 May 2011, by [section 16](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638171) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 119E: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3718009"></a>
 
 #### 119F Information required in case of transfer under section 119D
 
-In respect of a transfer to which [section 119D](#DLM3718007) applies, the provider of the scheme from which a member (**A**) transfers must give the following information to the provider of the scheme to which A transfers:
-
-- (a) A's name, address, and date of birth:
-- (b) A's tax file number:
-- (c) the date on which A first became a member of a KiwiSaver scheme:
-- (d) if A is an employee,—
-  - (i) the name and address of each of A's employers; and
-  - (ii) the rate at which A intends each of those employers to make deductions of contributions from his or her salary or wages:
-- (e) the name, address, and tax file number of both the provider and the scheme:
-- (f) any other information that the Commissioner requires the provider to give to the provider of the scheme to which A transfers.
-
 <details><summary>Amendment history</summary>
 
-- Section 119F: inserted, on 1 May 2011, by [section 16](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638171) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 119F: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3718011"></a>
 
 #### 119G When FMA may approve section 119D transfers without consent of members
 
-(1) In respect of a transfer to which [section 119D](#DLM3718007) applies, the requirement in [section 119C](#DLM3718006) to obtain the written consent of all or any of the members of a scheme does not apply if the FMA approves the transfer under this section.
-
-(2) The FMA may approve the transfer if the FMA is satisfied that—
-
-- (a) the terms and conditions of the scheme to which the members are to be transferred (the **new scheme**) are no less favourable to members than the terms and conditions of the scheme from which they are being transferred (the **old scheme**); and
-- (b) the transfer is otherwise reasonable in all the circumstances (including having regard to the value of the assets transferred from the old scheme to the new scheme); and
-- (c) the procedure in [section 119H](#DLM3718014) has been followed.
-
-(3) The FMA may decline to approve a transfer if the FMA considers that the transfer would adversely affect the interests of all or any of the members of the old scheme in a material way.
-
-(4) In determining whether subsection (2) or (3) applies, the FMA may—
-
-- (a) have regard to the likely effect of the new scheme on benefits to members as a whole; and
-- (b) have regard to any other matter that the FMA considers relevant.
-
-(5) For a transfer that the FMA has approved,—
-
-- (a) each relevant member of the old scheme is treated as offering to be a member of the new scheme on the terms and conditions for that new scheme; and
-- (b) the provider of the new scheme is treated as accepting the member's offer.
-
-(6) The FMA may publish, in any form that the FMA thinks fit, guidance on matters that the FMA considers relevant under this section (including principles that the FMA may use to decide whether to approve a transfer).
-
-1989 No 10 [s 9BAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 119G: inserted, on 1 May 2011, by [section 16](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638171) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 119G: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3718014"></a>
 
 #### 119H How approval under section 119G may be granted
 
-(1) An application for approval under [section 119G](#DLM3718011) may be made by—
-
-- (a) the trustees (in the case of a restricted KiwiSaver scheme) of the old scheme or the new scheme:
-- (b) the trustee or the manager (in the case of any other KiwiSaver scheme) of the old scheme or the new scheme:
-- (c) a relevant employer.
-
-(2) The FMA may accept an application for approval if it is satisfied that—
-
-- (a) it is reasonable in all of the circumstances of the case that the person have standing to make the application; and
-- (b) the person falls within a class specified in guidelines published by the FMA (if any) for the purposes of this subsection.
-
-(3) The FMA may require the applicant to give the FMA, with the application or at any later time,—
-
-- (a) a certificate, signed by a person of a class specified by the FMA, that the transfer meets the requirements of [section 119G](#DLM3718011); and
-- (b) any other information about the new scheme, the old scheme, or the transfer.
-
-(4) The applicant must give notice to every member of the old scheme—
-
-- (a) that the applicant has applied for approval to transfer the members without their written consent; and
-- (b) that the member may make submissions to the FMA about the transfer.
-
-(5) The FMA must have regard to submissions before deciding whether or not to give approval.
-
-(6) The FMA may give approval subject to any terms and conditions that the FMA may specify in the notice of approval, and the approval is effective only if the transfer is carried out in accordance with those terms and conditions.
-
-1989 No 10 [s 9BAB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 119H: inserted, on 1 May 2011, by [section 16](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638171) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 119H: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3718015"></a>
 
 #### 119I FMA may exempt trustees and managers from requirement to obtain written consent of members
 
-The FMA may exempt the trustees of a restricted KiwiSaver scheme or the manager of any other KiwiSaver scheme from the requirement to obtain the written consent of all members of the scheme who are required to give consent under [section 119A](#DLM3718003) or [119C](#DLM3718006) if the FMA is satisfied that—
-
-- (a) the trustees have not, or the manager has not, been able to contact all of those members despite having taken all reasonable steps to do so; and
-- (b) the proposed action is not unreasonable in relation to the best interests of 1 or more of those members who have not been contacted.
-
-1989 No 10 [s 9BA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 119I: inserted, on 1 May 2011, by [section 16](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638171) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 119I: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3718016"></a>
 
 #### 119J Application and enforcement of implied provisions
 
-(1) [Sections 119A to 119I](#DLM3718003), [129A](#DLM3720107), and [129B](#DLM3720109) apply notwithstanding anything to the contrary in the trust deed.
-
-(2) Every provision implied in a trust deed in accordance with [sections 119A to 119I](#DLM3718003), [129A](#DLM3720107), and [129B](#DLM3720109) is enforceable by the manager, the trustees, or a member of the scheme.
-
-1989 No 10 [s 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 119J: inserted, on 1 May 2011, by [section 16](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638171) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 119J: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
-### Prospective members' rights to information
-
-<details><summary>Amendment history</summary>
-
-- Heading: inserted, on 1 May 2011, by [section 16](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638171) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
+*\[Repealed\]*
 
 <a id="DLM3718018"></a>
 
 #### 119K Prospective members' rights to information
 
-(1) A person who is eligible to become a member of a KiwiSaver scheme has the right, on request,—
-
-- (a) to look at, at any reasonable time, a copy of the trust deed:
-- (b) to receive, on payment of a reasonable fee, a copy of the trust deed:
-- (c) to receive, free of charge, a copy of the annual financial statements and any auditor's report.
-
-(2) In subsection (1), **trust deed** does not include a participation agreement that would not relate to the person if the person were to become a member of the scheme.
-
-(3) Nothing in subsection (1) limits any provision in the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
-
-1989 No 10 [s 15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 119K: inserted, on 1 May 2011, by [section 16](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638171) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 119K: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
-### Members' rights to information
-
-<details><summary>Amendment history</summary>
-
-- Heading: inserted, on 1 May 2011, by [section 16](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638171) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
+*\[Repealed\]*
 
 <a id="DLM3718021"></a>
 
 #### 119L Members' rights to information
 
-(1) Each member of a KiwiSaver scheme must—
+<details><summary>Amendment history</summary>
 
-- (a) be given, within 6 months of the close of each financial year of the scheme, a copy of the annual report prepared under [section 123](#DLM379134) in respect of that year; and
-- (b) have the right, on request,—
-  - (i) to receive an estimate of the member's benefits:
-  - (ii) to look at, at any reasonable time, a copy of the trust deed:
-  - (iii) to receive, on payment of a reasonable fee, a copy of the trust deed:
-  - (iv) to receive, free of charge, a copy of the annual financial statements and any auditor's report.
+- Section 119L: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-(2) Subsection (1)(a) does not apply in relation to a member's account that is an inactive account unless the member requests a copy of the annual report.
+</details>
 
-(3) The requirement in subsection (1)(a) is treated as met in respect of a member if––
+*\[Repealed\]*
 
-- (a) the member has consented, in writing, to receive a World Wide Web uniform resource locator for access to an electronic copy of the annual report (the **annual report URL**); and
-- (b) the member is given the annual report URL within 6 months of the close of the relevant financial year.
-
-(4) In subsection (1), **trust deed** does not include a participation agreement that does not relate to the member.
-
-(5) Nothing in subsection (1) limits [sections 54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or any other provision of the Securities Act 1978.
-
-1989 No 10 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
+### Other implied terms
 
 <details><summary>Amendment history</summary>
 
-- Section 119L: inserted, on 1 May 2011, by [section 16](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638171) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Heading: inserted, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
 <a id="DLM379131"></a>
 
-#### 120 Application of sections 8 to 11 of Superannuation Schemes Act 1989
+#### 120 Terms relating to backdated validation implied into trust deeds of KiwiSaver schemes
+
+(1) Terms necessary for giving effect to the law relating to back-dated validation of invalid membership under [subpart 4](#DLM1144697) of Part 2 are implied into the trust deed that establishes a KiwiSaver scheme in relation to the KiwiSaver scheme.
+
+(2) The terms—
+
+- (a) apply despite anything to the contrary in the trust deed of the scheme; and
+- (b) are enforceable by the manager, the supervisor, or a member of the scheme.
+
+2006 No 40 s 128B as at October 2011
 
 <details><summary>Amendment history</summary>
 
-- Section 120: repealed, on 1 May 2011, by [section 16](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638171) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 120: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM379132"></a>
 
-#### 121 Further modifications to application of sections 8 to 11 of Superannuation Schemes Act 1989
+#### 121 Terms relating to members’ tax credits implied into trust deeds of KiwiSaver schemes and complying superannuation funds
+
+(1) Terms necessary for giving effect to the law relating to the tax credits described in [section MK 1](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007 are implied into the trust deed that establishes—
+
+- (a) a KiwiSaver scheme in relation to the KiwiSaver scheme:
+- (b) a complying superannuation fund in relation to the complying superannuation fund.
+
+(2) The terms—
+
+- (a) apply despite anything to the contrary in the trust deed of the scheme; and
+- (b) are enforceable by the manager, the supervisor, or a member of the scheme.
+
+2006 No 40 s 128A as at October 2011
 
 <details><summary>Amendment history</summary>
 
-- Section 121: repealed, on 1 May 2011, by [section 16](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638171) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 121: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM379133"></a>
 
-#### 122 Application of other provisions of Superannuation Schemes Act 1989
+#### 122 Terms relating to compulsory employer contributions implied into trust deeds of KiwiSaver schemes and complying superannuation funds
+
+(1) Terms necessary for giving effect to the law relating to compulsory employer contributions are implied into the trust deed that establishes—
+
+- (a) a KiwiSaver scheme in relation to the KiwiSaver scheme:
+- (b) a complying superannuation fund in relation to the complying superannuation fund.
+
+(2) The terms—
+
+- (a) apply despite anything to the contrary in the trust deed of the scheme; and
+- (b) are enforceable by the manager, the supervisor, or a member of the scheme.
+
+2006 No 40 s 128D as at October 2011
 
 <details><summary>Amendment history</summary>
 
-- Section 122: repealed, on 1 May 2011, by [section 16](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638171) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-### Annual reports, returns, and statements
-
-<details><summary>Amendment history</summary>
-
-- Heading: inserted, on 1 May 2011, by [section 17](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638197) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 122: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
 <a id="DLM379134"></a>
 
-#### 123 Requirement for annual report
+#### 123 Terms relating to lump sum payments by complying superannuation funds
 
-(1) The trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) must, within 5 months after the end of each financial year, prepare a report on the scheme for that year.
+(1) Terms necessary for giving effect to clause 2(c) of [Schedule 28](../2007/97-income-tax-act-2007.md#DLM1695106) of the Income Tax Act 2007 are implied into the trust deed that establishes a complying superannuation fund in relation to the complying superannuation fund.
 
-(2) In the case of a KiwiSaver scheme other than a restricted scheme, the manager must consult the trustee about the annual report.
+(2) The terms—
 
-(3) The annual report must contain, or have attached to it, the prescribed information, statements, certificates, and documents.
+- (a) apply despite anything to the contrary in the trust deed of the scheme; and
+- (b) are enforceable by the manager, the supervisor, or a member of the scheme.
 
-(4) The trustees or the manager (as the case may be) must, within 28 days after the annual report is completed, send to the FMA a copy of the completed report and, if not already contained in or attached to the report, a copy of the annual financial statements.
+2006 No 40 s 128C as at October 2011
 
 <details><summary>Amendment history</summary>
 
-- Section 123: substituted, on 1 May 2011, by [section 18](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638199) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 123: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+### Other regulation of schemes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
 <a id="DLM379135"></a>
 
-#### 124 Annual report in case of KiwiSaver scheme established under umbrella trust
+#### 124 Requirement for annual return
 
-(1) In a case in which a KiwiSaver scheme is established under an umbrella trust, the trustees may provide a combined report on the KiwiSaver scheme and the registered superannuation scheme concerned, for the purposes of—
-
-- (a) [section 123](#DLM379134), in relation to the KiwiSaver scheme; and
-- (b) [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989, in relation to the registered superannuation scheme.
-
-(2) However, a combined report must—
-
-- (a) report separately on all matters within the report that relate only to the KiwiSaver scheme or that relate only to the registered superannuation scheme concerned; and
-- (b) clearly identify that information as separate information relating to the relevant scheme.
-
-(3) Nothing in this section requires information that relates to both the KiwiSaver scheme and the registered superannuation scheme to be combined.
-
-<a id="DLM379136"></a>
-
-#### 125 Requirement for annual return
-
-(1) The trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) must provide an annual return to the FMA that—
+(1) The manager of a KiwiSaver scheme and the manager of a complying superannuation fund must provide an annual return to the FMA that—
 
 - (a) is in the prescribed form; and
 - (b) meets any further prescribed requirements.
 
-(2) The prescribed requirements may include a requirement to provide statistical information in relation to the KiwiSaver scheme.
+(2) The prescribed requirements may include a requirement to provide statistical information in relation to the KiwiSaver scheme or complying superannuation fund.
 
 (3) The annual return must be provided before the prescribed date and relate to the prescribed 12-month period.
 
-(4) Nothing in this section requires the trustees or the manager (as the case may be) to provide—
+(4) Nothing in this section requires the manager to provide—
 
 - (a) information about an identifiable individual; or
-- (b) information that is not in the possession or control of the trustees or the manager (as the case may be); or
-- (c) information that is not reasonably ascertainable from information that is in the possession or control of the trustees or the manager (as the case may be).
+- (b) information that is not in the possession or control of the manager; or
+- (c) information that is not reasonably ascertainable from information that is in the possession or control of the manager.
+
+(5) Every person commits an offence, and is liable on conviction to a fine not exceeding the amount set out in subsection (7), who refuses or fails without reasonable excuse to provide an annual return under this section as and when required by this Part or any regulations made under [section 228](#DLM379479).
+
+(6) If a body corporate commits an offence under this section, every officer of the body corporate who knowingly authorises or permits the offence also commits the offence.
+
+(7) A person who is convicted of an offence under this section is liable,—
+
+- (a) the first time that the person is convicted, to a fine not exceeding $25,000; and
+- (b) on every other occasion that the person is convicted, to a fine not exceeding $50,000.
+
+2006 No 40 ss 125, 199 as at October 2011
 
 <details><summary>Amendment history</summary>
 
-- Section 125(1): amended, on 1 May 2011, by [section 19(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638401) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 125(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 125(4): amended, on 1 May 2011, by [section 19(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638401) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 125(4)(b): amended, on 1 May 2011, by [section 19(3)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638401) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 125(4)(c): amended, on 1 May 2011, by [section 19(3)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638401) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 124: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379136"></a>
+
+#### 125 Unclaimed money held in KiwiSaver scheme
+
+(1) [Section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 applies subject to this section in relation to a member’s interest in a KiwiSaver scheme held by, or in the control of, the supervisor or manager of that scheme.
+
+(2) [Section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 applies to the member’s interest only if, at the time that section is applied,—
+
+- (a) the member of the scheme in respect of which the trust exists is able to be identified, according to the information held by or available to the manager, as being at least 5 years older than the date on which a withdrawal is permitted under clause 4 of the KiwiSaver scheme rules; and
+- (b) the manager has ensured that reasonable efforts have been made to locate the member but the member is unable to be found; and
+- (c) there has been no contribution made to the member’s account in the preceding 5 years, excluding any Crown contribution.
+
+2006 No 40 s 195 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 125: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -3889,210 +3507,154 @@ The FMA may exempt the trustees of a restricted KiwiSaver scheme or the manager 
 
 #### 125A Requirement for annual personalised statement of contributions and accumulations for members
 
-The trustees (in the case of a complying superannuation fund or a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) must provide annually to each person who is a member of that fund or scheme during the relevant year a statement showing the following for that person:
-
-- (a) the amount of each type of contribution received by the provider of the fund or scheme (as the case may be) for the year; and
-- (b) the member's accumulation at the end of the year; and
-- (c) any other prescribed information.
-
 <details><summary>Amendment history</summary>
 
-- Section 125A: substituted, on 1 May 2011, by [section 20](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638402) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-### Other implied provisions
-
-<a id="DLM379138"></a>
-
-#### 126 KiwiSaver scheme rules are implied in trust deeds establishing KiwiSaver scheme
-
-(1) The provisions set out in [Schedule 1](#DLM379487) are to be known as the KiwiSaver scheme rules.
-
-(2) The KiwiSaver scheme rules set out in [Schedule 1](#DLM379487) are implied in every trust deed that establishes a KiwiSaver scheme in relation to the KiwiSaver scheme.
-
-(3) The [KiwiSaver scheme rules](#DLM379487)—
-
-- (a) apply despite anything to the contrary in the trust deed; and
-- (b) are enforceable by the trustees, the manager, or any member of the scheme.
-
-(4) *\[Repealed\]*
-
-(5) *\[Repealed\]*
-
-<details><summary>Amendment history</summary>
-
-- Section 126(3)(b): amended, on 1 May 2011, by [section 21(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638404) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 126(4): repealed, on 1 May 2011, by [section 21(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638404) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 126(5): repealed, on 1 May 2011, by [section 21(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638404) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-<a id="DLM379139"></a>
-
-#### 127 Exercise of functions by FMA relating to clause 2 of KiwiSaver scheme rules
-
-(1) In exercising any function under this Act that requires the FMA to consider whether a KiwiSaver scheme complies with [clause 2](#DLM379489) of the KiwiSaver scheme rules (which relates to a requirement that fees not be unreasonable), the FMA—
-
-- (a) must have regard to any prescribed matter:
-- (b) may have regard to any other matter that the FMA considers relevant:
-- (c) may make decisions in accordance with any prescribed process.
-
-(2) The FMA may publish, in any form that the FMA considers fit, guidance as to matters that the FMA considers relevant to considering whether a KiwiSaver scheme complies with [clause 2](#DLM379489) of the KiwiSaver scheme rules (including principles that the FMA may use to make that assessment).
-
-(3) The FMA is not limited to considering matters published by the FMA under subsection (2).
-
-<details><summary>Amendment history</summary>
-
-- Section 127 heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 127(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 127(1)(b): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 127(2): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 127(3): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-
-</details>
-
-<a id="DLM379140"></a>
-
-#### 128 Participation agreements executed before registration
-
-<details><summary>Amendment history</summary>
-
-- Section 128: repealed, on 1 May 2011, by [section 22](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638405) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 125A: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
 *\[Repealed\]*
 
+<a id="DLM379138"></a>
+
+#### 126 Restrictions on transactions for scheme with fewer than 20 members
+
+(1) This section applies to a KiwiSaver scheme if the scheme has fewer than 20 members, treating all interests in the scheme held by persons associated under [subpart YB](../2007/97-income-tax-act-2007.md#DLM1522997) of the Income Tax Act 2007 as being held by 1 person.
+
+(2) The provider must not lend money or provide financial assistance to—
+
+- (a) a member:
+- (b) a person associated (under [subpart YB](../2007/97-income-tax-act-2007.md#DLM1522997) of the Income Tax Act 2007) with a provider or member.
+
+2006 No 40 s 117A as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 126: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379139"></a>
+
+#### 127 Member’s interest in KiwiSaver scheme not assignable
+
+(1) Except as expressly provided in this Act, a member’s interest or any future benefits that will or may become payable to a member under the KiwiSaver scheme must not be assigned or charged or passed to any other person whether by way of security, operation of law, or any other means.
+
+(2) However, subsection (1) does not prevent a member’s interest or any future benefits that will or may become payable to a member under the KiwiSaver scheme from being released, assigned, or charged, or from passing to any other person if it is required by the provisions of any enactment, including a requirement by order of the court under any enactment (including an order made under [section 31](../1976/166-matrimonial-property-act-1976.md#DLM441644) of the Property (Relationships) Act 1976).
+
+2006 No 40 s 196 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 127: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379140"></a>
+
+#### 128 Application of Financial Transactions Reporting Act 1996 to default allocation of members to KiwiSaver schemes
+
+(1) This section applies in respect of any allocation of a person (**A**) to, or any application by a person (**A**) to become a member of, a KiwiSaver scheme under [sections 50 to 52](#DLM378898).
+
+(2) For the purposes of [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996, an application or allocation to which this section applies is not a request to a financial institution for the person to become a facility holder as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of that Act.
+
+(3) Despite subsection (2),—
+
+- (a) a provider of a KiwiSaver scheme must make reasonable efforts to verify A’s identity at the time that A becomes a member of a KiwiSaver scheme; and
+- (b) if A makes a voluntary payment into the KiwiSaver scheme, the payment must, for the purposes of [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996, unless the provider has already verified A’s identity, be treated as a request to a financial institution for the person to become a facility holder within the meaning of that Act.
+
+(4) In this section, **voluntary payment** means,—
+
+- (a) in relation to a member of a KiwiSaver scheme who has become a member of that scheme under [section 48](#DLM378895) or [52](#DLM379001), a payment made by or for the benefit of that person into the KiwiSaver scheme that is not a deduction from salary or wages made under [subpart 1](#DLM379030) of Part 3; and
+- (b) in relation to a member of a KiwiSaver scheme to whom paragraph (a) does not apply, a payment made by or for the benefit of that person into the KiwiSaver scheme that is in excess of the amount the member is contractually bound to pay into the scheme within a defined period.
+
+2006 No 40 s 204 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 128: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
 <a id="DLM379141"></a>
 
 #### 128A Terms relating to members’ tax credits implied into trust deed
 
-(1) Terms necessary for giving effect to the law relating to the tax credits described in [section MK 1](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007 are implied into a trust deed that establishes—
-
-- (a) a KiwiSaver scheme in relation to the KiwiSaver scheme:
-- (b) a complying superannuation fund in relation to the complying superannuation fund.
-
-(2) The terms—
-
-- (a) apply despite anything to the contrary in a trust deed of a scheme or fund; and
-- (b) are enforceable by a trustee, a manager, or a member of the scheme or fund.
-
 <details><summary>Amendment history</summary>
 
-- Section 128A: inserted, on 1 July 2007, by [section 66](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408525) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 128A(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 729](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178977) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 128A(1): amended (with effect on 1 July 2007), on 19 December 2007, by [section 73(a)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107303) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 128A(2): amended (with effect on 1 July 2007), on 19 December 2007, by [section 73(b)(i)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107303) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 128A(2)(a): amended (with effect on 1 July 2007), on 19 December 2007, by [section 73(b)(ii)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107303) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 128A(2)(b): amended, on 1 May 2011, by [section 23](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638107) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 128A(2)(b): amended (with effect on 1 July 2007), on 19 December 2007, by [section 73(b)(iii)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107303) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 128A: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1145374"></a>
 
 #### 128B Terms relating to back-dated validation implied into trust deed
 
-(1) Terms necessary for giving effect to the law relating to back-dated validation of invalid membership under [subpart 4](#DLM1144697) of Part 2 are implied into a trust deed that establishes a KiwiSaver scheme in relation to the KiwiSaver scheme.
-
-(2) The terms—
-
-- (a) apply despite anything to the contrary in a trust deed of a scheme; and
-- (b) are enforceable by a trustee, a manager, or a member of the scheme.
-
 <details><summary>Amendment history</summary>
 
-- Section 128B: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 74](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107304) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 128B(2)(b): amended, on 1 May 2011, by [section 24](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638108) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 128B: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1236405"></a>
 
 #### 128C Terms relating to lump sum payments by complying superannuation funds
 
-(1) Terms necessary for giving effect to clause 2(c) in [schedule 28](../2007/97-income-tax-act-2007.md#DLM1695106) of the Income Tax Act 2007 are implied into a trust deed that establishes a complying superannuation fund in relation to the complying superannuation fund.
-
-(2) The terms—
-
-- (a) apply despite anything to the contrary in a trust deed of a fund; and
-- (b) are enforceable by a trustee, a manager, or a member of the fund.
-
 <details><summary>Amendment history</summary>
 
-- Section 128C: inserted, on 1 April 2008, by [section 75](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107306) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 128C(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 730](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178978) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 128C(2)(b): amended, on 1 May 2011, by [section 25](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638109) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 128C: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1236407"></a>
 
 #### 128D Terms relating to compulsory employer contributions implied into trust deed
 
-(1) Terms necessary for giving effect to the law relating to compulsory employer contributions are implied into a trust deed that establishes—
-
-- (a) a KiwiSaver scheme in relation to the KiwiSaver scheme:
-- (b) a complying superannuation fund in relation to the complying superannuation fund.
-
-(2) The terms—
-
-- (a) apply despite anything to the contrary in a trust deed of a scheme or fund; and
-- (b) are enforceable by a trustee, a manager, or a member of the scheme or fund.
-
 <details><summary>Amendment history</summary>
 
-- Section 128D: inserted, on 1 April 2008, by [section 76](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107308) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 128D(2)(b): amended, on 1 May 2011, by [section 26](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638407) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 128D: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3718089"></a>
 
 #### 128E Provisions implied in trust deeds by regulations
 
-A provision implied in a trust deed by regulations made under [section 228(1)(bb)](#DLM379479)—
-
-- (a) does not apply to the extent that it is inconsistent with provisions implied in the trust deed by this Act; but
-- (b) applies despite anything else to the contrary in the trust deed; and
-- (c) is enforceable by the trustees, the manager, or any member of the scheme, unless the regulations provide otherwise.
-
 <details><summary>Amendment history</summary>
 
-- Section 128E: inserted, on 1 May 2011, by [section 27](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638110) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 128E: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
-### Amending trust deed in relation to KiwiSaver scheme
+*\[Repealed\]*
 
 <a id="DLM379144"></a>
 
-#### 129 Amendment of trust deed or participation agreement governing KiwiSaver scheme
+#### 129 Product disclosure statements must contain responsible investment statement
 
-(1) This section applies if the trustees (in the case of a restricted KiwiSaver scheme) or the trustee or the manager (in the case of any other KiwiSaver scheme) propose to amend the trust deed of the scheme in a way that will or may affect—
+(1) Every product disclosure statement relating to an offer of interests in a KiwiSaver scheme or a complying superannuation fund must contain a statement in the following form if it is a scheme that takes responsible investment, including environmental, social, and governance considerations, into account in the investment policies and procedures of the scheme:
 
-- (a) the members of the scheme in their capacity as members of the scheme; or
-- (b) the trustees of the scheme in their capacity as trustees of the scheme; or
-- (c) the manager of the scheme in its capacity as manager of the scheme.
+Responsible investment, including environmental, social, and governance considerations, is taken into account in the investment policies and procedures of the scheme as at the date of this product disclosure statement. You can obtain an explanation of the extent to which responsible investment is taken into account in those policies and procedures at the issuer's Internet site at \[*specify Internet site address*\].
 
-(2) Before an amendment of the type referred to in subsection (1) is made, the trustees of the scheme, or the trustees' solicitor, must give a certificate that the trust deed, when amended as proposed,—
+(2) Every product disclosure statement relating to an offer of interests in a KiwiSaver scheme or a complying superannuation fund must contain a statement in the following form if it is a scheme that does not take responsible investment, including environmental, social, and governance considerations, into account in the investment policies and procedures of the scheme:
 
-- (a) will comply with [section 119](#DLM379130); and
-- (b) will not contain a provision that is contrary to those implied in a trust deed by or under this Act (including the KiwiSaver scheme rules).
+Responsible investment, including environmental, social, and governance considerations, is not taken into account in the investment policies and procedures of the scheme as at the date of this product disclosure statement.
 
-(3) Within 14 days after any amendment to the trust deed is made, the trustees must ensure that a copy of that certificate and a copy of the amendment are lodged with the FMA.
+(3) A failure to comply with this section must be treated as if it were a failure to comply with the requirements of regulations made under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) as to the information that a product disclosure statement must contain.
 
-(4) *\[Repealed\]*
+2006 No 40 s 205A as at October 2011
 
 <details><summary>Amendment history</summary>
 
-- Section 129(1): substituted, on 1 May 2011, by [section 28(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638408) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 129(2): substituted, on 1 May 2011, by [section 28(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638408) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 129(3): amended, on 1 May 2011, by [section 28(2)(a)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638408) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 129(3): amended, on 1 May 2011, by [section 28(2)(b)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638408) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 129(3): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 129(4): repealed, on 19 December 2007, by [section 77(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107310) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 129: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -4100,1049 +3662,242 @@ A provision implied in a trust deed by regulations made under [section 228(1)(bb
 
 #### 129A Implied provision as to alterations to scheme
 
-(1) There is implied in the trust deed of a KiwiSaver scheme a provision that an alteration described in subsection (2) must be effected by way of amendment to the trust deed in accordance with [section 129(2) and (3)](#DLM379144).
-
-(2) Subsection (1) applies to an alteration to the scheme that—
-
-- (a) would be contrary to or have the effect of nullifying, reversing, or amending a matter stated in the trust deed or a provision implied in the trust deed by or under this Act; or
-- (b) would have the effect of extending, varying, or limiting the scope of the trust deed in a material particular.
-
-1989 No 10 [s 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 129A: inserted, on 1 May 2011, by [section 29](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638409) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 129A: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
-### Reversion of scheme assets to employer
-
-<details><summary>Amendment history</summary>
-
-- Heading: inserted, on 1 May 2011, by [section 29](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638409) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
+*\[Repealed\]*
 
 <a id="DLM3720109"></a>
 
 #### 129B Implied provision as to reversion of scheme assets to employer
 
-There is implied in the trust deed of a KiwiSaver scheme that provides for the reversion of any assets of the scheme to an employer, a provision that no part of the assets may revert to an employer without the prior written consent of the FMA.
+<details><summary>Amendment history</summary>
 
-1989 No 10 [s 10](../../local/1989/10-tauranga-district-council-waikareao-estuary-expressway-empowering-act-1989.md#DLM79769)
+- Section 129B: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+### Interface with securities law
 
 <details><summary>Amendment history</summary>
 
-- Section 129B: inserted, on 1 May 2011, by [section 29](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638409) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Heading: inserted, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
 <a id="DLM379145"></a>
 
-#### 130 Consent to reversion of assets to employer
+#### 130 Application of Financial Markets Conduct Act 2013
 
-Where [section 129B](#DLM3720109) applies, the FMA must not give consent to the reversion of any assets of a KiwiSaver scheme to any employer unless satisfied—
+(1) An employer does not contravene the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) by reason only that, acting as an employer, that person—
 
-- (a) that sufficient assets would remain to support the member’s interests of all of the members; and
-- (b) that the reversion is fair and equitable to the members, taking into account the manner in which the scheme acquired those assets.
+- (a) complies with the person’s responsibilities as an employer under this Act; or
+- (b) chooses a KiwiSaver scheme as the employer’s chosen KiwiSaver scheme under [section 47](#DLM378894).
+
+(2) No act or omission by the Crown, or any officer or employee of the Crown, that occurs during the performance or exercise, or intended performance or exercise, of any functions, duties, or powers in respect of KiwiSaver schemes and complying superannuation funds, gives rise to any civil or criminal liability of the Crown or those officers or employees under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503).
+
+2006 No 40 s 209 as at October 2011
 
 <details><summary>Amendment history</summary>
 
-- Section 130: amended, on 1 May 2011, by [section 30](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638413) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 130: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 130: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
-<a id="DLM379146"></a>
-
-### Subpart 3 Registration of KiwiSaver schemes
-
-### Application to register new scheme as KiwiSaver scheme
-
 <a id="DLM379148"></a>
 
-#### 131 Applications for registration of scheme governed by trust deed
+#### 131 Certain sections of Financial Markets Conduct Act 2013 modified in relation to KiwiSaver scheme
 
-(1) The trustees of a scheme established under a trust deed may apply to the FMA for registration of the scheme under this Act if it is eligible to be a KiwiSaver scheme under [section 116](#DLM379126).
+(1) The manager of a KiwiSaver scheme must provide the Commissioner with notice of—
 
-(2) *\[Repealed\]*
+- (a) any member—
+  - (i) who has given notice under section 35(2) or 54(2) of the Financial Markets Conduct Act 2013; or
+  - (ii) to whom money would have had to have been repaid under section 80(1)(a) or 85(3)(a) of that Act, but for subsection (2) of this section; or
+  - (iii) who has not confirmed that he or she still wants to acquire the financial products under section 80(2) or 85(4) of that Act; and
+- (b) if all or part of the consideration for the issue of financial products to that member was the transfer of the member’s accumulation from another KiwiSaver scheme, the name of that scheme from which the member’s accumulation was transferred; and
+- (c) the name, address, and tax file number of the member.
 
-(3) *\[Repealed\]*
+(2) If a member is notified to the Commissioner under subsection (1),—
 
-(4) Every application under this section must include a copy of the trust deed and of every amendment to the trust deed.
+- (a) the following do not apply:
+  - (i) any right of the member under the Financial Markets Conduct Act 2013 to withdraw from holding the financial product and to have the relevant money repaid; and
+  - (ii) any duty of the issuer or any other person to repay any contribution under section 36, 55, 80, or 85 of the Financial Markets Conduct Act 2013; and
+- (b) instead, the following both apply:
+  - (i) a process for the person to be allocated to a new scheme (*see* sections 50 to 52 and 211); and
+  - (ii) a process for the person to be transferred to a new scheme (*see* section 57).
+
+2006 No 40 s 210 as at October 2011
 
 <details><summary>Amendment history</summary>
 
-- Section 131(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 131(2): repealed, on 1 May 2011, by [section 31](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638414) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 131(3): repealed, on 1 May 2011, by [section 31](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638414) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 131: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379125"></a>
+
+### Subpart 2 Default KiwiSaver schemes
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
 <a id="DLM379149"></a>
 
-#### 132 Application for registration of scheme constituted under Act of Parliament
-
-<details><summary>Amendment history</summary>
-
-- Section 132: repealed, on 1 May 2011, by [section 32](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638415) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM379150"></a>
-
-#### 133 Matters required to be specified in application
-
-Every application for registration under [section 131](#DLM379148) must specify the matters set out in [Part 1](#DLM379716) of Schedule 2.
-
-<details><summary>Amendment history</summary>
-
-- Section 133: amended, on 1 May 2011, by [section 33](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638416) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-<a id="DLM379151"></a>
-
-#### 134 Registration of scheme
-
-(1) The FMA must within 28 days after receiving the application for registration under [section 131](#DLM379148) and the documents required to accompany the application, or within a longer period of time agreed on by the FMA and the trustees,—
-
-- (a) consider whether the FMA is satisfied—
-  - (i) that the application is made in accordance with this Act; and
-  - (ii) that the scheme is eligible to be a KiwiSaver scheme under [section 116](#DLM379126); and
-  - (iii) of the matters required to be certified under [Part 1](#DLM379716) of Schedule 2; and
-  - (iv) that fees charged in accordance with any information provided in the application will comply with [clause 2](#DLM379489) of the KiwiSaver scheme rules; and
-- (b) if so satisfied, register the scheme as a KiwiSaver scheme.
-
-(2) The registration of a KiwiSaver scheme under this section must be treated as having taken effect on the date on which the FMA enters the scheme as a KiwiSaver scheme in the KiwiSaver schemes register.
-
-<details><summary>Amendment history</summary>
-
-- Section 134(1): amended, on 1 May 2011, by [section 34](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638417) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 134(1): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 134(1)(a): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 134(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-
-</details>
-
-### Conversion of registered superannuation scheme
-
-<details><summary>Amendment history</summary>
-
-- Heading: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-<a id="DLM379153"></a>
-
-#### 135 Trustees may submit proposal to convert superannuation scheme
-
-<details><summary>Amendment history</summary>
-
-- Section 135: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM379154"></a>
-
-#### 136 Form of proposal
-
-<details><summary>Amendment history</summary>
-
-- Section 136: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM379155"></a>
-
-#### 137 FMA must provisionally register scheme as KiwiSaver scheme if satisfied of certain matters
-
-<details><summary>Amendment history</summary>
-
-- Section 137: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM379156"></a>
-
-#### 138 Trustees must provide evidence of consents, and information, to Commissioner
-
-<details><summary>Amendment history</summary>
-
-- Section 138: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM379158"></a>
-
-#### 139 Exceptions to requirements under section 138
-
-<details><summary>Amendment history</summary>
-
-- Section 139: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM379159"></a>
-
-#### 140 Process for obtaining consents and evidence to be provided to FMA
-
-<details><summary>Amendment history</summary>
-
-- Section 140: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM379160"></a>
-
-#### 141 FMA must register scheme as KiwiSaver scheme if certain conditions met
-
-<details><summary>Amendment history</summary>
-
-- Section 141: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM379161"></a>
-
-#### 142 Date of registration and conversion
-
-<details><summary>Amendment history</summary>
-
-- Section 142: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM379162"></a>
-
-#### 143 Trust deed must be treated as having been amended in accordance with registration proposal
-
-<details><summary>Amendment history</summary>
-
-- Section 143: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM379163"></a>
-
-#### 144 Effect of conversion of registered superannuation scheme to KiwiSaver scheme
-
-<details><summary>Amendment history</summary>
-
-- Section 144: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM379164"></a>
-
-#### 145 Status of contracts and other instruments
-
-<details><summary>Amendment history</summary>
-
-- Section 145: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM379165"></a>
-
-#### 146 References to scheme in existing instruments
-
-<details><summary>Amendment history</summary>
-
-- Section 146: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM379166"></a>
-
-#### 147 Continuation of legal and other proceedings
-
-<details><summary>Amendment history</summary>
-
-- Section 147: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-### Establishment of KiwiSaver scheme under umbrella trust that also governs registered superannuation scheme
-
-<details><summary>Amendment history</summary>
-
-- Heading: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-<a id="DLM379168"></a>
-
-#### 148 Trustees may submit proposal to establish KiwiSaver scheme under umbrella trust that also governs registered superannuation scheme
-
-<details><summary>Amendment history</summary>
-
-- Section 148: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM379169"></a>
-
-#### 149 Form of proposal
-
-<details><summary>Amendment history</summary>
-
-- Section 149: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM379170"></a>
-
-#### 150 FMA must register KiwiSaver scheme if satisfied of certain matters
-
-<details><summary>Amendment history</summary>
-
-- Section 150: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM379171"></a>
-
-#### 151 Date of registration
-
-<details><summary>Amendment history</summary>
-
-- Section 151: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM379172"></a>
-
-#### 152 Trust deed must be treated as having been amended in accordance with registration proposal
-
-<details><summary>Amendment history</summary>
-
-- Section 152: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM379173"></a>
-
-#### 153 Effect of registration of KiwiSaver scheme under section 150
-
-<details><summary>Amendment history</summary>
-
-- Section 153: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM379174"></a>
-
-#### 154 Advice of right of election must be included in annual report provided under Superannuation Schemes Act 1989
-
-<details><summary>Amendment history</summary>
-
-- Section 154: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM379175"></a>
-
-#### 155 Right of election of members of registered superannuation scheme
-
-<details><summary>Amendment history</summary>
-
-- Section 155: repealed, on 1 May 2011, by [section 35](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638418) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM379179"></a>
-
-### Subpart 4 KiwiSaver schemes register
-
-<a id="DLM379180"></a>
-
-#### 156 Register of KiwiSaver schemes
-
-(1) A register called the KiwiSaver schemes register is established.
-
-(2) The register may be—
-
-- (a) an electronic register; or
-- (b) kept in any other manner that the FMA thinks fit.
-
-<details><summary>Amendment history</summary>
-
-- Section 156(2)(b): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-
-</details>
-
-<a id="DLM379181"></a>
-
-#### 157 Operation of register
-
-The register must be operated at all times unless—
-
-- (a) the FMA suspends the operation of the register, in whole or in part, in accordance with [section 162(1)](#DLM379186); or
-- (b) otherwise provided in regulations.
-
-<details><summary>Amendment history</summary>
-
-- Section 157(a): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-
-</details>
-
-<a id="DLM379182"></a>
-
-#### 158 Purpose of register
-
-The purpose of the register is—
-
-- (a) to enable a member of the public to—
-  - (i) determine whether a scheme is registered as a KiwiSaver scheme under this Act; and
-  - (ia) determine whether a scheme is a restricted scheme; and
-  - (ib) know how to contact the manager of a scheme other than a restricted scheme; and
-  - (ii) know how to contact the trustees of the scheme; and
-  - (iii) know whether a scheme is authorised to be a default KiwiSaver scheme; and
-  - (iv) know whether an employer is an exempt employer; and
-  - (v) know how to access information about the manager or trustees that is contained in the register of financial service providers established and maintained under [section 24](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109527) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 (including details of the relevant dispute resolution scheme); and
-- (ab) to enable a member of the public to—
-  - (i) determine whether a fund is approved as a complying superannuation fund under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); and
-  - (ii) know how to contact the trustees of the fund; and
-- (b) to assist any person—
-  - (i) in the exercise of the person’s powers under this Act or any other enactment; or
-  - (ii) in the performance of the person’s functions under this Act or any other enactment.
-
-<details><summary>Amendment history</summary>
-
-- Section 158(a)(ia): inserted, on 1 May 2011, by [section 36(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638419) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 158(a)(ib): inserted, on 1 May 2011, by [section 36(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638419) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 158(a)(v): added, on 1 May 2011, by [section 36(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638419) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 158(ab): inserted, on 1 April 2008, by [section 79](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107312) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-
-</details>
-
-<a id="DLM379183"></a>
-
-#### 159 FMA is Registrar of register
-
-(1) The FMA holds the office of Registrar of the register.
-
-(2) The FMA must ensure that the register is compiled and maintained.
-
-<details><summary>Amendment history</summary>
-
-- Section 159 heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 159(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 159(2): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-
-</details>
-
-<a id="DLM379184"></a>
-
-#### 160 Contents of register in relation to KiwiSaver schemes
-
-The register must contain the following information and documents for each KiwiSaver scheme:
-
-- (a) the name of the scheme; and
-- (b) whether it is a default KiwiSaver scheme; and
-- (ba) whether it is a restricted scheme; and
-- (c) the commencement date of the scheme as a KiwiSaver scheme; and
-- (d) the names of the trustees of the scheme and an address for service for the trustees; and
-- (da) in the case of a KiwiSaver scheme other than a restricted scheme, the name of the manager of the scheme and an address for service for the manager; and
-- (db) the unique identifiers issued to the trustees and the manager by the Registrar of Financial Service Providers and contained in the register of financial service providers established and maintained under [section 24](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109527) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008; and
-- (e) the date upon which the financial year of the scheme ends; and
-- (f) each notice of change sent or delivered under [section 164](#DLM379188).
-
-<details><summary>Amendment history</summary>
-
-- Section 160(ba): inserted, on 1 May 2011, by [section 37(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638420) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 160(da): inserted, on 1 May 2011, by [section 37(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638420) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 160(db): inserted, on 1 May 2011, by [section 37(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638420) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-<a id="DLM379185"></a>
-
-#### 161 Additional contents of register
-
-(1) The register must contain the names of employers who are exempt employers.
-
-(1B) The register must contain the following information and documents for each complying superannuation fund:
-
-- (a) the name of the fund; and
-- (b) the date on which approval of the fund under [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 became effective; and
-- (c) the names of the trustees of the fund and an address for service for the trustees; and
-- (d) the date upon which the financial year of the fund ends; and
-- (e) each notice of change sent or delivered under [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989.
-
-(2) The register must contain any other prescribed information or documents.
-
-(2B) The information contained on the register under this section must be kept in separate subparts of the register.
-
-(3) This section is subject to [section 162](#DLM379186).
-
-<details><summary>Amendment history</summary>
-
-- Section 161(1B): inserted, on 1 April 2008, by [section 80(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107313) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 161(2B): inserted, on 1 April 2008, by [section 80(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107313) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-
-</details>
-
-<a id="DLM379186"></a>
-
-#### 162 FMA may refuse access to or suspend operation of register, or omit or remove, or restrict public access to, information and documents in register
-
-(1) The FMA may refuse access to the register or otherwise suspend the operation of the register, in whole or in part, if the FMA considers that it is not practical to provide access to the register.
-
-(2) The FMA may omit or remove from the register any of the information or documents that relate to a KiwiSaver scheme or complying superannuation fund if—
-
-- (a) the scheme or fund is removed from the register; or
-- (b) the FMA considers, in the public interest, that the information or documents should not form part of the register.
-
-(3) This section does not limit the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
-
-<details><summary>Amendment history</summary>
-
-- Section 162 heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 162(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 162(2): substituted, on 1 April 2008, by [section 81](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107314) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 162(2): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 162(2)(b): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-
-</details>
-
-<a id="DLM379187"></a>
-
-#### 163 Amendments to register
-
-The FMA may, at any time, make any amendments to the register that are necessary—
-
-- (a) to keep the register accurate and up-to-date; or
-- (b) *\[Repealed\]*
-- (c) for the purposes of [section 162](#DLM379186); or
-- (d) to comply with any order or decision made under [section 186(8)](#DLM379422).
-
-<details><summary>Amendment history</summary>
-
-- Section 163: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 163(a): substituted, on 1 April 2008, by [section 82](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107315) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 163(b): repealed, on 1 April 2008, by [section 82](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107315) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-
-</details>
-
-<a id="DLM379188"></a>
-
-#### 164 Duty to notify changes to FMA
-
-(1) The trustees of a restricted KiwiSaver scheme and the manager of any other KiwiSaver scheme must ensure that they give notice to the FMA of any changes to—
-
-- (a) any of the information referred to in [section 160(a) to (e)](#DLM379184); or
-- (b) any information required to be contained in the register under [section 161](#DLM379185).
-
-(2) This section does not apply if the change has been notified in an annual report sent or delivered under [section 123](#DLM379134) before the notice is required to be given under [section 165(d)](#DLM379189).
-
-<details><summary>Amendment history</summary>
-
-- Section 164 heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 164(1): amended, on 1 May 2011, by [section 38](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638421) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 164(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 164(2): substituted, on 19 December 2007, by [section 83](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107316) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-
-</details>
-
-<a id="DLM379189"></a>
-
-#### 165 Form of notice under section 164
-
-A notice under [section 164](#DLM379188) must—
-
-- (a) be in the prescribed form (if any); and
-- (b) contain, or be accompanied by, any other prescribed information or documentation; and
-- (c) specify the effective date of the change; and
-- (d) be given to the FMA within 3 months of the later of—
-  - (i) the effective date of the change; or
-  - (ii) the trustees of the KiwiSaver scheme first becoming aware of the change.
-
-<details><summary>Amendment history</summary>
-
-- Section 165(d): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-
-</details>
-
-<a id="DLM379190"></a>
-
-### Subpart 5 Cancellation of registration and winding up
-
-### Cancellation of registration and winding up of KiwiSaver schemes
-
-<a id="DLM379192"></a>
-
-#### 166 This subpart overrides provisions to contrary in trust deed
-
-(1) The provisions of this subpart override contrary provisions in the trust deed of a KiwiSaver scheme.
-
-(2) This section is subject to [section 169(5)](#DLM379196).
-
-<a id="DLM379193"></a>
-
-#### 167 Meaning of winding up in relation to KiwiSaver scheme established under umbrella trust
-
-In this subpart, **winding up**, in relation to a KiwiSaver scheme that is established as a KiwiSaver scheme under an umbrella trust,—
-
-- (a) means the winding up of the KiwiSaver scheme; and
-- (b) does not relate to the registered superannuation scheme.
-
-<a id="DLM379195"></a>
-
-#### 168 Cancellation of registration and order to wind up KiwiSaver scheme
-
-The FMA may cancel the registration of a KiwiSaver scheme and order its winding up—
-
-- (a) upon giving 28 days’ notice to the trustee, if satisfied on reasonable grounds that a KiwiSaver scheme other than a restricted scheme is no longer eligible to be a KiwiSaver scheme under [section 116](#DLM379126); or
-- (ab) on giving 28 days' notice to the trustees, if satisfied on reasonable grounds that a restricted scheme no longer meets the requirements set out in [section 116A(1)(a) to (c)](#DLM3708800); or
-- (b) upon giving 28 days’ notice to the trustees, if the FMA has reasonable cause to believe that any KiwiSaver scheme has no members; or
-- (c) upon receipt of an application by the trustees, if satisfied that the members of the scheme have been advised of the consequences of the scheme ceasing to be registered; or
-- (d) in accordance with [section 169](#DLM379196).
-
-<details><summary>Amendment history</summary>
-
-- Section 168: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 168(a): amended, on 1 May 2011, by [section 39(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638422) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 168(a): amended, on 1 May 2011, by [section 39(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638422) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 168(ab): inserted, on 1 May 2011, by [section 39(3)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638422) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 168(b): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-
-</details>
-
-<a id="DLM3723710"></a>
-
-#### 168A Scheme may cease to be restricted scheme
-
-(1) The FMA may determine that a restricted KiwiSaver scheme should cease to be a restricted scheme—
-
-- (a) if it is satisfied that the scheme no longer meets the requirements set out in [section 116A(1)(d) or (4)](#DLM3708800); or
-- (b) at the request of the trustees of the scheme, if it is satisfied that the members of the scheme have been adequately advised of the consequences of the scheme ceasing to be a restricted scheme.
-
-(2) If the FMA makes a determination under subsection (1), the FMA must—
-
-- (a) notify the trustees of the determination; and
-- (b) amend the register so that the scheme is no longer identified as a restricted scheme.
-
-(3) However, the FMA must not amend the register earlier than 6 months after the date of the determination without the consent of the trustees.
-
-(4) The trustees must, as soon as practicable after being notified by the FMA under subsection (2)(a), notify the members of the scheme of the determination.
-
-<details><summary>Amendment history</summary>
-
-- Section 168A: inserted, on 1 May 2011, by [section 40](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638423) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-<a id="DLM379196"></a>
-
-#### 169 Powers of FMA in event of scheme operating in contravention of this Act, etc
-
-(1) This section applies if, in respect of any KiwiSaver scheme, the FMA has reasonable cause to believe that—
-
-- (a) the scheme is not operating in accordance with this Act or any regulations made under this Act, or meeting the requirements of this Act or regulations made under this Act; or
-- (b) the financial position of the scheme or the security of benefits or the management of the scheme is inadequate; or
-- (c) prescribed circumstances apply.
-
-(2) A failure to operate in accordance with this Act or meet the requirements of this Act referred to in subsection (1)(a) includes a failure to operate in accordance with any terms implied in the trust deed of the scheme, or to meet the requirements of any terms implied in the trust deed of the scheme, that are implied by or under this Act, including the [KiwiSaver scheme rules](#DLM379487).
-
-(3) *\[Repealed\]*
-
-(4) If subsection (1) applies, the FMA may do any or all of the following:
-
-- (a) direct the trustees of a restricted KiwiSaver scheme, or the trustee or manager of any other KiwiSaver scheme, to supply all members of the scheme with information specified by the FMA:
-- (b) upon giving 28 days’ notice to the trustees, direct the trustees, the manager, the administration manager, or the investment manager, as the case may be, to operate the scheme in a specified manner:
-- (c) upon giving 28 days’ notice to the trustees, cancel the registration of the KiwiSaver scheme and order that it be wound up.
-
-(5) The FMA must not give a direction under subsection (4)(b) if the operation of the scheme in accordance with the direction would be contrary to the provisions of the trust deed.
-
-1989 No 10 [s 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 169 heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 169(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 169(2): amended, on 1 May 2011, by [section 41(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638425) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 169(3): repealed, on 1 April 2008, by [section 84](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107317) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 169(4): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 169(4)(a): amended, on 1 May 2011, by [section 41(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638425) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 169(4)(a): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 169(4)(b): amended, on 1 May 2011, by [section 41(3)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638425) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 169(5): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-
-</details>
-
-<a id="DLM379197"></a>
-
-#### 170 FMA must remove scheme from register on cancellation of registration
-
-(1) On cancelling the registration of a KiwiSaver scheme, the FMA must remove it from the KiwiSaver schemes register.
-
-(2) The cancellation of registration must be treated as taking effect on the date on which the scheme is removed from the register.
-
-(3) The FMA must give notice of the cancellation of registration, as soon as practicable after the registration of the scheme is cancelled, to—
-
-- (a) the trustees of the scheme; and
-- (b) the Commissioner.
-
-<details><summary>Amendment history</summary>
-
-- Section 170 heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 170(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 170(3): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-
-</details>
-
-<a id="DLM379198"></a>
-
-#### 171 Implied terms continue to be implied on cancellation of registration
-
-If the registration of a KiwiSaver scheme is cancelled, the KiwiSaver scheme rules and any other provisions implied in a trust deed by or under this Act must continue to be implied in the trust deed of the scheme until the scheme is wound up.
-
-<details><summary>Amendment history</summary>
-
-- Section 171: substituted, on 1 May 2011, by [section 42](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638112) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-<a id="DLM379199"></a>
-
-#### 172 Receiver or liquidator to designate or appoint independent trustee if required
-
-(1) This section applies if a receiver has been appointed in respect of any property of an employer or if a liquidator has been appointed for the employer and either—
-
-- (a) the receiver or liquidator is designated or appointed as a trustee of a relevant KiwiSaver scheme; or
-- (b) before the appointment of the receiver or liquidator, the employer had the power to appoint a trustee of a relevant KiwiSaver scheme.
-
-(2) The receiver or liquidator must be satisfied that, at all times, at least 1 of the trustees of the relevant KiwiSaver scheme is an independent person and, if the receiver or liquidator is not so satisfied, designate or appoint an independent person as trustee of the scheme.
-
-(3) For the purposes of this section, a **relevant KiwiSaver scheme** is a restricted scheme in relation to which the employer is an employer contributor.
-
-(4) For the purposes of this section, **an independent person** is a person who—
-
-- (a) has no interest in the assets of the employer or of the scheme, other than as a trustee of the scheme; and
-- (b) is not associated with, or employed by, the employer, the receiver, or the liquidator.
-
-(5) Any independent person designated or appointed under this section as a trustee of the scheme—
-
-- (a) holds office as if he or she were designated or appointed under the trust deed of the scheme; and
-- (b) is entitled to be paid out of the assets of the scheme reasonable remuneration for, and any expenses reasonably incurred by that person in, acting in his or her capacity as a trustee of the scheme.
-
-1989 No 10 [s 20A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 172(3): amended, on 1 May 2011, by [section 43](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638427) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-### Winding up
-
-<a id="DLM379403"></a>
-
-#### 173 Initial steps in winding up of KiwiSaver scheme
-
-(1) If a KiwiSaver scheme is to be wound up, the trustees must, within 14 days after a winding-up resolution or an order by the FMA that the scheme be wound up is made,—
-
-- (a) lodge a copy of any order or resolution with the FMA and the Commissioner; and
-- (b) give notice to the Commissioner of the name, tax file number, and address of each member of the KiwiSaver scheme; and
-- (c) in the case of a KiwiSaver scheme other than a restricted scheme, notify the manager of the scheme of any order or resolution.
-
-(2) [Sections 50 to 52](#DLM378898) set out the effect of notice to the Commissioner in relation to members of the KiwiSaver scheme and [subpart 3](#DLM379004) of Part 2 relates to the transfer of members’ interests to another KiwiSaver scheme.
-
-<details><summary>Amendment history</summary>
-
-- Section 173(1): amended, on 1 May 2011, by [section 44](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638428) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 173(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 173(1)(a): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 173(1)(b): amended, on 1 May 2011, by [section 44](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638428) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 173(1)(b): amended, on 21 December 2010, by [section 177](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123593) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 173(1)(c): added, on 1 May 2011, by [section 44](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638428) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-<a id="DLM379404"></a>
-
-#### 174 Winding up report
-
-The persons who were trustees of the relevant KiwiSaver scheme immediately before the scheme was wound up—
-
-- (a) must, within 4 months of the date on which the winding up takes effect, ensure that final financial statements of the scheme, showing the financial position of the scheme as at the date on which the winding up takes effect, are prepared; and
-- (b) must, within 4 months of the date on which the winding up takes effect, ensure that those final financial statements are audited by a licensed auditor or a registered audit firm (within the meaning of [section 6](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011); and
-- (c) must, within 28 days after the final financial statements have been audited, ensure that—
-  - (i) a copy of those financial statements is sent to the FMA and to every person who was a member of the scheme immediately before it was wound up; and
-  - (ii) the FMA and the members are advised in writing of the manner in which remaining assets (if any) of the scheme are to be distributed; and
-- (d) must inform the FMA of the date on which the distribution of the assets is completed.
-
-1989 No 10 [s 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 174(a): amended, on 1 May 2011, by [section 45(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638429) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 174(b): amended, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
-- Section 174(b): amended, on 1 May 2011, by [section 45(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638429) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 174(c): substituted, on 1 May 2011, by [section 45(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638429) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 174(d): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-
-</details>
-
-<a id="DLM3723723"></a>
-
-#### 174A Registration deemed to be cancelled when assets distributed
-
-The registration of a KiwiSaver scheme that has been wound up is deemed to be cancelled as soon as the distribution of the assets is completed.
-
-<details><summary>Amendment history</summary>
-
-- Section 174A: inserted, on 1 May 2011, by [section 46](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638430) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-<a id="DLM379405"></a>
-
-#### 175 Time for doing certain things may be extended
-
-The FMA may, by giving notice to the relevant person, extend the time period within which a person must comply with any of the requirements set out in [sections 173](#DLM379403) and [174](#DLM379404).
-
-1989 No 10 [s 21(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 175: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-
-</details>
-
-<a id="DLM379406"></a>
-
-#### 176 Member’s right to information
-
-(1) Each person who was a member of a KiwiSaver scheme immediately before its winding up continues to have the right, upon request,—
-
-- (a) to look at, at any reasonable time, a copy of the trust deed:
-- (b) to receive, upon payment of the relevant fee, a copy of the trust deed.
-
-(2) The relevant fee is the amount prescribed in respect of documents to which [regulation 2(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/461-securities-fees-regulations-1998.md) of the Securities (Fees) Regulations 1998 applies.
-
-1989 No 10 [s 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
-<a id="DLM379407"></a>
-
-### Subpart 6 Default KiwiSaver schemes
-
-<a id="DLM379408"></a>
-
-#### 177 Appointment of default providers
+#### 132 Appointment of default providers
 
 (1) The Minister may appoint 1 or more managers for a specified term to provide—
 
 - (a) a default KiwiSaver scheme that is specified in the instrument of appointment; and
 - (b) a default investment product of that default KiwiSaver scheme that is specified in the instrument of appointment.
 
-(2) *\[Repealed\]*
+(2) The appointment may be made subject to such terms and conditions as the Minister considers fit.
 
-(3) The appointment may be made subject to such terms and conditions as the Minister considers fit.
-
-(4) The instrument of appointment must—
+(3) The instrument of appointment must—
 
 - (a) identify the default KiwiSaver scheme and the default investment product of the scheme:
 - (b) state any terms and conditions of the appointment:
 - (c) state any prescribed information.
 
-(5) In determining whether to appoint a manager as a default KiwiSaver provider under this section, the Minister must seek the advice of the FMA.
+(4) In determining whether to appoint a manager as a default KiwiSaver provider under this section, the Minister must seek the advice of the FMA.
 
-(6) A restricted scheme is not eligible to be a default KiwiSaver scheme.
+(5) A restricted scheme is not eligible to be a default KiwiSaver scheme.
+
+2006 No 40 s 177 as at October 2011
 
 <details><summary>Amendment history</summary>
 
-- Section 177(1): amended, on 1 May 2011, by [section 47(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638432) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 177(2): repealed, on 1 May 2011, by [section 47(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638432) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 177(5): added, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 177(6): added, on 1 May 2011, by [section 47(3)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638432) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 132: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
-<a id="DLM379409"></a>
+<a id="DLM379150"></a>
 
-#### 178 Provisions of instrument of appointment to prevail over provisions of trust deed
+#### 133 Provisions of instrument of appointment to prevail over provisions of trust deed
 
-(1) The trustees of a default KiwiSaver scheme must amend the trust deed to ensure that its terms are consistent with the instrument of appointment.
+(1) The manager and the supervisor must take all reasonable steps to ensure that the trust deed of a default KiwiSaver scheme is consistent with the instrument of appointment.
 
 (2) The provisions of the instrument of appointment prevail over the terms of the trust deed establishing the KiwiSaver scheme that relate to the KiwiSaver scheme.
 
-(3) An investment statement relating to a KiwiSaver scheme to which an instrument of appointment under [section 177](#DLM379408) relates must draw attention to the implications of this section.
+(3) A product disclosure statement relating to an offer of interests in a KiwiSaver scheme to which an instrument of appointment under [section 132](#DLM379149) relates must draw attention to the implications of this section.
 
-(4) Amendments made in accordance with this section—
-
-- (a) must be treated as if they were authorised to be made and were made in accordance with the provisions of the trust deed before the amendments were made; and
-- (b) apply despite any defect in the form or mode of execution of the amendments.
-
-(5) Subsection (4) applies despite there being no power of variation in the trust deed or anything to the contrary in the trust deed or other enactment or rule of law or agreement.
-
-<a id="DLM379410"></a>
-
-#### 179 Effect of appointment under section 177
-
-If a person is appointed as a provider of a default KiwiSaver scheme under an instrument of appointment under [section 177](#DLM379408),—
-
-- (a) the default KiwiSaver scheme must be shown as a default KiwiSaver scheme on the KiwiSaver schemes register for the purposes of [section 160](#DLM379184); and
-- (b) the Commissioner may nominate the default investment product of the scheme as a default investment product to which persons may be allocated for the purposes of [sections 50 to 52](#DLM378898).
-
-<a id="DLM379411"></a>
-
-#### 180 Appointment must be notified to FMA and Commissioner
-
-The Minister must, as soon as practicable after an appointment under [section 177](#DLM379408) has been made,—
-
-- (a) notify the FMA and the Commissioner that the appointment has been made; and
-- (b) provide the FMA and the Commissioner with a copy of the instrument of appointment.
+2006 No 40 s 178 as at October 2011
 
 <details><summary>Amendment history</summary>
 
-- Section 180: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 133: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
-<a id="DLM379412"></a>
+<a id="DLM379151"></a>
 
-#### 181 Availability of instrument of appointment
+#### 134 Effect of appointment under section 132
 
-(1) The FMA must—
+If a person is appointed as a provider of a default KiwiSaver scheme under an instrument of appointment under [section 132](#DLM379149),—
 
-- (a) make copies of the instrument of appointment provided to it under [section 180](#DLM379411)—
-  - (i) available for inspection, during working hours, free of charge at its head office; and
-  - (ii) available for purchase at a reasonable price at its head office; and
-- (b) publish the copy of that instrument of appointment on an Internet site maintained by or on behalf of the FMA; and
-- (c) give notice in the *Gazette*—
-  - (i) that the instrument of appointment has been executed and of the date of execution; and
-  - (ii) that the instrument of appointment is available for inspection during working hours, free of charge, and the place at which it can be inspected; and
-  - (iii) that copies of the instrument of appointment can be purchased and the place at which they can be purchased; and
-  - (iv) that the instrument of appointment is available on the Internet, free of charge, and the Internet site address.
+- (a) the default KiwiSaver scheme must be shown as a default KiwiSaver scheme on the register of managed investment schemes; and
+- (b) the Commissioner may nominate the default investment product of the scheme as a default investment product to which persons may be allocated for the purposes of [sections 50 to 52](#DLM378898).
+
+2006 No 40 s 179 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 134: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379153"></a>
+
+#### 135 Appointment must be notified
+
+(1) The Minister must, as soon as practicable after an appointment under [section 132](#DLM379149) has been made, notify the FMA, the Commissioner, and the Registrar of Financial Service Providers (for the purposes of making the appointment available and updating the register of managed investment schemes) that the appointment has been made, and provide each of them with a copy of the instrument of appointment.
 
 (2) This section also applies to any variation, renewal, or revocation of the instrument of appointment.
 
+2006 No 40 s 180 as at October 2011
+
 <details><summary>Amendment history</summary>
 
-- Section 181: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 135: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
-<a id="DLM379413"></a>
+<a id="DLM379154"></a>
 
-#### 182 Minister not required to appoint maximum number of persons
+#### 136 Power of High Court to act in respect of terms and conditions of appointment as default KiwiSaver scheme and regulations relating to default KiwiSaver schemes
 
-Nothing in [section 177](#DLM379408) or regulations made under [section 228(h)](#DLM379479) requires the Minister to appoint the maximum number of persons prescribed by regulations made under section 228(h).
+(1) This section applies if the High Court is satisfied that the manager of a default KiwiSaver scheme appointed under [section 132](#DLM379149) intends to engage, or is engaging or has engaged, in conduct that constitutes, or would constitute,—
 
-<a id="DLM379414"></a>
-
-#### 183 Power of High Court to act in respect of terms and conditions of appointment as default KiwiSaver scheme and regulations relating to default KiwiSaver schemes
-
-(1) This section applies if, on the application of the Crown, it appears to the High Court that the manager of a default KiwiSaver scheme appointed under [section 177](#DLM379408) intends to engage, or is engaging, or has engaged, in conduct that constitutes, or would constitute,—
-
-- (a) a breach of the terms and conditions of the instrument of appointment referred to in [section 177](#DLM379408); or
+- (a) a breach of the terms and conditions of the instrument of appointment referred to in [section 132](#DLM379149); or
 - (b) a breach of regulations made under [section 230](#DLM379481).
 
-(2) If this section applies, the High Court may make any orders on any terms and conditions that it thinks appropriate, including, without limitation,—
+(2) [Sections 480](../2013/69-financial-markets-conduct-act-2013.md#DLM4091695) and [481](../2013/69-financial-markets-conduct-act-2013.md#DLM4091696) of the Financial Markets Conduct Act 2013 (which relate to injunctions) apply as if that conduct or intended conduct were a contravention of that Act or regulations made under that Act.
 
-- (a) an order to restrain the trustee or the manager of the scheme, or both, from engaging in conduct that constitutes, or would constitute, the breach:
-- (b) an order to require the trustee or the manager of the scheme, or both,—
+(3) Without limiting those sections, the High Court may make any orders on any terms and conditions that it thinks appropriate, including—
+
+- (a) an order to restrain the manager or the supervisor of the scheme, or both, from engaging in conduct that constitutes, or would constitute, the breach:
+- (b) an order to require the manager or the supervisor of the scheme, or both,—
   - (i) to do a particular act or thing:
   - (ii) to comply with the conditions of the instrument of appointment:
 - (c) an interim order.
 
-(3) In any proceeding under this section, the Crown, on the order of the High Court, may obtain discovery and administer interrogatories.
-
-(4) The High Court may at any time rescind or vary an order made under this section.
+2006 No 40 s 183 as at October 2011
 
 <details><summary>Amendment history</summary>
 
-- Section 183(1): amended, on 1 May 2011, by [section 48(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638433) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 183(2): substituted, on 1 May 2011, by [section 48(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638433) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 136: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
-<a id="DLM379415"></a>
+<a id="DLM379155"></a>
 
-#### 184 Revocations, etc, of instruments of appointment
+#### 137 Revocations, etc, of instruments of appointment
 
 (1) An instrument of appointment may provide for its renewal or variation or expiry or revocation by the Minister or the provider.
 
 (2) Despite any matter provided for in an instrument of appointment as to its expiry or revocation, the Minister may, by notice in writing to a provider, revoke an instrument of appointment if—
 
-- (a) the FMA cancels the registration of the scheme as a KiwiSaver scheme under [section 168](#DLM379195) or [169](#DLM379196); or
-- (b) the Minister is satisfied that—
+- (a) the FMA directs that a scheme's registration as a KiwiSaver scheme be removed under [section 134](../2013/69-financial-markets-conduct-act-2013.md#DLM4091124) of the Financial Markets Conduct Act 2013; or
+- (b) the FMA directs that a scheme's registration as a managed investment scheme be cancelled under [section 195](../2013/69-financial-markets-conduct-act-2013.md#DLM4091212) of that Act; or
+- (c) an order or resolution to wind up the scheme is made as referred to in [section 212](../2013/69-financial-markets-conduct-act-2013.md#DLM4091232) of that Act; or
+- (d) the Minister is satisfied that—
   - (i) the provider is not operating in accordance with the terms and conditions of the instrument of appointment; and
   - (ii) the failure to operate in accordance with the terms and conditions of the instrument of appointment is a significant breach as prescribed in regulations made under [section 230](#DLM379481).
 
-(3) The appointment of the provider under [section 177](#DLM379408) ceases on revocation of the instrument of appointment.
+(3) The appointment of the provider under [section 132](#DLM379149) ceases on revocation of the instrument of appointment.
 
-(4) The Minister must notify the FMA and the Commissioner as soon as practicable after an instrument of appointment is revoked.
+(4) The Minister must notify the FMA, the Commissioner, and the Registrar of Financial Service Providers (for the purpose of updating the register of managed investment schemes) as soon as practicable after an instrument of appointment is revoked.
+
+2006 No 40 s 184 as at October 2011
 
 <details><summary>Amendment history</summary>
 
-- Section 184(2)(a): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 184(4): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 137: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
-<a id="DLM379416"></a>
+<a id="DLM379156"></a>
 
-#### 185 Duration of obligations as default provider after terminating event
+#### 138 Duration of obligations as default provider after terminating event
 
 (1) In this section,—
 
-**reporting obligations**, in relation to a provider and the provider’s scheme,—
+**reporting obligations**, in relation to a provider and the provider’s scheme, means—
 
-- (a) means any requirement for the provider to report to persons specified in an instrument of appointment; and
-- (b) any requirement for the provider to produce to any persons specified in an instrument of appointment, any papers, documents, records, or things in respect of the scheme (and the power of any person to require production of those papers, document, records, or things)
+- (a) any requirement for the provider to report to persons specified in an instrument of appointment; and
+- (b) any requirement for the provider to produce to any persons specified in an instrument of appointment any papers, documents, records, or things in respect of the scheme (and the power of any person to require production of those papers, documents, records, or things)
 
 **terminating event** means—
 
 - (a) the revocation of an instrument of appointment by the provider or the Minister under the terms and conditions of the instrument of appointment; or
-- (b) the revocation of an instrument of appointment in accordance with [section 184(2)](#DLM379415); or
+- (b) the revocation of an instrument of appointment in accordance with [section 137(2)](#DLM379155); or
 - (c) the expiry of the term of appointment (as specified in the instrument of appointment and in accordance with any renewal of the term of appointment).
 
 (2) Despite any terminating event,—
@@ -5150,29 +3905,930 @@ Nothing in [section 177](#DLM379408) or regulations made under [section 228(h)](
 - (a) any terms and conditions of the instrument of appointment that relate to a provider’s reporting obligations in respect of the provider’s scheme continue to apply until the date when the term of appointment would have expired but for the terminating event; and
 - (b) regulations made under [section 230](#DLM379481) continue to apply in relation to the provider until the provider has completed every act or thing that the regulations require the provider to do following any terminating event.
 
+2006 No 40 s 185 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 138: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379146"></a>
+
+### Subpart 3 Complying superannuation funds
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379158"></a>
+
+#### 139 Outline of subpart
+
+(1) This subpart contains rules relating to complying superannuation funds (which are schemes that were approved for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) under [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 before its repeal) as follows:
+
+- (a) the rules that apply to complying superannuation funds:
+- (b) the rules relating to revocation of approval of complying superannuation funds.
+
+(2) These rules are in addition to rules elsewhere in this Act that apply to complying superannuation funds (for example, in relation to implied terms and unreasonable fees).
+
+<details><summary>Amendment history</summary>
+
+- Section 139: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379159"></a>
+
+#### 140 Failure to pay: provider notice
+
+(1) This section applies if the provider of a complying superannuation fund knows that an employer has failed to pay to the provider an amount of compulsory employer contribution in accordance with [subpart 3A](#DLM1233468) of Part 3.
+
+(2) The provider must, as soon as practicable, give a notice to the employer requesting the payment of the amount of compulsory employer contribution. The provider must send to the FMA a copy of the notice.
+
+(3) If the employer does not pay the amount of compulsory employer contribution to the provider within 1 month of this section first applying for the amount, and the total of the amounts of compulsory employer contributions unpaid is more than $500, then the provider must immediately give a notice to the FMA.
+
+(4) A notice under subsection (3) must specify the following:
+
+- (a) the name of the employer; and
+- (b) the amounts of compulsory employer contributions unpaid; and
+- (c) the employer’s name, address, and tax file number (if known); and
+- (d) the relevant employees to whom the failure to pay relates and their tax file numbers and addresses; and
+- (e) the pay periods and relevant amounts for the employees to whom the failure to pay relates; and
+- (f) other information required by the FMA.
+
+(5) If the employer pays an amount of compulsory employer contribution remedying a failure to pay that was notified to the FMA under subsection (3), the provider must immediately give a notice to the FMA showing relevant details of the employer’s payment.
+
+2006 No 40 s 101H as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 140: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379160"></a>
+
+#### 141 Failure to pay: FMA's duties
+
+(1) If the FMA receives a notice under [section 140(3)](#DLM379159), the FMA must decide the amount of compulsory employer contribution that an employer to which the notice relates has failed to pay for the relevant calendar months.
+
+(2) The FMA may use any power (with necessary modifications for complying superannuation funds) that the FMA has in respect of KiwiSaver schemes in the performance of the duty to decide imposed by subsection (1).
+
+(3) As soon as practicable, the FMA must give a notice to the employer showing the information described in subsection (4).
+
+(4) A notice under subsection (3) must—
+
+- (a) require the payment of the amount (the **liable amount**) that the FMA has decided, under subsection (1), that an employer has failed to pay to the provider; and
+- (b) specify the relevant calendar months and related amounts; and
+- (c) specify that the employer must pay the liable amount within 28 days after the notice is given; and
+- (d) specify the employer's name, address, and tax file number (if known); and
+- (e) specify the relevant employees to whom the failure to pay relates and their tax file numbers and addresses; and
+- (f) specify the pay periods and relevant amounts for the employees to whom the failure to pay relates; and
+- (g) inform the employer that failure to comply with the notice will result in the Commissioner receiving notice of the failure to comply; and
+- (h) show other information required by the Commissioner.
+
+(5) If the employer does not pay the liable amount in the period specified in subsection (4)(c) and the employer has not appealed against the FMA's decision under subsection (1) within the time allowed under [section 156](#DLM379180), the FMA must immediately—
+
+- (a) give to the Commissioner a notice showing the information described in subsection (6); and
+- (b) send to the provider a copy of the notice.
+
+(6) A notice under subsection (5) must—
+
+- (a) state that the employer has failed to comply with notices under [section 140(2)](#DLM379159) and subsection (3) of this section; and
+- (b) show the information described in subsection (4); and
+- (c) specify the extent to which an amount of compulsory employer contributions remains unpaid for the liable amount; and
+- (d) specify the relevant employees to whom the unpaid amounts relate and their tax file numbers and addresses; and
+- (e) specify the pay periods and relevant amounts for the employees to whom the unpaid amounts relate.
+
+2006 No 40 s 101I as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 141: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379161"></a>
+
+#### 142 Failure to pay: Commissioner
+
+(1) If the Commissioner receives a notice under [section 141(5)](#DLM379160), the amount of compulsory employer contributions unpaid for the liable amount, specified in that notice, is treated as an amount due and payable by the employer to the Commissioner on the 20th working day after the Commissioner receives the notice under section 141(5).
+
+(2) The Commissioner must send the employer a notice of the amount due and payable, and the due date, specified in subsection (1).
+
+2006 No 40 s 101J as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 142: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379162"></a>
+
+#### 143 Recovered amounts
+
+An amount of compulsory employer contribution for an employee's complying superannuation fund that is received by the FMA or the Commissioner by virtue of [subpart 3A](#DLM1233468) of Part 3 or this subpart must be paid by them to the relevant provider. The relevant amount of compulsory employer contributions remaining unpaid for the relevant liable amount is consequentially reduced.
+
+2006 No 40 s 101K as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 143: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379163"></a>
+
+#### 144 Reduction of scheme insurance upon transfer out of complying superannuation fund
+
+(1) This section applies to a complying superannuation fund (**scheme A**) if—
+
+- (a) scheme A provides or facilitates the provision of insurance (the **scheme insurance**) to a member or other beneficiary (the **person**); and
+- (b) the benefit of the scheme insurance is calculated by reference to contributions for the person held by a complying superannuation fund (the **contributions**); and
+- (c) an amount of contributions is transferred out of the complying superannuation fund to a complying superannuation fund or KiwiSaver scheme (other than scheme A).
+
+(2) A term is implied into the trust deed of scheme A. That term must have the effect of allowing the benefit of the person's scheme insurance to be reduced in proportion to the amount of contributions transferred out of the complying superannuation fund to a complying superannuation fund or KiwiSaver scheme (other than scheme A).
+
+1989 No 10 [s 9D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 144: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379164"></a>
+
+#### 145 Revocation of approval of complying superannuation funds
+
+(1) The FMA may revoke the approval of a scheme as a complying superannuation fund if—
+
+- (a) the FMA is satisfied that the scheme no longer meets the requirements in subsection (2); or
+- (b) the manager of the scheme makes an application for revocation.
+
+(2) The requirements are that—
+
+- (a) the complying superannuation fund section of the scheme and any relevant participation agreement must contain rules that subject the following to complying fund rules (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007):
+  - (i) relevant contributions:
+  - (ii) returns on relevant contributions:
+  - (iii) relevant benefits; and
+- (b) the scheme must have at least 20 members, treating all interests in the scheme or account held by associated persons within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 as being held by 1 person; and
+- (c) the fund must have rules that meet all the requirements set out in [Schedule 28](../2007/97-income-tax-act-2007.md#DLM1695106) of the Income Tax Act 2007 (requirements for complying fund rules) and do not detract from those requirements.
+
+(3) The FMA must not exercise a power under subsection (1)(a), or refuse an application for a revocation made by a manager of a scheme, unless—
+
+- (a) the FMA gives the manager of the scheme no less than 10 working days' written notice of the following matters before it exercises the power:
+  - (i) that the FMA may exercise the power or refuse the application (as the case may be); and
+  - (ii) the reasons why it may do so; and
+- (b) the FMA gives the manager or the manager's representative an opportunity to make written submissions on the matter within that notice period.
+
+(4) The FMA must, as soon as practicable after revoking the approval, give notice to—
+
+- (a) the manager of the scheme; and
+- (b) the Registrar of Financial Service Providers, for the purpose of updating the register of managed investment schemes; and
+- (c) any person who originally applied for approval under [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989; and
+- (d) the Commissioner.
+
+(5) The manager of a scheme who is notified that approval is revoked must immediately—
+
+- (a) give notice of that revocation to each member who may be affected, and to their employers; and
+- (b) give notice to the Commissioner of each member who may be affected, and of their employers.
+
+(6) Each of those notices must specify an effective revocation date.
+
+1989 No 10 [ss 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 145: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379179"></a>
+
+### Subpart 4 Exempt employers
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379165"></a>
+
+#### 146 Effect of being exempt employer and outline of subpart
+
+(1) A person who starts new employment with an exempt employer is exempt from the automatic enrolment rules.
+
+(2) For the avoidance of doubt, subsection (1)—
+
+- (a) does not prevent an employee of an exempt employer from opting in under [subpart 1](#DLM378827) of Part 2; and
+- (b) does not prevent a person who is already a member of a KiwiSaver scheme from becoming liable for automatic deduction of contributions from the salary or wages paid in respect of employment with an exempt employer under [section 15(1)(a)(ii)](#DLM378846) or [36(1)(a)(ii)](#DLM378875).
+
+(3) This subpart contains rules relating to exempt employers (as approved under [section 30](#DLM378868) before its repeal by the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503)) as follows:
+
+- (a) the rules that apply to exempt employers:
+- (b) the rules relating to revocation of approval of exempt employers.
+
+(4) These rules are in addition to rules elsewhere in this Act that apply to exempt employers.
+
+2006 No 40 s 24 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 146: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379166"></a>
+
+#### 147 Eligibility to continue to be exempt employer
+
+(1) An employer is eligible to continue to be an exempt employer if the FMA is satisfied that the employer provides access to a superannuation scheme or workplace savings scheme for its employees that complies with the following rules:
+
+- (a) every person who becomes a permanent employee (including a part-time employee) of that employer, and who is aged 18 or over but less than the New Zealand superannuation qualification age, must be eligible, in practice, at the time when the person so becomes an employee,—
+  - (i) to become a member of the scheme; and
+  - (ii) to transfer to the scheme the member’s accumulation in relation to other superannuation schemes or workplace savings schemes (to the extent that transfers are available from those other schemes); and
+- (b) the trust deed of the scheme must have the effect that each member who satisfies the scheme’s requirements for a withdrawal benefit, and who elects to withdraw from membership of the scheme, may transfer the member’s accumulation to another superannuation scheme, workplace savings scheme, or KiwiSaver scheme (to the extent that transfers are available to those other schemes); and
+- (c) the trust deed of the scheme must provide for an amount equal to at least 4% of annual gross base salary or wages to be contributed to, or otherwise credited within, the scheme in respect of each person who becomes a permanent employee of that employer and a member of the scheme.
+
+(2) However, subsection (1)(c) does not apply—
+
+- (a) to the extent that an employee is, in accordance with the terms of the scheme, temporarily relieved from contributions at that rate (for example, in the event of financial hardship); or
+- (b) if the scheme is a defined benefit scheme of a type that does not satisfy the 4% minimum amount rule in subsection (1)(c), and if the actuary of the scheme certifies, to the satisfaction of the FMA, that the value of each employee’s accrued benefits to be provided by the scheme is, as a matter of fact, increasing, during each membership period, by an amount at least equivalent to such minimum amount that would otherwise be required by this section and [section 148](#DLM379168).
+
+(3) In this section,—
+
+**defined benefit scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
+**permanent employees** means employees—
+
+- (a) who are not employed in temporary employment (as described in [section 12](#DLM378834)); and
+- (b) to whom the automatic enrolment rules would apply, but for the application of this section.
+
+2006 No 40 s 25 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 147: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379168"></a>
+
+#### 148 How 4% minimum amount may be calculated for exempt employer defined contribution schemes
+
+(1) For the purposes of [section 147(1)(c)](#DLM379166),—
+
+- (a) the minimum amount required by [section 147(1)(c)](#DLM379166) may be made up—
+  - (i) entirely of contributions by the employee; or
+  - (ii) entirely of contributions by an employer; or
+  - (iii) partially of contributions by the employee and partially of contributions by an employer; and
+- (b) the minimum amount required by [section 147(1)(c)](#DLM379166) must be treated as satisfied if the sum of the following amounts is equal to at least 4% of annual gross base salary or wages:
+  - (i) the minimum prescribed amount that the employee must contribute:
+  - (ii) the maximum prescribed amount that the employer would be required to contribute if the member were to contribute the maximum prescribed amount:
+- (c) any amount contributed to the scheme by an employer in respect of an employee does not count towards the minimum amount required by [section 147(1)(c)](#DLM379166) unless—
+  - (i) the employee is legally entitled to require the employer to contribute that amount on his or her behalf; and
+  - (ii) the trust deed of the scheme provides for the minimum amount required by [section 147(1)(c)](#DLM379166) to vest completely in the employee no later than the time when the employee begins his or her sixth year as a member of the scheme; and
+- (d) any amount contributed to the scheme by an employer in respect of an employee must be calculated, for the purposes of the minimum amount required by [section 147(1)(c)](#DLM379166), before any ESCT payable under the ESCT rules is deducted.
+
+(2) Subsection (1)(b) does not limit subsection (1)(c) or (d).
+
+**Example**
+
+**Example**
+
+Company A provides access to a superannuation scheme for its employees. The trust deed provides that employees, if they decide to become members, must contribute at either 1% or 3% of annual gross base salary. The employer is obliged to match the employee’s contributions (eg, if employee contributes 1%, the company must contribute 1%).
+
+The scheme complies with the rule as to the 4% minimum contribution as follows:
+
+|  |  |
+| --- | --- |
+| Minimum amount employee member must contribute | 1% |
+| Maximum amount that employer must contribute in respect of employee member | 3% |
+|  | 4% |
+
+2006 No 40 s 26 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 148: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379169"></a>
+
+#### 149 Exempt employers who provide access to more than 1 scheme
+
+An employer who provides access to more than 1 superannuation scheme or workplace savings scheme for its employees is eligible to continue to be an exempt employer if the FMA is satisfied that, if all of those schemes were considered as a whole (as if they were 1 scheme), the rules in [section 147](#DLM379166) would be complied with.
+
+2006 No 40 s 27 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 149: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379170"></a>
+
+#### 150 Exempt employers who have schemes established under master trusts
+
+An employer who provides access to a superannuation scheme or workplace savings scheme for its employees that is established under a master trust is eligible to continue to be an exempt employer if the FMA is satisfied that the rules in [section 147](#DLM379166) would be complied with if the FMA considered only—
+
+- (a) the master trust in so far as it relates to the employer’s scheme; and
+- (b) the participation agreement executed by the employer in relation to the membership of the employer’s employees in the scheme; and
+- (c) anything else that the FMA decides is relevant to evidencing compliance with the rules in [section 147](#DLM379166), in respect of the employer’s employees.
+
+2006 No 40 s 28 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 150: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379171"></a>
+
+#### 151 Employers may apply to succeed to former employer's exempt employer status
+
+(1) A person may make an application to the FMA for approval to succeed to an exempt employer's exempt employer status if the person is a succeeding employer for that exempt employer.
+
+(2) The application must be accompanied by—
+
+- (a) information that satisfies the FMA that the rules in [section 147](#DLM379166) (or, if applicable, [section 149](#DLM379169) or [150](#DLM379170)) are complied with; and
+- (b) the names, addresses, and tax file numbers of each employer in respect of whom the application is made; and
+- (c) if the application is made in respect of an employer that is part of a group of companies, any details of the names, addresses, tax file numbers, and payroll arrangements of any other members of the group that the FMA may request.
+
+(3) In this section, **succeeding employer** means an employer who succeeds an exempt employer because of a merger with, or an acquisition of, the exempt employer.
+
+2006 No 40 s 29 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 151: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379172"></a>
+
+#### 152 How applications to succeed to former employer's exempt employer status must be dealt with
+
+(1) The FMA must, within 20 working days after receiving an application made under [section 151(1)](#DLM379171) and the documents required under section 151(2) to accompany the application,—
+
+- (a) consider whether the FMA is satisfied that each employer in respect of whom the application is made complies with the rules in [section 147](#DLM379166) or, if applicable, [section 149](#DLM379169) or [150](#DLM379170); and
+- (b) if so satisfied, approve the employer as an exempt employer and register the employer on the register of exempt employers kept under [section 155](#DLM379175).
+
+(2) The FMA must—
+
+- (a) give notice to the employer as soon as practicable after approving, or declining to approve, the employer as an exempt employer; and
+- (b) specify in that notice an effective date after which an employee who starts new employment with the employer will be exempt from the automatic enrolment rules (unless those rules do not otherwise apply).
+
+2006 No 40 s 30 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 152: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379173"></a>
+
+#### 153 Revocation of exempt employer approval
+
+(1) The FMA may revoke an approval as an exempt employer given under this Act if—
+
+- (a) the FMA is satisfied that the employer is no longer eligible to be an exempt employer because the employer no longer provides access to a scheme for its employees that complies with the rules in [section 147](#DLM379166) or, if applicable, [section 149](#DLM379169) or [150](#DLM379170); or
+- (b) the employer makes an application for revocation.
+
+(2) The FMA must not exercise a power under subsection (1)(a), or refuse an application for a revocation made by an employer, unless—
+
+- (a) the FMA gives the employer no less than 10 working days' written notice of the following matters before it exercises the power:
+  - (i) that the FMA may exercise the power or refuse the application (as the case may be); and
+  - (ii) the reasons why it may do so; and
+- (b) the FMA gives the employer or the employer's representative an opportunity to make written submissions on the matter within that notice period.
+
+(3) The FMA must—
+
+- (a) give notice to the employer as soon as practicable after revoking the approval; and
+- (b) specify in that notice an effective revocation date after which an employee who starts new employment with the employer will be subject to the automatic enrolment rules (unless those rules do not otherwise apply); and
+- (c) ensure that the employer is removed from the register of exempt employers kept under [section 155](#DLM379175).
+
+2006 No 40 s 31 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 153: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379174"></a>
+
+#### 154 FMA must give notice to Commissioner of exempt employers
+
+The FMA must give notice to the Commissioner as soon as practicable after an employer is approved under [section 152](#DLM379172) or an approval is revoked under [section 153](#DLM379173).
+
+2006 No 40 s 32 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 154: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379175"></a>
+
+#### 155 Register of exempt employers
+
+(1) The FMA must ensure that a register is kept by the FMA or under subsection (2) that contains the names of employers who are exempt employers.
+
+(2) That register may be part of the register of managed investment schemes, in which case the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) applies to the keeping of the register accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 155: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379190"></a>
+
+### Subpart 5 Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379180"></a>
+
+#### 156 Right of appeal against certain decisions of FMA
+
+(1) A person affected by a decision of the FMA under any of the following provisions may appeal against the decision to the High Court:
+
+- (a) [section 141](#DLM379160) (failure to pay: FMA's duties):
+- (b) [section 145](#DLM379164) (revocation of approval of complying superannuation funds):
+- (c) [section 152](#DLM379172) (how applications to succeed to former employer's exempt employer status must be dealt with):
+- (d) [section 153](#DLM379173) (revocation of exempt employer approval).
+
+(2) A decision against which an appeal is lodged under this section continues in force unless the High Court orders otherwise.
+
+2006 No 40 s 186 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 156: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379181"></a>
+
+#### 157 Sharing of information and documents with Commissioner for purpose of administering KiwiSaver schemes
+
+(1) The FMA may provide to the Commissioner any information, or a copy of any document, that the FMA—
+
+- (a) holds in relation to the performance or exercise of the FMA’s functions, powers, or duties under this Act or in connection with 1 or more KiwiSaver schemes or complying superannuation funds under this Act or any other enactment; and
+- (b) considers may assist the Commissioner in the performance or exercise of the Commissioner's functions, powers, or duties under this Act or in connection with 1 or more KiwiSaver schemes or complying superannuation funds under this Act or any other enactment.
+
+(2) The FMA may use any information, or a copy of any document, provided to it by the Commissioner under any enactment in the FMA’s performance or exercise of its functions, powers, or duties under this Act or in connection with 1 or more KiwiSaver schemes or complying superannuation funds under this Act or any other enactment.
+
+(3) This section applies despite anything to the contrary in any contract, deed, or document.
+
+2006 No 40 s 188 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 157: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379182"></a>
+
+#### 158 Conditions that may be imposed on providing information, documents, or evidence to Commissioner
+
+(1) The FMA may impose any conditions in relation to providing information or documents to the Commissioner (whether in compliance with a request or otherwise).
+
+(2) The FMA must, in considering what conditions to impose, have regard to whether conditions are necessary or desirable in order to protect the privacy of any individual.
+
+(3) Those conditions may include, without limitation, conditions relating to—
+
+- (a) maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)):
+- (b) the storing of, use of, or access to anything provided:
+- (c) the copying, returning, or disposing of copies of documents provided.
+
+2006 No 40 s 189 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 158: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379183"></a>
+
+#### 159 Annual report by FMA
+
+(1) The FMA must, within 3 months after the end of every financial year, report to the Minister on the principal matters transacted under this Act during that year.
+
+(2) Every report must be presented to the House of Representatives by the Minister as soon as practicable after it has been received by that Minister.
+
+1989 No 10 [s 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); 2006 No 40 s 194 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 159: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379184"></a>
+
+#### 160 Offence to supply false or misleading information, etc
+
+(1) Every person commits an offence, and is liable on conviction to a fine not exceeding the amount set out in subsection (3), who makes any statement or supplies any paper, document, record, report, copy, thing, or certificate required by this Act knowing that it is false or misleading.
+
+(2) If a body corporate commits an offence under this section, every officer of the body corporate who knowingly authorises or permits the offence also commits the offence.
+
+(3) A person who is convicted of an offence under this section is liable to a fine not exceeding $300,000.
+
+2006 No 40 ss 198(1)(f), 199 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 160: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379185"></a>
+
+#### 161 No Crown guarantee of KiwiSaver schemes or products
+
+(1) There is no Crown guarantee in respect of any KiwiSaver scheme or investment product of a KiwiSaver scheme.
+
+(2) Every product disclosure statement relating to an offer of interests in a KiwiSaver scheme must contain a statement to that effect.
+
+2006 No 40 s 205 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 161: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379186"></a>
+
+#### 162 Factual description of, or transmission of information about, KiwiSaver scheme not financial adviser service
+
+For the avoidance of doubt, the Crown or any other person does not perform a financial adviser service for the purposes of the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) if the Crown or that person—
+
+- (a) supplies an information pack as required or authorised by this Act; or
+- (b) gives a factual description to another person of the features of a KiwiSaver scheme or of KiwiSaver schemes (for example, information about admission as a member or termination of membership); or
+- (c) gives information of the type referred to in paragraph (b) in the course of promoting the benefits of retirement savings in general; or
+- (d) acts only as an intermediary who transmits information about a KiwiSaver scheme; or
+- (e) otherwise exercises or carries out a function, duty, or power under this Act.
+
+2006 No 40 s 206 as at October 2011
+
+<details><summary>Amendment history</summary>
+
+- Section 162: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379187"></a>
+
+#### 163 Amendments to register
+
+<details><summary>Amendment history</summary>
+
+- Section 163: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379188"></a>
+
+#### 164 Duty to notify changes to FMA
+
+<details><summary>Amendment history</summary>
+
+- Section 164: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379189"></a>
+
+#### 165 Form of notice under section 164
+
+<details><summary>Amendment history</summary>
+
+- Section 165: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379192"></a>
+
+#### 166 This subpart overrides provisions to contrary in trust deed
+
+<details><summary>Amendment history</summary>
+
+- Section 166: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379193"></a>
+
+#### 167 Meaning of winding up in relation to KiwiSaver scheme established under umbrella trust
+
+<details><summary>Amendment history</summary>
+
+- Section 167: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379195"></a>
+
+#### 168 Cancellation of registration and order to wind up KiwiSaver scheme
+
+<details><summary>Amendment history</summary>
+
+- Section 168: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM3723710"></a>
+
+#### 168A Scheme may cease to be restricted scheme
+
+<details><summary>Amendment history</summary>
+
+- Section 168A: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379196"></a>
+
+#### 169 Powers of FMA in event of scheme operating in contravention of this Act, etc
+
+<details><summary>Amendment history</summary>
+
+- Section 169: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379197"></a>
+
+#### 170 FMA must remove scheme from register on cancellation of registration
+
+<details><summary>Amendment history</summary>
+
+- Section 170: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379198"></a>
+
+#### 171 Implied terms continue to be implied on cancellation of registration
+
+<details><summary>Amendment history</summary>
+
+- Section 171: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379199"></a>
+
+#### 172 Receiver or liquidator to designate or appoint independent trustee if required
+
+<details><summary>Amendment history</summary>
+
+- Section 172: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379403"></a>
+
+#### 173 Initial steps in winding up of KiwiSaver scheme
+
+<details><summary>Amendment history</summary>
+
+- Section 173: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379404"></a>
+
+#### 174 Winding up report
+
+<details><summary>Amendment history</summary>
+
+- Section 174: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM3723723"></a>
+
+#### 174A Registration deemed to be cancelled when assets distributed
+
+<details><summary>Amendment history</summary>
+
+- Section 174A: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379405"></a>
+
+#### 175 Time for doing certain things may be extended
+
+<details><summary>Amendment history</summary>
+
+- Section 175: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379406"></a>
+
+#### 176 Member’s right to information
+
+<details><summary>Amendment history</summary>
+
+- Section 176: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379407"></a>
+
+### Subpart 6 Default KiwiSaver schemes
+
+<details><summary>Amendment history</summary>
+
+- Subpart 6: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM379408"></a>
+
+#### 177 Appointment of default providers
+
+<details><summary>Amendment history</summary>
+
+- Section 177: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379409"></a>
+
+#### 178 Provisions of instrument of appointment to prevail over provisions of trust deed
+
+<details><summary>Amendment history</summary>
+
+- Section 178: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379410"></a>
+
+#### 179 Effect of appointment under section 177
+
+<details><summary>Amendment history</summary>
+
+- Section 179: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379411"></a>
+
+#### 180 Appointment must be notified to FMA and Commissioner
+
+<details><summary>Amendment history</summary>
+
+- Section 180: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379412"></a>
+
+#### 181 Availability of instrument of appointment
+
+<details><summary>Amendment history</summary>
+
+- Section 181: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379413"></a>
+
+#### 182 Minister not required to appoint maximum number of persons
+
+<details><summary>Amendment history</summary>
+
+- Section 182: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379414"></a>
+
+#### 183 Power of High Court to act in respect of terms and conditions of appointment as default KiwiSaver scheme and regulations relating to default KiwiSaver schemes
+
+<details><summary>Amendment history</summary>
+
+- Section 183: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379415"></a>
+
+#### 184 Revocations, etc, of instruments of appointment
+
+<details><summary>Amendment history</summary>
+
+- Section 184: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM379416"></a>
+
+#### 185 Duration of obligations as default provider after terminating event
+
+<details><summary>Amendment history</summary>
+
+- Section 185: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
+
 <a id="DLM379421"></a>
 
 ### Subpart 7 Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Subpart 7: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM379422"></a>
 
 #### 186 Right of appeal against certain decisions of FMA
 
-(1) A person affected by a decision of the FMA under any of the following provisions may appeal against the decision to the High Court:
-
-- (a) [section 30](#DLM378868) (approval of employer as exempt employer):
-- (b) [section 31](#DLM378869) (revocation of exempt employer approval):
-- (c) [section 134](#DLM379151) (registration):
-- (d) [section 168](#DLM379195) (cancellation of registration and order to wind up):
-- (e) [section 169](#DLM379196) (powers of FMA if scheme operating in contravention of this Act).
-
-(2) A decision against which an appeal is lodged under this section continues in force unless the High Court orders otherwise.
-
 <details><summary>Amendment history</summary>
 
-- Section 186: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 186: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379423"></a>
 
@@ -5190,78 +4846,49 @@ Nothing in [section 177](#DLM379408) or regulations made under [section 228(h)](
 
 #### 188 Sharing of information and documents with Commissioner for purpose of administering KiwiSaver schemes
 
-(1) The FMA may provide to the Commissioner any information, or a copy of any document, that the FMA—
-
-- (a) holds in relation to the performance or exercise of the FMA’s functions, powers, or duties under this Act or in connection with 1 or more KiwiSaver schemes under this Act or any other enactment; and
-- (b) considers may assist the Commissioner in the performance or exercise of the Commissioner's functions, powers, or duties under this Act or in connection with 1 or more KiwiSaver schemes under this Act or any other enactment.
-
-(2) The FMA may use any information, or a copy of any document, provided to it by the Commissioner under any enactment in the FMA’s performance or exercise of its functions, powers, or duties under this Act or in connection with 1 or more KiwiSaver schemes under this Act or any other enactment.
-
-(3) This section applies despite anything to the contrary in any contract, deed, or document.
-
 <details><summary>Amendment history</summary>
 
-- Section 188: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 188: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379425"></a>
 
 #### 189 Conditions that may be imposed on providing information, documents, or evidence to Commissioner
 
-(1) The FMA may impose any conditions in relation to providing information or documents to the Commissioner (whether in compliance with a request or otherwise).
-
-(2) The FMA must, in considering what conditions to impose, have regard to whether conditions are necessary or desirable in order to protect the privacy of any individual.
-
-(3) Those conditions may include, without limitation, conditions relating to—
-
-- (a) maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)):
-- (b) the storing of, use of, or access to anything provided:
-- (c) the copying, returning, or disposing of copies of documents provided.
-
 <details><summary>Amendment history</summary>
 
-- Section 189: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 189: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1236423"></a>
 
 #### 189B Duty to give notice to FMA about fee increases
 
-Any person referred to in [clause 2](#DLM379489) of the KiwiSaver scheme rules who increases a fee to which that clause applies must give notice of the increase to the FMA as soon as reasonably practicable after the increase takes effect.
-
 <details><summary>Amendment history</summary>
 
-- Section 189B: inserted, on 1 April 2008, by [section 86](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107319) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 189B heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 189B: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 189B: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1236424"></a>
 
 #### 189C Powers of High Court in relation to unreasonable fees
 
-(1) If the High Court is satisfied, on the application of a member or the FMA, that any of the persons referred to in [clause 2](#DLM379489) of the KiwiSaver scheme rules have charged a fee that is unreasonable, it may order that the fee be annulled or reduced.
-
-(2) The High Court may make any other order it thinks fit for the purpose of giving effect to an order under subsection (1).
-
-(3) An application for an order may be made within 1 year of the day that the fee is imposed or debited.
-
-(4) In determining whether a fee is unreasonable for the purposes of this section, the High Court—
-
-- (a) must have regard to any prescribed matter; and
-- (b) may, to the extent it thinks fit, have regard to any guidelines published by the FMA under [section 127](#DLM379139); and
-- (c) may have regard to any other matter it thinks fit.
-
 <details><summary>Amendment history</summary>
 
-- Section 189C: inserted, on 1 April 2008, by [section 86](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107319) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 189C(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 189C(4)(b): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 189C: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379426"></a>
 
@@ -5279,50 +4906,25 @@ Any person referred to in [clause 2](#DLM379489) of the KiwiSaver scheme rules w
 
 #### 191 Duty of certain persons to disclose information to FMA
 
-(1) This section applies if a person who holds office as an administration manager, investment manager, or auditor of a KiwiSaver scheme forms an opinion in the course of, or in connection with, the performance of the functions of that office that there is a serious problem with the KiwiSaver scheme.
-
-(2) If this section applies, the person must disclose to the FMA information that is specified by the FMA relating to the affairs of the KiwiSaver scheme obtained in the course of holding that office.
-
-(3) For the purposes of this section, a **serious problem** means—
-
-- (a) the KiwiSaver scheme is not operating in accordance with this Act and any regulations made under this Act, or fails to meet any requirements of this Act or any regulations; or
-- (b) the financial position of the KiwiSaver scheme or the security of benefits or the management of the KiwiSaver scheme is inadequate.
-
-(4) For the avoidance of doubt, this section does not require any person who holds office as an administration manager, investment manager, or auditor of a KiwiSaver scheme to carry out functions additional to those functions that he or she would ordinarily carry out in the course of holding that office, other than to disclose to the FMA information relating to the affairs of the KiwiSaver scheme.
-
-1989 No 10 [s 18A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 191 heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 191(2): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 191(4): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 191: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379429"></a>
 
 #### 192 Protection of administration managers, investment managers, and auditors
 
-(1) No civil, criminal, or disciplinary proceedings lie against any administration manager, investment manager, or auditor arising from the disclosure in good faith of information to the FMA under [section 191](#DLM379427).
-
-(2) No person may remove from office, or terminate the contract of appointment of, any administration manager, investment manager, or auditor by reason of the disclosure in good faith of information to the FMA under [section 191](#DLM379427).
-
-(3) No tribunal, body, or authority having jurisdiction in respect of the professional conduct of any administration manager, investment manager, or auditor may make any order against, or do any act in relation to, that person in respect of the fact of that disclosure.
-
-(4) No information received by the FMA under [section 191](#DLM379427) is admissible as evidence in any proceedings against the administration manager, investment manager, or auditor concerned.
-
-(5) Nothing in subsection (4) limits the admissibility of any information obtained in any other way.
-
-1989 No 10 [s 18B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 192(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 192(2): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 192(4): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 192: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379430"></a>
 
@@ -5340,187 +4942,133 @@ Any person referred to in [clause 2](#DLM379489) of the KiwiSaver scheme rules w
 
 #### 194 Annual report by FMA
 
-(1) The FMA must, within 3 months after the end of every financial year, report to the Minister on the principal matters transacted under this Act during that year.
-
-(2) Every report must be presented to the House of Representatives by the responsible Minister as soon as practicable after it has been received by that Minister.
-
-1989 No 10 [s 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 194 heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 194(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 194: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379432"></a>
 
 #### 195 Unclaimed money held by trustees of KiwiSaver scheme
 
-(1) [Section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 applies subject to this section in relation to a member’s interest in a KiwiSaver scheme held by, or in the control of, the trustees of that scheme.
-
-(2) [Section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 applies to the member’s interest only if, at the time that section is applied,—
-
-- (a) the member of the scheme in respect of which the trust exists is able to be identified, according to the information held by or available to the trustees, as being at least 5 years older than the date on which a withdrawal is permitted under [clause 4](#DLM379491) of the KiwiSaver scheme rules; and
-- (b) the trustees have ensured that reasonable efforts have been made to locate the member but the member is unable to be found; and
-- (c) there has been no contribution made to the member’s account in the preceding 5 years, excluding any fee subsidy or Crown contribution.
-
 <details><summary>Amendment history</summary>
 
-- Section 195(2)(b): amended, on 1 May 2011, by [section 49](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638434) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 195: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379433"></a>
 
 #### 196 Member’s interest in KiwiSaver scheme not assignable
 
-(1) Except as expressly provided in this Act, a member’s interest or any future benefits that will or may become payable to a member under the KiwiSaver scheme must not be assigned or charged or passed to any other person whether by way of security, operation of law, or any other means.
+<details><summary>Amendment history</summary>
 
-(2) However, nothing in subsection (1) prevents a member’s interest or any future benefits that will or may become payable to a member under the KiwiSaver scheme from being released, assigned, or charged, or from passing to any other person if it is required by the provisions of any enactment, including a requirement by order of the court under any enactment (including an order made under [section 31](../1976/166-matrimonial-property-act-1976.md#DLM441644) of the Property (Relationships) Act 1976).
+- Section 196: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM379434"></a>
 
 #### 197 Offence to fail to provide information under this Part
 
-(1) Every person commits an offence against this Part, and is liable on conviction to a fine not exceeding the amount set out in [section 199](#DLM379436), who fails without reasonable excuse, as and when required by this Part or any regulations made under [section 228](#DLM379479),—
-
-- (a) to deliver any paper, document, record, report, copy, thing, or certificate; or
-- (b) to allow a person to look at a paper, document, record, report, copy, or thing; or
-- (c) to supply any return or to give any certificate or information.
-
-(2) For the purposes of [sections 119K](#DLM3718018) and [119L](#DLM3718021),—
-
-- (a) requests must be made to the trustees (in the case of a restricted scheme) or the manager (in the case of any other scheme) of the KiwiSaver scheme to which the request relates; and
-- (b) if a person has a right to look at a document, report, or copy, the trustees (in the case of a restricted scheme) or the manager (in the case of any other scheme) of the KiwiSaver scheme to which the document, report, or copy relates have a duty to ensure that the person is allowed to look at, at any reasonable time, that document, report, or copy; and
-- (c) if a person has a right to receive a document, statement, report, copy, certificate, or information, the trustees (in the case of a restricted scheme) or the manager (in the case of any other scheme) of the KiwiSaver scheme to which the document, statement, report, copy, certificate, or information relates have a duty to ensure that the document, statement, report, copy, certificate, or information is delivered or supplied to the person; and
-- (d) if a person has a right to be advised of certain information, the trustees of the KiwiSaver scheme to which the information relates have a duty to ensure that the information is supplied to the person.
-
 <details><summary>Amendment history</summary>
 
-- Section 197(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 197(2): amended, on 1 May 2011, by [section 50(a)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638435) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 197(2)(a): amended, on 1 May 2011, by [section 50(b)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638435) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 197(2)(b): amended, on 1 May 2011, by [section 50(b)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638435) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 197(2)(c): amended, on 1 May 2011, by [section 50(b)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638435) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 197: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379435"></a>
 
 #### 198 Other offences under this Part
 
-(1) Every person commits an offence, and is liable on conviction to a fine not exceeding the amount set out in [section 199](#DLM379436), who knowingly or recklessly—
-
-- (a) fails to carry out any direction or order of the FMA made under [section 169(4)(a) or (b)](#DLM379196); or
-- (b) fails to designate or appoint an independent trustee, if required to do so under [section 172](#DLM379199); or
-- (c) as and when required by this Part or any regulations made under [section 228](#DLM379479), fails to deliver any paper, document, record, report, copy, thing, or certificate; or
-- (d) as and when required by this Part or any regulations made under [section 228](#DLM379479), fails to allow a person to look at a paper, document, record, report, copy, or thing; or
-- (e) as and when required by this Part or any regulations made under [section 228](#DLM379479), fails to supply any return or to give any certificate or information; or
-- (f) makes any statement or supplies any paper, document, record, report, copy, thing or certificate required by this Act knowing that it is false or misleading; or
-- (g) advertises or otherwise promotes, or describes in a written form, a KiwiSaver scheme as a unit trust.
-
-(2) If any company commits an offence against this Act, every officer of the company who knowingly authorises or permits the offence also commits an offence against this Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 198(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 198(1)(a): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 198: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379436"></a>
 
 #### 199 Criminal penalties for offences under this Part
 
-(1) A person who is convicted of an offence under [section 197(1)(a), (b), or (c)](#DLM379434) is liable,—
+<details><summary>Amendment history</summary>
 
-- (a) the first time the person is convicted in relation to a particular type of offence, to a fine not exceeding $4,000:
-- (b) the second time the person is convicted of the same type of offence, to a fine not exceeding $8,000:
-- (c) on every other occasion the person is convicted of the same type of offence, to a fine not exceeding $12,000.
+- Section 199: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-(2) A person who is convicted of an offence under [section 198(1)(a), (b), (c), (d), or (e)](#DLM379435) is liable,—
+</details>
 
-- (a) the first time the person is convicted in relation to a particular type of offence, to a fine not exceeding $25,000; and
-- (b) on every other occasion the person is convicted for the same type of offence, to a fine not exceeding $50,000.
-
-(3) A person who is convicted of an offence under [section 198(1)(f) or (g)](#DLM379435) is liable to a fine not exceeding $300,000.
+*\[Repealed\]*
 
 <a id="DLM379437"></a>
 
 #### 200 FMA may decline to take action if fees not paid
 
-If any fee is payable in accordance with any regulations made under this Act, the FMA may decline to take any action in respect of the matter for which the fee is payable, or decline to accept the document to which the fee relates, unless the fee, or an estimate of the fee, has been paid.
-
-1989 No 10 [s 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 200 heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 200: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 200: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379438"></a>
 
 #### 201 Trustees not in breach of obligations, etc
 
-Nothing effected or authorised by the trustees of a registered superannuation scheme or KiwiSaver scheme in accordance with the requirements of this Act—
+<details><summary>Amendment history</summary>
 
-- (a) places the trustees in their capacity as trustees of that scheme, or any other person, in breach of, or default under, any contract, or in breach of trust, or in breach of confidence, or otherwise makes any of them guilty of a civil wrong; or
-- (b) gives rise to a cause of action against the trustees in their capacity as trustees; or
-- (c) gives rise to a right for a person to—
-  - (i) terminate, cancel, or modify a contract or an agreement; or
-  - (ii) enforce or accelerate the performance of an obligation; or
-  - (iii) require the performance of an obligation not otherwise arising for performance; or
-- (d) places the trustees in their capacity as a trustee of that scheme, or any other person, in breach of any enactment, rule of law, or contractual provision prohibiting, restricting, or regulating the assignment, transfer, or issue of property or the disclosure of information; or
-- (e) releases a surety wholly or in part from an obligation; or
-- (f) invalidates or discharges a contract or security.
+- Section 201: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM379439"></a>
 
 #### 202 Application of section 13G of Trustee Act 1956 if power of investment exercised in relation to member allocated to scheme under sections 50 to 52
 
-(1) This section applies if—
-
-- (a) a member has been allocated to a default KiwiSaver scheme under [sections 50 to 52](#DLM378898); and
-- (b) the trustee or the manager of the scheme purports to exercise a power of investment under the trust deed of that KiwiSaver scheme; and
-- (c) the power of investment is exercised in accordance with the express terms relating to the default investment product specified in an instrument of appointment made under [section 177](#DLM379408).
-
-(2) If this section applies, the exercise of the power must be treated, for the purposes of [section 13G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956, as consistent with any requirements of the trust deed or statute that are binding on the trustee or the manager (as the case may be) and that relate to the obtaining of consent or compliance with any direction with respect to the investment of trust funds.
-
 <details><summary>Amendment history</summary>
 
-- Section 202(1)(b): amended, on 1 May 2011, by [section 51(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638436) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 202(2): amended, on 1 May 2011, by [section 51(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638436) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 202: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379440"></a>
 
 #### 203 General application of Financial Transactions Reporting Act 1996
 
-(1) For the avoidance of doubt, an offer to become a member of a KiwiSaver scheme is, subject to [section 204](#DLM379441), a request to a financial institution for the person to become a facility holder within the meaning of the Financial Transactions Reporting Act 1996.
+<details><summary>Amendment history</summary>
 
-(2) A provider must, for the purposes of [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996, unless the provider has already verified the person’s identity, treat a request by a member to make a permitted withdrawal as if it was a request to a financial institution for the person to become a facility holder within the meaning of that Act.
+- Section 203: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM379441"></a>
 
 #### 204 Application of Financial Transactions Reporting Act 1996 to default allocation of members to KiwiSaver schemes
 
-(1) This section applies in respect of any allocation of a person (**A**) to, or any offer by a person (**A**) to become a member of, a KiwiSaver scheme under [sections 50 to 52](#DLM378898).
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996, an offer or allocation to which this section applies is not a request to a financial institution for the person to become a facility holder as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of that Act.
+- Section 204: repealed, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-(3) Despite subsection (2),—
+</details>
 
-- (a) a provider of a KiwiSaver scheme must make reasonable efforts to verify A’s identity at the time that A becomes a member of a KiwiSaver scheme; and
-- (b) if A makes a voluntary payment into the KiwiSaver scheme, the payment must, for the purposes of [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996, unless the provider has already verified A’s identity, be treated as a request to a financial institution for the person to become a facility holder within the meaning of that Act.
-
-(4) In this section, **voluntary payment** means,—
-
-- (a) in relation to a member of a KiwiSaver scheme who has become a member of that scheme under [section 48](#DLM378895) or [52](#DLM379001), a payment made by or for the benefit of that person into the KiwiSaver scheme that is not a deduction from salary or wages made under [subpart 1](#DLM379030) of Part 3; and
-- (b) in relation to a member of a KiwiSaver scheme to whom paragraph (a) does not apply, a payment made by or for the benefit of that person into the KiwiSaver scheme that is in excess of the amount the member is contractually bound to pay into the scheme within a defined period.
+*\[Repealed\]*
 
 <a id="DLM379444"></a>
 
@@ -5530,54 +5078,37 @@ Nothing effected or authorised by the trustees of a registered superannuation sc
 
 #### 205 No Crown guarantee of KiwiSaver schemes or products
 
-(1) There is no Crown guarantee in respect of any KiwiSaver scheme or investment product of a KiwiSaver scheme.
+<details><summary>Amendment history</summary>
 
-(2) Every investment statement relating to a KiwiSaver scheme must contain a statement to that effect.
+- Section 205: repealed, on 1 December 2014, by [section 93](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561460) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1236428"></a>
 
 #### 205A Investment statements must contain responsible investment statement
 
-(1) Every investment statement relating to a KiwiSaver scheme or a complying superannuation fund must contain a statement in the following form if it is a scheme that takes responsible investment, including environmental, social, and governance considerations, into account in the investment policies and procedures of the scheme:
-
-“Responsible investment, including environmental, social, and governance considerations, is taken into account in the investment policies and procedures of the scheme as at the date of this investment statement. You can obtain an explanation of the extent to which responsible investment is taken into account in those policies and procedures—
-
-- “\[*if the issuer has a website*\] on the issuer’s website on the Internet at \[*specify website address*\], which is publicly accessible at all reasonable times; and
-- ”from the issuer, free of charge, upon request.”
-
-(2) Every investment statement relating to a KiwiSaver scheme or a complying superannuation fund must contain a statement in the following form if it is a scheme that does not take responsible investment, including environmental, social, and governance considerations, into account in the investment policies and procedures of the scheme:
-
-“Responsible investment, including environmental, social, and governance considerations, is not taken into account in the investment policies and procedures of the scheme as at the date of this investment statement.”
-
-(3) The statements required by this section must be included at the end of the “Who is involved in providing it for me?” section of the investment statement.
-
-(4) For the purposes of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), a failure to comply with this section is also treated as if it were a failure to comply with the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md).
-
 <details><summary>Amendment history</summary>
 
-- Section 205A: inserted, on 1 April 2008, by [section 87](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107322) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 205A: repealed, on 1 December 2014, by [section 93](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561460) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379446"></a>
 
 #### 206 Factual description of, or transmission of information about, KiwiSaver scheme not financial adviser service
 
-For the avoidance of doubt, the Crown or any other person does not perform a financial adviser service for the purposes of the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) if the Crown or that person—
-
-- (a) supplies an information pack as required or authorised by this Act; or
-- (b) gives a factual description to another person of the features of a KiwiSaver scheme or of KiwiSaver schemes, (for example, information about admission as a member or termination of membership); or
-- (c) gives information of the type referred to in paragraph (b) in the course of promoting the benefits of retirement savings in general; or
-- (d) acts only as an intermediary who transmits information about a KiwiSaver scheme; or
-- (e) otherwise exercises or carries out a function, duty, or power under this Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 206 heading: amended, on 16 August 2010, by [section 162(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
-- Section 206: amended, on 16 August 2010, by [section 162(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
-- Section 206: amended, on 19 December 2007, by [section 88](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107324) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 206: repealed, on 1 December 2014, by [section 93](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561460) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379447"></a>
 
@@ -5617,65 +5148,43 @@ For the avoidance of doubt, the Crown or any other person does not perform a fin
 
 ### Interface with securities law
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 December 2014, by [section 94](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561461) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
 <a id="DLM379451"></a>
 
 #### 209 Application of Securities Act 1978
 
-(1) A person is not a promoter or issuer in relation to an interest in a KiwiSaver scheme for the purposes of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) by reason only that, acting as an employer, that person—
-
-- (a) complies with the person’s responsibilities as an employer under this Act; or
-- (b) chooses a KiwiSaver scheme as the employer’s chosen KiwiSaver scheme under [section 47](#DLM378894).
-
-(2) No act or omission by the Crown, or any officer or employee of the Crown, that occurs during the exercise or performance, or intended exercise or performance, of any functions, duties, or powers in respect of KiwiSaver schemes and complying superannuation funds,—
-
-- (a) has the effect that the Crown or those officers or employees are promoters or issuers for the purposes of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); or
-- (b) gives rise to any civil or criminal liability of the Crown or those officers or employees under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
-
 <details><summary>Amendment history</summary>
 
-- Section 209(2): amended, on 1 July 2007, by [section 67](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408527) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 209: repealed, on 1 December 2014, by [section 94](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561461) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379453"></a>
 
 #### 210 Certain sections of Securities Act 1978 modified in relation to KiwiSaver scheme
 
-(1) This section applies if an interest in a KiwiSaver scheme is allotted in contravention of—
-
-- (a) [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 (which relates to void irregular allotments of securities); or
-- (b) [section 37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 (which relates to voidable irregular allotments of securities); or
-- (c) [section 43D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [43F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [43G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [43I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or [43K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 (which relate to various restrictions on the allotment of securities).
-- (d) *\[Repealed\]*
-
-(2) If this section applies,—
-
-- (a) any resulting duty of the trustees (as issuer in respect of a restricted KiwiSaver scheme), the manager (as issuer in respect of any other KiwiSaver scheme), or any other person to repay subscriptions or any other amount under [section 37(5), 37(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A(6), 37A(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [43F(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [43G(3)(b) or (4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 does not apply; but
-- (b) the trustees or the manager (as the case may be) must instead provide the Commissioner with a notice of—
-  - (i) the application of the relevant section or sections of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) in respect of the allotment of securities to that member; and
-  - (ii) if all or part of the consideration for the allotment of securities to that member was the transfer of the member’s accumulation from another KiwiSaver scheme, the name of that scheme from which the member’s accumulation was transferred; and
-  - (iii) the name, address, and tax file number of the member.
-
-(3) If subsection (2) applies, a process for a person to be allocated to a new scheme (*see* [sections 50 to 52](#DLM378898), and [section 211](#DLM379454)) and a process for a person to be transferred to a new scheme (*see* [section 57](#DLM379023)) both apply.
-
 <details><summary>Amendment history</summary>
 
-- Section 210(1)(c): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 210(1)(d): repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 210(2)(a): amended, on 1 May 2011, by [section 52(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638437) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 210(2)(a): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 210(2)(b): amended, on 1 May 2011, by [section 52(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638437) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 210(2)(b)(ii): amended, on 19 December 2007, by [section 89](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107325) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 210: repealed, on 1 December 2014, by [section 94](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561461) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM379454"></a>
 
-#### 211 Duty of Commissioner under section 50 modified in certain cases in which section 210 applies
+#### 211 Duty of Commissioner under section 50 modified in certain cases in which section 131 applies
 
 (1) This section applies if—
 
-- (a) the Commissioner receives a notice under [section 210(2)](#DLM379453); and
+- (a) the Commissioner receives a notice under [section 131(1)](#DLM379148); and
 - (b) the notice states the name of that scheme from which the member’s accumulation was transferred (the **member’s previous KiwiSaver scheme**).
 
 (2) If this section applies, the Commissioner must apply [section 50](#DLM378898) as if a reference to a default investment product of a default KiwiSaver scheme were instead a reference to the investment product or products of the member’s previous KiwiSaver scheme to which the member’s accumulation was applied.
@@ -5684,6 +5193,8 @@ For the avoidance of doubt, the Crown or any other person does not perform a fin
 
 <details><summary>Amendment history</summary>
 
+- Section 211 heading: amended, on 1 December 2014, by [section 95(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561462) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 211(1)(a): amended, on 1 December 2014, by [section 95(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561462) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 211(1)(b): amended (with effect on 1 July 2007), on 19 December 2007, by [section 90(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107326) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 211(2): amended (with effect on 1 July 2007), on 19 December 2007, by [section 90(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107326) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
@@ -5836,16 +5347,15 @@ For the avoidance of doubt, the Crown or any other person does not perform a fin
 
 <a id="DLM379468"></a>
 
-#### 220 Special rules about giving of investment statements
+#### 220 Special rules about giving of product disclosure statements
 
-(1) [Sections 217 to 219](#DLM379465) apply to the giving of an investment statement under this Act as if it were the giving of a notice except that, if the person has given the Commissioner or the employer, as the case may be, a street address or post office box number, the investment statement must be sent in hard copy to that address in preference to its being sent electronically to any email address given by the person.
+[Sections 217 to 219](#DLM379465) apply to the giving or supplying of a product disclosure statement under this Act (including for the purposes of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503)) as if it were the giving of a notice.
 
-(2) Subsection (3) applies if a person does not receive an investment statement—
+<details><summary>Amendment history</summary>
 
-- (a) from an employer under [section 43(a)](#DLM378885); or
-- (b) from the Commissioner under [section 50(3)(c)](#DLM378898).
+- Section 220: replaced, on 1 December 2014, by [section 96](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561463) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-(3) The investment statement must be treated for the purposes of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) as if it had been received by the person immediately before the person is treated as having subscribed for securities in the scheme under [section 48(2)(b)](#DLM378895) or [52(1)](#DLM379001).
+</details>
 
 <a id="DLM3478017"></a>
 
@@ -5907,35 +5417,30 @@ Despite anything in any other Act, nothing prevents the Commissioner or any offi
 
 #### 224 Administration of Act
 
-(1) [Parts 1 to 3](#DLM378377) and [Schedule 3](#DLM1434100) are administered in the Inland Revenue Department.
+(1) [Parts 1 to 3](#DLM378377) are administered in the Inland Revenue Department.
 
-(2) [Part 4](#DLM379122) and [Schedules 1](#DLM379487) and [2](#DLM379715) are administered in the department of State that, with the authority of the Prime Minister, is responsible for the administration of those provisions.
+(2) [Part 4](#DLM379122) and [Schedule 1](#DLM379487) are administered in the department of State that, with the authority of the Prime Minister, is responsible for the administration of those provisions.
 
 (3) This Part is administered in the department of State that, with the authority of the Prime Minister, is responsible for the administration of those provisions, and different departments of State may be authorised to administer different provisions of this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 224(1): amended, on 1 December 2014, by [section 97(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561465) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 224(2): amended, on 1 December 2014, by [section 97(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561465) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM379475"></a>
 
 #### 225 Fee subsidies
 
-(1) The chief executive of the department must pay any fee subsidy that is required to be paid under prescribed requirements in respect of a member of a KiwiSaver scheme in accordance with those prescribed requirements.
-
-(2) The chief executive may delegate the administration of all or any part of the administration of this section to 1 or more persons.
-
-(3) The delegation must be in writing.
-
-(4) [Section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 applies if the delegation is to a chief executive or to an employee (as those terms are defined in that Act).
-
-(5) If the delegation is to another person,—
-
-- (a) the delegation may not include the power to delegate under this section; and
-- (b) subject to any general or special directions given or conditions imposed by the chief executive, the person to whom the delegation is made may administer this section in the same manner and with the same effect as if this Act and any regulations made under this Act (and not the delegation) so provided; and
-- (c) every person purporting to act under the delegation is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
-
 <details><summary>Amendment history</summary>
 
-- Section 225(2): amended, on 19 December 2007, by [section 97](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107334) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 225: repealed, on 1 December 2014, by [section 98](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561466) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379476"></a>
 
@@ -5977,15 +5482,17 @@ Despite anything in any other Act, nothing prevents the Commissioner or any offi
 
 <a id="DLM379478"></a>
 
-#### 227 Status of Crown contribution and fee subsidy for tax purposes
+#### 227 Status of Crown contribution for tax purposes
 
-A Crown contribution paid in respect of a member of a KiwiSaver scheme under [section 226](#DLM379476) or a fee subsidy paid in respect of a member of a KiwiSaver scheme under regulations made under [section 228(n)](#DLM379479) is not—
+A Crown contribution paid in respect of a member of a KiwiSaver scheme under [section 226](#DLM379476) is not—
 
 - (a) income for the purposes of the Income Tax Act 2007; or
 - (b) a gift for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591).
 
 <details><summary>Amendment history</summary>
 
+- Section 227 heading: amended, on 1 December 2014, by [section 99(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561467) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 227: amended, on 1 December 2014, by [section 99(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561467) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 227(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -5996,60 +5503,41 @@ A Crown contribution paid in respect of a member of a KiwiSaver scheme under [se
 
 (1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) prescribing forms for the purpose of this Act, and prescribing—
-  - (i) specified information or documents to be included or attached to forms:
-  - (ii) forms to be signed by specified persons:
-- (b) prescribing requirements with which documents that are sent, given, or delivered must comply (including documents sent, given, or delivered for registration) and prescribing information that must be included in any notice given under this Act that is in addition to the information specified in this Act:
-- (ba) prescribing the information and matters that must be included in the trust deed of a KiwiSaver scheme:
-- (bb) subject to subsection (2), prescribing provisions to be implied in the trust deed of a KiwiSaver scheme:
-- (c) prescribing fees payable to the Commissioner or the FMA in respect of any matter under this Act or the manner in which fees may be calculated:
-- (d) prescribing procedures, requirements, and other matters for the KiwiSaver schemes register, including matters relating to—
-  - (i) the operation of that register:
-  - (ii) access to that register:
-  - (iii) the location of, and hours of access to, that register:
-- (e) recognising specific foreign superannuation schemes or classes of specific foreign superannuation schemes that are based in named countries as schemes to which funds can be transferred on permanent emigration under the provision implied by [clause 14](#DLM379709) of the KiwiSaver scheme rules:
-- (f) prescribing circumstances for the purposes of [clause 8(3)(a)](#DLM379497) of the KiwiSaver scheme rules or prescribing who is a qualifying person for the purpose of clause 8(3)(c)(ii) of the KiwiSaver scheme rules:
-- (fa) prescribing information, statements, certificates, or documents that must, or must not, be contained in or attached to the annual report prepared under [section 123](#DLM379134):
-- (g) prescribing requirements in relation to annual returns for the purposes of [section 125](#DLM379136), including the date by which the return must be provided and the 12-month period to which it must relate (by reference to annual dates):
-- (ga) prescribing information that must be included in annual personalised statements for members under [section 125A](#DLM1145368):
-- (gb) prescribing how the information included in an annual personalised statement under [section 125A](#DLM1145368) must be presented, calculated, or prepared:
-- (h) prescribing the maximum number of persons that the Minister may appoint under [section 177](#DLM379408):
-- (i) specifying information that must be contained in the instrument of appointment referred to in [section 177](#DLM379408):
-- (j) prescribing the information or matters that must be included in the information packs referred to in [Part 2](#DLM378826):
-- (k) providing for operational matters and electronic compatibility between the Commissioner and all or any class of providers, including—
+- (a) prescribing fees payable to the Commissioner or the FMA in respect of any matter under this Act or the manner in which fees may be calculated:
+- (b) prescribing the information or matters that must be included in the information packs referred to in [Part 2](#DLM378826):
+- (c) prescribing provisions to be implied in the trust deed of a KiwiSaver scheme (*see* subsection (3)):
+- (d) providing for operational matters and electronic compatibility between the Commissioner and all or any class of providers, including—
   - (i) requiring the Commissioner and all or any class of providers to sign scheme provider agreements before registration of a scheme as a KiwiSaver scheme; and
   - (ii) providing for the updating of those agreements after registration; and
   - (iii) specifying the matters that may be required to be covered in all or any of those agreements:
-- (l) prescribing circumstances for the purposes of [section 169(1)(c)](#DLM379196):
-- (m) providing for fees or charges that must be treated as fees for the purposes of this Act:
-- (n) providing for the payment of fee subsidies in respect of members, or classes of members, of KiwiSaver schemes, and the setting of those fee subsidies or the manner in which those fee subsidies may be calculated (which may include mechanisms for capping fee subsidies):
-- (o) providing for when fee subsidies referred to in paragraph (n) may or will be paid, and terms and conditions relating to payment and to the application of those contributions and subsidies, and how those terms and conditions may be enforced:
-- (p) prescribing matters that are relevant to a determination or consideration as to whether a fee is unreasonable for the purposes of [clause 2](#DLM379489) of the KiwiSaver scheme rules or [section 127](#DLM379139):
-- (q) prescribing circumstances in which the purchase of an estate in land enables a withdrawal under [clause 8](#DLM379497) of the KiwiSaver scheme rules:
-- (r) prescribing matters that may be regarded as matters from which significant financial difficulties have arisen for the purposes of [clause 11](#DLM379702) of the KiwiSaver scheme rules:
-- (s) prescribing what must be treated as reasonable efforts for the purposes of [section 204](#DLM379441):
-- (t) exempting any person or class of persons or any transaction or class of transactions from compliance with any or all of the provisions of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or any regulations made under that Act in connection with any or all KiwiSaver schemes:
-- (u) varying any requirements of regulations made under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) in relation to investment statements of KiwiSaver schemes or providing for additional requirements to those contained in regulations made under the Securities Act 1978 in relation to investment statements of KiwiSaver schemes:
-- (v) providing for any matters that are necessary for the administration of regulations made under paragraph (h) or (i) by the Department:
-- (w) providing for any transitional or savings matters concerning the coming into force of this Act:
-- (x) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+- (e) prescribing requirements in relation to annual returns for the purposes of [section 124](#DLM379135), including the date by which the return must be provided and the 12-month period to which it must relate (by reference to annual dates):
+- (f) prescribing what must be treated as reasonable efforts for the purposes of [section 128](#DLM379140):
+- (g) prescribing the maximum number of persons that the Minister may appoint under [section 132](#DLM379149):
+- (h) specifying information that must be contained in the instrument of appointment referred to in [section 132](#DLM379149):
+- (i) providing for fees or charges that must be treated as fees for the purposes of this Act:
+- (j) prescribing matters that are relevant to a determination or consideration as to whether a fee is unreasonable for the purposes of clause 2 of the KiwiSaver scheme rules or [section 118](#DLM379129):
+- (k) prescribing circumstances in which the purchase of an estate in land enables a withdrawal under clause 8 of the KiwiSaver scheme rules:
+- (l) prescribing circumstances for the purposes of clause 8(3)(a) of the KiwiSaver scheme rules or prescribing who is a qualifying person for the purpose of clause 8(3)(c)(ii) of the KiwiSaver scheme rules:
+- (m) prescribing matters that may be regarded as matters from which significant financial difficulties have arisen for the purposes of clause 11 of the KiwiSaver scheme rules:
+- (n) recognising specific foreign superannuation schemes or classes of specific foreign superannuation schemes that are based in named countries as schemes to which funds can be transferred on permanent emigration under the provision implied by clause 14 of the KiwiSaver scheme rules:
+- (o) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-(2) A provision prescribed for the purposes of subsection (1)(bb) may, without limitation, do any of the following:
+(2) Regulations may be made under this section for the purpose of a matter dealt with in [Part 4](#DLM379122) only on the recommendation of the Minister.
 
-- (a) specify the duties and powers of the trustee of the scheme:
-- (b) specify the duties of the manager of the scheme:
-- (c) provide for the trustee of the scheme to have the power, exercisable with the consent of the manager of the scheme (but without requiring the consent of members), to make amendments to the trust deed that do not adversely affect the interests of members.
+(3) A provision prescribed for the purposes of subsection (1)(c) may, without limitation, do any of the following (including to supplement, or to add to, duties and powers prescribed by this Act):
+
+- (a) specify the duties and powers of the supervisor of the scheme:
+- (b) specify the duties of the manager of the scheme.
+
+(4) A provision implied in the trust deed under this section—
+
+- (a) does not apply to the extent that it is inconsistent with provisions implied in the trust deed by this Act; but
+- (b) applies despite anything to the contrary in the trust deed of the scheme; and
+- (c) is enforceable by the manager, the supervisor, or a member of the scheme, unless the regulations provide otherwise.
 
 <details><summary>Amendment history</summary>
 
-- Section 228(1)(ba): inserted, on 1 May 2011, by [section 53(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638438) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 228(1)(bb): inserted, on 1 May 2011, by [section 53(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638438) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 228(1)(c): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 228(1)(fa): inserted, on 1 May 2011, by [section 53(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638438) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 228(1)(ga): inserted, on 1 May 2011, by [section 53(3)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638438) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 228(1)(gb): inserted, on 1 May 2011, by [section 53(3)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638438) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 228(1)(t): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 228(2): added, on 1 May 2011, by [section 53(4)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638438) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 228: replaced, on 1 December 2014, by [section 100](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561468) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -6113,20 +5601,20 @@ A Crown contribution paid in respect of a member of a KiwiSaver scheme under [se
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for the following purposes:
 
-- (a) providing for matters that may be treated by the Minister as a significant breach of an instrument of appointment for the purposes of [section 184(2)](#DLM379415):
+- (a) providing for matters that may be treated by the Minister as a significant breach of an instrument of appointment for the purposes of [section 137(2)](#DLM379155):
 - (b) providing for procedures for the purpose of—
   - (i) the Minister notifying a default KiwiSaver provider that the Minister considers the provider is in breach of a term or condition of the instrument of appointment and the possible consequences:
   - (ii) facilitating resolution of any dispute between the Minister and a default KiwiSaver provider about whether the KiwiSaver provider is in breach of the instrument of appointment or the consequences that should apply:
-  - (iii) setting out any procedures that will apply before revocation of an instrument of appointment by the Minister under [section 184(2)](#DLM379415):
-- (ba) providing for the following matters in relation to all or any class of default members of a scheme that is subject to a terminating event under [section 185](#DLM379416):
+  - (iii) setting out any procedures that will apply before revocation of an instrument of appointment by the Minister under [section 137(2)](#DLM379155):
+- (ba) providing for the following matters in relation to all or any class of default members of a scheme that is subject to a terminating event under [section 138](#DLM379156):
   - (i) requiring those default members to be reallocated and transferred to a default KiwiSaver scheme and providing the method of determining, terms of, and procedures for the reallocation and the transfer (or providing for the Minister to require or determine any of those matters by direction to the scheme provider or providing for another person or method to determine any of those matters):
   - (ii) requiring the reallocation and transfer to be carried out in accordance with that method, those terms, and those procedures:
-- (c) requiring the provider of a scheme that is or was a scheme provided under an instrument of appointment to do any act or thing following any terminating event under [section 185](#DLM379416) including, without limitation,—
+- (c) requiring the provider of a scheme that is or was a scheme provided under an instrument of appointment to do any act or thing following any terminating event under [section 138](#DLM379156) including, without limitation,—
   - (i) requiring the members of the scheme to be notified of the terminating event or of any other matter and specifying time frames for notification to occur:
   - (ii) prescribing any advice, information, or documents that must accompany any notification given under subparagraph (i):
   - (iii) requiring the provider to do any act or thing or carry out any prescribed procedures to facilitate or enable the transfer of members to another KiwiSaver scheme in accordance with this Act, regulations made under paragraph (ba), or the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
   - (iv) requiring the provider to report to any specified person or persons, or to produce to any specified person or persons, any papers, documents, records, or things in respect of the scheme, at specified times or contingent on any specified events:
-- (d) requiring the provider of any new scheme to which members are or are to be transferred from a scheme that is subject to a terminating event under [section 185](#DLM379416) to do any act or thing or to carry out any prescribed procedures to facilitate or enable the transfer of members to the provider’s KiwiSaver scheme.
+- (d) requiring the provider of any new scheme to which members are or are to be transferred from a scheme that is subject to a terminating event under [section 138](#DLM379156) to do any act or thing or to carry out any prescribed procedures to facilitate or enable the transfer of members to the provider’s KiwiSaver scheme.
 
 (1A) In this section, **default members** means members that were allocated to a scheme under [sections 50](#DLM378898) and [51](#DLM378899) and are in a default investment product of a scheme.
 
@@ -6134,8 +5622,13 @@ A Crown contribution paid in respect of a member of a KiwiSaver scheme under [se
 
 <details><summary>Amendment history</summary>
 
+- Section 230(1)(a): amended, on 1 December 2014, by [section 101(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561470) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 230(1)(b)(iii): amended, on 1 December 2014, by [section 101(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561470) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 230(1)(ba): inserted, on 14 September 2013, by [section 101(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561470) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 230(1)(ba): amended, on 1 December 2014, by [section 101(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561470) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 230(1)(c): amended, on 1 December 2014, by [section 101(5)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561470) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 230(1)(c)(iii): amended, on 14 September 2013, by [section 101(6)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561470) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 230(1)(d): amended, on 1 December 2014, by [section 101(5)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561470) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 230(1A): inserted, on 14 September 2013, by [section 101(7)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561470) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
@@ -6158,101 +5651,85 @@ A Crown contribution paid in respect of a member of a KiwiSaver scheme under [se
 
 #### 231 Amendments to other Acts
 
-The enactments specified in [Schedule 3](#DLM1434100) are amended in the manner shown in that schedule.
+<details><summary>Amendment history</summary>
+
+- Section 231: repealed, on 1 December 2014, by [section 102](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561472) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM379483"></a>
 
 #### 232 Transitional provision requiring all KiwiSaver contributions to be paid to Commissioner in first 3 months
 
-(1) Every person who wishes to pay an amount of contribution in the first 3 months must pay it to the Commissioner.
+<details><summary>Amendment history</summary>
 
-(2) No provider may accept payment of any amount of contribution in the first 3 months.
+- Section 232: repealed, on 1 December 2014, by [section 102](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561472) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-(3) [Subparts 2](#DLM379047) and [3](#DLM379004) of Part 3 apply to the amount of contribution.
+</details>
 
-(4) **First 3 months** means the 3 months starting on the date of commencement of the automatic enrolment rules.
+*\[Repealed\]*
 
 <a id="DLM379485"></a>
 
 #### 233 Transitional provision: pre-1 July 2007 securities law documentation
 
-(1) This section applies to the following documents:
-
-- (a) a prospectus that is registered under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) before 1 July 2007:
-- (b) an investment statement under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) that is dated before 1 July 2007.
-
-(2) A document to which this section applies is as valid and effectual as it would have been if the [Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407677) had not been enacted and as if the relevant KiwiSaver scheme or complying superannuation fund had not changed as a result.
-
 <details><summary>Amendment history</summary>
 
-- Section 233: added, on 1 July 2007, by [section 68](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408528) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 233: repealed, on 1 December 2014, by [section 102](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561472) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1146216"></a>
 
 #### 234 Protection from non-compliance: Taxation (KiwiSaver) Act 2007
 
-If, as a result of amendments provided by the [Taxation (KiwiSaver) Act 2007](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107121), there is non-compliance with an Act before 1 February 2008, the non-compliance is ignored unless it continues on or after 1 February 2008.
-
 <details><summary>Amendment history</summary>
 
-- Section 234: added, on 19 December 2007, by [section 101](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107339) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 234: repealed, on 1 December 2014, by [section 102](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561472) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1776405"></a>
 
 #### 235 Protection from non-compliance: Taxation (Urgent Measures and Annual Rates) Act 2008
 
-(1) If, as a result of amendments provided by the [Taxation (Urgent Measures and Annual Rates) Act 2008](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764900), there is non-compliance with an Act related to securities before 14 February 2009, the non-compliance is ignored unless it continues on or after 14 February 2009.
-
-(2) Every provider of a KiwiSaver scheme or a complying superannuation fund, and every person acting on behalf of a provider is exempted in connection with the KiwiSaver scheme or complying superannuation fund from complying with [regulation 7A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Securities Regulations 1983 in respect of information that must be disclosed in an investment statement because of changes to the scheme, fund, or the securities arising from any provision of the [Taxation (Urgent Measures and Annual Rates) Act 2008](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764900).
-
-(3) The exemption in subsection (2) applies only in relation to an investment statement that has been first prepared and dated before 1 January 2009.
-
-(4) The exemption in subsection (2) applies if all information, statements, and other matters specified under italicised questions set out in [Schedule 3D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Securities Regulations 1983 that are required to be contained in an investment statement in respect of a security are—
-
-- (a) set out in a consistent style or format; and
-- (b) clearly identified as relating to particular questions.
-
-(5) Subsections (2) to (4) cease to have effect on and after 30 June 2009.
-
 <details><summary>Amendment history</summary>
 
-- Section 235: added, on 15 December 2008, by [section 49](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765000) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 235: repealed, on 1 December 2014, by [section 102](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561472) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2125801"></a>
 
 #### 236 Protection from non-compliance: Taxation (Budget Tax Measures) Act 2009
 
-If, as a result of amendments in [Part 2](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095414) of the Taxation (Budget Tax Measures) Act 2009, there is non-compliance with an enactment related to securities, the non-compliance is ignored, if it starts before 31 July 2009 and does not continue on or after 31 July 2009, or if it relates to––
-
-- (a) a prospectus that is registered under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) before 1 June 2009:
-- (b) an investment statement under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) that is dated before 1 June 2009.
-
 <details><summary>Amendment history</summary>
 
-- Section 236: added, on 1 June 2009, by [section 6](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095417) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+- Section 236: repealed, on 1 December 2014, by [section 102](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561472) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3824905"></a>
 
 #### 237 Protection from non-compliance: Taxation (Annual Rates and Budget Measures) Act 2011
 
-If, as a result of amendments in [sections 7 to 14](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741013) of the Taxation (Annual Rates and Budget Measures) Act 2011, there is non-compliance with an enactment related to securities, the non-compliance is ignored, if it starts before 31 July 2011 and does not continue on or after 31 July 2011, or if it relates to––
-
-- (a) a prospectus that is registered under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) on or before 27 May 2011:
-- (b) an investment statement under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) that is dated on or before 27 May 2011.
-
 <details><summary>Amendment history</summary>
 
-- Section 237: added, on 24 May 2011, by [section 15](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3758002) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section 237: repealed, on 1 December 2014, by [section 102](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561472) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4869320"></a>
 
@@ -6273,19 +5750,23 @@ If an effect of the enactment of [sections 166](../2012/88-taxation-annual-rates
 
 ## Schedule 1 KiwiSaver scheme rules
 
-[ss 4](#DLM378380), [126](#DLM379138)
+[ss 4](#DLM378380), [116](#DLM379126)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: amended, on 1 December 2014, by [section 103(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561473) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM379488"></a>
 
 #### 1 Application
 
-(1) The KiwiSaver scheme rules in [clauses 1A to 1D](#DLM3725013) apply to KiwiSaver schemes other than restricted schemes.
-
-(2) The KiwiSaver scheme rules in [clauses 1E to 17](#DLM3725017) apply to all KiwiSaver schemes.
+The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 1: substituted, on 1 May 2011, by [section 54(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Schedule 1 clause 1: replaced, on 1 December 2014, by [section 103(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561473) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -6293,9 +5774,11 @@ If an effect of the enactment of [sections 166](../2012/88-taxation-annual-rates
 
 ##### Rules applying to KiwiSaver schemes other than restricted schemes
 
+*\[Repealed\]*
+
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 May 2011, by [section 54(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Heading: repealed, on 1 December 2014, pursuant to [section 103(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561473) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -6303,70 +5786,49 @@ If an effect of the enactment of [sections 166](../2012/88-taxation-annual-rates
 
 #### 1A Trustee's duties
 
-The trustee, in exercising its powers and performing its duties as the trustee, must—
-
-- (a) act in the best interests of the members of the scheme; and
-- (b) exercise the care, diligence, and skill that a prudent person engaged in the profession or business of acting as a trustee would exercise in acting as the trustee of a KiwiSaver scheme other than a restricted scheme.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 1A: inserted, on 1 May 2011, by [section 54(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Schedule 1 clause 1A: repealed, on 1 December 2014, by [section 103(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561473) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3725014"></a>
 
 #### 1B Manager's duties
 
-(1) The manager, in exercising its powers and performing its duties as the manager, must—
-
-- (a) act in the best interests of the members of the scheme; and
-- (b) exercise the care, diligence, and skill that a prudent person engaged in the profession or business of acting as a manager would exercise in managing the affairs of others, unless the manager is exercising a power of investment, in which case [clause 1E(2)](#DLM3725017) applies.
-
-(2) The manager must use the manager's best endeavours and skill to ensure that the affairs of the scheme are conducted in a proper and efficient manner.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 1B: inserted, on 1 May 2011, by [section 54(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Schedule 1 clause 1B: repealed, on 1 December 2014, by [section 103(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561473) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3725015"></a>
 
 #### 1C Scheme investments and property
 
-(1) The trustee must comply with every direction of the manager relating to the acquisition or disposal of scheme investments and property, unless subclause (2) applies.
-
-(2) The trustee must refuse to act on a direction of the manager relating to the acquisition or disposal of scheme investments or property if the trustee considers that the proposed acquisition or disposal—
-
-- (a) would be in breach of the trust deed or an enactment; or
-- (b) would be manifestly not in the best interests of the members of the scheme.
-
-(3) If the trustee refuses to act on a direction of the manager, the trustee must notify the manager and the FMA in writing of the trustee's reasons for refusing to do so.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 1C: inserted, on 1 May 2011, by [section 54(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Schedule 1 clause 1C: repealed, on 1 December 2014, by [section 103(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561473) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3725016"></a>
 
 #### 1D Manager to provide information to trustee
 
-If requested by the trustee, the manager must—
-
-- (a) make available to the trustee all documents and records relating to the scheme that are held by the manager, an administration manager, or an investment manager of the scheme:
-- (b) provide the trustee with any information required by the trustee about—
-  - (i) the scheme:
-  - (ii) the affairs of the manager:
-  - (iii) the property of the manager (whether acquired before or after the date of the manager's appointment).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 1D: inserted, on 1 May 2011, by [section 54(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Schedule 1 clause 1D: repealed, on 1 December 2014, by [section 103(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561473) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3729782"></a>
 
@@ -6382,19 +5844,13 @@ If requested by the trustee, the manager must—
 
 #### 1E Investment of scheme money
 
-(1) All money belonging to a KiwiSaver scheme and available for investment must be invested in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
-
-(2) The trustees (in the case of a restricted scheme), the manager (in the case of any other KiwiSaver scheme), and the investment managers (if any) of a scheme must, in exercising a power of investment, exercise the care, diligence, and skill required of a trustee by [section 13B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or [13C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956.
-
-(3) Subclause (2) applies despite anything to the contrary in [section 13D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956.
-
-1989 No 10 [s 8](../../local/1989/10-tauranga-district-council-waikareao-estuary-expressway-empowering-act-1989.md#DLM79767)
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 1E: inserted, on 1 May 2011, by [section 54(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Schedule 1 clause 1E: repealed, on 1 December 2014, by [section 103(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561473) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379489"></a>
 
@@ -6402,27 +5858,37 @@ If requested by the trustee, the manager must—
 
 (1) The following persons must not charge a fee that is unreasonable:
 
-- (a) the trustees of the scheme:
-- (ab) the manager of the scheme:
-- (b) the administration manager of the scheme:
-- (c) the investment manager of the scheme:
-- (d) the promoter of the scheme:
+- (a) the manager of the scheme:
+- (b) the supervisor of the scheme:
+- (c) the administration manager of the scheme:
+- (d) the investment manager of the scheme:
 - (e) any other person who charges a fee for services in relation to the provision of a KiwiSaver scheme.
 
-(2) *\[Repealed\]*
+(2) For the purposes of subclause (1), all fees charged by the manager, supervisor, administration manager, or investment manager of a related underlying fund, and by any other person who charges a fee for services in relation to the provision of a related underlying fund, must be treated as being included in the fee charged by the manager of the KiwiSaver scheme.
 
-(3) *\[Repealed\]*
+(3) In this clause,—
 
-(4) *\[Repealed\]*
+**associated person** has the same meaning as in [section 12](../2013/69-financial-markets-conduct-act-2013.md#DLM4090933) of the Financial Markets Conduct Act 2013
+
+**fund** means a defined pool of assets that are held for the benefit of a group of investors and that are managed together under a single investment mandate
+
+**related underlying fund** means, in relation to a KiwiSaver scheme,—
+
+- (a) an underlying fund that is managed by the manager of the KiwiSaver scheme (**A**) or by an associated person of A; and
+- (b) if a fund of the KiwiSaver scheme is managed as a whole by a person other than A, an underlying fund that is managed by that person or that person's associated persons
+
+**underlying fund** means, in relation to a KiwiSaver scheme or a fund of that KiwiSaver scheme (**KiwiSaver fund**), a fund in which the KiwiSaver fund, or any part of that KiwiSaver fund, is invested, whether directly or indirectly through a number of layers of funds.
+
+(4) For the purposes of this clause, the terms **manager**, **supervisor**, **administration manager**, and **investment manager** apply in relation to an underlying fund as if it were a scheme.
 
 (5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 2(1)(ab): inserted, on 1 May 2011, by [section 54(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Schedule 1 clause 2(2): repealed, on 19 December 2007, by [section 102(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Schedule 1 clause 2(3): repealed, on 19 December 2007, by [section 102(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Schedule 1 clause 2(4): repealed, on 19 December 2007, by [section 102(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Schedule 1 clause 2(1): replaced, on 1 December 2014, by [section 104](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561475) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 2(2): replaced, on 1 December 2014, by [section 104](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561475) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 2(3): replaced, on 1 December 2014, by [section 104](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561475) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 2(4): replaced, on 1 December 2014, by [section 104](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561475) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 clause 2(5): repealed, on 19 December 2007, by [section 102(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -6485,43 +5951,70 @@ If requested by the trustee, the manager must—
 
 </details>
 
+<a id="DLM6335776"></a>
+
+#### 4A No external financial advantages from funds
+
+(1) The manager must ensure that the entire value, benefit, or other return derived in respect of the member's accumulation is credited to the member's accumulation and is not received as an external financial advantage.
+
+(2) In this clause, an **external financial advantage**—
+
+- (a) means any direct or indirect financial advantage payable to or derived by the member or any associated person of the member; and
+- (b) includes the value of a reduction or an avoidance of a financial liability (such as a financial advantage obtained by using any part of the member's accumulation to offset, or to reduce the interest payable on, a loan); but
+- (c) to avoid doubt, excludes permitted withdrawals.
+
+(3) This clause does not prevent minor financial advantages that are incidental or secondary to a KiwiSaver scheme membership from being provided to or in respect of a member, including such advantages in the form of—
+
+- (a) an inducement or incentive or other form of reward to contribute to, or be a member of, the scheme; or
+- (b) a reduction or rebate of the fees or commission payable to a financial adviser, or for financial adviser services, that takes into account the member's accumulation; or
+- (c) rewards such as discounts on fees payable in respect of non-KiwiSaver services or products.
+
+(4) In this clause, **associated person** has the same meaning as in [section 12](../2013/69-financial-markets-conduct-act-2013.md#DLM4090933) of the Financial Markets Conduct Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4A: inserted, on 1 December 2014, by [section 106](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561490) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
 <a id="DLM5345326"></a>
 
 #### 4B Amounts from Australian complying superannuation schemes
 
-A member may withdraw the amount that was transferred from an Australian complying superannuation scheme (disregarding any positive or negative returns for the purpose of calculating that amount), if the member is 60 years or more and the member's retirement (as that term is defined in regulation 6.01(7) of the Superannuation Industry (Supervision) Regulations 1994 (Aust), with necessary modification for KiwiSaver scheme trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme)) is taken to have occurred.
+A member may withdraw the amount that was transferred from an Australian complying superannuation scheme (disregarding any positive or negative returns for the purpose of calculating that amount), if the member is 60 years or more and the member's retirement (as that term is defined in regulation 6.01(7) of the Superannuation Industry (Supervision) Regulations 1994 (Aust), with necessary modification for KiwiSaver scheme manager) is taken to have occurred.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 4B: inserted, on 1 July 2013, by [section 189(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546443) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Schedule 1 clause 4B: amended, on 1 December 2014, by [section 108(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
 <a id="DLM379494"></a>
 
-#### 5 Trustees and managers must pay permitted withdrawal as lump sum
+#### 5 Manager must pay permitted withdrawal as lump sum
 
-(1) The trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) must, at the member’s request, pay a permitted withdrawal as a lump sum.
+(1) The manager must, at the member’s request, pay a permitted withdrawal as a lump sum.
 
 (2) Nothing in subclause (1) prevents a member purchasing annuities or a pension from all or part of the member’s accumulation or member’s interest that is withdrawn by that member.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 5 heading: amended, on 1 May 2011, by [section 54(3)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Schedule 1 clause 5(1): amended, on 1 May 2011, by [section 54(4)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Schedule 1 clause 5 heading: amended, on 1 December 2014, by [section 108(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 5(1): amended, on 1 December 2014, by [section 108(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
 <a id="DLM379495"></a>
 
-#### 6 Trustees and managers may reasonably require evidence to establish right to make permitted withdrawal
+#### 6 Manager may reasonably require evidence to establish right to make permitted withdrawal
 
-A trustee (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) may reasonably require a member who applies to make a permitted withdrawal to provide evidence of the facts necessary to establish the member’s right to make the withdrawal.
+A manager may reasonably require a member who applies to make a permitted withdrawal to provide evidence of the facts necessary to establish the member’s right to make the withdrawal.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 6 heading: amended, on 1 May 2011, by [section 54(5)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Schedule 1 clause 6: amended, on 1 May 2011, by [section 54(6)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Schedule 1 clause 6 heading: amended, on 1 December 2014, by [section 108(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 6: amended, on 1 December 2014, by [section 108(5)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -6529,13 +6022,14 @@ A trustee (in the case of a restricted KiwiSaver scheme) or the manager (in the 
 
 #### 7 Release of funds required under other enactments
 
-(1) The trustees of a restricted KiwiSaver scheme and the manager of any other KiwiSaver scheme must comply with the provisions of any enactment that requires them to release funds from the KiwiSaver scheme in accordance with that enactment.
+(1) The manager must comply with the provisions of any enactment that requires the manager to release funds from the KiwiSaver scheme in accordance with that enactment.
 
 (2) A requirement to release funds from the KiwiSaver scheme under any enactment includes a requirement by order of any court under any enactment (including an order made under [section 31](../1976/166-matrimonial-property-act-1976.md#DLM441644) of the Property (Relationships) Act 1976).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 7(1): amended, on 1 May 2011, by [section 54(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Schedule 1 clause 7(1): amended, on 1 December 2014, by [section 108(6)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 7(1): amended, on 1 December 2014, by [section 108(7)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -6578,10 +6072,10 @@ A trustee (in the case of a restricted KiwiSaver scheme) or the manager (in the 
 (7) It is a condition of subclause (3) that—
 
 - (a) any withdrawal made under that provision must be paid to a practitioner (within the meaning of [section 6](1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006) acting on behalf of the member; and
-- (b) the trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) may require from that practitioner, before payment of the withdrawal,—
+- (b) the manager may require from that practitioner, before payment of the withdrawal,—
   - (i) a copy of an agreement for the sale and purchase of the estate in land showing the member as purchaser; and
-  - (ii) an undertaking that the agreement is unconditional at the time the trustees or the manager (as the case may be) make the request; and
-  - (iii) an undertaking that the funds will be paid to the vendor as part of the purchase price or, if the settlement is not completed by the due date or any extended date, repaid to the trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) on account of the member.
+  - (ii) an undertaking that the agreement is unconditional at the time the manager makes the request; and
+  - (iii) an undertaking that the funds will be paid to the vendor as part of the purchase price or, if the settlement is not completed by the due date or any extended date, repaid to the manager on account of the member.
 
 (8) This clause is subject to the terms of any participation agreement that restricts or prevents the withdrawal of employer vested contributions that are not compulsory employer contributions in relation to the member.
 
@@ -6594,9 +6088,9 @@ A trustee (in the case of a restricted KiwiSaver scheme) or the manager (in the 
 - Schedule 1 clause 8(6): amended (with effect on 1 July 2010), on 21 December 2010, by [section 180(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353331) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Schedule 1 clause 8(7)(a): amended, on 14 September 2013, by [section 107(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561494) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 clause 8(7)(b): amended, on 14 September 2013, by [section 107(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561494) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Schedule 1 clause 8(7)(b): amended, on 1 May 2011, by [section 54(8)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Schedule 1 clause 8(7)(b)(ii): amended, on 1 May 2011, by [section 54(9)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Schedule 1 clause 8(7)(b)(iii): amended, on 1 May 2011, by [section 54(10)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Schedule 1 clause 8(7)(b): amended, on 1 December 2014, by [section 108(8)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 8(7)(b)(ii): amended, on 1 December 2014, by [section 108(9)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 8(7)(b)(iii): amended, on 1 December 2014, by [section 108(10)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 clause 8(8): amended, on 1 April 2008, by [section 102(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -6605,7 +6099,7 @@ A trustee (in the case of a restricted KiwiSaver scheme) or the manager (in the 
 
 #### 9 Withdrawal on death
 
-If a member dies, the trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) must,––
+If a member dies, the manager must,––
 
 - (a) on application by the member's personal representative, pay to that person an amount that is equal to the value of the member's accumulation at the date on which the application is accepted as part of the member's estate; or
 - (b) if the requirements of [section 65](../1969/52-administration-act-1969.md#DLM393030) of the Administration Act 1969 are met, pay to the relevant person any sum authorised by that section, subject to that Act.
@@ -6613,7 +6107,7 @@ If a member dies, the trustees (in the case of a restricted KiwiSaver scheme) or
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 9: substituted (with effect on 1 July 2007), on 6 October 2009, by [section 733(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178980) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Schedule 1 clause 9: amended, on 1 May 2011, by [section 54(11)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Schedule 1 clause 9: amended, on 1 December 2014, by [section 108(11)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -6621,14 +6115,23 @@ If a member dies, the trustees (in the case of a restricted KiwiSaver scheme) or
 
 #### 10 Withdrawal in cases of significant financial hardship
 
-(1) If the trustees are reasonably satisfied that a member is suffering or is likely to suffer from significant financial hardship, the member may, on application to the trustees in accordance with [clause 13](#DLM379708), make a significant financial hardship withdrawal in accordance with this clause.
+(1) If the manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme) is reasonably satisfied that a member is suffering or is likely to suffer from significant financial hardship, the member may, on application to that manager or supervisor in accordance with [clause 13](#DLM379708), make a significant financial hardship withdrawal in accordance with this clause.
 
-(2) The amount of that significant financial hardship withdrawal may, subject to the trustees’ approval under subclause (3), be up to the value of the member’s accumulation less the amount of the Crown contribution (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution) on the date of withdrawal.
+(2) The amount of that significant financial hardship withdrawal may, subject to the manager’s approval (in the case of a restricted KiwiSaver scheme) or the supervisor’s approval (in the case of any other KiwiSaver scheme) under subclause (3), be up to the value of the member’s accumulation less the amount of the Crown contribution (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution) on the date of withdrawal.
 
-(3) The trustees—
+(3) The manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme)—
 
 - (a) must be reasonably satisfied that reasonable alternative sources of funding have been explored and have been exhausted; and
-- (b) may direct that the amount withdrawn be limited to a specified amount that, in the trustees’ opinion, is required to alleviate the particular hardship.
+- (b) may direct that the amount withdrawn be limited to a specified amount that, in the opinion of the manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme), is required to alleviate the particular hardship.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10(1): replaced, on 1 December 2014, by [section 108(12)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 10(2): amended, on 1 December 2014, by [section 108(13)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 10(3): amended, on 1 December 2014, by [section 108(14)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 10(3)(b): amended, on 1 December 2014, by [section 108(15)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM379702"></a>
 
@@ -6650,7 +6153,7 @@ If a member dies, the trustees (in the case of a restricted KiwiSaver scheme) or
 
 #### 12 Withdrawal in cases of serious illness
 
-(1) In addition to a withdrawal on the grounds of serious illness under [clause 11(1)(g)](#DLM379702), if the trustees are reasonably satisfied that a member is suffering from serious illness, the member may, on application to the trustees in accordance with [clause 13](#DLM379708), make a serious illness withdrawal in accordance with this clause.
+(1) In addition to a withdrawal on the grounds of serious illness under [clause 11(1)(g)](#DLM379702), if the manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme) is reasonably satisfied that a member is suffering from serious illness, the member may, on application to the manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme) in accordance with [clause 13](#DLM379708), make a serious illness withdrawal in accordance with this clause.
 
 (2) The amount of that serious illness withdrawal may be up to the value of the member’s accumulation.
 
@@ -6661,6 +6164,8 @@ If a member dies, the trustees (in the case of a restricted KiwiSaver scheme) or
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 12(1): amended, on 1 December 2014, by [section 108(16)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 12(1): amended, on 1 December 2014, by [section 108(17)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 clause 12(2): amended, on 19 December 2007, by [section 102(4)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Schedule 1 clause 12(3)(a): amended, on 19 December 2007, by [section 102(5)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
@@ -6670,19 +6175,21 @@ If a member dies, the trustees (in the case of a restricted KiwiSaver scheme) or
 
 #### 13 Application for withdrawal for significant financial hardship or serious illness
 
-(1) The application for a withdrawal under [clause 10](#DLM379701) or [12](#DLM379705) must be in the form required by the trustees.
+(1) The application for a withdrawal under [clause 10](#DLM379701) or [12](#DLM379705) must be in the form required by the manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme).
 
 (1B) The application for a withdrawal under [clause 10](#DLM379701) must include a completed statutory declaration in respect of the member’s assets and liabilities.
 
-(2) The trustees—
+(2) The manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme)—
 
 - (a) may require that any medical matter asserted in support of the application for withdrawal be verified by medical evidence:
 - (b) may require that any other documents, things, or information produced in support of the application be verified by oath, statutory declaration, or otherwise.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 13(1): amended, on 1 December 2014, by [section 108(18)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 clause 13(1): amended, on 19 December 2007, by [section 102(6)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Schedule 1 clause 13(1B): inserted, on 19 December 2007, by [section 102(7)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Schedule 1 clause 13(2): amended, on 1 December 2014, by [section 108(19)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -6690,32 +6197,35 @@ If a member dies, the trustees (in the case of a restricted KiwiSaver scheme) or
 
 #### 14 Withdrawal or transfer to foreign scheme in cases of permanent emigration
 
-(1) Subject to [clause 14B](#DLM5345337), a member may, on application to the trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme), and no earlier than 1 year after the member's permanent emigration from New Zealand, withdraw an amount equal to the member's accumulation, at the time of the withdrawal, less the total of the following 2 amounts:
+(1) Subject to [clause 14B](#DLM5345337), a member may, on application to the manager, and no earlier than 1 year after the member's permanent emigration from New Zealand, withdraw an amount equal to the member's accumulation, at the time of the withdrawal, less the total of the following 2 amounts:
 
 - (a) the amount of the Crown contribution arising from a tax credit under [section MK 1](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007 (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution):
 - (b) the amount that was transferred from an Australian complying superannuation scheme (disregarding any positive or negative returns for the purpose of calculating that amount).
 
-(2) Subject to [clause 14B](#DLM5345337), a member may, on application to the trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme), at any time after the member's permanent emigration from New Zealand, have the trustees or the manager (as the case may be) transfer to a foreign superannuation scheme authorised for that purpose under regulations made under [section 228](#DLM379479) the member's accumulation, less the total of the following 2 amounts:
+(2) Subject to [clause 14B](#DLM5345337), a member may, on application to the manager, at any time after the member's permanent emigration from New Zealand, have the manager transfer to a foreign superannuation scheme authorised for that purpose under regulations made under [section 228](#DLM379479) the member's accumulation, less the total of the following 2 amounts:
 
 - (a) the amount of the Crown contribution arising from a tax credit under [section MK 1](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007 (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution):
 - (b) the amount that was transferred from an Australian complying superannuation scheme (disregarding any positive or negative returns for the purpose of calculating that amount).
 
-(3) An application under subclause (1) or (2) must be in the form required by the trustees or manager (as the case may be) and must include—
+(3) An application under subclause (1) or (2) must be in the form required by the manager and must include—
 
 - (a) a completed statutory declaration in respect of the member to the effect that the member has permanently emigrated from New Zealand; and
-- (b) proof to the satisfaction of the trustees or manager (as the case may be)—
+- (b) proof to the satisfaction of the manager—
   - (i) of the member’s departure from New Zealand (for example, evidence of confirmed travel arrangements, passport evidence, and evidence of any necessary visas); and
   - (ii) that the member has resided at an overseas address at some time during the year following the member’s departure from New Zealand.
 
-(4) The trustees or manager (as the case may be) may require that any other documents, things, or information produced in an application under subclause (1) or (2) be verified by oath, statutory declaration, or otherwise.
+(4) The manager may require that any other documents, things, or information produced in an application under subclause (1) or (2) be verified by oath, statutory declaration, or otherwise.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 14(1): replaced, on 1 July 2013, by [section 189(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546443) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Schedule 1 clause 14(1): amended, on 1 December 2014, by [section 108(20)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 clause 14(2): replaced, on 1 July 2013, by [section 189(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546443) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Schedule 1 clause 14(3): amended, on 1 May 2011, by [section 54(12)(b)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Schedule 1 clause 14(3)(b): amended, on 1 May 2011, by [section 54(12)(b)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Schedule 1 clause 14(4): amended, on 1 May 2011, by [section 54(12)(b)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Schedule 1 clause 14(2): amended, on 1 December 2014, by [section 108(21)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 14(2): amended, on 1 December 2014, by [section 108(22)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 14(3): amended, on 1 December 2014, by [section 108(23)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 14(3)(b): amended, on 1 December 2014, by [section 108(24)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 14(4): amended, on 1 December 2014, by [section 108(25)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -6723,24 +6233,30 @@ If a member dies, the trustees (in the case of a restricted KiwiSaver scheme) or
 
 #### 14B Exceptions to clause 14 for Australian permanent emigration
 
-(1) For a KiwiSaver scheme (but not for a complying superannuation fund) a member may not withdraw any amount, or have the trustees or the manager (as the case may be) transfer any amount, after the member's permanent emigration to Australia, except as provided by this clause.
+(1) For a KiwiSaver scheme (but not for a complying superannuation fund) a member may not withdraw any amount, or have the manager transfer any amount, after the member's permanent emigration to Australia, except as provided by this clause.
 
-(2) At any time after the member's permanent emigration to Australia, a member may, on application to the trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme), have the trustees or the manager (as the case may be) transfer the member's accumulation to an Australian complying superannuation scheme.
+(2) At any time after the member's permanent emigration to Australia, a member may, on application to the manager, have the manager transfer the member's accumulation to an Australian complying superannuation scheme.
 
-(3) As soon as practicable after receiving a satisfactory application, the trustees or the manager (as the case may be) must transfer the whole of the member's accumulation to the relevant Australian complying superannuation scheme and provide that scheme with any necessary information it reasonably requires.
+(3) As soon as practicable after receiving a satisfactory application, the manager must transfer the whole of the member's accumulation to the relevant Australian complying superannuation scheme and provide that scheme with any necessary information it reasonably requires.
 
-(4) An application under subclause (2) must be in the form required by the trustees or the manager (as the case may be) and must include––
+(4) An application under subclause (2) must be in the form required by the manager and must include––
 
 - (a) a completed statutory declaration in respect of the member to the effect that the member has permanently emigrated to Australia; and
-- (b) proof to the satisfaction of the trustees or the manager (as the case may be)––
+- (b) proof to the satisfaction of the manager––
   - (i) of the member's departure from New Zealand (*see*, for examples of proof: [clause 14(3)(b)(i)](#DLM379709)); and
   - (ii) that the member has resided at an Australian address at some time following the member's departure from New Zealand.
 
-(5) The trustees or the manager (as the case may be) may require that any other documents, things, or information produced in an application under subclause (2) be verified by oath, statutory declaration, or otherwise.
+(5) The manager may require that any other documents, things, or information produced in an application under subclause (2) be verified by oath, statutory declaration, or otherwise.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 14B: inserted, on 1 July 2013, by [section 189(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546443) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Schedule 1 clause 14B(1): amended, on 1 December 2014, by [section 108(26)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 14B(2): amended, on 1 December 2014, by [section 108(27)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 14B(3): amended, on 1 December 2014, by [section 108(28)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 14B(4): amended, on 1 December 2014, by [section 108(29)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 14B(4)(b): amended, on 1 December 2014, by [section 108(30)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 14B(5): amended, on 1 December 2014, by [section 108(31)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -6790,11 +6306,18 @@ A employee member may, at any time, take a contributions holiday in accordance w
 
 #### 16 Transfer of members
 
-(1) A member may, at any time during that person’s membership of a KiwiSaver scheme, on application to the trustees, apply to have the trustees transfer the member’s accumulation to another KiwiSaver scheme.
+(1) A member may, at any time during that person’s membership of a KiwiSaver scheme, on application to the manager, apply to have the manager transfer the member’s accumulation to another KiwiSaver scheme.
 
-(2) On application by a member, the trustees must, if the other KiwiSaver scheme indicates it will accept that person as a member, transfer the member’s accumulation to the other KiwiSaver scheme in accordance with [subpart 3](#DLM379004) of Part 2.
+(2) On application by a member, the manager must, if the other KiwiSaver scheme indicates it will accept that person as a member, transfer the member’s accumulation to the other KiwiSaver scheme in accordance with [subpart 3](#DLM379004) of Part 2.
 
 (3) A member may, at any time during that person’s membership of a KiwiSaver scheme, be transferred to another KiwiSaver scheme in the circumstances provided for in, and in accordance with, this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 16(1): amended, on 1 December 2014, by [section 108(32)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 16(2): amended, on 1 December 2014, by [section 108(33)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM379713"></a>
 
@@ -6824,56 +6347,9 @@ Despite [rules 4 to 14C](#DLM379491), the amount of the Crown contribution arisi
 
 [ss 133](#DLM379150), [134](#DLM379151), [136](#DLM379154), [137](#DLM379155), [140](#DLM379159), [149](#DLM379169), [150](#DLM379170)
 
-<a id="DLM379716"></a>
-
-### Part 1 Matters to be specified in application for registration of KiwiSaver scheme
-
-- (1) The name of the proposed KiwiSaver scheme (the **scheme**).
-- (2) The proposed commencement date of the scheme.
-- (3) The names of—
-  - (a) the trustee of the scheme and, where the trustee is a company, the directors of the trustee; and
-  - (b) the manager of the scheme and the directors of the manager; and
-  - (c) every administration manager, investment manager, and insurer of the scheme (as applicable); and
-  - (d) any actuaries, auditors, and solicitors acting for the scheme (or the names of their firms).
-- (4) The name and contact address of at least 1 of the directors of the manager who is a New Zealand resident.
-- (5) The name and address of the person to whom all correspondence from the FMA should be sent.
-- (6) The date upon which the financial year of the scheme ends.
-- (7) A copy of the most recent annual report on, or financial statements of, the scheme (if any).
-- (8) A copy of the explanatory material that has been, or is intended to be, issued to members or potential members.
-- (9) A statement of the fees that will be charged in the period prior to the next annual report or the basis on which those fees will be calculated.
-- (10) A certificate signed by the Commissioner that the provider has entered into a scheme provider agreement with the Commissioner that deals with any matters specified in regulations made under [section 228(k)](#DLM379479) to the satisfaction of the Commissioner.
-- (11) A certificate by the trustee or the trustee's solicitor stating that the trust deed—
-  - (a) complies with [section 119](#DLM379130); and
-  - (b) does not contain a provision that is contrary to those implied in the trust deed by or under this Act (including the KiwiSaver scheme rules).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 3(a): substituted, on 1 May 2011, by [section 55(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638449) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Schedule 2 clause 3(b): substituted, on 1 May 2011, by [section 55(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638449) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Schedule 2 clause 4: substituted, on 1 May 2011, by [section 55(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638449) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Schedule 2 clause 5: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Schedule 2 clause 7: amended, on 1 May 2011, by [section 55(3)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638449) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Schedule 2 clause 11: substituted, on 1 May 2011, by [section 55(4)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638449) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-<a id="DLM379718"></a>
-
-### Part 2 Matters to be specified in proposal to convert registered superannuation scheme to KiwiSaver scheme
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 Part 2: repealed, on 1 May 2011, by [section 55(5)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638449) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-</details>
-
-<a id="DLM379720"></a>
-
-### Part 3 Matters to be specified in proposal to establish KiwiSaver scheme under umbrella scheme
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 Part 3: repealed, on 1 May 2011, by [section 55(5)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638449) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Schedule 2: repealed, on 1 December 2014, by [section 109](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561496) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -6883,65 +6359,11 @@ Despite [rules 4 to 14C](#DLM379491), the amount of the Crown contribution arisi
 
 [s 231](#DLM379482)
 
-<a id="DLM1434101"></a>
+<details><summary>Amendment history</summary>
 
-#### Accident Compensation Act 1982 (1982 No 181)
+- Schedule 3: repealed, on 1 December 2014, by [section 109](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561496) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-*Amendment(s) incorporated in the Act(s)*.
-
-<a id="DLM1434102"></a>
-
-#### Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13)
-
-*Amendment(s) incorporated in the Act(s)*.
-
-<a id="DLM1434103"></a>
-
-#### Companies Act 1993 (1993 No 105)
-
-*Amendment(s) incorporated in the [Act(s)](../1993/105-companies-act-1993.md#DLM323545)*.
-
-<a id="DLM1434104"></a>
-
-#### Financial Transactions Reporting Act 1996 (1996 No 9)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)*.
-
-<a id="DLM1434105"></a>
-
-#### Income Tax Act 2004 (2004 No 35)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)*.
-
-<a id="DLM1434106"></a>
-
-#### Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49)
-
-*Amendment(s) incorporated in the [Act(s)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101801)*.
-
-<a id="DLM1434107"></a>
-
-#### Insolvency Act 1967 (1967 No 54)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)*.
-
-<a id="DLM1434108"></a>
-
-#### Social Security Act 1964 (1964 No 136)
-
-*Amendment(s) incorporated in the Act(s)*.
-
-<a id="DLM1434109"></a>
-
-#### Superannuation Schemes Act 1989 (1989 No 10)
-
-*Amendment(s) incorporated in the Act(s)*.
-
-<a id="DLM1434110"></a>
-
-#### Tax Administration Act 1994 (1994 No 166)
-
-*Amendment(s) incorporated in the [Act(s)](../1994/166-tax-administration-act-1994.md#DLM348353)*.
+</details>
 
 <a id="DLM1236442"></a>
 
@@ -7130,7 +6552,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [section 140](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198439)
 
-Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [sections 91](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5566302), [101(3), (6), (7)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561470), [105](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561489), [107](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561494)
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [sections 74–109](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561330)
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [section 147](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166149)
 
@@ -7138,37 +6560,27 @@ Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcart
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [sections 228–238](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505232)
 
-Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 210](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819777), [211](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389054)
-
-Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23): [section 15](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3758002)
-
-Auditor Regulation Act 2011 (2011 No 21): [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525)
-
-Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [section 62](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3639908)
 
 [KiwiSaver Amendment Act 2011](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638116) (2011 No 8)
 
 Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793), [85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795)
 
-Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [sections 172–180](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425836)
+Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [Part 5](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123587)
 
-Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 176–189](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546428)
+Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [Part 4](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546426)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [Part 4](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967)
 
-Taxation (Budget Tax Measures) Act 2009 (2009 No 14): [sections 5–6](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095416)
+Taxation (Budget Tax Measures) Act 2009 (2009 No 14): [section 5](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095416)
 
 Employment Relations Amendment Act 2008 (2008 No 106): [section 10](../2008/106-employment-relations-amendment-act-2008.md#DLM1765625)
 
-Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [sections 43–46, 48, 50](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994)
-
-Financial Advisers Act 2008 (2008 No 91): [section 162](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [sections 43–46](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994), [48](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764999), [50](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765002)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349)
 
@@ -7178,10 +6590,10 @@ Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 
 
 Taxation (KiwiSaver) Act 2007 (2007 No 110): [sections 27–62](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191), [63(2), (3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107264), [64–103](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107265)
 
-Income Tax Act 2007 (2007 No 97): [sections ZA 1(1)](../2007/97-income-tax-act-2007.md#DLM1523174), [ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819)
 
-Taxation (KiwiSaver and Company Tax Rate) Amendment Act 2007 (2007 No 19): [sections 58–63](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408512), [65–68](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408524), [69(2), (3)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408530)
+Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): [sections 58–60](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408512), [62](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408520), [63](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408522), [65](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408524), [69(3)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408530)
 
-Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 221–227](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401663)
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 222–225](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401666), [226(a), (c)](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401673), [227](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401674)
 
 KiwiSaver Act Commencement Order 2006 (SR 2006/357)
