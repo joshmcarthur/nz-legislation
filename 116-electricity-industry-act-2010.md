@@ -9,9 +9,9 @@ assent: "2010-10-05"
 
 # Electricity Industry Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 5 October 2010
 
@@ -3290,7 +3290,7 @@ No account is to be taken, for the purpose of determining under [Part 3](#DLM263
 
 - (a) the business or involvement is exempted by the Authority under [section 90](#DLM2634487); or
 - (b) the ordinary business of the person consists of, or includes, the lending of money, and that person has the involvement only as security given for a loan or guarantee of a loan entered into in the ordinary course of the business of that person or as a result of enforcing that security; or
-- (c) that person has the involvement by reason only of acting for another person to acquire or dispose of a security on behalf of the other person in the ordinary course of business of a sharebroker and that person is a person authorised to undertake trading activities on a stock exchange; or
+- (c) that person is authorised to undertake trading activities on a licensed market (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) and has the involvement by reason only of acting for another person to acquire or dispose of a financial product on behalf of the other person in the ordinary course of business of carrying out those trading activities; or
 - (d) that person—
   - (i) has the involvement by reason only that he or she has been authorised by resolution of the directors or other governing body of a body corporate to act as its representative at a meeting or meetings of members, or a class of members, of another person; and
   - (ii) has no discretion to determine how to represent the body corporate at the meeting or meetings; or
@@ -3305,6 +3305,12 @@ No account is to be taken, for the purpose of determining under [Part 3](#DLM263
 
 1988 No 234 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md); 1998 No 88 [s 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 4(1)(c): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
 <a id="DLM2634650"></a>
 
 ##### Interpretation of terms used in definition of “involved in”
@@ -3313,14 +3319,24 @@ No account is to be taken, for the purpose of determining under [Part 3](#DLM263
 
 #### 5 Meaning of control rights
 
-(1) For the purposes of this Act, a **control right** means a voting right attaching to a voting security.
+(1) For the purposes of this Act, a **control right** means a voting right attaching to a voting product.
 
-(2) A person has a control right if the person would have a relevant interest under sections 5 to 5B of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), in the voting securities that confer that right,—
+(2) A person has a control right if the person would have a relevant interest, under [sections 235 to 238](../2013/69-financial-markets-conduct-act-2013.md#DLM4091299) of the Financial Markets Conduct Act 2013, in the voting products that confer that right,—
 
-- (a) if **voting security**, in relation to a body, meant a security of the body that confers a right to vote at meetings of members (whether or not there is any restriction or limitation on the number of votes that may be cast by or on behalf of the holder of the security), and includes a security that, in accordance with the terms of the security, is convertible into a security of that kind; and
-- (b) if references in those sections to a number or percentage of voting securities were a reference to the number or percentage of the votes conferred by those securities.
+- (a) if voting product, in relation to a body, meant a financial product of the body that confers a right to vote at meetings of members (whether or not there is any restriction or limitation on the number of votes that may be cast by, or on behalf of, the holder of the financial product); and included a financial product that, in accordance with the terms of the financial product, is convertible into a financial product of that kind; and
+- (b) if references in those sections to a number or percentage of voting products were references to the number or percentage of the votes conferred by those financial products.
+
+(3) In subclause (2), **financial product** has the same meaning as in [section 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4090909) of the Financial Markets Conduct Act 2013.
 
 1998 No 88 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 5(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 2 clause 5(2): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 2 clause 5(3): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM2510084"></a>
 
@@ -3391,11 +3407,11 @@ where—
 
 - (a) person A is a body corporate, and person B is—
   - (i) a director of that body corporate; or
-  - (ii) a related body corporate of that body corporate (within the meaning in section 5B(2) of the Securities Markets Act 1988); or
+  - (ii) a related body corporate of that body corporate (within the meaning in [section 12(2)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090933) of the Financial Markets Conduct Act 2013); or
   - (iii) a director of a related body corporate of that body corporate (within that same meaning); or
 - (b) person A is a spouse, civil union partner, de facto partner, child, or parent of person B; or
-- (c) person A is a partner, to whom the Partnership Act 1908 applies, of person B; or
-- (d) person A is a limited partnership or an overseas limited partnership and person B is a general partner or a limited partner who takes part in the management of the limited partnership (within the meaning of the Limited Partnerships Act 2008); or
+- (c) person A is a partner, to whom the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) applies, of person B; or
+- (d) person A is a limited partnership or an overseas limited partnership and person B is a general partner or a limited partner who takes part in the management of the limited partnership (within the meaning of the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100)); or
 - (e) person A is a nominee or trustee for person B in relation to interests in a business; or
 - (f) person A is a director of a company, or holds more than 10% of the control rights in the company, and person A and person B are parties to an agreement relating to—
   - (i) the control of that company; or
@@ -3406,6 +3422,12 @@ where—
 (2) References in subclause (1)(e) to (h) to a company or business relate to a company or business in respect of which a connection with a business is relevant.
 
 1998 No 88 [s 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 8(1)(a)(ii): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM2510091"></a>
 
@@ -3834,7 +3856,7 @@ The Minister must, as soon as practicable after deciding an application,—
 (2) The Minister's notice must—
 
 - (a) state that the Minister intends to withdraw the scheme's approval; and
-- (b) identify which of the grounds described in subclause (3) apply:
+- (b) identify which of the grounds described in subclause (3) apply; and
 - (c) state why the Minister considers those grounds apply; and
 - (d) identify the notice period, which must be at least 3 months, during which the provider may object, under clause 10, to the intended withdrawal.
 
@@ -4329,6 +4351,8 @@ Consumer Guarantees Amendment Act 2013 (2013 No 144): [section 16](../2013/144-c
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): [clause 4](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
