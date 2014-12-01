@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Real Estate Agents (Licensing) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/282/en/2014-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/282/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2014
+**Version as at:** 1 December 2014
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -756,7 +756,7 @@ I, \[*name, address*\], am the applicant for an agent's/a branch manager's/a sal
 - (8) My licence or certificate of approval has not been cancelled within the preceding 5 years and my licence (if applicable) is not suspended.
 - (9) I am not subject to an order made, or a notice given, under the law of a country, State, or territory outside New Zealand within the preceding 5 years that prohibits me from acting as an agent, a branch manager, or a salesperson (or equivalent) in that country, State, or territory.
 - (10) I am not an officer of a licensee company, a chief executive officer of a licensee company, or a branch manager who has been disqualified from holding a licence or whose licence has been suspended under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md).
-- (11) I am not prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated body under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508).
+- (11) I am not prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated body under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569), the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508).
 - (12) I am not a lawyer or conveyancing practitioner who is subject to the provisions of the L[awyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938).
 - (13) I am not an undischarged bankrupt nor am I subject to [subpart 4 of Part 5](../../../act/public/2006/55-insolvency-act-2006.md#DLM386494) of the Insolvency Act 2006.
 
@@ -787,6 +787,12 @@ Name of witness: \[*print name*\]
 **Note**
 
 A person who provides misleading or false information in this declaration commits an offence and is liable to a significant penalty.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 5: amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM2375739"></a>
 
@@ -1145,5 +1151,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Real Estate Agents (Licensing) Amendment Regulations 2014](../2014/196-real-estate-agents-licensing-amendment-regulations-2014.md#DLM6152910) (LI 2014/196)
 
 Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Real Estate Agents (Licensing) Regulations 2009 (SR 2009/282): [regulation 4](#DLM2377628)
