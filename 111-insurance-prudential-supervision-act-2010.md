@@ -9,9 +9,9 @@ assent: "2010-09-07"
 
 # Insurance (Prudential Supervision) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 December 2014
 
 **Assent:** 7 September 2010
 
@@ -168,6 +168,13 @@ In achieving the purposes of this Act, the Bank must take into account the follo
 **deed administrator** has the same meaning as in [section 239B](../1993/105-companies-act-1993.md#DLM321194) of the Companies Act 1993
 
 **deed of company arrangement** has the same meaning as in [section 239B](../1993/105-companies-act-1993.md#DLM321194) of the Companies Act 1993
+
+**derivative transaction** means—
+
+- (a) a transaction that is a rate swap transaction, swap option, basis swap, forward rate transaction, interest rate option, foreign exchange transaction, cap transaction, floor transaction, collar transaction, currency swap transaction, cross-currency rate swap transaction, currency option, commodity swap, commodity option, equity or equity index swap, equity or equity index option, bond option, credit protection transaction, credit swap, credit default swap, credit default option, total return swap, credit spread transaction, forward purchase or sale of a security, or commodity or other financial instrument or interest (including an agreement or option that relates to any of these transactions); or
+- (b) a transaction that is similar to any transaction referred to in paragraph (a) that—
+  - (i) is currently, or in the future becomes, recurrently entered into in the financial markets; and
+  - (ii) is a forward, swap, future, option, or other derivative on 1 or more rates, currencies, commodities, equity securities or other equity instruments, debt securities or other debt instruments, economic indices or measures of economic risk or value, environmental or climatic variables, or other benchmarks against which payments or deliveries are to be made
 
 **direction** means any direction given by the Bank under this Act or the regulations
 
@@ -363,6 +370,7 @@ In achieving the purposes of this Act, the Bank must take into account the follo
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1) **derivative transaction**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 6(1) **financial statements**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **group financial statements**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -386,14 +394,21 @@ In achieving the purposes of this Act, the Bank must take into account the follo
 
 (3) However, a contract, to the extent that it provides for, or relates to, any of the following is not a contract of insurance for the purposes of this Act:
 
-- (a) a derivative transaction (within the meaning of [section 136(1)](../2004/115-crown-entities-act-2004.md#DLM330506) of the Crown Entities Act 2004):
+- (a) a derivative transaction:
 - (b) a guarantee under which a person agrees to answer to another person for the debt, default, or liability of a third person:
 - (c) a repayment waiver (within the meaning of [section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of the Credit Contracts and Consumer Finance Act 2003):
 - (d) a product or service guarantee or warranty in relation to any goods or services that is given or made by the manufacturer or supplier:
-- (e) any lump sum, annuity, pension, allowance, refund, or other payment arising from membership of a superannuation scheme (within the meaning of [section 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989) or a KiwiSaver scheme (within the meaning of [section 4(1)](../2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006):
+- (e) any lump sum, annuity, pension, allowance, refund, or other payment arising from membership of a retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013):
 - (f) gambling (within the meaning of [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003):
 - (g) a call-out service that involves providing assistance in respect of a motor vehicle (within the meaning of [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998) that cannot be operated (for example, because it has broken down, has run out of fuel, or has a flat tyre, or because the owner or operator is locked out), being a service that is not provided when the motor vehicle is involved in a motor vehicle accident, is stolen, or is damaged owing to theft or vandalism:
 - (h) any other transaction or matter of a class declared by regulations to be transactions or matters that are not by way of insurance.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(3)(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 7(3)(e): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM2478262"></a>
 
@@ -2175,8 +2190,14 @@ The following amounts must be credited by a life insurer to a statutory fund:
 
 (8) In this section, **public issuer** means a person who is a party to a listing agreement with, or whose securities are otherwise quoted on,—
 
-- (a) a registered exchange (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988); or
-- (b) a stock exchange in an overseas jurisdiction.
+- (a) a licensed market (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013); or
+- (b) a securities market that is authorised to operate in an overseas jurisdiction in accordance with the laws of that jurisdiction.
+
+<details><summary>Amendment history</summary>
+
+- Section 99(8): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM2478417"></a>
 
@@ -4415,7 +4436,7 @@ A person commits an offence if the person fails to comply with an order under [s
 
 #### 232 General provisions relating to declarations and exemptions
 
-(1) This section applies to a declaration under [section 9](#DLM1931100) (which relates to declarations that persons are not carrying on insurance business in New Zealand in certain circumstances).
+(1) This section applies to a declaration under [section 9](#DLM3005114) (which relates to declarations that persons are not carrying on insurance business in New Zealand in certain circumstances).
 
 (2) This section also applies to an exemption granted under any of the following sections:
 
@@ -5493,6 +5514,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 132): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103): [section 12](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM5828740)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 [Insurance (Prudential Supervision) Amendment Act 2013](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865000) (2013 No 61)
 
