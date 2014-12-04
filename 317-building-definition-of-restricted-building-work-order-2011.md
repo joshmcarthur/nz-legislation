@@ -10,7 +10,9 @@ gazetted: "2011-09-15"
 
 # Building (Definition of Restricted Building Work) Order 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/317-building-definition-of-restricted-building-work-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/317-building-definition-of-restricted-building-work-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/317-building-definition-of-restricted-building-work-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/317/en/2011-09-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/317-building-definition-of-restricted-building-work-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/317-building-definition-of-restricted-building-work-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/317-building-definition-of-restricted-building-work-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/317/en/2014-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 December 2014
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 12th day of September 2011
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 7](../../../act/public/2004/72-building-act-2004.md#DLM306054) and [402(1)(n)](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the Building Act 2004, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -108,14 +116,19 @@ This order does not apply to building work or design work relating to a building
 
 <a id="DLM3985451"></a>
 
-#### 5 Declaration of building work that must be carried out or supervised by licensed building practitioner
+#### 5 Certain building work relating to primary structure or external moisture-management systems of residential buildings to be restricted building work
 
-(1) This clause applies to building work of a kind set out in subclause (2) when the building work is the construction or alteration of—
+(1) The kinds of building work to which this clause applies are restricted building work for the purposes of the Act.
 
-- (a) the primary structure of a house or a small-to-medium apartment building; or
-- (b) the external moisture-management system of a house or a small-to-medium apartment building.
+(2) This clause applies to building work that is—
 
-(2) The kinds of building work are:
+- (a) the construction or alteration of—
+  - (i) the primary structure of a house or a small-to-medium apartment building; or
+  - (ii) the external moisture-management system of a house or a small-to-medium apartment building; and
+- (b) of a kind described in subclause (3); and
+- (c) of a kind for which a licensing class to carry out or supervise the work has been designated by Order in Council under [section 285](../../../act/public/2004/72-building-act-2004.md#DLM308297) of the Act.
+
+(3) The kinds of building work referred to in subclause (2)(b) are—
 
 - (a) bricklaying or blocklaying work:
 - (b) carpentry work:
@@ -123,7 +136,11 @@ This order does not apply to building work or design work relating to a building
 - (d) foundations work:
 - (e) roofing work.
 
-(3) Building work of a kind to which this clause applies is declared to be building work that must be carried out or supervised by a licensed building practitioner who is licensed to carry out or supervise that kind of building work.
+<details><summary>Amendment history</summary>
+
+- Clause 5: replaced, on 4 December 2014, by [clause 4](../2014/341-building-definition-of-restricted-building-work-amendment-order-2014.md#DLM6284626) of the Building (Definition of Restricted Building Work) Amendment Order 2014 (LI 2014/341).
+
+</details>
 
 ### Design work
 
@@ -146,35 +163,24 @@ The preparation of any drawing, specification, or other document, according to w
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3985454"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 1 March 2012, relates to the definition of restricted building work (the **definition**) contained in [section 7](../../../act/public/2004/72-building-act-2004.md#DLM306054) of the Building Act 2004 (the **Act**). For kinds of building work or design work to be restricted building work, the definition requires a declaration by Order in Council.
-
-As envisaged by paragraph (a)(ii) of the definition, *[clause 5](#DLM3985451)* declares certain kinds of building work to be “building work that must be carried out or supervised by a licensed building practitioner who is licensed to carry out or supervise that kind of building work”. (This does not of itself make building work of those kinds restricted building work for the purposes of the Act because, in terms of the definition, restricted building work must also satisfy the following criteria:
-
-- it is critical to the integrity of a building; and
-- it is not building work for which, in accordance with [section 41](../../../act/public/2004/72-building-act-2004.md#DLM306377) of the Act, a building consent is not required.)
-
-The clause relates to carpentry work, external plastering work, bricklaying or blocklaying work, foundations work, or roofing work on the construction or alteration of—
-
-- the primary structure of a house or a small-to-medium apartment building; or
-- the external moisture-management system of a house or a small-to-medium apartment building.
-
-*[Clauses 6](#DLM3985406) and [7](#DLM3985408)* declare certain kinds of design work to be restricted building work for the purposes of the Act. This not only makes design work of those kinds restricted building work, but also has the effect of bringing design work of those kinds within the Act's definition of building work.
-
-*[Clause 6](#DLM3985406)* relates to design work for the construction or alteration of—
-
-- the primary structure of a house or a small-to-medium apartment building; or
-- any external moisture-management system of a house or a small-to-medium apartment building.
-
-*[Clause 7](#DLM3985408)* relates to design work for the construction or alteration of any fire-safety system for a small-to-medium apartment building.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 15 September 2011.
 
-This order is administered by the Department of Building and Housing.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Building (Definition of Restricted Building Work) Order 2011 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Building (Definition of Restricted Building Work) Amendment Order 2014](../2014/341-building-definition-of-restricted-building-work-amendment-order-2014.md#DLM6284633) (LI 2014/341)
