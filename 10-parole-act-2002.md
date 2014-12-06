@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2014-01-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2014-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 January 2014
+**Version as at:** 6 December 2014
 
 **Assent:** 5 May 2002
 
@@ -148,7 +148,7 @@ The purpose of this Act is to reform the law relating to the release from detent
 
 **variation**, in relation to the variation by the Board of release conditions, includes the suspension and addition of conditions, and the variation of their duration
 
-**victim** means (unless provided otherwise), in relation to an offender, a person who has asked for notice or advice and copies, and has given his or her current address, under [section 31](39-victims-rights-act-2002.md#DLM157897) of the Victims' Rights Act 2002.
+**victim** means (unless provided otherwise), in relation to an offender, a person who has asked for notice or advice and copies, and has given his or her address, under [section 32B](39-victims-rights-act-2002.md#DLM6361330) of the Victims' Rights Act 2002.
 
 (2) In this Act, a reference to [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, or to [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) (or any provision within those Parts) of the Criminal Justice Act 1985, is a reference to that section, Part, or provision as it was immediately before the commencement date.
 
@@ -168,6 +168,7 @@ The purpose of this Act is to reform the law relating to the release from detent
 - Section 4(1) **standard extended supervision conditions**: inserted, on 1 October 2007, by [section 4(2)](../2007/28-parole-amendment-act-2007.md#DLM411037) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 4(1) **statutory release date** paragraph (b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **variation**: amended, on 1 October 2007, by [section 4(6)](../2007/28-parole-amendment-act-2007.md#DLM411037) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 4(1) **victim**: amended, on 6 December 2014, by [section 4](../2014/37-parole-amendment-act-2014.md#DLM6054107) of the Parole Amendment Act 2014 (2014 No 37).
 - Section 4(1) **victim**: amended, on 17 December 2002, by [section 53](39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
 
 </details>
@@ -278,7 +279,7 @@ This Act binds the Crown.
 - (a) every reference to a sentence of imprisonment included a reference to a term of imprisonment; and
 - (b) every reference to an offender included a reference to a person who is subject to a term of imprisonment.
 
-(2) However, in relation to an offender who is subject to a term of imprisonment for non-payment of a fine or other sum of money, this Part is subject to [section 19E](../1961/43-crimes-act-1961.md#DLM328208) of the Crimes Act 1961 and to [section 91(1) and (5)](../1957/87-summary-proceedings-act-1957.md#DLM312516) of the Summary Proceedings Act 1957.
+(2) However, in relation to an offender who is subject to a term of imprisonment for non-payment of a fine or other sum of money, this Part is subject to section 19E of the Crimes Act 1961 and to [section 91(1) and (5)](../1957/87-summary-proceedings-act-1957.md#DLM312516) of the Summary Proceedings Act 1957.
 
 <a id="DLM138445"></a>
 
@@ -1334,6 +1335,8 @@ The fact that a person is subject to residential restrictions does not, of itsel
 - (ea) the compulsory care co-ordinator (in the case of an offender currently detained in, or on leave from, a secure facility):
 - (f) the Police.
 
+(2A) When, under subsection (2)(b), the Board gives notice to a victim that a hearing is pending, the Board must also prepare and send to the victim an explanation of the hearing process and how the victim may participate in that process.
+
 (3) If the hearing relates to an offender who is subject to a long-term sentence, any victim who is notified must be advised that he or she may request information on the offender under [section 44](#DLM138844).
 
 (4) A failure to notify any person listed in subsection (2)(b) to (f), and a failure to obtain all the information referred to in subsection (1)(a), does not invalidate a hearing.
@@ -1357,6 +1360,7 @@ The fact that a person is subject to residential restrictions does not, of itsel
 - Section 43(2)(d): repealed, on 1 October 2007, by [section 23(2)](../2007/28-parole-amendment-act-2007.md#DLM411086) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 43(2)(e): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 43(2)(ea): inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 43(2A): inserted, on 6 December 2014, by [section 5](../2014/37-parole-amendment-act-2014.md#DLM6054109) of the Parole Amendment Act 2014 (2014 No 37).
 
 </details>
 
@@ -1381,7 +1385,7 @@ To avoid doubt, if a person providing a report referred to in [section 43](39-vi
 
 #### 44 Information for victims
 
-If a victim requests information on an offender under [section 43(3)](#DLM138835), the Department of Corrections must prepare and send to the victim the following:
+(1) If a victim requests information on an offender under [section 43(3)](#DLM138835), the Department of Corrections must prepare and send to the victim the following:
 
 - (a) a list of any programmes that the offender has attended since commencing his or her sentence, and a list of any programmes that the offender has completed:
 - (b) a statement of the offender's current security classification:
@@ -1389,9 +1393,15 @@ If a victim requests information on an offender under [section 43(3)](#DLM138835
 - (d) *\[Repealed\]*
 - (e) a statement that the purpose of providing the victim with information about the offender is to assist the victim to make submissions, and that the information is not to be used for any other purpose.
 
+(2) The Department of Corrections must prepare and send to the victim the information specified in subsection (1) before—
+
+- (a) the parole hearing; and
+- (b) each subsequent parole hearing, if at the earlier parole hearing the Board does not direct that the offender be released on parole.
+
 <details><summary>Amendment history</summary>
 
 - Section 44(d): repealed, on 1 October 2007, by [section 24](../2007/28-parole-amendment-act-2007.md#DLM411087) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 44(2): inserted, on 6 December 2014, by [section 6](../2014/37-parole-amendment-act-2014.md#DLM6054110) of the Parole Amendment Act 2014 (2014 No 37).
 
 </details>
 
@@ -1424,14 +1434,16 @@ If a victim requests information on an offender under [section 43(3)](#DLM138835
 (7) Notification under subsection (5) or (6) must include,—
 
 - (a) if the hearing is to be an unattended one,—
-  - (i) a summary of the reasons for deciding that the hearing will be unattended; and
-  - (ii) advice to the offender on the offender's right to an interview under [section 47](#DLM138847); and
-  - (iii) advice to the offender on the offender's right to seek a review under [section 46](#DLM138846); and
-- (b) if the hearing is to be an attended one, notice of the date of the hearing and relevant information about the rights of people attending.
+  - (i) a summary of the reasons for the decision that the hearing will be unattended; and
+  - (ii) advice on the right under [section 46](#DLM138846) to seek a review of the decision; and
+  - (iii) advice to the offender and victim on the right under [section 47](#DLM138847) to have an interview; and
+- (b) if the hearing is to be an attended one,—
+  - (i) notice of the date of the hearing; and
+  - (ii) relevant information about the rights of people attending.
 
 <details><summary>Amendment history</summary>
 
-- Section 45(7): substituted, on 1 October 2007, by [section 25](../2007/28-parole-amendment-act-2007.md#DLM411088) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 45(7): replaced, on 6 December 2014, by [section 7](../2014/37-parole-amendment-act-2014.md#DLM6054111) of the Parole Amendment Act 2014 (2014 No 37).
 
 </details>
 
@@ -1439,7 +1451,9 @@ If a victim requests information on an offender under [section 43(3)](#DLM138835
 
 #### 46 Review of decision on type of hearing
 
-(1) An offender who has been notified, under [section 45(5)](#DLM138845), of the decision that the hearing will be unattended may seek a review of the decision by writing to the Board within 10 days of the date of the notice.
+(1) A person who has received notice under [section 45(5)](#DLM138845) that the hearing will be an unattended one and who is dissatisfied with the decision may seek a review of that decision.
+
+(1A) A review is sought under subsection (1) by writing to the Board within 10 days of the date of the notification given under [section 45(5)](#DLM138845).
 
 (2) A panel convenor other than the one allocated to conduct the particular hearing must review the decision as soon as practicable.
 
@@ -1447,30 +1461,38 @@ If a victim requests information on an offender under [section 43(3)](#DLM138835
 
 (4) If the hearing is to be an attended hearing, the Board must fix a time for the attended hearing and notify the people referred to in [section 45(5)](#DLM138845) accordingly.
 
-(5) If the hearing is to be an unattended hearing, the Board must notify the offender who sought the review.
+(5) If the hearing is to be an unattended hearing, the Board must notify the person who sought the review.
 
 <details><summary>Amendment history</summary>
 
-- Section 46(1): substituted, on 1 October 2007, by [section 26(1)](../2007/28-parole-amendment-act-2007.md#DLM411089) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 46(1): replaced, on 6 December 2014, by [section 8(1)](../2014/37-parole-amendment-act-2014.md#DLM6054112) of the Parole Amendment Act 2014 (2014 No 37).
+- Section 46(1A): inserted, on 6 December 2014, by [section 8(1)](../2014/37-parole-amendment-act-2014.md#DLM6054112) of the Parole Amendment Act 2014 (2014 No 37).
 - Section 46(2): substituted, on 1 October 2007, by [section 26(1)](../2007/28-parole-amendment-act-2007.md#DLM411089) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 46(3): amended, on 1 October 2007, by [section 26(2)](../2007/28-parole-amendment-act-2007.md#DLM411089) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 46(5): amended, on 6 December 2014, by [section 8(2)](../2014/37-parole-amendment-act-2014.md#DLM6054112) of the Financial Markets (Repeals and Amendments) Act 2013 (2014 No 37).
 - Section 46(5): amended, on 1 October 2007, by [section 26(3)](../2007/28-parole-amendment-act-2007.md#DLM411089) of the Parole Amendment Act 2007 (2007 No 28).
 
 </details>
 
 <a id="DLM138847"></a>
 
-#### 47 Interviews of offender before hearings
+#### 47 Interviews before hearings
 
-(1) If a hearing is to be an unattended hearing, the offender must be given an opportunity to have an interview before the hearing with 1 member of the panel allocated to conduct the hearing.
+(1) If a hearing is to be an unattended hearing, the offender and every victim of the offender must be given the opportunity to have an interview before the hearing with 1 member of the panel allocated to conduct the hearing.
 
-(2) The member conducting the interview may conduct the interview at whatever place and in whatever manner he or she considers appropriate (subject to subsection (3)).
+(2) The member conducting the interview may conduct the interview at whatever place and in whatever manner he or she considers appropriate, subject to this section.
 
-(3) The offender may have a support person with him or her, and the support person may, with the consent of the offender and the permission of the member conducting the interview, speak in support of the offender.
+(3) In relation to an interview with a victim,—
+
+- (a) the victim may have a support person with him or her, and the support person may, with the consent of the victim and the permission of the member conducting the interview, speak on behalf of the victim; and
+- (b) if there are special circumstances, and with the consent of the victim and the prior written approval of the Board, the victim may be represented at the interview by another person who must attend the interview in place of the victim; and
+- (c) the interview may not take place at a prison, unless the victim (or his or her representative) consents.
+
+(4) At an interview with an offender, the offender may have a support person with him or her, and the support person may, with the consent of the offender and the permission of the member conducting the interview, speak in support of the offender.
 
 <details><summary>Amendment history</summary>
 
-- Section 47: substituted, on 1 October 2007, by [section 27](../2007/28-parole-amendment-act-2007.md#DLM411090) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 47: replaced, on 6 December 2014, by [section 9](../2014/37-parole-amendment-act-2014.md#DLM6054113) of the Parole Amendment Act 2014 (2014 No 37).
 
 </details>
 
@@ -2548,7 +2570,7 @@ Pre-cd sentences do not have non-parole periods under this Act and, except for t
 
 (3) When an offender is subject to 2 or more cumulative sentences that make a notional single sentence, any pre-sentence detention that relates to the cumulative sentences may be deducted only once from the single notional sentence.
 
-1985 No 120 [ss 81(7), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [81A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [81B(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+1985 No 120 [ss 81(7), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [81A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), 81B(5)
 
 <a id="DLM139346"></a>
 
@@ -2588,7 +2610,7 @@ Pre-cd sentences do not have non-parole periods under this Act and, except for t
 - (a) a final recall order is made following that application; and
 - (b) the offender was not, immediately before the application for the recall order was made, subject to conditions related to the offender's home detention under a direction of the Board given before the commencement of [section 72](../2007/28-parole-amendment-act-2007.md#DLM411451) of the Parole Amendment Act 2007 or in accordance with that section, whether those conditions were suspended or not.
 
-1985 No 120 [ss 81(1), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [81A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [81B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+1985 No 120 [ss 81(1), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [81A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), 81B
 
 <details><summary>Amendment history</summary>
 
@@ -2623,7 +2645,7 @@ Pre-cd sentences do not have non-parole periods under this Act and, except for t
 
 (5) An extradition offender or an ICC offender or a MACM offender (as defined in [section 93](#DLM139367)) may exercise the rights in this section to review and appeal a record of pre-sentence detention (as recorded on their relevant certificates) in the same way as any other offender may seek a review and appeal against a determination of the record of pre-sentence detention.
 
-1985 No 120 [s 81(1), (4)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [81A(3), (4), (9), (10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [81B(3), (4), (8)–(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+1985 No 120 [s 81(1), (4)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [81A(3), (4), (9), (10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), 81B(3), (4), (8)–(10)
 
 <details><summary>Amendment history</summary>
 
@@ -2654,7 +2676,7 @@ Pre-cd sentences do not have non-parole periods under this Act and, except for t
 - (a) [section 41A](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274447) of the Mutual Assistance in Criminal Matters Act 1992 applies to the offender; and
 - (b) a certificate was obtained under [section 41B](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274450) of the Mutual Assistance in Criminal Matters Act 1992 showing the total period during which the offender was held in custody overseas in relation to a request by a foreign country before the imposition of sentence in New Zealand.
 
-1985 No 120 [ss 81A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [81B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+1985 No 120 [ss 81A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), 81B(1)
 
 <details><summary>Amendment history</summary>
 
@@ -4242,6 +4264,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Parole Amendment Act 2014](../2014/37-parole-amendment-act-2014.md#DLM6054100) (2014 No 37)
 
 Administration of Community Sentences and Orders Act 2013 (2013 No 88): [Part 4](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088261)
 
