@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2014-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 6 December 2014
 
 **Assent:** 27 May 1989
 
@@ -159,7 +159,7 @@ An Act to reform the law relating to children and young persons who are in need 
 - (a) any offence against the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) or against any regulation, rule, or bylaw made under any of those Acts:
 - (b) any offence against any regulation, rule, or bylaw made under any other Act if the offence relates to the use of motor vehicles or parking places or transport stations
 
-**victim** means a person who, through or by means of an offence, suffers physical or emotional harm, or loss of or damage to property; and where an offence results in death, the term includes the members of the immediate family of the deceased
+**victim** has the meaning given in [section 2B](#DLM6361801)
 
 **working day** means a day of the week other than—
 
@@ -236,6 +236,7 @@ but nothing in this subsection shall—
 - Section 2(1) **summary offence**: repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 2(1) **traffic offence**: replaced, on 23 July 2011, by [section 4](../2011/33-children-young-persons-and-their-families-amendment-act-2011.md#DLM3555808) of the Children, Young Persons, and Their Families Amendment Act 2011 (2011 No 33).
 - Section 2(1) **traffic offence** paragraph (a): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
+- Section 2(1) **victim**: replaced, on 6 December 2014, by [section 4](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054007) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
 - Section 2(1) **working day**: replaced, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) **young person**: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -263,6 +264,42 @@ but nothing in this subsection shall—
 <details><summary>Amendment history</summary>
 
 - Section 2A: inserted, on 5 December 2013, by [section 4](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621008) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2013 (2013 No 110).
+
+</details>
+
+<a id="DLM6361801"></a>
+
+#### 2B Meaning of victim
+
+(1) In this Act, **victim** means—
+
+- (a) a person against whom an offence is committed by a child or young person:
+- (b) a person who, through, or by means of, an offence committed by a child or young person, suffers physical injury or loss of, or damage to, property:
+- (c) a parent or guardian of a child or young person who is a victim within the meaning of paragraph (a) or (b), unless that parent or guardian is—
+  - (i) the child or young person charged with the commission of the offence concerned:
+  - (ii) the child or young person against whom a charge in respect of the offence has been proved before a Youth Court:
+- (d) a member of the immediate family of a person who, as a result of an offence committed by a child or young person, dies or is incapable, unless that member is—
+  - (i) the child or young person charged with the commission of the offence concerned:
+  - (ii) the child or young person against whom a charge in respect of the offence has been proved before a Youth Court.
+
+(2) If an offence is committed by a child or young person then, despite subsection (1), **victim** does not include—
+
+- (a) any other person against whom (whether as a principal or party or accessory after the fact or otherwise)—
+  - (i) that offence is proved before a Youth Court; or
+  - (ii) an offence relating to the same incident or series of incidents as that offence is proved before a Youth Court; or
+- (b) any other person who (whether as principal or party or accessory after the fact or otherwise)—
+  - (i) is charged with the commission of, or convicted or found guilty of, that offence; or
+  - (ii) is charged with the commission of, or convicted or found guilty of, an offence relating to the same incident or series of incidents as that offence.
+
+(3) For the purposes of the definition of **victim** in subsection (1),—
+
+**immediate family** and **incapable** have the meanings given in [section 4](../2002/39-victims-rights-act-2002.md#DLM157820) of the Victims' Rights Act 2002
+
+**offence** includes an alleged offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 2B: inserted, on 6 December 2014, by [section 5](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054011) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
 
 </details>
 
@@ -5749,7 +5786,26 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 
 (1C) *\[Expired\]*
 
-(2) The court shall not refuse bail to a child or young person merely because the court considers that the child or young person is in need of care or protection (as defined in [section 14](#DLM149457)).
+(2) If a child or young person appears before the Youth Court charged with the commission of an offence that the Commissioner of Police determines under [section 29A](../2002/39-victims-rights-act-2002.md#DLM6361327) of the Victims' Rights Act 2002 to be a specified offence, then,—
+
+- (a) before the court makes an order under subsection (1), the prosecutor must—
+  - (i) make all reasonable efforts to ascertain the views (if any) each victim has about which of the types of order that may be made under subsection (1) is the most appropriate to be made by the court; and
+  - (ii) inform the court of those views; and
+- (b) after the court has made an order under subsection (1), the Commissioner of Police must inform each victim (whether or not the victim's views have been ascertained under paragraph (a)) of—
+  - (i) the order made by the court; and
+  - (ii) in the case of any order made under subsection (1)(b), any conditions of bail imposed by the court that—
+    - (A) relate to the safety and security of the victim or 1 or more members of the victim's immediate family, or of both; or
+    - (B) require the child or young person not to associate with, or not to contact, the victim or 1 or more members of the victim's immediate family, or both.
+
+(3) Nothing in subsection (2) prevents the court from making an order under subsection (1), even though the court has not been informed of the views of any victim.
+
+(4) The court must not refuse bail to a child or young person merely because the court considers that the child or young person is in need of care or protection (as defined in section 14).
+
+(5) In this section,—
+
+**immediate family** has the meaning given in [section 4](../2002/39-victims-rights-act-2002.md#DLM157820) of the Victims' Rights Act 2002
+
+**specified offence** has the meaning given in [section 29](../2002/39-victims-rights-act-2002.md#DLM157893) of the Victims' Rights Act 2002.
 
 1974 No 72 s 43(6); 1982 No 135 s 10
 
@@ -5761,6 +5817,10 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 - Section 238(1A): expired, on 1 July 2004, by [section 239A](#DLM152958).
 - Section 238(1B): expired, on 1 July 2004, by [section 239A](#DLM152958).
 - Section 238(1C): expired, on 1 July 2004, by [section 239A](#DLM152958).
+- Section 238(2): replaced, on 6 December 2014, by [section 6](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054021) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
+- Section 238(3): inserted, on 6 December 2014, by [section 6](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054021) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
+- Section 238(4): inserted, on 6 December 2014, by [section 6](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054021) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
+- Section 238(5): inserted, on 6 December 2014, by [section 6](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054021) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
 
 </details>
 
@@ -6086,7 +6146,9 @@ in relation to the date on which, and the time and place at which, the conferenc
 - (n) where a community work order made under [section 283(l)](#DLM153436) is in force with respect to the young person, the social worker or person or a representative of the organisation supervising the order:
 - (o) any other person whose attendance at that conference is in accordance with the wishes of the family, whanau, or family group of the child or young person as expressed under [section 250](#DLM152977).
 
-(2) Where, pursuant to subsection (1)(f), any victim of an offence or alleged offence attends a family group conference in person and not by a representative, that person may be accompanied by any reasonable number of persons (being members of his or her family, whanau, or family group or any other persons) who attend the conference for the purpose of providing support to that victim.
+(1A) A person referred to in subsection (1) who does not, for any reason, attend any meeting of a family group conference is not solely by reason of that non-attendance precluded from attending any subsequent meeting of that family group conference, or any meeting of the family group conference reconvened under [section 270](#DLM153415).
+
+(2) If, under subsection (1)(f), a victim of an offence or alleged offence attends a family group conference in person or, as the case may be, by a representative, that victim or representative may be accompanied by any reasonable number of persons (being members of the victim's or representative's family, whanau, or family group, or any other persons) who attend the conference for the purpose only of providing support to that victim or representative.
 
 (3) A person who attends a family group conference pursuant to subsection (2) shall not be a member of the conference.
 
@@ -6105,7 +6167,8 @@ in relation to the date on which, and the time and place at which, the conferenc
 - Section 251(1)(k): replaced, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
 - Section 251(1)(k): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 251(1)(m): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 251(2): replaced, on 8 January 1995, by [section 37](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344629) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 251(1A): inserted, on 6 December 2014, by [section 7(1)](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054026) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
+- Section 251(2): replaced, on 6 December 2014, by [section 7(2)](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054026) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
 - Section 251(3): inserted, on 8 January 1995, by [section 37](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344629) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 251(4): inserted, on 8 January 1995, by [section 37](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344629) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
@@ -8353,7 +8416,7 @@ No young person who has been placed in the custody of the chief executive pursua
 
 <a id="DLM154029"></a>
 
-#### 321 Application of Acts relating to bail, criminal disclosure, criminal procedure, and District Courts
+#### 321 Application of Acts relating to bail, criminal disclosure, criminal procedure, victims' rights, and District Courts
 
 (1) Subject to the provisions of this Act, the provisions set out in [Schedule 1](#DLM155340) shall apply, with such modifications as are indicated in that schedule or are necessary, to Youth Courts and to proceedings in such courts, as the case may require.
 
@@ -8373,6 +8436,7 @@ No young person who has been placed in the custody of the chief executive pursua
 <details><summary>Amendment history</summary>
 
 - Section 321 heading: replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 321 heading: amended, on 6 December 2014, by [section 8](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054028) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
 - Section 321(3): replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 321(5): inserted, on 8 January 1995, by [section 40](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344633) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 321(5): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
@@ -8518,11 +8582,13 @@ Subsections (2) and (3) of [section 324](#DLM154036) shall apply, with all neces
 - (h) any youth justice co-ordinator:
 - (i) any social worker:
 - (j) any lay advocate who appears in support of the child or young person or any parent or guardian or other person having the care of the child or young person:
+- (ja) a victim of the offence or alleged offence, or his or her representative:
+- (jb) any 1 or more support persons (subject to any limitation on numbers imposed by the Judge) for the victim of the offence, or the victim's representative:
 - (k) witnesses:
 - (l) accredited news media reporters:
 - (m) any other person whom the Judge permits to be present.
 
-(2) Any witness shall leave the courtroom if asked to do so by the Judge.
+(2) If, during the hearing, the Judge requests a person of the kind described in paragraph (jb) or (k) to leave the courtroom, that person must do so.
 
 (3) Nothing in this section limits any other power of the court to hear proceedings in private or to exclude any person from the court.
 
@@ -8531,6 +8597,9 @@ Subsections (2) and (3) of [section 324](#DLM154036) shall apply, with all neces
 <details><summary>Amendment history</summary>
 
 - Section 329(1)(c): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 329(1)(ja): inserted, on 6 December 2014, by [section 9(1)](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054029) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
+- Section 329(1)(jb): inserted, on 6 December 2014, by [section 9(1)](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054029) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
+- Section 329(2): replaced, on 6 December 2014, by [section 9(2)](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054029) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
 
 </details>
 
@@ -9938,12 +10007,21 @@ A child or young person who has had his or her mail inspected under [section 384
 
 (4) For the purpose of detaining without warrant any child or young person who leaves or is taken without authority from a residence under this Act, every member of the staff of any such residence shall, if it is administered by the Crown, have the powers conferred on a social worker by subsection (2).
 
+(5) Subsection (6) applies if a young person in respect of whom a supervision with residence order is made under [section 283(n)](#DLM153436)—
+
+- (a) leaves or is taken without authority from a residence; or
+- (b) refuses or neglects to return to a residence.
+
+(6) The chief executive must make all reasonable efforts to notify each victim of the offence committed by the young person that the young person has absconded from the residence.
+
 1974 No 72 s 104; 1977 No 126 s 18(2)
 
 <details><summary>Amendment history</summary>
 
 - Section 385(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 385(3): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 385(5): inserted, on 6 December 2014, by [section 10](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054030) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
+- Section 385(6): inserted, on 6 December 2014, by [section 10](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054030) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
 
 </details>
 
@@ -10160,6 +10238,25 @@ Where a child or young person to whom this section applies dies, the following p
 - Section 395(b)(i): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 395(b)(ii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 395(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
+<a id="DLM6361836"></a>
+
+#### 395A Victims to be notified of deaths
+
+(1) This section applies if—
+
+- (a) a child or young person dies; and
+- (b) at the time of his or her death, the child or young person was—
+  - (i) on remand or the subject of an order under [section 283(n)](#DLM153436) (supervision with residence order); and
+  - (ii) residing in a residence established under [section 364](#DLM154320).
+
+(2) The chief executive must make all reasonable efforts to notify each victim of the offence committed by the child or young person of the death of that child or young person.
+
+<details><summary>Amendment history</summary>
+
+- Section 395A: inserted, on 6 December 2014, by [section 11](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054031) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
 
 </details>
 
@@ -11698,6 +11795,46 @@ The [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/bl
 - (“(1A) Despite anything in subsection (1), if the hearing is adjourned for the purpose of enabling a family group conference to be held under the provisions of the Children, Young Persons, and Their Families Act 1989, the defendant must be excused from attending at the time and place to which the hearing is adjourned if, before that time, the Youth Justice Co-ordinator convening that conference notifies the court, in writing, that the proceedings of that family group conference will not be completed by that time.
 - (“(1B) If, under subsection (1A), the defendant is excused from attending any hearing, and the court adjourns that hearing, the Registrar must notify the defendant of the time and place to which the hearing is adjourned.”
 
+<a id="DLM6361840"></a>
+
+#### 3A
+
+The [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), as follows:
+
+- (a) [sections 7](../2002/39-victims-rights-act-2002.md#DLM157859) and [8](../2002/39-victims-rights-act-2002.md#DLM157860), and, for the purposes of these sections, **victim** also includes—
+  - (i) a person who, through or by means of an offence committed by a child or young person, suffers any form of emotional harm; and
+  - (ii) a parent or guardian of a child or young person who is a victim within the meaning of subparagraph (i), unless that parent or guardian is—
+    - (A) the child or young person charged with the commission of the offence concerned:
+    - (B) the child or young person against whom a charge in respect of the offence has been proved before a Youth Court; and
+  - (iii) a person who has experienced domestic violence; and
+  - (iv) a child or young person residing with a person who falls within subparagraph (iii), not being the child or young person who committed the offence or alleged offence:
+- (b) [section 10](../2002/39-victims-rights-act-2002.md#DLM157862):
+- (c) [section 11](../2002/39-victims-rights-act-2002.md#DLM157864) (except the definition of **services** in subsection (2) does not apply):
+- (d) [section 12](../2002/39-victims-rights-act-2002.md#DLM157866) (except subsections (1)(ca) and (3) do not apply) with the following modifications to subsection (1)(e):
+  - (i) the reference to a conviction is to be read as a reference to a finding of the Youth Court that a charge against a child or young person is proved:
+  - (ii) the reference to a sentence is to be read as a reference to an order made by the Youth Court under [section 283](#DLM153436) of this Act:
+- (e) [section 13](../2002/39-victims-rights-act-2002.md#DLM157868) (except that despite subsection (3), section 12 overrides [section 438](#DLM155054) of this Act):
+- (f) [sections 14 to 16A](../2002/39-victims-rights-act-2002.md#DLM157869):
+- (g) [sections 17AA to 27](../2002/39-victims-rights-act-2002.md#DLM6361317) if the Youth Court is to make an order under [section 283](#DLM153436) of this Act (other than where the Court is to discharge an information under [section 282](#DLM153435) of this Act), so far as they are applicable and with the following modifications:
+  - (i) references to an offender are to be read as references to a child or young person against whom a charge in respect of the offence is proved before a Youth Court:
+  - (ii) references to a conviction are to be read as references to a finding of a Youth Court that a charge against a young person is proved:
+  - (iii) the reference in [section 17(2)](../2002/39-victims-rights-act-2002.md#DLM157874) to paragraph (a)(iii) of the definition of victim in [section 4](../2002/39-victims-rights-act-2002.md#DLM157820) is to be read as a reference to paragraph (c) of the definition of victim in [section 2B](#DLM6361801) of this Act:
+- (h) [section 37](../2002/39-victims-rights-act-2002.md#DLM158522) if, in addition to the requirements of subsection (1) of that section,—
+  - (i) the victim is the victim of a specified offence; and
+  - (ii) the victim has requested the Commissioner of Police to ensure that he or she is given notice under [section 37](../2002/39-victims-rights-act-2002.md#DLM158522); and
+  - (iii) the Commissioner of Police has referred that request to the Director-General of Health and provided the Director-General of Health with the victim's address:
+- (i) [section 38](../2002/39-victims-rights-act-2002.md#DLM158530) if, in addition to the requirements of subsection (1) of that section,—
+  - (i) the victim is the victim of a specified offence; and
+  - (ii) the victim has requested the Commissioner of Police to ensure that he or she is given notice under [section 38](../2002/39-victims-rights-act-2002.md#DLM158530); and
+  - (iii) the Commissioner of Police has referred that request to the Director-General of Health and provided the Director-General of Health with the victim's address:
+- (j) the provisions of [Part 4](../2002/39-victims-rights-act-2002.md#DLM158549), so far as they are applicable, except that the reference to offender in [section 51(1)](../2002/39-victims-rights-act-2002.md#DLM158555) includes a child or young person against whom a charge in respect of the offence has been proved before a Youth Court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 3A: inserted, on 6 December 2014, by [section 12](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054033) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
+
+</details>
+
 <a id="DLM5331479"></a>
 
 #### 4
@@ -11915,6 +12052,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42): [section 6](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110706)
 
 [Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110500) (2014 No 41)
+
+[Children, Young Persons, and Their Families Amendment Act 2014](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054000) (2014 No 36)
 
 [Children, Young Persons, and Their Families Amendment Act (No 2) 2013](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621002) (2013 No 110)
 
