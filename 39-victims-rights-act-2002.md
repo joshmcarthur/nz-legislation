@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Victims' Rights Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2014-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2014-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 June 2014
+**Version as at:** 6 December 2014
 
 **Assent:** 17 October 2002
 
@@ -53,7 +53,11 @@ In this Act, unless the context otherwise requires,—
 
 **accused** or **person accused of the offence**, in relation to a victim, means a person charged (whether as a principal or party or accessory after the fact or otherwise) with the commission of the offence that affected the victim
 
+**address**, in relation to a victim or representative, means the address to which notices may be sent by post or electronic means (including by fax or email) and received by the victim or representative
+
 **child** means a boy or girl under the age of 14 years
+
+**domestic violence** has the meaning given in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
 
 **facility** has the same meaning as in [section 9](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225181) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003; and includes a secure facility within the meaning of that section
 
@@ -91,12 +95,19 @@ In this Act, unless the context otherwise requires,—
 **offender**, in relation to a victim,—
 
 - (a) means a person convicted of the crime or offence that affected the victim; and
-- (b) in [sections 17 to 27](#DLM157874) (which relate to victim impact statements), includes a person found guilty of, or who pleads guilty to, that crime or offence
+- (b) in [section 9](#DLM157861) (which relates to meetings requested by victims) and [sections 17AA to 27](#DLM6361317) (which relate to victim impact statements), includes a person found guilty of, or who pleads guilty to, that crime or offence
+
+**representative** means a person appointed under [section 40](#DLM158534)
+
+**Secretary** means the Secretary for Justice
+
+**specified offence** has the meaning given in [section 29](#DLM157893)
 
 **support person**, in relation to a victim, means—
 
 - (a) a spouse, civil union partner, or de facto partner of the victim:
 - (b) a parent or another close relative or a legal guardian of the victim:
+- (ba) a person whom the victim nominates by notice in writing as his or her support person (not being a person accused of the offence, or the offender):
 - (c) a Social Worker (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989) if—
   - (i) the victim is a child or young person who is in the custody or under the guardianship or in the care of the chief executive or another person under that Act; or
   - (ii) the victim is a child who is not married or in a civil union and who is placed under the guardianship of the court by an order under [section 31(1)(a)](../2004/90-care-of-children-act-2004.md#DLM317453) of the Care of Children Act 2004, and the Social Worker is appointed the agent of the court by an order under section 31(1)(b) or [section 33(1)(c)(ii)](../2004/90-care-of-children-act-2004.md#DLM317458) of that Act:
@@ -115,9 +126,13 @@ In this Act, unless the context otherwise requires,—
 - (b) for the purposes only of [sections 7](#DLM157859) and [8](#DLM157860), includes—
   - (i) a person who, through, or by means of, an offence committed by another person, suffers any form of emotional harm; and
   - (ii) a parent or legal guardian of a child, or of a young person, who falls within subparagraph (i), unless that parent or guardian is charged with the commission of, or convicted or found guilty of, or pleads guilty to, the offence concerned; and
+  - (iii) a person who has experienced domestic violence; and
+  - (iv) a child or young person residing with a person who falls within subparagraph (iii); and
 - (c) despite paragraphs (a) and (b), if an offence is committed by a person, does not include another person charged (whether as a principal or party or accessory after the fact or otherwise) with the commission of, or convicted or found guilty of, or who pleads guilty to,—
   - (i) that offence; or
   - (ii) an offence relating to the same incident or series of incidents as that crime or offence
+
+**victim of a specified offence** means a victim of an offence that the Commissioner of Police determines, under [section 29A](#DLM6361327), is a specified offence
 
 **young person** means a boy or girl of or over the age of 14 years but under 17 years; but does not include a person who is or has been married or in a civil union.
 
@@ -125,12 +140,22 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **address**: inserted, on 6 December 2014, by [section 4(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 **domestic violence**: inserted, on 6 December 2014, by [section 4(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 **facility**: inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 4 **immediate family** paragraph (b): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 4 **offender** paragraph (b): replaced, on 6 December 2014, by [section 4(2)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 **representative**: inserted, on 6 December 2014, by [section 4(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 **Secretary**: inserted, on 6 December 2014, by [section 4(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 **specified offence**: inserted, on 6 December 2014, by [section 4(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 **support person** paragraph (a): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 4 **support person** paragraph (ba): inserted, on 6 December 2014, by [section 4(3)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 **support person** paragraph (c)(ii): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 4 **support person** paragraph (c)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 4 **victim** paragraph (b)(iii): inserted, on 6 December 2014, by [section 4(4)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 **victim** paragraph (b)(iv): inserted, on 6 December 2014, by [section 4(4)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 **victim of a specified offence**: inserted, on 6 December 2014, by [section 4(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 **young person**: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -171,7 +196,7 @@ This Act binds the Crown.
 
 #### 7 Treatment
 
-Any person who deals with a victim (for example, a judicial officer, lawyer, member of court staff, Police employee, or other official) should—
+Any person who deals with a victim (for example, a judicial officer, lawyer, member of court staff, Police employee, probation officer, or member of the New Zealand Parole Board) should—
 
 - (a) treat the victim with courtesy and compassion; and
 - (b) respect the victim's dignity and privacy.
@@ -180,6 +205,7 @@ Any person who deals with a victim (for example, a judicial officer, lawyer, mem
 
 <details><summary>Amendment history</summary>
 
+- Section 7: amended, on 6 December 2014, by [section 5](../2014/35-victims-rights-amendment-act-2014.md#DLM3942631) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 7: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -194,15 +220,17 @@ A victim or member of a victim's family who has welfare, health, counselling, me
 
 <a id="DLM157861"></a>
 
-#### 9 Meetings to resolve issues relating to offence
+#### 9 Restorative justice meetings to resolve issues relating to offence
 
-(1) If a suitable person is available to arrange and facilitate a meeting between a victim and an offender to resolve issues relating to the offence, a judicial officer, lawyer for an offender, member of court staff, probation officer, or prosecutor should, if he or she is satisfied of the matters stated in subsection (2), encourage the holding of a meeting of that kind.
+(1) This section applies if a victim requests to meet with the offender to resolve issues relating to the offence.
 
-(2) The matters are—
+(2) A member of court staff, a Police employee, or, if appropriate, a probation officer must, if satisfied that the necessary resources are available, refer the request to a suitable person who is available to arrange and facilitate a restorative justice meeting.
 
-- (a) that the victim and offender agree to the holding of a meeting of that kind; and
-- (b) that the resources required for a meeting of that kind to be arranged, facilitated, and held, are available; and
-- (c) that the holding of a meeting of that kind is otherwise practicable, and is in all the circumstances appropriate.
+<details><summary>Amendment history</summary>
+
+- Section 9: replaced, on 6 December 2014, by [section 6](../2014/35-victims-rights-amendment-act-2014.md#DLM3942632) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
 
 <a id="DLM157862"></a>
 
@@ -220,21 +248,24 @@ A victim or member of a victim's family who has welfare, health, counselling, me
 
 (1) A victim must, as soon as practicable after the victim comes into contact with an agency, be given information by the personnel of the agency about programmes, remedies, or services available to the victim through the agency.
 
-(2) In this section, **agency** means—
+(2) In this section,—
+
+**agency** means—
 
 - (a) the Accident Compensation Corporation:
-- (b) the Department of Child, Youth and Family Services:
-- (c) the Ministry of Justice:
-- (d) the Ministry of Social Development:
-- (e) a DHB (as defined in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000):
-- (f) the New Zealand Police.
+- (b) a DHB (as defined in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000):
+- (c) the Department of Corrections:
+- (d) the Ministry of Justice:
+- (e) the Ministry of Social Development:
+- (f) the New Zealand Police
+
+**services** includes participation in restorative justice processes.
 
 (3) Nothing in this section prevents information of a kind that, under this section, must be given to a victim of an offence, from also being given to any other person (for example, to a person who was disadvantaged by the offence).
 
 <details><summary>Amendment history</summary>
 
-- Section 11(2)(c): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 11(2)(d): amended (with effect on 1 October 2001), on 1 August 2003, pursuant to [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 11(2): replaced, on 6 December 2014, by [section 7](../2014/35-victims-rights-amendment-act-2014.md#DLM3942634) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 
 </details>
 
@@ -247,11 +278,14 @@ A victim or member of a victim's family who has welfare, health, counselling, me
 - (a) the progress of the investigation of the offence:
 - (b) the charges laid or reasons for not laying charges, and all changes to the charges laid:
 - (c) the victim's role as a witness in the prosecution of the offence:
+- (ca) the possibility (if any) of the court making an order prohibiting the publication of identifying information about the victim, and the steps that the victim may take in relation to the making of that order:
 - (d) the date and place of each event listed in subsection (2):
-- (e) every final disposition of all proceedings (at first instance or on appeal (if any)) relating to the offence, for example—
-  - (i) any convictions or pleas of guilty entered, and sentences imposed, in relation to the offence; or
-  - (ii) any acquittal or deemed acquittal or finding that the charge was not proved; but not
-  - (iii) whether the accused or offender is granted bail.
+- (e) the outcome of the prosecution of the offence (and of any proceedings on appeal), for example—
+  - (i) any plea of guilty or conviction entered, and sentence imposed or substituted; or
+  - (ii) any finding that an accused is unfit to stand trial; or
+  - (iii) any finding that the charge was not proved; or
+  - (iv) any acquittal or deemed acquittal; or
+  - (v) any grant of free pardon.
 
 (2) The events referred to in subsection (1)(d) are—
 
@@ -259,7 +293,8 @@ A victim or member of a victim's family who has welfare, health, counselling, me
 - (b) any preliminary hearing relating to the offence:
 - (c) any trial relating to the offence:
 - (d) any hearings set down for sentencing for the offence:
-- (e) any hearings of appeals (if any) against conviction of the offence, or against the sentence imposed, or to be imposed, for the offence, or both.
+- (e) any hearings of appeals (if any) against conviction of the offence, or against the sentence imposed, or to be imposed, for the offence, or both:
+- (f) any hearing of a question of conviction or sentence referred by the Governor-General under [section 406(a)](../1961/43-crimes-act-1961.md#DLM332183) of the Crimes Act 1961 and any hearing of an appeal against the determination of that question.
 
 (3) Nothing in this section prevents information of a kind that, under this section, must be given to a victim of an offence, from also being given to any other person (for example, to a person who was disadvantaged by the offence).
 
@@ -269,7 +304,10 @@ A victim or member of a victim's family who has welfare, health, counselling, me
 
 <details><summary>Amendment history</summary>
 
+- Section 12(1)(ca): inserted, on 6 December 2014, by [section 8(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942639) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 12(1)(e): replaced, on 6 December 2014, by [section 8(2)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942639) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 12(2)(c): amended, on 1 July 2013, by [section 8](../2011/95-victims-rights-amendment-act-2011.md#DLM4059513) of the Victims' Rights Amendment Act 2011 (2011 No 95).
+- Section 12(2)(f): inserted, on 6 December 2014, by [section 8(3)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942639) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 12(4): amended, on 1 July 2013, by [section 8](../2011/95-victims-rights-amendment-act-2011.md#DLM4059513) of the Victims' Rights Amendment Act 2011 (2011 No 95).
 
 </details>
@@ -291,7 +329,15 @@ A victim or member of a victim's family who has welfare, health, counselling, me
 Information required to be given under [section 11](#DLM157864) or [section 12](#DLM157866) may be given to a support person of a victim if the victim—
 
 - (a) cannot receive it; or
-- (b) is not, or may not be, capable alone of understanding it.
+- (b) is not, or may not be, capable alone of understanding it; or
+- (c) has, in writing, nominated that support person to receive it and given a current address for that support person.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(b): amended, on 6 December 2014, by [section 9](../2014/35-victims-rights-amendment-act-2014.md#DLM3942640) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 14(c): inserted, on 6 December 2014, by [section 9](../2014/35-victims-rights-amendment-act-2014.md#DLM3942640) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
 
 ### Privacy of victims
 
@@ -305,9 +351,9 @@ Information required to be given under [section 11](#DLM157864) or [section 12](
 
 <a id="DLM157872"></a>
 
-#### 16 Restriction on giving victim's precise address in evidence or information provided to court
+#### 16 Restriction on disclosing victim's contact details in evidence or information provided to court
 
-(1) This section applies to information (the **information**) that identifies, or that may lead to the identification of, the address of the place where the victim lives (for example, his or her postal address, email address, fax number, or phone number).
+(1) This section applies to information (the **information**) that discloses, or that may lead to the disclosure of, a victim's contact details.
 
 (2) The information may be given in evidence or in information provided to a court only with the leave of the judicial officer.
 
@@ -316,7 +362,25 @@ Information required to be given under [section 11](#DLM157864) or [section 12](
 - (a) that the information is directly relevant to the facts in issue in the proceedings; and
 - (b) that the evidential value of the information (if any) outweighs any prejudice to the victim's interests, or any harm to the victim, that is likely to be caused by the giving of the information.
 
+(4) In this section, **contact details** means any 1 or more of the following:
+
+- (a) residential address:
+- (b) postal address:
+- (c) email address:
+- (d) home telephone number:
+- (e) business telephone number:
+- (f) mobile telephone number:
+- (g) fax number.
+
 1987 No 173 s 9
+
+<details><summary>Amendment history</summary>
+
+- Section 16 heading: replaced, on 6 December 2014, by [section 10(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942641) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 16(1): replaced, on 6 December 2014, by [section 10(2)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942641) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 16(4): inserted, on 6 December 2014, by [section 10(3)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942641) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
 
 <a id="DLM1404700"></a>
 
@@ -332,19 +396,67 @@ Nothing in [section 16](#DLM157872) applies to a criminal proceeding if it is ne
 
 ### Victim impact statements
 
+<a id="DLM6361317"></a>
+
+#### 17AA Victim impact statement defined
+
+(1) In [sections 17AB to 27](#DLM6361320), **victim impact statement**—
+
+- (a) means information that—
+  - (i) is ascertained under [section 17](#DLM157874) from—
+    - (A) a victim; or
+    - (B) a person who, under [section 20](#DLM157878), is treated as a victim; and
+  - (ii) is to be, or has been, submitted—
+    - (A) under [section 21AA](#DLM6361323), on request, to a judicial officer for the purpose of giving the accused a sentence indication:
+    - (B) under [section 21](#DLM157879) to the judicial officer sentencing the offender; and
+- (b) includes any recording, summary, transcript, or other copy of that information.
+
+(2) In this section, **information** may include any photographs, drawings, or other visual representations provided by the victim.
+
+<details><summary>Amendment history</summary>
+
+- Section 17AA: inserted, on 6 December 2014, by [section 11](../2014/35-victims-rights-amendment-act-2014.md#DLM3942642) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+<a id="DLM6361320"></a>
+
+#### 17AB Purpose of victim impact statements
+
+The purpose of a victim impact statement is to—
+
+- (a) enable the victim to provide information to the court about the effects of the offending; and
+- (b) assist the court in understanding the victim's views about the offending; and
+- (c) inform the offender about the impact of the offending from the victim's perspective.
+
+<details><summary>Amendment history</summary>
+
+- Section 17AB: inserted, on 6 December 2014, by [section 11](../2014/35-victims-rights-amendment-act-2014.md#DLM3942642) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
 <a id="DLM157874"></a>
 
-#### 17 Victim impact statements in sentencing of offender
+#### 17 Information to be ascertained from victim
 
-(1) The prosecutor must make all reasonable efforts to ensure that information is ascertained from the victim, for submission under [section 21](#DLM157879) to the judicial officer sentencing the offender, about the following matters:
+(1) The prosecutor must make all reasonable efforts to ensure that information about the matters specified in subsection (2) is ascertained from the victim.
+
+(2) The matters referred to in subsection (1) are—
 
 - (a) any physical injury or emotional harm suffered by the victim through, or by means of, the offence; and
 - (b) any loss of, or damage to, property suffered by the victim through, or by means of, the offence; and
-- (c) any other effects of the offence on the victim.
+- (c) any other effects of the offence on the victim; and
+- (d) any other matter consistent with the purpose of victim impact statements set out in [section 17AB](#DLM6361320).
 
-(2) When a person is a victim because of paragraph (a)(iii) of the definition of that term in [section 4](#DLM157820), then a reference in subsection (1)(a) to (c) of this section to “the victim” includes a reference to the child or young person concerned.
+(3) If a person is a victim in terms of paragraph (a)(iii) of the definition of **victim** in [section 4](#DLM157820), then a reference in subsection (2)(a) to (c) of this section to the victim includes a reference to the child or young person concerned.
 
-1987 No 173 s 8(1)
+(4) If a person is a victim in terms of paragraph (a)(iv) of the definition of **victim** in [section 4](#DLM157820) because a member of that person's immediate family is incapable, then a reference in subsection (2)(a) to (c) of this section to the victim includes a reference to the incapable person concerned.
+
+<details><summary>Amendment history</summary>
+
+- Section 17: replaced, on 6 December 2014, by [section 12](../2014/35-victims-rights-amendment-act-2014.md#DLM3942647) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
 
 <a id="DLM157876"></a>
 
@@ -353,15 +465,16 @@ Nothing in [section 16](#DLM157872) applies to a criminal proceeding if it is ne
 The prosecutor must make all reasonable efforts to ensure, before information is ascertained from a victim under [section 17](#DLM157874),—
 
 - (a) that the victim is informed—
-  - (i) that the information is being ascertained for submission to the judicial officer sentencing the offender and may be used by a judicial officer for the purpose of giving the accused a sentence indication; and
+  - (i) that the information is being ascertained for a victim impact statement; and
   - (ii) that the victim must ensure that any information that he or she gives is true; and
   - (iii) that the information must be recorded, and may be verified in the way stated in [section 19(3) or (4)](#DLM157877); and
-- (b) that the victim is informed about who may properly see or make or keep copies of the information ascertained, and about the orders, directions, and conditions, relating to disclosure and distribution of it, that may be made under [sections 24(3)(b)](#DLM157884), [25](#DLM157886), and [27](#DLM157888); and
+- (b) that the victim is informed about who may properly see or make or keep copies of the victim impact statement, and about the orders, directions, and conditions, relating to disclosure and distribution of it, that may be made under [sections 24(3)(b)](#DLM157884), [25](#DLM157886), and [27](#DLM157888); and
 - (c) that any views the victim has on whether the prosecutor should apply for orders, directions, or conditions of that kind, are ascertained.
 
 <details><summary>Amendment history</summary>
 
-- Section 18(a)(i): amended, on 5 March 2012, by [section 4](../2011/95-victims-rights-amendment-act-2011.md#DLM4059508) of the Victims' Rights Amendment Act 2011 (2011 No 95).
+- Section 18(a)(i): replaced, on 6 December 2014, by [section 13(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942650) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 18(b): amended, on 6 December 2014, by [section 13(2)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942650) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 
 </details>
 
@@ -369,7 +482,7 @@ The prosecutor must make all reasonable efforts to ensure, before information is
 
 #### 19 Form and verification of information ascertained
 
-(1) Information ascertained from a victim under [section 17](#DLM157874) must be put into writing or recorded in another way (for example, on audiotape or videotape), unless the victim objects to it being submitted to the judicial officer sentencing the offender.
+(1) Information ascertained from a victim under [section 17](#DLM157874) must be put into writing or recorded in another way (for example, on audiotape or videotape), unless the victim objects to it being included in the victim impact statement.
 
 (2) Information recorded under subsection (1) may be verified—
 
@@ -378,21 +491,20 @@ The prosecutor must make all reasonable efforts to ensure, before information is
 
 (3) The information may be verified by being submitted to the victim for signature or other approval, and signed or otherwise approved by the victim, after the prosecutor, or some other person on behalf of the prosecutor, has added to it statements—
 
-- (a) that the victim gave the information knowing that it was for submission to the judicial officer sentencing the offender and might be used by a judicial officer for the purpose of giving the accused a sentence indication, and knowing that he or she was required to ensure that any information that he or she gave is true; and
+- (a) that the victim gave the information knowing that it was to be included in a victim impact statement, and knowing that he or she was required to ensure that any information that he or she gave is true; and
 - (b) that the information is true to the best of the victim's knowledge and belief.
 
 (4) The information may also be verified by being signed or otherwise approved by the prosecutor, or some other person on behalf of the prosecutor, after the prosecutor or other person has added to it statements that he or she—
 
-- (a) advised the victim that—
-  - (i) it was for submission to the judicial officer sentencing the offender; and
-  - (ii) it might also be used by a judicial officer for the purpose of giving the accused a sentence indication; and
+- (a) advised the victim that the information was to be included in a victim impact statement; and
 - (ab) advised the victim that he or she was required to ensure that any information that he or she gave is true; and
 - (b) read it or replayed it or submitted it in another way to the victim, and is satisfied that the victim approves of it.
 
 <details><summary>Amendment history</summary>
 
-- Section 19(3)(a): amended, on 5 March 2012, by [section 5(1)](../2011/95-victims-rights-amendment-act-2011.md#DLM4059509) of the Victims' Rights Amendment Act 2011 (2011 No 95).
-- Section 19(4)(a): replaced, on 5 March 2012, by [section 5(2)](../2011/95-victims-rights-amendment-act-2011.md#DLM4059509) of the Victims' Rights Amendment Act 2011 (2011 No 95).
+- Section 19(1): amended, on 6 December 2014, by [section 14(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942651) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 19(3)(a): replaced, on 6 December 2014, by [section 14(2)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942651) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 19(4)(a): replaced, on 6 December 2014, by [section 14(3)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942651) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 19(4)(ab): inserted, on 5 March 2012, by [section 5(2)](../2011/95-victims-rights-amendment-act-2011.md#DLM4059509) of the Victims' Rights Amendment Act 2011 (2011 No 95).
 
 </details>
@@ -409,41 +521,107 @@ The prosecutor must make all reasonable efforts to ensure, before information is
 
 (2) If the prosecutor decides under subsection (1) to treat a person as a victim of an offence, the person must be treated for the purposes of [sections 17 to 19](#DLM157874) and [sections 21 to 27](#DLM157879) as if he or she were a victim of the offence.
 
+<a id="DLM6361323"></a>
+
+#### 21AA Victim impact statement may be used for purpose of sentence indication
+
+(1) If requested by a court giving a sentence indication under [section 61](../2011/81-criminal-procedure-act-2011.md#DLM3360116) of the Criminal Procedure Act 2011, the prosecutor must submit to a judicial officer any victim impact statement that has been prepared in relation to the offence.
+
+(2) A victim impact statement must be submitted under subsection (1) in the form in which it was recorded under [section 19](#DLM157877) unless the judicial officer directs otherwise.
+
+(3) For the purposes of subsection (1), it does not matter that the victim impact statement was prepared before this section came into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 21AA: inserted, on 6 December 2014, by [section 15](../2014/35-victims-rights-amendment-act-2014.md#DLM3942652) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
 <a id="DLM157879"></a>
 
-#### 21 Information ascertained to be submitted to judicial officer
+#### 21 Victim impact statement to be submitted to judicial officer
 
-(1) Information recorded under [section 19(1)](#DLM157877) must be submitted to the judicial officer sentencing the offender. However, if the information was ascertained from a person treated as a victim, under [section 20](#DLM157878), it may be submitted only with the leave of the judicial officer.
+(1) If a victim impact statement has been prepared, the victim impact statement must be submitted by the prosecutor—
 
-(2) The information must be submitted by the prosecutor and in the form in which it was recorded under [section 19(1)](#DLM157877), unless—
+- (a) to the judicial officer sentencing the offender; and
+- (b) in the form in which it was recorded under [section 19](#DLM157877) unless the judicial officer directs otherwise.
 
-- (a) the judicial officer, on a request made by the prosecutor for the purpose, permits all or part of it to be submitted instead by the prosecutor reading it, replaying it, or submitting it in another way:
-- (b) a request is made by, or on behalf of, the victim, that all or part of it be submitted instead by the victim, or by 1 person named by the victim, reading all or part of it, and the judicial officer does not direct otherwise.
+(2) Despite subsection (1), a victim impact statement containing information ascertained from a person treated as a victim under [section 20](#DLM157878) may only be submitted with the leave of the judicial officer.
 
-(3) In determining the weight (if any) to give to the information, the judicial officer must have regard to whether or not it was verified in the way stated in [section 19(3) or (4)](#DLM157877).
+<details><summary>Amendment history</summary>
 
-1987 No 173 s 8(2), (4)
+- Section 21: replaced, on 6 December 2014, by [section 15](../2014/35-victims-rights-amendment-act-2014.md#DLM3942652) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
 
 <a id="DLM4342203"></a>
 
 #### 21A Victim impact statement may be used for purpose of sentence indication
 
-A victim impact statement within the meaning of [section 22](#DLM157880) of this Act may be submitted to a judicial officer for the purpose of giving a sentence indication under [section 61](../2011/81-criminal-procedure-act-2011.md#DLM3360116) of the Criminal Procedure Act 2011.
-
 <details><summary>Amendment history</summary>
 
-- Section 21A: inserted, on 5 March 2012, by [section 6](../2011/95-victims-rights-amendment-act-2011.md#DLM4059510) of the Victims' Rights Amendment Act 2011 (2011 No 95).
+- Section 21A: repealed, on 6 December 2014, by [section 15](../2014/35-victims-rights-amendment-act-2014.md#DLM3942652) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM157880"></a>
 
-#### 22 Victim impact statement defined
+#### 22 Victim impact statement may be read to court
 
-In [sections 23 to 27](#DLM157883), **victim impact statement**—
+(1) A victim may make a request to the judicial officer sentencing the offender to have all or any part of a victim impact statement submitted under [section 21](#DLM157879) read to the court by—
 
-- (a) means information prepared for submission to, or submitted to, a judicial officer, under [sections 17 to 21](#DLM157874); and
-- (b) includes any recording, summary, transcript, or other copy of information of that kind.
+- (a) the victim; or
+- (b) the prosecutor; or
+- (c) a person nominated by the victim, not being an accused or offender in relation to—
+  - (i) the offence; or
+  - (ii) another offence arising from the same incident or series of incidents as the offence.
+
+(2) A judicial officer—
+
+- (a) must agree to a request made under subsection (1) by a victim of a specified offence unless the judicial officer considers it inappropriate to do so because of—
+  - (i) the number of requests made under subsection (1):
+  - (ii) the age and maturity of the offender:
+  - (iii) the content of the victim impact statement being inconsistent with the purpose of victim impact statements set out in [section 17AB](#DLM6361320):
+  - (iv) concern about the risk of serious disruption to the proceedings or a risk to the safety of any person:
+- (b) may agree to a request made under subsection (1) by a victim of an offence of any other kind.
+
+(3) The reading of all or any part of a victim impact statement to the court may be subject to any time limit that the judicial officer considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 22: replaced, on 6 December 2014, by [section 15](../2014/35-victims-rights-amendment-act-2014.md#DLM3942652) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+<a id="DLM6361324"></a>
+
+#### 22A Victim impact statement may be presented to court in some other manner
+
+The judicial officer sentencing the offender may, at the request of the prosecutor, agree that all or any part of a victim impact statement submitted under [section 21](#DLM157879) be presented to the court in any manner other than by reading it (for example, if the information ascertained from a victim is recorded on an audiotape, by playing that audiotape).
+
+<details><summary>Amendment history</summary>
+
+- Section 22A: inserted, on 6 December 2014, by [section 15](../2014/35-victims-rights-amendment-act-2014.md#DLM3942652) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+<a id="DLM6361325"></a>
+
+#### 22B Weight to be given to victim impact statement
+
+In determining the weight to give to a victim impact statement, the judicial officer to whom the statement has been submitted must have regard to the following matters:
+
+- (a) whether the statement is verified in the way stated in [section 19(3) or (4)](#DLM157877); and
+- (b) if the statement is verified, the date of the verification; and
+- (c) any other matters that the judicial officer considers may properly be taken into account.
+
+<details><summary>Amendment history</summary>
+
+- Section 22B: inserted, on 6 December 2014, by [section 15](../2014/35-victims-rights-amendment-act-2014.md#DLM3942652) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
 
 <a id="DLM157883"></a>
 
@@ -542,68 +720,188 @@ A judicial officer must not take into account in sentencing the offender a part 
 
 ## Part 3 Provisions relating to rights of victims of certain offences
 
-### Sections 30 to 48 apply only to victims of certain offences
+### Sections 30 to 48 apply only to victims of specified offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 6 December 2014, by [section 16](../2014/35-victims-rights-amendment-act-2014.md#DLM3942657) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
 
 <a id="DLM157893"></a>
 
-#### 29 Application of sections 30 to 48
+#### 29 Specified offence defined
 
-[Sections 30 to 48](#DLM157895) apply to a victim only if the offence is—
+In this Act, a **specified offence** is—
 
-- (a) one of sexual violation or other serious assault; or
-- (b) one that resulted in serious injury to a person, in the death of a person, or in a person being incapable; or
-- (c) one of another kind, and that has led to the victim having ongoing fears on reasonable grounds—
+- (a) an offence of a sexual nature specified in—
+  - (i) [Part 7](../1961/43-crimes-act-1961.md#DLM329034) of the Crimes Act 1961, excluding the offences in [sections 143](../1961/43-crimes-act-1961.md#DLM329260) and [144](../1961/43-crimes-act-1961.md#DLM329261); or
+  - (ii) [sections 216H to 216J](../1961/43-crimes-act-1961.md#DLM329855) of the Crimes Act 1961; or
+- (b) an offence of serious assault that does not come within paragraph (a); or
+- (c) an offence that has resulted in serious injury to a person, in the death of a person, or in a person becoming incapable; or
+- (d) an offence of another kind, and that has led to the victim having ongoing fears, on reasonable grounds,—
   - (i) for his or her physical safety or security; or
   - (ii) for the physical safety or security of 1 or more members of his or her immediate family.
 
+<details><summary>Amendment history</summary>
+
+- Section 29: replaced, on 6 December 2014, by [section 16](../2014/35-victims-rights-amendment-act-2014.md#DLM3942657) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+<a id="DLM6361327"></a>
+
+#### 29A Commissioner of Police to determine whether offence affecting victim is specified offence
+
+As soon as practicable after a victim comes into contact with the New Zealand Police, the Commissioner of Police must determine whether the offence that affected the victim is a specified offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 29A: inserted, on 6 December 2014, by [section 16](../2014/35-victims-rights-amendment-act-2014.md#DLM3942657) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
 ### Victim's views about release on bail of accused or offender
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 6 December 2014, by [section 16](../2014/35-victims-rights-amendment-act-2014.md#DLM3942657) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
 
 <a id="DLM157895"></a>
 
 #### 30 Victim's views about release on bail of accused or offender
 
-If a person accused of the offence or, as the case requires, the offender, applies to a court for release on bail, the prosecutor must determine whether or not this section applies to a victim in accordance with [section 29](#DLM157893) and, if it does,—
+(1) This section applies if—
 
-- (a) must make all reasonable efforts to ensure that any views the victim has about the release on bail of the person accused of the offence or, as the case requires, the offender, are ascertained; and
-- (b) must inform the court of any views ascertained under paragraph (a).
+- (a) the victim is the victim of a specified offence; and
+- (b) the person accused of the offence or, as the case requires, the offender, applies to a court for release on bail.
 
-1987 No 173 s 10
+(2) If this section applies, the prosecutor must—
 
-### Sections 32 to 38 and 47 apply only to victim who asked for notice and gave his or her current address
-
-<a id="DLM157897"></a>
-
-#### 31 Application of sections 32 to 38 and 47
-
-[Sections 32 to 38](#DLM157899) and [47](#DLM158546) apply to a victim to whom this section applies only if the victim has—
-
-- (a) asked the New Zealand Police to ensure that he or she—
-  - (i) is given notice under [sections 34 to 38](#DLM158512); and
-  - (ii) is given or supplied with notice or advice of matters or decisions or directions, and copies of orders and conditions, to be given or supplied to victims under [sections 41](10-parole-act-2002.md#DLM138832), [43](10-parole-act-2002.md#DLM138835), [45](10-parole-act-2002.md#DLM138845), [50](10-parole-act-2002.md#DLM138850), and [58](10-parole-act-2002.md#DLM138876) (and any other relevant provisions) of the Parole Act 2002; and
-- (b) given his or her current address (for example, a postal address, email address, fax number, or telephone number) to the New Zealand Police, at the same time as requesting the notice or advice and copies under paragraph (a); and
-- (c) advised the people who would give or supply the notice or advice and copies of any changes to that address, before the time at which the notice or advice is, or the copies are, to be given or supplied.
-
-### Duties of Police in relation to notice under sections 34 to 39
-
-<a id="DLM157899"></a>
-
-#### 32 Police to give information about right to ask for notice and appointment of representative
-
-(1) As soon as practicable after a victim comes into contact with the New Zealand Police, the Commissioner of Police must determine whether or not this section applies to the victim in accordance with [section 29](#DLM157893) and, if it does,—
-
-- (a) must make all reasonable efforts to inform the victim that he or she has the right to ask to be given notice under [sections 34 to 38](#DLM158512) and that, if he or she asks to be given notice of that kind and gives the New Zealand Police his or her current address, then he or she may also be given notice under [section 39](#DLM158532) of this Act, or under [section 20](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351447) of the Prisoners' and Victims' Claims Act 2005; and
-- (b) must, in the circumstances stated in subsection (2), make all reasonable efforts to inform a support person of the victim that a representative of the victim may be appointed under [section 42](#DLM158538).
-
-(2) The circumstances referred to in subsection (1)(b) are that the Commissioner knows, or ought reasonably to know, that the victim is not, or may not be, capable alone of—
-
-- (a) asking for, receiving, or understanding, notice under any of [sections 34 to 39](#DLM158512); and
-- (b) appointing a representative under [section 40](#DLM158534).
-
-(3) Subsection (1)(b) does not limit subsection (1)(a).
+- (a) make all reasonable efforts to ascertain any views the victim has about the accused, or, as the case requires, the offender, being released on bail; and
+- (b) inform the court of any views ascertained under paragraph (a).
 
 <details><summary>Amendment history</summary>
 
-- Section 32(1)(a): amended, on 4 June 2005, by section 76 of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
+- Section 30: replaced, on 6 December 2014, by [section 16](../2014/35-victims-rights-amendment-act-2014.md#DLM3942657) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+### Duties in relation to informing victims about receiving notices under sections 34 to 39
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 6 December 2014, by [section 16](../2014/35-victims-rights-amendment-act-2014.md#DLM3942657) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+<a id="DLM157897"></a>
+
+#### 31 Police to give victims of specified offences information about right to ask for notice and to appoint representative
+
+(1) This section applies in respect of a victim of a specified offence.
+
+(2) The Commissioner of Police must, as soon as practicable,—
+
+- (a) inform the victim of the matters required by subsections (3) to (5); and
+- (b) inform a support person of the victim of the matters required by subsection (6).
+
+(3) The Commissioner of Police must inform the victim that the victim has the right to ask to be given any notice under [sections 34 to 38](#DLM158512) and that, if he or she asks to be given such notices, then the victim must at the same time give to the New Zealand Police his or her address in accordance with [section 32B(1)(c)(i)](#DLM6361330).
+
+(4) The Commissioner of Police must inform the victim that if the victim asks to be given any notice under [sections 34 to 38](#DLM158512) and gives the New Zealand Police his or her address, then the victim may also be given notice under the following provisions:
+
+- (a) [section 39](#DLM158532):
+- (b) [section 20](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351447) of the Prisoners' and Victims' Claims Act 2005.
+
+(5) The Commissioner of Police must inform the victim that—
+
+- (a) the victim may appoint a representative under [section 40](#DLM158534) to request and receive on his or her behalf any notice given under [sections 34 to 39](#DLM158512); and
+- (b) if the victim appoints a representative, the victim or his or her representative must give to the New Zealand Police the name and address of the representative in accordance with [section 32B(1)(c)(ii)](#DLM6361330).
+
+(6) If the Commissioner of Police knows, or ought reasonably to know, that the victim is not, or may not be, capable alone of doing any of the following, the Commissioner must inform a support person of the victim that a representative of the victim may be appointed under [section 42](#DLM158538):
+
+- (a) asking for, receiving, or understanding a notice under any of [sections 34 to 39](#DLM158512); and
+- (b) appointing a representative under [section 40](#DLM158534).
+
+(7) Subsection (6) does not limit subsections (3) to (5).
+
+<details><summary>Amendment history</summary>
+
+- Section 31: replaced, on 6 December 2014, by [section 16](../2014/35-victims-rights-amendment-act-2014.md#DLM3942657) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+<a id="DLM157899"></a>
+
+#### 32 Police to give Secretary information about victims of specified offences
+
+As soon as practicable after determining that the offence that affected the victim is a specified offence, the Commissioner of Police must give to the Secretary the following information:
+
+- (a) the name of—
+  - (i) the victim; and
+  - (ii) the victim's representative (if any); and
+- (b) the address of—
+  - (i) the victim; or
+  - (ii) the victim's representative.
+
+<details><summary>Amendment history</summary>
+
+- Section 32: replaced, on 6 December 2014, by [section 16](../2014/35-victims-rights-amendment-act-2014.md#DLM3942657) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+<a id="DLM6361328"></a>
+
+#### 32A Secretary to give victim information about right to appoint representative and to request notices
+
+As soon as practicable after receiving a notice under [section 32](#DLM157899) in respect of a victim, the Secretary must inform the victim that—
+
+- (a) the victim may appoint a representative under [section 40](#DLM158534); and
+- (b) the victim, or his or her representative, has the right to request to be given any notice under [sections 34 to 38](#DLM158512); and
+- (c) the victim, or his or her representative, at the same time as exercising the right in paragraph (b), must give to the New Zealand Police an address under [section 32B(1)(c)(i) or (ii)](#DLM6361330).
+
+<details><summary>Amendment history</summary>
+
+- Section 32A: inserted, on 6 December 2014, by [section 16](../2014/35-victims-rights-amendment-act-2014.md#DLM3942657) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+### Sections 34 to 38 and 47 apply only to certain victims who request notice and give address
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 December 2014, by [section 16](../2014/35-victims-rights-amendment-act-2014.md#DLM3942657) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+<a id="DLM6361330"></a>
+
+#### 32B Application of sections 34 to 38 and 47
+
+(1) [Sections 34 to 38](#DLM158512) and [47](#DLM158546) apply to a victim only if—
+
+- (a) the victim is a victim of a specified offence; and
+- (b) the victim, or the victim's representative, has requested the New Zealand Police to ensure that the victim—
+  - (i) is given notice under [sections 34 to 38](#DLM158512); and
+  - (ii) is given or supplied with notice or advice of matters or decisions or directions, and copies of orders and conditions, to be given or supplied to victims under [sections 41](10-parole-act-2002.md#DLM138832), [43](10-parole-act-2002.md#DLM138835), [45](10-parole-act-2002.md#DLM138845), [50](10-parole-act-2002.md#DLM138850), and [58](10-parole-act-2002.md#DLM138876) (and any other relevant provisions) of the Parole Act 2002; and
+- (c) at the same time as the victim, or the victim's representative, makes a request under paragraph (b), the New Zealand Police is given—
+  - (i) the victim's address; or
+  - (ii) the name and address of the victim's representative.
+
+(2) [Section 34](#DLM158512) also applies to a victim (to whom subsection (1)(a) applies but not subsection (1)(b) and (c)) if—
+
+- (a) the victim's views have been ascertained under [section 30](#DLM157895) about the release on bail of the person accused of the offence or the offender; and
+- (b) the victim, or the victim's representative, has—
+  - (i) requested the New Zealand Police to ensure that the victim is given notice under [section 34](#DLM158512); and
+  - (ii) given to the New Zealand Police, at the same time as making a request under subparagraph (i),—
+    - (A) the victim's address; or
+    - (B) the name and address of the victim's representative.
+
+<details><summary>Amendment history</summary>
+
+- Section 32B: inserted, on 6 December 2014, by [section 16](../2014/35-victims-rights-amendment-act-2014.md#DLM3942657) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 
 </details>
 
@@ -611,58 +909,124 @@ If a person accused of the offence or, as the case requires, the offender, appli
 
 <a id="DLM158502"></a>
 
-#### 33 Victim's address to be forwarded in certain cases
+#### 33 Address of victim or victim's representative to be forwarded in certain cases
 
-(1) If a victim to whom this section applies has asked for notice or advice and copies under [section 31(a)](#DLM157897), and has given the New Zealand Police his or her current address under section 31(b) and (c), the Commissioner of Police must forward a copy of that address—
+(1) If a victim or the victim's representative has made a request under [section 32B(1)(b)](#DLM6361330) and complied with section 32B(1)(c), the Commissioner of Police must forward to the persons specified in subsection (2) the following information:
 
-- (a) to the chief executive of the Department of Corrections, if the person accused of the offence or, as the case requires, the offender is or becomes liable to be detained in a prison in connection with the offence, and the Commissioner has not already forwarded a copy of the address under paragraph (b); and
-- (b) to the Director-General of Health, if the person accused of the offence or, as the case requires, the offender is or becomes liable to be detained in a hospital or facility in connection with the offence, his or her liability to detention is of a kind referred to in [section 37(1)(a) or (b)](#DLM158522), and the Commissioner has not already forwarded a copy of the address under paragraph (a).
+- (a) the victim's name and address; or
+- (b) the victim's name and the name and address of the victim's representative.
 
-(2) The chief executive of the Department of Corrections must forward the current address of a victim to whom this section applies to the Director-General of Health if—
+(2) The persons referred to in subsection (1) are—
 
-- (a) that address has been given or forwarded to the chief executive under [section 31(c)](#DLM157897) or subsection (1)(a) or subsection (3); and
-- (b) the offender, having been liable to be detained in a prison in connection with the offence, becomes liable to be detained—
-  - (i) in a hospital following an application under [section 45(2)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090) of the Mental Health (Compulsory Assessment and Treatment) Act 1992, or under an arrangement under [section 46](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263406) of that Act; or
-  - (ii) in a facility following an application under [section 29(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225412) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003.
+- (a) the chief executive of the Department of Corrections, if—
+  - (i) the person accused of the offence or, as the case requires, the offender is or becomes liable to be detained in a prison in connection with the offence and the Commissioner has not already forwarded a copy of the address under paragraph (b); or
+  - (ii) the offender has been sentenced to home detention:
+- (b) the Director-General of Health, if the person accused of the offence or, as the case requires, the offender is or becomes liable to be detained in a hospital or facility in connection with the offence, his or her liability to detention is of a kind referred to in [section 37(1)(a) or (b)](#DLM158522), and the Commissioner has not already forwarded a copy of the address under paragraph (a).
 
-(3) The Director-General of Health must forward the current address of a victim to whom this section applies to the chief executive of the Department of Corrections if—
+(3) The chief executive of the Department of Corrections must forward to the Director-General of Health the information that the chief executive of the Department of Corrections has received under subsection (1) if the offender, having been liable to be detained in a prison in connection with the offence, becomes liable to be detained—
 
-- (a) that address has been given or forwarded to the Director-General under [section 31(c)](#DLM157897) or subsection (1)(b) or subsection (2); and
-- (b) the person accused of the offence or, as the case requires, the offender, having been liable to be detained in a hospital or facility in connection with the offence, is removed to a prison under [section 47(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263409) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 or [section 71](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225493) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003.
+- (a) in a hospital following an application under [section 45(2)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090) of the Mental Health (Compulsory Assessment and Treatment) Act 1992, or under an arrangement under [section 46](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263406) of that Act; or
+- (b) in a facility following an application under [section 29(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225412) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003.
 
-(4) An address required to be forwarded under this section must be forwarded as soon as practicable after the requirement arises.
+(4) The Director-General of Health must forward to the chief executive of the Department of Corrections the information that the Director-General of Health has received under subsection (1) if the person accused of the offence or, as the case requires, the offender, having been liable to be detained in a hospital or facility in connection with the offence, is removed to a prison under [section 47(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263409) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 or [section 71](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225493) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003.
+
+(5) An address required to be forwarded under this section must be forwarded as soon as practicable after the requirement arises.
 
 <details><summary>Amendment history</summary>
 
-- Section 33(1)(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 33(1)(b): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 33(2)(b): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 33(2)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 33(3)(b): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 33(3)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 33: replaced, on 6 December 2014, by [section 17](../2014/35-victims-rights-amendment-act-2014.md#DLM3942670) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 
 </details>
 
 <a id="DLM158509"></a>
 
-#### 33A Secretary must request victim's current address for notice under Prisoners' and Victims' Claims Act 2005
+#### 33A Notification of change of address of victim or representative
 
-(1) If the Secretary is required by [section 20](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351447) of the Prisoners' and Victims' Claims Act 2005 to give a written notice notifying the payment of money into the victims' claims trust bank account to be held in trust for an accused or an offender,—
+(1) A victim may change his or her address given under [section 32B(1)(c)(i) or (2)(b)(ii)(A)](#DLM6361330) by notifying in writing the persons specified in subsection (3) of that change.
 
-- (a) the Secretary must advise each specified person (as defined in subsection (2)) of that fact, and must ask each specified person to give the current address (including the full name) of a person who is or may be a victim of the accused or the offender to the Secretary if that address—
-  - (i) has been given or forwarded to the specified person under [section 31](#DLM157897) or [section 33](#DLM158502); and
-  - (ii) has not been forwarded by the specified person under [section 33](#DLM158502); and
-- (b) each specified person must, as soon as practicable after receiving a request under paragraph (a), consider, respond to, and if possible comply with, that request.
+(2) A victim or the victim's representative may change the representative's address given under [section 32B(1)(c)(ii) or (2)(b)(ii)(B)](#DLM6361330) by notifying in writing the persons specified in subsection (3) of that change.
 
-(2) For the purposes of subsection (1), each of the following persons is a specified person:
+(3) The persons referred to in subsections (1) and (2) are any of the following persons who would be likely to give the victim or the victim's representative a notice under any of [sections 34 to 38](#DLM158512):
 
 - (a) the Commissioner of Police:
 - (b) the chief executive of the Department of Corrections:
 - (c) the Director-General of Health.
 
+(4) On receipt of a notification under subsection (1), a person (**Person A**) must—
+
+- (a) confirm receipt of the notification to the victim; and
+- (b) forward the notification to any other person (**Person B**) to whom Person A has, under [section 33](#DLM158502), forwarded the victim's name and address; and
+- (c) if the notification has been forwarded under paragraph (b), inform the victim—
+  - (i) that this has been done; and
+  - (ii) of the name of Person B.
+
+(5) On receipt of a notification under subsection (2), a person (**Person A**) must—
+
+- (a) confirm receipt of the notification to the victim or the victim's representative, as the case may be; and
+- (b) forward the notification to any other person (**Person B**) to whom Person A has, under [section 33](#DLM158502), forwarded the victim's name and address; and
+- (c) if the notification has been forwarded under paragraph (b), inform the victim or the victim's representative from whom the notification was received—
+  - (i) that this has been done; and
+  - (ii) of the name of Person B.
+
+(6) Person B who has been forwarded a notification under subsection (4)(a) or (5)(a) must confirm to the victim or the victim's representative, as the case may be,—
+
+- (a) receipt of the notification from Person A; and
+- (b) that any future change of address should be notified under subsection (1) or (2) to Person B.
+
 <details><summary>Amendment history</summary>
 
-- Section 33A: inserted, on 4 June 2005, by section 77 of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
+- Section 33A: replaced, on 6 December 2014, by [section 17](../2014/35-victims-rights-amendment-act-2014.md#DLM3942670) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+<a id="DLM6361331"></a>
+
+#### 33B Notification of withdrawal of request to be given notice
+
+(1) A victim may withdraw his or her request to be given notice under any of [sections 34 to 38](#DLM158512) by notifying in writing each of the following persons from whom the victim or the victim's representative would be likely to receive notice under those sections:
+
+- (a) the Commissioner of Police:
+- (b) the chief executive of the Department of Corrections:
+- (c) the Director-General of Health.
+
+(2) On receipt of a notification under subsection (1), a person (**Person A**) must—
+
+- (a) confirm receipt of the notification to the victim; and
+- (b) forward the notification to any other person (**Person B**) to whom Person A has, under [section 33](#DLM158502), forwarded—
+  - (i) the victim's name and address; or
+  - (ii) the name and address of the victim's representative; and
+- (c) if the notification has been forwarded under paragraph (b), inform the victim—
+  - (i) that this has been done; and
+  - (ii) of the name of Person B.
+
+(3) A person who receives a written notification under subsection (1) or (2) is, on and after the date of receipt of that notification, no longer required to give to that victim, or the victim's representative, any notice under [sections 34 to 38](#DLM158512).
+
+<details><summary>Amendment history</summary>
+
+- Section 33B: inserted, on 6 December 2014, by [section 17](../2014/35-victims-rights-amendment-act-2014.md#DLM3942670) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+<a id="DLM6361332"></a>
+
+#### 33C Secretary must request victim's address for notice under Prisoners' and Victims' Claims Act 2005
+
+(1) If the Secretary is required by [section 20](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351447) of the Prisoners' and Victims' Claims Act 2005 to give a written notice notifying the payment of money into the victims' claims trust bank account to be held in trust for an accused or an offender, the Secretary must—
+
+- (a) advise each of the following persons of that fact:
+  - (i) the Commissioner of Police:
+  - (ii) the chief executive of the Department of Corrections:
+  - (iii) the Director-General of Health; and
+- (b) request each of those persons to supply the full name and address of any victim of the offence, or the victim's representative, in respect of whom the person has received an address under any of [sections 32B to 33A](#DLM6361330).
+
+(2) As soon as practicable after receiving a request under subsection (1)(b), a person must—
+
+- (a) respond to that request; and
+- (b) if possible, supply that information.
+
+<details><summary>Amendment history</summary>
+
+- Section 33C: inserted, on 6 December 2014, by [section 17](../2014/35-victims-rights-amendment-act-2014.md#DLM3942670) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 
 </details>
 
@@ -672,12 +1036,23 @@ If a person accused of the offence or, as the case requires, the offender, appli
 
 #### 34 Notice of release on bail of accused or offender
 
-(1) The Commissioner of Police must give a victim to whom this section applies notice, as soon as practicable, of—
+(1) In the case of a victim to whom this section applies by [section 32B(1)](#DLM6361330), the victim or his or her representative must, as soon as practicable, be given notice of the matters specified in subsection (1B) by the Commissioner of Police.
 
-- (a) every release on bail (if any) of the person accused of the offence or, as the case requires, the offender; and
-- (b) any terms or conditions of a release of that kind—
-  - (i) that relate to the safety and security of the victim, or of 1 or more members of his or her immediate family, or of both; or
-  - (ii) that require the accused or offender not to associate with, or not to contact, the victim, or 1 or more members of his or her immediate family, or both.
+(1A) In the case of a victim to whom this section applies by [section 32B(2)](#DLM6361330), the victim or his or her representative must, as soon as practicable, be given notice of the matters specified in subsection (1B) by—
+
+- (a) the Commissioner of Police, if the application for release on bail was opposed by the prosecutor; or
+- (b) the Secretary, if—
+  - (i) the application for release on bail was not opposed by the prosecutor; and
+  - (ii) in respect of the victim or his or her representative, the Secretary has received an address under [section 32(b)](#DLM157899).
+
+(1B) The matters referred to in subsections (1) and (1A) are—
+
+- (a) whether the person accused of the offence or, as the case requires, the offender has been released on bail; and
+- (b) if the person accused of the offence or, as the case requires, the offender has been released on bail, any terms or conditions of release imposed at any time that—
+  - (i) relate to the safety and security of the victim, or of 1 or more members of the victim's immediate family, or of both; or
+  - (ii) require the accused or offender not to associate with, or not to contact, the victim, or 1 or more members of the victim's immediate family, or both; and
+- (c) if any term or condition of release referred to in paragraph (b)(i) or (ii) is by order of the court or Registrar varied, revoked, or substituted with any other term or condition, the detail of that order; and
+- (d) if an application for release on bail has been made and the hearing of that application has been adjourned, the date to which the hearing has been adjourned.
 
 (2) In this section, **release on bail** includes a release on bail—
 
@@ -688,60 +1063,103 @@ If a person accused of the offence or, as the case requires, the offender, appli
 
 (3) However, nothing in this section requires or permits the Commissioner to give notice of a matter contrary to an order made under [section 19](../2000/38-bail-act-2000.md#DLM68927) of the Bail Act 2000 prohibiting publication of matters relating to a bail hearing.
 
+<details><summary>Amendment history</summary>
+
+- Section 34(1): replaced, on 6 December 2014, by [section 18](../2014/35-victims-rights-amendment-act-2014.md#DLM3942675) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 34(1A): inserted, on 6 December 2014, by [section 18](../2014/35-victims-rights-amendment-act-2014.md#DLM3942675) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 34(1B): inserted, on 6 December 2014, by [section 18](../2014/35-victims-rights-amendment-act-2014.md#DLM3942675) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
 <a id="DLM158514"></a>
 
-#### 35 Notice of temporary release from, or escape or absconding from, or death in, prison detention or home detention, of accused or offender
+#### 35 Notice of release or escape from prison detention, or of death, of offender
 
 (1) The chief executive of the Department of Corrections must give a victim to whom this section applies—
 
-- (a) reasonable prior notice of the offender's impending—
-  - (i) temporary release from the legal custody of the chief executive of the Department of Corrections, under [section 62](../2004/50-corrections-act-2004.md#DLM295478) of the Corrections Act 2004 (other than a release of that kind throughout which the offender is to be accompanied by a constable or constables); or
-  - (ii) part-time release from custody of that kind, to engage in employment, under [section 62](../2004/50-corrections-act-2004.md#DLM295478) of that Act; and
-- (b) reasonable prior notice of the offender's impending release from prison detention or home detention if the offender does not have a parole eligibility date under [section 20](10-parole-act-2002.md#DLM138484) of the Parole Act 2002; and
-- (c) notice, as soon as practicable, of—
-  - (i) every escape from prison detention by the person accused of the offence or the offender; and
-  - (ii) every instance of the offender, being on home detention in a residence, leaving that residence other than in accordance with his or her detention conditions; and
-- (d) notice, as soon as practicable, of the death in prison detention or home detention of the person accused of the offence or the offender.
+- (a) reasonable prior notice of the offender's—
+  - (i) impending temporary release from custody under [section 62](../2004/50-corrections-act-2004.md#DLM295478) of the Corrections Act 2004 (other than where the offender is to be accompanied throughout by 1 or more constables as a condition of the release):
+  - (ii) sentence of imprisonment being cancelled and substituted with a sentence of home detention under [section 80K](9-sentencing-act-2002.md#DLM136411) of the Sentencing Act 2002:
+  - (iii) impending release from prison detention if the offender does not have a parole eligibility date under [section 20](10-parole-act-2002.md#DLM138484) of the Parole Act 2002 (because the offender has cumulative sentences of imprisonment of not more than 24 months):
+- (b) notice, as soon as practicable, of the accused or offender's—
+  - (i) escape from prison detention, unless the accused or offender sooner returns, or is returned to, the place of prison detention:
+  - (ii) death in prison:
+- (c) notice, as soon as practicable, of the offender's death if the offender dies while subject to any release conditions imposed by—
+  - (i) the court under [section 93](9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002:
+  - (ii) the New Zealand Parole Board under [section 18(2)](10-parole-act-2002.md#DLM138480) or [29(1)](10-parole-act-2002.md#DLM138497) of the Parole Act 2002:
+- (d) notice, shortly beforehand, of the offender's sentence end date for the offence, being the date that is the later of the following applicable dates:
+  - (i) the date on which the offender has served the full term of the sentence imposed in respect of the offence:
+  - (ii) the expiry date of any release conditions imposed by the court under [section 93](9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002 when sentencing the offender for the offence:
+  - (iii) the expiry date of any release conditions imposed on the offender by the New Zealand Parole Board under [section 18(2)](10-parole-act-2002.md#DLM138480) of the Parole Act 2002 that apply after the offender has served the full term of the sentence imposed in respect of the offence.
 
-(2) However, notice under subsection (1)(c)(i) or (ii) need not be given if, before it has been practicable to give the notice, the accused or offender returns or is returned to the place of prison detention or to the residence in which he or she is on home detention.
+(2) In this section, **prison detention**—
 
-(3) In this section, **prison detention**—
-
-- (a) means detention in a prison (or in a Police station or other place of confinement in accordance with [section 35](../2004/50-corrections-act-2004.md#DLM295441) of the Corrections Act 2004); and
-- (b) includes, if a child or young person is serving a sentence of imprisonment, detention of the child or young person under that sentence in a residence of the kind referred to in [section 34A(1)](../2004/50-corrections-act-2004.md#DLM5340700) of the Corrections Act 2004; but
-- (c) does not include detention of a child or young person in Police custody, or in the custody of the chief executive, an Iwi Social Service, or a Cultural Social Service, and pending hearing, under [section 238(1)(d) or (e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152948) of the Children, Young Persons, and Their Families Act 1989; and
-- (d) does not include detention of a kind referred to in [section 37(1)(a) or (b)](#DLM158522) of this Act.
-
-1987 No 173 s 11
+- (a) means detention in a prison (or in a Police station or other place of confinement, in accordance with [section 35](../2004/50-corrections-act-2004.md#DLM295441) of the Corrections Act 2004); and
+- (b) includes, if a child or young person is serving a sentence of imprisonment, detention of the child or young person under that sentence in a residence of the kind referred to in [section 34A](../2004/50-corrections-act-2004.md#DLM5340700) of the Corrections Act 2004; but
+- (c) does not include—
+  - (i) detention of a child or young person in Police custody, or in the custody of the chief executive, an Iwi Social Service, or a Cultural Social Service, and pending hearing, under [section 238(1)(d) or (e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152948) of the Children, Young Persons, and Their Families Act 1989; and
+  - (ii) detention of a kind referred to in [section 37(1)(a) or (b)](#DLM158522) of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 35(1)(a)(i): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 35(1)(a)(i): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 35(1)(a)(ii): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 35(3)(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 35(3)(b): amended, on 1 July 2013, by [section 8](../2011/95-victims-rights-amendment-act-2011.md#DLM4059513) of the Victims' Rights Amendment Act 2011 (2011 No 95).
+- Section 35: replaced, on 6 December 2014, by [section 19](../2014/35-victims-rights-amendment-act-2014.md#DLM3942676) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+<a id="DLM6361334"></a>
+
+#### 35A Notice of cessation of, or absconding from, or death during, home detention of offender
+
+The chief executive of the Department of Corrections must give a victim to whom this section applies—
+
+- (a) reasonable prior notice of the offender ceasing to be subject to a sentence of home detention (including where the sentence of home detention is cancelled and substituted with another sentence under [section 80F(4)](9-sentencing-act-2002.md#DLM136406) of the Sentencing Act 2002); and
+- (b) notice, as soon as practicable, of—
+  - (i) every instance of the offender, being on home detention, leaving the home detention residence (other than in accordance with his or her detention conditions) unless the offender sooner returns, or is returned to, the home detention residence:
+  - (ii) the offender's death during home detention or while subject to any post-detention conditions imposed under [section 80N](9-sentencing-act-2002.md#DLM136414) or [80R](9-sentencing-act-2002.md#DLM136418) of the Sentencing Act 2002; and
+- (c) notice, shortly beforehand, of the expiry date of any post-detention conditions imposed under [section 80N](9-sentencing-act-2002.md#DLM136414) or [80R](9-sentencing-act-2002.md#DLM136418) of the Sentencing Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 35A: inserted, on 6 December 2014, by [section 19](../2014/35-victims-rights-amendment-act-2014.md#DLM3942676) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 
 </details>
 
 <a id="DLM158520"></a>
 
-#### 36 Notice of convictions for breaching release or detention conditions and of decisions on recall orders
+#### 36 Notice of convictions and sentences for breaching release or detention conditions
 
 (1) The chief executive of the Department of Corrections must give a victim to whom this section applies notice, as soon as practicable, of—
 
-- (a) every conviction of the offender for an offence against [section 71(1)](10-parole-act-2002.md#DLM139307) of the Parole Act 2002 of breaching, without reasonable excuse, any release conditions or detention conditions imposed on the offender by the New Zealand Parole Board; and
-- (b) every decision to make an interim recall order, under [section 62](10-parole-act-2002.md#DLM138885) of the Parole Act 2002, resulting in the offender being detained in a prison pending the determination of an application for recall made under that Act in respect of the offender; and
-- (c) every decision to make or to refuse to make a final recall order, under [section 66](10-parole-act-2002.md#DLM138893) of the Parole Act 2002, recalling the offender to continue serving his or her sentence in a prison; and
-- (d) every decision to quash an interim recall order or a final recall order, being a decision made on a review under [section 67](10-parole-act-2002.md#DLM139302) of the Parole Act 2002 (or made by the Board after a referral back to it on a review of that kind); and
-- (e) every decision to quash a final recall order, being a decision made on an appeal under [section 68](10-parole-act-2002.md#DLM139303) of the Parole Act 2002 (or made by the Board after a referral back to it on an appeal of that kind).
+- (a) every conviction of the offender for an offence against [section 71(1)](10-parole-act-2002.md#DLM139307) of the Parole Act 2002 of breaching, without reasonable excuse, any standard release conditions or special conditions imposed by the New Zealand Parole Board:
+- (b) every conviction of the offender for an offence against [section 80S(a)](9-sentencing-act-2002.md#DLM136419) or [80U(1)](9-sentencing-act-2002.md#DLM136421) of the Sentencing Act 2002 of breaching, without reasonable excuse,—
+  - (i) any standard or special detention conditions of a sentence of home detention:
+  - (ii) any standard or special post-detention conditions of a sentence of home detention:
+- (c) every conviction of the offender for an offence against [section 96(1)](9-sentencing-act-2002.md#DLM136481) of the Sentencing Act 2002 of breaching, without reasonable excuse, any standard or special conditions imposed by the court that apply on release from a term of imprisonment of 24 months or less:
+- (d) the sentence imposed on the offender in respect of a conviction referred to in paragraphs (a), (b), and (c).
 
-(2) Nothing in subsection (1) prevents notice being given of other matters relating to the offender's compliance with release or detention conditions imposed on the offender.
+(2) Subsection (1) does not prevent the chief executive of the Department of Corrections giving a victim to whom this section applies notice of any other matters relating to the offender's compliance with release or detention conditions.
 
 <details><summary>Amendment history</summary>
 
-- Section 36(1)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 36(1)(c): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 36: replaced, on 6 December 2014, by [section 20](../2014/35-victims-rights-amendment-act-2014.md#DLM6005502) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+<a id="DLM6361335"></a>
+
+#### 36A Notice of decisions on recall orders
+
+(1) The New Zealand Parole Board must give a victim to whom this section applies notice, as soon as practicable, of—
+
+- (a) every decision to make an interim recall order, under [section 62](10-parole-act-2002.md#DLM138885) of the Parole Act 2002, that results in the offender being detained in a prison pending the determination of an application for recall made under that Act in respect of the offender:
+- (b) every decision to make or to refuse to make a final recall order, under [section 66](10-parole-act-2002.md#DLM138893) of the Parole Act 2002, recalling the offender to continue serving his or her sentence in a prison:
+- (c) every decision to quash an interim recall order or a final recall order, being a decision made on a review under [section 67](10-parole-act-2002.md#DLM139302) of the Parole Act 2002 (or made by the New Zealand Parole Board after a referral back to it on a review of that kind).
+
+(2) The chief executive of the Department of Corrections must give a victim to whom this section applies notice, as soon as practicable, of every decision to quash a final recall order, being a decision made on an appeal under [section 68](10-parole-act-2002.md#DLM139303) of the Parole Act 2002 (or made by the New Zealand Parole Board after a referral back to it on an appeal of that kind).
+
+<details><summary>Amendment history</summary>
+
+- Section 36A: inserted, on 6 December 2014, by [section 20](../2014/35-victims-rights-amendment-act-2014.md#DLM6005502) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 
 </details>
 
@@ -749,7 +1167,7 @@ If a person accused of the offence or, as the case requires, the offender, appli
 
 #### 37 Notice of discharge, leave of absence, or escape or death of accused or offender who is compulsorily detained in hospital or facility
 
-(1) Without limiting [sections 29](#DLM157893) and [31](#DLM157897), this section applies to a victim only if the person accused of the offence or, as the case requires, the offender, is liable to be detained in a hospital or facility in connection with the offence and, when his or her liability of that kind began, he or she was liable to be detained in a hospital or facility—
+(1) Without limiting [sections 29](#DLM157893) and [32B](#DLM6361330), this section applies to a victim only if the person accused of the offence or, as the case requires, the offender, is liable to be detained in a hospital or facility in connection with the offence and, when his or her liability of that kind began, he or she was liable to be detained in a hospital or facility—
 
 - (a) as a special patient as defined in [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 or as a special care recipient as defined in [section 6(2)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225172) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003; or
 - (b) under an order made under [section 25(1)(a) or (b)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223890) or [section 34(1)(b)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224504) of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
@@ -757,25 +1175,36 @@ If a person accused of the offence or, as the case requires, the offender, appli
 (2) The Director-General of Health must give a victim to whom this section applies—
 
 - (a) reasonable prior notice of an impending discharge of the person or offender; and
-- (b) reasonable prior notice of the first unescorted leave of absence granted to the person or offender—
-  - (i) under [section 31](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263058) or [section 50](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263431) or [section 52](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263435) of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
-  - (ii) under any of [sections 65 to 67](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225484) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003; and
-  - (iii) *\[Repealed\]*
+- (b) reasonable prior notice of the first unescorted leave of absence from the hospital or facility granted to the person or offender under a leave provision; and
+- (ba) reasonable prior notice of the first unescorted overnight leave of absence granted to the person or offender under a leave provision; and
 - (c) notice, as soon as practicable, of every escape by the person or offender; and
 - (d) notice, as soon as practicable, of the death (whether within or outside a hospital or facility) of the person or offender.
+
+(3) To avoid doubt, in subsection (2)(b),—
+
+**facility** includes the land on which the facility is situated
+
+**hospital** includes the land on which the hospital is situated.
+
+(4) In this section, **leave provision** means any of the following provisions:
+
+- (a) [section 31](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263058), [50](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263431), or [52](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263435) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
+- (b) [section 65](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225484), [66](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225486), or [67](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225487) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003.
 
 1987 No 173 s 11A
 
 <details><summary>Amendment history</summary>
 
 - Section 37 heading: amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 37(1): amended, on 6 December 2014, by [section 21(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942681) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 37(1): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 37(1)(a): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 37(1)(b): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 37(2)(b)(i): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 37(2)(b)(ii): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 37(2)(b)(iii): repealed, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 37(2)(b): replaced, on 6 December 2014, by [section 21(2)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942681) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 37(2)(ba): inserted, on 6 December 2014, by [section 21(2)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942681) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 37(2)(d): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 37(3): inserted, on 6 December 2014, by [section 21(3)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942681) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 37(4): inserted, on 6 December 2014, by [section 21(3)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942681) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 
 </details>
 
@@ -813,11 +1242,12 @@ If a person accused of the offence or, as the case requires, the offender, appli
 - (a) advise each specified person (as defined in subsection (4)) that—
   - (i) the Minister is considering suspending or cancelling the liability for deportation of the criminal offender; or
   - (ii) the criminal offender has appealed against his or her liability for deportation to the Immigration and Protection Tribunal; and
-- (b) ask the specified person to provide the current address of the victim of the offence to the chief executive if that address—
-  - (i) has been given or forwarded to the specified person under [section 31](#DLM157897) or [33](#DLM158502); and
-  - (ii) has not been forwarded by the specified person under [section 33](#DLM158502).
+- (b) request the specified person to provide to the chief executive the address of the victim of the offence, or of the victim's representative.
 
-(3) Each specified person must, as soon as practicable after receiving a request under subsection (2)(b), consider, respond to, and, if possible, comply with that request.
+(3) A specified person must, as soon as practicable after receiving a request under subsection (2)(b), comply with that request if—
+
+- (a) that address has been given or forwarded to the specified person under [sections 32B to 33A](#DLM6361330); and
+- (b) the specified person has not forwarded that address under [section 33](#DLM158502) to any other specified person.
 
 (4) For the purposes of subsection (2), each of the following persons is a specified person:
 
@@ -835,6 +1265,8 @@ If a person accused of the offence or, as the case requires, the offender, appli
 <details><summary>Amendment history</summary>
 
 - Section 39: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 39(2)(b): replaced, on 6 December 2014, by [section 22(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942682) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 39(3): replaced, on 6 December 2014, by [section 22(2)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942682) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 
 </details>
 
@@ -844,7 +1276,13 @@ If a person accused of the offence or, as the case requires, the offender, appli
 
 #### 40 Representatives for notice
 
-A victim to whom this section applies may, for any reason he or she thinks fit, appoint any other person (in [sections 41 to 45](#DLM158537) called the **representative**) to receive on the victim's behalf, and ensure that the victim is given and understands, any notice to be given to the victim under any of [sections 34 to 39](#DLM158512) (in sections 41 to 45 called the **information**).
+A victim to whom this section applies may, for any reason he or she thinks fit, appoint any other person  to receive on the victim's behalf, and ensure that the victim is given and understands, any notice to be given to the victim under any of [sections 34 to 39](#DLM158512) (in [sections 41 to 45](#DLM158537) called the **information**).
+
+<details><summary>Amendment history</summary>
+
+- Section 40: amended, on 6 December 2014, by [section 23](../2014/35-victims-rights-amendment-act-2014.md#DLM3942683) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
 
 <a id="DLM158537"></a>
 
@@ -852,9 +1290,15 @@ A victim to whom this section applies may, for any reason he or she thinks fit, 
 
 If a representative of a victim is appointed, then, unless the appointment is terminated under [section 44](#DLM158541),—
 
-- (a) the references to the victim's current address in [sections 31(b) and (c)](#DLM157897), [33](#DLM158502), [39](#DLM158532), and [46](#DLM158544) must be read as references to the representative's current address; and
+- (a) *\[Repealed\]*
 - (b) the information to which the appointment relates must be given to the representative, rather than to the victim; and
 - (c) the representative must make all reasonable efforts to receive on the victim's behalf, and ensure that the victim is given and understands, the information to which the appointment relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(a): repealed, on 6 December 2014, by [section 24](../2014/35-victims-rights-amendment-act-2014.md#DLM3942684) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
 
 <a id="DLM158538"></a>
 
@@ -903,24 +1347,37 @@ A notice appointing, or terminating the appointment of, a representative, takes 
 
 (1) It is sufficient compliance with a requirement to give notice to a victim under any of [sections 34 to 39](#DLM158512) if the notice is given within the time required by the relevant section and by any 1 or more of the following means:
 
-- (a) by telephoning the victim at a telephone number he or she gave as part of his or her current address; or
-- (b) by posting it, or delivering it by courier or otherwise, to the victim at a postal address (for example, one of a house or office, letterbox, rural delivery box, document exchange box, or private box at a postal outlet) he or she gave as part of his or her current address; or
-- (c) by sending it by fax machine to a fax number given by the victim as part of his or her current address; or
-- (d) by sending it by email to the victim at the email address he or she gave as part of his or her current address.
+- (a) by telephoning the victim at a telephone number he or she gave as part of his or her address; or
+- (b) by posting it, or delivering it by courier or otherwise, to the victim at a postal address (for example, one of a house or office, letterbox, rural delivery box, document exchange box, or private box at a postal outlet) he or she gave as part of his or her address; or
+- (c) by sending it by fax machine to a fax number given by the victim as part of his or her address; or
+- (d) by sending it by email to the victim at the email address he or she gave as part of his or her address.
 
-(2) Nothing in subsection (1) prevents notice from being given by a means not stated in that subsection.
+(2) If, as required by [section 41(b)](#DLM158537), information is to be given to the representative of a victim, it is sufficient compliance with that requirement to give the information by any of the means set out in subsection (1)(a) to (d) and all references in those paragraphs to the victim are to be read as references to the representative.
+
+(3) Nothing in subsection (1) or (2) prevents notice from being given by any other means.
+
+<details><summary>Amendment history</summary>
+
+- Section 46(1)(a): amended, on 6 December 2014, by [section 25(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942685) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 46(1)(b): amended, on 6 December 2014, by [section 25(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942685) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 46(1)(c): amended, on 6 December 2014, by [section 25(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942685) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 46(1)(d): amended, on 6 December 2014, by [section 25(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942685) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 46(2): replaced, on 6 December 2014, by [section 25(2)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942685) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 46(3): inserted, on 6 December 2014, by [section 25(2)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942685) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
 
 ### Participation in process under Parole Act 2002
 
 <a id="DLM158546"></a>
 
-#### 47 Victim may participate in process for offender's release from prison or release to or from home detention
+#### 47 Victim may participate in process for offender's release from prison
 
-A victim to whom this section applies may participate in the process for making decisions about the offender's release from prison or release to or from home detention, under [sections 43(5)](10-parole-act-2002.md#DLM138835), [46(1)](10-parole-act-2002.md#DLM138846), 48A, 48B, and [49(4)](10-parole-act-2002.md#DLM138849) (and any other relevant provisions) of the Parole Act 2002.
+A victim to whom this section applies may participate in the process for making decisions about the offender's release from prison under [sections 43(3)](10-parole-act-2002.md#DLM138835), 43(5), and [49(4)](10-parole-act-2002.md#DLM138849) (and any other relevant provisions) of the Parole Act 2002.
 
 <details><summary>Amendment history</summary>
 
-- Section 47: amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 47: replaced, on 6 December 2014, by [section 26](../2014/35-victims-rights-amendment-act-2014.md#DLM3942686) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 
 </details>
 
@@ -960,10 +1417,13 @@ A victim to whom this section applies may make submissions to the Minister of Im
 - (c) the Independent Police Conduct Authority, in accordance with the [Independent Police Conduct Authority Act 1988](../1988/2-police-complaints-authority-act-1988.md#DLM126221), if the person who, under the relevant specified provisions, appears to be required to accord the victim or person the right, is a constable:
 - (d) the Privacy Commissioner, in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), if the matter involves, or may involve, an action that is, or appears to be, an interference with the privacy of the victim or person.
 
+(3) Any person who receives a complaint under subsection (2)(a) must deal with the complaint promptly and fairly.
+
 <details><summary>Amendment history</summary>
 
 - Section 49(2)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 49(2)(c): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 49(3): inserted, on 6 December 2014, by [section 27](../2014/35-victims-rights-amendment-act-2014.md#DLM3942688) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 
 </details>
 
@@ -977,15 +1437,49 @@ A victim to whom this section applies may make submissions to the Minister of Im
 
 (3) An example of the operation of subsection (2) is that the Human Rights Review Tribunal (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) may require the payment of money in respect of conduct that is, or may be, a breach of any of the specified provisions, if that conduct also constitutes an interference with the privacy of an individual.
 
+<a id="DLM6361341"></a>
+
+#### 50A Information about complaints to be included in annual report
+
+(1) Without limiting [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989, each agency specified in subsection (2) must include in its annual report for each financial year that commences after the commencement of this section—
+
+- (a) a summary of the services provided by that agency to victims (as defined in this Act):
+- (b) statistical information about—
+  - (i) the number and type of complaints received by that agency under [section 49](#DLM158551) of this Act; and
+  - (ii) the disposition of those complaints.
+
+(2) The agencies referred to in subsection (1) are—
+
+- (a) the Crown Law Office:
+- (b) the Department of Corrections:
+- (c) the Department of Labour:
+- (d) the Ministry of Justice:
+- (e) the Ministry of Social Development:
+- (f) the New Zealand Police.
+
+<details><summary>Amendment history</summary>
+
+- Section 50A: inserted, on 6 December 2014, by [section 28](../2014/35-victims-rights-amendment-act-2014.md#DLM3942689) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
 ### Return of property held as evidence
 
 <a id="DLM158555"></a>
 
 #### 51 Return of property held as evidence
 
-Law enforcement agencies that hold property of a person (other than an offender) for evidentiary purposes must, to the extent that it is possible to do so, return it to the person as soon as practicable after they no longer need to hold it for those purposes.
+(1) Law enforcement agencies that hold property of a person (other than an offender) for evidentiary purposes must, to the extent that it is possible to do so, return it to the person as soon as practicable after they no longer need to hold it for those purposes.
+
+(2) Subsection (1) does not apply to a law enforcement agency if the person advises that agency that he or she does not want the property returned.
 
 1987 No 173 s 7
+
+<details><summary>Amendment history</summary>
+
+- Section 51(2): inserted, on 6 December 2014, by [section 29](../2014/35-victims-rights-amendment-act-2014.md#DLM3942691) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
 
 ### Code for victims
 
@@ -1119,6 +1613,12 @@ The Secretary may at any time amend the code in the manner provided in [sections
 
 The Acts specified in the [Schedule](#DLM158565) are amended in the manner indicated in that schedule.
 
+2014-12-06
+
+[Victims’ Rights Amendment Act 2011](../2011/95-victims-rights-amendment-act-2011.md#DLM4059504)
+
+New item inserted into the Schedule by the 2014 amendment: Repeal sections 4 to 7
+
 ### Repeal
 
 <a id="DLM158564"></a>
@@ -1175,37 +1675,17 @@ The Victims of Offences Act 1987 (1987 No 173) is repealed.
 
 *Amendment(s) incorporated in the [Act(s)](9-sentencing-act-2002.md#DLM135350).*
 
-**Victims' Rights Amendment Act 2011**
+<a id="DLM6361342"></a>
 
-2011-10-17
+#### Victims' Rights Amendment Act 2011 (2011 No 95)
 
-see section 2
-
-#### 1 Title
-
-This Act is the [Victims' Rights Amendment Act 2011](../2011/95-victims-rights-amendment-act-2011.md#DLM4059504).
-
-#### 2 Commencement
-
-(1) Sections 4 to 7 come into force on a date appointed by the Governor-General by Order in Council.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council.
-
-(3) Any provision that has not earlier been brought into force comes into force on the day that is 2 years after the date on which this Act receives the Royal assent.
+Repeal [sections 4 to 7](../2011/95-victims-rights-amendment-act-2011.md#DLM4059508).
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): sections 4–7 brought into force, on 5 March 2012, by the [Victims' Rights Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/416-victims-rights-amendment-act-2011-commencement-order-2011.md#DLM4152905) (SR 2011/416).
+- Schedule: amended, on 6 December 2014, by [section 32](../2014/35-victims-rights-amendment-act-2014.md#DLM4549608) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 
 </details>
-
-#### 3 Principal Act amended
-
-This Act amends the Victims' Rights Act 2002.
-
-#### 7 Transitional provision regarding submitting victim impact statement for purpose of sentence indication
-
-A victim impact statement may be submitted under section 21A of the principal Act (as inserted by section 6 of this Act) even if it was prepared before the date on which section 6 came into force.
 
 **Reprints notes**
 
@@ -1237,18 +1717,10 @@ Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-20
 
 Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
 
-Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
-
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
-
-Prisoners’ and Victims’ Claims Act 2005 (2005 No 74): sections 76, 77
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
 
 Care of Children Act 2004 (2004 No 90): [section 151](../2004/90-care-of-children-act-2004.md#DLM317988)
 
-Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004.md#DLM297136)
-
 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115): [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534)
-
-State Sector Amendment Act 2003 (2003 No 41): [sections 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md), [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
