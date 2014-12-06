@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2014-01-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2014-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 January 2014
+**Version as at:** 6 December 2014
 
 **Assent:** 5 May 2002
 
@@ -850,6 +850,29 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 
 ### Sentencing procedure
 
+<a id="DLM6362000"></a>
+
+#### 24A Adjournment for restorative justice process in certain cases
+
+(1) This section applies if—
+
+- (a) an offender appears before a District Court at any time before sentencing; and
+- (b) the offender has pleaded guilty to the offence; and
+- (c) there are 1 or more victims of the offence; and
+- (d) no restorative justice process has previously occurred in relation to the offending; and
+- (e) the Registrar has informed the court that an appropriate restorative justice process can be accessed.
+
+(2) The court must adjourn the proceedings to—
+
+- (a) enable inquiries to be made by a suitable person to determine whether a restorative justice process is appropriate in the circumstances of the case, taking into account the wishes of the victims; and
+- (b) enable a restorative justice process to occur if the inquiries made under paragraph (a) reveal that a restorative justice process is appropriate in the circumstances of the case.
+
+<details><summary>Amendment history</summary>
+
+- Section 24A: inserted, on 6 December 2014, by [section 4](../2014/38-sentencing-amendment-act-2014.md#DLM6054307) of the Sentencing Amendment Act 2014 (2014 No 38).
+
+</details>
+
 <a id="DLM135580"></a>
 
 #### 25 Power of adjournment for inquiries as to suitable punishment
@@ -857,19 +880,21 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 (1) A court may adjourn the proceedings in respect of any offence after the offender has been found guilty or has pleaded guilty and before the offender has been sentenced or otherwise dealt with for any 1 or more of the following purposes:
 
 - (a) to enable inquiries to be made or to determine the most suitable method of dealing with the case:
-- (b) to enable a restorative justice process to occur:
+- (b) to enable a restorative justice process to occur, or to be completed:
 - (c) to enable a restorative justice agreement to be fulfilled:
 - (d) to enable a rehabilitation programme or course of action to be undertaken:
 - (da) to determine whether to impose an instrument forfeiture order and, if so, the terms of that order:
 - (e) to enable the court to take account of the offender's response to any process, agreement, programme, or course of action referred to in paragraph (b), (c), or (d).
 
-(2) If proceedings are adjourned under this section or under [section 10(4)](#DLM135548), a Judge or Justice or Community Magistrate having jurisdiction to deal with offences of the same kind (whether or not the same Judge or Justice or Community Magistrate before whom the case was heard) may, after inquiry into the circumstances of the case, sentence or otherwise deal with the offender for the offence to which the adjournment relates.
+(2) If proceedings are adjourned under this section or under [section 10(4)](#DLM135548) or [24A](#DLM6362000), a Judge or Justice or Community Magistrate having jurisdiction to deal with offences of the same kind (whether or not the same Judge or Justice or Community Magistrate before whom the case was heard) may, after inquiry into the circumstances of the case, sentence or otherwise deal with the offender for the offence to which the adjournment relates.
 
 1985 No 120 [s 14(1), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 25(1)(b): amended, on 6 December 2014, by [section 5(1)](../2014/38-sentencing-amendment-act-2014.md#DLM6054309) of the Sentencing Amendment Act 2014 (2014 No 38).
 - Section 25(1)(da): inserted, on 1 December 2009, by [section 8](../2009/10-sentencing-amendment-act-2009.md#DLM1936323) of the Sentencing Amendment Act 2009 (2009 No 10).
+- Section 25(2): amended, on 6 December 2014, by [section 5(2)](../2014/38-sentencing-amendment-act-2014.md#DLM6054309) of the Sentencing Amendment Act 2014 (2014 No 38).
 
 </details>
 
@@ -1100,7 +1125,7 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 
 (4) Subsection (3) applies whether or not the right to bring proceedings or make the application has been exercised in the particular case, and whether or not any time prescribed for the exercise of that right has expired.
 
-(5) Despite subsections (1) and (3), the court must not order the making of reparation in respect of any consequential loss or damage described in subsection (1)(c) for which the court believes that a person has entitlements under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
+(5) Despite subsections (1) and (3), the court must not order the making of reparation in respect of any consequential loss or damage described in subsection (1)(c) for which compensation has been, or is to be, paid under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
 
 (6) When determining the amount of reparation to be made, the court must take into account any offer, agreement, response, measure, or action as described in [section 10](#DLM135548).
 
@@ -1112,7 +1137,7 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 
 <details><summary>Amendment history</summary>
 
-- Section 32(5): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 32(5): replaced, on 6 December 2014, by [section 6](../2014/38-sentencing-amendment-act-2014.md#DLM6054310) of the Sentencing Amendment Act 2014 (2014 No 38).
 - Section 32(8): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
@@ -1127,7 +1152,7 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 - (b) in the case of emotional harm, the nature of that harm and the value of any consequential loss or damage:
 - (c) in the case of any loss or damage consequential on physical harm,—
   - (i) the nature and value of the loss or damage; and
-  - (ii) the extent to which the person who suffered the loss or damage is likely to be covered by entitlements under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
+  - (ii) the amount or extent of compensation paid or payable under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) to the person who suffered the loss or damage in respect of that loss or damage:
 - (d) the financial capacity of the offender:
 - (e) the maximum amount that the offender is likely to be able to pay under a sentence of reparation:
 - (f) the frequency and magnitude of any payments that should be required under a sentence of reparation, if provision for payment by instalments is thought desirable.
@@ -1147,7 +1172,7 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 - Section 33(1): amended, on 7 July 2004, by [section 4(1)](../2004/68-sentencing-amendment-act-2004.md#DLM304580) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 33(1)(b): amended, on 7 July 2004, by [section 4(2)(a)](../2004/68-sentencing-amendment-act-2004.md#DLM304580) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 33(1)(c)(i): amended, on 7 July 2004, by [section 4(2)(b)](../2004/68-sentencing-amendment-act-2004.md#DLM304580) of the Sentencing Amendment Act 2004 (2004 No 68).
-- Section 33(1)(c)(ii): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 33(1)(c)(ii): replaced, on 6 December 2014, by [section 7](../2014/38-sentencing-amendment-act-2014.md#DLM6054311) of the Sentencing Amendment Act 2014 (2014 No 38).
 
 </details>
 
@@ -5148,7 +5173,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 (4) *\[Repealed\]*
 
-(5) *\[Repealed\]*
+(5) Despite subsection (3)(b), the court must not order the payment of compensation in respect of any consequential loss or damage described in subsection (3)(b)(iii) for which compensation has been, or is to be, paid under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
 
 (6) *\[Repealed\]*
 
@@ -5160,7 +5185,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 - Section 106(3A): replaced, on 13 February 2012, by [section 12(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558564) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 106(4): repealed, on 13 February 2012, by [section 12(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558564) of the Sentencing Amendment Act 2011 (2011 No 47).
-- Section 106(5): repealed, on 13 February 2012, by [section 12(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558564) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 106(5): replaced, on 6 December 2014, by [section 8](../2014/38-sentencing-amendment-act-2014.md#DLM6054312) of the Sentencing Amendment Act 2014 (2014 No 38).
 - Section 106(6): repealed, on 13 February 2012, by [section 12(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558564) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 106(7): repealed, on 13 February 2012, by [section 12(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558564) of the Sentencing Amendment Act 2011 (2011 No 47).
 
@@ -5191,7 +5216,7 @@ The court must not discharge an offender without conviction unless the court is 
 
 (3) *\[Repealed\]*
 
-(4) *\[Repealed\]*
+(4) Despite subsection (2)(b), the court must not order the payment of compensation in respect of any consequential loss or damage described in subsection (2)(b)(iii) for which compensation has been, or is to be, paid under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
 
 (5) *\[Repealed\]*
 
@@ -5203,7 +5228,7 @@ The court must not discharge an offender without conviction unless the court is 
 
 - Section 108(2A): replaced, on 13 February 2012, by [section 13(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558565) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 108(3): repealed, on 13 February 2012, by [section 13(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558565) of the Sentencing Amendment Act 2011 (2011 No 47).
-- Section 108(4): repealed, on 13 February 2012, by [section 13(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558565) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 108(4): replaced, on 6 December 2014, by [section 9](../2014/38-sentencing-amendment-act-2014.md#DLM6054313) of the Sentencing Amendment Act 2014 (2014 No 38).
 - Section 108(5): repealed, on 13 February 2012, by [section 13(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558565) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 108(6): repealed, on 13 February 2012, by [section 13(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558565) of the Sentencing Amendment Act 2011 (2011 No 47).
 
@@ -5237,7 +5262,7 @@ The court must not convict and discharge an offender unless it is satisfied that
 
 (4) *\[Repealed\]*
 
-(5) *\[Repealed\]*
+(5) Despite subsection (3)(b), the court must not order the payment of compensation in respect of any consequential loss or damage described in subsection (3)(b)(iii) for which compensation has been, or is to be, paid under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
 
 (6) *\[Repealed\]*
 
@@ -5249,7 +5274,7 @@ The court must not convict and discharge an offender unless it is satisfied that
 
 - Section 110(3A): replaced, on 13 February 2012, by [section 14(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558566) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 110(4): repealed, on 13 February 2012, by [section 14(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558566) of the Sentencing Amendment Act 2011 (2011 No 47).
-- Section 110(5): repealed, on 13 February 2012, by [section 14(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558566) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 110(5): replaced, on 6 December 2014, by [section 10](../2014/38-sentencing-amendment-act-2014.md#DLM6054314) of the Sentencing Amendment Act 2014 (2014 No 38).
 - Section 110(6): repealed, on 13 February 2012, by [section 14(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558566) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 110(7): repealed, on 13 February 2012, by [section 14(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558566) of the Sentencing Amendment Act 2011 (2011 No 47).
 
@@ -8067,6 +8092,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Sentencing Amendment Act 2014](../2014/38-sentencing-amendment-act-2014.md#DLM6054300) (2014 No 38)
 
 Auctioneers Act 2013 (2013 No 148): [section 27](../2013/148-auctioneers-act-2013.md#DLM5788557)
 
