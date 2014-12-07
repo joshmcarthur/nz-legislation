@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2014-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2014
+**Version as at:** 7 December 2014
 
 Michael Hardie Boys, Governor General
 
@@ -4050,7 +4050,7 @@ The notice of seizure of goods under [section 227(1)](https://github.com/joshmca
 - (a) the applicant has been granted legal aid in respect of the appeal; or
 - (b) the applicant has not been granted legal aid in respect of the appeal and the applicant—
   - (i) is dependent for the payment of his or her living expenses on a benefit of a kind specified in any of paragraphs (a) to (e), (h), and (j) of the definition of income-tested benefit in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
-  - (ii) is wholly dependent for the payment of his or her living expenses on New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran's pension under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md); or
+  - (ii) is wholly dependent for the payment of his or her living expenses on New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran's pension under the [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772); or
   - (iii) has a disposable income within the meaning of [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000, and that disposable income does not exceed the amount referred to in [section 9(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of that Act.
 
 (3) The application to the Registrar for a waiver of the fee must be in a form approved for the purpose by the chief executive of the Ministry of Justice unless, in a particular case, the Registrar considers that an application in that form is not necessary.
@@ -4073,7 +4073,7 @@ The notice of seizure of goods under [section 227(1)](https://github.com/joshmca
 
 <details><summary>Amendment history</summary>
 
-- Regulation 81A: inserted, on 1 July 2004, by [regulation 4](../2004/163-customs-and-excise-amendment-regulations-no-2-2004.md#DLM264075) of the Customs and Excise Amendment Regulations (No 2) 2004 (SR 2004/163).
+- Regulation 81A(2)(b)(ii): amended, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Regulation 81A(2)(b)(ii): amended, on 21 April 2005, by [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 
 </details>
@@ -12466,6 +12466,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Veterans' Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587)
+
 [Customs and Excise Amendment Regulations 2014](../2014/257-customs-and-excise-amendment-regulations-2014.md#DLM6207711) (LI 2014/257)
 
 [Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089837) (LI 2014/157)
@@ -12535,8 +12537,6 @@ New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42)
 [Customs and Excise Amendment Regulations (No 3) 2004](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295669) (SR 2004/379)
 
 [Customs and Excise (Fees) Regulations 2004](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294098) (SR 2004/367)
-
-[Customs and Excise Amendment Regulations (No 2) 2004](../2004/163-customs-and-excise-amendment-regulations-no-2-2004.md#DLM264067) (SR 2004/163)
 
 [Customs and Excise Amendment Regulations 2004](../2004/96-customs-and-excise-amendment-regulations-2004.md#DLM254824) (SR 2004/96)
 
