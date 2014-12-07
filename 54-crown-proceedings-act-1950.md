@@ -9,9 +9,9 @@ assent: "1950-11-23"
 
 # Crown Proceedings Act 1950
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 2014
+**Version as at:** 7 December 2014
 
 **Assent:** 23 November 1950
 
@@ -216,16 +216,11 @@ Crown Proceedings Act 1947 s 4 (UK)
 
 #### 9 Crown not liable to pay compensation or damages for death or disablement of members of New Zealand armed forces where pension may be claimed
 
-(1) No proceedings for compensation or damages shall lie against the Crown or any officer of the Crown in respect of the death or disablement of any member of the New Zealand armed forces, if—
+(1) *\[Repealed\]*
 
-- (a) any pension has at any time been paid or is being paid under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) in respect of that death or disablement; or
-- (b) a War Pensions Board has determined that for the purposes of [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 that death or disablement is attributable to, or is deemed to be attributable to, the service of the member with the forces, or that the condition that resulted in that death or disablement was aggravated by his or her service with the forces:
+(2) *\[Repealed\]*
 
-provided that this subsection shall not exempt an officer of the Crown from liability for any act or omission in any case where the court is satisfied that the act or omission was not connected with the execution of his or her duties as an officer of the Crown.
-
-(2) Any determination of a War Pensions Board under subsection (1) may be made by the Board whether or not a claim for a pension has been made under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md).
-
-(2A) A certificate by the Secretary for War Pensions to the effect that a War Pensions Board has determined that for the purposes of [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 the death or disablement of a member is attributable to, or is deemed to be attributable to, his or her service with the forces, or that the condition that resulted in the death or disablement of the member was aggravated by his or her service with the forces, shall for the purposes of this section be conclusive as to the fact which it certifies.
+(2A) *\[Repealed\]*
 
 (3) Where any claim is made against the Crown in respect of any damage, loss, or injury sustained or alleged to have been sustained by or through or in connection with the use of any service aircraft, the provisions of [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 shall, notwithstanding anything in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of that Act, apply with respect to the aircraft as if the applicable provisions of that Act and of any rules made under that Act (if any) have been complied with.
 
@@ -234,9 +229,9 @@ provided that this subsection shall not exempt an officer of the Crown from liab
 <details><summary>Amendment history</summary>
 
 - Section 9 heading: replaced, on 14 December 1962, by [section 2](../1962/120-crown-proceedings-amendment-act-1962.md#DLM340764) of the Crown Proceedings Amendment Act 1962 (1962 No 120).
-- Section 9(1): replaced, on 14 December 1962, by [section 2(1)](../1962/120-crown-proceedings-amendment-act-1962.md#DLM340764) of the Crown Proceedings Amendment Act 1962 (1962 No 120).
-- Section 9(2): replaced, on 14 December 1962, by [section 2(1)](../1962/120-crown-proceedings-amendment-act-1962.md#DLM340764) of the Crown Proceedings Amendment Act 1962 (1962 No 120).
-- Section 9(2A): inserted, on 14 December 1962, by [section 2(1)](../1962/120-crown-proceedings-amendment-act-1962.md#DLM340764) of the Crown Proceedings Amendment Act 1962 (1962 No 120).
+- Section 9(1): repealed, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 9(2): repealed, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 9(2A): repealed, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 9(3): replaced, on 1 September 1990, by [section 101(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 9(3): amended, on 28 November 1991, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/116-civil-aviation-amendment-act-1991.md) of the Civil Aviation Amendment Act 1991 (1991 No 116).
 
@@ -999,6 +994,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Veterans’ Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
 Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
 
