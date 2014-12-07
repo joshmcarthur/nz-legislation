@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2014
+**Version as at:** 7 December 2014
 
 **Assent:** 18 December 1991
 
@@ -5052,13 +5052,14 @@ Where any person makes default in any payment of financial support under this Ac
 
 #### 131 Social security beneficiaries to pay financial support by automatic deduction
 
-Where any person who is required to pay financial support under this Act is in receipt of any benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or under the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954, or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923),—
+Where any person who is required to pay financial support under this Act is in receipt of any benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or under the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014, or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923),—
 
 - (a) [section 129](#DLM256013) of this Act shall not apply; and
 - (b) payments of financial support shall be payable by way of automatic deduction under [Part 10](#DLM256550) of this Act from any instalment of any benefit to which the person is or may become entitled under that Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 131: amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 131: amended, on 5 December 2013, by [section 9(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 131: amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 131: amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -5108,7 +5109,7 @@ Where any person who is required to pay financial support under this Act is in r
   - (ii) the penalty or penalties imposed in accordance with the provisions of paragraphs (a) and (b); and
   - (iii) the penalties, if any, added thereto in accordance with the provisions of this paragraph,—
 
-  as remains unpaid at the expiry of any of the periods of 1 month that, consecutively, succeed the period of month referred to in paragraph (b), an amount equal to 2% of that amount.
+  as remains unpaid at the expiry of any of the periods of 1 month that, consecutively, succeed the period of 1 month referred to in paragraph (b), an amount equal to 2% of that amount.
 
 (2) An amount payable to the Commissioner under subsection (1) is a debt due to the Crown and shall, for all purposes other than for the purposes of [Part 9](#DLM256501), be deemed to be of the same nature as the amount or part thereof in respect of which it is imposed, and shall be recoverable accordingly.
 
@@ -7693,7 +7694,7 @@ Every question of fact arising in any proceeding under this Act (not being crimi
   - (i) carrying into effect the provisions of this Act; or
   - (ii) carrying into effect the provisions of [section 70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
   - (iii) *\[Repealed\]*
-- (d) the communication, to the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or any officer of that department authorised in that behalf or the Secretary for War Pensions, of information relating to the amount of financial support paid by the Commissioner pursuant to [Part 9](#DLM256501) of this Act to any person whose income is required to be determined for the purposes of the Social Security Act 1964 or the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923):
+- (d) the communication, to the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or any officer of that department authorised in that behalf or the General Manager of Veterans’ Affairs New Zealand, of information relating to the amount of financial support paid by the Commissioner pursuant to [Part 9](#DLM256501) of this Act to any person whose income is required to be determined for the purposes of the Social Security Act 1964 or the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923):
 - (db) the communication, to the Chief Executive of the Ministry of Justice or any officer of the Ministry of Justice authorised in that behalf, of information for the purpose of carrying into effect [subpart 4](#DLM254798) of Part 5A:
 - (dc) the communication, to the Commissioner of Police or any Police employee authorised in that behalf, of information for the purpose of carrying into effect [subpart 4](#DLM254798) of Part 5A:
 - (e) the communication, to the Chief Executive of the Ministry of Justice or any officer of the Ministry of Justice authorised in that behalf, of information for the purposes of—
@@ -7753,6 +7754,7 @@ Every question of fact arising in any proceeding under this Act (not being crimi
 - Section 240(2)(c): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 240(2)(c)(ii): amended, on 1 June 1994, by section 2(2)(a) of the Inland Revenue Department Amendment Act (No 2) 1993 (1993 No 134).
 - Section 240(2)(c)(iii): repealed, on 1 June 1994, by section 2(2)(b) of the Inland Revenue Department Amendment Act (No 2) 1993 (1993 No 134).
+- Section 240(2)(d): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 240(2)(d): amended, on 5 December 2013, by [section 9(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 240(2)(d): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 240(2)(d): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -8007,7 +8009,7 @@ shall cease to remain in force at the close of the 30 June 1992.
 
 (2) Every maintenance agreement,—
 
-- (a) which is registered under [section 83](../1980/94-family-proceedings-act-1980.md#DLM40890) of the Family Proceedings Act 1980  and which has effect as a maintenance order under [section 84](../1980/94-family-proceedings-act-1980.md#DLM40892) of that Act; and
+- (a) which is registered under [section 83](../1980/94-family-proceedings-act-1980.md#DLM40890) of the Family Proceedings Act 1980 and which has effect as a maintenance order under [section 84](../1980/94-family-proceedings-act-1980.md#DLM40892) of that Act; and
 - (b) which is, as at the close of 30 June 1992, suspended and unenforceable by reason of the operation of section 27J of the Social Security Act 1964,—
 
 shall cease to be registered under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) at the close of 30 June 1992.
@@ -8028,13 +8030,14 @@ shall cease to be registered under the [Family Proceedings Act 1980](../1980/94-
 - (b) shall continue in full force and effect until whichever is the earliest of the following dates:
   - (i) the date on which child support under a formula assessment commences to be payable, in accordance with this Act, to the person entitled to receive payments under the order or agreement, by the person liable to make those payments; or
   - (ii) in a case where a voluntary agreement made in relation to the child between the parties to the order or agreement is accepted by the Commissioner, the date on which that voluntary agreement first applies in accordance with [section 59](#DLM254096); or
-  - (iii) the date on which a benefit is granted under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) to the person who is entitled to receive payments under the order or agreement; or
+  - (iii) the date on which a benefit is granted under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) to the person who is entitled to receive payments under the order or agreement; or
   - (iv) the date that the order or agreement would have expired if this Act had not been passed,—
 
   and thereupon, at the close of that date, shall cease to remain in force or shall cease to be registered or confirmed under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), as the case may be.
 
 <details><summary>Amendment history</summary>
 
+- Section 263(2)(b)(iii): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 263(2)(b)(iii): amended, on 5 December 2013, by [section 9(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 263(2)(b)(iii): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 263(2)(b)(iii): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -8986,6 +8989,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Veterans’ Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [sections 147–149](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933108)
 
