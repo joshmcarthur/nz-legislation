@@ -10,7 +10,9 @@ gazetted: "2013-06-13"
 
 # Social Security (Effect on Benefit of Warrant to Arrest—Excluded Beneficiaries) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/249-social-security-effect-on-benefit-of-warrant-to-arrestexcluded-beneficiaries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/249-social-security-effect-on-benefit-of-warrant-to-arrestexcluded-beneficiaries.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/249-social-security-effect-on-benefit-of-warrant-to-arrestexcluded-beneficiaries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/249/en/2013-06-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/249-social-security-effect-on-benefit-of-warrant-to-arrestexcluded-beneficiaries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/249-social-security-effect-on-benefit-of-warrant-to-arrestexcluded-beneficiaries.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/249-social-security-effect-on-benefit-of-warrant-to-arrestexcluded-beneficiaries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/249/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 December 2014
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 10th day of June 2013
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to section 132L of the Social Security Act 1964, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Social Development.
+
+Pursuant to [section 132L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -56,10 +64,10 @@ These regulations come into force on 15 July 2013.
 
 #### 4 Beneficiaries excluded from operation of section 75B
 
-Each class, description, or kind of beneficiary to which one of the rest of these regulations applies is for the purposes of section 75B(2)(a)(iii) or, as the case requires, section 75B(2)(b)(ii), of the Act, prescribed by this regulation as a class, description, or kind of beneficiary—
+Each class, description, or kind of beneficiary to which one of the rest of these regulations applies is for the purposes of [section 75B(2)(a)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or, as the case requires, section 75B(2)(b)(ii), of the Act, prescribed by this regulation as a class, description, or kind of beneficiary—
 
-- (a) excluded from the operation of all of the provisions of section 75B of the Act; and
-- (b) each of whom is therefore an **excluded beneficiary** for the purposes of section 75B(3) to (6) or, as the case requires, section 75B(7) and (8), of the Act.
+- (a) excluded from the operation of all of the provisions of [section 75B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act; and
+- (b) each of whom is therefore an **excluded beneficiary** for the purposes of [section 75B(3) to (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or, as the case requires, section 75B(7) and (8), of the Act.
 
 ### Excluded beneficiaries
 
@@ -70,7 +78,7 @@ Each class, description, or kind of beneficiary to which one of the rest of thes
 This regulation applies to every beneficiary who—
 
 - (a) has been granted a benefit, or is a person in respect of whom a benefit or part of a benefit has been granted (for example, a benefit that is sole parent support, an orphan’s benefit under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, or an unsupported child’s benefit under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act); and
-- (b) is not a young person as defined in [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989 (and so is not an excluded beneficiary under section 75B(2)(a)(i) or (b)(i) of the Act); but
+- (b) is not a young person as defined in [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989 (and so is not an excluded beneficiary under [section 75B(2)(a)(i) or (b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act); but
 - (c) is of or under the age of 13 years, or is of or over the age of 14 years but under 17 years and is a person who is or has been married or in a civil union.
 
 <a id="DLM5258817"></a>
@@ -113,12 +121,19 @@ This regulation applies to every beneficiary who—
 (1) This regulation applies to every beneficiary who—
 
 - (a) is absent from New Zealand; but
-- (b) is being paid a veteran's pension (not under any adopted reciprocity agreement but) under [section 74J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954.
+- (b) is being paid a veteran's pension (not under any adopted reciprocity agreement but) under [section 182](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5650812) of the Veterans' Support Act 2014.
 
 (2) This regulation also applies to every beneficiary who—
 
 - (a) is absent from New Zealand; but
-- (b) is being paid a veteran's pension in a specified Pacific country (not under any adopted reciprocity agreement but) under [section 74O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954.
+- (b) is being paid a veteran's pension in a specified Pacific country (not under any adopted reciprocity agreement but) under [section 191](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537707) of the Veterans' Support Act 2014.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1)(b): amended, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
+- Regulation 9(2)(b): amended, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
+
+</details>
 
 <a id="DLM5258821"></a>
 
@@ -154,25 +169,24 @@ This regulation applies to every beneficiary—
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM5258825"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 15 July 2013, are made under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (the **Act**). They prescribe classes, descriptions, or kinds of beneficiary excluded from the operation of section 75B (which relates to the effect on a benefit of a warrant to arrest the beneficiary) of the Act. The following are, in general terms, the prescribed excluded beneficiaries:
-
-- beneficiaries who are not young persons as defined in [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989 (and so are not excluded beneficiaries under section 75B(2)(a)(i) or (b)(i) of the Act), but are of or under the age of 13 years, or are of or over the age of 14 years but under 17 years and are persons who are or have been married or in a civil union:
-- principal caregivers paid only or mainly an orphan’s benefit or unsupported child’s benefit for a dependent child:
-- overseas residents being paid specified benefits under adopted reciprocity agreements:
-- persons absent from New Zealand and under specified provisions paid portable New Zealand superannuation:
-- persons absent from New Zealand and under specified provisions paid portable veterans' pensions:
-- beneficiaries paid benefits at specified hospital rates:
-- beneficiaries paid the Residential Care Subsidy:
-- beneficiaries paid the Residential Support Subsidy.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 13 June 2013.
 
-These regulations are administered by the Ministry of Social Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Social Security (Effect on Benefit of Warrant to Arrest—Excluded Beneficiaries) Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Veterans’ Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587)
