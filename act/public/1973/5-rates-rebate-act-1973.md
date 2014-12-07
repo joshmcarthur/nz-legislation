@@ -9,9 +9,9 @@ assent: "1973-06-13"
 
 # Rates Rebate Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 7 December 2014
 
 **Assent:** 13 June 1973
 
@@ -62,7 +62,7 @@ An Act to make provision for the granting of rebates of rates payable in respect
   - (iv) any money received as a grant to meet funeral expenses:
   - (v) any money paid in respect of any military decoration and received by the recipient of such decoration:
   - (vi) any family tax credit payable under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300):
-  - (vii) any salary or wages of a person in receipt of any supported living payment, sole parent support, or related emergency benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or a veteran's pension under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or a veteran's pension under the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), being salary or wages earned in respect of a period before the date of commencement of that benefit or pension
+  - (vii) any salary or wages of a person in receipt of any supported living payment, sole parent support, or related emergency benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or a veteran's pension under Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or a veteran's pension under the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), being salary or wages earned in respect of a period before the date of commencement of that benefit or pension
 
 **local authority** means a local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
@@ -116,6 +116,7 @@ An Act to make provision for the granting of rebates of rates payable in respect
 - Section 2(1) **income** paragraph (d)(iii): amended, on 1 October 1998, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 2(1) **income** paragraph (d)(vi): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **income** paragraph (d)(vi): amended (with effect from 1 April 2007), on 19 December 2007, by [section 299](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172339) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 2(1) **income** paragraph (d)(vii): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Section 2(1) **income** paragraph (d)(vii): amended, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 2(1) **income** paragraph (d)(vii): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 2(1) **income** paragraph (d)(vii): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -455,6 +456,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Veterans' Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
 [Rates Rebate (Specified Amounts) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/170-rates-rebate-specified-amounts-order-2014.md) (LI 2014/170)
 
