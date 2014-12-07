@@ -9,11 +9,21 @@ assent: "2001-12-14"
 
 # War Pensions Amendment Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/97-war-pensions-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/97-war-pensions-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/97-war-pensions-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/97/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/97-war-pensions-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/97-war-pensions-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/97-war-pensions-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/97/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 December 2014
 
 **Assent:** 14 December 2001
 
-This Act is administered in the New Zealand Defence Force.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the New Zealand Defence Force.
+
+<details><summary>Amendment history</summary>
+
+- War Pensions Amendment Act 2001: repealed, on 7 December 2014, pursuant to [section 276](../2014/56-veterans-support-act-2014.md#DLM5538109) of the Veterans’ Support Act 2014 (2014 No 56).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -348,10 +358,16 @@ The [War Pensions Regulations 1956](https://github.com/joshmcarthur/nz-legislati
 >
 > (2) Subclause (1) does not apply to a claimant or pensioner who is the sole surviving parent of a deceased member of the forces or the surviving spouse or surviving partner of a deceased member having the care and control of a child to, or in respect of, whom a pension is payable.
 
-**Legislative history**
+**Eprint notes**
 
-5 December 2001 Divided from Human Rights Amendment Bill, Bill 145-2, as Bill 145-3A
+### 1 General
 
-11 December 2001 Third reading
+This is an eprint of the War Pensions Amendment Act 2001 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-14 December 2001 Royal assent
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Veterans’ Support Act 2014 (2014 No 56): [section 276](../2014/56-veterans-support-act-2014.md#DLM5538109)
