@@ -9,9 +9,9 @@ assent: "1990-04-01"
 
 # Defence Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 7 December 2014
 
 **Assent:** 1 April 1990
 
@@ -1007,7 +1007,7 @@ An oath of allegiance shall bind the person subscribing it to serve in the Servi
 
 (6) If any such application is not accompanied by the required consent, it shall be accompanied by a statement of the reasons as to why consent has not or cannot be obtained.
 
-(7) The enlistment of any person pursuant to this section shall be binding on that person notwithstanding anything to the contrary in the [Minors Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) or any other enactment.
+(7) The enlistment of any person pursuant to this section shall be binding on that person notwithstanding anything to the contrary in the [Minors’ Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) or any other enactment.
 
 (8) For the purposes of this section, a person shall be deemed to be under a disability if, by reason of his or her mental condition, that person is unable to understand the nature of any objection or, as the case may be, any consent made or given for the purposes of this section.
 
@@ -1208,7 +1208,7 @@ shall be determined from time to time by the Remuneration Authority.
 
 #### 46 Regulations fixing certain terms and conditions of service
 
-Without limiting the power to make regulations under [section 101](#DLM206936), regulations may be made under that section, not inconsistent with this Act, the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), or the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), relating to all or any of the following matters:
+Without limiting the power to make regulations under [section 101](#DLM206936), regulations may be made under that section, not inconsistent with this Act, the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), or the [Veterans' Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772), relating to all or any of the following matters:
 
 - (a) the making of grants in the amounts and circumstances prescribed by the regulations to—
   - (i) discharged or retired members of the Armed Forces; or
@@ -1231,6 +1231,7 @@ Without limiting the power to make regulations under [section 101](#DLM206936), 
 
 <details><summary>Amendment history</summary>
 
+- Section 46: amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 46(a): substituted, on 22 October 2003, by [section 3](../2003/69-defence-amendment-act-2003.md#DLM216595) of the Defence Amendment Act 2003 (2003 No 69).
 
 </details>
@@ -1669,7 +1670,7 @@ Where the Chief of Defence Force intends to fill a position that is vacant or is
 
 #### 66 Obligation to notify appointments
 
-The Chief of Defence Force shall notify to the members of the Civil Staff every appointment (other than that of an acting, temporary, or casual employee) made by the Chief of Defence Force to an position in the Civil Staff.
+The Chief of Defence Force shall notify to the members of the Civil Staff every appointment (other than that of an acting, temporary, or casual employee) made by the Chief of Defence Force to a position in the Civil Staff.
 
 <details><summary>Amendment history</summary>
 
@@ -2020,11 +2021,17 @@ If any member of a unit of the cadet forces that is conducting a training course
 
 #### 80 Members of cadet forces eligible for war pensions
 
-(1) All the provisions of the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), so far as they are applicable and with any necessary modifications, shall apply to every member of the cadet forces for the time being participating in any activity being carried on by the unit of which he or she is a member as if he or she were a member of the forces as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of that Act.
+(1) All the provisions of the [Veterans' Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772), so far as they are applicable and with any necessary modifications, shall apply to every member of the cadet forces for the time being participating in any activity being carried on by the unit of which he or she is a member as if he or she were a member of the forces as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of that Act.
 
 (2) [Section 9](../1950/54-crown-proceedings-act-1950.md#DLM261934) of the Crown Proceedings Act 1950 shall apply to every member of the cadet forces as if he or she were a member of the Armed Forces within the meaning of that section, and as if participation by that member in any activity carried on by the unit of which he or she is a member were service in the Armed Forces.
 
 1971 No 52 s 63
+
+<details><summary>Amendment history</summary>
+
+- Section 80(1): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
+
+</details>
 
 <a id="DLM206495"></a>
 
@@ -2659,6 +2666,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Veterans’ Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
