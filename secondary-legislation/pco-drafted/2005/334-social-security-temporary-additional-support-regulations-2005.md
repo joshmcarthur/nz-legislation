@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Social Security (Temporary Additional Support) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 7 December 2014
 
 Silvia Cartwright, Governor-General
 
@@ -108,7 +108,7 @@ In these regulations, unless the context otherwise requires,—
 
 **net rate**, in relation to any benefit,—
 
-- (a) if the benefit is New Zealand superannuation or a veteran’s pension, means the appropriate rate set out in [Schedule 1](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001 or, as the case may be, [Schedule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954, after the deduction of standard tax; or
+- (a) if the benefit is New Zealand superannuation or a veteran’s pension, means the appropriate rate set out in [Schedule 1](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001 or, as the case may be, the regulations specifying rates of veteran's pension under section [169](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538031) of the Veterans' Support Act 2014, after the deduction of standard tax; or
 - (b) for any other benefit, means the appropriate rate set out in the appropriate schedule of the Act
 
 **non-beneficiary** means a person who is not a beneficiary
@@ -129,7 +129,7 @@ In these regulations, unless the context otherwise requires,—
 
 **standard costs**, as defined by [section 132AB(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, and in relation to an applicant, means the appropriate amount set out in [Schedule 3](#DLM363607)
 
-**standard tax** has the meaning given to it by [section 15](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114207) of the New Zealand Superannuation and Retirement Income Act 2001 or by [section 74C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954, whichever is applicable
+**standard tax** has the meaning given to it by [section 15](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114207) of the New Zealand Superannuation and Retirement Income Act 2001 or by section [170](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538034) of the Veterans' Support Act 2014, whichever is applicable
 
 **temporary additional support** means support of that kind under [section 61G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act
 
@@ -142,12 +142,14 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 4 **Canterbury earthquake-related temporary accommodation costs**: inserted, on 11 March 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/42-social-security-temporary-additional-support-canterbury-earthquake-taa.md) of the Social Security (Temporary Additional Support―Canterbury Earthquake TAA Programme) Amendment Regulations 2011 (SR 2011/42).
 - Regulation 4 **Canterbury Earthquake TAA Programme**: inserted, on 11 March 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/42-social-security-temporary-additional-support-canterbury-earthquake-taa.md) of the Social Security (Temporary Additional Support―Canterbury Earthquake TAA Programme) Amendment Regulations 2011 (SR 2011/42).
 - Regulation 4 **Individual Support Payments Programme**: inserted, on 19 April 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/100-social-security-temporary-additional-support-amendment-regulations-no-4-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 4) 2011 (SR 2011/100).
+- Regulation 4 **net rate** paragraph (a): amended, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Regulation 4 **specified benefits** paragraph (a): replaced, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 4 **specified benefits** paragraph (b): revoked, on 15 July 2013, by [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 4 **specified benefits** paragraph (c): revoked, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 4 **specified benefits** paragraph (d): replaced, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 4 **specified benefits** paragraph (e): replaced, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 4 **standard costs**: amended, on 1 April 2006, by[regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48).
+- Regulation 4 **standard tax**: amended, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Regulation 4 **upper limit**: substituted, on 1 April 2006, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/71-social-security-temporary-additional-support-amendment-regulations-no-2-2006.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2006 (SR 2006/71).
 
 </details>
@@ -172,10 +174,16 @@ In these regulations, unless the context otherwise requires,—
 
 (1) A person may apply for temporary additional support—
 
-- (a) whether or not he or she is receiving any other benefit, pension, or allowance under the Act, the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923), or the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md); but
+- (a) whether or not he or she is receiving any other benefit, pension, or allowance under the Act, the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923), or the [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772); but
 - (b) only if he or she is not, under [regulation 7](#DLM363238), ineligible for that support.
 
 (2) However, if a person is, under [regulation 7(2)](#DLM363238), ineligible for temporary additional support because a member of the person’s family has been granted it, temporary additional support granted to that family member may be reviewed to ensure that his or her allowable costs and chargeable income include the allowable costs, and (if applicable) chargeable income, of the person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1)(a): amended, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
+
+</details>
 
 <a id="DLM363238"></a>
 
@@ -747,8 +755,8 @@ The items referred to in [clause 1](#DLM363282) are—
   - (i) paid to the person by instalments in accordance with [section 80KI to 80KU](../../../act/public/1994/166-tax-administration-act-1994.md#DLM1259631) of the Tax Administration Act 1994; or
   - (ii) not paid by instalments but is one to which, in the chief executive’s opinion, the person is entitled under that subpart:
 - (c) any parental leave payment payable to the person under [Part 7A](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987:
-- (d) any war pension or allowance payable to the person under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md):
-- (e) the rate of any New Zealand superannuation payable to the person under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or any veteran’s pension payable to the person under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md):
+- (d) any pension or allowance payable under the [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772):
+- (e) the rate of any New Zealand superannuation payable to the person under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or any veteran’s pension payable to the person under the [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772):
 - (f) income as defined in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act:
 - (g) the amount of any periodical payments (for example, those included by [clause 4(a)](#DLM363282))—
   - (i) of special assistance payable to the person under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act under any welfare programme; and
@@ -763,6 +771,8 @@ The items referred to in [clause 1](#DLM363282) are—
 
 - Schedule 1 clause 3(b): amended, on 1 April 2008, by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Schedule 1 clause 3(b)(i): amended, on 1 April 2008, by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 1 clause 3(d): replaced, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
+- Schedule 1 clause 3(e): amended, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 
 </details>
 
@@ -1077,6 +1087,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Veterans' Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
