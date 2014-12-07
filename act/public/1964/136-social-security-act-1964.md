@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 7 December 2014
 
 **Assent:** 4 December 1964
 
@@ -127,7 +127,7 @@ Every person exercising or performing a function, duty or power under this Act m
 - (a) means a monetary benefit payable under any of [Parts 1A to 1P](#DLM5468363) or [Part 2](#DLM364892) (including, without limitation, any such benefit payable under this Act by virtue of an agreement or convention given effect in relation to New Zealand by an order under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990); and
 - (aa) *\[Repealed\]*
 - (b) includes—
-  - (i) New Zealand superannuation payable under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) and veterans' pensions payable under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 (including, without limitation, any New Zealand superannuation, or veteran's pension, payable under that Act by virtue of an agreement or convention given effect in relation to New Zealand by an order under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990):
+  - (i) New Zealand superannuation payable under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) and veterans' pensions payable under [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 (including, without limitation, any New Zealand superannuation, or veteran's pension, payable under that Act by virtue of an agreement or convention given effect in relation to New Zealand by an order under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990):
   - (ia) *\[Repealed\]*
   - (ii) *\[Repealed\]*
   - (iia) an incentive payment, a youth payment, and a young parent payment:
@@ -278,9 +278,9 @@ and used for paying or reimbursing those costs
   - (v) any payment in relation to termination of employment made by a company pursuant to its constitution to any of its directors; and
 - (e) includes, as calculated before the deduction (where applicable) of income tax, the value of any goods, services, transport, or accommodation supplied on a regular basis to the person by any other person; but—
 - (f) does not include—
-  - (i) any benefit, grant, allowance, or concession received under this Act or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), including the value of any benefit under [Part 2](#DLM364892) of this Act:
-  - (ii) any pension or allowance under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) received by any person by reason of his or her own disablement:
-  - (iii) any pension received under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) or [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) or [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 by the surviving spouse or partner of a deceased member of the New Zealand or any other Commonwealth forces or of the Emergency Reserve Corps or of the New Zealand mercantile marine in respect of the death of that member:
+  - (i) any benefit, grant, allowance, or concession received under this Act or [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), including the value of any benefit under [Part 2](#DLM364892) of this Act:
+  - (ii) any pension or allowance under the [Veterans' Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) received by any person by reason of his or her own disablement:
+  - (iii) any pension received under the [Veterans' Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) by the surviving spouse or partner of a deceased member of the New Zealand or any other Commonwealth forces or of the Emergency Reserve Corps or of the New Zealand mercantile marine in respect of the death of that member:
   - (iv) any pension or other periodical allowance or any part thereof received by any person from the Government of any Commonwealth country (other than New Zealand) which the chief executive determines is analogous to a pension or allowance specified in subparagraph (ii) or subparagraph (iii):
   - (iva) the value of any assistance of a kind approved by the chief executive provided to a person with a sickness, injury, or disability to obtain or remain in employment:
   - (v) any money received by way of funeral benefit from any friendly society:
@@ -344,9 +344,7 @@ and used for paying or reimbursing those costs
 - (c) an emergency benefit:
 - (d) *\[Repealed\]*
 - (e) a supported living payment:
-- (f) New Zealand superannuation payable at the appropriate rate in clause 2 of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001 or a veteran's pension payable—
-  - (i) at the appropriate rate in clause 1 of [Schedule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 if the pension is subject to abatement under [section 74D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of that Act; or
-  - (ii) at the appropriate rate in clause 2 of [Schedule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954:
+- (f) New Zealand superannuation payable at the appropriate rate in clause 2 of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001 or a veteran's pension payable under [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 if the pension is subject to abatement under [section 171](../2014/56-veterans-support-act-2014.md#DLM5537722) of that Act:
 - (g) an orphan's benefit:
 - (h) *\[Repealed\]*
 - (i) an unsupported child's benefit:
@@ -487,7 +485,7 @@ and used for paying or reimbursing those costs
 
 **union** has the same meaning as in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000
 
-**veteran's pension** means a veteran's pension payable under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954
+**veteran's pension** means a veteran's pension payable under [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014
 
 **work test**, in relation to a person, means the person's obligations under [section 102A(1)](#DLM365297); and **work test obligations** has a corresponding meaning
 
@@ -557,7 +555,7 @@ and used for paying or reimbursing those costs
 
 (2A) *\[Repealed\]*
 
-(3) Except for the purposes of a means assessment under [Part 4](#DLM366044), and notwithstanding the definition of the term income in subsection (1), where it is necessary to determine, for the purposes of this Act or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), the income of any person who—
+(3) Except for the purposes of a means assessment under [Part 4](#DLM366044), and notwithstanding the definition of the term income in subsection (1), where it is necessary to determine, for the purposes of this Act or [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), the income of any person who—
 
 - (a) meets the residential qualification for New Zealand superannuation set out in the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); and
 - (b) is aged 60 years or more and whose spouse or partner (if any), being a spouse or partner whose age is less than that of the person whose income is being determined, is aged 60 years or more; and
@@ -601,6 +599,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **benefit** paragraph (a): amended, on 1 July 2001, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 3(1) **benefit** paragraph (aa): repealed, on 1 July 2001, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 3(1) **benefit** paragraph (b)(i): replaced, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 3(1) **benefit** paragraph (b)(i): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 3(1) **benefit** paragraph (b)(i): amended, on 5 December 2013, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 3(1) **benefit** paragraph (b)(i): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 3(1) **benefit** paragraph (b)(ia): repealed, on 15 April 2005, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
@@ -678,10 +677,13 @@ and used for paying or reimbursing those costs
 - Section 3(1) **income** paragraph (d)(iva): inserted, on 1 July 2002, by [section 6](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134910) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 3(1) **income** paragraph (d)(iv): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) **income** paragraph (d)(v): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 3(1) **income** paragraph (f)(i): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 3(1) **income** paragraph (f)(i): amended, on 5 December 2013, by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 3(1) **income** paragraph (f)(i): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 3(1) **income** paragraph (f)(i): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 3(1) **income** paragraph (f)(i): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 3(1) **income** paragraph (f)(ii): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 3(1) **income** paragraph (f)(iii): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 3(1) **income** paragraph (f)(iii): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) **income** paragraph (f)(iv): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) **income** paragraph (f)(iva): inserted, on 1 September 1998, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
@@ -726,8 +728,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **income-tested benefit** paragraph (b): amended, on 15 July 2013, by [section 85(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **income-tested benefit** paragraph (d): repealed, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) **income-tested benefit** paragraph (e): amended, on 15 July 2013, by [section 96(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 3(1) **income-tested benefit** paragraph (f): replaced, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 3(1) **income-tested benefit** paragraph (f): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 3(1) **income-tested benefit** paragraph (f): replaced, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 3(1) **income-tested benefit** paragraph (h): repealed, on 15 April 2005, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 3(1) **income-tested benefit** paragraph (j): repealed, on 15 July 2013, by [section 70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **income-tested benefit** paragraph (k): inserted, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
@@ -802,6 +803,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **transitional retirement benefit**: repealed, on 15 April 2005, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 3(1) **union**: replaced, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 3(1) **veteran's pension**: replaced, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 3(1) **veteran’s pension**: amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 3(1) **work preparation exercise**: repealed, on 15 July 2013, by [section 98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **work test**: replaced, on 1 October 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 3(1) **work test**: amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -848,6 +850,7 @@ and used for paying or reimbursing those costs
 - Section 3(2): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(2A): repealed, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(3): inserted, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 3(3): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 3(3): amended, on 5 December 2013, by [section 15(5)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 3(3): amended, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 3(3): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
@@ -951,7 +954,7 @@ and used for paying or reimbursing those costs
 
 #### 5 Chief executive to comply with directions
 
-(1) In the exercise of powers, functions, and discretions conferred on the chief executive by this Act or the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), the chief executive must comply with any general or special directions given to the chief executive in writing by the Minister.
+(1) In the exercise of powers, functions, and discretions conferred on the chief executive by this Act or the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or  the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), the chief executive must comply with any general or special directions given to the chief executive in writing by the Minister.
 
 (2) As soon as practicable after giving a direction under subsection (1), the Minister must publish in the *Gazette* and present to the House of Representatives a copy of the direction.
 
@@ -963,6 +966,7 @@ and used for paying or reimbursing those costs
 <details><summary>Amendment history</summary>
 
 - Section 5: replaced, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 5(1): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 5(1): amended, on 5 December 2013, by [section 15(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 5(1): amended, on 21 April 2005, pursuant to [section 5(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346469) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 5(1): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -1149,7 +1153,7 @@ and used for paying or reimbursing those costs
 - (k) a decision under [section 116C(2)(a)](#DLM5478874) to the effect that a beneficiary does not have a good and sufficient reason, on the ground that the beneficiary is addicted to, or dependent on, controlled drugs, for either or both:
   - (i) not complying with a drug testing obligation under [section 102B(1)](#DLM5478831):
   - (ii) failing to apply for suitable employment that requires candidates to undertake drug tests; or
-- (l) a decision to decline a claim for a veteran's pension under [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954, or to cancel any such pension, in either case on the ground of the applicant's or beneficiary's mental or physical infirmity.
+- (l) a decision to decline a claim for a veteran's pension under [section 164](../2014/56-veterans-support-act-2014.md#DLM5537734) of the Veterans' Support Act 2014, or to cancel any such pension, in either case on the ground of the applicant's or beneficiary's mental or physical infirmity.
 
 (2) An appeal under this section must be made within—
 
@@ -1171,6 +1175,7 @@ and used for paying or reimbursing those costs
 <details><summary>Amendment history</summary>
 
 - Section 10B: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 10B(1)(l): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 
 </details>
 
@@ -1196,7 +1201,7 @@ within a period (being not less than 5 working days after the notice is given) a
 
 (2) The purposes specified in subsection (1) are—
 
-- (a) determining whether a person who is receiving, or has received, or made a claim for, a benefit or payment under this Act or under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or under a welfare programme approved by the Minister under [section 124(1)(d)](#DLM365476) of this Act is or was entitled to receive that benefit or that payment; or
+- (a) determining whether a person who is receiving, or has received, or made a claim for, a benefit or payment under this Act or under [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or under a welfare programme approved by the Minister under [section 124(1)(d)](#DLM365476) of this Act is or was entitled to receive that benefit or that payment; or
 - (b) determining the rate of benefit or payment that is or was applicable to that person; or
 - (c) determining whether a person who has been issued with, or has made a claim for, an entitlement card under regulations in force under [section 132A](#DLM366001), is or was entitled to be issued with that card; or
 - (d) conducting or reviewing a means assessment under [Part 4](#DLM366044) (relating to payment for contracted care services as defined in [section 136](#DLM366050)), or determining whether any such means assessment is correct; or
@@ -1205,7 +1210,7 @@ within a period (being not less than 5 working days after the notice is given) a
   - (i) this Act; or
   - (ii) [sections 27I to 27ZI](#DLM361340) (except [section 27X](#DLM361553)) of, and [Schedule 20](#DLM367157) of, this Act (as preserved by [section 256(1)](../1991/142-child-support-act-1991.md#DLM257729) of the Child Support Act 1991); or
   - (iii) [section 61CA](#DLM362565) of this Act; or
-- (f) discharging the chief executive's functions under this Act or under any regulations in force under this Act or under the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or under any welfare programme approved by the Minister under [section 124(1)(d)](#DLM365476) of this Act.
+- (f) discharging the chief executive's functions under this Act or under any regulations in force under this Act or under the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or under any welfare programme approved by the Minister under [section 124(1)(d)](#DLM365476) of this Act.
 
 (3) A person who—
 
@@ -1241,14 +1246,15 @@ and is contained in, or comprises the whole or part of, any book, account, state
 - Section 11(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 11(1): amended, on 17 September 1997, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 11(1)(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 11(2)(a): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 11(2)(a): amended, on 5 December 2013, by [section 15(6)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 11(2)(a): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 11(2)(a): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 11(2)(a): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 11(2)(a): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 11(2)(d): replaced, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 11(2)(da): inserted, on 17 September 1997, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 11(2)(e)(i): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 11(2)(f): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 11(2)(f): amended, on 5 December 2013, by [section 15(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 11(2)(f): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 11(2)(f): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -1767,13 +1773,14 @@ The Authority shall have a seal, which shall be judicially noticed by all courts
 
 #### 12I Functions of Appeal Authority
 
-(1) The functions of the Appeal Authority shall be to sit as a judicial authority for the determination of appeals in accordance with [section 12J](#DLM360964) of this Act and [section 16A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954.
+(1) The functions of the Appeal Authority shall be to sit as a judicial authority for the determination of appeals in accordance with [section 12J](#DLM360964) of this Act.
 
 (2) In hearing and determining any appeal, the Appeal Authority shall have all the powers, duties, functions, and discretions that the chief executive had in respect of the same matter.
 
 <details><summary>Amendment history</summary>
 
 - Section 12I: inserted, on 1 May 1974, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 12I(1): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 12I(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
@@ -1796,7 +1803,8 @@ The Authority shall have a seal, which shall be judicially noticed by all courts
 
 - (a) any of the provisions of [Parts 1A to 1P](#DLM5468363), [Part 2](#DLM364892), [Part 4](#DLM366044), or [Part 5](#DLM4686044); or
 - (b) a welfare programme approved by the Minister under [section 124(1)(d)](#DLM365476); or
-- (c) [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954; or
+- (c) *\[Repealed\]*
+- (cb) [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014, subject to [section 175(2)](../2014/56-veterans-support-act-2014.md#DLM5538042) of that Act; or
 - (d) [Part 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001; or
 - (e) the [Family Benefits (Home Ownership) Act 1964](32-family-benefits-home-ownership-act-1964.md#DLM351688); or
 - (f) any regulations in force under [section 132A](#DLM366001) or [155](#DLM366354) of this Act.
@@ -1866,6 +1874,8 @@ The Authority shall have a seal, which shall be judicially noticed by all courts
 <details><summary>Amendment history</summary>
 
 - Section 12J: replaced, on 7 July 2014, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 12J(1)(c): repealed, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 12J(1)(cb): inserted, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 
 </details>
 
@@ -3244,7 +3254,7 @@ The rate of a child disability allowance granted under [section 39A](#DLM361659)
 A child disability allowance shall not be payable under this Act in addition to—
 
 - (a) any benefit which is granted to the child under this Act, apart from an unsupported child's benefit or an orphan's benefit or a disability allowance:
-- (b) any pension or allowance which is granted to the child under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), apart from a child's war pension or a war orphan's pension:
+- (b) any pension or allowance which is granted to the child under the [Veterans' Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772), apart from a children's pension:
 - (c) weekly compensation within the meaning of [section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Accident Compensation Act 2001 that is payable to the child.
 
 <details><summary>Amendment history</summary>
@@ -3255,6 +3265,7 @@ A child disability allowance shall not be payable under this Act in addition to�
 - Section 39D: amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 39D(a): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 39D(a): amended, on 1 April 1991, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 39D(b): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 39D(c): replaced, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 39D(c): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
@@ -5267,17 +5278,19 @@ While a domestic epidemic management notice is in force, and for any period afte
 
 Funeral grants shall not be payable under [section 61DB](#DLM362709) or [section 61DC](#DLM362736) or [section 61DD](#DLM362759) if—
 
-- (a) [clause 64](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105427) of Schedule 1 of the Accident Compensation Act 2001 applies in respect of the deceased; or
-- (b) a payment under [section 74A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 is payable in respect of the deceased; or
-- (c) a payment under regulation 45 of the War Pensions Regulations 1956, or an analogous payment, is payable in respect of the deceased; or
+- (a) [clause 64](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105427) of Schedule 1 of the Accident Compensation Act 2001 or subpart [8](../2014/56-veterans-support-act-2014.md#DLM5618936) of Part 5 of the Veterans' Support Act 2014 applies in respect of the deceased; or
+- (b) a payment under section [174](../2014/56-veterans-support-act-2014.md#DLM5538032) of the Veterans' Support Act 2014 is payable in respect of the deceased; or
+- (c) a payment under Part [5](../2014/56-veterans-support-act-2014.md#DLM5618914) of the Veterans' Support Act 2014 is payable in respect of the deceased; or
 - (d) the deceased person, including a deceased child, was not ordinarily resident in New Zealand on the date of death.
 
 <details><summary>Amendment history</summary>
 
 - Section 61DA: replaced, on 1 August 1991, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 61DA(a): replaced, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
+- Section 61DA(a): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 61DA(a): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 61DA(b): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 61DA(b): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 61DA(c): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 
 </details>
 
@@ -5861,6 +5874,12 @@ by increasing the amount of any benefit, allowance, lump sum payment, subsidy ra
 
 (7) In this section, **subsidy rate** means the first percentage figure set out in any particular clause of [Part 2](#DLM366981) of Schedule 18.
 
+2016-03-02
+
+[Social Security (Rates of Benefits and Allowances) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md)
+
+This order deemed expired on 2 March 2016 (1 year after it was laid before the House) unless expressly validated and confirmed before that date.
+
 <details><summary>Amendment history</summary>
 
 - Section 61H: replaced, on 19 March 1990, by section 3(1) of the Social Security Amendment Act 1990 (1990 No 5).
@@ -6005,11 +6024,11 @@ Where a child aged 18 years or over is not financially independent and is attend
 
 #### 64 Mode of ascertaining income for benefit purposes
 
-(1) Where in relation to the rate of any benefit reference is made in this Act or in any schedule of this Act or in [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or in the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) to the annual income of the beneficiary or of any other person, that reference shall, unless the context otherwise requires, be deemed to be a reference to the estimated income of the person concerned for the period of 52 weeks commencing on the date on which the benefit, if granted or renewed, as the case may be, will commence.
+(1) Where in relation to the rate of any benefit reference is made in this Act or in any schedule of this Act or in Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or in the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) to the annual income of the beneficiary or of any other person, that reference shall, unless the context otherwise requires, be deemed to be a reference to the estimated income of the person concerned for the period of 52 weeks commencing on the date on which the benefit, if granted or renewed, as the case may be, will commence.
 
 (2) Except as provided in subsection (3), the estimated annual income for the period of 52 weeks specified in subsection (1) shall be deemed to be an amount equal to the income received by the person concerned for a period of 52 weeks ending on such day preceding the date on which the benefit, if granted or renewed, will commence as the chief executive determines.
 
-(2A) Where, in relation to the rate of any benefit or additional benefit, reference is made in this Act or in any schedule of this Act or in [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or in the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) to the weekly income of a person, such income shall, unless the context otherwise requires, be determined by dividing the person's total income over the appropriate number of weeks specified in regulations made under this Act (not exceeding 52 weeks) by the number of weeks in that period.
+(2A) Where, in relation to the rate of any benefit or additional benefit, reference is made in this Act or in any schedule of this Act or in Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or in the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) to the weekly income of a person, such income shall, unless the context otherwise requires, be determined by dividing the person's total income over the appropriate number of weeks specified in regulations made under this Act (not exceeding 52 weeks) by the number of weeks in that period.
 
 (2B) For the purposes of determining a person's weekly income under subsection (2A), the chief executive may determine the period or periods to which any income relates, having regard to—
 
@@ -6024,6 +6043,7 @@ Where a child aged 18 years or over is not financially independent and is attend
 <details><summary>Amendment history</summary>
 
 - Section 64 heading: amended, on 26 September 2002, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 64(1): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 64(1): amended, on 5 December 2013, by [section 15(6)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 64(1): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 64(1): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -6033,6 +6053,7 @@ Where a child aged 18 years or over is not financially independent and is attend
 - Section 64(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 64(2): amended, on 11 October 1978, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
 - Section 64(2A): inserted, on 11 October 1978, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 64(2A): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 64(2A): amended, on 5 December 2013, by [section 15(6)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 64(2A): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 64(2A): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -6297,7 +6318,7 @@ being a payment made to the person or to some other person on behalf of or for t
 
 (3) Before a disability allowance is granted under this section, the chief executive may require the applicant, or the spouse or partner or child of the applicant, as the case may require, to be examined by a medical practitioner nominated by the chief executive for the purpose.
 
-(4) Despite anything to the contrary in this section, the chief executive may, in the chief executive's discretion, refuse to grant a disability allowance or may terminate a disability allowance already granted or may grant a disability allowance at a reduced rate, if the applicant is in receipt of a war disablement pension under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), or an entitlement under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), or an overseas pension or periodical allowance which the chief executive deems to be analogous to such war disablement pension or entitlement, in respect of a disability which gives rise to an application for a disability allowance under this section.
+(4) Despite anything to the contrary in this section, the chief executive may, in the chief executive's discretion, refuse to grant a disability allowance or may terminate a disability allowance already granted or may grant a disability allowance at a reduced rate, if the applicant is in receipt of a disablement pension under Part [3](../2014/56-veterans-support-act-2014.md#DLM5537946), or an entitlement under Part [4](../2014/56-veterans-support-act-2014.md#DLM5537985), of the Veterans' Support Act 2014, or an entitlement under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), or an overseas pension or periodical allowance which the chief executive deems to be analogous to such war disablement pension or entitlement, in respect of a disability which gives rise to an application for a disability allowance under this section.
 
 (5) Notwithstanding anything in this section but subject to [section 68A](#DLM363168), if—
 
@@ -6394,6 +6415,7 @@ and that the person would otherwise have been entitled to receive a disability a
 - Section 69C(3): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69C(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(4): replaced, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
+- Section 69C(4): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 69C(4): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 69C(4): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 69C(5): inserted, on 28 September 1982, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/16-social-security-amendment-act-1982.md) of the Social Security Amendment Act 1982 (1982 No 16).
@@ -6487,7 +6509,7 @@ and that the person would otherwise have been entitled to receive a disability a
 
 - (a) any benefit or allowance received under or pursuant to—
   - (i) this Act or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); or
-  - (ii) the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) (other than a war disability pension); and
+  - (ii) the [Veterans' Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) (other than a disablement pension under Part [3](../2014/56-veterans-support-act-2014.md#DLM5537946) of that Act); and
 - (b) the gross amount of any payment received in consideration of providing board and lodgings to any person in excess of 2—
 
 but does not include any amount specified in regulations made under [section 132D](#DLM366025)
@@ -6541,6 +6563,7 @@ or that person's spouse or partner has directly or indirectly deprived himself o
 - Section 69FA(1) **income** paragraph (a)(i): amended, on 5 December 2013, by [section 15(5)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 69FA(1) **income** paragraph (a)(i): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 69FA(1) **income** paragraph (a)(i): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 69FA **income** paragraph (a)(ii): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 69FA(1) **medical services**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 69FA(2): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 69FA(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -6584,24 +6607,24 @@ or that person's spouse or partner has directly or indirectly deprived himself o
 
 #### 69G Reasonable steps to be taken to obtain overseas pension
 
-(1) Every applicant for a benefit under this Act or under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) shall provide to the chief executive information establishing, to the satisfaction of the chief executive,—
+(1) Every applicant for a benefit under this Act or under Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) shall provide to the chief executive information establishing, to the satisfaction of the chief executive,—
 
 - (a) that the applicant and the spouse or partner of the applicant have taken all reasonable steps to obtain any overseas pension to which either or both of them may be entitled or that may be granted to either or both of them; and
 - (b) that the applicant has taken all reasonable steps to obtain any overseas pension to which any dependant of the applicant may be entitled or that may be granted to any dependant of the applicant.
 
 (2) The chief executive may give to—
 
-- (a) an applicant for a benefit under this Act or under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); or
-- (b) a beneficiary under this Act or under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); or
-- (c) the spouse or partner of an applicant for a benefit under this Act or under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); or
-- (d) the spouse or partner of a beneficiary under this Act or under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923)—
+- (a) an applicant for a benefit under this Act or under Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); or
+- (b) a beneficiary under this Act or under Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); or
+- (c) the spouse or partner of an applicant for a benefit under this Act or under Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); or
+- (d) the spouse or partner of a beneficiary under this Act or under Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923)—
 
 a written notice requiring that person to take all reasonable steps, within a period specified by the chief executive, to obtain any overseas pension to which that person may be entitled or that may be granted to that person.
 
 (3) The chief executive may give to—
 
-- (a) an applicant for a benefit under this Act or under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); or
-- (b) a beneficiary under this Act or under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923)—
+- (a) an applicant for a benefit under this Act or under Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); or
+- (b) a beneficiary under this Act or under Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923)—
 
 a written notice requiring that person to take all reasonable steps, within a period specified by the chief executive, to obtain any overseas pension to which any dependant of that person may be entitled or that may be granted to any dependant of that person.
 
@@ -6619,6 +6642,7 @@ a written notice requiring that person to take all reasonable steps, within a pe
 <details><summary>Amendment history</summary>
 
 - Section 69G: inserted, on 2 October 1996, by section 3 of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
+- Section 69G(1): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 69G(1): amended, on 5 December 2013, by [section 15(9)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 69G(1): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 69G(1): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -6627,22 +6651,26 @@ a written notice requiring that person to take all reasonable steps, within a pe
 - Section 69G(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 69G(1)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69G(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 69G(2)(a): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 69G(2)(a): amended, on 5 December 2013, by [section 15(9)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 69G(2)(a): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 69G(2)(a): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 69G(2)(a): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 69G(2)(a): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 69G(2)(b): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 69G(2)(b): amended, on 5 December 2013, by [section 15(9)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 69G(2)(b): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 69G(2)(b): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 69G(2)(b): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 69G(2)(b): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 69G(2)(c): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 69G(2)(c): amended, on 5 December 2013, by [section 15(9)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 69G(2)(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69G(2)(c): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 69G(2)(c): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 69G(2)(c): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 69G(2)(c): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 69G(2)(d): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 69G(2)(d): amended, on 5 December 2013, by [section 15(9)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 69G(2)(d): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69G(2)(d): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
@@ -6650,11 +6678,13 @@ a written notice requiring that person to take all reasonable steps, within a pe
 - Section 69G(2)(d): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 69G(2)(d): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 69G(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 69G(3)(a): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 69G(3)(a): amended, on 5 December 2013, by [section 15(9)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 69G(3)(a): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 69G(3)(a): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 69G(3)(a): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 69G(3)(a): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 69G(3)(b): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 69G(3)(b): amended, on 5 December 2013, by [section 15(9)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 69G(3)(b): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 69G(3)(b): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -6672,7 +6702,7 @@ a written notice requiring that person to take all reasonable steps, within a pe
 
 #### 69H Information on rate of overseas pension to be provided
 
-(1) Every applicant for a benefit under this Act or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) shall provide to the chief executive information establishing, to the satisfaction of the chief executive, the rate of any overseas pension granted to any of the following persons:
+(1) Every applicant for a benefit under this Act or Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) shall provide to the chief executive information establishing, to the satisfaction of the chief executive, the rate of any overseas pension granted to any of the following persons:
 
 - (a) the applicant:
 - (b) the applicant's spouse or partner:
@@ -6680,7 +6710,7 @@ a written notice requiring that person to take all reasonable steps, within a pe
 
 (2) Where an applicant does not comply with subsection (1) within 10 working days after applying for the benefit, the chief executive may refuse to grant the benefit applied for.
 
-(3) Every beneficiary under this Act or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) shall provide to the chief executive, as requested from time to time in a written notice given to that person by the chief executive, information establishing, to the satisfaction of the chief executive, the rate of any overseas pension granted to any of the following persons:
+(3) Every beneficiary under this Act or Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) shall provide to the chief executive, as requested from time to time in a written notice given to that person by the chief executive, information establishing, to the satisfaction of the chief executive, the rate of any overseas pension granted to any of the following persons:
 
 - (a) the beneficiary:
 - (b) the beneficiary's spouse or partner:
@@ -6700,6 +6730,7 @@ whichever occurs first.
 <details><summary>Amendment history</summary>
 
 - Section 69H: inserted, on 2 October 1996, by section 3 of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
+- Section 69H(1): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 69H(1): amended, on 5 December 2013, by [section 15(9)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 69H(1): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 69H(1): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -6708,6 +6739,7 @@ whichever occurs first.
 - Section 69H(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 69H(1)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69H(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 69H(3): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 69H(3): amended, on 5 December 2013, by [section 15(9)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 69H(3): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 69H(3): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -6742,32 +6774,32 @@ It is the duty of the chief executive to take all reasonable steps to assist any
 
 (1) For the purposes of this Act, if—
 
-- (a) any person qualified to receive a benefit under this Act or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) is entitled to receive or receives, in respect of that person or of that person's spouse or partner or of that person's dependants, or if that person's spouse or partner or any of that person's dependants is entitled to receive or receives, a benefit, pension, or periodical allowance granted elsewhere than in New Zealand; and
-- (b) the benefit, pension, or periodical allowance, or any part of it, is in the nature of a payment which, in the opinion of the chief executive, forms part of a programme providing benefits, pensions, or periodical allowances for any of the contingencies for which benefits, pensions, or allowances may be paid under this Act or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) which is administered by or on behalf of the Government of the country from which the benefit, pension, or periodical allowance is received—
+- (a) any person qualified to receive a benefit under this Act or Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) is entitled to receive or receives, in respect of that person or of that person's spouse or partner or of that person's dependants, or if that person's spouse or partner or any of that person's dependants is entitled to receive or receives, a benefit, pension, or periodical allowance granted elsewhere than in New Zealand; and
+- (b) the benefit, pension, or periodical allowance, or any part of it, is in the nature of a payment which, in the opinion of the chief executive, forms part of a programme providing benefits, pensions, or periodical allowances for any of the contingencies for which benefits, pensions, or allowances may be paid under this Act or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or under the [Veterans' Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) which is administered by or on behalf of the Government of the country from which the benefit, pension, or periodical allowance is received—
 
-the rate of the benefit or benefits that would otherwise be payable under this Act or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) shall, subject to subsection (3), be reduced by the amount of such overseas benefit, pension, or periodical allowance, or part thereof, as the case may be, being an amount determined by the chief executive in accordance with regulations made under this Act:
+the rate of the benefit or benefits that would otherwise be payable under this Act or Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) shall, subject to subsection (3), be reduced by the amount of such overseas benefit, pension, or periodical allowance, or part thereof, as the case may be, being an amount determined by the chief executive in accordance with regulations made under this Act:
 
 provided that if the chief executive determines that the overseas benefit, pension, or periodical allowance, or any part of it, is in the nature of, and is paid for similar purposes as,—
 
 - (a) compensation for injury or death for which payment could be made under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) if the injury or death had occurred in New Zealand after the commencement of that Act; or
-- (b) a war pension or allowance granted under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of a type which would not affect any recipient's entitlement to a benefit in accordance with [section 72](#DLM363741) unless the pension or allowance is a pension or payment granted under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954; or
+- (b) a war pension or allowance granted under the [Veterans' Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) of a type which would not affect any recipient's entitlement to a benefit in accordance with [section 72](#DLM363741) unless the pension or allowance is a pension or payment granted under [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014; or
 - (c) a disability allowance granted under this Act—
 
 such overseas benefit, pension, or periodical allowance, or part of it, as the case may be, shall be treated as if it were in fact such compensation, war pension or allowance, or disability allowance.
 
 (1A) Subsection (1) does not apply to New Zealand superannuation payable overseas under [section 26](../2001/84-new-zealand-superannuation-act-2001.md#DLM114259) of the New Zealand Superannuation and Retirement Income Act 2001.
 
-(1B) Subsection (1) does not apply to a veteran's pension payable overseas under [section 74J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954.
+(1B) Subsection (1) does not apply to a veteran's pension payable overseas under section [182](../2014/56-veterans-support-act-2014.md#DLM5650812) of the Veterans' Support Act 2014.
 
 (2) Nothing in subsection (1) shall preclude the chief executive from deciding the date on which the chief executive's determination under paragraph (b) of, or the proviso to, the said subsection (1) shall take effect, which date may be a date before, on, or after the date of such determination.
 
 (3) In any case where paragraph (a) and paragraph (b) of subsection (1) apply and the proviso to subsection (1) does not apply, the chief executive may—
 
-- (a) make an arrangement with an overseas pensioner, in accordance with any regulations made under [section 132C](#DLM366020), to pay to the overseas pensioner the rate of the benefit or benefits that is payable under this Act or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) and to receive from the overseas pensioner an amount equivalent to the amount of the overseas pension that the overseas pensioner receives, if—
+- (a) make an arrangement with an overseas pensioner, in accordance with any regulations made under [section 132C](#DLM366020), to pay to the overseas pensioner the rate of the benefit or benefits that is payable under this Act or Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) and to receive from the overseas pensioner an amount equivalent to the amount of the overseas pension that the overseas pensioner receives, if—
   - (i) the overseas pensioner agrees to make such an arrangement; and
   - (ii) the overseas pensioner has not previously made such an arrangement and voluntarily terminated it; and
   - (iii) the chief executive has not previously ceased to make payments under paragraph (b) because of the overseas pensioner's failure to comply with such an arrangement; and
-- (b) pay to the overseas pensioner, in accordance with an arrangement made under paragraph (a), the rate of the benefit or benefits that is payable under this Act or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), if the chief executive receives from the overseas pensioner, in accordance with the arrangement, an amount equivalent to the amount of the overseas pension that the overseas pensioner receives.
+- (b) pay to the overseas pensioner, in accordance with an arrangement made under paragraph (a), the rate of the benefit or benefits that is payable under this Act or Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), if the chief executive receives from the overseas pensioner, in accordance with the arrangement, an amount equivalent to the amount of the overseas pension that the overseas pensioner receives.
 
 (3A) The chief executive may from time to time, on behalf of the Crown, enter into contracts with 1 or more registered banks for the purpose of implementing arrangements under subsection (3)(a).
 
@@ -6781,7 +6813,7 @@ such overseas benefit, pension, or periodical allowance, or part of it, as the c
 
 (4) For the purposes of this Act, a payment under subsection (3)(b) shall, in respect of the period to which the payment relates, be deemed to be payment of—
 
-- (a) the benefit or benefits that are payable to that overseas pensioner in that period under this Act or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), at the rate at which that benefit or those benefits are so payable but reduced in accordance with subsection (1); and
+- (a) the benefit or benefits that are payable to that overseas pensioner in that period under this Act or Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), at the rate at which that benefit or those benefits are so payable but reduced in accordance with subsection (1); and
 - (b) the amount of the overseas pension that that overseas pensioner is entitled to receive or has received in that period.
 
 (5) Subsections (3) and (4) shall come into force on a date to be appointed by the Governor-General by Order in Council.
@@ -6789,6 +6821,7 @@ such overseas benefit, pension, or periodical allowance, or part of it, as the c
 <details><summary>Amendment history</summary>
 
 - Section 70: replaced, on 10 October 1975, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/123-social-security-amendment-act-1975.md) of the Social Security Amendment Act 1975 (1975 No 123).
+- Section 70(1): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 70(1): amended, on 5 December 2013, by [section 15(9)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 70(1): amended, on 21 April 2005, by[section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 70(1): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -6797,12 +6830,14 @@ such overseas benefit, pension, or periodical allowance, or part of it, as the c
 - Section 70(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 70(1): amended, on 2 October 1996, by section 4(1) of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
 - Section 70(1)(a): replaced, on 12 December 1985, by section 16(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
+- Section 70(1)(a): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 70(1)(a): amended, on 5 December 2013, by [section 15(9)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 70(1)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 70(1)(a): amended, on 21 April 2005, by[section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 70(1)(a): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 70(1)(a): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 70(1)(a): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 70(1)(b): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 70(1)(b): amended, on 5 December 2013, by [section 15(9)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 70(1)(b): amended, on 21 April 2005, by[section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 70(1)(b): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
@@ -6813,13 +6848,16 @@ such overseas benefit, pension, or periodical allowance, or part of it, as the c
 - Section 70(1) proviso paragraph (a): replaced, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
 - Section 70(1) proviso paragraph (a): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 70(1) proviso paragraph (a): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
+- Section 70(1) proviso paragraph (b): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 70(1) proviso paragraph (b): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 70(1) proviso paragraph (c): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 70(1A): inserted, on 5 January 2010, by [section 9](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609418) of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
 - Section 70(1B): inserted, on 5 January 2010, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/41-war-pensions-amendment-act-2009.md) of the War Pensions Amendment Act 2009 (2009 No 41).
+- Section 70(1B): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 70(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 70(3): inserted, on 2 October 1996, by section 4(2) of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
 - Section 70(3): brought into force, on 7 November 1996, by the [Social Security (Alternative Arrangement for Overseas Pensions) Commencement Order 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/316-social-security-alternative-arrangement-for-overseas-pensions-commencement.md) (SR 1996/316).
+- Section 70(3)(a): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 70(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 70(3)(a): amended, on 5 December 2013, by [section 15(5)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 70(3)(a): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
@@ -6827,6 +6865,7 @@ such overseas benefit, pension, or periodical allowance, or part of it, as the c
 - Section 70(3)(a): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 70(3)(a): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 70(3)(a)(iii): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 70(3)(b): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 70(3)(b): amended, on 5 December 2013, by [section 15(5)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 70(3)(b): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 70(3)(b): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -6840,6 +6879,7 @@ such overseas benefit, pension, or periodical allowance, or part of it, as the c
 - Section 70(3C): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 70(4): inserted, on 2 October 1996, by section 4(2) of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
 - Section 70(4): brought into force, on 7 November 1996, by the [Social Security (Alternative Arrangement for Overseas Pensions) Commencement Order 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/316-social-security-alternative-arrangement-for-overseas-pensions-commencement.md) (SR 1996/316).
+- Section 70(4)(a): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 70(4): amended, on 17 July 2013, by [section 161](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166175) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 70(4)(a): amended, on 5 December 2013, by [section 15(5)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 70(4)(a): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
@@ -6974,7 +7014,7 @@ only the parent whom the chief executive is satisfied has the greater responsibi
 
 #### 71 Special provisions where compensation or damages recoverable by applicant
 
-(1) Notwithstanding anything to the contrary in this Act or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), where any person who has recovered or is entitled to recover compensation or damages from any other person in respect of any disability caused by accident or disease or in respect of wrongful or unjustifiable dismissal claims any benefit, the following provisions shall apply:
+(1) Notwithstanding anything to the contrary in this Act or Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), where any person who has recovered or is entitled to recover compensation or damages from any other person in respect of any disability caused by accident or disease or in respect of wrongful or unjustifiable dismissal claims any benefit, the following provisions shall apply:
 
 - (a) where any compensation or damages have been recovered, the chief executive may refuse to grant a benefit or may grant a reduced benefit for the period of disability or loss of expectation of employment in respect of which the compensation or damages have been paid or are deemed by the chief executive to have been paid; and
 - (b) where any applicant for a benefit has a claim against any person to recover any compensation or damages, the chief executive may grant a benefit subject to the condition that the whole or such part of the benefit as the chief executive may require shall be repaid to the chief executive out of any compensation or damages that may thereafter be recovered, and in any such case the amount of the benefit or that part thereof, as the case may be, shall constitute a charge on the compensation or damages and is a debt due to the Crown under [section 85A(b) and (e)](#DLM364804), and subject to recovery under [section 86(1)](#DLM364809) (chief executive's duty to recover debt referred to in section 85A), from the beneficiary or from any person liable for the payment of the compensation or damages.
@@ -6986,6 +7026,7 @@ only the parent whom the chief executive is satisfied has the greater responsibi
 <details><summary>Amendment history</summary>
 
 - Section 71(1): amended, on 5 December 2013, by [section 15(5)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 71(1): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 71(1): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 71(1): amended, on 15 April 2003, by[section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 71(1): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
@@ -7005,7 +7046,7 @@ only the parent whom the chief executive is satisfied has the greater responsibi
 
 #### 71A Deduction of weekly compensation from income-tested benefits
 
-(1) Subject to subsection (4), this section applies to a person who is qualified to receive an income-tested benefit (other than New Zealand superannuation or a veteran's pension unless the veteran's pension would be subject to abatement under [section 74D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954) where—
+(1) Subject to subsection (4), this section applies to a person who is qualified to receive an income-tested benefit (other than New Zealand superannuation or a veteran's pension unless the veteran's pension would be subject to abatement under section [171](../2014/56-veterans-support-act-2014.md#DLM5537722) of the Veterans' Support Act 2014) where—
 
 - (a) the person is entitled to receive or receives weekly compensation in respect of the person or his or her spouse or partner or a dependent child; or
 - (b) the person's spouse or partner receives weekly compensation.
@@ -7023,6 +7064,7 @@ only the parent whom the chief executive is satisfied has the greater responsibi
 <details><summary>Amendment history</summary>
 
 - Section 71A: replaced, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
+- Section 71A(1): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 71A(1): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 71A(1)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 71A(1)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
@@ -7033,22 +7075,20 @@ only the parent whom the chief executive is satisfied has the greater responsibi
 
 <a id="DLM363741"></a>
 
-#### 72 Limitation where applicant receiving another benefit or war pension
+#### 72 Limitation where applicant receiving another benefit or pension
 
 Notwithstanding anything to the contrary in this Act,—
 
 - (a) no person is entitled to receive more than 1 benefit in his or her own right, except as provided in [sections 39D](#DLM361675), [61EA](#DLM362856), [61G](#DLM362924), [61GA](#DLM362956), and [69C](#DLM363196), and [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004:
-- (b) no person who is granted a pension or allowance under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) or in respect of whom such a pension or allowance is payable, other than—
+- (b) no person who is granted a pension or allowance under the [Veterans' Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) or in respect of whom such a pension or allowance is payable, other than—
   - (i) a pension or allowance granted to that person by reason of his own disablement; or
-  - (ia) a pension or payment granted under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of that Act; or
-  - (ii) a pension or a mother's allowance granted to that person as the widow of a deceased member of the New Zealand or any other Commonwealth forces or of the Emergency Reserve Corps or of the New Zealand mercantile marine; or
+  - (ia) a pension or payment granted under Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of that Act; or
+  - (ii) a surviving spouse or partner pension under Part [3](../2014/56-veterans-support-act-2014.md#DLM5537946) of the Veterans' Support Act 2014; or
   - (iii) an allowance in respect of services rendered as an attendant on a disabled member of the New Zealand or any other Commonwealth forces or of the Emergency Reserve Corps or of the New Zealand mercantile marine,—
 
   shall be granted any benefit:
 
-  provided also that, if a mother's allowance is payable to a widow under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), the rate of benefit shall not exceed the benefit that could be paid to that widow if she had no dependent child or children:
-
-  provided further that any person may receive a supported living payment on the ground of sickness, injury, disability, or total blindness, or jobseeker support on the ground of sickness, injury, or disability, or a youth payment or young parent payment granted pursuant to [section 158(2)(c)(ii)](#DLM4686072) or [164(2)(c)(ii)](#DLM4686080) to a person who qualifies for an exemption under [section 105](#DLM365312) from the obligation to undertake education or training or work-based learning in [section 170(1)(a)](#DLM4686087) on the ground of his or her sickness, injury, or disability or a child disability allowance, in addition to a child's pension under [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), or [section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954:
+  provided further that any person may receive a supported living payment on the ground of sickness, injury, disability, or total blindness, or jobseeker support on the ground of sickness, injury, or disability, or a youth payment or young parent payment granted pursuant to [section 158(2)(c)(ii)](#DLM4686072) or [164(2)(c)(ii)](#DLM4686080) to a person who qualifies for an exemption under [section 105](#DLM365312) from the obligation to undertake education or training or work-based learning in [section 170(1)(a)](#DLM4686087) on the ground of his or her sickness, injury, or disability or a child disability allowance, in addition to a children’s pension under section [72](../2014/56-veterans-support-act-2014.md#DLM5537979) of the Veterans' Support Act 2014:
 
 - (c) where any part of a benefit is payable in respect of the spouse or partner of an applicant, that part shall not be paid for any period when a personal benefit is payable in respect of the spouse or partner.
 
@@ -7056,20 +7096,21 @@ Notwithstanding anything to the contrary in this Act,—
 
 <details><summary>Amendment history</summary>
 
+- Section 72 heading: amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 72: amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 72(a): replaced, on 3 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/60-social-security-amendment-act-no-2-1998.md) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
 - Section 72(a): amended, on 7 July 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 72(a): amended, on 17 November 2000, by [section 7(1)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 72(b): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 72(b)(i): amended, on 1 April 1990, by [section 14(11)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (1990 No 26).
 - Section 72(b)(ia): inserted, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 72(b)(ii): amended, on 20 October 1972, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/133-social-security-amendment-act-1972.md) of the Social Security Amendment Act 1972 (1972 No 133).
+- Section 72(b)(ia): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 72(b)(ii): replaced, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 72(b)(iii): amended, on 7 June 1967, by section 2(a) of the Social Security Amendment Act 1967 (1967 No 4).
 - Section 72(b) first proviso: repealed, on 1 April 1990, by [section 14(11)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (1990 No 26).
-- Section 72(b) second proviso: inserted, on 20 October 1972, by [section 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/133-social-security-amendment-act-1972.md) of the Social Security Amendment Act 1972 (1972 No 133).
-- Section 72(b) second proviso: amended, on 15 July 2013, by [section 96(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 72(b) second proviso: amended, on 15 July 2013, by [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 72(b) second proviso: amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 72(b) second proviso: repealed, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 72(b) third proviso: inserted, on 20 October 1972, by [section 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/133-social-security-amendment-act-1972.md) of the Social Security Amendment Act 1972 (1972 No 133).
+- Section 72(b) third proviso: amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 72(b) third proviso: amended, on 1 July 2001, by [section 15(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 72(b) third proviso: amended, on 1 October 1998, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 72(b) third proviso: amended, on 1 September 1998, by [section 12(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
@@ -7112,7 +7153,7 @@ Notwithstanding anything to the contrary in this Act,—
 
 #### 74 Limitation in certain other cases
 
-(1) Notwithstanding anything to the contrary in this Act or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), the chief executive may, in the chief executive's discretion, refuse to grant any benefit or may terminate or reduce any benefit already granted or may grant a benefit at a reduced rate in any case where the chief executive is satisfied—
+(1) Notwithstanding anything to the contrary in this Act or Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), the chief executive may, in the chief executive's discretion, refuse to grant any benefit or may terminate or reduce any benefit already granted or may grant a benefit at a reduced rate in any case where the chief executive is satisfied—
 
 - (a) that the applicant, or the spouse or partner of the applicant or any person in respect of whom the benefit or any part of the benefit is or would be payable, is not ordinarily resident in New Zealand; or
 - (b) *\[Repealed\]*
@@ -7132,6 +7173,7 @@ Notwithstanding anything to the contrary in this Act,—
 
 <details><summary>Amendment history</summary>
 
+- Section 74(1): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 74(1): amended, on 5 December 2013, by [section 15(5)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 74(1): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 74(1): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -7226,7 +7268,7 @@ Notwithstanding anything to the contrary in this Act,—
 
 (4) Despite subsection (3)(b)(ii), subsection (2) does not apply to a person described in subsection (1A).
 
-(5) Subsection (2) applies despite anything in this Act or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954.
+(5) Subsection (2) applies despite anything in this Act or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014.
 
 <details><summary>Amendment history</summary>
 
@@ -7247,6 +7289,7 @@ Notwithstanding anything to the contrary in this Act,—
 - Section 74A(4): inserted, on 8 August 2001, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/44-social-security-amendment-act-no-2-2001.md) of the Social Security Amendment Act (No 2) 2001 (2001 No 44).
 - Section 74A(4): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 74A(5): inserted, on 8 August 2001, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/44-social-security-amendment-act-no-2-2001.md) of the Social Security Amendment Act (No 2) 2001 (2001 No 44).
+- Section 74A(5): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 74A(5): amended, on 5 December 2013, by [section 15(5)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 74A(5): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 74A(5): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -7434,7 +7477,7 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 - (a) the other provisions of this section; or
 - (b) any agreement or convention adopted under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990; or
 - (c) [sections 21 to 35](../2001/84-new-zealand-superannuation-act-2001.md#DLM114251) of the New Zealand Superannuation and Retirement Income Act 2001; or
-- (d) [sections 74E to 74T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954.
+- (d) sections [176](../2014/56-veterans-support-act-2014.md#DLM5537705) to [196](../2014/56-veterans-support-act-2014.md#DLM5537747) of the Veterans' Support Act 2014.
 
 (2) A benefit is payable to a beneficiary in respect of any 1 or more absences of the beneficiary from New Zealand equal to or shorter than 4 weeks in total in any 52-week period if—
 
@@ -7482,7 +7525,7 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 (9) Nothing in subsections (2) to (8) applies to the following:
 
 - (a) New Zealand superannuation payable under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923):
-- (b) veterans' pensions payable under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954:
+- (b) veterans' pensions payable under Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014:
 - (c) entitlements pursuant to an agreement or convention that is given effect in relation to New Zealand by an Order in Council made pursuant to [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990.
 
 <details><summary>Amendment history</summary>
@@ -7491,6 +7534,7 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 - Section 77 heading: amended, on 15 July 2013, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(1): replaced, on 15 July 2013, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(1)(b): amended, on 5 December 2013, by [section 15(4)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 77(1)(d): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 77(2): replaced, on 15 July 2013, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(2A): inserted, on 15 July 2013, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(3): replaced, on 15 July 2013, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -7506,6 +7550,7 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 - Section 77(7): inserted, on 15 July 2013, by [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(8): inserted, on 15 July 2013, by [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(9): inserted, on 15 July 2013, by [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 77(9)(b): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 77(9)(c): amended, on 5 December 2013, pursuant to [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 
 </details>
@@ -7569,7 +7614,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 #### 80 Commencement of benefits
 
-(1) Except as otherwise provided in this section or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), a benefit shall commence on the later of—
+(1) Except as otherwise provided in this section or Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), a benefit shall commence on the later of—
 
 - (a) the date the applicant became entitled to receive it; or
 - (b) the date the application for it was received.
@@ -7641,6 +7686,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 <details><summary>Amendment history</summary>
 
 - Section 80: replaced, on 1 April 1997, by section 34 of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 80(1): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 80(1): amended, on 5 December 2013, by [section 15(5)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 80(1): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 80(1): amended, on 15 April 2003, by[section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -8525,7 +8571,7 @@ The following payments or other sums are debts due to the Crown:
   - (i) paid as a recoverable grant of assistance; or
   - (ii) otherwise recoverable from that person under the terms and conditions of the programme:
 - (e) any amount described by this Act as a debt due to the Crown from the person:
-- (f) a sum (an **overpayment**), paid or advanced under this Act or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or [Part 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001 to or for the credit of a person—
+- (f) a sum (an **overpayment**), paid or advanced under this Act or Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or [Part 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001 to or for the credit of a person—
   - (i) that is in excess of the amount to which the person is entitled; or
   - (ii) to which the person has no entitlement.
 
@@ -8533,6 +8579,7 @@ The following payments or other sums are debts due to the Crown:
 
 - Section 85A: inserted, on 26 September 2002, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 85A heading: amended, on 7 July 2014, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 85A(f): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 85A(f): amended, on 5 December 2013, by [section 15(5)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 85A(f): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 85A(f): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -8628,7 +8675,7 @@ The following payments or other sums are debts due to the Crown:
 
 **Recovery of penalty from beneficiary who obtains by fraud amount in excess of entitlement**
 
-(2) Subject to subsections (2A) and (2B), if any person has obtained any payment or received any credit or advance referred to in [section 85A](#DLM364804) in excess of the amount to which he or she was entitled and, in the opinion of the chief executive, that payment or credit or advance in excess was obtained by fraud, the chief executive may, in his or her discretion, which discretion may be exercised in respect of any particular case or class or classes of case, recover from that person, by way of penalty, an amount not exceeding 3 times the amount in excess. Nothing in this subsection shall relieve that person from any other liability in respect of any fraud committed by him or her. Any penalty under this subsection may be recovered by way of deduction from any instalments of the same or any other benefit or student allowance or payment thereafter becoming payable to that person under this Act or under [section 124(1)(d)](#DLM365476) or under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); and may be recovered as a debt due to the Crown at the suit of the chief executive.
+(2) Subject to subsections (2A) and (2B), if any person has obtained any payment or received any credit or advance referred to in [section 85A](#DLM364804) in excess of the amount to which he or she was entitled and, in the opinion of the chief executive, that payment or credit or advance in excess was obtained by fraud, the chief executive may, in his or her discretion, which discretion may be exercised in respect of any particular case or class or classes of case, recover from that person, by way of penalty, an amount not exceeding 3 times the amount in excess. Nothing in this subsection shall relieve that person from any other liability in respect of any fraud committed by him or her. Any penalty under this subsection may be recovered by way of deduction from any instalments of the same or any other benefit or student allowance or payment thereafter becoming payable to that person under this Act or under [section 124(1)(d)](#DLM365476) or under Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); and may be recovered as a debt due to the Crown at the suit of the chief executive.
 
 (2A) The chief executive shall not impose any penalty on any person under subsection (2)—
 
@@ -8719,9 +8766,9 @@ The following payments or other sums are debts due to the Crown:
 - Section 86(1F): repealed, on 30 April 2007, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(2) heading: inserted, on 7 July 2014, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(2): replaced, on 30 June 1993, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86(2): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 86(2): amended, on 5 December 2013, by [section 15(6)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 86(2): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 86(2): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 86(2): amended, on 26 September 2002, by [section 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(2): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 86(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -11577,7 +11624,7 @@ to anything done, before 31 December 2001, which—
 
 Every person who makes any statement knowing it to be false in any material particular, or who wilfully does or says anything or omits to do or say anything for the purpose of misleading or attempting to mislead any officer concerned in the administration of this Act or any other person whomsoever, for the purpose of receiving or continuing to receive (for himself or for any other person), or which results in himself or any other person receiving or continuing to receive—
 
-- (a) any benefit under this Act or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); or
+- (a) any benefit under this Act or Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); or
 - (b) any exemption from any obligation under this Act; or
 - (c) any payment from a Crown Bank Account in accordance with this Act; or
 - (d) any entitlement card issued under regulations made pursuant to [section 132A](#DLM366001); or
@@ -11594,6 +11641,7 @@ commits an offence and shall be liable on conviction to imprisonment for a term 
 - Section 127: amended, on 30 June 1993, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 127: amended, on 23 December 1977, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/133-social-security-amendment-act-no-2-1977.md) of the Social Security Amendment Act (No 2) 1977 (1977 No 133).
 - Section 127(a): replaced, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 127(a): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 127(a): amended, on 5 December 2013, by [section 15(5)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 127(a): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 127(a): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -13013,7 +13061,7 @@ In this Part and in Schedule 26,—
 - (a) *\[Repealed\]*
 - (b) an emergency benefit, supported living payment, or jobseeker support; or
 - (c) New Zealand superannuation paid at a rate specified in clause 2 of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001; or
-- (d) a veteran’s pension paid at a rate specified in clause 2 of [Schedule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954
+- (d) a veteran’s pension at the relationship (partner not receiving superannuation or pension) rate or the relationship (partner not receiving superannuation or pension) legacy rate (as defined in section [158](../2014/56-veterans-support-act-2014.md#DLM5537989) of the Veterans' Support Act 2014)
 
 **teen parent unit** means an educational facility for teenage parents attached to a State school (within the meaning of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md))
 
@@ -13033,6 +13081,7 @@ In this Part and in Schedule 26,—
 - Section 157 **specified beneficiary** paragraph (b): amended, on 15 July 2013, by [section 93(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 157 **specified beneficiary** paragraph (b): amended, on 15 July 2013, by [section 108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 157 **specified beneficiary** paragraph (b): amended, on 15 July 2013, by [section 128(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 157 **specified beneficiary** paragraph (d): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 
 </details>
 
@@ -13771,6 +13820,12 @@ The chief executive may assign a contracted service provider to a young person,�
 
 To a beneficiary with 1 or more dependent children: $299.45 a week, subject to Income Test 1.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 1: amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+
+</details>
+
 <a id="DLM5494607"></a>
 
 #### 2
@@ -13781,14 +13836,14 @@ For the purposes of [clause 1](#DLM5494606), the chief executive may, in his or 
 
 #### 3
 
-For the purposes of [clause 1](#DLM5494606), the chief executive may, in his or her discretion, treat all or any part of the income (including, without limitation, any pension or allowance under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md)) of the spouse or partner of an applicant to whom [section 20A(d) or (f)](#DLM5468353) applies as if it were income derived by that applicant if the chief executive—
+For the purposes of [clause 1](#DLM5494606), the chief executive may, in his or her discretion, treat all or any part of the income (including, without limitation, any pension or allowance under the [Veterans' Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772)) of the spouse or partner of an applicant to whom [section 20A(d) or (f)](#DLM5468353) applies as if it were income derived by that applicant if the chief executive—
 
 - (a) has had regard to its nature and the means by which it was derived; and
 - (b) considers that treatment of it to be reasonable in the circumstances.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3A clause 1: amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 3A clause 3: amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 
 </details>
 
@@ -14895,8 +14950,8 @@ For the purpose of a means assessment as to assets conducted under [section 146]
 - Schedule 27 Part 2 clause 4 **assets** paragraph (c): repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 Part 2 clause 4 **exempt assets** paragraph (e): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Schedule 27 Part 2 clause 4 **exempt assets** paragraph (ea): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
-- Schedule 27 clause 4 **exempt assets** paragraph (ea): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Schedule 27 clause 4 **exempt assets** paragraph (ea)(ii): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 27 Part 2 clause 4 **exempt assets** paragraph (ea): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 27 Part 2 clause 4 **exempt assets** paragraph (ea)(ii): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -16894,6 +16949,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Veterans' Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
 [Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/154-social-security-long-term-residential-care-amendment-regulations-no-2-2014.md) (LI 2014/154)
 
