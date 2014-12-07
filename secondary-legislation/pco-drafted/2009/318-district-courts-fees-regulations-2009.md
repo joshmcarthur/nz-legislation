@@ -10,9 +10,9 @@ gazetted: "2009-10-22"
 
 # District Courts Fees Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2014-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2014
+**Version as at:** 7 December 2014
 
 Anand Satyanand, Governor-General
 
@@ -190,7 +190,7 @@ Transitional provisions relating to the amendments made by the [District Courts 
 - (a) the applicant has been granted legal aid in respect of the matter for which the fee is payable; or
 - (b) the applicant has not been granted legal aid in respect of the matter for which the fee is payable and the applicant—
   - (i) is dependent for the payment of his or her living expenses on a benefit of a kind specified in any of paragraphs (a) to (e) and (j) of the definition of income-tested benefit in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
-  - (ii) is wholly dependent for the payment of his or her living expenses on New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran's pension under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md); or
+  - (ii) is wholly dependent for the payment of his or her living expenses on New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran's pension under the [Veterans’ Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772); or
   - (iii) would otherwise suffer undue financial hardship if he or she paid the fee.
 
 (4) For the purposes of these regulations, a proceeding that concerns a matter of genuine public interest is—
@@ -201,6 +201,12 @@ Transitional provisions relating to the amendments made by the [District Courts 
   - (ii) has been or is intended to be commenced by an organisation that, by its governing enactment, constitution, or rules, is expressly or by necessary implication required to promote matters in the public interest.
 
 (5) An application under subclause (1) must be made in a form approved for the purpose by the chief executive of the Ministry of Justice unless, in a particular case, the Registrar considers that an application in that form is not necessary.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(3)(b)(ii): amended, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
+
+</details>
 
 <a id="DLM2438108"></a>
 
@@ -583,6 +589,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Veterans’ Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587)
 
 [District Courts Fees Amendment Regulations (No 2) 2014](../2014/221-district-courts-fees-amendment-regulations-no-2-2014.md#DLM6150905) (LI 2014/221)
 
