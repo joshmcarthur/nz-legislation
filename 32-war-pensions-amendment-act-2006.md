@@ -9,11 +9,21 @@ assent: "2006-06-30"
 
 # War Pensions Amendment Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/32-war-pensions-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/32-war-pensions-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/32-war-pensions-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/32/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/32-war-pensions-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/32-war-pensions-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/32-war-pensions-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/32/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 December 2014
 
 **Assent:** 30 June 2006
 
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
 This Act is administered by the New Zealand Defence Force.
+
+<details><summary>Amendment history</summary>
+
+- War Pensions Amendment Act 2006: repealed, on 7 December 2014, pursuant to [section 276](../2014/56-veterans-support-act-2014.md#DLM5538109) of the Veterans’ Support Act 2014 (2014 No 56).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -108,14 +118,16 @@ The [Social Security (Long-term Residential Care) Regulations 2005](https://gith
 - (a) the person's spouse or partner continues to be in long-term residential care in a hospital or rest home; and
 - (b) the person is not himself or herself in long-term residential care.
 
-**Legislative history**
+**Eprint notes**
 
-21 February 2006 Introduction (Bill 22-1)
+### 1 General
 
-1 March 2006 First reading and referral to Social Services Committee
+This is an eprint of the War Pensions Amendment Act 2006 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-4 May 2006 Reported from Social Services Committee
+### 2 About this eprint
 
-13 June 2006 Divided from New Zealand Superannuation and Veterans' Pensions (Entitlements of Spouses and Partners of People in Long-term Residential Care and Remedial Matters) Bill (Bill 22-1) as Bill 22-2B
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-27 June 2006 Third reading
+### 3 Amendments incorporated in this eprint
+
+Veterans’ Support Act 2014 (2014 No 56): [section 276](../2014/56-veterans-support-act-2014.md#DLM5538109)
