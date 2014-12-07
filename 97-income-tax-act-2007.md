@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 7 December 2014
 
 **Assent:** 1 November 2007
 
@@ -4757,6 +4757,7 @@ amount , corresponding income year , income , income year , personal service reh
 - (f) a payment under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) paid by the Corporation as defined in that Act, of weekly compensation that is not recovered or recoverable under [section 248](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103114) of that Act:
 - (g) a payment under [section 81(1)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101426) of the Accident Compensation Act 2001 paid by the Corporation as defined in that Act, for attendant care as defined in [schedule 1, clause 12](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104562) of that Act:
 - (h) a personal service rehabilitation payment for a person under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)
+- (i) a payment of weekly compensation made under [subpart 5](../2014/56-veterans-support-act-2014.md#DLM5602254) of Part 4 of the Veterans' Support Act 2014.
 
 **education grant** means a basic grant or an independent circumstances grant under regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
@@ -4780,6 +4781,7 @@ accident compensation payment , amount , chief executive of the administering de
 - Section CF 1(2) **accident compensation payment** paragraph (g): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CF 1(2) **accident compensation payment** paragraph (h): added (with effect on 1 April 2008), on 6 October 2009, by [section 26](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178419) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CF 1(2) **accident compensation payment** paragraph (h): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CF 1(2) **accident compensation payment** paragraph (i): inserted, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Section CF 1 list of defined terms **living alone payment**: repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section CF 1 list of defined terms **personal service rehabilitation payment**: inserted, on 1 July 2008, by [section 320(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172380) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -8594,7 +8596,7 @@ employment income , exempt income , foreign-sourced amount , income , transition
 
 (1) The following are exempt income:
 
-- (a) a pension or allowance under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), other than a veteran’s pension:
+- (a) a pension or allowance under the [Veterans' Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) (including a lump sum paid pursuant to an election under [section 53(1)(b)](../2014/56-veterans-support-act-2014.md#DLM5537956) of that Act), other than weekly compensation paid under [subpart 5](../2014/56-veterans-support-act-2014.md#DLM5602254) of Part 4 of that Act or a veteran’s pension:
 - (b) a pension or allowance of any other kind granted in New Zealand or overseas by any government relating to any war or to disability attributable to or aggravated by service in the armed forces or the police:
 - (c) a payment of portable New Zealand superannuation:
 - (d) a payment of portable veteran’s pension:
@@ -8615,6 +8617,7 @@ amount , exempt income , New Zealand superannuation , overseas pension , pay , p
 
 <details><summary>Amendment history</summary>
 
+- Section CW 28(1)(a): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Section CW 28(2)(a)(i): amended, on 17 July 2013, by [section 15(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165821) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CW 28(2)(a)(ii): amended, on 5 December 2013, by [section 12(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section CW 28(2)(b): amended, on 17 July 2013, by [section 15(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165821) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -8796,10 +8799,17 @@ amount , disabled workshop payment , exempt income , income , income-tested bene
 - (a) a payment by a friendly society, but not a payment referred to in paragraph (d) or (e) of the definition of **accident compensation payment** in [section CF 1(2)](#DLM1512819) (Benefits, pensions, compensation, and government grants):
 - (b) a payment from a sickness, accident, or death benefit fund to which the person was a contributor when the period of incapacity began, but not a payment referred to in paragraph (d) or (e) of the definition of **accident compensation payment** in [section CF 1(2)](#DLM1512819):
 - (c) a payment under a policy of personal sickness or accident insurance, or an accident insurance contract, but neither a payment referred to in paragraph (d) or (e) or (f) of the definition of **accident compensation payment** in [section CF 1(2)](#DLM1512819) nor a payment calculated according to loss of earnings or profits.
+- (d) an impairment payment made under [subpart 4](../2014/56-veterans-support-act-2014.md#DLM5602244) of Part 4 of the Veterans' Support Act 2014.
 
 accident insurance contract , exempt income , friendly society , interest , lease , pay , payment relating to incapacity for work , sickness, accident, or death benefit fund
 
 2004 No 35 s [CW 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CW 34(2)(d): inserted, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
+
+</details>
 
 <a id="DLM1513252"></a>
 
@@ -69963,11 +69973,17 @@ amount , tax credit
 
 #### MA 5 Advice from outside agencies
 
-In determining a person’s entitlement to a tax credit under [subparts MB to MF](#DLM1518453) and [MZ](#DLM1518621), the Commissioner may obtain the advice of the chief executive or, as applicable, the person appointed under [section 61A](../1990/28-defence-act-1990.md#DLM206425) of the Defence Act 1990 for the purposes of the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md).
+In determining a person’s entitlement to a tax credit under [subparts MB to MF](#DLM1518453) and [MZ](#DLM1518621), the Commissioner may obtain the advice of the chief executive or, as applicable, the General Manager of Veterans’ Affairs New Zealand appointed under [section 200(1)](../2014/56-veterans-support-act-2014.md#DLM5538064) of the Veterans' Support Act 2014.
 
 chief executive , Commissioner , tax credit
 
 2004 No 35 s [KD 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section MA 5: amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
+
+</details>
 
 <a id="DLM1518417"></a>
 
@@ -70001,11 +70017,11 @@ tax credit
 - (a) a person who is employed in a pay period that is longer than 1 week is treated as undertaking the employment activities to a uniform daily extent for the period:
 - (b) a person who is employed becomes incapacitated as described in subsection (3) and is unable to undertake employment in a week in which but for the incapacity they would be employed for the number of hours set out in subsection (1)(a) and (b) is treated as having been employed for the hours referred to:
 - (c) a person who is taking parental leave under the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103) for which a parental leave payment under Part 7A of that Act is payable, is treated as employed in the week for the number of hours for which they would have worked but for the period of parental leave:
-- (d) a person who receives or will receive weekly compensation from the Accident Compensation Corporation as a surviving spouse or partner of a deceased claimant is treated as being employed, during the week to which that compensation relates, for the number of hours that the deceased claimant would have been employed for in a week before dying, but for their incapacity. The number of hours under this paragraph are in addition to the person's own hours.
+- (d) a person who receives or will receive weekly compensation from the Accident Compensation Corporation, Veterans' Affairs New Zealand, or both, as a surviving spouse or partner of a deceased claimant is treated as being employed, during the week to which that compensation relates, for the number of hours that the deceased claimant would have been employed for in a week before dying, but for their incapacity. The number of hours under this paragraph are in addition to the person's own hours.
 
 **Incapacity**
 
-(3) The incapacity referred to in subsection (2)(b) and (d) is an incapacity due to personal injury by accident for which an accident compensation earnings-related payment has been, is being, or will be paid.
+(3) The incapacity referred to in subsection (2)(b) and (d) is an incapacity due to personal injury by accident for which an accident compensation earnings-related payment, weekly income compensation under [subpart 4](../2014/56-veterans-support-act-2014.md#DLM5537962) of Part 3 of the Veterans' Support Act 2014 or weekly compensation under [subpart 5](../2014/56-veterans-support-act-2014.md#DLM5602254) of Part 4 of that Act, or both, has been, is being, or will be paid.
 
 accident compensation earnings-related payment , civil union partner , de facto partner , employment , pay , pay period , spouse
 
@@ -70017,6 +70033,8 @@ accident compensation earnings-related payment , civil union partner , de facto 
 - Section MA 7(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 349(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178652) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MA 7(2)(c): amended (with effect on 1 April 2008), on 2 November 2012, by [section 120(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985891) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MA 7(2)(d): inserted (with effect on 1 April 2008), on 2 November 2012, by [section 120(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985891) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MA 7(2)(d): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
+- Section MA 7(3): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Section MA 7(3): amended (with effect on 1 April 2008), on 2 November 2012, by [section 120(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985891) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MA 7 list of defined terms **employment**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 349(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178652) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -70655,7 +70673,7 @@ civil union partner , de facto partner , family scheme income , income year , no
 - (k) lump sum compensation under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
 - (kb) a payment of a foster care allowance under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Children, Young Persons, and Their Families Act 1989:
 - (l) a monetary benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) that is exempt income:
-- (m) a pension or allowance under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) that is exempt income:
+- (m) a pension or allowance under the [Veterans' Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) that is exempt income:
 - (n) a payment that is exempt income under [section CW 33(1)(c), (e), or (f)](#DLM1513240) (Allowances and benefits):
 - (o) an amount that is declared not to be income for the purposes of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) by a regulation under [section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
 - (p) included in the family scheme income of the person under another section:
@@ -70675,6 +70693,7 @@ assessable income , dispose , exempt income , family scheme income , income , in
 - Section MB 13: added, on 1 April 2011, by [section 112](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425629) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 13(2)(g): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section MB 13(2)(kb): inserted (with effect on 1 April 2011), on 2 November 2012, by [section 123](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985894) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MB 13(2)(m): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Section MB 13(2)(q): amended (with effect on 1 April 2011), on 24 May 2011, by [section 7](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691722) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 - Section MB 13(2)(r): added (with effect on 1 April 2011), on 24 May 2011, by [section 7](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691722) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 
@@ -70806,11 +70825,11 @@ child , civil union partner , de facto partner , entitlement period , New Zealan
 
 Despite [sections MC 3 to MC 5](#DLM1518479), a person does not qualify for—
 
-- (a) an abating WFF tax credit if, during the relationship period, they receive a parent’s allowance under [section 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954:
+- (a) an abating WFF tax credit if, during the relationship period, they receive a parent's allowance continued by [clause 3](../2014/56-veterans-support-act-2014.md#DLM5659515) of Schedule 1 of the Veterans' Support Act 2014 or a children's pension under [section 72](../2014/56-veterans-support-act-2014.md#DLM5537979) or [75](../2014/56-veterans-support-act-2014.md#DLM5998604) of that Act:
 - (b) an in-work tax credit, parental tax credit, or minimum family tax credit if, during the relationship period, they receive—
   - (i) an income-tested benefit; or
   - (ii) *\[Repealed\]*
-  - (iii) a parent’s allowance.
+  - (iii) a parent’s allowance or a children's pension.
 
 abating WFF tax credit , income-tested benefit , in-work tax credit , minimum family tax credit , parental tax credit , relationship period
 
@@ -70818,9 +70837,11 @@ abating WFF tax credit , income-tested benefit , in-work tax credit , minimum fa
 
 <details><summary>Amendment history</summary>
 
+- Section MC 6(a): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Section MC 6(a): amended, on 1 April 2008, by [section 460(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172770) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 6(b): amended, on 1 April 2008, by [section 460(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172770) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 6(b)(ii): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 355(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178657) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MC 6(b)(iii): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Section MC 6 list of defined terms **abating WFF tax credit**: inserted, on 1 April 2008, by [section 460(3)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172770) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 6 list of defined terms **family assistance credit**: repealed, on 1 April 2008, by [section 460(3)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172770) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 6 list of defined terms **family tax credit**: repealed, on 1 April 2008, by [section 460(3)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172770) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -71350,7 +71371,7 @@ The fourth requirement for an entitlement to an in-work tax credit is that the p
 
 - (a) an income-tested benefit; or
 - (b) a basic grant and an independent circumstances grant made under regulations made under [section 193](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964, [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, or an enactment substituted for those sections; or
-- (c) a parent’s allowance under [section 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954.
+- (c) a parent's allowance continued by [clause 3](../2014/56-veterans-support-act-2014.md#DLM5659515) of Schedule 1 of the Veterans' Support Act 2014 or a children's pension under [section 72](../2014/56-veterans-support-act-2014.md#DLM5537979) or [75](../2014/56-veterans-support-act-2014.md#DLM5998604) of that Act.
 
 civil union partner , de facto partner , income-tested benefit , in-work tax credit , spouse
 
@@ -71359,6 +71380,7 @@ civil union partner , de facto partner , income-tested benefit , in-work tax cre
 <details><summary>Amendment history</summary>
 
 - Section MD 8: amended, on 1 April 2008, by [section 473(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172786) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 8(c): replaced, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Section MD 8 list of defined terms **in-work payment**: repealed, on 1 April 2008, by [section 473(2)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172786) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 8 list of defined terms **in-work tax credit**: inserted, on 1 April 2008, by [section 473(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172786) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -85767,6 +85789,7 @@ amount , amount of tax , Commissioner , employee , employer , employer monthly s
   - (i) a bonus, commission, gratuity, overtime pay, or other pay of any kind; and
   - (ii) a payment described in subsections (2) to (8); and
   - (iii) an accident compensation earnings-related payment; and
+  - (iv) weekly income compensation under [subpart 4](../2014/56-veterans-support-act-2014.md#DLM5537962) of Part 3 of the Veterans' Support Act 2014 or weekly compensation under [subpart 5](../2014/56-veterans-support-act-2014.md#DLM5602254) of Part 4 of that Act; and
 - (c) does not include—
   - (i) an amount of exempt income:
   - (ii) an extra pay:
@@ -85810,7 +85833,7 @@ amount , amount of tax , Commissioner , employee , employer , employer monthly s
 
 - (a) a gratuitous payment as described in paragraph (a) of the definition of **pension** in [section CF 1(2)](#DLM1512819) (Benefits, pensions, compensation, and government grants):
 - (b) an income-tested benefit:
-- (bb) a veteran's pension, other than a veteran's pension paid under [section 74J(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954:
+- (bb) a veteran's pension, other than a veteran's pension paid under [section 182](../2014/56-veterans-support-act-2014.md#DLM5650812) of the Veterans' Support Act 2014:
 - (bc) New Zealand superannuation, other than New Zealand superannuation paid under [section 26(2)(b)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114259) of the New Zealand Superannuation and Retirement Income Act 2001:
 - (bd) *\[Repealed\]*
 - (c) a basic grant and independent circumstances grant made under regulations made under [section 193](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964, [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, or an enactment substituted for those sections.
@@ -85834,6 +85857,7 @@ accident compensation earnings-related payment , accommodation , amount , de fac
 <details><summary>Amendment history</summary>
 
 - Section RD 5(1)(b)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 504(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5(1)(b)(iv): inserted, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Section RD 5(1)(c)(v): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 126(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123539) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RD 5(1)(c)(v): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 504(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(1)(c)(vi): amended, on 1 April 2012, by [section 8(1)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741014) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
@@ -85848,6 +85872,7 @@ accident compensation earnings-related payment , accommodation , amount , de fac
 - Section RD 5(6)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 504(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(6)(b): substituted, on 5 January 2010, by [section 102](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586209) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 5(6)(bb): inserted, on 5 January 2010, by [section 102](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586209) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 5(6)(bb): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Section RD 5(6)(bc): inserted, on 5 January 2010, by [section 102](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586209) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 5(6)(bd): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section RD 5(6)(c): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 122(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819725) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -95950,8 +95975,8 @@ In this Act, unless the context requires otherwise,—
 
 **portable veteran’s pension** means a veteran's pension paid or payable overseas under—
 
-- (a) [section 74J(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954, or under section 74J(2)(b) where the pensioner is residing in a country to which section 74J(1)(a) of that Act applies; or
-- (b) [section 74O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954; or
+- (a) [section 182(1)(a)](../2014/56-veterans-support-act-2014.md#DLM5650812) of the Veterans' Support Act 2014, or under section 182(1)(b) where the pensioner is residing in a country to which [section 181(a)](../2014/56-veterans-support-act-2014.md#DLM5537700) of that Act applies; or
+- (b) [section 191](../2014/56-veterans-support-act-2014.md#DLM5537707) of the Veterans' Support Act 2014; or
 - (c) [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990
 
 **portfolio allocation period**
@@ -97395,7 +97420,7 @@ In this Act, unless the context requires otherwise,—
 
 **Venture Investment Fund** means the company called New Zealand Venture Investment Fund Limited that is listed in [Schedule 2](../2004/115-crown-entities-act-2004.md#DLM331125) of the Crown Entities Act 2004
 
-**veteran’s pension** means a veteran's pension, other than a portable veteran's pension, paid or payable under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954
+**veteran’s pension** means a veteran's pension, other than a portable veteran's pension, paid or payable under [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014
 
 **volunteer** is defined in [section CW 62B](#DLM2539630) (Voluntary activities) for the purposes of that section
 
@@ -98063,6 +98088,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **portable New Zealand superannuation**: substituted, on 5 January 2010, by [section 118(20)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **portable New Zealand superannuation** paragraph (c): amended, on 5 December 2013, by [section 12(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section YA 1 **portable veteran's pension**: substituted, on 5 January 2010, by [section 118(20)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **portable veteran’s pension** paragraph (a): replaced, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
+- Section YA 1 **portable veteran’s pension** paragraph (b): replaced, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Section YA 1 **portable veteran's pension** paragraph (c): amended, on 5 December 2013, by [section 12(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section YA 1 **portfolio allocation period**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **portfolio calculation period**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -98292,6 +98319,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **venture investment agreement**: amended, on 1 April 2008, by [section 550(67)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **Venture Investment Fund**: amended, on 18 July 2013, by [section 57](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256363) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section YA 1 **veteran's pension**: replaced, on 17 July 2013, by [section 98(41)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **veteran’s pension**: amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Section YA 1 **volunteer**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(219)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **voting interest** paragraph (a): amended, on 2 November 2012, by [section 154(41)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **voting interest** paragraph (b): amended, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -122156,6 +122184,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Veterans' Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
 Te Urewera Act 2014 (2014 No 51): [section 40(6)](../2014/51-te-urewera-act-2014.md#DLM6183763)
 
