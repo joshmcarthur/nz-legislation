@@ -10,9 +10,9 @@ gazetted: "1993-06-17"
 
 # Health Entitlement Cards Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 7 December 2014
 
 Catherine A Tizard, Governor-General
 
@@ -394,6 +394,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
   - (vii) a veteran's pension:
   - (viii) a youth payment:
   - (ix) a young parent payment:
+- (ab) a person who is receiving weekly income compensation under [subpart 4](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537962) of Part 3 of the Veterans' Support Act 2014 or weekly compensation under [subpart 5](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5602254) of Part 4 of that Act:
 - (b) a child in respect of whom an orphan's benefit, an unsupported child's benefit, or a child disability allowance is payable under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 - (c) a person whose family credit income is of or less than the appropriate amount specified in subclause (6), and who has 1 or more dependent children, and who—
   - (i) is ordinarily resident in New Zealand; or
@@ -403,8 +404,9 @@ The Director-General may make arrangements with any manufacturer, printer, or di
   - (ii) is ordinarily resident in New Zealand; and
   - (iii) is of or over the age of 16, but is not a dependent child or a person whose age would entitle another person to receive (if otherwise entitled) a family assistance credit in respect of him or her; and
   - (iv) is not a superannuitant; and
-  - (v) does not receive a veteran's pension under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md); and
-  - (vi) is not the spouse or partner of a person who has made an election under [section 12(2)](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113994) of the New Zealand Superannuation and Retirement Income Act 2001 or [section 74(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954:
+  - (v) does not receive a veteran's pension under the [Veterans’ Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772); and
+  - (vi) is not the spouse or partner of a person who has made an election under [section 12(2)](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113994) of the New Zealand Superannuation and Retirement Income Act 2001 or [section 172(2)(b) or (c)](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5640914) of the Veterans' Support Act 2014:
+  - (vii) does not receive weekly income compensation under [subpart 4](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537962) of Part 3 of the Veterans' Support Act 2014 or weekly compensation under [subpart 5](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5602254) of Part 4 of that Act:
 - (e) a superannuitant whose superannuation income is of or less than the appropriate amount specified in subclause (5):
 - (f) a student whose family income is of or less than the appropriate amount specified in subclause (5), and who—
   - (i) is ordinarily resident in New Zealand; and
@@ -414,6 +416,8 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 (2) *\[Revoked\]*
 
 (3) The spouse or partner of a person who is eligible for a community services card and who is ordinarily resident in New Zealand is also eligible for a community services card, unless either spouse or partner is receiving residential care disability services funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md).
+
+(3A) However, subclause (3) does not apply to the spouse or partner of a beneficiary who is eligible for a community services card in accordance with subclause (1)(a)(vii), unless the beneficiary is a veteran to whom [section 162(1)](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538024) of the Veterans’ Support Act 2014 applies.
 
 (4) For the purposes of this regulation, a person is entitled to receive a family assistance credit if the person—
 
@@ -448,17 +452,22 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Regulation 8(1)(a)(vii): added, on 1 April 2000, by [regulation 3(1)](../2000/43-health-entitlement-cards-amendment-regulations-2000.md#DLM3445) of the Health Entitlement Cards Amendment Regulations 2000 (SR 2000/43).
 - Regulation 8(1)(a)(viii): inserted, on 20 August 2012, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Regulation 8(1)(a)(ix): inserted, on 20 August 2012, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Regulation 8(1)(ab): inserted, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Regulation 8(1)(c)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 8(1)(d)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 8(1)(d)(v): substituted, on 15 April 2003, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Regulation 8(1)(d)(v): amended, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Regulation 8(1)(d)(vi): substituted, on 15 April 2003, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Regulation 8(1)(d)(vi): amended, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Regulation 8(1)(d)(vi): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 8(1)(d)(vi): amended, on 21 April 2005, pursuant to [section 89](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM115002) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Regulation 8(1)(d)(vii): inserted, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Regulation 8(1)(g): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 8(2): revoked, on 1 February 1994, by regulation 6(2) of the Health Entitlement Cards Regulations 1993, Amendment No 1 (SR 1993/265).
 - Regulation 8(3): substituted, on 1 February 1999, by [regulation 6(2)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271841) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
 - Regulation 8(3): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 8(3): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Regulation 8(3A): inserted, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Regulation 8(4): substituted, on 1 July 1996, by regulation 3(3) of the Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
 - Regulation 8(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 8(4)(a): amended, on 27 February 2014, by [section 145](../../../act/public/2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198449) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -953,6 +962,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Veterans’ Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587)
 
 [Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958631) (LI 2014/106)
 
