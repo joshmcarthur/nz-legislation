@@ -9,9 +9,9 @@ assent: "1947-10-24"
 
 # District Courts Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2014
+**Version as at:** 7 December 2014
 
 **Assent:** 24 October 1947
 
@@ -2731,6 +2731,7 @@ In [sections 84G to 84M](#DLM243980), unless the context otherwise requires,—
 - (ac) a payment of commission:
 - (ad) a payment in consideration of work performed under a contract for services:
 - (b) all payments of weekly compensation made under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) by the Accident Compensation Corporation:
+- (ba) weekly income compensation under [subpart 4](../2014/56-veterans-support-act-2014.md#DLM5537962) of Part 3 of the Veterans' Support Act 2014 or weekly compensation under [subpart 5](../2014/56-veterans-support-act-2014.md#DLM5602254) of Part 4 of that Act:
 - (c) a benefit within the meaning of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
 
 1957 No 87 [s 79](../1957/87-summary-proceedings-act-1957.md#DLM311866); 1980 No 94 [s 2](../1980/94-family-proceedings-act-1980.md#DLM39728); 1986 No 88 s 2; 1987 No 165 [s 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235)
@@ -2745,6 +2746,7 @@ In [sections 84G to 84M](#DLM243980), unless the context otherwise requires,—
 - Section 84F **salary or wages** paragraph (ac): inserted, on 10 April 2006, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/8-district-courts-amendment-act-2006.md) of the District Courts Amendment Act 2006 (2006 No 8).
 - Section 84F **salary or wages** paragraph (ad): inserted, on 10 April 2006, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/8-district-courts-amendment-act-2006.md) of the District Courts Amendment Act 2006 (2006 No 8).
 - Section 84F **salary or wages** paragraph (b): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 84F **salary or wages** paragraph (ba): inserted, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 84F **salary or wages** paragraph (c): amended, on 1 October 1998, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 
 </details>
@@ -4376,10 +4378,6 @@ Present:<br>His Excellency the Governor-General in Council
 
 Pursuant to section 123 of the District Courts Act 1947, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
-|  |
-| --- |
-| \_\_\_\_ |
-
 **Regulations**
 
 #### 1 Title
@@ -4445,13 +4443,15 @@ This is a reprint of the District Courts Act 1947 that incorporates all the amen
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Veterans’ Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
 [District Courts Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/114-district-courts-amendment-act-2013.md) (2013 No 114)
 
