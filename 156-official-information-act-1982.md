@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2014-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 December 2014
+**Version as at:** 7 December 2014
 
 **Assent:** 17 December 1982
 
@@ -1599,8 +1599,6 @@ Waitaki Catchment Water Allocation Board
 
 Waitangi National Trust Board
 
-War Pensions Advisory Board
-
 Winston Churchill Memorial Trust Board
 
 <details><summary>Amendment history</summary>
@@ -1773,7 +1771,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Victoria University of Wellington: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Schedule 1 Waikato Carbonisation Limited: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/384-official-information-first-schedule-order-2002.md#DLM171038) of the Official Information (First Schedule) Order 2002 (SR 2002/384).
 - Schedule 1 Waitaki Catchment Water Allocation Board: inserted, on 17 September 2004, by [section 12](../2004/77-resource-management-waitaki-catchment-amendment-act-2004.md#DLM310997) of the Resource Management (Waitaki Catchment) Amendment Act 2004 (2004 No 77).
-- Schedule 1 War Pensions Advisory Board: inserted, on 1 April 1989, by section 10(4) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Schedule 1 War Pensions Advisory Board: repealed, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Schedule 1 War Pensions Boards: repealed, on 1 April 1989, by section 10(4) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Schedule 1 War Pensions Medical Research Trust Board: repealed, on 1 April 1989, by section 10(4) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Schedule 1 Waterfront Industry Commission: repealed, on 1 October 1989, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/6-waterfront-industry-reform-act-1989.md) of the Waterfront Industry Reform Act 1989 (1989 No 6).
@@ -1859,6 +1857,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Trade (Safeguard Measures) Act 2014 (2014 No 66): [section 30](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587490)
+
+Veterans' Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
 Victims’ Rights Amendment Act 2014 (2014 No 35): [section 31](../2014/35-victims-rights-amendment-act-2014.md#DLM3942803)
 
