@@ -9,9 +9,9 @@ assent: "1990-03-30"
 
 # Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/26/en/2014-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/26/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2014
+**Version as at:** 7 December 2014
 
 **Former title:** Social Welfare (Transitional Provisions) Act 1990
 
@@ -72,12 +72,13 @@ Title
   - (i) under the laws relating to social security in that country; or
   - (ii) for taxation or other contribution levied specifically for social security under the laws of that country.
 
-(2) Unless the context otherwise requires, expressions defined in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 and in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 have in this Act the meanings so defined.
+(2) Unless the context otherwise requires, expressions defined in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 and in [section 7](../2014/56-veterans-support-act-2014.md#DLM5537730) of the Veterans' Support Act 2014 have in this Act the meanings so defined.
 
 <details><summary>Amendment history</summary>
 
 - Section 2: substituted, on 23 November 2000, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
 - Section 2(1) **social security debt** paragraph (a): amended, on 7 July 2014, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 2(2): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 
 </details>
 
@@ -109,11 +110,16 @@ Title
 
 ## Part 1 Reciprocity agreements with other countries
 
+<details><summary>Amendment history</summary>
+
+- Part 1 heading: replaced, on 5 December 2013, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+
+</details>
+
 ### New Zealand superannuation
 
 <details><summary>Amendment history</summary>
 
-- Part 1 heading: replaced, on 5 December 2013, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Heading: repealed, on 12 October 2001, pursuant to [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 
 </details>
@@ -538,8 +544,8 @@ Title
 (1) For the purpose of giving effect to any agreement or Convention with the government of another country providing for reciprocity in respect of matters relating to social security monetary benefits, or to any alteration thereto, the Governor-General may, by Order in Council,—
 
 - (a) declare that the provisions contained in any agreement or Convention or alteration thereto set out in a schedule of the Order in Council shall have force and effect so far as they relate to New Zealand:
-- (b) declare that the provisions of this Act and of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 and of [Part 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001 and of the regulations and orders in force under those Acts shall have effect subject to such modifications as may be required for the purpose of giving effect to the agreement or Convention or alteration thereto:
-- (c) revoke any previous Order in Council which applied in respect of any such agreement or Convention which is no longer in force or which is intended to be no longer in force on the commencement of the Order in Council.
+- (b) declare that the provisions of this Act and of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 and of [Part 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001 and of the regulations and orders in force under those Acts shall have effect subject to such modifications as may be required for the purpose of giving effect to the agreement or Convention or alteration thereto:
+- (c) revoke any previous Order in Council which applied in respect of any such agreement or Convention that is no longer in force or that is intended to be no longer in force on the commencement of the Order in Council.
 
 (2) The Governor-General may, by the same or a subsequent Order in Council, specify the date on which any Order in Council made under subsection (1) is to come into force, which may be a date before or on or after the date on which the Order in Council is so made.
 
@@ -556,6 +562,7 @@ Title
 
 <details><summary>Amendment history</summary>
 
+- Section 19(1)(b): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 19(1)(b): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 19(1)(b): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 19(1)(b): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
@@ -687,14 +694,14 @@ Title
 
 #### 19D Actions by chief executive under mutual assistance provisions
 
-(1) Where an Order in Council is made under [section 19](#DLM204446) in respect of an agreement which contains a provision of the kind referred to in [section 19A(2)(a)](#DLM204451),—
+(1) Where an Order in Council is made under [section 19](#DLM204446) in respect of an agreement that contains a provision of the kind referred to in [section 19A(2)(a)](#DLM204451),—
 
 - (a) any social security debt of the other country may, in accordance with and subject to the provision and to the extent that it has not been recovered in the other country, be recovered by the chief executive under [section 86(1D)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 as if it were a debt due to the Crown; and
 - (b) any amount so recovered may, after the deduction of the costs of collection, be paid to the other country without any further appropriation than this paragraph.
 
 (2) For the purposes of subsection (1)(a), a certificate signed by an authorised officer of the competent institution of the other country that the debt is of a kind described in subparagraphs (i) to (iv) of [section 19B(1)(a)](#DLM204468) is, in the absence of proof to the contrary, sufficient evidence of the existence of the debt.
 
-(3) Where an Order in Council is made under [section 19](#DLM204446) in respect of an agreement which contains a provision of the kind referred to in [section 19A(2)(b)](#DLM204451),—
+(3) Where an Order in Council is made under [section 19](#DLM204446) in respect of an agreement that contains a provision of the kind referred to in [section 19A(2)(b)](#DLM204451),—
 
 - (a) the chief executive may supply any information in the department's possession about any person to, or receive information about any person from, the competent institution of the other country in accordance with, and subject to, the provision:
 - (b) the chief executive may from time to time, in accordance with arrangements made in an agreement with the Commissioner of Inland Revenue, supply any information received from the competent institution of the other country to the Commissioner for either or both of the purposes referred to in [section 19C(1)(c)](#DLM204473):
@@ -892,7 +899,7 @@ Title
 
 <a id="DLM204505"></a>
 
-#### 31 Members of Commission, etc, not deemed to be in service of Crown
+#### 31 Members of Commission, etc, not deemed to be in service of the Crown
 
 No person, by reason only that he or she is a member of a committee appointed under [section 30](#DLM204503) of this Act, shall be deemed to be employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
@@ -1214,7 +1221,7 @@ The provisions set out in [Schedule 3](#DLM204900) apply in respect of the Servi
 - (a) the undertaking of the existing body shall vest in the Board; and
 - (b) all money that is purportedly payable to the existing body shall become payable to the Board.
 
-(2) On the commencement of this Act, every person who purports to be an employee of the existing body shall become an employee of the Board but, for the purposes of every enactment, award, determination, contract, and agreement relating to the employment of each such employee, the contract of employment which that employee purports to have with the existing body shall be deemed to have been unbroken and the period of service with the existing body shall be deemed to have been a period of service with the Board.
+(2) On the commencement of this Act, every person who purports to be an employee of the existing body shall become an employee of the Board but, for the purposes of every enactment, award, determination, contract, and agreement relating to the employment of each such employee, the contract of employment that that employee purports to have with the existing body shall be deemed to have been unbroken and the period of service with the existing body shall be deemed to have been a period of service with the Board.
 
 (3) The terms and conditions of employment of each employee to whom subsection (2) applies shall, until varied, be identical with the terms and conditions that purport to be the terms and conditions of that employee's purported employment with the existing body immediately before the commencement of this Act.
 
@@ -1266,7 +1273,7 @@ s [49](#DLM204568)
 
 <details><summary>Amendment history</summary>
 
-- Clause 1: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 1: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1278,7 +1285,7 @@ s [49](#DLM204568)
 
 <details><summary>Amendment history</summary>
 
-- Clause 2: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 2: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1290,7 +1297,7 @@ s [49](#DLM204568)
 
 <details><summary>Amendment history</summary>
 
-- Clause 3: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 3: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1302,7 +1309,7 @@ s [49](#DLM204568)
 
 <details><summary>Amendment history</summary>
 
-- Clause 4: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 4: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1314,7 +1321,7 @@ s [49](#DLM204568)
 
 <details><summary>Amendment history</summary>
 
-- Clause 5: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 5: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1326,7 +1333,7 @@ s [49](#DLM204568)
 
 <details><summary>Amendment history</summary>
 
-- Clause 6: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 6: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1348,11 +1355,11 @@ s [49](#DLM204568)
 
 <details><summary>Amendment history</summary>
 
-- Clause 7(1): amended, on 5 December 2013, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Clause 7(2): amended, on 5 December 2013, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Clause 7(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Clause 7(4): amended, on 5 December 2013, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Clause 7(5): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 7(1): amended, on 5 December 2013, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Schedule 3 clause 7(2): amended, on 5 December 2013, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Schedule 3 clause 7(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 7(4): amended, on 5 December 2013, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Schedule 3 clause 7(5): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1362,7 +1369,7 @@ s [49](#DLM204568)
 
 <details><summary>Amendment history</summary>
 
-- Clause 8: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 8: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1374,7 +1381,7 @@ s [49](#DLM204568)
 
 <details><summary>Amendment history</summary>
 
-- Clause 9: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 9: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1386,7 +1393,7 @@ s [49](#DLM204568)
 
 <details><summary>Amendment history</summary>
 
-- Clause 10: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 10: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1410,7 +1417,7 @@ s [49](#DLM204568)
 
 <details><summary>Amendment history</summary>
 
-- Clause 12: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 12: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1422,7 +1429,7 @@ s [49](#DLM204568)
 
 <details><summary>Amendment history</summary>
 
-- Clause 13: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 13: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1434,7 +1441,7 @@ s [49](#DLM204568)
 
 <details><summary>Amendment history</summary>
 
-- Clause 14: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 14: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1446,7 +1453,7 @@ s [49](#DLM204568)
 
 <details><summary>Amendment history</summary>
 
-- Clause 15: repealed, on 1 December 2004, by [section 72](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316477) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Schedule 3 clause 15: repealed, on 1 December 2004, by [section 72](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316477) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 
 </details>
 
@@ -1460,7 +1467,7 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 <details><summary>Amendment history</summary>
 
-- Clause 16: amended, on 5 December 2013, by [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Schedule 3 clause 16: amended, on 5 December 2013, by [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 
 </details>
 
@@ -1470,7 +1477,7 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 <details><summary>Amendment history</summary>
 
-- Clause 17: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 17: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1482,7 +1489,7 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 <details><summary>Amendment history</summary>
 
-- Clause 18: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 18: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1494,7 +1501,7 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 <details><summary>Amendment history</summary>
 
-- Clause 19: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 19: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1506,7 +1513,7 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 <details><summary>Amendment history</summary>
 
-- Clause 20: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 20: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1518,7 +1525,7 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 <details><summary>Amendment history</summary>
 
-- Clause 21: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 21: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1532,7 +1539,7 @@ The income of the Service is exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Clause 22: amended, on 5 December 2013, by [section 25(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Schedule 3 clause 22: amended, on 5 December 2013, by [section 25(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 
 </details>
 
@@ -1542,7 +1549,7 @@ The income of the Service is exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Clause 23: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 23: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1554,7 +1561,7 @@ The income of the Service is exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Clause 24: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 24: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1566,7 +1573,7 @@ The income of the Service is exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Clause 25: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 25: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1611,6 +1618,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Veterans’ Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
 Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21): [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md)
 
