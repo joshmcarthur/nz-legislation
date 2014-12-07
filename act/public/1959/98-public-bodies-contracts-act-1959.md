@@ -9,9 +9,9 @@ assent: "1959-10-23"
 
 # Public Bodies Contracts Act 1959
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1959/98-public-bodies-contracts-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/98/en/2014-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1959/98-public-bodies-contracts-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/98/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2014
+**Version as at:** 7 December 2014
 
 **Assent:** 23 October 1959
 
@@ -224,7 +224,6 @@ but no oral contract shall be made for any sum exceeding $1,000.
 | University Grants Committee | Universities Act 1961 (1961 No 54) |
 | Veterinary Council of New Zealand | [Veterinarians Act 2005](../2005/126-veterinarians-act-2005.md#DLM363858) (2005 No 126) |
 | Wairarapa Cadet Training Farm Trust Board | [Taratahi Agricultural Training Centre (Wairarapa) Act 1969](../1969/138-wairarapa-cadet-training-farm-act-1969.md#DLM394056) (1969 No 138) |
-| War Pensions Advisory Board | War Pensions Amendment Act 1988 (1988 No 149) |
 | Winston Churchill Memorial Trust Board | [Winston Churchill Memorial Trust Act 1965](../1965/39-winston-churchill-memorial-trust-act-1965.md#DLM373160) (1965 No 39) |
 
 <details><summary>Amendment history</summary>
@@ -317,7 +316,7 @@ but no oral contract shall be made for any sum exceeding $1,000.
 - Schedule 1 Part 2 Waikato Valley Authority: repealed, on 1 April 1988, by [section 42(2)(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131666) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 - Schedule 1 Part 2 Wairarapa Cadet Training Farm Trust Board: inserted, on 1 January 1970, by section 12(2) of the Taratahi Agricultural Training Centre (Wairarapa) Act 1969 (1969 No 138).
 - Schedule 1 Part 2 Wairarapa Cadet Training Farm Trust Board: amended, on 22 October 1981, pursuant to section 2(3) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
-- Schedule 1 Part 2 War Pensions Advisory Board: inserted, on 1 April 1989, by section 10(3) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Schedule 1 Part 2 War Pensions Advisory Board: repealed, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Schedule 1 Part 2 War Pensions Medical Research Trust Board: repealed, on 1 April 1989, by section 10(3) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Schedule 1 Part 2 Water Allocation Council: repealed, on 1 April 1972, by section 22 of the Water and Soil Conservation Amendment Act (No 2) 1971 (1971 No 154).
 - Schedule 1 Part 2 Water Pollution Control Council: repealed, on 1 April 1972, by section 22 of the Water and Soil Conservation Amendment Act (No 2) 1971 (1971 No 154).
@@ -577,6 +576,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Veterans’ Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
 Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375)
 
