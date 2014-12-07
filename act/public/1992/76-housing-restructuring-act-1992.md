@@ -9,9 +9,9 @@ assent: "1992-08-18"
 
 # Housing Restructuring and Tenancy Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 7 December 2014
 
 **Former title:** Housing Restructuring Act 1992
 
@@ -133,7 +133,7 @@ An Act to—
 
 - (a) any estate or interest in any land belonging to the Corporation, including all rights of occupation of land or buildings:
 - (b) all buildings, vehicles, plant, equipment, and machinery belonging to the Corporation, and any rights therein:
-- (c) all [financial products within the meaning of the Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) belonging to the Corporation:
+- (c) all financial products within the meaning of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) belonging to the Corporation:
 - (d) all rights of any kind belonging to the Corporation, including rights under Acts, deeds, agreements, or licences, and all applications, objections, submissions, and appeals in respect of such rights:
 - (e) all patents, trade marks, designs, copyright, plant variety rights, and other intellectual property rights whether enforceable by Act or rule of law belonging to the Corporation:
 - (f) goodwill and any business undertaking of the Corporation
@@ -693,7 +693,7 @@ made between the owner for the time being of the land and the holder for the tim
 
 (3) Where a memorial of an easement is entered upon the relevant certificate of title under subsection (2), the easement shall be treated for all purposes including all subsequent dealings as if it had been created under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
 
-1986 No 124 [s 26A](../1986/124-state-owned-enterprises-act-1986.md#DLM98092); 1992 No 27 [s 6](27-state-owned-enterprises-amendment-act-1992.md#DLM261070)
+1986 No 124[s 26A](../1986/124-state-owned-enterprises-act-1986.md#DLM98092); 1992 No 27[s 6](27-state-owned-enterprises-amendment-act-1992.md#DLM261070)
 
 <details><summary>Amendment history</summary>
 
@@ -713,7 +713,7 @@ For the purpose of facilitating the vesting of State housing assets or liabiliti
 - (d) declare that any Order in Council made under this section shall be deemed to be notice to all persons, and that specific notice need not be given to any authority or other person:
 - (e) direct any authority or other person to register or record any such vesting or declaration.
 
-1986 No 124 [s 28](../1986/124-state-owned-enterprises-act-1986.md#DLM98409); 1991 No 69 [s 362](../1991/69-resource-management-act-1991.md#DLM239393)
+1986 No 124[s 28](../1986/124-state-owned-enterprises-act-1986.md#DLM98409); 1991 No 69[s 362](../1991/69-resource-management-act-1991.md#DLM239393)
 
 <a id="DLM269641"></a>
 
@@ -818,7 +818,7 @@ Where land is vested in the Crown pursuant to an Order in Council made under [se
 
 #### 41 Amendments to other Acts
 
-The enactments specified in the [Schedule](#DLM269896) are hereby amended in the manner indicated in that schedule.
+The enactments specified in [Schedule 1](#DLM269896) are hereby amended in the manner indicated in that schedule.
 
 <details><summary>Amendment history</summary>
 
@@ -1909,7 +1909,7 @@ HNZ may investigate the circumstances of—
 
 #### 79 HNZ may seek information
 
-(1) For the purposes of a review under [section 75](#DLM6089248) or an investigation under [section 77](#DLM6089251), HNZ may request any person to—
+(1) For the purposes of a review under[section 75](#DLM6089248) or an investigation under [section 77](#DLM6089251), HNZ may request any person to—
 
 - (a) answer questions; or
 - (b) allow HNZ to inspect any document or other written information; or
@@ -5040,7 +5040,7 @@ For the purposes of [section 110(1)(a)](#DLM6090033), a person's weekly income i
 
 - (a) the appropriate weekly proportion of every amount or payment received as—
   - (i) an income-tested benefit (within the meaning of [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964) other than an orphan's benefit or an unsupported child's benefit; or
-  - (ii) New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran's pension under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954; or
+  - (ii) New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran's pension under [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014; or
   - (iii) a study grant; and
 - (b) amounts received from Accident Compensation Corporation or an insurer under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) as weekly compensation for loss of earnings or potential earning capacity; and
 - (c) any minimum family tax credit the person is eligible for under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007.
@@ -5049,6 +5049,7 @@ For the purposes of [section 110(1)(a)](#DLM6090033), a person's weekly income i
 
 - Schedule 2 clause 9: amended, on 14 April 2014, by [section 23(9)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Schedule 2 clause 9(a)(ii): substituted, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Schedule 2 clause 9(a)(ii): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Schedule 2 clause 9(a)(ii): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Schedule 2 clause 9(b): amended, on 14 April 2014, by [section 23(10)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Schedule 2 clause 9(b): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
@@ -5598,6 +5599,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Veterans' Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
