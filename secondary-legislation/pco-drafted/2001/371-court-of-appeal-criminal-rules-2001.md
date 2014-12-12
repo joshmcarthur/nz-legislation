@@ -10,9 +10,9 @@ gazetted: "2001-12-04"
 
 # Court of Appeal (Criminal) Rules 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/371/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/371/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2013
+**Version as at:** 12 December 2014
 
 Silvia Cartwright, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 3rd day of December 2001
 
 Present:<br>The Right Hon Helen Clark presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -68,7 +68,7 @@ These rules come into force on 10 December 2001.
 
 **electronic address** includes an email or a fax address
 
-**extended supervision order appeal** means an appeal under [section 107R](../../../act/public/2002/10-parole-act-2002.md#DLM139657) of the Parole Act 2002 against a decision or order made by a sentencing court under [section 107I](../../../act/public/2002/10-parole-act-2002.md#DLM139630), [section 107M](../../../act/public/2002/10-parole-act-2002.md#DLM139644), or [section 107N](../../../act/public/2002/10-parole-act-2002.md#DLM139646) of that Act
+**extended supervision order appeal** means an appeal under [section 107R](../../../act/public/2002/10-parole-act-2002.md#DLM139657) of the Parole Act 2002 against a decision or order made by a sentencing court under [section 107I](../../../act/public/2002/10-parole-act-2002.md#DLM139630), [section 107IAC](../../../act/public/2002/10-parole-act-2002.md#DLM6366607), [section 107M](../../../act/public/2002/10-parole-act-2002.md#DLM139644), or [section 107RA](../../../act/public/2002/10-parole-act-2002.md#DLM6366651) of that Act
 
 **general appeal**—
 
@@ -125,6 +125,7 @@ SR 1997/168 r 2
 - Rule 3(1) **electronic address**: inserted, on 1 July 2013, by [rule 4(6)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 - Rule 3(1) **exhibit**: revoked, on 1 July 2013, by [rule 4(7)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 - Rule 3(1) **extended supervision order appeal**: inserted, on 1 May 2005, by [rule 3(2)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320370) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
+- Rule 3(1) **extended supervision order appeal**: amended, on 12 December 2014, by [section 32(2)](../../../act/public/2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010254) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Rule 3(1) **general appeal**: substituted, on 1 May 2005, by [rule 3(3)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320370) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
 - Rule 3(1) **general appeal** paragraph (a): replaced, on 1 July 2013, by [rule 4(8)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 - Rule 3(1) **oral appeal** paragraph (a): amended, on 1 July 2013, by [rule 4(9)(a)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
@@ -601,7 +602,7 @@ The references to a notice of appeal in [rules 12A](#DLM95788), [12B](#DLM95790)
 
 <details><summary>Amendment history</summary>
 
-- Rule 12D: inserted, on 1 July 2013, by rule 14 of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 12D: inserted, on 1 July 2013, by [rule 14](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186616) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 
 </details>
 
@@ -1760,9 +1761,10 @@ Decision being appealed:
 \[*Describe the decision against which you are appealing. You may appeal against the sentencing court*—
 
 - *making an extended supervision order ([section 107I](../../../act/public/2002/10-parole-act-2002.md#DLM139630) of the Parole Act 2002); or*
+- *making an order under [section 107IAC](../../../act/public/2002/10-parole-act-2002.md#DLM6366607) of the Parole Act 2002 requiring the imposition of an intensive monitoring condition; or*
 - *declining to cancel an extended supervision order ([section 107M](../../../act/public/2002/10-parole-act-2002.md#DLM139644) of the Parole Act 2002); or*
 - *ordering for a specified period that you not be permitted to apply for the cancellation of the extended supervision order to which you are subject ([section 107M(6)](../../../act/public/2002/10-parole-act-2002.md#DLM139644) of the Parole Act 2002); or*
-- *extending a short extended supervision order ([section 107N](../../../act/public/2002/10-parole-act-2002.md#DLM139646) of the Parole Act 2002).*\]
+- *confirming an extended supervision order following a review under [section 107RA](../../../act/public/2002/10-parole-act-2002.md#DLM6366651) of the Parole Act 2002.*
 
 Date of decision:
 
@@ -1792,6 +1794,8 @@ Your appeal will be considered at an oral hearing (that is, a hearing at which o
 <details><summary>Amendment history</summary>
 
 - Schedule form 7: replaced, on 1 July 2013, by [rule 43](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186471) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Schedule form 7: amended, on 12 December 2014, by [section 32(3)](../../../act/public/2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010254) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Schedule form 7: amended, on 12 December 2014, by [section 32(4)](../../../act/public/2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010254) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
 
@@ -1884,7 +1888,7 @@ Description:
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 4 December 2001.
 
@@ -1924,13 +1928,15 @@ This is a reprint of the Court of Appeal (Criminal) Rules 2001 that incorporates
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69): [section 32](../../../act/public/2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010254)
 
 [Court of Appeal (Criminal) Amendment Rules (No 2) 2013](../2013/408-court-of-appeal-criminal-amendment-rules-no-2-2013.md#DLM5649307) (SR 2013/408)
 
