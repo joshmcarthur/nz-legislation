@@ -10,9 +10,9 @@ gazetted: "2006-08-24"
 
 # Crown Minerals (Minerals Fees) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/226-crown-minerals-minerals-fees-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/226-crown-minerals-minerals-fees-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/226-crown-minerals-minerals-fees-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/226/en/2007-06-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/226-crown-minerals-minerals-fees-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/226-crown-minerals-minerals-fees-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/226-crown-minerals-minerals-fees-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/226/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 June 2007
+**Version as at:** 12 December 2014
 
 Dame Sian Elias, Administrator of the Government
 
@@ -22,11 +22,11 @@ At Wellington this 22nd day of August 2006
 
 Present:<br>The Right Hon Helen Clark presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-The Crown Minerals (Minerals Fees) Regulations 2006 are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 105(1)(i) and (j)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247303) of the Crown Minerals Act 1991, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -58,51 +58,118 @@ These regulations do not apply in respect of any matter for which a fee is payab
 
 **Act** means the [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242535)
 
+**offshore**, in relation to a permit, means that the permit relates to an operation that is (whether wholly or partially) 50 metres or more beyond the seaward side of the mean high-water mark
+
 **old regulations** means the Crown Minerals (Fees) Regulations 1991
+
+**onshore**, in relation to a permit, means that the permit is not an offshore permit
 
 **year** means a period of 12 months beginning on 1 July and ending with 30 June.
 
 (2) Any term that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1) **offshore**: inserted, on 12 December 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+- Regulation 4(1) **onshore**: inserted, on 12 December 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+
+</details>
+
+<a id="DLM6366108"></a>
+
+#### 4A Transitional provisions
+
+The transitional provisions set out in [Schedule 1](#DLM403187) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4A: inserted, on 12 December 2014, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+
+</details>
+
 <a id="DLM403164"></a>
 
-## Part 1 Annual fees for years beginning on or after 1 July 2007 and for permits granted or extended on or after 22 September 2006
+## Part 1 Annual fees
+
+<details><summary>Amendment history</summary>
+
+- Part 1 heading: replaced, on 12 December 2014, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+
+</details>
 
 <a id="DLM403165"></a>
 
 #### 5 Application
 
-The annual fees in this Part apply to—
+Subject to [clause 1](#DLM6366138) of Schedule 1, the annual fees in this Part apply to—
 
 - (a) any year beginning on or after 1 July 2007; and
-- (b) any permit granted or extended under [section 37(1) or (2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355) of the Act, on or after 22 September 2006.
+- (b) any permit granted or extended under [section 35A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228925) or [36](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) of the Act, on or after 22 September 2006.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: amended, on 12 December 2014, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+- Regulation 5(b): amended, on 12 December 2014, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+
+</details>
 
 <a id="DLM403166"></a>
 
 #### 6 Annual fee payable under prospecting permit
 
-The annual fee payable under a prospecting permit is $3.50 per square kilometre or part of a square kilometre or $500, whichever is the greater.
+The annual fee payable under a prospecting permit is $3.58 per square kilometre or part of a square kilometre or $511.11, whichever is the greater.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: amended, on 12 December 2014, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+- Regulation 6: amended, on 12 December 2014, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+
+</details>
 
 <a id="DLM403167"></a>
 
 #### 7 Annual fee payable under exploration permit
 
-The annual fee payable under an exploration permit is,—
+(1) The annual fee payable under an onshore exploration permit is,—
 
-- (a) for the initial term of the permit, $3.50 per hectare or part of a hectare or $500, whichever is the greater:
-- (b) under an extension of the duration of the permit under [section 37(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355) of the Act, $8.50 per hectare or part of a hectare or $500, whichever is the greater.
+- (a) for the initial term of the permit, $3.58 per hectare or part of a hectare or $511.11, whichever is the greater:
+- (b) under an extension of the duration of the permit under [section 36](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) of the Act, $8.69 per hectare or part of a hectare or $511.11, whichever is the greater.
+
+(2) The annual fee payable under an offshore exploration permit is $10.73 per square kilometre or part of a square kilometre or $511.11, whichever is the greater.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: replaced, on 12 December 2014, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+
+</details>
 
 <a id="DLM403168"></a>
 
 #### 8 Annual fee payable under extension of duration of exploration permit for appraisal work
 
-The annual fee payable under an extension of the duration of an exploration permit under [section 37(2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355) of the Act is $8.50 per hectare or part of a hectare or $500, whichever is the greater.
+(1) The annual fee payable under an extension of the duration of an onshore exploration permit under [section 35A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228925) of the Act is $8.69 per hectare or part of a hectare or $511.11, whichever is the greater.
+
+(2) The annual fee payable under an extension of the duration of an offshore exploration permit under [section 35A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228925) of the Act is $10.73 per square kilometre or part of a square kilometre or $511.11, whichever is the greater.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: replaced, on 12 December 2014, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+
+</details>
 
 <a id="DLM403169"></a>
 
 #### 9 Annual fee payable under mining permit
 
-The annual fee payable under a mining permit is $10 per hectare or part of a hectare or $500, whichever is the greater.
+(1) The annual fee payable under an onshore mining permit is $10.22 per hectare or part of a hectare or $511.11, whichever is the greater.
+
+(2) The annual fee payable under an offshore mining permit is $102.22 per square kilometre or part of a square kilometre or $511.11, whichever is the greater.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: replaced, on 12 December 2014, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+
+</details>
 
 <a id="DLM403170"></a>
 
@@ -119,9 +186,15 @@ Despite [regulations 6 to 10](#DLM403166),—
 - (a) if the permit in respect of which the fee is payable is granted during the year,—
   - (i) the first payment of the annual fee must be made within 30 days after the date of the grant of the permit; and
   - (ii) the amount of the payment is the proportion of the annual fee that corresponds to the proportion of the year left to run on the date of the grant of the permit; and
-- (b) if the extension of the duration of the permit under [section 37(1) or (2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355) of the Act in respect of which the fee is payable is granted during the year,—
+- (b) if the extension of the duration of the permit under [section 35A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228925) or [36](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) of the Act in respect of which the fee is payable is granted during the year,—
   - (i) the first payment of the annual fee must be made within 30 days after the date of the grant of the extension; and
   - (ii) the amount of the payment is the proportion of the annual fee that corresponds to the proportion of the year left to run on the date of the grant of the extension.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(b): amended, on 12 December 2014, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+
+</details>
 
 <a id="DLM403172"></a>
 
@@ -131,64 +204,109 @@ Despite [regulations 6 to 10](#DLM403166),—
 
 #### 12 Application and other fees
 
-The fees specified in the [Schedule](#DLM403187) are prescribed as the fees payable in respect of any matter specified in that schedule that occurs on or after the date of commencement of these regulations.
+The fees specified in [Schedule 2](#DLM6366145) are prescribed as the fees payable in respect of any matter specified in that schedule that occurs on or after the date of commencement of these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: amended, on 12 December 2014, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+
+</details>
 
 <a id="DLM403174"></a>
 
 ## Part 3 Transitional provisions for additional annual fees and for refunds for certain permits for year beginning on 1 July 2006
 
+<details><summary>Amendment history</summary>
+
+- Part 3: revoked, on 12 December 2014, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+
+</details>
+
 ### Additional fees
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 12 December 2014, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+
+</details>
 
 <a id="DLM403176"></a>
 
 #### 13 Application
 
-[Regulations 14 to 16](#DLM403177) apply to the year beginning on 1 July 2006 except to the extent that—
+<details><summary>Amendment history</summary>
 
-- (a) a permit is granted or extended under [section 37(1) or (2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355) of the Act, on or after 22 September 2006; or
-- (b) a permit is surrendered, is revoked, or expires before 1 January 2007.
+- Regulation 13: revoked, on 12 December 2014, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+
+</details>
 
 <a id="DLM403177"></a>
 
 #### 14 2006/07 additional fee payable under prospecting permit
 
-The 2006/07 additional fee payable under a prospecting permit is the greater of—
+<details><summary>Amendment history</summary>
 
-- (a) 62 cents per square kilometre or part of a square kilometre; or
-- (b) $250 minus the amount payable under regulation 3 of the old regulations.
+- Regulation 14: revoked, on 12 December 2014, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM403178"></a>
 
 #### 15 2006/07 additional fee payable under exploration permit
 
-The 2006/07 additional fee payable under an exploration permit,—
+<details><summary>Amendment history</summary>
 
-- (a) for the initial term of the permit, is the greater of—
-  - (i) 62 cents per hectare or part of a hectare; or
-  - (ii) $250 minus the amount payable under regulation 4(1)(a) of the old regulations:
-- (b) for a permit extended under [section 37(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355) of the Act, is the greater of—
-  - (i) $2 per hectare or part of a hectare; or
-  - (ii) $250 minus the amount payable under regulation 4(1)(b) of the old regulations.
+- Regulation 15: revoked, on 12 December 2014, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM403179"></a>
 
 #### 16 When 2006/07 additional fee is payable
 
-The additional fees payable under [regulations 14](#DLM403177) and [15](#DLM403178) are payable within 30 days after 1 January 2007.
+<details><summary>Amendment history</summary>
+
+- Regulation 16: revoked, on 12 December 2014, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+
+</details>
+
+*\[Revoked\]*
 
 ### Refunds
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 12 December 2014, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+
+</details>
 
 <a id="DLM403181"></a>
 
 #### 17 Partial refund of annual fee paid under mining permit
 
-The Secretary must refund the sum of 63 cents per hectare or part of a hectare in respect of annual fees paid under regulation 5 of the old regulations for the year beginning 1 July 2006.
+<details><summary>Amendment history</summary>
+
+- Regulation 17: revoked, on 12 December 2014, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM403182"></a>
 
 #### 18 When refunds of fees are payable
 
-The refund of fees by the Secretary under [regulation 17](#DLM403181) must be paid within 30 days after 1 January 2007.
+<details><summary>Amendment history</summary>
+
+- Regulation 18: revoked, on 12 December 2014, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM403183"></a>
 
@@ -212,130 +330,106 @@ The fees prescribed by these regulations are inclusive of goods and services tax
 
 #### 21 Revocation and saving
 
-(1) The Crown Minerals (Fees) Regulations 1991 (SR 1991/207) are revoked on the commencement of these regulations.
+<details><summary>Amendment history</summary>
 
-(2) Despite subclause (1), the following provisions of the Crown Minerals (Fees) Regulations 1991 continue to apply, for the year beginning 1 July 2006, in respect of permits granted or renewed before 22 September 2006:
+- Regulation 21: revoked, on 12 December 2014, by [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
 
-- (a) regulation 3(1) to (3) in respect of prospecting permits:
-- (b) regulation 4(1) to (3) in respect of exploration permits:
-- (c) regulation 5(1) to (3) in respect of mining permits.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM403187"></a>
 
-## Schedule Application fees
+## Schedule 1 Transitional provisions
+
+[r 4A](#DLM6366108)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: replaced, on 12 December 2014, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+
+</details>
+
+### Transitional provisions relating to amendments taking effect after 11 December 2014
+
+<a id="DLM6366138"></a>
+
+#### 1 New annual fees for certain offshore permits take effect after 11 December 2014
+
+Despite[regulation 5](#DLM403165), the annual fees payable under [regulations 7(2)](#DLM403167), [8(2)](#DLM403168), and [9(2)](#DLM403169) take effect after 11 December 2014.
+
+<a id="DLM6366139"></a>
+
+#### 2 Amount payable if outstanding debt for annual fee for 2014/15 year
+
+(1) This clause applies to an offshore exploration permit or offshore mining permit for which there is, on 12 December 2014, an outstanding debt for an annual fee amount.
+
+(2) The annual fee for the year beginning 1 July 2014 is deemed to be paid if the new annual fee is paid.
+
+(3) In this clause and clause 3,—
+
+**annual fee amount** means an amount that is all or part of the annual fee for the year beginning 1 July 2014
+
+**new annual fee** means the amount payable had the annual fee for the year beginning 1 July 2014 been calculated in accordance with [regulations 7 to 9](#DLM403167) (as in force after 11 December 2014).
+
+<a id="DLM6366144"></a>
+
+#### 3 Partial refund of annual fees for certain offshore permits for 2014/15 year
+
+(1) This clause applies to an offshore exploration permit or offshore mining permit for which an annual fee amount has been paid before 12 December 2014.
+
+(2) The chief executive must refund the difference between—
+
+- (a) the annual fee amount paid; and
+- (b) the new annual fee.
+
+(3) The chief executive must pay the refund on or before 31 March 2015.
+
+(4) To avoid doubt, no refund is payable if the annual fee amount paid is less than the new annual fee.
+
+<a id="DLM6366145"></a>
+
+## Schedule 2 Application fees
 
 [r 12](#DLM403173)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 12 December 2014, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2014 (LI 2014/381).
+
+</details>
 
 |  |  |
 | --- | --- |
 | **Application fees** | **$** |
-| Application for prospecting permit | 1,600 |
-| Application for exploration permit | 2,300 |
-| Application for mining permit | 3,200 |
-| Any application under [section 36](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) of the Act | 2,500 |
-| Application for certificate of extension of duration of permit under [section 37(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355) of the Act | 2,500 |
-| Application for certificate of extension of duration permit for appraisal work under [section 37(2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355) of the Act | 3,200 |
-| Application for Minister's consent under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363) of the Act | 600 |
-
-<details><summary>Amendment history</summary>
-
-- Schedule Application for certificate of extension of minerals: revoked, on 14 June 2007, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/111-crown-minerals-minerals-fees-amendment-regulations-2007.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2007 (SR 2007/111).
-- Schedule Application for certificate of extension of land to which permit relates: revoked, on 14 June 2007, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/111-crown-minerals-minerals-fees-amendment-regulations-2007.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2007 (SR 2007/111).
-- Schedule Any application under section 36 of the Act: inserted, on 14 June 2007, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/111-crown-minerals-minerals-fees-amendment-regulations-2007.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2007 (SR 2007/111).
-- Schedule Application for certificate of change of permit condition: revoked, on 14 June 2007, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/111-crown-minerals-minerals-fees-amendment-regulations-2007.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2007 (SR 2007/111).
-- Schedule Application for Minister's consent to transfer of permit: revoked, on 14 June 2007, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/111-crown-minerals-minerals-fees-amendment-regulations-2007.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2007 (SR 2007/111).
-- Schedule Application for Minister's consent under section 41 of the Act: added, on 14 June 2007, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/111-crown-minerals-minerals-fees-amendment-regulations-2007.md) of the Crown Minerals (Minerals Fees) Amendment Regulations 2007 (SR 2007/111).
-
-</details>
+| Application for prospecting permit | 1,635.55 |
+| Application for exploration permit | 2,351.11 |
+| Application for mining permit | 3,271.11 |
+| Any application under [section 36](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) of the Act (other than an application to extend the duration of a permit) | 2,555.55 |
+| Application for certificate of extension of duration of permit under [section 36](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) of the Act | 2,555.55 |
+| Application for certificate of extension of duration of permit for appraisal work under [section 35A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228925) of the Act | 3,271.11 |
+| Application for Minister’s consent under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363), [41B](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230466), or [41C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230468) of the Act | 613.33 |
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM403193"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 22 September 2006, revoke and replace the Crown Minerals (Fees) Regulations 1991 (the **old regulations**).
-
-The regulations prescribe the various fees payable under the [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242535) (the **Act**) but do not apply in respect of any matter for which a fee is payable under the Crown Minerals (Petroleum Fees) Regulations 1993 or Crown Minerals (Petroleum Fees) Regulations 2006.
-
-The principal changes in fees payable include the following:
-
-- abolition of miscellaneous fees for copying information, application fees for duplicate permits, lodgement fees for permit surrenders, and application fees for requesting the appointment of an arbitrator:
-- reduction of annual fees for mining permits, and fees for applications under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363) of the Act for the Minister's consent to the transfer of or other dealings with a permit:
-- an increase in all application fees for prospecting, exploration, and mining permits, changes to permits, and extensions of duration of permits, and in annual fees payable under prospecting and exploration permits:
-- introduction of a new annual fee, payable under the extension of duration of a permit under [section 37(2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355) of the Act to carry out appraisal work:
-- reduction of the frequency of annual fee payments:
-- abolition of penalties for late payment of annual fees for prospecting, exploration, and mining permits.
-
-*Annual fees*
-
-*[Part 1](#DLM403164)* prescribes new annual fees. These apply to—
-
-- any year beginning on or after 1 July 2007; and
-- any permit granted or extended under [section 37(1) or (2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355) of the Act on or after 22 September 2006.
-
-The new annual fees are payable yearly in advance within 30 days after 1 July.
-
-*[Part 3](#DLM403174)* prescribes the annual fees payable for the year beginning 1 July 2006. The annual fees payable under the old regulations in respect of prospecting, exploration, and mining permits continue to apply (*[regulation 21(2)](#DLM403186)*) but—
-
-- *[regulations 14](#DLM403177) and [15](#DLM403178)* prescribe fees that must be paid, in addition to the annual fees payable under the old regulations, as 2006/07 additional fees in the case of prospecting and exploration permits. These additional fees do not apply in respect of a permit granted or extended under [section 37(1) or (2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355) of the Act on or after 22 September 2006, or a permit surrendered, revoked, or which expires before 1 January 2007. The additional fees must be paid within 30 days after 1 January 2007:
-- *[regulation 17](#DLM403181)* provides for a refund of part of the annual fee paid under a mining permit. The refund must be paid within 30 days after 1 January 2007.
-
-*Application and other fees*
-
-*[Part 2](#DLM403172)* prescribes the application fees and other fees payable. These fees apply in respect of every matter specified in the [Schedule](#DLM403187) that occurs after the date of commencement of these regulations.
-
-*[Regulation 19](#DLM403184)* provides that application fees will not be refunded on the withdrawal, rejection, or refusal of an application except with the approval of the Minister.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 24 August 2006.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Crown Minerals (Minerals Fees) Regulations 2006. The reprint incorporates all the amendments to the Crown Minerals (Minerals Fees) Regulations 2006 as at 14 June 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Minerals (Minerals Fees) Regulations 2006 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
-
-Crown Minerals (Minerals Fees) Amendment Regulations 2007 (SR 2007/111)
+[Crown Minerals (Minerals Fees) Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) (LI 2014/381)
