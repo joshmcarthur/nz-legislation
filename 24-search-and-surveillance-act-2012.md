@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 12 December 2014
 
 **Assent:** 5 April 2012
 
@@ -918,14 +918,15 @@ Nothing in this Part affects the common law defence of necessity as it applies t
   - (ii) recording what he or she observes or hears there (provided that the enforcement officer records only those matters that he or she could see or hear without the use of a surveillance device):
 - (b) covert audio recording of a voluntary oral communication between 2 or more persons made with the consent of at least 1 of them:
 - (c) activities carried out under the authority of an interception warrant issued under—
-  - (i) [section 4A(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969; or
-  - (ii) section 15A(1)(a) of the Government Communications Security Bureau Act 2003:
+  - (i) [section 4A(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md), [4IB(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md), or [4ID(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969; or
+  - (ii) [section 15A(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003:
 - (d) activities carried out by the enforcement officer's use of a surveillance device, if that use is authorised under any enactment other than this Act.
 
 (2) Subsection (1)(b) does not prevent an enforcement officer from applying for a warrant authorising covert audio recording in the circumstances set out in that subsection.
 
 <details><summary>Amendment history</summary>
 
+- Section 47(1)(c)(i): amended, on 12 December 2014, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/73-new-zealand-security-intelligence-service-amendment-act-2014.md) of the New Zealand Security Intelligence Service Amendment Act 2014 (2014 No 73).
 - Section 47(1)(c)(ii): amended, on 26 September 2013, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
 
 </details>
@@ -6720,7 +6721,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 | [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004) | [29(1) and (3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231098) | Specified person may enter and search place, vehicle, or other thing by consent or with warrant to ascertain if person is contravening financial markets legislation | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) | [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) | Constable may obtain and execute search warrant to search for evidence of offence against [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) or any regulations made under that Act | All |
 | [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) | [199(1)](../1996/88-fisheries-act-1996.md#DLM398609) | Fishery officer may examine any vessel, vehicle, premises, or other place in the course of enforcement and administration of [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) | All (except [subparts 2](#DLM4355336), [3](#DLM2136781), and [8](#DLM2136883) and section 119) |
-|  | 199A | Fishery officer may enter, examine, and search any thing that relates to suspected offence against [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) | All (except subparts 3 and 8) |
+|  | [199A](../1996/88-fisheries-act-1996.md#DLM4428301) | Fishery officer may enter, examine, and search any thing that relates to suspected offence against [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) | All (except subparts 3 and 8) |
 |  | [200(1)](../1996/88-fisheries-act-1996.md#DLM398610) | Fishery officer may enter dwellinghouse or surrounds or Māori reservation (under power conferred elsewhere in [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)) if authorised to do so by issuing officer | [Subparts 1](#DLM2136771), [3](#DLM2136781), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 |  | [207(1)](../1996/88-fisheries-act-1996.md#DLM398625) | Property seized by fishery officer in relation to suspected offence against [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) may be held | [Subparts 1](#DLM2136771), [5](#DLM2136842), [6](#DLM2136860), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 | [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) | [12(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) | Food officer may seize and detain articles and advertising material or labelling material reasonably believed to be in contravention of [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) or, as applicable, any food standards or regulations made under that Act | All (except [subparts 2](#DLM4355336), [3](#DLM2136781), [6](#DLM2136860), and [8](#DLM2136883) and [sections 118](#DLM2136813), [119](#DLM2136815), [125(4)](#DLM2136824), [131(5)(f)](#DLM2136838), and [133](#DLM2136839)) |
@@ -6744,7 +6745,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  | [72](../2008/28-human-tissue-act-2008.md#DLM1154266) | Property seized may be forfeited to Crown on conviction | Subpart 6 |
 | [Immigration Advisers Licensing Act 2007](../2007/15-immigration-advisers-licensing-act-2007.md#DLM406944) | [57(1)(e)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407365) | Person authorised by Registrar who enters premises for purposes of administering licensing regime may retain certain documents if there are grounds for believing they are evidence of commission of offence | [Subparts 1](#DLM2136771), [5](#DLM2136842), [6](#DLM2136860), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 |  | [61(1)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407369) | Person may obtain entry warrant for dwellinghouse if there are reasonable grounds to believe that immigration adviser, former immigration adviser, or applicant for licence as immigration adviser has worked there, and obtaining entry warrant is only practicable way in which to obtain entry | [Subparts 1](#DLM2136771), [3](#DLM2136781), and [9](#DLM2136888) |
-|  | 61A | Registrar may apply for a search warrant in relation to an offence under the Act | [Section 6](#DLM2136635) |
+|  | [61A](../2007/15-immigration-advisers-licensing-act-2007.md#DLM4844438) | Registrar may apply for a search warrant in relation to an offence under the Act | [Section 6](#DLM2136635) |
 | [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100) | [132(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478472) | Investigator may enter and search any place by consent or with warrant for purposes of investigating affairs of licensed insurer or associated person | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [230](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478603), [231](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478604) | Protection from liability for acts done in good faith | [Subpart 7](#DLM2136877) |
 | [International Crimes and International Criminal Court Act 2000](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM63090) | [102(1) and (2)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64903) | Constable may obtain and execute search warrant to search for evidence of international crime or anything related to such crime | [Subparts 1 to 5](#DLM2136771), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) and also sections 161 and 162 |
@@ -6849,6 +6850,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+New Zealand Security Intelligence Service Amendment Act 2014 (2014 No 73): [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/73-new-zealand-security-intelligence-service-amendment-act-2014.md)
 
 Road User Charges Amendment Act 2014 (2014 No 23): [section 16](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040526)
 
