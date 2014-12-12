@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 12 December 2014
 
 **Assent:** 3 June 2004
 
@@ -883,6 +883,7 @@ If, in accordance with [section 9](../1990/28-defence-act-1990.md#DLM205887) of 
 - (ab) to supervise all persons placed under the officer's supervision under an extended supervision order made under [Part 1A](../2002/10-parole-act-2002.md#DLM139601) of the Parole Act 2002, and to ensure that the conditions of the order are complied with:
 - (ac) to supervise all offenders released on parole and to ensure that the conditions of parole are complied with:
 - (ad) to supervise offenders released on compassionate release under [section 41](../2002/10-parole-act-2002.md#DLM138832) of the Parole Act 2002 and to ensure that the conditions of release (if any) are complied with:
+- (ae) to supervise persons released subject to a protective supervision order under the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001) and to ensure that the requirements included in the order are complied with:
 - (b) to arrange and administer community-based sentences and sentences of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002 referred to the officer for that administration, and to ensure that the sentences are carried out:
 - (c) to co-ordinate and arrange community involvement (including the use of volunteers) in the administration of any particular community-based sentence or sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002, or any particular release under the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), where appropriate and in accordance with any instructions issued by a controlling officer:
 - (d) to arrange, provide, and monitor rehabilitative and reintegrative programmes or related services for offenders, where appropriate, if directed to do so by a controlling officer:
@@ -906,6 +907,7 @@ If, in accordance with [section 9](../1990/28-defence-act-1990.md#DLM205887) of 
 - Section 25(1)(ab): inserted, on 7 July 2004, by [section 14(3)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 25(1)(ac): inserted, on 15 December 2005, by [section 4](../2005/97-corrections-amendment-act-2005.md#DLM361179) of the Corrections Amendment Act 2005 (2005 No 97).
 - Section 25(1)(ad): inserted, on 15 December 2005, by [section 4](../2005/97-corrections-amendment-act-2005.md#DLM361179) of the Corrections Amendment Act 2005 (2005 No 97).
+- Section 25(1)(ae): inserted, on 12 December 2014, by [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 25(1)(b): replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 25(1)(c): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
@@ -1836,7 +1838,8 @@ Any temporary removal from prison under [section 62](#DLM295478)—
 (2) Subsection (3) applies if—
 
 - (a) a prisoner is charged with an offence, not being the offence for which the prisoner is in custody; or
-- (ab) a prisoner is the subject of an application under [Part 1A](../2002/10-parole-act-2002.md#DLM139601) of the Parole Act 2002 for an extended supervision order or for the extension of an extended supervision order; or
+- (ab) a prisoner is the subject of an application under [Part 1A](../2002/10-parole-act-2002.md#DLM139601) of the Parole Act 2002 for an extended supervision order; or
+- (ac) a prisoner is the subject of an application for a public protection order under the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001); or
 - (b) in any other case, the interests of justice require the attendance for judicial purposes of a prisoner.
 
 (3) If this subsection applies, any court or Judge or Registrar may, by order in writing, direct the manager of the prison in which the prisoner is detained to bring the prisoner, or to ensure that the prisoner is brought, before the court or, as the case may require, to arrange the attendance of the prisoner for those judicial purposes, as often as is necessary, and the manager must obey the order.
@@ -1851,6 +1854,8 @@ Any temporary removal from prison under [section 62](#DLM295478)—
 
 - Section 65(1)(a): amended, on 1 July 2013, by [section 6](../2011/84-corrections-amendment-act-2011.md#DLM4057614) of the Corrections Amendment Act 2011 (2011 No 84).
 - Section 65(2)(ab): inserted, on 7 July 2004, by [section 14(4)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 65(2)(ab): amended, on 12 December 2014, by [section 29(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010250) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 65(2)(ac): inserted, on 12 December 2014, by [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 
 </details>
 
@@ -6942,6 +6947,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69): [section 29](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010250)
+
+Public Safety (Public Protection Orders) Act 2014 (2014 No 68): [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277)
 
 Psychoactive Substances Act 2013 (2013 No 53): [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149)
 
