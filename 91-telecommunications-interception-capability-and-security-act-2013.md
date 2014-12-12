@@ -9,11 +9,19 @@ assent: "2013-11-11"
 
 # Telecommunications (Interception Capability and Security) Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/91/en/2013-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/91/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 December 2014
 
 **Assent:** 11 November 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -107,7 +115,7 @@ This Act is the Telecommunications (Interception Capability and Security) Act 20
 **interception warrant** means a warrant that is issued under any of the following enactments:
 
 - (a) [section 53](../2012/24-search-and-surveillance-act-2012.md#DLM2136707) of the Search and Surveillance Act 2012:
-- (b) [section 4A(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969:
+- (b) [section 4A(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md), [4IB(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md), or [4ID(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969:
 - (c) [section 15A(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003
 
 **law enforcement agency** means—
@@ -211,6 +219,12 @@ This Act is the Telecommunications (Interception Capability and Security) Act 20
 - (b) is provided exclusively over 1 or more networks that are owned, controlled, or operated by network operator A.
 
 (2) In this Act, unless the context otherwise requires, **network**, **telecommunication**, **telecommunication link**, **telecommunications service**, and **telephone device** have the meanings given to them by [section 5](../2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(1) **interception warrant** paragraph (b): amended, on 12 December 2014, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/73-new-zealand-security-intelligence-service-amendment-act-2014.md) of the New Zealand Security Intelligence Service Amendment Act 2014 (2014 No 73).
+
+</details>
 
 <a id="DLM5178022"></a>
 
@@ -2231,18 +2245,20 @@ In [section 70](../2012/24-search-and-surveillance-act-2012.md#DLM2136737), defi
 
 In [section 69C](../2001/103-telecommunications-act-2001.md#DLM4187624), definition of **sharing arrangement**, paragraph (c)(vii)(A), replace “Telecommunications (Interception Capability) Act 2004” with “Telecommunications (Interception Capability and Security) Act 2013”.
 
-**Legislative history**
+**Reprints notes**
 
-2013-05-08 Introduction (Bill 108–1), first reading and referral to Law and Order Committee
+### 1 General
 
-2013-09-19 Report of the Law and Order Committee (Bill 108–2)
+This is a reprint of the Telecommunications (Interception Capability and Security) Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-10-15 Second reading
+### 2 Legal status
 
-2013-10-16 16, 17 October 2013 Committee of the whole House
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2013-10-22 Reported from committee of the whole House
+### 3 Editorial and format changes
 
-2013-11-05 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2013-11-11 Royal assent
+### 4 Amendments incorporated in this reprint
+
+New Zealand Security Intelligence Service Amendment Act 2014 (2014 No 73): [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/73-new-zealand-security-intelligence-service-amendment-act-2014.md)
