@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2014-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 December 2014
+**Version as at:** 12 December 2014
 
 **Assent:** 5 May 2002
 
@@ -87,6 +87,8 @@ The purpose of this Act is to reform the law relating to the release from detent
 
 **indeterminate sentence** means a sentence of imprisonment that is imprisonment for life or preventive detention
 
+**intensive monitoring condition** means the special condition described in [section 107IAC(2)](#DLM6366607)
+
 **interim recall order** means an interim recall order made under [section 62](#DLM138885)
 
 **key date**, in relation to a sentence of imprisonment, means the start date, sentence expiry date, and release date of the sentence
@@ -158,6 +160,7 @@ The purpose of this Act is to reform the law relating to the release from detent
 - Section 4(1) **epidemic management notice**: inserted, on 19 December 2006, by [section 4](../2006/88-parole-amendment-act-2006.md#DLM404686) of the Parole Amendment Act 2006 (2006 No 88).
 - Section 4(1) **extended supervision order**: inserted, on 7 July 2004, by [section 3](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304067) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 4(1) **home detention**: repealed, on 1 October 2007, by [section 4(4)](../2007/28-parole-amendment-act-2007.md#DLM411037) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 4(1) **intensive monitoring condition**: inserted, on 12 December 2014, by [section 4](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6323700) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 4(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **release date**: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -539,7 +542,8 @@ The chairperson or a panel convenor may, on the application of the person who ap
 
 - (a) reduce the risk of reoffending by the offender; or
 - (b) facilitate or promote the rehabilitation and reintegration of the offender; or
-- (c) provide for the reasonable concerns of victims of the offender.
+- (c) provide for the reasonable concerns of victims of the offender; or
+- (d) comply, in the case of an offender subject to an extended supervision order, with an order of the court, made under [section 107IAC](#DLM6366607), to impose an intensive monitoring condition.
 
 (3) The kinds of conditions that may be imposed as a special condition include, without limitation,—
 
@@ -549,7 +553,8 @@ The chairperson or a panel convenor may, on the application of the person who ap
 - (c) conditions that the offender not associate with any person, persons, or class of persons:
 - (d) conditions requiring the offender to take prescription medication:
 - (e) conditions prohibiting the offender from entering or remaining in specified places or areas, at specified times, or at all times:
-- (f) conditions requiring the offender to submit to the electronic monitoring of compliance with any release conditions, or conditions of an extended supervision order, that relate to the whereabouts of the offender.
+- (f) conditions requiring the offender to submit to the electronic monitoring of compliance with any release conditions, or conditions of an extended supervision order, that relate to the whereabouts of the offender:
+- (g) an intensive monitoring condition, which must, and may only, be imposed if a court orders (under [section 107IAC](#DLM6366607)) the imposition of an intensive monitoring condition.
 
 (3A) If the Board imposes on an offender special conditions relating to residential restrictions (specified under subsection (3)(ab)),—
 
@@ -568,9 +573,12 @@ The chairperson or a panel convenor may, on the application of the person who ap
 <details><summary>Amendment history</summary>
 
 - Section 15(1): amended, on 1 October 2007, by [section 11(1)](../2007/28-parole-amendment-act-2007.md#DLM411063) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 15(2)(c): replaced, on 12 December 2014, by [section 5(1)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010216) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 15(2)(d): inserted, on 12 December 2014, by [section 5(1)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010216) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 15(3)(ab): inserted, on 1 October 2007, by [section 11(2)](../2007/28-parole-amendment-act-2007.md#DLM411063) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 15(3)(e): added, on 7 July 2004, by [section 5](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304071) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 15(3)(f): added, on 7 July 2004, by [section 5](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304071) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 15(3)(g): inserted, on 12 December 2014, by [section 5(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010216) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 15(3A): inserted, on 22 January 2014, by [section 47](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088263) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
@@ -1368,7 +1376,7 @@ The fact that a person is subject to residential restrictions does not, of itsel
 
 #### 43A Consultation and disclosure necessary to provide reports
 
-To avoid doubt, if a person providing a report referred to in [section 43](39-victims-rights-act-2002.md#DLM158540) considers that it is or may be necessary to do so in order to provide the report, he or she—
+To avoid doubt, if a person providing a report referred to in [section 43](#DLM138835) considers that it is or may be necessary to do so in order to provide the report, he or she—
 
 - (a) may consult with any other person (for example, with any victim (as defined in [section 4](39-victims-rights-act-2002.md#DLM157820) of the Victims' Rights Act 2002)) who is or may be able to provide information relevant to the matters that the report must address (**relevant information**); and
 - (b) may, so far as it is or may be necessary to do so in order to ascertain from the other person relevant information, disclose to the other person information—
@@ -1400,7 +1408,7 @@ To avoid doubt, if a person providing a report referred to in [section 43](39-vi
 
 <details><summary>Amendment history</summary>
 
-- Section 44(d): repealed, on 1 October 2007, by [section 24](../2007/28-parole-amendment-act-2007.md#DLM411087) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 44(1)(d): repealed, on 1 October 2007, by [section 24](../2007/28-parole-amendment-act-2007.md#DLM411087) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 44(2): inserted, on 6 December 2014, by [section 6](../2014/37-parole-amendment-act-2014.md#DLM6054110) of the Parole Amendment Act 2014 (2014 No 37).
 
 </details>
@@ -1470,7 +1478,6 @@ To avoid doubt, if a person providing a report referred to in [section 43](39-vi
 - Section 46(2): substituted, on 1 October 2007, by [section 26(1)](../2007/28-parole-amendment-act-2007.md#DLM411089) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 46(3): amended, on 1 October 2007, by [section 26(2)](../2007/28-parole-amendment-act-2007.md#DLM411089) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 46(5): amended, on 6 December 2014, by [section 8(2)](../2014/37-parole-amendment-act-2014.md#DLM6054112) of the Financial Markets (Repeals and Amendments) Act 2013 (2014 No 37).
-- Section 46(5): amended, on 1 October 2007, by [section 26(3)](../2007/28-parole-amendment-act-2007.md#DLM411089) of the Parole Amendment Act 2007 (2007 No 28).
 
 </details>
 
@@ -2962,64 +2969,73 @@ For the purposes of this Part, a sentence of corrective training imposed under t
 
 This Part—
 
-- (a) provides that offenders who have been convicted of certain sexual offences may, after assessment by a health assessor, be made subject to an extended supervision order by a court; and
-- (b) provides that an extended supervision order may last for up to 10 years; and
+- (a) provides that offenders who have been convicted of certain offences may, after assessment by a health assessor, be made subject to an extended supervision order by a court; and
+- (b) provides that an extended supervision order may last for not more than 10 years at a time; and
 - (c) provides that the conditions of an extended supervision order are the standard extended supervision conditions and any special conditions imposed by the Board; and
 - (d) provides rights of appeal and review relating to extended supervision orders.
 
 <details><summary>Amendment history</summary>
 
 - Section 107A: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107A(a): amended, on 12 December 2014, by [section 6(1)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010217) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107A(b): amended, on 12 December 2014, by [section 6(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010217) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107A(c): amended, on 1 October 2007, by [section 54](../2007/28-parole-amendment-act-2007.md#DLM411422) of the Parole Amendment Act 2007 (2007 No 28).
 
 </details>
 
 <a id="DLM139607"></a>
 
-#### 107B Meaning of relevant offence
+#### 107B Meaning of relevant offence, relevant sexual offence, and relevant violent offence
 
-(1) In this Part, unless otherwise specified, **relevant offence** means any of the following:
+(1) In this Part, **relevant offence** means any of the following:
 
-- (a) an offence referred to in subsection (2) or subsection (3):
-- (b) an attempt to commit any offence referred to in subsection (2) or subsection (3), where the offence is not itself specified as an attempt and the provision does not itself provide that the offence may be completed on an attempt:
-- (c) a conspiracy to commit any offence referred to in subsection (2) or subsection (3).
+- (a) an offence specified in subsection (2), (2A), or (3):
+- (b) an attempt to commit any offence specified in subsection (2) or (2A) (but only if the offence is not itself specified as an attempt and the provision does not itself provide that the offence may be completed on an attempt):
+- (c) a conspiracy to commit any offence specified in subsection (2) or (2A):
+- (d) an offence committed overseas that would come within the description of any offence described in subsection (2) or (2A), or paragraph (b) or (c) of this subsection, if it had been committed in New Zealand:
+- (e) an offence that is equivalent to an offence specified in subsection (2) or (2A) but that was committed against a provision of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) that has been repealed.
 
-(2) An offence against any of the following sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) is a relevant offence:
+(2) In this Part, an offence against any of the following sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) is a **relevant sexual offence**:
 
-- (a) [section 128B](../1961/43-crimes-act-1961.md#DLM329064) (sexual violation), but only if the victim of the offence was under the age of 16 at the time of the offence:
-- (b) [section 129(1)](../1961/43-crimes-act-1961.md#DLM329070) (attempt to commit sexual violation), but only if the victim of the offence was under the age of 16 at the time of the offence:
-- (c) [section 129(2)](../1961/43-crimes-act-1961.md#DLM329070) (assault with intent to commit sexual violation), but only if the victim of the offence was under the age of 16 at the time of the offence:
-- (d) [section 129A](../1961/43-crimes-act-1961.md#DLM329075) (sexual conduct with consent induced by certain threats), but only if the victim of the offence was under the age of 16 at the time of the offence:
-- (e) [section 130(2)](../1961/43-crimes-act-1961.md#DLM329081) (incest), but only if the victim of the offence was under the age of 16 at the time of the offence:
-- (f) [section 131(1)](../1961/43-crimes-act-1961.md#DLM329085) (sexual connection with dependent family member under 18), but only if the victim of the offence was under the age of 16 at the time of the offence:
-- (g) [section 131(2)](../1961/43-crimes-act-1961.md#DLM329085) (attempted sexual connection with dependent family member under 18), but only if the victim of the offence was under the age of 16 at the time of the offence:
-- (h) [section 131(3)](../1961/43-crimes-act-1961.md#DLM329085) (indecent act on dependent family member under 18), but only if the victim of the offence was under the age of 16 at the time of the offence:
-- (i) [section 131B(1)](../1961/43-crimes-act-1961.md#DLM329200) (meeting young person under 16 following sexual grooming, etc):
-- (j) [section 132(1)](../1961/43-crimes-act-1961.md#DLM329203) (sexual connection with child under 12):
-- (k) [section 132(2)](../1961/43-crimes-act-1961.md#DLM329203) (attempted sexual connection with child under 12):
-- (l) [section 132(3)](../1961/43-crimes-act-1961.md#DLM329081) (indecent act on child under 12):
-- (m) [section 134(1)](../1961/43-crimes-act-1961.md#DLM329212) (sexual connection with young person under 16):
-- (n) [section 134(2)](../1961/43-crimes-act-1961.md#DLM329212) (attempted sexual connection with young person under 16):
-- (o) [section 134(3)](../1961/43-crimes-act-1961.md#DLM329212) (indecent act on young person under 16):
-- (oa) [section 135](../1961/43-crimes-act-1961.md#DLM329219) (indecent assault), but only if the victim of the offence was under the age of 16 at the time of the offence:
-- (p) [section 138(1)](../1961/43-crimes-act-1961.md#DLM329227) (exploitative sexual connection with person with significant impairment):
-- (q) [section 138(2)](../1961/43-crimes-act-1961.md#DLM329227) (attempted exploitative sexual connection with person with significant impairment):
-- (r) [section 138(4)](../1961/43-crimes-act-1961.md#DLM329227) (indecent act on person with significant impairment):
-- (s) [section 139](../1961/43-crimes-act-1961.md#DLM329232) (indecent act between woman and girl):
-- (t) [section 140](../1961/43-crimes-act-1961.md#DLM329236) (indecency with boy under 12):
-- (u) [section 140A](../1961/43-crimes-act-1961.md#DLM329241) (indecency with boy between 12 and 16):
-- (v) *\[Repealed\]*
-- (w) [section 144A](../1961/43-crimes-act-1961.md#DLM329264) (sexual conduct with children and young people outside New Zealand):
-- (x) [section 144C](../1961/43-crimes-act-1961.md#DLM329270) (organising or promoting child sex tours):
-- (y) [section 208](../1961/43-crimes-act-1961.md#DLM329771) (abduction for purposes of marriage or sexual connection), but only if the offence involved a young person under the age of 16 and an intention to have sexual connection with the person:
-- (z) [section 210](../1961/43-crimes-act-1961.md#DLM329781) (abduction of young person under 16), but only if the offence involved an intention to have sexual connection with the person.
+- (a) [section 128B(1)](../1961/43-crimes-act-1961.md#DLM329051) (sexual violation):
+- (b) [section 129(1)](../1961/43-crimes-act-1961.md#DLM329070) (attempted sexual violation):
+- (c) [section 129(2)](../1961/43-crimes-act-1961.md#DLM329070) (assault with intent to commit sexual violation):
+- (d) [section 129A(1](../1961/43-crimes-act-1961.md#DLM329075)) (sexual connection with consent induced by certain threats):
+- (e) [section 129A(2](../1961/43-crimes-act-1961.md#DLM329075)) (indecent act with consent induced by certain threats), but only if the victim of the offence was under the age of 16 at the time of the offence:
+- (f) [section 130(2)](../1961/43-crimes-act-1961.md#DLM329081) (incest):
+- (g) [section 131(1) and (2)](../1961/43-crimes-act-1961.md#DLM329085) (sexual connection with dependent family member):
+- (h) [section 131(3](../1961/43-crimes-act-1961.md#DLM329085)) (indecent act on dependent family member), but only if the victim of the offence was under the age of 16 at the time of the offence:
+- (i) [section 131B](../1961/43-crimes-act-1961.md#DLM329200) (meeting young person following sexual grooming):
+- (j) [section 132(1), (2), and (3)](../1961/43-crimes-act-1961.md#DLM329203) (sexual conduct with child under 12):
+- (k) [section 134(1), (2), and (3)](../1961/43-crimes-act-1961.md#DLM329212) (sexual conduct with young person under 16):
+- (l) [section 135](../1961/43-crimes-act-1961.md#DLM329219) (indecent assault):
+- (m) [section 138(1), (2), and (4)](../1961/43-crimes-act-1961.md#DLM329227) (sexual exploitation of person with significant impairment):
+- (n) [section 142A](../1961/43-crimes-act-1961.md#DLM329256) (compelling another person to do indecent act with animal):
+- (o) [section 143](../1961/43-crimes-act-1961.md#DLM329260) (bestiality):
+- (p) [section 144A(1](../1961/43-crimes-act-1961.md#DLM329264)) (sexual conduct with children and young people outside New Zealand):
+- (q) [section 144C(1)](../1961/43-crimes-act-1961.md#DLM329270) (organising or promoting child sex tours):
+- (r) [section 208](../1961/43-crimes-act-1961.md#DLM329771) (abduction for purposes of marriage or sexual connection).
 
-(2A) An offence is also a relevant offence if—
+(2A) In this Part, an offence against any of the following sections of the [Crimes Act 196](../1961/43-crimes-act-1961.md#DLM327381)1 is a **relevant violent offence**:
 
-- (a) it is equivalent to an offence against any of the sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) referred to in subsection (2); but
-- (b) was committed against a provision of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) that has been repealed.
+- (a) [section 172(1)](../1961/43-crimes-act-1961.md#DLM329320) (murder):
+- (b) [section 17](../1961/43-crimes-act-1961.md#DLM329322)3 (attempt to murder):
+- (c) [section 174](../1961/43-crimes-act-1961.md#DLM329325) (counselling or attempting to procure murder):
+- (d) [section 176](../1961/43-crimes-act-1961.md#DLM329328) (accessory after the fact to murder):
+- (e) [section 177](../1961/43-crimes-act-1961.md#DLM329329) (manslaughter):
+- (f) [section 188(1) and (2](../1961/43-crimes-act-1961.md#DLM329371)) (wounding with intent):
+- (g) [section 189(1)](../1961/43-crimes-act-1961.md#DLM329374) (injuring with intent to cause grievous bodily harm):
+- (h) [section 191(1) and (2](../1961/43-crimes-act-1961.md#DLM329378)) (aggravated wounding or injury):
+- (i) [section 198(1) and (2)](../1961/43-crimes-act-1961.md#DLM329389) (discharging firearm or doing dangerous act with intent):
+- (j) [section 198A(1) and (2)](../1961/43-crimes-act-1961.md#DLM329392) (using firearm against law enforcement officer, etc):
+- (k) [section 198B](../1961/43-crimes-act-1961.md#DLM329394) (commission of crime with firearm):
+- (l) [section 199](../1961/43-crimes-act-1961.md#DLM329398) (acid throwing):
+- (m) [section 209](../1961/43-crimes-act-1961.md#DLM329775) (kidnapping):
+- (n) [section 234(2)](../1961/43-crimes-act-1961.md#DLM330250) (robbery):
+- (o) [section 235](../1961/43-crimes-act-1961.md#DLM330254) (aggravated robbery):
+- (p) [section 236(1) and (2)](../1961/43-crimes-act-1961.md#DLM330259) (assault with intent to rob).
 
-(2B) For the purposes of subsection (2A),—
+(2B) For the purposes of subsection (1)(e),—
 
 - (a) an offence against the former [section 133](../1961/43-crimes-act-1961.md#DLM329208) of the Crimes Act 1961 (indecency with girl under 12) is equivalent to an offence against [section 132(3)](../1961/43-crimes-act-1961.md#DLM329203) of that Act (indecent act on child under 12):
 - (b) an offence against the former [section 139](../1961/43-crimes-act-1961.md#DLM329232) of the Crimes Act 1961 (indecent act between woman and girl) is equivalent to an offence against [section 134(3)](../1961/43-crimes-act-1961.md#DLM329212) of that Act (indecent act on young person under 16):
@@ -3038,11 +3054,12 @@ This Part—
 <details><summary>Amendment history</summary>
 
 - Section 107B: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 107B(2): substituted, on 20 May 2005, by [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) of the Crimes Amendment Act 2005 (2005 No 41).
-- Section 107B(2)(oa): inserted, on 1 October 2007, by [section 55(1)](../2007/28-parole-amendment-act-2007.md#DLM411423) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 107B(2)(v): repealed, on 1 October 2007, by [section 55(2)](../2007/28-parole-amendment-act-2007.md#DLM411423) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 107B(2A): inserted, on 20 May 2005, by [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) of the Crimes Amendment Act 2005 (2005 No 41).
+- Section 107B heading: amended, on 12 December 2014, by [section 7(1)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010218) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107B(1): replaced, on 12 December 2014, by [section 7(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010218) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107B(2): replaced, on 12 December 2014, by [section 7(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010218) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107B(2A): replaced, on 12 December 2014, by [section 7(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010218) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107B(2B): inserted, on 20 May 2005, by [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) of the Crimes Amendment Act 2005 (2005 No 41).
+- Section 107B(2B): amended, on 12 December 2014, by [section 7(3)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010218) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
 
@@ -3052,18 +3069,20 @@ This Part—
 
 (1) In this Part, **eligible offender** means an offender who—
 
-- (a) has been sentenced to imprisonment for a relevant offence, and that sentence has not been quashed or otherwise set aside; and
-- (b) has not ceased, since his or her latest conviction for a relevant offence that has not been quashed or otherwise set aside, to be subject to a sentence of imprisonment (whether for a relevant offence or otherwise) or to release conditions or detention conditions (whether those conditions are suspended or not); but
-- (c) is not subject to an indeterminate sentence.
+- (a) is not subject to an indeterminate sentence but is a person who has been sentenced to imprisonment for a relevant offence (and that sentence has not been quashed or otherwise set aside) and has not ceased, since his or her latest conviction for a relevant offence (that has not been quashed or otherwise set aside), to be subject to any or all of the following:
+  - (i) a sentence of imprisonment (whether for a relevant offence or otherwise):
+  - (ii) release conditions (whether suspended or not):
+  - (iii) an extended supervision order; or
+- (b) is a person who—
+  - (i) has arrived in New Zealand within 6 months of ceasing to be subject to any sentence, supervision conditions, or order imposed on the person for a relevant offence by an overseas court; and
+  - (ii) has, since that arrival, been in New Zealand for less than 6 months; and
+  - (iii) resides or intends to reside in New Zealand.
 
-(2) To avoid doubt, and to confirm the retrospective application of this provision, despite any enactment or rule of law, an offender may be an eligible offender (including a transitional eligible offender as defined in [section 107Y](#DLM139674)) even if he or she committed a relevant offence, was most recently convicted, or became subject to release conditions or detention conditions, before this Part came into force.
-
-(3) In this section, **detention conditions** has the same meaning as it had in [section 4](#DLM137641) before the commencement of [section 72](../2007/28-parole-amendment-act-2007.md#DLM411451) of the Parole Amendment Act 2007.
+(2) To avoid doubt, and to confirm the retrospective application of this provision, despite any enactment or rule of law, an offender may be an eligible offender even if he or she committed a relevant offence, was most recently convicted, or became subject to release conditions or an extended supervision order before this Part and any amendments to it came into force.
 
 <details><summary>Amendment history</summary>
 
-- Section 107C: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 107C(3): added, on 1 October 2007, by [section 56](../2007/28-parole-amendment-act-2007.md#DLM411424) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107C: replaced, on 12 December 2014, by [section 8](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010222) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
 
@@ -3071,11 +3090,12 @@ This Part—
 
 #### 107D Meaning of sentencing court
 
-In this Part, **sentencing court**, in relation to an offender, means the High Court, unless every relevant offence for which the offender is subject to a sentence of imprisonment was imposed by a District Court, or any court on appeal from a District Court, in which case the sentencing court is a District Court presided over by a trial Judge.
+In this Part, **sentencing court**, in relation to an offender, means the High Court, unless every relevant offence for which the offender was most recently subject to a sentence of imprisonment was imposed by a District Court, or any court on appeal from a District Court, in which case the sentencing court is a District Court presided over by a trial Judge.
 
 <details><summary>Amendment history</summary>
 
 - Section 107D: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107D: amended, on 12 December 2014, by [section 9](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010225) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
 
@@ -3083,13 +3103,13 @@ In this Part, **sentencing court**, in relation to an offender, means the High C
 
 #### 107E Obligation to assess eligible offenders
 
-The chief executive must ensure that, before an eligible offender is released from detention, the offender is assessed to determine the likelihood that the offender will commit any of the relevant offences referred to in [section 107B(2)](#DLM139607) after release.
-
 <details><summary>Amendment history</summary>
 
-- Section 107E: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107E: repealed, on 12 December 2014, by [section 10](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6307001) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
+
+*\[Repealed\]*
 
 ### Application for, and making of extended supervision orders
 
@@ -3103,25 +3123,62 @@ The chief executive must ensure that, before an eligible offender is released fr
 
 #### 107F Chief executive may apply for extended supervision order
 
-(1) The chief executive may apply to the sentencing court for an extended supervision order in respect of an eligible offender at any time before the later of—
+(1) The chief executive may apply to the sentencing court for an extended supervision order in respect of an eligible offender,—
 
-- (a) the sentence expiry date of the sentence to which the offender is subject that has the latest sentence expiry date, regardless of whether that sentence is for a relevant offence; and
-- (b) the date on which the offender ceases to be subject to any release conditions.
+- (a) where the offender is subject to a sentence of imprisonment, at any time before the later of—
+  - (i) the sentence expiry date of the sentence to which the offender is subject that has the latest sentence expiry date, regardless of whether that sentence is for a relevant offence; and
+  - (ii) the date on which the offender ceases to be subject to any release conditions; or
+- (b) where the offender is subject to an extended supervision order, at any time before the expiry of the order; or
+- (c) where the offender is a person described in [section 107C(1)(b)](#DLM139611), at any time within 6 months of the person’s arrival in New Zealand.
 
-(2) An application under this section must be in the prescribed form and be accompanied by a report by a health assessor (as defined in [section 4](9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002) that addresses (without limitation) the following matters:
+(2) An application under this section must be accompanied by a report by a health assessor (as defined in [section 4](9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002).
 
-- (a) the nature of any likely future sexual offending by the offender, including the age and sex of likely victims:
-- (b) the offender's ability to control his or her sexual impulses:
-- (c) the offender's predilection and proclivity for sexual offending:
-- (d) the offender's acceptance of responsibility and remorse for past offending:
-- (e) any other relevant factors.
+(2A) Every health assessor’s report must address one or both of the following questions:
 
-(3) To avoid doubt, in addressing the matters listed in subsection (2), the health assessor may take into account any statement of the offender or any other person concerning any conduct of the offender, whether or not that conduct constitutes an offence and whether or not the offender has been charged with, or convicted of, an offence in respect of that conduct.
+- (a) whether—
+  - (i) the offender displays each of the traits and behavioural characteristics specified in [section 107IAA(1)](#DLM6366605); and
+  - (ii) there is a high risk that the offender will in future commit a relevant sexual offence:
+- (b) whether—
+  - (i) the offender displays each of the behavioural characteristics specified in [section 107IAA(2)](#DLM6366605); and
+  - (ii) there is a very high risk that the offender will in future commit a relevant violent offence.
+
+(3) To avoid doubt, in addressing any matter to be referred to in the health assessor's report, the health assessor may take into account any statement of the offender or any other person concerning any conduct of the offender, whether or not that conduct constitutes an offence and whether or not the offender has been charged with, or convicted of, an offence in respect of that conduct.
 
 <details><summary>Amendment history</summary>
 
 - Section 107F: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107F(1): replaced, on 12 December 2014, by [section 11(1)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010226) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107F(2): replaced, on 12 December 2014, by [section 11(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010226) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107F(2A): inserted, on 12 December 2014, by [section 11(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010226) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107F(3): added, on 1 October 2007, by [section 57](../2007/28-parole-amendment-act-2007.md#DLM411425) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107F(3): amended, on 12 December 2014, by [section 11(3)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010226) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+
+</details>
+
+<a id="DLM6366464"></a>
+
+#### 107FA Sentencing court may make interim supervision order
+
+(1) This section applies if, before an application for an extended supervision order is finally determined, 1 or more of the following events occur:
+
+- (a) the offender who is the subject of the application is released from detention:
+- (b) the offender who is the subject of the application ceases to be subject to an extended supervision order:
+- (c) the offender who is the subject of the application fails to appear at the hearing of the application and is brought before the court under a warrant issued under [section 107G(3)](#DLM139624):
+- (d) an offender who is a person described in [section 107C(1)(b)](#DLM139611) arrives in New Zealand.
+
+(2) The sentencing court may, on application by the chief executive, order that, until the application for an extended supervision order is finally determined, the offender is subject to the supervision conditions specified in the order.
+
+(3) When the court makes an order under subsection (2) (an **interim supervision order**), it may impose any of the standard conditions that are (under [section 107JA](#DLM139637)), or special conditions that may be (under [section 107K](#DLM139638)), imposed under an extended supervision order.
+
+(4) If, under an interim supervision order, the court imposes an intensive monitoring condition or residential restrictions, the period for which the interim supervision order is in force is not to be taken into account for the purpose of the limits specified in [section 107K(3)(b) and (ba)](#DLM139638).
+
+(5) The court may suspend an interim supervision order subject to any conditions that the court thinks fit.
+
+(6) An interim supervision order ceases to have effect when the application for an extended supervision order is finally determined or discontinued.
+
+<details><summary>Amendment history</summary>
+
+- Section 107FA: inserted, on 12 December 2014, by [section 12](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6323703) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
 
@@ -3179,6 +3236,33 @@ The chief executive must ensure that, before an eligible offender is released fr
 
 </details>
 
+<a id="DLM6366472"></a>
+
+#### 107GAA Procedure where hearing contingent on outcome of PPO application
+
+(1) This section applies to an application for an extended supervision order made in respect of an eligible offender who is also the subject of a PPO application that has not been determined or withdrawn.
+
+(2) For an application to which this section applies,—
+
+- (a) the sentencing court is (despite anything in [section 107D](#DLM139614)) the High Court; and
+- (b) the sentencing court must not hear the application until—
+  - (i) the proceeding on the PPO application has been completed and the court has declined to make a public protection order against the offender; or
+  - (ii) the PPO application has been withdrawn; or
+  - (iii) the public protection order made against the offender has been cancelled as a result of a successful appeal against the order; and
+- (c) the notice given under [section 107G(1)(d)](#DLM139624) must inform the offender of the effect of this provision.
+
+(3) The application is taken to be withdrawn if the court has made a public protection order against the offender and all avenues for appeal are exhausted or the period in which an appeal may be filed expires.
+
+(4) Where the court has declined to make a public protection order and the court proceeds to hear the application for an extended supervision order, that application must, if practicable, be heard by the same Judge that heard the PPO application.
+
+(5) In this section, **PPO application** means an application for a public protection order under [section 8](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751101) of the Public Safety (Public Protection Orders) Act 2014.
+
+<details><summary>Amendment history</summary>
+
+- Section 107GAA: inserted, on 12 December 2014, by [section 13](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6323706) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+
+</details>
+
 <a id="DLM139626"></a>
 
 #### 107GA Application of section 107G during epidemic
@@ -3204,7 +3288,7 @@ The chief executive must ensure that, before an eligible offender is released fr
 
 - (a) an application for an extended supervision order:
 - (b) an application for cancellation of an extended supervision order:
-- (c) an application for extension of an extended supervision order:
+- (c) *\[Repealed\]*
 - (d) an appeal under [section 107R](#DLM139657).
 
 (2) At any hearing, the court may receive and take into account any evidence or information that it thinks fit for the purpose of determining the application or appeal, whether or not it would be admissible in a court of law.
@@ -3224,6 +3308,7 @@ The chief executive must ensure that, before an eligible offender is released fr
 <details><summary>Amendment history</summary>
 
 - Section 107H: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107H(1)(c): repealed, on 12 December 2014, by [section 14](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010227) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107H(6A): inserted, on 1 October 2007, by [section 59](../2007/28-parole-amendment-act-2007.md#DLM411427) of the Parole Amendment Act 2007 (2007 No 28).
 
 </details>
@@ -3232,9 +3317,14 @@ The chief executive must ensure that, before an eligible offender is released fr
 
 #### 107I Sentencing court may make extended supervision order
 
-(1) The purpose of an extended supervision order is to protect members of the community from those who, following receipt of a determinate sentence, pose a real and ongoing risk of committing sexual offences against children or young persons.
+(1) The purpose of an extended supervision order is to protect members of the community from those who, following receipt of a determinate sentence, pose a real and ongoing risk of committing serious sexual or violent offences.
 
-(2) A sentencing court may make an extended supervision order if, following the hearing of an application made under [section 107F](#DLM139622), the court is satisfied, having considered the matters addressed in the health assessor's report as set out in section 107F(2), that the offender is likely to commit any of the relevant offences referred to in [section 107B(2)](#DLM139607) on ceasing to be an eligible offender.
+(2) A sentencing court may make an extended supervision order if, following the hearing of an application made under section 107F, the court is satisfied, having considered the matters addressed in the health assessor's report as set out in [section 107F(2A)](#DLM139622), that—
+
+- (a) the offender has, or has had, a pervasive pattern of serious sexual or violent offending; and
+- (b) either or both of the following apply:
+  - (i) there is a high risk that the offender will in future commit a relevant sexual offence:
+  - (ii) there is a very high risk that the offender will in future commit a relevant violent offence.
 
 (3) To avoid doubt, a sentencing court may make an extended supervision order in relation to an offender who was, at the time the application for the order was made, an eligible offender, even if, by the time the order is made, the offender has ceased to be an eligible offender.
 
@@ -3246,11 +3336,80 @@ The chief executive must ensure that, before an eligible offender is released fr
 - (b) the seriousness of the harm that might be caused to victims; and
 - (c) the likely duration of the risk.
 
-(6) If the person to whom an application for an extended supervision order relates is already subject to an extended supervision order, any new order may not be made for a period that, when added to the unexpired portion of the earlier order, exceeds 10 years.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 107I: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107I(1): amended, on 12 December 2014, by [section 15(1)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010228) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107I(2): replaced, on 12 December 2014, by [section 15(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010228) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107I(6): repealed, on 12 December 2014, by [section 15(3)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010228) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+
+</details>
+
+<a id="DLM6366605"></a>
+
+#### 107IAA Matters court must be satisfied of when assessing risk
+
+(1) A court may determine that there is a high risk that an eligible offender will commit a relevant sexual offence only if it is satisfied that the offender—
+
+- (a) displays an intense drive, desire, or urge to commit a relevant sexual offence; and
+- (b) has a predilection or proclivity for serious sexual offending; and
+- (c) has limited self-regulatory capacity; and
+- (d) displays either or both of the following:
+  - (i) a lack of acceptance of responsibility or remorse for past offending:
+  - (ii) an absence of understanding for or concern about the impact of his or her sexual offending on actual or potential victims.
+
+(2) A court may determine that there is a very high risk that an eligible offender will commit a relevant violent offence only if it is satisfied that the offender—
+
+- (a) has a severe disturbance in behavioural functioning established by evidence of each of the following characteristics:
+  - (i) intense drive, desires, or urges to commit acts of violence; and
+  - (ii) extreme aggressive volatility; and
+  - (iii) persistent harbouring of vengeful intentions towards 1 or more other persons; and
+- (b) either—
+  - (i) displays behavioural evidence of clear and long-term planning of serious violent offences to meet a premeditated goal; or
+  - (ii) has limited self-regulatory capacity; and
+- (c) displays an absence of understanding for or concern about the impact of his or her violence on actual or potential victims.
+
+<details><summary>Amendment history</summary>
+
+- Section 107IAA: inserted, on 12 December 2014, by [section 16](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010229) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+
+</details>
+
+<a id="DLM6366606"></a>
+
+#### 107IAB Chief executive may apply for imposition of intensive monitoring condition
+
+(1) When the chief executive makes an application under [section 107F](#DLM139622) for an extended supervision order, he or she may at the same time apply to the sentencing court for an order requiring the Board to impose an intensive monitoring condition on the offender under [section 107IAC](#DLM6366607).
+
+(2) If the chief executive makes an application under this section, the sentencing court is, for the purpose of that application and the corresponding application under [section 107F](#DLM139622), and despite anything in [section 107D](#DLM139614), taken to be the High Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 107IAB: inserted, on 12 December 2014, by [section 16](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010229) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+
+</details>
+
+<a id="DLM6366607"></a>
+
+#### 107IAC Court may order imposition of intensive monitoring condition
+
+(1) When a sentencing court makes an extended supervision order in respect of an offender, the court may at the same time, on application by the chief executive made under [section 107IAB(1)](#DLM6366606), make an order requiring the Board to impose an intensive monitoring condition on the offender.
+
+(2) An intensive monitoring condition is a condition requiring an offender to submit to being accompanied and monitored, for up to 24 hours a day, by an individual who has been approved, by a person authorised by the chief executive, to undertake person-to-person monitoring.
+
+(3) The order must specify the maximum duration of the intensive monitoring condition, which must be no longer than 12 months.
+
+(4) If the court makes an order under this section, the Board must impose an intensive monitoring condition on the offender as a special condition.
+
+(5) The court may not make an order under this section in respect of an offender more than once, even if the offender is subject to repeated extended supervision orders.
+
+(6) However, the court may make an order under this section in respect of an offender who was subject to an extended supervision order before the commencement of this section even if, under that order, the offender was at any time subject to a condition imposed by the Board under [section 107K(2)](#DLM139638).
+
+<details><summary>Amendment history</summary>
+
+- Section 107IAC: inserted, on 12 December 2014, by [section 16](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010229) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
 
@@ -3326,17 +3485,23 @@ The chief executive must ensure that, before an eligible offender is released fr
 - (f) the offender must obtain the prior written consent of a probation officer before changing his or her employment:
 - (g) the offender must not engage, or continue to engage, in any employment or occupation in which the probation officer has directed the offender not to engage or continue to engage:
 - (h) the offender must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer:
-- (i) the offender must not associate with, or contact, a person under the age of 16 years, except in the presence and under the supervision of an adult who—
-  - (i) has been informed about the relevant offending:
-  - (ii) has been approved in writing by a probation officer as suitable to undertake the role of supervision:
+- (i) the offender must not associate with, or contact, a person under the age of 16 years, except—
+  - (i) with the prior written approval of a probation officer; and
+  - (ii) in the presence and under the supervision of an adult who—
+    - (A) has been informed about the relevant offending; and
+    - (B) has been approved in writing by a probation officer as suitable to undertake the role of supervision:
 - (j) the offender must not associate with, or contact, a victim of the offender without the prior written approval of a probation officer:
 - (k) the offender must not associate with, or contact, any person or class of person specified in a written direction given to the offender for the purposes of this paragraph.
 
 (2) In this section, **contact**, includes communicating, or attempting to communicate, with a person by any means, such as by telephone or via the Internet.
 
+(3) The condition in subsection (1)(i) applies to extended supervision orders made before and after the commencement of [section 17](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6323709) of the Parole (Extended Supervision Orders) Amendment Act 2014.
+
 <details><summary>Amendment history</summary>
 
 - Section 107JA: inserted, on 1 October 2007, by [section 61](../2007/28-parole-amendment-act-2007.md#DLM411430) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107JA(1)(i): replaced, on 12 December 2014, by [section 17(1)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6323709) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107JA(3): inserted, on 12 December 2014, by [section 17(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6323709) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
 
@@ -3348,13 +3513,35 @@ The chief executive must ensure that, before an eligible offender is released fr
 
 (1A) Despite [section 35(c)](#DLM138815), the Board may impose residential restrictions without being satisfied that the offender agrees to comply with them.
 
-(2) Any residential restrictions imposed on the offender that include the requirement in [section 33(2)(c)(ii)](#DLM138811) may include a requirement that the offender submit to being accompanied and monitored, for up to 24 hours a day, by an individual who has been approved, by a person authorised by the chief executive, to undertake person-to-person monitoring.
+(2) *\[Repealed\]*
 
 (3) When the Board imposes special conditions under this section,—
 
-- (a) the Board must specify the duration of those conditions which may (subject to paragraph (b)) be for the full term of the order, or any lesser period; and
+- (a) the Board must specify the duration of those conditions which may (subject to paragraphs (b) and (ba)) be for the full term of the order, or any lesser period; and
 - (b) any residential restrictions that include the requirement in [section 33(2)(c)(ii)](#DLM138811) may apply only within the first 12 months of the term of the order; and
+- (ba) any intensive monitoring condition may apply only within the first 12 months of the term of the order; and
+- (bb) any condition requiring the offender to participate in a programme (as referred to in [section 15(3)(b)](#DLM138471)) must not—
+  - (i) require that the offender be, or result in the offender being, supervised, monitored, or subject to other restrictions, for longer each day than is necessary to ensure the offender's attendance at classes or participation in other activities associated with the programme; or
+  - (ii) require the offender to reside with, or result in the offender residing with, any person, persons, or agency in whose care the offender is placed; and
 - (c) if the Board considers that any special conditions imposed on the offender are incompatible with all or any of the standard extended supervision conditions, the Board may (despite [section 107J(1)(a)](#DLM139635)) suspend those incompatible standard extended supervision conditions during the period in which those special conditions are in force, and time runs on the suspended conditions during that period.
+
+(3A) Subsection (3B) applies if the Board has imposed or imposes on an offender any of the following special conditions:
+
+- (a) a condition requiring the offender to submit to being accompanied and monitored for up to 24 hours a day under [section 33(2)(c)](#DLM138811) and subsection (2) (imposed before the commencement of the [Parole (Extended Supervision Orders) Amendment Act 2014](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010202)):
+- (b) a condition of long-term full-time placement in the care of an appropriate agency, person, or persons for the purposes of a programme under [sections 15(3)(b)](#DLM138471) and [16(c)](#DLM138475) and subsection (1) (imposed before the commencement of the [Parole (Extended Supervision Orders) Amendment Act 2014](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010202)):
+- (c) an intensive monitoring condition imposed under subsection (1) in accordance with an order made by the court under [section 107IAC(1)](#DLM6366607).
+
+(3B) When this subsection applies, the standard condition in [section 107JA(1)(i)](#DLM139637)—
+
+- (a) is suspended during the period in which the special condition is in force; and
+- (b) is for that period replaced by the condition specified in subsection (3C).
+
+(3C) For the purposes of subsection (3B)(b), the condition is that the offender must not associate with, or contact, a person under the age of 16 years, except—
+
+- (a) with the prior written approval of an employee of the chief executive authorised by the chief executive to grant such approval; and
+- (b) in the presence and under the supervision of an adult who—
+  - (i) has been informed about the relevant offending; and
+  - (ii) has been approved in writing by a probation officer as suitable to undertake the role of supervision.
 
 (4) Subsections (2) and (4) of [section 15](#DLM138471) apply in respect of special conditions imposed under this section.
 
@@ -3376,10 +3563,15 @@ The chief executive must ensure that, before an eligible offender is released fr
 - Section 107K: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 107K(1): substituted, on 1 October 2007, by [section 62](../2007/28-parole-amendment-act-2007.md#DLM411434) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 107K(1A): inserted, on 4 April 2009, by [section 4(1)](../2009/6-parole-extended-supervision-orders-amendment-act-2009.md#DLM1942808) of the Parole (Extended Supervision Orders) Amendment Act 2009 (2009 No 6).
-- Section 107K(2): substituted, on 1 October 2007, by [section 62](../2007/28-parole-amendment-act-2007.md#DLM411434) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 107K(2): amended, on 4 April 2009, by [section 4(2)](../2009/6-parole-extended-supervision-orders-amendment-act-2009.md#DLM1942808) of the Parole (Extended Supervision Orders) Amendment Act 2009 (2009 No 6).
+- Section 107K(2): repealed, on 12 December 2014, by [section 18(1)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010232) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107K(3): substituted, on 1 October 2007, by [section 62](../2007/28-parole-amendment-act-2007.md#DLM411434) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107K(3)(a): amended, on 12 December 2014, by [section 18(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010232) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107K(3)(b): amended, on 4 April 2009, by [section 4(3)](../2009/6-parole-extended-supervision-orders-amendment-act-2009.md#DLM1942808) of the Parole (Extended Supervision Orders) Amendment Act 2009 (2009 No 6).
+- Section 107K(3)(ba): inserted, on 12 December 2014, by [section 18(3)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010232) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107K(3)(bb): inserted, on 12 December 2014, by [section 18(3)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010232) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107K(3A): inserted, on 12 December 2014, by [section 18(4)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010232) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107K(3B): inserted, on 12 December 2014, by [section 18(4)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010232) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107K(3C): inserted, on 12 December 2014, by [section 18(4)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010232) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
 
@@ -3390,7 +3582,10 @@ The chief executive must ensure that, before an eligible offender is released fr
 (1) An extended supervision order comes into force,—
 
 - (a) if the order is made while the offender is detained under a sentence of imprisonment or liable to be recalled, on the offender's statutory release date; or
-- (b) if the order is made at any other time, on the date specified in the order.
+- (b) if the order is in respect of an offender who is already subject to an extended supervision order, on the expiry of that order, unless an earlier date is specified in the new order; or
+- (c) in any other case,—
+  - (i) on the date that the order is made; or
+  - (ii) if a different date is specified in the order, on the specified date.
 
 (1A) If an offender is released early under [section 52](#DLM138860) and the offender is subject to an extended supervision order made in the circumstances described in subsection (1)(a), then—
 
@@ -3407,23 +3602,30 @@ The chief executive must ensure that, before an eligible offender is released fr
   - (ii) imposes any other special condition that the Board is entitled to impose under [section 15](#DLM138471); or
   - (iii) declines to impose any special conditions.
 
-(3) An extended supervision order expires on the date on which the order is cancelled or the term of the order expires.
+(3) An extended supervision order expires on the earliest of the following:
+
+- (a) the date on which the order is cancelled:
+- (b) the date on which the term of the order expires:
+- (c) if the offender becomes subject to a new extended supervision order before the expiry of an earlier extended supervision order, the commencement of the new extended supervision order.
 
 <details><summary>Amendment history</summary>
 
 - Section 107L: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 107L(1)(a): amended, on 1 October 2007, by [section 63(1)](../2007/28-parole-amendment-act-2007.md#DLM411435) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107L(1)(b): replaced, on 12 December 2014, by [section 19(1)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010233) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107L(1)(c): inserted, on 12 December 2014, by [section 19(1)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010233) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107L(1A): inserted, on 22 January 2014, by [section 56](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088271) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 107L(2): substituted, on 1 October 2007, by [section 63(2)](../2007/28-parole-amendment-act-2007.md#DLM411435) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 107L(2A): inserted, on 1 October 2007, by [section 63(2)](../2007/28-parole-amendment-act-2007.md#DLM411435) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107L(3): replaced, on 12 December 2014, by [section 19(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010233) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
 
-### Cancellation, extension, variation, and suspension of extended supervision orders or conditions
+### Cancellation, variation, and suspension
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Heading: replaced, on 12 December 2014, by [section 20](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010234) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
 
@@ -3431,7 +3633,7 @@ The chief executive must ensure that, before an eligible offender is released fr
 
 #### 107M Sentencing court may cancel extended supervision order
 
-(1) At any time after an extended supervision order has come into force, the offender who is subject to the order, or the chief executive, may apply to the sentencing court to cancel the order on the grounds that the offender is no longer likely to commit any of the relevant offences referred to in [section 107B(2)](#DLM139607) within the term of the order.
+(1) At any time after an extended supervision order has come into force, the offender who is subject to the order, or the chief executive, may apply to the sentencing court to cancel the order on the grounds that the offender poses neither a high risk of committing a relevant sexual offence, nor a very high risk of committing a relevant violent offence, within the remaining term of the order.
 
 (2) On receipt of an application for cancellation, the Registrar of the sentencing court must set the matter down for hearing.
 
@@ -3440,7 +3642,7 @@ The chief executive must ensure that, before an eligible offender is released fr
 - (a) a copy of the application:
 - (b) notice of the date of the hearing.
 
-(4) The sentencing court may order the cancellation of an extended supervision order only if the applicant satisfies the court that the offender is no longer likely to commit any of the relevant offences referred to in [section 107B(2)](#DLM139607) within the term of the order.
+(4) The sentencing court may order the cancellation of an extended supervision order only if the applicant satisfies the court, on the basis of the matters set out in [section 107IAA](#DLM6366605), that the offender poses neither a high risk of committing a relevant sexual offence, nor a very high risk of committing a relevant violent offence, within the remaining term of the order.
 
 (5) [Section 107G(7) and (8)](#DLM139624) applies to proceedings under this section.
 
@@ -3449,6 +3651,8 @@ The chief executive must ensure that, before an eligible offender is released fr
 <details><summary>Amendment history</summary>
 
 - Section 107M: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107M(1): amended, on 12 December 2014, by [section 21(1)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010236) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107M(4): replaced, on 12 December 2014, by [section 21(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010236) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
 
@@ -3456,33 +3660,21 @@ The chief executive must ensure that, before an eligible offender is released fr
 
 #### 107N Extension of short extended supervision order
 
-(1) At any time before the expiry of an extended supervision order whose term is less than 10 years, the chief executive may apply to the sentencing court for an extension of the order up to the maximum term of 10 years.
-
-(2) An application may be made under this section only if—
-
-- (a) the offender to whom the order relates has been convicted under [section 107T](#DLM139663), in the 12 months preceding the application, of the offence of breaching a condition of the order; or
-- (b) the offender agrees in writing to the application being made.
-
-(3) [Subsection 107G](#DLM139624) applies, with all necessary modifications, to an application under this section.
-
-(4) The sentencing court may order that an extended supervision order be extended if—
-
-- (a) it is satisfied, having considered the matters addressed in the health assessor's report as set out in [section 107F(2)](#DLM139622), that the offender is likely to commit any of the relevant offences referred to in [section 107B(2)](#DLM139607) after the expiry of the existing order; or
-- (b) the offender agrees in writing to the extension of the order for the term ordered by the court.
-
-(5) An extended supervision order may not be extended for a term that results in the total term of the order exceeding 10 years.
-
 <details><summary>Amendment history</summary>
 
-- Section 107N: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107N: repealed, on 12 December 2014, by [section 22](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010237) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM139648"></a>
 
 #### 107O Board may vary conditions of extended supervision order
 
 (1) At any time, whether before or after an extended supervision order has come into force, the offender who is subject to the order, or a probation officer, may apply to the Board for the variation or discharge of any condition of the order.
+
+(1A) However, the Board may not vary any condition of an extended supervision order in a way that would be contrary to any order made under [section 107IAC](#DLM6366607) requiring the imposition of an intensive monitoring condition.
 
 (2) [Sections 56](#DLM138872), [57](#DLM138875), and [58(1) and (4)](#DLM138876) apply as if the conditions of the extended supervision order were release conditions, and as if the offender were already subject to the conditions.
 
@@ -3496,6 +3688,7 @@ The chief executive must ensure that, before an eligible offender is released fr
 <details><summary>Amendment history</summary>
 
 - Section 107O: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107O(1A): inserted, on 12 December 2014, by [section 23](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010238) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
 
@@ -3563,7 +3756,7 @@ The chief executive must ensure that, before an eligible offender is released fr
 
 #### 107R Appeals against decisions of sentencing court
 
-(1) An appeal against a decision or order made by the sentencing court under [section 107I](#DLM139630), [section 107M](#DLM139644), or [section 107N](#DLM139646) may be made by the offender to whom the decision or order relates or by the chief executive.
+(1) An appeal against a decision or order made by the sentencing court under [section 107I,](#DLM139630) [107IAC](#DLM6366607), [107M](#DLM139644), or [107RA](#DLM139657) may be made by the offender to whom the decision or order relates or by the chief executive.
 
 (2) Every appeal must be to the Court of Appeal, and [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications, and subject to [section 107H](#DLM139628) of this Act, as if the appeal were an appeal against sentence.
 
@@ -3572,7 +3765,78 @@ The chief executive must ensure that, before an eligible offender is released fr
 <details><summary>Amendment history</summary>
 
 - Section 107R: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107R(1): amended, on 12 December 2014, by [section 24](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010239) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107R(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="DLM6366651"></a>
+
+#### 107RA Review by court
+
+(1) A sentencing court must, on or before the review date specified in subsection (2), commence a review of an extended supervision order in order to ascertain whether there is—
+
+- (a) a high risk that the offender will commit a relevant sexual offence within the remaining term of the order; or
+- (b) a very high risk that the offender will commit a relevant violent offence within the remaining term of the order.
+
+(2) The review date of an extended supervision order is,—
+
+- (a) if an offender has not ceased to be subject to an extended supervision order since first becoming subject to an extended supervision order, the date that is 15 years after the date on which the first extended supervision order commenced; and
+- (b) thereafter, 5 years after the imposition of any and each new extended supervision order.
+
+(3) A review under this section must be commenced by way of an application by the chief executive, which may be made at any time within 4 months before the review date.
+
+(4) For the purpose of a review under this section, [sections 107F](#DLM139622) (except subsection (1)), [107G](#DLM139624), [107GA](#DLM139626), and [107H](#DLM139628) apply (with any necessary modification) as if the review were an application for an extended supervision order.
+
+(5) Following the review, the court must either confirm the order or cancel it.
+
+(6) The court may only confirm the order if, on the basis of the matters set out in [section 107IAA](#DLM6366605), it is satisfied that there is—
+
+- (a) a high risk that the offender will commit a relevant sexual offence within the remaining term of the order; or
+- (b) a very high risk that the offender will commit a relevant violent offence within the remaining term of the order.
+
+(7) For any period during which time has ceased to run on an extended supervision order under [section 107P](#DLM139650), time also ceases to run on the period specified in subsection (2) for the purpose of calculating the review date of an extended supervision order.
+
+<details><summary>Amendment history</summary>
+
+- Section 107RA: inserted, on 12 December 2014, by [section 25](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010240) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+
+</details>
+
+<a id="DLM6366652"></a>
+
+#### 107RB Biennial review of high-impact conditions
+
+(1) In this section, a **high-impact condition**, in relation to an extended supervision order imposed on an offender, means either of the following:
+
+- (a) a residential condition that requires the offender to stay at a specified residence for more than a total of 70 hours during any week:
+- (b) a condition requiring the offender to submit to a form of electronic monitoring that enables the offender's whereabouts to be monitored when the offender is not at his or her residence.
+
+(2) The Board must review every high-impact condition of an offender's extended supervision order every 2 years after the later of the following:
+
+- (a) the date on which the high-impact condition was imposed:
+- (b) the date on which the high-impact condition was confirmed or varied, whether under [section 107O](#DLM139648) or this section.
+
+(3) Before a review under this section,—
+
+- (a) the chief executive must make a recommendation to the Board on whether the condition is still appropriate and, if not, whether the condition should be discharged or varied and, if it should be varied, how; and
+- (b) the Board must advise the offender that a review is to take place and that he or she may make a written submission to the Board; and
+- (c) the Board may seek information from any other person it considers has, or may have, an interest in the application.
+
+(4) The review may be determined without the Board hearing from any person, unless—
+
+- (a) the Board wishes to hear from any person orally; or
+- (b) the Board is contemplating making a high-impact condition more onerous, in which case it must give the offender an opportunity to appear before the Board.
+
+(5) Following the review, the Board may confirm, discharge, or vary the condition.
+
+(6) Section 58(4) applies if the Board directs the variation or discharge of a high-impact condition section.
+
+(7) For any period during which time has ceased to run on an extended supervision order under [section 107P](#DLM139650), time also ceases to run on the period of 2 years specified in subsection (2) for the purpose of calculating the date or dates by which the Board must conduct a review under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 107RB: inserted, on 12 December 2014, by [section 25](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010240) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
 
@@ -3613,13 +3877,14 @@ An offender who is subject to an extended supervision order and who breaches, wi
 
 #### 107U Rules about court practice and procedure
 
-The Governor-General may from time to time, by Order in Council, make rules regulating the practice and procedure of courts in proceedings under [section 107I](#DLM139630), [section 107M](#DLM139644), or [section 107N](#DLM139646).
+The Governor-General may from time to time, by Order in Council, make rules regulating the practice and procedure of courts in proceedings under [section 107I](#DLM139630), [107M](#DLM139644), or [107RA](#DLM6366651).
 
 1991 No 120 [s 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 107U: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107U: amended, on 12 December 2014, by [section 26](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010244) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
 
@@ -3671,40 +3936,76 @@ For the purposes of [section 6(a)](https://github.com/joshmcarthur/nz-legislatio
 
 </details>
 
+<a id="DLM6366670"></a>
+
+#### 107ZA Extension of certain orders that are in force before this section comes into force
+
+(1) This section applies where—
+
+- (a) an offender is subject to an extended supervision order that—
+  - (i) was imposed before this section comes into force; and
+  - (ii) has an expiry date that is on or before the date that is 6 months after this section comes into force; and
+- (b) an application is made for a new extended supervision order in respect of the offender before the expiry date of the extended supervision order.
+
+(2) When this section applies, the expiry date of the offender's existing extended supervision order is deemed to be the earliest of the following:
+
+- (a) the date (if any) on which the application for a new extended supervision order is declined:
+- (b) the date on which any new extended supervision order comes into force:
+- (c) the date that is 6 months after this section comes into force.
+
+(3) To avoid doubt, an offender referred to in subsection (1) remains subject to his or her extended supervision order until the applicable expiry date referred to in subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 107ZA: inserted, on 12 December 2014, by [section 28](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010246) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+
+</details>
+
+<a id="DLM6366671"></a>
+
+#### 107ZB Modification of conditions on extended supervision orders in force before this section comes into force
+
+(1) This section applies to an offender who is subject to an extended supervision order—
+
+- (a) that was imposed before this section comes into force; and
+- (b) that includes a condition, imposed under [section 15(3)(b)](#DLM138471), requiring the offender to participate in a programme; and
+- (c) where the terms of that condition—
+  - (i) require that the offender be, or result in the offender being, supervised, monitored, or subject to other restrictions, for longer each day than is necessary to ensure the offender's attendance at classes or participation in other activities associated with the programme; or
+  - (ii) require the offender to reside with, or result in the offender residing with, any person, persons, or agency in whose care the offender is placed.
+
+(2) Where this section applies, the Board must, within 2 years after the date on which this section comes into force, review the condition imposed under [section 15(3)(b)](#DLM138471) on the offender and either cancel the condition, or adjust it so that it complies with [section 107K(3)(bb)](#DLM139638).
+
+(3) If the Board has not conducted and completed the review required under this section by the close of the day that is 2 years after the date on which this section comes into force, the condition requiring the offender to participate in a programme is cancelled.
+
+<details><summary>Amendment history</summary>
+
+- Section 107ZB: inserted, on 12 December 2014, by [section 28](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010246) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+
+</details>
+
 <a id="DLM139674"></a>
 
 #### 107Y Definitions
 
-In this section and [section 107Z](#DLM139680),—
-
-**introduction date** means 11 November 2003, which was the date on which the Parole (Extended Supervision) and Sentencing Amendment Bill 2003 was introduced into the House of Representatives
-
-**transitional eligible offender** means any one of the following:
-
-- (a) any person who, on or after the introduction date, would have been an eligible offender if this Part had been in force on or after that date, but who ceases to be an eligible offender before this Part comes into force:
-- (b) any person who, on the date on which this Part comes into force, is an eligible offender, but who ceases to be an eligible offender within 6 months after this Part comes into force.
-
 <details><summary>Amendment history</summary>
 
-- Section 107Y: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107Y: repealed, on 12 December 2014, by [section 27](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010245) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM139680"></a>
 
 #### 107Z Applications in respect of transitional eligible offenders to be made within first 6 months after commencement
 
-(1) This Part applies to a transitional eligible offender in the same way as it applies to an eligible offender, except as provided in subsection (2).
-
-(2) The chief executive may apply for an extended supervision order in respect of a transitional eligible offender until 5 pm on the day that is 6 months after the date on which this section comes into force, but no later. This subsection overrides [section 107F(1)(a) and (b)](#DLM139622).
-
-(3) However, nothing in this section prevents the chief executive applying for an extended supervision order more than 6 months after this section comes into force if, after that date, the offender is an eligible offender.
-
 <details><summary>Amendment history</summary>
 
-- Section 107Z: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107Z: repealed, on 12 December 2014, by [section 27](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010245) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM139682"></a>
 
@@ -4264,6 +4565,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Parole (Extended Supervision Orders) Amendment Act 2014](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010202) (2014 No 69)
 
 [Parole Amendment Act 2014](../2014/37-parole-amendment-act-2014.md#DLM6054100) (2014 No 37)
 
