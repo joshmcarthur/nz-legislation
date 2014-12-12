@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 12 December 2014
 
 **Assent:** 15 June 1992
 
@@ -1331,12 +1331,14 @@ Subject to the provisions of any other enactment, every special patient shall be
 **institution** means—
 
 - (a) a prison; and
-- (b) a certified institution under the [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md)
+- (b) a certified institution under the [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md); and
+- (c) a residence established under [section 114](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751246) of the Public Safety (Public Protection Orders) Act 2014
 
 **superintendent**,—
 
 - (a) in relation to a prison, means the manager of that prison; and
-- (b) in relation to a certified institution under the [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md), means the chief resident officer of that institution.
+- (b) in relation to a certified institution under the [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md), means the chief resident officer of that institution; and
+- (c) in relation to a residence established under [section 114](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751246) of the Public Safety (Public Protection Orders) Act 2014, means the residence manager within the meaning of that Act.
 
 (2) The superintendent of an institution, or any other officer of the institution authorised by the superintendent, may make an application under [section 8A](#DLM262796) in respect of a person detained in the institution if the superintendent has reasonable grounds to believe that the person may be mentally disordered.
 
@@ -1368,7 +1370,11 @@ Subject to the provisions of any other enactment, every special patient shall be
 
 - Section 45 heading: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 45(1) **institution** paragraph (a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 45(1) **institution** paragraph (b): amended, on 12 December 2014, by [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
+- Section 45(1) **institution** paragraph (c): inserted, on 12 December 2014, by [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 45(1) **superintendent** paragraph (a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 45(1) **superintendent** paragraph (b): amended, on 12 December 2014, by [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
+- Section 45(1) **superintendent** paragraph (c): inserted, on 12 December 2014, by [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 45(2): replaced, on 1 April 2000, by [section 32(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49338) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 45(3): replaced, on 1 April 2000, by [section 32(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49338) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 45(4): amended, on 1 April 2000, by [section 32(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49338) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
@@ -1385,12 +1391,13 @@ Subject to the provisions of any other enactment, every special patient shall be
 
 #### 46 Detained persons in need of care and treatment
 
-If it appears to the chief executive of the Department of Corrections that any person who is detained in a prison, whether or not that person is mentally disordered, would benefit from psychiatric care and treatment available in a hospital but not available in the institution in which the person is detained, the chief executive of the Department of Corrections may, with the consent of that person, make arrangements with the Director for the person to be admitted to and detained in that hospital, and, subject to [section 50](#DLM263431), the person shall be so detained accordingly.
+If it appears to the chief executive of the Department of Corrections that any person who is detained in a prison or in a residence established under [section 114](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751246) of the Public Safety (Public Protection Orders) Act 2014, whether or not that person is mentally disordered, would benefit from psychiatric care and treatment available in a hospital but not available in the institution in which the person is detained, the chief executive of the Department of Corrections may, with the consent of that person, make arrangements with the Director for the person to be admitted to and detained in that hospital, and, subject to [section 50](#DLM263431), the person shall be so detained accordingly.
 
 1969 No 16 s 43; 1985 No 122 s 5
 
 <details><summary>Amendment history</summary>
 
+- Section 46: amended, on 12 December 2014, by [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 46: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 46: amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
@@ -1400,13 +1407,13 @@ If it appears to the chief executive of the Department of Corrections that any p
 
 #### 47 Removal of certain special patients to prisons
 
-(1) If, in the opinion of the Director of Area Mental Health Services, a special patient detained following an application made under [section 45(2)](#DLM263090) or subject to an order made under [section 34(1)(a)(i)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224504) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 is fit to be released, that officer may, with the consent of the Director, direct that the special patient be taken to a prison to serve the remainder of the patient's sentence or the order applicable to the patient, or otherwise be dealt with according to law.
+(1) If, in the opinion of the Director of Area Mental Health Services, a special patient detained following an application made under [section 45(2)](#DLM263090) or subject to an order made under [section 34(1)(a)(i)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224504) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 is fit to be released, that officer may, with the consent of the Director, direct that the special patient be taken to a prison or, as the case requires, a residence established under [section 114](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751246) of the Public Safety (Public Protection Orders) Act 2014 to serve the remainder of the patient's sentence or the order applicable to the patient, or otherwise be dealt with according to law.
 
-(2) The Director may at any time direct that any patient who is detained in a hospital pursuant to [section 46](#DLM263406) be removed to a prison to undergo the remainder of his or her sentence or otherwise to be dealt with according to law.
+(2) The Director may at any time direct that any patient who is detained in a hospital pursuant to [section 46](#DLM263406) be removed to a prison or, as the case requires, a residence established under [section 114](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751246) of the Public Safety (Public Protection Orders) Act 2014 to undergo the remainder of his or her sentence or otherwise to be dealt with according to law.
 
-(3) Where a direction is given under subsection (1) or subsection (2), the Director shall notify the chief executive of the Department of Corrections who shall arrange for the patient to be removed to the prison within 7 days after the date of the direction unless an application is sooner made under [section 8A](#DLM262796) for assessment of the patient.
+(3) Where a direction is given under subsection (1) or subsection (2), the Director shall notify the chief executive of the Department of Corrections who shall arrange for the patient to be removed to the prison or, as the case requires, the residence established under [section 114](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751246) of the Public Safety (Public Protection Orders) Act 2014 within 7 days after the date of the direction unless an application is sooner made under [section 8A](#DLM262796) for assessment of the patient.
 
-(4) If a patient who is detained under [section 46](#DLM263406) wishes to be removed to a prison to undergo the remainder of his or her sentence or otherwise to be dealt with according to law, the Director of Area Mental Health Services shall make the necessary arrangements as soon as practicable, unless an application is sooner made under [section 8A](#DLM262796) for assessment of the patient.
+(4) If a patient who is detained under [section 46](#DLM263406) wishes to be removed to a prison or, as the case requires, a residence established under [section 114](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751246) of the Public Safety (Public Protection Orders) Act 2014 to undergo the remainder of his or her sentence or otherwise to be dealt with according to law, the Director of Area Mental Health Services shall make the necessary arrangements as soon as practicable, unless an application is sooner made under [section 8A](#DLM262796) for assessment of the patient.
 
 (5) Any direction given under this section in respect of any patient shall be sufficient authority for the removal of the patient to the institution specified in the direction and for the reception of the patient there; and on such removal, the patient shall be deemed to have been released from assessment and treatment as a patient under this Act.
 
@@ -1417,11 +1424,14 @@ If it appears to the chief executive of the Department of Corrections that any p
 - Section 47 heading: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 47 heading: amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 47(1): replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 47(1): amended, on 1 June 2005, pursuant to [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 47(1): amended, on 12 December 2014, by [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
+- Section 47(2): amended, on 12 December 2014, by [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 47(2): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 47(3): amended, on 12 December 2014, by [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 47(3): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 47(3): amended, on 1 April 2000, by [section 76](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49612) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 47(3): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 47(4): amended, on 12 December 2014, by [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 47(4): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 47(4): amended, on 1 April 2000, by [section 76](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49612) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
@@ -1474,7 +1484,8 @@ If it appears to the chief executive of the Department of Corrections that any p
 - (d) liability to detention under a sentence ceases on the earliest of the following dates:
   - (i) the date specified in an order of the New Zealand Parole Board that the person be released on parole or compassionate leave:
   - (ii) the release date (if any) of the person's sentence, as defined under [Part 1](../2002/10-parole-act-2002.md#DLM137638) of the Parole Act 2002:
-  - (iii) the date on which the sentence is determined.
+  - (iii) the date on which the sentence is determined:
+  - (iv) in the case of a person subject to a public protection order under the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001), the date on which that order is cancelled.
 
 (2) The term of a sentence applicable to a person immediately before his or her admission to hospital—
 
@@ -1496,6 +1507,7 @@ If it appears to the chief executive of the Department of Corrections that any p
 - Section 48: replaced, on 1 April 2000, by [section 33](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49339) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 48(1)(a)(i): replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 48(1)(d): replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 48(1)(d)(iv): inserted, on 12 December 2014, by [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 48(3)(ba): inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 
 </details>
@@ -3941,6 +3953,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Safety (Public Protection Orders) Act 2014 (2014 No 68): [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
