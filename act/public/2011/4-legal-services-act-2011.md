@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2014
+**Version as at:** 12 December 2014
 
 **Assent:** 11 April 2011
 
@@ -181,6 +181,7 @@ The purpose of this Act is to promote access to justice by establishing a system
 - (a) under [section 47](#DLM3142871) in respect of certain proceedings before the Waitangi Tribunal; or
 - (b) by a patient or proposed patient in respect of proceedings under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
 - (c) by a care recipient or proposed care recipient in respect of proceedings under the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577); or
+- (ca) by a person who is a respondent to an application under the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001), or who is subject to an order under that Act, in respect of an application under that Act; or
 - (d) in respect of proceedings under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
 - (e) by a victim in respect of—
   - (i) an inquest held by a coroner for the purposes of [Part 3](../2006/38-coroners-act-2006.md#DLM377591) of the Coroners Act 2006; or
@@ -226,6 +227,7 @@ The purpose of this Act is to promote access to justice by establishing a system
 - Section 4(1) **criminal proceedings** paragraph (b): amended, on 13 February 2012, by [section 26](32-summary-proceedings-amendment-act-2011.md#DLM3556289) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 4(1) **prescribed repayment amount**: amended, on 2 September 2013, by [section 4(1)](../2013/43-legal-services-amendment-act-2013.md#DLM3935423) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) **specified application**: inserted, on 2 September 2013, by [section 4(2)](../2013/43-legal-services-amendment-act-2013.md#DLM3935423) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 4(1) **specified application** paragraph (ca): inserted, on 12 December 2014, by [section 142(2)](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM6050234) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 4(1) **user charge**: inserted, on 2 September 2013, by [section 4(2)](../2013/43-legal-services-amendment-act-2013.md#DLM3935423) of the Legal Services Amendment Act 2013 (2013 No 43).
 
 </details>
@@ -1924,7 +1926,7 @@ The functions of the Tribunal are to—
 (2) For the purposes of performing his or her functions, the Secretary may—
 
 - (a) assess and determine the need for legal services by people with insufficient means; and
-- (b) specify legal services to which [subpart 2](#DLM3142826) applies; and
+- (b) specify legal services to which [subpart 2](#DLM3142907) applies; and
 - (c) determine the method or methods for the delivery of legal services; and
 - (d) determine the allocation of legal services—
   - (i) on the basis of the method or methods of delivery that the Secretary considers appropriate for the type of legal service to be provided; or
@@ -3775,6 +3777,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Safety (Public Protection Orders) Act 2014 (2014 No 68): [section 142](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM6050234)
 
 Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97): [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466)
 
