@@ -10,9 +10,9 @@ gazetted: "2002-06-20"
 
 # Parole Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/179/en/2014-01-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/179/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 January 2014
+**Version as at:** 12 December 2014
 
 Silvia Cartwright, Governor-General
 
@@ -84,9 +84,9 @@ These regulations come into force on 30 June 2002.
 - (j) [form 12](#DLM132944) (notice to offender of final recall order):
 - (k) [form 13](#DLM132945) (warrant to arrest and detain released offender following final recall order):
 - (l) [form 14](#DLM132948) (order that offender not be released):
-- (m) [form 15](#DLM132949) (application for extended supervision order):
-- (n) [form 16](#DLM132952) (extended supervision order):
-- (o) [form 17](#DLM132956) (application for extension of short extended supervision order):
+- (m) *\[Revoked\]*
+- (n) *\[Revoked\]*
+- (o) *\[Revoked\]*
 - (p) [form 18](#DLM1141318) (application for confidentiality order):
 - (q) [form 19](#DLM1141321) (confidentiality order):
 - (r) [form 20](#DLM1141325) (Parole Board initiated interim recall order):
@@ -95,6 +95,9 @@ These regulations come into force on 30 June 2002.
 <details><summary>Amendment history</summary>
 
 - Regulation 4(2): substituted, on 1 October 2007, by [regulation 4](../2007/257-parole-amendment-regulations-2007.md#DLM972269) of the Parole Amendment Regulations 2007 (SR 2007/257).
+- Regulation 4(2)(m): revoked, on 12 December 2014, by [section 31(2)](../../../act/public/2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010253) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Regulation 4(2)(n): revoked, on 12 December 2014, by [section 31(2)](../../../act/public/2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010253) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Regulation 4(2)(o): revoked, on 12 December 2014, by [section 31(2)](../../../act/public/2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010253) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Regulation 4(2)(p): added, on 14 December 2007, by [regulation 4](../2007/381-parole-amendment-regulations-no-2-2007.md#DLM1094389) of the Parole Amendment Regulations (No 2) 2007 (SR 2007/381).
 - Regulation 4(2)(q): added, on 14 December 2007, by [regulation 4](../2007/381-parole-amendment-regulations-no-2-2007.md#DLM1094389) of the Parole Amendment Regulations (No 2) 2007 (SR 2007/381).
 - Regulation 4(2)(r): added, on 14 December 2007, by [regulation 4](../2007/381-parole-amendment-regulations-no-2-2007.md#DLM1094389) of the Parole Amendment Regulations (No 2) 2007 (SR 2007/381).
@@ -821,170 +824,37 @@ Dated at \[*place*\] on \[*date*\].
 
 ### 15 Application for extended supervision order
 
-[Section 107F](../../../act/public/2002/10-parole-act-2002.md#DLM139622), Parole Act 2002
-
-Case No:
-
-In the High Court of New Zealand/District Court at \[*place*\]:
-
-Applicant: chief executive of the Department of Corrections
-
-Respondent: \[*full name of offender*\], of \[*address*\]
-
-I, \[*name of applicant*\], chief executive of the Department of Corrections,—
-
-- (1) assert that the respondent is an eligible offender within the meaning of [section 107C](../../../act/public/2002/10-parole-act-2002.md#DLM139611) of the Parole Act 2002 and attach evidence in support of this assertion; and
-- (2) will apply to the High Court/District Court at \[*place*\] for an extended supervision order to be imposed on the respondent on the ground that I consider, on the basis of the attached health assessor's report, that the respondent is likely to commit an offence referred to in [section 107B(2)](../../../act/public/2002/10-parole-act-2002.md#DLM139607) of the Parole Act 2002 after he or she ceases to be an eligible offender.
-
-  \*And on the further grounds set out in the attached affidavit(s) of \[*name*\], dated \[*date*\].
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\[*Attach evidence that the offender is an eligible offender and a copy of the health assessor's report.*\]
-
-Dated at \[*place*\] on \[*date*\].
-
-\_\_\_\_ <br>Chief executive of the<br>Department of Corrections
-
-Name and contact details of person for inquiries:
-
-###### Date of hearing
-
-I appoint \[*date*\] at \[*time*\] at the High Court/District Court at \[*place*\] for the hearing of this application.
-
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
-
 <details><summary>Amendment history</summary>
 
-- Schedule form 15: added, on 7 July 2004, by [section 16](../../../act/public/2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304535) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Schedule form 15: revoked, on 12 December 2014, by [section 31(3)](../../../act/public/2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010253) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM132952"></a>
 
 ### 16 Extended supervision order
 
-[Section 107I](../../../act/public/2002/10-parole-act-2002.md#DLM139630), Parole Act 2002
-
-**Case No:**
-
-**To** the Chief Executive of the Department of Corrections and \[*full name of offender to whom order relates*\]:
-
-On \[*date*\], the \*High Court/\*District Court at \[*place*\] made an extended supervision order against \[*full name of offender*\] under [section 107I](../../../act/public/2002/10-parole-act-2002.md#DLM139630) of the Parole Act 2002.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-The term of the order is: \[*specify*\]
-
-\*The order comes into force on the offender’s statutory release date (in the case of an offender who is detained or liable to be recalled).
-
-\*The order comes into force on \[*date*\].
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-The standard extended supervision conditions set out in [section 107JA](../../../act/public/2002/10-parole-act-2002.md#DLM139637) of the Parole Act 2002 (which are also set out on this form) apply to the offender from the time the order comes into force and throughout the term of the order except—
-
-- during any period when any conditions are suspended by the Parole Board under [section 107K(3)(c)](../../../act/public/2002/10-parole-act-2002.md#DLM139638) of the Parole Act 2002; or
-- during any period when the conditions are suspended under [section 107P](../../../act/public/2002/10-parole-act-2002.md#DLM139650) of the Parole Act 2002; or
-- as varied by the Parole Board.
-
-\*The court has imposed the following special conditions on the offender under [section 107IA](../../../act/public/2002/10-parole-act-2002.md#DLM139632) of the Parole Act 2002: \[*state conditions*\].
-
-\*These special conditions continue in force—
-
-- (a) until the date that is 3 months from the date this order comes into force; or
-- (b) if an application is made to the Parole Board seeking the imposition of special conditions under [section 107K](../../../act/public/2002/10-parole-act-2002.md#DLM139638) of the Parole Act 2002 within that 3-month period, until the Board—
-  - (i) imposes 1 or more special conditions under [section 107K](../../../act/public/2002/10-parole-act-2002.md#DLM139638) of that Act; or
-  - (ii) imposes any other special condition that it is entitled to impose under [section 15](../../../act/public/2002/10-parole-act-2002.md#DLM138471) of that Act; or
-  - (iii) declines to impose any special conditions.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-The Parole Board may also impose special conditions on the offender.
-
-Dated at the \[*specify*\] Court at \[*place*\] on \[*date*\].
-
-\_\_\_\_ <br>(Deputy) Registrar
-
-###### **Standard conditions of extended supervision order**
-
-The offender is subject to the following conditions:
-
-- (a) the offender must report in person to a probation officer in the probation area in which the offender resides as soon as practicable, and not later than 72 hours, after the commencement of the extended supervision order:
-- (b) the offender must report to a probation officer as and when required to do so by a probation officer, and must notify the probation officer of his or her residential address and the nature and place of his or her employment when asked to do so:
-- (c) the offender must obtain the prior written consent of a probation officer before moving to a new residential address:
-- (d) if consent is given under paragraph (c) and the offender is moving to a new probation area, the offender must report in person to a probation officer in the new probation area in which the offender is to reside as soon as practicable, and not later than 72 hours, after the offender’s arrival in the new area:
-- (e) the offender must not reside at any address at which a probation officer has directed the offender not to reside:
-- (f) the offender must obtain the prior written consent of a probation officer before changing his or her employment:
-- (g) the offender must not engage, or continue to engage, in any employment or occupation in which a probation officer has directed the offender not to engage or continue to engage:
-- (h) the offender must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer:
-- (i) the offender must not associate with, or contact (including communicating, or attempting to communicate, by any means, such as by telephone or via the internet), a person under the age of 16 years, except in the presence and under the supervision of an adult who—
-  - (i) has been informed about the relevant offending:
-  - (ii) has been approved in writing by a probation officer as suitable to undertake the role of supervision:
-- (j) the offender must not associate with, or contact (including communicating, or attempting to communicate, by any means, such as by telephone or via the internet), a victim of the offender without the prior written approval of a probation officer:
-- (k) the offender must not associate with, or contact (including communicating, or attempting to communicate, by any means, such as by telephone or via the internet), any person or class of person specified in a written direction given to the offender for the purposes of this paragraph.
-
 <details><summary>Amendment history</summary>
 
-- Schedule form 16: substituted, on 1 October 2007, by [regulation 11](../2007/257-parole-amendment-regulations-2007.md#DLM972276) of the Parole Amendment Regulations 2007 (SR 2007/257).
+- Schedule form 16: revoked, on 12 December 2014, by [section 31(3)](../../../act/public/2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010253) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM132956"></a>
 
 ### 17 Application for extension of short extended supervision order
 
-[Section 107N](../../../act/public/2002/10-parole-act-2002.md#DLM139646), Parole Act 2002
-
-**Case No**:
-
-In the High Court of New Zealand/District Court at \[*place*\]:
-
-Applicant: chief executive of the Department of Corrections
-
-Respondent: \[*full name of offender*\], of \[*address*\]
-
-I, \[*name of applicant*\], chief executive of the Department of Corrections,—
-
-- (1) assert that—
-  - (a) the respondent is subject to an extended supervision order for a term of \[*specify term*\], which is due to expire on approximately \[*date*\]:
-  - (\*(b) the offender has been convicted under [section 107T](../../../act/public/2002/10-parole-act-2002.md#DLM139663) of the Parole Act 2002 of breaching a condition of the order:
-  - (\*(c) the offender consents in writing to the making of this application; and
-- (2) will apply to the High Court/District Court at \[*place*\] for an extension of the offender's extended supervision order on the ground that—
-  - (\*(a) I consider, on the basis of the attached health assessor's report, that the respondent is likely to commit an offence referred to in [section 107B(2)](../../../act/public/2002/10-parole-act-2002.md#DLM139607) of the Parole Act 2002 after the expiry of his or her extended supervision order:
-  - (\*(b) the offender agrees in writing to the extended supervision order being extended.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\[*Attach evidence of the offender's conviction or the offender's consent to the application and a copy of the health assessor's report or the offender's written consent to the making of the order.*\]
-
-Dated at \[*place*\] on \[*date*\].
-
-\_\_\_\_ <br>Chief executive of the<br>Department of Corrections
-
-Name and contact details of person for inquiries:
-
-###### Date of hearing
-
-I appoint \[*date*\] at \[*time*\] at the High Court/District Court at \[*place*\] for the hearing of this application.
-
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
-
 <details><summary>Amendment history</summary>
 
-- Schedule form 17: added, on 7 July 2004, by [section 16](../../../act/public/2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304535) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Schedule form 17: revoked, on 12 December 2014, by [section 31(3)](../../../act/public/2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010253) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM1141318"></a>
 
@@ -1143,7 +1013,7 @@ Dated at \[*place*\] on \[*date*\].
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 20 June 2002.
 
@@ -1199,6 +1069,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69): [section 31](../../../act/public/2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010253)
+
 [Parole Amendment Regulations 2013](../2013/490-parole-amendment-regulations-2013.md#DLM5776415) (SR 2013/490)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
@@ -1208,7 +1080,5 @@ Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72
 [Parole Amendment Regulations (No 2) 2007](../2007/381-parole-amendment-regulations-no-2-2007.md#DLM1094380) (SR 2007/381)
 
 [Parole Amendment Regulations 2007](../2007/257-parole-amendment-regulations-2007.md#DLM972260) (SR 2007/257)
-
-Parole (Extended Supervision) Amendment Act 2004 (2004 No 67): [section 16](../../../act/public/2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304535)
 
 Corrections Act 2004 (2004 No 50): [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137)
