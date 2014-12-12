@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 12 December 2014
 
 **Assent:** 1 November 1961
 
@@ -2724,6 +2724,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who by forc
 - (a) having been convicted of an offence, escapes from any lawful custody in which he or she may be under the conviction; or
 - (b) whether convicted or not, escapes from any prison in which he or she is lawfully detained; or
 - (ba) being subject to an order or direction made under any of [sections 38](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224509), [42](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224519), and [44](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224521) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 or [section 169](../2011/81-criminal-procedure-act-2011.md#DLM3360289) of the Criminal Procedure Act 2011, escapes from the place in which he or she is required to stay under the order; or
+- (bb) being subject to a public protection order made under the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001), escapes from the residence in which he or she is required to stay under that Act; or
 - (c) being in lawful custody otherwise than aforesaid, escapes from such custody.
 
 (2) For the purposes of this section, custody under an illegal warrant or other irregular process shall be deemed to be lawful.
@@ -2735,6 +2736,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who by forc
 - Section 120(1)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 120(1)(ba): replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 120(1)(ba): amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
+- Section 120(1)(bb): inserted, on 12 December 2014, by [section 141(2)](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM6050232) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 
 </details>
 
@@ -3469,7 +3471,7 @@ Every one is liable to imprisonment for a term not exceeding 3 years who commits
 
 <details><summary>Amendment history</summary>
 
-- Section 146: repealed, on 8 August 1986, by [section 6(1)](../1986/33-homosexual-law-reform-act-1986.md#DLM93165) of the Homosexual Law Reform Act 1986 (1986 No 33).
+- Section 146: repealed, on 8 August 1986, by section 6(1) of the Homosexual Law Reform Act 1986 (1986 No 33).
 
 </details>
 
@@ -5484,7 +5486,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who, with i
 - (a) dishonestly and without claim of right, takes or obtains any document; or
 - (b) dishonestly and without claim of right, uses or attempts to use any document.
 
-1961 No 43 [s 229A](#DLM330235)
+1961 No 43 s 229A
 
 <details><summary>Amendment history</summary>
 
@@ -5575,7 +5577,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who, with i
 
 (2) Every one is liable to imprisonment for a term not exceeding 5 years who is armed with a weapon with intent to commit burglary.
 
-1961 No 43 [ss 240A](#DLM330278), [243](#DLM330289)
+1961 No 43 ss 240A, [243](#DLM330289)
 
 <details><summary>Amendment history</summary>
 
@@ -5850,7 +5852,7 @@ Every one who is guilty of obtaining by deception or causing loss by deception i
 
 (6) Nothing in this section or in [sections 244](#DLM330403) or [245](#DLM330405) limits or restricts the operation of any other provision of this Act or any other enactment.
 
-1961 No 43 [ss 233](#DLM330247), [257A(1)–(5)](#DLM330448)
+1961 No 43 [ss 233](#DLM330247), 257A(1)–(5)
 
 <details><summary>Amendment history</summary>
 
@@ -5884,7 +5886,7 @@ It is a defence to a charge under [section 243](#DLM330289) if the person charge
 - (ba) the enforcement or intended enforcement of the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700); or
 - (c) the enforcement or intended enforcement of the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md).
 
-1961 No 43 [s 257A(6)](#DLM330448)
+1961 No 43 s 257A(6)
 
 <details><summary>Amendment history</summary>
 
@@ -5906,7 +5908,7 @@ It is a defence to a charge under [section 243](#DLM330289) if the person charge
 
 (2) If a person is charged with an offence under this section and the act that is alleged to constitute the serious offence resulting in the proceeds was committed outside New Zealand, it is to be presumed, unless the person charged puts the matter at issue, that the act was an offence under the law of the place where the act was done.
 
-1961 No 43 [s 257A(6A), (6B)](#DLM330448)
+1961 No 43 s 257A(6A), (6B)
 
 <details><summary>Amendment history</summary>
 
@@ -6202,7 +6204,7 @@ For the purposes of this section and [sections 256](#DLM330444) and [263](#DLM33
 - (b) act on the basis of the absence of the document concealed or destroyed; or
 - (c) be induced to do or refrain from doing anything.
 
-1961 No 43 [ss 231](#DLM330242), [256](#DLM330444), [266A](#DLM330490)
+1961 No 43 [ss 231](#DLM330242), [256](#DLM330444), 266A
 
 <details><summary>Amendment history</summary>
 
@@ -6221,7 +6223,7 @@ For the purposes of this section and [sections 256](#DLM330444) and [263](#DLM33
 
 (2) For the purposes of this section, it does not matter that the document was altered or made outside New Zealand.
 
-1961 No 43 [s 266B](#DLM330493)
+1961 No 43 s 266B
 
 <details><summary>Amendment history</summary>
 
@@ -9541,7 +9543,7 @@ If [sections 413](#DLM1402155) and [414](#DLM1402156) are inconsistent with any 
 
 ## Schedule 6 Interception warrant
 
-[s 312D(1)](#DLM330958)
+s 312D(1)
 
 <details><summary>Amendment history</summary>
 
@@ -9787,6 +9789,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Safety (Public Protection Orders) Act 2014 (2014 No 68): [section 141](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM6050232)
+
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
@@ -9923,7 +9927,7 @@ Constitution Act 1986 (1986 No 114): [section 29(2)](../1986/114-constitution-ac
 
 Crimes Amendment Act (No 2) 1986 (1986 No 71)
 
-Homosexual Law Reform Act 1986 (1986 No 33): [section 6(1)](../1986/33-homosexual-law-reform-act-1986.md#DLM93165)
+Homosexual Law Reform Act 1986 (1986 No 33): section 6(1)
 
 Crimes Amendment Act (No 4) 1985 (1985 No 171)
 
