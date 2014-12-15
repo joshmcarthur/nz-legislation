@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2014-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2014
+**Version as at:** 15 December 2014
 
 **Assent:** 1 November 1961
 
@@ -5753,6 +5753,28 @@ Every one who commits blackmail is liable to imprisonment for a term not exceedi
 
 </details>
 
+<a id="DLM6367801"></a>
+
+#### 240A Application of section 240 to match-fixing
+
+(1) For the purposes of [section 240](#DLM330275), **deception** includes any act or omission that is done or omitted with intent to influence a betting outcome of an activity of a kind to which subsection (2) applies by manipulating—
+
+- (a) the overall result of the activity; or
+- (b) any event within the activity.
+
+(2) This subsection applies to activities of the following kinds:
+
+- (a) sporting competitions, games, matches, races, and rallies involving human participants (whether or not they also involve equipment, horses, vehicles, or vessels):
+- (b) dog races.
+
+(3) This section does not limit or affect the generality of [section 240](#DLM330275).
+
+<details><summary>Amendment history</summary>
+
+- Section 240A: inserted, on 15 December 2014, by [section 4](../2014/67-crimes-match-fixing-amendment-act-2014.md#DLM6088411) of the Crimes (Match-fixing) Amendment Act 2014 (2014 No 67).
+
+</details>
+
 <a id="DLM330283"></a>
 
 #### 241 Punishment of obtaining by deception or causing loss by deception
@@ -9790,6 +9812,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Safety (Public Protection Orders) Act 2014 (2014 No 68): [section 141](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM6050232)
+
+[Crimes (Match-fixing) Amendment Act 2014](../2014/67-crimes-match-fixing-amendment-act-2014.md#DLM6088402) (2014 No 67)
 
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193)
 
