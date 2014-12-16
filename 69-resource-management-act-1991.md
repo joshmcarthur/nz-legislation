@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2014-09-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2014-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 September 2014
+**Version as at:** 16 December 2014
 
 **Assent:** 22 July 1991
 
@@ -23849,7 +23849,11 @@ Ngāti Apa (North Island) Claims Settlement Act 2010
 
 Ngāti Awa Claims Settlement Act 2005
 
+Ngāti Hauā Claims Settlement Act 2014
+
 Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
+
+Ngāti Koroki Kahukura Claims Settlement Act 2014
 
 Ngāti Mākino Claims Settlement Act 2012
 
@@ -23909,7 +23913,9 @@ Waitaha Claims Settlement Act 2013
 - Schedule 11 Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014: inserted, on 23 April 2014, by [section 52](../2014/19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214663) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014 (2014 No 19).
 - Schedule 11 Ngāti Apa (North Island) Claims Settlement Act 2010: inserted, on 16 December 2010, by [section 41](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274922) of the Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129).
 - Schedule 11 Ngāti Awa Claims Settlement Act 2005: inserted, on 25 March 2005, by [section 58](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM339735) of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
+- Schedule 11 Ngāti Hauā Claims Settlement Act 2014: inserted, on 16 December 2014, by [section 43(2)](../2014/75-ngati-haua-claims-settlement-act-2014.md#DLM5658092) of the Ngāti Hauā Claims Settlement Act 2014 (2014 No 75).
 - Schedule 11 Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014: inserted, on 23 April 2014, by [section 55](../2014/20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954900) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014 (2014 No 20).
+- Schedule 11 Ngāti Koroki Kahukura Claims Settlement Act 2014: inserted, on 16 December 2014, by [section 34(2)](../2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md#DLM5541067) of the Ngāti Koroki Kahukura Claims Settlement Act 2014 (2014 No 74).
 - Schedule 11 Ngāti Mākino Claims Settlement Act 2012: inserted, on 1 August 2012, by [section 36](../2012/53-ngati-makino-claims-settlement-act-2012.md#DLM4062829) of the Ngāti Mākino Claims Settlement Act 2012 (2012 No 53).
 - Schedule 11 Ngāti Manawa Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 54](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3277018) of the Ngāti Manawa Claims Settlement Act 2012 (2012 No 27).
 - Schedule 11 Ngāti Manuhiri Claims Settlement Act 2012: inserted, on 20 November 2012, by [section 41](../2012/90-ngati-manuhiri-claims-settlement-act-2012.md#DLM4326816) of the Ngāti Manuhiri Claims Settlement Act 2012 (2012 No 90).
@@ -24518,6 +24524,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Ngāti Hauā Claims Settlement Act 2014 (2014 No 75): [section 43](../2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md#DLM5541089)
+
+Ngāti Koroki Kahukura Claims Settlement Act 2014 (2014 No 74): [section 34](../2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md#DLM5541067)
 
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315)
 
