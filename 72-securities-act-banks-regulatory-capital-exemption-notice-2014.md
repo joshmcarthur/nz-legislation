@@ -10,7 +10,15 @@ gazetted: "2014-03-13"
 
 # Securities Act (Banks' Regulatory Capital) Exemption Notice 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/72-securities-act-banks-regulatory-capital-exemption-notice-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/72-securities-act-banks-regulatory-capital-exemption-notice-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/72-securities-act-banks-regulatory-capital-exemption-notice-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/72/en/2014-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/72-securities-act-banks-regulatory-capital-exemption-notice-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/72-securities-act-banks-regulatory-capital-exemption-notice-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/72-securities-act-banks-regulatory-capital-exemption-notice-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/72/en/2014-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 December 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Financial Markets Authority.
 
 Pursuant to [section 70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, the Financial Markets Authority, being satisfied of the matters set out in section 70B(2) of that Act, gives the following notice.
 
@@ -129,7 +137,7 @@ A person is exempt from the requirements of [sections 37](https://github.com/jos
 
 #### 6 Conditions of exemption in clause 5
 
-The exemption in [clause 5](#DLM5991902) is subject to the following conditions:
+(1) The exemption in [clause 5](#DLM5991902) is subject to the following conditions:
 
 - (a) the issuer of the specified equity security must be—
   - (i) the same as the issuer of the relevant convertible security; or
@@ -166,15 +174,37 @@ The exemption in [clause 5](#DLM5991902) is subject to the following conditions:
   - (xviii) if the terms of the convertible security allow the issuer to vary the terms of conversion or exchange,—
     - (A) a clear statement that the issuer may vary the terms of conversion or exchange; and
     - (B) a clear statement of what steps the issuer will take to inform holders of convertible securities of any variation to the terms of conversion or exchange; and
+  - (xix) a statement to the effect that the issuer of the relevant convertible security is relying on this notice together with a summary of the conditions set out in paragraphs (e) to (i) and a statement to the effect that those conditions apply for the benefit of subscribers for the relevant convertible security and any subsequent holder of the security; and
 - (e) the relevant convertible security must remain quoted on the specified securities market for so long as it is outstanding, unless it is delisted by—
   - (i) a statutory manager, an administrator, or a liquidator; or
   - (ii) the operator of the specified securities market; and
 - (f) unless the equity securities of the issuer of the specified equity security are delisted by a statutory manager, an administrator, a liquidator, or the operator of the specified securities market, the specified equity security or equity securities of the same class must be quoted on a specified securities market at the time of the allotment of the specified equity security; and
-- (g) the continuous disclosure information for the relevant convertible security and the specified equity security must be published on the specified securities market on which the relevant security is quoted unless the relevant security has been delisted; and
+- (g) the continuous disclosure information for the relevant convertible security and the specified equity security must be notified to the operator of the specified securities market on which the relevant security is quoted within the time required by that market's continuous disclosure rules (for the purpose of that information being made available to participants in that market), unless the relevant security has been delisted; and
 - (h) if either the relevant convertible security or the specified equity security has been delisted, for so long as the relevant convertible security is outstanding—
-  - (i) the continuous disclosure information for the delisted security that would have been required to have been disclosed if the security had not been delisted must be published on the specified securities market for the listed security; and
+  - (i) the continuous disclosure information for the delisted security that would have been required to have been disclosed if the security had not been delisted must be notified to the operator of the specified securities market for the listed security within the time required by that market's continuous disclosure rules (for the purpose of that information being made available to participants in that market); and
   - (ii) a link to that information must be published on the Internet site of the issuer of the delisted security; and
 - (i) if both the relevant convertible security and the specified equity security have been delisted, a link to the continuous disclosure information for both securities (which would have been required to have been disclosed if the securities had not been delisted) must be published on the Internet sites of the issuers of both securities for so long as the relevant convertible security is outstanding.
+
+(2) The exemption in [clause 5](#DLM5991902) is subject to the further condition that the terms of the relevant convertible security must include a requirement (being a term that continues to apply after this notice is revoked) that the issuer of the relevant convertible security—
+
+- (a) will comply with the condition in subclause (1)(e); and
+- (b) if it is also the issuer of the specified equity security, will comply with the conditions in subclause (1)(f) to (i); and
+- (c) if it is not the issuer of the specified equity security,—
+  - (i) will use reasonable endeavours to ensure that the issuer of the specified equity security complies with the condition in subclause (1)(f); and
+  - (ii) will comply with the conditions in subclause (1)(g) to (i) to the extent that the conditions relate to matters within the control of the issuer of the relevant convertible security; and
+  - (iii) will use reasonable endeavours to ensure that the issuer of the specified equity security complies with the conditions in subclause (1)(g) to (i) to the extent that the conditions relate to matters within the control of the issuer of the specified equity security.
+
+(3) Subclauses (1)(d)(xix) and (2) do not apply if the date as at which the investment statement was prepared is on or before 18 December 2014.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(1)(d)(xix): inserted, on 19 December 2014, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/400-securities-act-banks-regulatory-capital-exemption-amendment-notice-2014.md) of the Securities Act (Banks' Regulatory Capital) Exemption Amendment Notice 2014 (LI 2014/400).
+- Clause 6(1)(g): replaced, on 19 December 2014, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/400-securities-act-banks-regulatory-capital-exemption-amendment-notice-2014.md) of the Securities Act (Banks' Regulatory Capital) Exemption Amendment Notice 2014 (LI 2014/400).
+- Clause 6(1)(h)(i): replaced, on 19 December 2014, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/400-securities-act-banks-regulatory-capital-exemption-amendment-notice-2014.md) of the Securities Act (Banks' Regulatory Capital) Exemption Amendment Notice 2014 (LI 2014/400).
+- Clause 6(2): inserted, on 19 December 2014, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/400-securities-act-banks-regulatory-capital-exemption-amendment-notice-2014.md) of the Securities Act (Banks' Regulatory Capital) Exemption Amendment Notice 2014 (LI 2014/400).
+- Clause 6(3): inserted, on 19 December 2014, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/400-securities-act-banks-regulatory-capital-exemption-amendment-notice-2014.md) of the Securities Act (Banks' Regulatory Capital) Exemption Amendment Notice 2014 (LI 2014/400).
+
+</details>
 
 <a id="DLM5991906"></a>
 
@@ -259,6 +289,10 @@ Liam Mason,<br>Head of Legal, Financial Markets Authority
 
 ## Statement of reasons
 
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Securities Act (Banks’ Regulatory Capital) Exemption Amendment Notice 2014**
+
 This notice, which comes into force on the day after the date of its notification in the *Gazette* and is revoked at the close of 30 November 2016, exempts New Zealand-registered banks and their parent companies from certain provisions of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (the **Act**) and the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) (the **Regulations**) for convertible securities and equity securities issued on conversion of a convertible security.
 
 This notice provides exemptions from the requirements for registered banks and their parent companies to register a prospectus and provide a separate investment statement for the new equity securities that are to be allotted on conversion of convertible securities if they—
@@ -280,8 +314,28 @@ The Financial Markets Authority (**FMA**), after satisfying itself as to the mat
 - in the case of exemptions from the requirement in [regulation 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Regulations to allow an advertisement to state the amount of assets of the issuer, the exemptions recognise that the issuer of the convertible security may be different from the issuer of specified equity security and that information about the asset position of the issuer of specified equity security may be relevant to investors in the convertible security:
 - the conditions of exemption ensure that potential investors receive relevant up-front and ongoing information on the convertible securities and the converted equity securities. These alternative disclosure requirements will ensure that investors receive more appropriate information to make informed investment decisions. The exemptions should, therefore, not cause significant detriment to the holders of convertible securities when the convertible securities are converted and the new equity securities are allotted.
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Securities Act (Banks’ Regulatory Capital) Exemption Amendment Notice 2014**
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 13 March 2014.
 
-This notice is administered by the Financial Markets Authority.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Securities Act (Banks' Regulatory Capital) Exemption Notice 2014 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Securities Act (Banks' Regulatory Capital) Exemption Amendment Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/400-securities-act-banks-regulatory-capital-exemption-amendment-notice-2014.md) (LI 2014/400)
