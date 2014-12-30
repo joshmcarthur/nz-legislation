@@ -9,15 +9,15 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2014-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 30 December 2014
 
 **Assent:** 17 October 2011
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -1277,7 +1277,7 @@ No proceeding that relates to a protocol offence is invalid only because it fail
 
 (6) No party may appeal against an order under subsection (4).
 
-1947 No 16 [s 28J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+1947 No 16 s 28J
 
 <a id="DLM3360134"></a>
 
@@ -2083,7 +2083,7 @@ On a charge of murder, the jury—
 
 (2) Despite subsection (1), if the defendant is before a District Court the court must transfer the proceeding to the High Court (at the place determined in accordance with [section 74(4) and (5)](#DLM3360139) as if the High Court were the trial court) for the sentencing of the defendant if—
 
-- (a) section 81B of the Sentencing Act 2002 applies; or
+- (a) [section 81B](../2002/9-sentencing-act-2002.md#DLM5342916) of the Sentencing Act 2002 applies; or
 - (b) [section 90](../2002/9-sentencing-act-2002.md#DLM136462) of the Sentencing Act 2002 applies; or
 - (c) the offence is a category 4 offence.
 
@@ -5884,7 +5884,7 @@ SR 2004/199 [r 46](../../../secondary-legislation/pco-drafted/2004/199-supreme-c
 
 (3) Only a District Court presided over by a District Court Judge who holds a warrant under section 5B of the District Courts Act 1947 to conduct jury trials has jurisdiction to conduct the jury trial or exercise any of the powers of the court under [subpart 8](#DLM3360145) of Part 3 in relation to the proceeding.
 
-1947 No 16 [ss 28A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), [28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+1947 No 16 ss 28A, 28B
 
 ### Jurisdiction of District Court presided over by 1 or more Justices
 
@@ -6445,7 +6445,7 @@ No charging document, summons, conviction, sentence, order, bond, warrant, or ot
 
 (3) In this section and [section 384](#DLM3865803), **fine** has the meaning given to it in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957.
 
-1947 No 16 [s 28I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+1947 No 16 s 28I
 
 <a id="DLM3865803"></a>
 
@@ -6546,7 +6546,7 @@ A Judge or Registrar may, subject to any terms or conditions that the Judge or R
 - (e) prescribing the court fees to be paid in respect of any proceedings or any processes to which this Act applies:
 - (f) prescribing the fees, travelling allowances, and expenses payable to interpreters and to persons giving evidence in proceedings to which this Act applies:
 - (g) prescribing the solicitors' fees payable by parties in proceedings to which this Act applies:
-- (h) providing for information about proceedings under this Act to be transferred between courts, where that information is relevant to proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or the [Harassment Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), including (without limitation) provision for such information to be transferred between—
+- (h) providing for information about proceedings under this Act to be transferred between courts, where that information is relevant to proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), the [Harassment Act 1997](../1997/92-harassment-act-1997.md#DLM417077), or the [Victims' Orders Against Violent Offenders Act 2014](../2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5228047), including (without limitation) provision for such information to be transferred between—
   - (i) different courts; or
   - (ii) different divisions of the same court; or
   - (iii) courts exercising civil jurisdiction and courts exercising criminal jurisdiction; or
@@ -6575,6 +6575,7 @@ A Judge or Registrar may, subject to any terms or conditions that the Judge or R
 <details><summary>Amendment history</summary>
 
 - Section 387(1)(d): amended, on 1 July 2013, by [section 24](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785537) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
+- Section 387(1)(h): amended, on 30 December 2014, by [section 29(2)](../2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5230712) of the Victims' Orders Against Violent Offenders Act 2014 (2014 No 45).
 
 </details>
 
@@ -6639,7 +6640,7 @@ The provisions specified in [section 2(1)(b)](#DLM4059601) apply to any proceedi
 (2) Until the commencement of [subpart 7](#DLM3360465) of Part 6, a person described in [section 210(1)](#DLM3360361) may appeal against a decision or order made under [subpart 3](#DLM3360327) of Part 5 to which any of the following enactments apply:
 
 - (a) [section 379A(1)(ba)](../1961/43-crimes-act-1961.md#DLM331903) or [383(1)(b)](../1961/43-crimes-act-1961.md#DLM331956) of the Crimes Act 1961:
-- (b) [section 28E(2B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947:
+- (b) section 28E(2B) of the District Courts Act 1947:
 - (c) [section 115C(1)](../1957/87-summary-proceedings-act-1957.md#DLM312687) of the Summary Proceedings Act 1957.
 
 (3) The enactments referred to in subsection (2)(a) to (c) apply for the purpose of this section with the necessary modifications.
@@ -6676,7 +6677,7 @@ In [sections 395 to 405](#DLM3360616), the **commencement date** means the date 
 
 #### 396 Savings provision in relation to warrants held under section 28B of District Courts Act 1947
 
-Any warrant of appointment held under [section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 immediately before the commencement date is, on and after that date, to be treated as a warrant to exercise the criminal jurisdiction of the courts in respect of jury trials under this Act.
+Any warrant of appointment held under section 28B of the District Courts Act 1947 immediately before the commencement date is, on and after that date, to be treated as a warrant to exercise the criminal jurisdiction of the courts in respect of jury trials under this Act.
 
 <a id="DLM3865814"></a>
 
@@ -6744,7 +6745,7 @@ Any warrant of appointment held under [section 28B](https://github.com/joshmcart
 
 (2) The proceedings against the defendant or defendants must be conducted in accordance with the law as it was before the commencement date as if any charging document filed under this Act were an information laid and filed under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
 
-(3) The prosecutor must give a notice to the court and the defendant or defendants stating whether the charging document referred to in subsection (2) is to be treated as an information in [form 1](../1957/87-summary-proceedings-act-1957.md#DLM314531) of Schedule 2 of the Summary Proceedings Act 1957 or an information in [form 2](../1957/87-summary-proceedings-act-1957.md#DLM314532) of Schedule 2 of that Act.
+(3) The prosecutor must give a notice to the court and the defendant or defendants stating whether the charging document referred to in subsection (2) is to be treated as an information in form 1 of Schedule 2 of the Summary Proceedings Act 1957 or an information in form 2 of Schedule 2 of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -7700,7 +7701,7 @@ Definition of **civil court** in [section 2(1)](../1971/53-armed-forces-discipli
 
 [Section 71(1)(a)](21-auditor-regulation-act-2011.md#DLM3231510): omit “summary”.
 
-Section 71(2)(a): omit “summary”.
+[Section 71(2)(a)](21-auditor-regulation-act-2011.md#DLM3231510): omit “summary”.
 
 [Section 77(3)](21-auditor-regulation-act-2011.md#DLM3231517): omit “summary”.
 
@@ -9123,7 +9124,7 @@ Paragraph (d) of the definition of **fine** in [section 280C](https://github.com
 
 [Section 82(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md): omit “Sections 20, 38, and 39 of the Summary Proceedings Act 1957” and substitute “Sections 159 and 161 to 165 of the Criminal Procedure Act 2011”.
 
-Section 124I(2)(a): omit “summary”.
+[Section 124I(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md): omit “summary”.
 
 <a id="DLM3361082"></a>
 
@@ -11099,7 +11100,7 @@ Insert after [section 434](../2006/55-insolvency-act-2006.md#DLM387833):
 
 [Section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md): omit “summary”.
 
-Section 17: omit “summary”.
+[Section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md): omit “summary”.
 
 [Section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md): omit “summary”.
 
@@ -12019,7 +12020,7 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 #### [Maori Land Amendment and Maori Land Claims Adjustment Act 1926](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202921) (1926 No 64)
 
-[Section 14(2)](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202952): omit “summary”.
+[Section 14(2)](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM5389702): omit “summary”.
 
 <a id="DLM3361259"></a>
 
@@ -16438,13 +16439,15 @@ This is a reprint of the Criminal Procedure Act 2011 that incorporates all the a
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Victims' Orders Against Violent Offenders Act 2014 (2014 No 45): [section 29](../2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5230712)
 
 Administration of Community Sentences and Orders Act 2013 (2013 No 88): [section 58](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342112)
 
