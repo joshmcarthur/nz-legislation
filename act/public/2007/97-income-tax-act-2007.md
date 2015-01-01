@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2015-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2014
+**Version as at:** 1 January 2015
 
 **Assent:** 1 November 2007
 
@@ -4755,9 +4755,9 @@ amount , corresponding income year , income , income year , personal service reh
 - (d) a payment under the Accident Insurance Act 1998 of weekly compensation that is not recovered or recoverable:
 - (e) a payment under a policy of personal accident or sickness insurance under section 188(1)(a) of the Accident Insurance Act 1998, as it was immediately before its repeal by section 7 of the Accident Insurance Amendment Act 2000, of compensation for loss of earnings or loss of potential earning capacity as it relates to work-related personal injury:
 - (f) a payment under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) paid by the Corporation as defined in that Act, of weekly compensation that is not recovered or recoverable under [section 248](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103114) of that Act:
-- (g) a payment under [section 81(1)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101426) of the Accident Compensation Act 2001 paid by the Corporation as defined in that Act, for attendant care as defined in [schedule 1, clause 12](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104562) of that Act:
-- (h) a personal service rehabilitation payment for a person under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)
-- (i) a payment of weekly compensation made under [subpart 5](../2014/56-veterans-support-act-2014.md#DLM5602254) of Part 4 of the Veterans' Support Act 2014.
+- (g) a payment under [section 81(1)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101426) of the Accident Compensation Act 2001 paid by the Corporation as defined in that Act, for attendant care as defined in schedule 1, [clause 12](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104562) of that Act:
+- (h) a personal service rehabilitation payment for a person under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
+- (i) a payment of weekly compensation made under [subpart 5](../2014/56-veterans-support-act-2014.md#DLM5602254) of Part 4 of the Veterans' Support Act 2014
 
 **education grant** means a basic grant or an independent circumstances grant under regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
@@ -8798,7 +8798,7 @@ amount , disabled workshop payment , exempt income , income , income-tested bene
 
 - (a) a payment by a friendly society, but not a payment referred to in paragraph (d) or (e) of the definition of **accident compensation payment** in [section CF 1(2)](#DLM1512819) (Benefits, pensions, compensation, and government grants):
 - (b) a payment from a sickness, accident, or death benefit fund to which the person was a contributor when the period of incapacity began, but not a payment referred to in paragraph (d) or (e) of the definition of **accident compensation payment** in [section CF 1(2)](#DLM1512819):
-- (c) a payment under a policy of personal sickness or accident insurance, or an accident insurance contract, but neither a payment referred to in paragraph (d) or (e) or (f) of the definition of **accident compensation payment** in [section CF 1(2)](#DLM1512819) nor a payment calculated according to loss of earnings or profits.
+- (c) a payment under a policy of personal sickness or accident insurance, or an accident insurance contract, but neither a payment referred to in paragraph (d) or (e) or (f) of the definition of **accident compensation payment** in [section CF 1(2)](#DLM1512819) nor a payment calculated according to loss of earnings or profits:
 - (d) an impairment payment made under [subpart 4](../2014/56-veterans-support-act-2014.md#DLM5602244) of Part 4 of the Veterans' Support Act 2014.
 
 accident insurance contract , exempt income , friendly society , interest , lease , pay , payment relating to incapacity for work , sickness, accident, or death benefit fund
@@ -8807,7 +8807,7 @@ accident insurance contract , exempt income , friendly society , interest , leas
 
 <details><summary>Amendment history</summary>
 
-- Section CW 34(2)(d): inserted, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
+- Section CW 34(2) **payment relating to incapacity for work** paragraph (d): inserted, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 
 </details>
 
@@ -9585,17 +9585,19 @@ air transport from New Zealand , amount , business , Commissioner , exempt incom
 
 (1) An amount of income derived by a non-resident company from exploration and development activities in an offshore permit area is exempt income if it is derived in the period that—
 
-- (a) starts on the beginning of the 2005–06 income year for the non-resident company; and
-- (b) ends on 31 December 2014.
+- (a) starts on 1 January 2015; and
+- (b) ends on 31 December 2019.
 
 **Some definitions**
 
 (2) In this section,—
 
-**exploration and development activities** means the following activities undertaken for the purposes of identifying and developing exploitable petroleum deposits or occurrences in an offshore permit area:
+**exploration and development activities**––
 
-- (a) operating a ship to provide seismic survey readings:
-- (b) drilling an exploratory well or other well
+- (a) means the following activities undertaken for the purposes of identifying and developing exploitable petroleum deposits or occurrences in an offshore permit area:
+  - (i) operating a ship to provide seismic or electromagnetic survey readings:
+  - (ii) drilling an exploratory well or other well; but
+- (b) does not include using a drilling rig of modular construction that is installed on an existing offshore platform
 
 **offshore permit area** means an area of land that is—
 
@@ -9609,7 +9611,9 @@ amount , exempt income , exploration and development activities , exploratory we
 
 <details><summary>Amendment history</summary>
 
-- Section CW 57(1)(b): substituted (with effect on 31 December 2009), on 7 September 2010, by [section 14](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546323) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CW 57(1)(a): replaced, on 1 January 2015, by [section 34(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736001) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 57(1)(b): replaced, on 1 January 2015, by [section 34(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736001) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 57(2) **exploration and development activities**: replaced, on 1 January 2015, by [section 34(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736001) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -14872,7 +14876,7 @@ assessable income , Commissioner , deduction , general permission , pay
 
 (3) Subsection (1) overrides, and subsection (2) supplements, the general permission. The general limitations still apply.
 
-amount , arrangement , close company , Commissioner , deduction , depreciation loss , director , film production expenditure , film rights , general limitation , general permission , relative , shareholder
+amount , arrangement , close company , Commissioner , deduction , depreciation loss , director , film production expenditure , film right , general limitation , general permission , relative , shareholder
 
 2004 No 35 [ss GB 1(1)–(2C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [GC 11A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [GC 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [GD 3(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [GD 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [GD 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [GD 12A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -31198,7 +31202,7 @@ deduction , development , income year , research
   - (i) arise in other income years from which a loss balance may be carried forward under [Part I](#DLM1517683) to the current year; and
   - (ii) have not been allocated to income years before the current year.
 
-amount , assessable income , deduction , depreciation losses , development , income year , loss balance , research
+amount , assessable income , deduction , depreciation loss , development , income year , loss balance , research
 
 2004 No 35 s [EJ 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -37455,7 +37459,7 @@ attributing interest , direct income interest , FIF , FIF superannuation interes
 
 (8) In this section, if a partnership holds any rights, each partner is treated as holding a share of those rights in proportion to the partner’s interest in the partnership.
 
-accounting period , available subscribed capital , company , debentures , direct income interest , FIF , foreign company , income , interest , pay , share , shareholder decision-making right , slice rule
+accounting period , available subscribed capital , company , debenture , direct income interest , FIF , foreign company , income , interest , pay , share , shareholder decision-making right , slice rule
 
 2004 No 35 s [EX 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -46261,7 +46265,7 @@ amount , deduction , patent rights , settlement of relationship property
 
 The financial arrangements rules do not apply to a financial arrangement transferred on a settlement of relationship property if the financial arrangement meets the criteria set out in [section EW 10(6)](#DLM1515254) (Financial arrangements to which financial arrangements rules apply). For the application of the old financial arrangements rules, *see* [section EZ 45(c)](#DLM1516132) (Application of old financial arrangements rules).
 
-financial arrangement , financial arrangements rules , old financial arrangement rules , settlement of relationship property
+financial arrangement , financial arrangements rules , old financial arrangements rules , settlement of relationship property
 
 2004 No 35 s [FF 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -51117,7 +51121,7 @@ amalgamation , consideration , financial arrangement , income , income year , sp
 
 (3) [Section FA 2(2)](#DLM1516258) applies to a profit-related debenture issued before 8 pm New Zealand standard time on 23 October 1986.
 
-company , debentures , dividend , interest , pay , profit-related debenture
+company , debenture , dividend , interest , pay , profit-related debenture
 
 2004 No 35 s [FC 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -52458,7 +52462,7 @@ amount , associated person , attributable CFC amount , attributed CFC income , a
 - (a) the proportion that the number of days for which fringe benefit tax is payable by the associated entity in relation to the property bears to the total number of days in the income year in which the property is owned by or is subject to a finance lease, hire purchase agreement, or specified lease, involving the associated entity, if the property is subject to the FBT rules:
 - (b) the proportion that the expenditure incurred in relation to the property, for which a deduction is denied to the associated entity, bears to all expenditure incurred by the associated entity in relation to the property in the income year, if the property is not subject to the FBT rules.
 
-annual gross income , associated person , consideration , cost price , deduction , depreciable property , FBT rules , finance lease , fringe benefit , fringe benefit tax , hire purchase agreement , income , income year , public authority , relative , specified lease , substantial business asset
+annual gross income , associated person , consideration , cost price , deduction , depreciable property , FBT rules , finance lease , fringe benefit , fringe benefit tax , hire purchase agreement , income , income year , public authority , relative , specified lease , substantial business assets
 
 2004 No 35 s [GC 14C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -99291,7 +99295,7 @@ company , share , trustee
 
 (5) [Section GB 5](#DLM1516884) (Arrangements involving trust beneficiaries) may apply to treat a share or option held by a trustee as being disposed of at the time of a change in trust beneficiaries.
 
-company , continuity provision , market value interest , share , statutory trustee company , trustee , voting interest
+company , continuity provisions , market value interest , share , statutory trustee company , trustee , voting interest
 
 2004 No 35 s [OD 5(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -99455,7 +99459,7 @@ company , FDP account , imputation credit account , loss balance , public unit t
 
 (7) For the purposes of measuring common interests, neither [section YB 21](#DLM1523052) (Transparency of nominees) nor [YC 4](#DLM1523065) apply to treat a nominee’s or company’s voting interest or market value interest in the original parent or the spun-out company to be held by another person, if the interest the other person would be treated as holding would be less than 10%.
 
-common interest , common market value interest , common voting interest , company , continuity provision , group of persons , limited attribution company , market value circumstance , market value interest , relevant period , share , shareholder , voting interest
+common interest , common market value interest , common voting interest , company , continuity provisions , group of persons , limited attribution company , market value circumstance , market value interest , relevant period , share , shareholder , voting interest
 
 2004 No 35 s [OD 5(6A)–(6F)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -99480,7 +99484,7 @@ common interest , common market value interest , common voting interest , compan
 
 (2) The requirements of the continuity provision are treated as met at the time.
 
-company , continuity provision
+company , continuity provisions
 
 2004 No 35 s [OD 5(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -99509,7 +99513,7 @@ company , continuity provision
 
 (3) In this section, **less than 10% holder** means a person whose direct voting interest or direct market value interest is, at all relevant times, an interest to which [section YC 10](#DLM1523087) applies.
 
-company , continuity provision , director , less than 10% holder , recognised exchange , share , trustee , unit trust , widely-held trust
+company , continuity provisions , director , less than 10% holder , recognised exchange , share , trustee , unit trust , widely-held trust
 
 2004 No 35 s [OD 5(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -99543,7 +99547,7 @@ company , continuity provision , director , less than 10% holder , recognised ex
 
 (2) The requirements of the continuity provision are treated as met at the time.
 
-company , continuity provision , market value , market value interest , share
+company , continuity provisions , market value , market value interest , share
 
 2004 No 35 s [OD 5(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -100164,7 +100168,7 @@ New Zealand , resident in New Zealand
 
 (18) Income derived directly or indirectly from any other source in New Zealand has a source in New Zealand.
 
-accident compensation payment , amount , business , company , debentures , deduction , dispose , employer , fixed establishment , general insurance , income , interest , life insurer , local authority , money lent , New Zealand , New Zealand partnership , New Zealand resident , non-resident , partner , pay , pension , public authority , redemption payment , royalty , share , source in New Zealand , superannuation scheme
+accident compensation payment , amount , business , company , debenture , deduction , dispose , employer , fixed establishment , general insurance , income , interest , life insurer , local authority , money lent , New Zealand , New Zealand partnership , New Zealand resident , non-resident , partner , pay , pension , public authority , redemption payment , royalty , share , source in New Zealand , superannuation scheme
 
 2004 No 35 [ss FB 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
