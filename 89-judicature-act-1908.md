@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2015-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 January 2015
 
 **Assent:** 4 August 1908
 
@@ -7758,7 +7758,7 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 (4) A proceeding on the commercial list is subject to limited case management through the ability of parties to seek directions (*see* [rules 29.10 to 29.12](#DLM1819990)).
 
-(5) An application for judicial review may be subject to case management under [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 and any rules relating to the case management of such proceedings.
+(5) A proceeding under [Part 30](#DLM1819999) may be subject to case management under [rule 7.17](#DLM1818874).
 
 (6) The following proceedings are not subject to case management:
 
@@ -7770,6 +7770,7 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 <details><summary>Amendment history</summary>
 
 - Schedule 2 rule 7.1AA: inserted, on 11 November 2013, by [rule 10](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618645) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Schedule 2 rule 7.1AA(5): replaced, on 1 January 2015, by [rule 4](../../../secondary-legislation/pco-drafted/2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312335) of the High Court Amendment Rules (No 2) 2014 (LI 2014/348).
 
 </details>
 
@@ -7780,7 +7781,8 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 (1) Case management in accordance with this subpart will be applied to the following proceedings in order to promote their just, speedy, and inexpensive determination:
 
 - (a) ordinary or complex defended hearings:
-- (b) an application for leave to appeal, or an appeal, under [Part 20](#DLM1819505) (Appeals), [Part 21](#DLM1819551) (Cases stated), or [Part 26](#DLM1819847) (Arbitration Act 1996).
+- (b) an application for leave to appeal, or an appeal, under [Part 20](#DLM1819505) (Appeals), [Part 21](#DLM1819551) (Cases stated), or [Part 26](#DLM1819847) (Arbitration Act 1996):
+- (c) a proceeding under [Part 30](#DLM1819999).
 
 (2) *\[Repealed\]*
 
@@ -7805,7 +7807,8 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 - (d) an application for leave to appeal, or an appeal, under [Part 20](#DLM1819505) (Appeals), [Part 21](#DLM1819551) (Cases stated), or [Part 26](#DLM1819847) (Arbitration Act 1996); or
 - (e) an undefended proceeding; or
 - (f) an application commenced by originating application under [Part 19](#DLM1819485) (originating applications); or
-- (g) a proceeding on the commercial list.
+- (g) a proceeding on the commercial list; or
+- (h) a proceeding under [Part 30](#DLM1819999).
 
 (6) The proper classification of a proceeding as either an ordinary defended proceeding or a complex defended proceeding in terms of subclause (5) must be—
 
@@ -7827,8 +7830,11 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 - Schedule 2 rule 7.1: replaced, on 4 February 2013, by [rule 10](../../../secondary-legislation/pco-drafted/2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894893) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
 - Schedule 2 rule 7.1(1): replaced, on 11 November 2013, by [rule 11(1)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618674) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Schedule 2 rule 7.1(1)(c): inserted, on 1 January 2015, by [rule 5(1)](../../../secondary-legislation/pco-drafted/2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312336) of the High Court Amendment Rules (No 2) 2014 (LI 2014/348).
 - Schedule 2 rule 7.1(2): repealed, on 11 November 2013, by [rule 11(1)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618674) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
 - Schedule 2 rule 7.1(5)(d): amended, on 11 November 2013, by [rule 11(2)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618674) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Schedule 2 rule 7.1(5)(g): amended, on 1 January 2015, by [rule 5(2)](../../../secondary-legislation/pco-drafted/2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312336) of the High Court Amendment Rules (No 2) 2014 (LI 2014/348).
+- Schedule 2 rule 7.1(5)(h): inserted, on 1 January 2015, by [rule 5(3)](../../../secondary-legislation/pco-drafted/2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312336) of the High Court Amendment Rules (No 2) 2014 (LI 2014/348).
 - Schedule 2 rule 7.1(8): replaced, on 11 November 2013, by [rule 11(3)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618674) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
 - Schedule 2 rule 7.1(9): inserted, on 11 November 2013, by [rule 11(3)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618674) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
 
@@ -7840,7 +7846,7 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 (1) A Judge may hold a case management conference at any time.
 
-(2) A case management conference may be convened by a Judge on the Judge's own initiative or on the application of 1 or more of the parties.
+(2) A case management conference may be held by a Judge on the Judge's own initiative or on the application of 1 or more of the parties.
 
 (3) At any case management conference, the Judge may give directions to secure the just, speedy, and inexpensive determination of the proceedings, including the fixing of timetables and directing how the hearing or trial is to be conducted.
 
@@ -7849,6 +7855,7 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 <details><summary>Amendment history</summary>
 
 - Schedule 2 rule 7.2: replaced, on 4 February 2013, by [rule 10](../../../secondary-legislation/pco-drafted/2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894893) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Schedule 2 rule 7.2(2): amended, on 1 January 2015, by [rule 6](../../../secondary-legislation/pco-drafted/2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312337) of the High Court Amendment Rules (No 2) 2014 (LI 2014/348).
 
 </details>
 
@@ -8171,15 +8178,28 @@ If either party to a proceeding to which [section 19A](#DLM145752) of the Act ap
 
 <a id="DLM1818874"></a>
 
-#### 7.17 Parties to keep Registrar informed
+#### 7.17 Case management conferences for proceedings under Part 30
+
+(1) A Registrar must convene a case management conference for a proceeding under [Part 30](#DLM1819999) if a Judge makes a direction that a case management conference be held.
+
+(2) The Registrar must arrange for the conference management conference to be held as soon as practicable after the direction is made.
+
+(3) The plaintiff must, as soon as practicable after being notified of the date of the case management conference, give notice of that date to everyone who has been, or is to be, served with a copy of the notice of proceeding and statement of claim.
+
+(4) The parties must, not later than 2 working days before the case management conference,––
+
+- (a) file a joint memorandum; or
+- (b) each file a memorandum.
+
+(5) A memorandum must address the issues set out in [Schedule 10](#DLM6371617).
+
+(6) At a case management conference, the Judge holding the conference will make orders and give directions relating to the proceeding.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 7.17: repealed, on 4 February 2013, by [rule 10](../../../secondary-legislation/pco-drafted/2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894893) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Schedule 2 rule 7.17: replaced, on 1 January 2015, by [rule 7](../../../secondary-legislation/pco-drafted/2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312338) of the High Court Amendment Rules (No 2) 2014 (LI 2014/348).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM1818875"></a>
 
@@ -15654,6 +15674,7 @@ Applications to the court under the following enactments must be made by origina
 - (v) [section 44C(2) and (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978:
 - (w) [section 47E](../2002/34-terrorism-suppression-act-2002.md#DLM153309) of the Terrorism Suppression Act 2002:
 - (x) [section 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956:
+- (xa) [section 14](../2007/36-wills-act-2007.md#DLM413522) or [31](../2007/36-wills-act-2007.md#DLM413543) of the Wills Act 2007:
 - (y) [rule 7.81](#DLM1818951), [9.60](#DLM1819087), [24.11](#DLM1819707), [24.56](#DLM1819764), [28.4](#DLM1819965), or [32.2](#DLM1820061) of these rules:
 - (z) any repealed enactment if—
   - (i) the application under that enactment could have been made by originating application immediately before the commencement of these rules; and
@@ -15668,6 +15689,7 @@ Applications to the court under the following enactments must be made by origina
 - Schedule 2 rule 19.2(na): inserted, on 3 November 2011, by [rule 4](../../../secondary-legislation/pco-drafted/2011/350-high-court-amendment-rules-2011.md#DLM4048018) of the High Court Amendment Rules 2011 (SR 2011/350).
 - Schedule 2 rule 19.2(p): amended, on 13 September 2014, by [rule 7](../../../secondary-legislation/pco-drafted/2014/127-high-court-amendment-rules-2014.md#DLM6039901) of the High Court Amendment Rules 2014 (LI 2014/127).
 - Schedule 2 rule 19.2(r): replaced, on 1 December 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/313-high-court-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md#DLM2439513) of the High Court (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009 (SR 2009/313).
+- Schedule 2 rule 19.2(xa): inserted, on 1 January 2015, by [rule 8](../../../secondary-legislation/pco-drafted/2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312320) of the High Court Amendment Rules (No 2) 2014 (LI 2014/348).
 - Schedule 2 rule 19.2(za): inserted, on 20 June 2011, by [rule 20](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329045) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
 </details>
@@ -26360,7 +26382,7 @@ In the estate of \[*name, place of residence, occupation*\] (deceased)
 
 **Statement A**
 
-- The will was proved before the Registrar/Senior Deputy Registrar in chambers acting under rule [27.14](#DLM1819916) of the High Court Rules and letters of administration with the will annexed was granted today.
+- The will was proved before the Registrar/Senior Deputy Registrar in chambers acting under [rule 27.14](#DLM1819916) of the High Court Rules and letters of administration with the will annexed was granted today.
 
   |  |
   | --- |
@@ -28182,7 +28204,7 @@ Definition of working day ([Companies Act 1993](../1993/105-companies-act-1993.m
 - (1) I, \[*full name, address, description of judgment creditor*\], request that the court issue a bankruptcy notice against \[*full name, address, and description of judgment debtor*\].
 - (2) *If [rule 24.13](#DLM1819709) requires a different statement, substitute that for this paragraph.*
 
-  The judgment debtor, \[*name*\], has for the greater part of the past 6 months resided at \[*full address*\] or carried on business at \[*full address*\] within the district of this court.
+  The judgment debtor, \[*name*\], has for the greater part of the past 6 months resided at \[*full address*\] or carried on business at \[*full address*\], which is nearest by the most practicable route to the registry of this court.
 
 - (3) I produce a certified copy of a final judgment or final order against \[*name of judgment debtor*\], obtained by me in the \[*name*\] court on \[*date*\].
 - (4) Execution on the judgment has not been stayed.
@@ -28196,6 +28218,12 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form B 1: amended, on 1 January 2015, by [rule 9(1)](../../../secondary-legislation/pco-drafted/2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312322) of the High Court Amendment Rules (No 2) 2014 (LI 2014/348).
+
+</details>
 
 <a id="DLM1817918"></a>
 
@@ -28762,7 +28790,7 @@ and
 - (7) The Assignee relies on the following evidence: \[*list any affidavits filed or to be filed*\].
 - (8) A person who, having been served with this application, wants to oppose the making of an order referred to in paragraph 1—
   - (a) is advised to consult a solicitor for that purpose without delay:
-  - (b) must comply with the procedural rules set out in [Part 18](#DLM1819465) of the High Court Rules:
+  - (b) must comply with the procedural rules set out in [Part 19](#DLM1819485) of the High Court Rules:
   - (c) must file and serve a notice of opposition (in [form G 33](#DLM1817643) of the High Court Rules) to the application within the earlier of—
     - (i) 10 working days after being served with this application:
     - (ii) 3 working days before the hearing date for this application.
@@ -28780,6 +28808,12 @@ Signature:
 ###### Note
 
 The notice filed and served under [section 206(2)](../2006/55-insolvency-act-2006.md#DLM386967) of the Insolvency Act 2006 and the written notice of objection received by the Assignee under section 206(4) must both be attached to this application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form B 14: amended, on 1 January 2015, by [rule 9(2)](../../../secondary-legislation/pco-drafted/2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312322) of the High Court Amendment Rules (No 2) 2014 (LI 2014/348).
+
+</details>
 
 <a id="DLM1817931"></a>
 
@@ -29506,6 +29540,31 @@ In this schedule, unless the context otherwise requires,—
 
 **searchable image** means an electronic image in which text-based contents can be searched electronically.
 
+<a id="DLM6371617"></a>
+
+## Schedule 10 Issues to be addressed at case management conference in proceedings under Part 30
+
+[r 7.17](#DLM1818874)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 10: inserted, on 1 January 2015, by [rule 10](../../../secondary-legislation/pco-drafted/2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312302) of the High Court Amendment Rules (No 2) 2014 (LI 2014/348).
+
+</details>
+
+- (1) The date for filing the statement of defence.
+- (2) Any orders necessary relating to the production of the relevant records of the decision maker.
+- (3) Categorisation of the proceeding for the purposes of [rule 14.3](#DLM1819228).
+- (4) Whether the Attorney-General or any other parties should be served.
+- (5) Whether any application for interim relief is to be made.
+- (6) Whether any other interlocutory applications are contemplated.
+- (7) The estimated duration of the hearing.
+- (8) Any dates on which the parties are unavailable for a fixture.
+- (9) Proposed dates for filing and serving evidence.
+- (10) Proposed date for filing and serving common bundle of documents.
+- (11) Proposed dates for filing and serving submissions.
+- (12) Any other matters relevant to the proceeding.
+
 <a id="DLM160974"></a>
 
 ## Schedule 3 Rules of the Court of Appeal
@@ -30140,6 +30199,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[High Court Amendment Rules (No 2) 2014](../../../secondary-legislation/pco-drafted/2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312328) (LI 2014/348)
 
 [High Court Amendment Rules 2014](../../../secondary-legislation/pco-drafted/2014/127-high-court-amendment-rules-2014.md#DLM6039932) (LI 2014/127)
 
