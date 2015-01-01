@@ -10,9 +10,9 @@ gazetted: "2009-10-22"
 
 # District Courts Fees Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2015-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2014
+**Version as at:** 1 January 2015
 
 Anand Satyanand, Governor-General
 
@@ -58,13 +58,16 @@ These regulations come into force on 20 November 2009.
   - (iii) the [Criminal Proceeds (Recovery) Act 2009](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
   - (iiia) the [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md#DLM1102100):
   - (iv) the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300):
-  - (v) the [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136500); or
+  - (v) the [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136500):
+  - (vi) the [Victims’ Orders Against Violent Offenders Act 2014](../../../act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5228047); or
 - (b) matters under [Part 6](../2012/415-criminal-procedure-rules-2012.md#DLM4914133) of the Criminal Procedure Rules 2012 (access to court documents).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3: replaced, on 1 July 2013, by [regulation 4](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201047) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
 - Regulation 3(2)(a)(iiia): inserted, on 1 July 2014, by [regulation 4](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113740) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+- Regulation 3(2)(a)(v): amended, on 1 January 2015, by [regulation 4(1)](../2014/346-district-courts-fees-amendment-regulations-no-3-2014.md#DLM6310208) of the District Courts Fees Amendment Regulations (No 3) 2014 (LI 2014/346).
+- Regulation 3(2)(a)(vi): inserted, on 1 January 2015, by [regulation 4(2)](../2014/346-district-courts-fees-amendment-regulations-no-3-2014.md#DLM6310208) of the District Courts Fees Amendment Regulations (No 3) 2014 (LI 2014/346).
 
 </details>
 
@@ -589,6 +592,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[District Courts Fees Amendment Regulations (No 3) 2014](../2014/346-district-courts-fees-amendment-regulations-no-3-2014.md#DLM6310200) (LI 2014/346)
 
 Veterans’ Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587)
 
