@@ -10,7 +10,9 @@ gazetted: "2014-05-29"
 
 # District Courts Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2014-05-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2015-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2015
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 26th day of May 2014
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These rules are administered by the Ministry of Justice.
 
 Pursuant to [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, [section 11](../../../act/public/1973/119-admiralty-act-1973.md#DLM411666) of the Admiralty Act 1973, [section 16](../../../act/public/1996/99-arbitration-act-1996.md#DLM405706) of the Arbitration Act 1996, [section 42](../../../act/public/1997/92-harassment-act-1997.md#DLM417794) of the Harassment Act 1997, [section 81](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163488) of the Construction Contracts Act 2002, and [section 213](../../../act/public/2002/84-local-government-act-2002.md#DLM173888) of the Local Government Act 2002, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and (in relation to the jurisdiction conferred by the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the [Admiralty Act 1973](../../../act/public/1973/119-admiralty-act-1973.md#DLM411612), or the [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163058)), with the concurrence of the Chief District Court Judge and at least 2 members of the Rules Committee established under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (of whom at least 1 was a District Court Judge), makes the following rules.
 
@@ -153,7 +161,8 @@ to **file**, in relation to a document, means to lodge the document in the form 
 **working day** means any day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
-- (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
+- (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year; and
+- (c) if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday.
 
 (2) A word or an expression used in a rule or form in these rules and not defined in these rules but defined in an enactment dealing with the subject matter of that rule or form, unless the context otherwise requires, has the meaning given to it by that enactment.
 
@@ -166,6 +175,13 @@ to **file**, in relation to a document, means to lodge the document in the form 
 **working day** has the same meaning as in subclause (1).
 
 [HCR 1.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [rr 1.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), [1.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 1.4(1) **working day** paragraph (b): amended, on 1 January 2015, by [rule 4(1)](347-district-courts-amendment-rules-2014.md#DLM6312384) of the District Courts Amendment Rules 2014 (LI 2014/347).
+- Rule 1.4(1) **working day** paragraph (c): inserted, on 1 January 2015, by [rule 4(2)](347-district-courts-amendment-rules-2014.md#DLM6312384) of the District Courts Amendment Rules 2014 (LI 2014/347).
+
+</details>
 
 <a id="DLM4889588"></a>
 
@@ -2259,9 +2275,15 @@ A notice of proceeding must be filed with every statement of claim.
 
 (3) If the court has directed that any person other than the defendant named in the title of the proceeding be served, a statement to that effect signed by the Registrar and setting out the name, place of residence, and occupation of that person must be annexed to the notice of proceeding.
 
-(4) A memorandum signed by the Registrar in [form 3](#DLM6119654) must be attached to the notice of proceeding.
+(4) *\[Revoked\]*
 
 [HCR 5.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.26(4): revoked, on 1 January 2015, by [rule 5](347-district-courts-amendment-rules-2014.md#DLM6312387) of the District Courts Amendment Rules 2014 (LI 2014/347).
+
+</details>
 
 <a id="DLM4874229"></a>
 
@@ -3446,8 +3468,8 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 (1) This rule applies unless—
 
-- (a) no statement of defence has been filed in a proceeding; and
-- (b) no other response prescribed or otherwise required by these rules has been filed in a proceeding.
+- (a) no statement of defence has been filed in a proceeding and no other response prescribed or otherwise required by these rules has been filed in a proceeding; or
+- (b) the procedure is an application for summary judgment.
 
 (2) Unless otherwise ordered by a Judge, the first case management conference for the proceeding must be held on a date fixed by the Registrar that is the first available date not less than 25 working days after the date when the first statement of defence is filed in the proceeding, but, in any event, not less than 50 working days after the filing of the proceeding.
 
@@ -3468,6 +3490,12 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 (6) Memoranda filed under subclause (4) or (5) may also address matters that fall within subclause (3)(e).
 
 [HCR 7.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.2(1): replaced, on 1 January 2015, by [rule 6](347-district-courts-amendment-rules-2014.md#DLM6312388) of the District Courts Amendment Rules 2014 (LI 2014/347).
+
+</details>
 
 <a id="DLM6119966"></a>
 
@@ -3662,7 +3690,7 @@ Any affidavit in support of the application must be filed at the same time as th
 
 (2) After the applicant is notified of the hearing date for the application, the applicant must promptly notify every respondent of the hearing date.
 
-(3) This rule does not apply to an application made without notice in accordance with [rule 7.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
+(3) This rule does not apply to an application made without notice in accordance with [rule 7.16](#DLM4980718).
 
 [HCR 7.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
 
@@ -7202,7 +7230,7 @@ The court may give judgment on the issue of liability, and direct a trial of the
 - (a) an interlocutory application on notice in [form 17](#DLM6120606):
 - (b) a supporting affidavit:
 - (c) if the party is a plaintiff applying at the time the statement of claim is served,—
-  - (i) a notice of proceeding in [form 1](#DLM4873901); and
+  - (i) a notice of proceeding in [form 35A](#DLM6371012); and
   - (ii) a statement of claim:
 - (d) if the party applying is a defendant applying at the time the statement of defence is served, a statement of defence.
 
@@ -7213,6 +7241,12 @@ The court may give judgment on the issue of liability, and direct a trial of the
 - (c) if given by or on behalf of the defendant, must show why none of the causes of action in the plaintiff’s statement of claim can succeed.
 
 [HCR 12.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 12.4(5)(c)(i): amended, on 1 January 2015, by [rule 7](347-district-courts-amendment-rules-2014.md#DLM6312389) of the District Courts Amendment Rules 2014 (LI 2014/347).
+
+</details>
 
 <a id="DLM4890293"></a>
 
@@ -10736,7 +10770,7 @@ A person who becomes a defendant to a proceeding by being served under a directi
 - (g) [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
 - (h) [Criminal Proceeds (Recovery) Act 2009](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
 - (i) [sections 9](../../../act/public/2004/36-criminal-records-clean-slate-act-2004.md#DLM293501) and [10](../../../act/public/2004/36-criminal-records-clean-slate-act-2004.md#DLM293502) of the Criminal Records (Clean Slate) Act 2004:
-- (j) [sections 52](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5227115), [58(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5227129), and [78(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5227168) of the Crown Minerals Act 1991:
+- (j) [sections 52](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246701), [58(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246711), and [78(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246743) of the Crown Minerals Act 1991:
 - (k) [section 23(3)](../../../act/public/1992/105-defamation-act-1992.md#DLM281236) of the Defamation Act 1992:
 - (l) [sections 95D](../../../act/public/1993/87-electoral-act-1993.md#DLM309115), [96](../../../act/public/1993/87-electoral-act-1993.md#DLM309117), and [180](../../../act/public/1993/87-electoral-act-1993.md#DLM309898) of the Electoral Act 1993:
 - (m) [Fencing Act 1978](../../../act/public/1978/50-fencing-act-1978.md#DLM21806):
@@ -12373,7 +12407,15 @@ Any proceeding in which a final judgment has been given (whether before, on, or 
 
 #### 12 Other cases
 
-Except as provided in this schedule, a proceeding started under the 2009 rules that is not completed before the commencement of these rules is, on and after the commencement of these rules, subject in all respects to these rules.
+(1) Except as provided in this schedule, a proceeding started under the 2009 rules that is not completed before the commencement of these rules is, on and after the commencement of these rules, subject in all respects to these rules.
+
+(2) A proceeding started under the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) that was pending immediately before the commencement of these rules continues to be subject to the District Courts Rules 1992 until final judgment is given, and, following that, in all respects (for example, for the purposes of enforcement), is then subject to these rules.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12(2): inserted, on 1 January 2015, by [rule 8](347-district-courts-amendment-rules-2014.md#DLM6312368) of the District Courts Amendment Rules 2014 (LI 2014/347).
+
+</details>
 
 <a id="DLM6129165"></a>
 
@@ -12523,9 +12565,7 @@ Signature:
 
 ###### Advice
 
-- (1) Although you do not have to employ a solicitor for the purpose of this proceeding, it is recommended that you consult a solicitor about this matter immediately. However, a company or other corporation that wants to defend this proceeding or appear at any hearing must consult a solicitor immediately because—
-  - (a) it can only carry on a proceeding in the court by a solicitor; and
-  - (b) it cannot appear to conduct a proceeding except by counsel (unless there are exceptional circumstances).
+- (1) Although you do not have to employ a solicitor for the purpose of this proceeding, it is recommended that you consult a solicitor about this matter immediately. Case law indicates that a company or corporation can only carry on proceedings in court by an officer of the company or by a lawyer unless the court gives prior permission in special circumstances.
 
 ###### Legal aid
 
@@ -12579,6 +12619,23 @@ Since you are resident outside New Zealand you are further notified that—
   - (b) the plaintiff will have a fair opportunity to prove the plaintiff's claim and receive justice in that other country.
 - (7) If you want to dispute the jurisdiction of the District Court or to defend the plaintiff's claim, you should either directly, or through a qualified legal adviser in the place where you are, send authority to a solicitor in New Zealand by airmail instructing that solicitor to act for you.
 
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 1: amended, on 1 January 2015, by [rule 9(1)](347-district-courts-amendment-rules-2014.md#DLM6312390) of the District Courts Amendment Rules 2014 (LI 2014/347).
+- Schedule 2 form 1: amended, on 1 January 2015, by [rule 9(2)](347-district-courts-amendment-rules-2014.md#DLM6312390) of the District Courts Amendment Rules 2014 (LI 2014/347).
+
+</details>
+
 <a id="DLM6119636"></a>
 
 ### 2 General heading for documents filed in proceeding
@@ -12623,57 +12680,11 @@ And \[*full name, place of residence, occupation*\]
 
 [r 5.26(4)](#DLM4874228)
 
-###### Advice
+<details><summary>Amendment history</summary>
 
-- (1) Although you do not have to employ a solicitor for the purpose of this proceeding, it is recommended that you consult a solicitor about this matter immediately. However, a company or other corporation that wants to defend this proceeding or appear at any hearing must consult a solicitor immediately because—
-  - (a) it can only carry on a proceeding in the court by a solicitor; and
-  - (b) it cannot appear to conduct a proceeding except by counsel (unless there are exceptional circumstances).
+- Schedule 2 form 3: revoked, on 1 January 2015, by [rule 9(3)](347-district-courts-amendment-rules-2014.md#DLM6312390) of the District Courts Amendment Rules 2014 (LI 2014/347).
 
-###### Legal aid
-
-- (2) If you cannot afford to meet the cost of the proceeding, you may be entitled to assistance under the [Legal Services Act 2011](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702) and regulations made under that Act.
-- (3) *For this paragraph select the statement that applies*.
-
-**Statement A**
-
-- The plaintiff is in receipt of legal aid for the purpose of this proceeding.
-
-**Statement B**
-
-- The plaintiff is not in receipt of legal aid for the purpose of this proceeding.
-
-**Statement C**
-
-- The plaintiff has applied for legal aid for the purpose of this proceeding.
-
-###### Statement of defence
-
-- (4) If the last day for filing your statement of defence falls on a day on which the registry of the District Court is closed, you may file your statement of defence on the next day on which that registry is open.
-- (5) *Omit this paragraph if it conflicts with a direction by the court*.
-- In calculating the time for filing your statement of defence you must disregard the period that commences with 25 December and ends with 15 January.
-- (6) If you file a statement of defence, you must serve a copy of it on the plaintiff and on any other defendant who has given an address for service. This must be done within the same period of time you have for filing the statement of defence.
-
-###### Counterclaim
-
-- (7) If you have a counterclaim against the plaintiff, you must file a statement of that counterclaim in the registry of the court, and serve it on the plaintiff and on any other person against whom the same claim is made. This first must be done within the same period of time you have for filing a statement of defence.
-
-###### Witnesses
-
-- (8) Summonses for the attendance of witnesses will be issued on application at the registry of the District Court.
-
-###### Registry hours
-
-- (9) The registry hours of the court are from 9 am to 5 pm, except on court holidays.
-
-Date:
-
-Signature:
-
-(Registrar/Deputy Registrar\*)
-
-|  |
-| --- |
-| \*Select one. |
+</details>
 
 <a id="DLM6115760"></a>
 
@@ -13786,6 +13797,137 @@ Signature:
 
 Sealed: \[*date*\]
 
+<a id="DLM6371012"></a>
+
+### 35A Notice of proceeding when summary judgment sought by plaintiff
+
+[r 12.4(5)](#DLM4890292)
+
+###### To the defendant/defendants\*
+
+|  |
+| --- |
+| \*Select one. |
+
+**This document notifies you that**—
+
+- (a) a claim, a copy of which is served with this document, has been filed by the plaintiff; and
+- (b) the plaintiff has also applied to this court for immediate judgment against you (on that claim or, if judgment is not sought on the full claim, to the extent stated in the notice of application for summary judgment also served with this document) on the ground that you have no defence (to the plaintiff’s claim or to the plaintiff’s claim to the extent stated in the application).
+
+###### Notice of opposition and affidavit setting out defence
+
+- (1) If you have a defence to the plaintiff’s claim, you should, not less than 3 working days before the date of hearing shown in the notice of application for summary judgment (also served with this document),—
+  - (a) file in the court registry at \[*place*\]—
+    - (i) a notice of opposition; and
+    - (ii) an affidavit sworn by you or on your behalf setting out your defence; and
+  - (b) serve a copy of that notice of opposition and a copy of that affidavit on the plaintiff.
+- (2) The court may give whatever judgment on the plaintiff’s claim against you is thought just if you fail—
+  - (a) to file both a notice of opposition and an affidavit, and to serve copies of them on the plaintiff; and
+  - (b) to appear on the date of hearing in opposition to the plaintiff’s application.
+
+###### Statement of defence
+
+- (3) You may, in addition to filing a notice of opposition and an affidavit, file a statement of defence.
+- (4) If you want to file a statement of defence,—
+  - (a) you must file it in the registry of the court in which your notice of opposition and your affidavit were filed; and
+  - (b) you must serve a copy of it on the plaintiff; and
+  - (c) you must both file and serve it not less than 3 working days before the date of hearing.
+
+Date:
+
+Signature:
+
+(plaintiff/solicitor for plaintiff\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+**Note**: Please carefully read the memorandum attached to this notice.
+
+###### Memorandum
+
+###### Advice
+
+- (1) Although you do not have to employ a lawyer for the purpose of this application, it is recommended that you consult a lawyer about this matter immediately. Case law indicates that a company or corporation can only carry on proceedings in court by an officer of the company or by a lawyer unless the court gives prior permission in special circumstances.
+
+###### Legal aid
+
+- (2) If you cannot afford to meet the cost of the proceeding, you may be entitled to assistance under the Legal Services Act 2011 and regulations made under that Act.
+- (3) *For this paragraph select the statement that applies*.
+
+**Statement A**
+
+- The plaintiff is in receipt of legal aid for the purpose of this proceeding.
+
+**Statement B**
+
+- The plaintiff is not in receipt of legal aid for the purpose of this proceeding.
+
+**Statement C**
+
+- The plaintiff has applied for legal aid for the purpose of this proceeding.
+
+###### Appearance objecting to jurisdiction of court
+
+- (4) If you object to the jurisdiction of the court to hear and determine this proceeding, you may, within the time allowed for filing your notice of opposition and your affidavit,—
+  - (a) file in the registry of the court, instead of a notice of opposition and an affidavit, an appearance stating your objection and the grounds for it; and
+  - (b) serve a copy of the appearance on the plaintiff.
+- (5) Such an appearance will not be treated as a submission to the jurisdiction of the court.
+
+###### Registry hours
+
+- (6) The registry hours of the court are from 9 am to 5 pm, except on court holidays.
+
+###### Working days
+
+- (7) **Working day** means any day of the week other than—
+  - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+  - (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year; and
+  - (c) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday.
+
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+*Add the following notice if the defendant is to be served overseas (other than in Australia and under section 13 of the Trans-Tasman Proceedings Act 2010). If the defendant is to be served in Australia and under section 13 of the Trans-Tasman Proceedings Act 2010, do not use the following notice, but use instead the information that section 15 of that Act requires to be served on the defendant (see form 1 of the Schedule of the Trans-Tasman Proceedings Regulations and Rules 2013).*
+
+###### Notice to defendant served overseas
+
+Since you are resident outside New Zealand, you are further notified that—
+
+- (1) The plaintiff has commenced a proceeding against you in the District Court of New Zealand, claiming the relief specified in the attached statement of claim.
+- (2) Although you are resident outside New Zealand, the plaintiff claims that the plaintiff can bring this proceeding against you in the District Court of New Zealand.
+- (3) By New Zealand law, the District Court may exercise jurisdiction in certain classes of case even though the defendant is resident outside New Zealand.
+- (4) \[*Specify particular provision(s) of rule 6.23 on which the plaintiff relies to serve the proceeding overseas*.\]
+- (5) In this case, the plaintiff claims: \[*specify facts alleged by the plaintiff to confer jurisdiction*\].
+- (6) Even though the court has jurisdiction to hear and decide this proceeding, it may decline to do so if it is satisfied that,—
+  - (a) in all the circumstances, a country other than New Zealand is the most appropriate country in which the matters in dispute in the proceeding should be decided; and
+  - (b) the plaintiff will have a fair opportunity to prove the plaintiff’s claim and receive justice in that other country.
+- (7) If you want to dispute the jurisdiction of the District Court or to defend the plaintiff’s claim, you should either directly, or through a qualified legal adviser in the place where you are, send authority to a solicitor in New Zealand by airmail instructing that solicitor to act for you.
+
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 35A: inserted, on 1 January 2015, by [rule 10](347-district-courts-amendment-rules-2014.md#DLM6312345) of the District Courts Amendment Rules 2014 (LI 2014/347).
+
+</details>
+
 <a id="DLM6129841"></a>
 
 ### 36 Notice of discontinuance
@@ -13961,7 +14103,7 @@ and
 | --- |
 | \*Select one. |
 
-###### Complete the following table.
+###### *Complete the following table.*
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -16897,7 +17039,13 @@ Under the [Harassment Act 1997](../../../act/public/1997/92-harassment-act-1997.
 
 ###### Note
 
-Rule 17.35 of the District Courts Rules 2014 permits the residential address of an applicant for a restraining order or of a protected person to be omitted from this heading if he or she wants the address to be kept confidential from the other parties.
+[Rule 20.35](#DLM4890531) of the District Courts Rules 2014 permits the residential address of an applicant for a restraining order or of a protected person to be omitted from this heading if he or she wants the address to be kept confidential from the other parties.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 91: amended, on 1 January 2015, by [rule 9(4)](347-district-courts-amendment-rules-2014.md#DLM6312390) of the District Courts Amendment Rules 2014 (LI 2014/347).
+
+</details>
 
 <a id="DLM6124935"></a>
 
@@ -18451,8 +18599,15 @@ A joint memorandum or separate memoranda must be filed and served in accordance 
 | 22 | Commencement of response to appeal | 0.2 | 0.2 | 0.5 |
 | 23 | Case management (as for ordinary proceeding) | 0.1 | 0.2 | 0.4 |
 | 24 | Preparing of case on appeal | 0.5 | 0.5 | 1.0 |
+| 24A | Preparation of written submissions | 0.5 | 1.5 | 0.3 |
 | 25 | Appearance at hearing as principal counsel | The time occupied by the hearing measured in quarter days |  |  |
 | 26 | Second and subsequent counsel, if allowed by court | Fifty percent of allowance for appearance by principal counsel |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: amended, on 1 January 2015, by [rule 11](347-district-courts-amendment-rules-2014.md#DLM6312373) of the District Courts Amendment Rules 2014 (LI 2014/347).
+
+</details>
 
 <a id="DLM6122259"></a>
 
@@ -18468,295 +18623,24 @@ A joint memorandum or separate memoranda must be filed and served in accordance 
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6129849"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 July 2014, replace the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) with updated rules that significantly change the front end of the process for starting a civil proceeding under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) (the **1947 Act**).
-
-### Changes made by District Courts Rules 2009
-
-A number of key changes made by the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) (the **2009 rules**) included the following:
-
-- the rules were numbered using the decimal system used in the (then) new [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) but with the decimal points indicating subclauses (so that, for example, subclause (2) of [rule 1.6](#DLM6115771) was expressed as rule 1.6.2 rather than as 1.6(2)):
-- civil claims under the [1947 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) (other than claims in admiralty or defamation or claims relating to arbitral awards) were started by filing a notice of claim, but a party could at the same time apply for leave to file a statement of claim or originating application:
-- the notice of claim procedure involved the following additional documents: a response, a plaintiff's information capsule, a defendant's information capsule, and a notice of pursuit of claim:
-- [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) that were common to both the High Court and District Courts were generally incorporated by reference rather than replicated in full.
-
-### Changes made by District Courts Rules 2014
-
-The District Courts Rules 2014 (the **2014 rules**) reverse all of the changes listed above. In particular,—
-
-- the rules are numbered using exactly the same numbering system as the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md):
-- the notice of claim procedure, and the associated processes such as the plaintiff's information capsule, a defendant's information capsule, and a notice of pursuit of claim are abolished. Instead, under the 2014 rules proceedings will be commenced by statements of claim (except for appeals and proceedings commenced by originating application: *see* [rule 5.28](#DLM4874231)):
-- procedures will largely follow those set out in the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (although different procedures are applied in a number of respects, particularly with regard to case management):
-- the extent to which [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) are incorporated by reference, rather than being repeated in full, is in general much reduced in the 2014 rules. Rules are generally set out in full (with the exception of a few forms), in the interests of reducing the amount of cross-referencing to the High Court Rules needed by the reader, although at the cost of needing to make separate amendments to the District Courts Rules, whenever comparable provisions in the High Court Rules are changed in the future.
-
-### Reasons for changes leading to adoption of new District Courts Rules
-
-A review was undertaken of the operation of the [2009 rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), in 2012. A significant amount of feedback was received on the new notice of claim procedure and the related documentation such as information capsules.
-
-The review revealed widespread dissatisfaction with the operation of the forms under the [2009 rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md). Lawyers believe that the forms do not serve the purpose of clarifying the issues, and therefore do not in fact assist early settlement. Although there is an ability to seek leave to commence by statement of claim under the 2009 rules, lawyers are reluctant to incur the expense of delay with uncertainty of result. The forms were viewed by most as very repetitive.
-
-Another feature of the [2009 rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) that drew adverse comment is a lack of judicial input in proceedings at an appropriate stage of the proceedings. Lawyers would like access to a Judge earlier in the proceedings to perform a case management role and to direct the route proceedings should follow. A number favoured allowing judicial input following service on the defendant. Under the 2009 rules, defences are not filed so the District Court is unaware that proceedings are defended until later in the process.
-
-There was general feedback to the effect that the new notice of claim procedure does not work properly—
-
-- where third party claims are concerned; or
-- with the raising of affirmative defences.
-
-Also, there was general feedback indicating that information capsules are repetitive and the time involved in preparing them causes unnecessary delay. Positive feedback was received about the new forms of trial introduced in the [2009 rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) (short trials, simplified trials, and full trials) and the use of judicial settlement conferences. These features of the 2009 rules are retained in the 2014 rules.
-
-### District Courts Rules 2014
-
-These rules come into force on 1 July 2014.
-
-The drafting of these rules anticipates the creation of a single unified District Court with registries in different locations. Under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), there are a number of separately constituted District Courts in different locations.
-
-Accordingly, the rules are drafted on the basis that there is 1 unified District Court. Until the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) is amended or replaced in order to establish that unified District Court, the position will be governed by a transitional provision that enables references to a single court to be read as references to multiple District Courts or the appropriate individual District Court, as the case requires.
-
-*Part 1 ([subpart 1](#DLM4889501))* contains rules of general application, including the objective of the rules and interpretation provisions. These provisions are based on comparable provisions in the 2009 rules.
-
-*Part 1 ([subpart 2](#DLM4889588))* deals with the application of the 2014 rules (including transitional and savings provisions) and rules about compliance (including the effect of non-compliance, an ability to apply for directions in cases of doubt, cases not provided for by the rules, the amendment of errors and defects, and oral applications for relief). Some of these provisions are based on comparable provisions in the 2009 rules, although the majority are based on comparable provisions in the High Court Rules.
-
-*Part 1 ([subpart 3](#DLM4889596))* deals with the use of Māori language, translations, and sign language. These provisions are based on existing provisions in the 2009 rules and also the High Court Rules.
-
-*Part 1 ([subpart 4](#DLM4889605))* deals with the calculation of time, how that is affected by the closure of a court registry, and rules about extending and shortening time. These rules are based on *[rules 1.16 to 1.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)* of the 2009 rules.
-
-*Part 1 ([subpart 5](#DLM4889609))* deals with lawyers' obligations and is based on *[rule 1.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 1 ([subpart 6](#DLM4889612))* relates to forms and is based on *[rule 1.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 1 ([subpart 7](#DLM4889614))* relates to international co-operation and is based on *[rule 1.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 2 ([subpart 1](#DLM4889617))* relates to registry hours and court holidays and is based on *[rules 1.19 to 1.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)* of the 2009 rules and *[rules 3.1 to 3.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules. However, *[rule 2.5](#DLM4889621)*, dealing with the effect of epidemics and emergencies, is based on *[rule 3.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 2 ([subpart 2](#DLM4900600))* deals with the jurisdiction and powers of Registrars and makes provision for the review of Registrars' decisions. This subpart is based on *[rules 2.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [2.7 to 2.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 2 ([subpart 3](#DLM4889634))* relates to the investment of funds in court and is based on *[rules 3.17 to 3.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*[Part 3](#DLM6124947)* relates to access of court documents and is based on *[rules 3.11 to 3.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)* of the 2009 rules, and also *[rules 3.5 to 3.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*[Part 4](#DLM4874100)* deals with parties.
-
-*Part 4 ([subpart 1](#DLM4874101))* imposes a limit on the number of persons who may be named or joined as parties to a proceeding and is based on *[rule 4.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 4 ([subpart 2](#DLM4874103))* deals with the joining of plaintiffs and is based on *[rule 4.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 4 ([subpart 3](#DLM4874105))* similarly deals with the joining of defendants in the manner provided in *[rule 4.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 4 ([subpart 4](#DLM4874107))* deals with third, fourth, and subsequent parties and is based on *[rules 4.4 to 4.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 4 ([subpart 5](#DLM4874125))* deals with claims between defendants and is based on *[rules 4.18 to 4.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 4 ([subpart 6](#DLM4874131))*, which sets out the impact of certain capacities, is based on *[rules 4.23 to 4.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 4 ([subpart 7](#DLM4874139))*, which deals with the position of incapacitated persons, follows *[rules 4.29 to 4.48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 4 ([subpart 8](#DLM4874168))* provides for change of parties by death, bankruptcy, or devolution and is based on *[rules 4.49 to 4.53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 4 ([subpart 9](#DLM4874175))*, which relates to the adjustment of parties, is based on *[rules 4.54 to 4.56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 4 ([subpart 10](#DLM4874179))* deals with interpleader and is based on the equivalent provisions of the High Court Rules.
-
-*[Part 5](#DLM4874196)* deals with commencement of proceedings and filing of documents.
-
-*Part 5 ([subpart 1](#DLM4874197))* relates to the proper registry for commencing proceedings and filing documents and the transfer of proceedings from the District Court to the High Court, and vice versa. These provisions are based on *[rules 3.1 to 3.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)* of the 2009 rules.
-
-*Part 5 ([subpart 2](#DLM4874200))* sets out formal requirements for the filing of documents. These provisions adopt [rules 5.2 to 5.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
-
-*Part 5 ([subpart 3](#DLM4874211))* sets out requirements for headings of different kinds of documents and is based on *[rules 5.11 to 5.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 5 ([subpart 4](#DLM4874220))* sets out requirements for pleadings, which adopt the requirements of *[rules 5.17 to 5.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 5 ([subpart 5](#DLM4874226))* requires a notice of proceeding to be filed with every statement of claim, sets out requirements for the notice of proceeding, and creates exemptions from the requirement to file a notice of proceeding. *Subpart 5* is based on *[rules 5.22 to 5.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 5 ([subpart 6](#DLM4874230))* involves a substantial departure from the [2009 rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md). It replaces the notice of claim procedure under the 2009 rules and requires the commencement of proceedings to be undertaken by filing a statement of claim (except where the proceeding is an appeal under *[Part 17](#DLM6119659) or [18](#DLM6119661)* or a proceeding to be commenced by interlocutory application under *[subpart 2](#DLM4980713) of Part 7*). *[Subpart 6](#DLM4874230)* is based on *[rules 5.25 to 5.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* and *[5.31 to 5.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 5 ([subparts 7](#DLM4874242) and [8](#DLM4874251))* deal with the authority of solicitors to act (and related matters) and are based on *[rules 5.36 to rules 5.44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 5 ([subpart 9](#DLM4874253))* makes provision for security for costs and is based on *[rule 4.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)* of the 2009 rules.
-
-*Part 5 ([subpart 10](#DLM4874258))* relates to statements of defence and appearances by the defendant and is based on *[rules 5.47 to 5.52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 5 ([subpart 11](#DLM4874265))* provides rules governing counterclaims based on rules *[5.53 to 5.61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 5 ([subpart 12](#DLM4874277))* sets out requirements for replying to statements of defence. The subpart is based on *[rules 5.62 and 5.63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 5 ([subpart 13](#DLM4874287))* contains rules about service of a statement of claim, notices of proceedings, and the list of documents relied on, and is based on *[rules 5.70 to 5.73A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*[Part 6](#DLM4874292)* deals with service.
-
-*Part 6 ([subpart 1](#DLM4874293))* deals with methods and proof of service. It is based on *[rules 6.1 to 6.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 6 ([subpart 2](#DLM4874307))* deals with service on corporations, parties, attorneys, and agents. It is based on *[rules 6.12 to 6.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 6 ([subpart 3](#DLM4874326))* deals with service outside of New Zealand. It is based on *[rules 6.27 to 6.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*[Part 7](#DLM6128443)* deals with case management.
-
-*[Rule 7.1](#DLM6124923)* deals with the purpose of case management and is based on *[rules 7.1(1) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*[Rule 7.2](#DLM6119980)* provides for a first case management conference for all proceedings (other than certain undefended proceedings). The rule sets out the agenda for the conference and deals with requirements of the parties to file joint or separate memoranda before the conference. *[Rule 7.2](#DLM6119980)* is based on [rule 7.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
-
-*[Rule 7.3](#DLM6119966)* provides for judicial settlement conferences. The purpose of a judicial settlement conference is to give the parties to the proceeding an opportunity to negotiate a settlement of the claim or any issue. *Rule 7.3* sets out the procedures for judicial settlement conferences and provides for discontinuance of proceedings following settlement.
-
-*[Rule 7.4](#DLM6119971)* provides for a mandatory second case management conference unless otherwise ordered by a Judge, the date of which must be fixed by a Registrar no later than 10 working days after a judicial settlement conference held under *[rule 7.3](#DLM6119966)* that does not result in settlement. The agenda for the second case management conference differs from that of the first and is set out in *[Part B](#DLM6119974) of Schedule 3*.
-
-*[Rule 7.5](#DLM6119613)* provides for additional case management conferences if ordered by a Judge or if there is a transfer of proceedings from the District Court to the High Court. The remainder of *Part 7 ([subpart 1](#DLM6128453))* (*[rules 7.6 to 7.11](#DLM6121111)*) is based on *[rules 7.7 to 7.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 7 ([subpart 2](#DLM4980713))* deals with interlocutory applications and interlocutory orders and is based on *[rules 7.19 to 7.48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [7.50(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [7.51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), and [7.52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 7 ([subpart 3](#DLM4980751))*, which relates to interim relief by making an application for an interlocutory injunction, is based on *[rules 7.53 to 7.58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 7 ([subpart 4](#DLM4980758))* provides rules of general application to receivers appointed by order of the court. This subpart is based on *[rules 7.59 to 7.67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 7 ([subpart 5](#DLM4980768))* sets out rules regarding applications for and orders for interim payments. An interim payment is a payment or account of any damages, debt, or other sum (excluding costs) that the defendant in a proceeding may be held liable to pay to, or for the benefit of, the plaintiff in that proceeding. *[Subpart 5](#DLM4980768)* is based on *[rules 7.68 to 7.76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 7 ([subpart 6](#DLM4980779))* deals with the amendment of pleadings and is based on *[rule 7.77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 7 ([subpart 7](#DLM4980781))* makes provision for the recovery of specific property subject to lien and is based on *[rule 7.78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 7 ([subpart 8](#DLM4980783))* provides for arbitration under the [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md#DLM403276) by consent of the parties. The subpart is based on *[rule 7.80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*[Part 8](#DLM4874437)* deals with Discovery, inspection, and interrogatories requirements for simplified and full trials.
-
-*Part 8 ([subpart 1](#DLM4874439))* deals with discovery and inspection and is based on *[rules 8.1 to 8.33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 8 ([subpart 2](#DLM4874514))* deals with interrogatories and is based on *[rules 8.34 to 8.46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 8 ([subpart 3](#DLM4874542))* sets out a procedure enabling parties to require other parties to admit facts for the purposes of the proceeding. This subpart is based on *[rules 8.47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [8.48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*[Part 9](#DLM4874548)* deals with the admission of evidence.
-
-*Part 9 ([subpart 1](#DLM4896088))* deals with briefs of evidence, oral evidence directions, common bundles, and chronologies. The subpart is based on *[rules 9.1 to 9.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 9 ([subpart 2](#DLM4874570))* deals with evidence by depositions. This subpart is based on *[rules 9.17 to 9.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 9 ([subpart 3](#DLM4874590))* deals with the inspection and testing of property. This subpart is based on *[rules 9.34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [9.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 9 ([subpart 4](#DLM4874594))* deals with court experts. This subpart is based on *[rules 9.36 to 9.46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 9 ([subpart 5](#DLM4874608))* relates to the preservation of evidence. It is based on *[rules 9.47 to 9.50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 9 ([subpart 6](#DLM4874613))* relates to the giving of evidence at trial. It is based on *[rules 9.51 to 9.57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 9 ([subpart 7](#DLM4874622))* relates to the giving of evidence in trans-Tasman proceedings. It is based on *[rules 9.58 to 9.65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), and [9.67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 9 ([subpart 8](#DLM4874634))* sets out the procedures that apply when evidence is given by affidavit. It is based on *[rules 9.68 to 9.89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*[Part 10](#DLM6115720)* deals with the conduct of trials.
-
-*Part 10 ([subpart 1](#DLM6129101))* preserves the 3 modes of trial introduced by the [2009 rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md). These are the short trial, the simplified trial, and the full trial. Subpart 1 is based on *[rules 2.40 to 2.54](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)* of the 2009 rules, although there are some changes.
-
-*Part 10 ([subpart 2](#DLM4890220))* deals with the place of trial and is based on [rule 10.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
-
-*Part 10 ([subpart 3](#DLM4890222))* relates to adjournments and methods of trial and is based on *[rules 10.2 to 10.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 10 ([subpart 4](#DLM4890233))*, which relates to the consolidation of proceedings, is based on *[rules 10.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [10.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 10 ([subpart 5](#DLM4890236))* deals with the separate decision of questions and is based on *[rules 10.14 to 10.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 10 ([subpart 6](#DLM4890246))*, which deals with the appointment by the Solicitor-General of counsel to assist the court, is based on *[rule 10.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*[Part 11](#DLM4890248)* relates to judgments.
-
-*Part 11 ([subpart 1](#DLM4890249))*, which sets out general provisions, is based on *[rules 11.1 to 11.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 11 ([subpart 2](#DLM4890267))*, which relates to sealing and notification of judgments, is based on *[rules 11.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [11.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [11.13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), and [11.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 11 ([subpart 3](#DLM4890278))*, which provides for giving effect to judgments, is based on *[rules 11.20 to 11.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 11 ([subpart 4](#DLM6129112))* relates to retrials.
-
-*[Part 12](#DLM4890288)*, which provides for summary judgment, is based on *[rules 12.1 to 12.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*[Part 13](#DLM4915600)*, which relates to summary proceedings for the recovery of land, is based on *[rules 13.1 to 13.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*[Part 14](#DLM4908700)*, which relates to costs, is based on *[rules 4.1 to 4.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)* of the 2009 rules and *[rules 14.1 to 14.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*[Part 15](#DLM4890352)* relates to the disposal of proceedings other than by trial.
-
-*Part 15 ([subpart 1](#DLM4890353))*, which provides for the dismissal or stay of proceedings without trial, is based on *[rules 15.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and 15.2* of the High Court Rules.
-
-*Part 15 ([subpart 2](#DLM4896107))*, which relates to judgment by default, is based on *[rules 15.3 to 15.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Rule 15 ([subpart 3](#DLM4890369))*, which provides for judgment on admission, is based on *[rules 15.15 to 15.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 15 ([subpart 4](#DLM4890373))*, which relates to the discontinuance of proceedings, is based on *[rules 15.18 to 15.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*[Part 16](#DLM4890384)*, which relates to orders for accounts and inquiries, is based on *[rules 16.1 to 16.34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules and *[rules 3.77](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) and [3.78](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)* of the 2009 rules (which implement the requirements of [sections 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and [62A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947).
-
-*[Parts 17](#DLM6119659) and [18](#DLM6119661)*, which relate to appeals to the High Court and appeals to the District Court respectively, are modelled on *[rules 13.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) and [13.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)* of the 2009 rules and [Part 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
-
-*[Part 19](#DLM6117472)*, which relates to enforcement, replicates *[Part 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)* of the 2009 rules (as replaced by the [District Courts (Civil Enforcement) Amendment Rules 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md)).
-
-*[Part 20](#DLM4909110)* deals with applications in equity and under statutes.
-
-*Part 20 ([subpart 1](#DLM4909111))*, which provides for special cases, is based on *[rules 5.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) and [5.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)* of the 2009 rules and *[rules 18.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [18.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [18.5(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), and [18.6 to 18.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 20 ([subpart 2](#DLM6119663))* relates to originating applications made under a list of enactments conferring specific jurisdictions on the District Court. *Subpart 2* is based on *[rules 6.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), [6.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), and [6.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)* of the 2009 rules, and *[rules 19.8 to 19.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*Part 20 ([subpart 3](#DLM6129129))* makes specific provision for proceedings under the [Harassment Act 1997](../../../act/public/1997/92-harassment-act-1997.md#DLM417077) and is based on *[rules 7.1 to 7.41](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)* of the 2009 rules.
-
-*Part 20 ([subpart 4](#DLM6129131))* relates to proceedings under [subpart 6](../../../act/public/2002/84-local-government-act-2002.md#DLM173858) of Part 8 of the Local Government Act 2002. This subpart is based on *[rules 8.1 to 8.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)* of the 2009 rules.
-
-*Part 20 ([subpart 5](#DLM6129133))*, which relates to proceedings under the [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163058), is based on *[rules 9.1 to 9.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)* of the 2009 rules.
-
-*Part 20 ([subpart 6](#DLM6129135))* provides special rules for proceedings in admiralty and is based on *[rules 10.1 to 10.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)* of the 2009 rules.
-
-*Part 20 ([subpart 7](#DLM6129137))* relates to the entry of an award as a judgment order under [article 35](../../../act/public/1996/99-arbitration-act-1996.md#DLM405760) of Schedule 1 of the Arbitration Act 1996. This subpart is based on *[rules 11.1 to 11.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)* of the 2009 rules and *[rules 26.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [26.20 to 26.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)* of the High Court Rules.
-
-*[Part 21](#DLM6129139)* carries over the penal and disciplinary provisions in [Part 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the 2009 rules.
-
-*[Part 22](#DLM6129141)* revokes the [2009 rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md).
-
-*[Schedule 1](#DLM6115744)* sets out a number of transitional and savings provisions that affect the conduct of proceedings underway when these rules come into force 1 July 2014.
-
-*[Clause 1](#DLM6125808)* of *Schedule 1* sets out the position of proceedings that, as at the commencement of these rules (1 July 2014), have been started by filing a notice of claim, where no statement of claim or originating application has been filed under the [2009 rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) and no decision has been made under *[rule 2.40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)* of those rules as to whether a short trial is to be allocated. In these circumstances, the proceeding continues under the 2009 rules unless or until a decision would be required under rule 2.40 of those rules. If that point is reached, a first case management conference under *[rule 7.2](#DLM6119980)* of these rules must instead be held, and thereafter the proceeding is subject to these rules instead of the 2009 rules.
-
-*[Clause 2](#DLM6129145)* of *Schedule 1* requires most other proceedings in progress immediately before the commencement of these rules (1 July 2014) to be allocated a first case management conference under these rules, unless the proceeding has already been allocated a mode of trial or has been subject to a judicial settlement conference.
-
-*[Clause 3](#DLM6125810)* of *Schedule 1* provides for applications for summary judgment under the [2009 rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) to continue to be subject to those rules until the summary judgment application is finally decided. If the application for summary judgment is dismissed, a first case management conference under these rules must be held, and the proceeding must subsequently be dealt with under these rules.
-
-*[Clause 4](#DLM6129148)* of *Schedule 1* modifies the application of these rules to a first case management conference held in respect of a proceeding begun before the commencement of these rules.
-
-*[Clause 5](#DLM6125812)* of *Schedule 1* relates to the situation where a court or Registrar has decided not to allocate a short trial under [rule 2.40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the 2009 rules but has instead decided to order a judicial settlement conference. In these circumstances, the judicial settlement conference is convened under these rules and the proceeding must subsequently be dealt with under these rules.
-
-*[Clause 6](#DLM6129151)* of *Schedule 1* deals with the situation where a judicial settlement conference has been convened under the [2009 rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) but no simplified or full trial has been allocated before the commencement of these rules. In this situation, a second case management conference must be held under these rules and the proceeding must subsequently be dealt with under these rules.
-
-*[Clause 7](#DLM6129153)* of *Schedule 1* provides that certain proceedings transferred from the High Court to a District Court are to continue to be dealt with under the [2009 rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md).
-
-*[Clause 8](#DLM6129155)* of *Schedule 1* provides that an interlocutory application made under the [2009 rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) continues to be dealt with under the 2009 rules after the commencement of these rules (1 July 2014).
-
-*[Clause 9](#DLM6129157)* of *Schedule 1* provides that a proceeding that has been allocated a short trial, simplified trial, or full trial before the commencement of these rules (1 July 2014) continues to be dealt with under the [2009 rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md).
-
-*[Clause 10](#DLM6129159)* of *Schedule 1* provides that an appeal brought under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the 2009 rules before the commencement of these rules (1 July 2014) continues to be subject to the [2009 rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) until final judgment is given.
-
-*[Clause 11](#DLM6129161)* of *Schedule 1* provides that any proceeding in which a final judgment has been given is subject in all respects to these rules.
-
-*[Clause 12](#DLM6129163)* of *Schedule 1* provides that except as otherwise provided in *[Schedule 1](#DLM6115744)* a proceeding commenced under the [2009 rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) is subject to these rules.
-
-*[Clause 13](#DLM6129165)* of *Schedule 1* gives a power to apply for directions as to applicable rules and for a court to vary the application of the transitional provisions to a particular proceeding.
-
-*[Clause 14](#DLM6129167)* of *Schedule 1* is a transitional provision providing that until the District Courts become a unified court like the High Court a reference to the District Court or a registry of the District Court must be read as a reference to a District Court or the appropriate District Court, as the case requires.
-
-*[Clauses 15](#DLM6129169) and [16](#DLM6129171)* of *Schedule 1* set out a similar rule in respect of the Family Courts and the Youth Courts.
-
-*[Clause 17](#DLM6129173)* is a transitional provision relating to time allocations.
-
-*[Schedule 2](#DLM6115733)* sets out forms to be used.
-
-*[Schedule 3](#DLM6129176)* sets out matters to be considered at the first and second and any subsequent case management conferences.
-
-*[Schedule 4](#DLM6122255)* sets out time allocations (for the purpose of calculating costs).
-
-*[Schedule 5](#DLM6122259)* prescribes appropriate recovery rates for category 1, 2, and 3 proceedings.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 29 May 2014.
 
-These rules are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the District Courts Rules 2014 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[District Courts Amendment Rules 2014](347-district-courts-amendment-rules-2014.md#DLM6312377) (LI 2014/347)
