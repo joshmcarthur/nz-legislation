@@ -9,11 +9,19 @@ assent: "2013-11-27"
 
 # Building Amendment Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/100-building-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/100-building-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/100-building-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/100/en/2013-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/100-building-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/100-building-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/100-building-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/100/en/2015-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2015
 
 **Assent:** 27 November 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -30,6 +38,12 @@ This Act is the Building Amendment Act 2013.
 (1) Except for [sections 4(4)](#DLM3957243), [5(3)](#DLM3957258), [20](#DLM4818922), [48](#DLM5739201), [56 to 60](#DLM3957621), [66](#DLM3957676), and [67(3)](#DLM3957677), this Act comes into force on the day after the date on which it receives the Royal assent.
 
 (2) [Sections 4(4)](#DLM3957243), [5(3)](#DLM3957258), [20](#DLM4818922), [48](#DLM5739201), [56 to 60](#DLM3957621), [66](#DLM3957676), and [67(3)](#DLM3957677) come into force on a date appointed by the Governor-General by Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): sections 4(4), 5(3), 20, 48, 56 to 60, 66, and 67(3) brought into force, on 1 January 2015, by the [Building Amendment Act 2013 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/360-building-amendment-act-2013-commencement-order-2014.md#DLM6315341) (LI 2014/360).
+
+</details>
 
 <a id="DLM3957241"></a>
 
@@ -1835,18 +1849,20 @@ Any compliance document as defined by [section 7](../2004/72-building-act-2004.m
 >
 > The removal of any of the structures referred to in clauses 39 to 42, whether or not the design of the structure has been carried out or reviewed by a chartered professional engineer.
 
-**Legislative history**
+**Reprints notes**
 
-2011-09-06 Introduction (Bill 322–1)
+### 1 General
 
-2012-05-01 First reading and referral to Local Government and Environment Committee
+This is a reprint of the Building Amendment Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2012-10-26 Reported from Local Government and Environment Committee (Bill 322–2)
+### 2 Legal status
 
-2013-07-02 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2013-11-19 Committee of the whole House, third reading
+### 3 Editorial and format changes
 
-2013-11-27 Royal assent
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+### 4 Amendments incorporated in this reprint
+
+[Building Amendment Act 2013 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/360-building-amendment-act-2013-commencement-order-2014.md#DLM6315341) (LI 2014/360)
