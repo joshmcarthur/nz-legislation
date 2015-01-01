@@ -10,9 +10,9 @@ gazetted: "2012-08-09"
 
 # Student Allowances Amendment Regulations (No 2) 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/212-student-allowances-amendment-regulations-no-2-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/212-student-allowances-amendment-regulations-no-2-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/212-student-allowances-amendment-regulations-no-2-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/212/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/212-student-allowances-amendment-regulations-no-2-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/212-student-allowances-amendment-regulations-no-2-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/212-student-allowances-amendment-regulations-no-2-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/212/en/2015-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 1 January 2015
 
 Jerry Mateparae, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 6th day of August 2012
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -187,7 +187,7 @@ Revoke [regulations 21](../1998/277-student-allowances-regulations-1998.md#DLM26
 
 <details><summary>Amendment history</summary>
 
-- Regulation 11: revoked, on 1 January 2014, by [regulation 11(3)](#DLM4633929) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
+- Regulation 11: revoked, on 1 January 2014, by [regulation 11(3)](#DLM4633929).
 
 </details>
 
@@ -197,18 +197,17 @@ Revoke [regulations 21](../1998/277-student-allowances-regulations-1998.md#DLM26
 
 #### 12 Continuation of certain approvals given in respect of part-time courses
 
-(1) This regulation applies to a student who, before 31 December 2012, had an allowance granted by reason of an approval given under [regulation 12(2)](../1998/277-student-allowances-regulations-1998.md#DLM260337) of the principal regulations (as in force immediately before the commencement of [regulation 8](#DLM4633926) of these regulations) on the ground set out in regulation 12(2)(a)(iii) (as so in force).
-
-(2) An allowance may, before 1 January 2015, be paid to the student on the basis of the approval if,—
-
-- (a) during the year ending 31 December 2013 and the year ending 31 December 2014, the student is enrolled in a course that is less than a full-time course; and
-- (b) the student otherwise qualifies for an allowance continued by [regulation 3(a) to (c)](../1998/277-student-allowances-regulations-1998.md#DLM259987).
-
-(3) This regulation is revoked on 1 January 2015.
-
 2015-01-01
 
 [Student Allowances Amendment Regulations (No 2) 2012](#DLM4633900)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12: revoked, on 1 January 2015, by [regulation 12(3)](#DLM4633930).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM4633931"></a>
 
@@ -236,7 +235,7 @@ This is a reprint of the Student Allowances Amendment Regulations (No 2) 2012 th
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -244,4 +243,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212): [regulation 11(3)](#DLM4633929)
+Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212): [regulations 11(3)](#DLM4633929), [12(3)](#DLM4633930)
