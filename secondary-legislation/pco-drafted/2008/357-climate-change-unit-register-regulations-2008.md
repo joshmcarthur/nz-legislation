@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Unit Register) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2015-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 January 2015
 
 Anand Satyanand, Governor-General
 
@@ -93,8 +93,6 @@ In these regulations, unless the context otherwise requires,—
 
 **Registrar** means the Registrar appointed under [section 11](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM159532) of the Act
 
-**registry user name** means a unique identifier personal to an individual and obtained via the Registry's Internet site
-
 **unit register** means the register specified in [section 18](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM159540) of the Act.
 
 <details><summary>Amendment history</summary>
@@ -105,6 +103,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **qualified person** paragraph (b): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 3 **qualified person** paragraph (ba): inserted, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Regulation 3 **qualified person** paragraph (c)(ii)(F): amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Regulation 3 **registry user name**: revoked, on 1 January 2015, by [regulation 4](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6283201) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
 
 </details>
 
@@ -129,7 +128,7 @@ In these regulations, unless the context otherwise requires,—
   - (iv) postal address; and
   - (v) telephone number; and
   - (vi) email address; and
-  - (vii) New Zealand registration number, if the proposed account holder is a New Zealand entity or overseas company registered in New Zealand; and
+  - (vii) New Zealand business number (NZBN), if the proposed account holder is a New Zealand entity or overseas company registered in New Zealand; and
   - (viii) Australian registration number, if the proposed account holder—
     - (A) is an Australian company registered in Australia; and
     - (B) is not registered in New Zealand.
@@ -141,6 +140,12 @@ In these regulations, unless the context otherwise requires,—
 - (a) the proposed account holder authorises the opening of a holding account in the name of the proposed account holder; and
 - (b) the proposed account holder is a qualified person; and
 - (c) the information provided by the applicant is true and accurate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(2)(b)(vii): amended, on 1 January 2015, by [regulation 5](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6283203) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
+
+</details>
 
 <a id="DLM1634235"></a>
 
@@ -413,9 +418,9 @@ To be a primary representative, a person must be—
 (1) An account holder or proposed account holder—
 
 - (a) who is an individual—
-  - (i) may appoint at least 1 but no more than 5 primary representatives (including the account holder if the account holder elects to operate the holding account) to operate the holding account on the account holder's behalf; but
-  - (ii) must, at all times, have at least 1 person who is authorised to operate the account holder's account (which person may be either the holding account holder or a primary representative):
-- (b) that is not an individual must appoint at least 1 but no more than 5 primary representatives to operate the holding account on the account holder's behalf.
+  - (i) may appoint 1 or more primary representatives to operate the holding account on the account holder’s behalf; and
+  - (ii) must ensure that, at all times, at least 1 person is authorised to operate the holding account (being the account holder or a primary representative):
+- (b) that is not an individual must appoint at least 1 primary representative to operate the holding account on the account holder's behalf.
 
 (2) An account holder or a proposed account holder may appoint a primary representative by submitting a request to appoint a primary representative via the Registry's Internet site.
 
@@ -425,12 +430,12 @@ To be a primary representative, a person must be—
 - (b) the account number (if any); and
 - (c) the primary representative's—
   - (i) full legal name; and
-  - (ii) registry user name; and
+  - (ii) *\[Revoked\]*
   - (iii) physical address for service in New Zealand; and
   - (iv) postal address; and
   - (v) telephone number; and
-  - (vi) email address; and
-  - (vii) if there are already 5 primary representatives in respect of the account holder's holding account, the full legal name and registry user name of the primary representative who is to be replaced.
+  - (vi) email address.
+  - (vii) *\[Revoked\]*
 
 (4) The Registrar may not register the appointment of a primary representative unless the Registrar has received a declaration signed by the account holder or the proposed account holder that contains a statement that—
 
@@ -446,9 +451,11 @@ To be a primary representative, a person must be—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 15(1)(a)(i): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Regulation 15(1)(b): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Regulation 15(3)(c)(vii): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 15(1)(a): replaced, on 1 January 2015, by [regulation 7(1)](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6283204) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
+- Regulation 15(1)(b): amended, on 1 January 2015, by [regulation 7(2)](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6283204) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
+- Regulation 15(3)(c)(ii): revoked, on 1 January 2015, by [regulation 7(3)](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6283204) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
+- Regulation 15(3)(c)(vi): amended, on 1 January 2015, by [regulation 7(4)](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6283204) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
+- Regulation 15(3)(c)(vii): revoked, on 1 January 2015, by [regulation 7(3)](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6283204) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
 
 </details>
 
@@ -468,9 +475,15 @@ The Registrar may require an account holder or proposed account holder to provid
 
 - (a) the name of the holding account; and
 - (b) the account number; and
-- (c) the primary representative's full legal name and registry user name.
+- (c) the primary representative's full legal name.
 
 (3) The Registrar may not register the removal of a primary representative unless the Registrar has received a declaration signed by the account holder that contains a statement confirming that the account holder authorises the removal of the primary representative identified in the removal request.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(2)(c): amended, on 1 January 2015, by [regulation 8](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6283205) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
+
+</details>
 
 ### Possession of units for purposes of Personal Property Securities Act 1999
 
@@ -488,24 +501,34 @@ The Registrar may require an account holder or proposed account holder to provid
 - (b) the account number; and
 - (c) the third party's—
   - (i) full legal name; and
-  - (ii) registry user name or, if the third party does not have a registry user name, the full legal name and registry user name of the third party's representative; and
+  - (ii) *\[Revoked\]*
   - (iii) physical address for service in New Zealand; and
   - (iv) postal address; and
   - (v) telephone number; and
-  - (vi) email address.
+  - (vi) email address; and
+- (d) if the third party has a representative, the representative’s full legal name.
 
 (4) Before the Registrar may record the third party's name as a person in possession of units in an account holder's holding account, the account holder must consent to the recording of the third party's name.
 
-(5) The account holder may consent to the recording of the third party's name via the Registry's Internet site by confirming the third party's—
+(5) The account holder may consent to the recording of the third party’s name via the Registry’s Internet site by confirming—
 
-- (a) full legal name; and
-- (b) registry user name or, if the third party does not have a registry user name, the full legal name and registry user name of the third party's representative.
+- (a) the third party’s full legal name; and
+- (b) if the third party has a representative, the representative’s full legal name.
 
 (6) If the third party's name is recorded, the Registrar must send an email to the third party and to the account holder that gives notice of the record.
 
 (7) If the name of a third party is recorded by way of a request made under this regulation, the Registrar may not remove the name without the consent of that third party.
 
 (8) If a name of a third party is not recorded by way of a request under this regulation, the Registrar must, for the purposes of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599), record the account holder as the person in possession of the units in the account holder's holding account.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(3)(c)(ii): revoked, on 1 January 2015, by [regulation 9(1)](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6283206) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
+- Regulation 18(3)(c)(vi): amended, on 1 January 2015, by [regulation 9(2)](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6283206) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
+- Regulation 18(3)(d): inserted, on 1 January 2015, by [regulation 9(3)](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6283206) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
+- Regulation 18(5): replaced, on 1 January 2015, by [regulation 9(4)](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6283206) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
+
+</details>
 
 <a id="DLM1634244"></a>
 
@@ -624,6 +647,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Climate Change (Unit Register) Amendment Regulations 2014](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6282800) (LI 2014/364)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
