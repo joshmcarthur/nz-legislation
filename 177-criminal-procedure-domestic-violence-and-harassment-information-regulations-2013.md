@@ -1,5 +1,5 @@
 ---
-title: "Criminal Procedure (Domestic Violence and Harassment Information) Regulations 2013"
+title: "Criminal Procedure (Transfer of Information) Regulations 2013"
 work: "secondary-legislation/pco-drafted/2013/177"
 number: "SR 2013/177"
 made: "2013-05-20"
@@ -8,9 +8,13 @@ gazetted: "2013-05-23"
 
 <a id="DLM5189536"></a>
 
-# Criminal Procedure (Domestic Violence and Harassment Information) Regulations 2013
+# Criminal Procedure (Transfer of Information) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/177/en/2013-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/177/en/2015-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2015
+
+**Former title:** Criminal Procedure (Domestic Violence and Harassment Information) Regulations 2013
 
 Jerry Mateparae, Governor-General
 
@@ -20,6 +24,18 @@ At Wellington this 20th day of May 2013
 
 Present:<br>His Excellency the Governor-General in Council
 
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation name: amended, on 1 January 2015, by [regulation 4(2)](../2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md#DLM6312208) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2014 (LI 2014/345).
+
+</details>
+
 Pursuant to [section 387](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360606) of the Criminal Procedure Act 2011, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
@@ -28,7 +44,13 @@ Pursuant to [section 387](../../../act/public/2011/81-criminal-procedure-act-201
 
 #### 1 Title
 
-These regulations are the Criminal Procedure (Domestic Violence and Harassment Information) Regulations 2013.
+These regulations are the Criminal Procedure (Transfer of Information) Regulations 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1 heading: amended, on 1 January 2015, by [regulation 4(2)](../2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md#DLM6312208) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2014 (LI 2014/345).
+
+</details>
 
 <a id="DLM5189541"></a>
 
@@ -43,6 +65,8 @@ These regulations come into force on 1 July 2013.
 (1) In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902)
+
+**case management system** means the common electronic database used by the courts for data storage and records management
 
 **domestic violence** has the same meaning as in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
 
@@ -61,28 +85,52 @@ These regulations come into force on 1 July 2013.
   - (ii) is committed against a person for whose protection the restraining order was made or has been applied for, as the case may be; and
   - (iii) consists of or includes a specified act within the meaning of [section 4](../../../act/public/1997/92-harassment-act-1997.md#DLM417726) of the Harassment Act 1997
 
+**non-contact order** has the meaning given to it by [section 4](../../../act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5228058) of the Victims’ Orders Against Violent Offenders Act 2014
+
 **protection order** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, and includes any order that is deemed, by [section 133(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act, to be a protection order
 
 **relevant court**,—
 
 - (a) in relation to an offence against [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 or a domestic violence offence, means the court that made a protection order against the person convicted of the offence, and includes a court in which an application for a protection order against the offender is pending:
 - (b) in relation to an offence against [section 25](../../../act/public/1997/92-harassment-act-1997.md#DLM417765) of the Harassment Act 1997 or an harassment offence, means the court that made a restraining order against the person convicted of the offence, and includes a court in which an application for a restraining order against the offender is pending
+- (c) in relation to an offence against [section 24](../../../act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5230707) of the Victims’ Orders Against Violent Offenders Act 2014, means the court that made a non-contact order or direction against the person convicted of the offence
 
-**restraining order** has the same meaning as in [section 2](../../../act/public/1997/92-harassment-act-1997.md#DLM417085) of the Harassment Act 1997.
+**restraining order** has the same meaning as in [section 2](../../../act/public/1997/92-harassment-act-1997.md#DLM417085) of the Harassment Act 1997
+
+**violent offence** has the meaning given to serious violent offence by [section 86A](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023002) of the Sentencing Act 2002.
 
 (2) Any term that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **case management system**: inserted, on 1 January 2015, by [regulation 5(2)](../2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md#DLM6312209) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2014 (LI 2014/345).
+- Regulation 3(1) **non-contact order**: inserted, on 1 January 2015, by [regulation 5(2)](../2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md#DLM6312209) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2014 (LI 2014/345).
+- Regulation 3(1) **relevant court** paragraph (c): inserted, on 1 January 2015, by [regulation 5(1)](../2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md#DLM6312209) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2014 (LI 2014/345).
+- Regulation 3(1) **violent offence**: inserted, on 1 January 2015, by [regulation 5(2)](../2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md#DLM6312209) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2014 (LI 2014/345).
+
+</details>
+
 <a id="DLM5189523"></a>
 
-#### 4 Transmission of entry in permanent court record relating to breach of protection order or restraining order
+#### 4 Transmission of entry in permanent court record relating to breach of protection order, restraining order, or non-contact order
 
 (1) If a defendant is convicted of an offence against [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, the Registrar of the court in which that conviction is entered must, without delay, forward a certified copy of the entry in the permanent court record relating to that conviction to the Registrar of the relevant court.
 
 (2) If a defendant is convicted of an offence against [section 25](../../../act/public/1997/92-harassment-act-1997.md#DLM417765) of the Harassment Act 1997, the Registrar of the court in which that conviction is entered must, without delay, forward a certified copy of the entry in the permanent court record relating to that conviction to the Registrar of the relevant court.
 
-(3) On receiving a copy forwarded under subclause (1) or (2), the Registrar of the relevant court must cause the copy to be placed on the file relating to the applicable proceedings.
+(2A) If a defendant is convicted of an offence against [section 24](../../../act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5230707) of the Victims’ Orders Against Violent Offenders Act 2014, the Registrar of the court in which that conviction is entered must, without delay, forward a certified copy of the entry in the permanent court record relating to that conviction to the relevant court.
+
+(3) On receiving a copy forwarded under subclause (1), (2), or (2A), the Registrar of the relevant court must cause the copy to be placed on the file relating to the applicable proceedings.
 
 SR 1958/38 [r 15Q](../1958/38-summary-proceedings-regulations-1958.md#DLM11630)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 heading: amended, on 1 January 2015, by [regulation 6(1)](../2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md#DLM6312217) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2014 (LI 2014/345).
+- Regulation 4(2A): inserted, on 1 January 2015, by [regulation 6(2)](../2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md#DLM6312217) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2014 (LI 2014/345).
+- Regulation 4(3): amended, on 1 January 2015, by [regulation 6(3)](../2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md#DLM6312217) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2014 (LI 2014/345).
+
+</details>
 
 <a id="DLM5189530"></a>
 
@@ -167,6 +215,26 @@ SR 1958/38 [r 15T](../1958/38-summary-proceedings-regulations-1958.md#DLM11639)
 
 SR 1958/38 [r 15U](../1958/38-summary-proceedings-regulations-1958.md#DLM11643)
 
+<a id="DLM6373319"></a>
+
+#### 8A Information about criminal proceedings in VOAVOA proceedings
+
+(1) In this regulation, **VOAVOA proceedings** means an application for a non-contact order that has been presented for filing at, or made to, a District Court under [section 7](../../../act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5228090) of the Victims’ Orders Against Violent Offenders Act 2014.
+
+(2) This regulation applies if the court in which VOAVOA proceedings have been presented for filing or filed, or the Registrar of that court, requires information in order to be satisfied that the person against whom the non-contact order is sought is a violent offender within the meaning of [section 5](../../../act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5228084) of the Victims’ Orders Against Violent Offenders Act 2014.
+
+(3) If this regulation applies, the Registrar of the court may—
+
+- (a) access and search the case management system for details of the person’s violent offence conviction and the sentence imposed in connection with that conviction; and
+- (b) extract from the case management system the entry or entries in the permanent court record that relate to the conviction and to the sentence and make a certified copy of any entry; and
+- (c) extract from the case management system details of the victim of the violent offence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8A: inserted, on 1 January 2015, by [regulation 7](../2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md#DLM6312218) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2014 (LI 2014/345).
+
+</details>
+
 <a id="DLM5189525"></a>
 
 #### 9 Amendments to Summary Proceedings Regulations 1958
@@ -183,18 +251,24 @@ SR 1958/38 [r 15U](../1958/38-summary-proceedings-regulations-1958.md#DLM11643)
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM5189555"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 2013, prescribe certain matters for the purposes of the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) (the **principal Act**).
-
-*[Regulations 4 to 8](#DLM5189523)* re-enact, without substantive change, existing regulations in the [Summary Proceedings Regulations 1958](../1958/38-summary-proceedings-regulations-1958.md#DLM11295). The regulations provide for the transfer of information about certain offences from courts exercising criminal jurisdiction to Family Courts and District Courts for the purposes of proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) and the [Harassment Act 1997](../../../act/public/1997/92-harassment-act-1997.md#DLM417077). *[Regulation 9](#DLM5189525)* revokes those existing regulations (and the associated definitions) that are being re-enacted in these regulations.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 23 May 2013.
 
-These regulations are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Criminal Procedure (Transfer of Information) Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Criminal Procedure (Transfer of Information) Amendment Regulations 2014](../2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md#DLM6312200) (LI 2014/345)
