@@ -10,9 +10,9 @@ gazetted: "2002-12-05"
 
 # Chartered Professional Engineers of New Zealand Rules (No 2) 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/389/en/2014-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/389/en/2015-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2014
+**Version as at:** 1 January 2015
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -1469,64 +1469,62 @@ An assessment form for an applicant for registration or candidate for continued 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: replaced, on 1 January 2012, by [rule 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Schedule 2: replaced, on 1 January 2015, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/312-chartered-professional-engineers-of-new-zealand-amendment-rules-2014.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2014 (LI 2014/312).
 
 </details>
 
-<a id="DLM4235754"></a>
+<a id="DLM6370300"></a>
 
 ##### Initial registration
 
-| **Charge or rebate** | **Amount (excl GST)($)** |
+| **Charge or rebate** | **Amount ($) (excl GST)** |
 | --- | --- |
-| Registration application charge | 3,120 |
+| Registration application charge | 3,253 |
 | *less any of the following rebates that apply:* |  |
 | if there is no engineering knowledge assessment | 1,175 |
-| if there is no interactive assessment | 850 |
-| for each assessor (if any) who is not remunerated for an assessment during which there is an interactive assessment | 625 |
-| for each assessor (if any) who is not remunerated for an assessment during which there is no interactive assessment | 330 |
-| for applicants exempted under rule 9(2) from having to provide certain information, if the assessment panel uses only a single interactive assessment | 350 |
+| if there is no interactive assessment | 270 |
+| for each assessor (if any) who is not remunerated for an assessment during which there is an interactive assessment | 513 |
+| for each assessor (if any) who is not remunerated for an assessment during which there is no interactive assessment | 378 |
+| for applicants excused under [rule 9(2)](#DLM172055) from having to provide certain information, if the assessment panel uses only a single interactive assessment | 350 |
 
-<a id="DLM4235756"></a>
+<a id="DLM6370302"></a>
 
 ##### Registration certificates
 
-| **Charge** | **Amount (excl GST)($)** |
+|  |  |
 | --- | --- |
+| **Charge** | **Amount ($) (excl GST)** |
 | Registration certificate charge for a certificate issued for 1 year commencing 1 January | 460 |
-| Registration certificate charge for each calendar month, or part of a calendar month, for which a certificate is issued if issued for less than 1 year | 30 |
+| Registration certificate charge for each calendar month, or part of a calendar month, for which a certificate is issued, if issued for less than 1 year | 40 |
 
-<a id="DLM4235758"></a>
+<a id="DLM6370304"></a>
 
 ##### Continued registration
 
-| **Charge or rebate** | **Amount (excl GST)($)** |
+|  |  |
 | --- | --- |
-| Further interactive assessment charge | 850 |
+| **Charge or rebate** | **Amount ($) (excl GST)** |
+| Further interactive assessment charge | 640 |
 | *less the following rebate if it applies:* |  |
-| for each assessor (if any) who is not remunerated for the further interactive assessment | 330 |
+| for each assessor (if any) who is not remunerated for the further interactive assessment | 225 |
 
-<a id="DLM4235760"></a>
+<a id="DLM6370306"></a>
 
 ##### Review of registration decision procedures
 
-| **Charge** | **Amount (excl GST)($)** |
+|  |  |
 | --- | --- |
+| **Charge** | **Amount ($) (excl GST)** |
 | Charge for review of decision procedures | 1,000 |
 
-<a id="DLM4235762"></a>
+<a id="DLM6370308"></a>
 
 ##### Voluntary abeyance
 
-| **Charge** | **Amount (excl GST)($)** |
+|  |  |
 | --- | --- |
-| Charge for each 12-month period of abeyance | 220 |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2: amended, on 26 September 2014, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/312-chartered-professional-engineers-of-new-zealand-amendment-rules-2014.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2014 (LI 2014/312).
-
-</details>
+| **Charge** | **Amount ($) (excl GST)** |
+| Charge for each 12-month period of abeyance | 289 |
 
 Dated at Wellington this 3rd day of December 2002.
 
