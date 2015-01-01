@@ -10,9 +10,9 @@ gazetted: "2010-07-08"
 
 # Climate Change (Eligible Industrial Activities) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2014-04-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2015-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 April 2014
+**Version as at:** 1 January 2015
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -724,12 +724,12 @@ The allocation factor for electricity used to determine—
 |  |  |  | Product B: 0.1190 |  |
 |  |  |  |  | Product C: 0.2800 |
 |  |  |  |  | Product D: 0.1630 |
-| Production of burnt lime |  | High |  | 1.4674 |
+| Production of burnt lime |  | High |  | 1.4115 |
 | Production of carbamide (urea) |  | High |  | 1.6245 |
 | Production of cartonboard |  | High |  | Product A: 1.1783 |
 |  |  |  |  | Product B: 0.4784 |
 |  |  |  |  | Product C: 0.3377 |
-| Production of caustic soda |  | High |  | 1.6585 |
+| Production of caustic soda |  | High |  | 1.5926 |
 | Production of cementitious products |  | High |  | Product A: 0.9615 |
 |  |  |  | Product B: 0.0234 |  |
 | Production of clay bricks and field tiles |  | Moderate |  | Product A: 0.2264 |
@@ -758,6 +758,13 @@ The allocation factor for electricity used to determine—
 | Production of tissue paper |  | Moderate |  | Product A: 1.2176 |
 |  |  |  |  | Product B: 0.7896 |
 | Production of whey powder |  | Moderate |  | 0.8526 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 1 January 2015, by [regulation 4(1)](../2014/368-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2014.md#DLM6313408) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2014 (LI 2014/368).
+- Schedule: amended, on 1 January 2015, by [regulation 4(2)](../2014/368-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2014.md#DLM6313408) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2014 (LI 2014/368).
+
+</details>
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -814,6 +821,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2014](../2014/368-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2014.md#DLM6313400) (LI 2014/368)
 
 [Climate Change (Eligible Industrial Activities) Amendment Regulations 2014](../2014/124-climate-change-eligible-industrial-activities-amendment-regulations-2014.md#DLM6025200) (LI 2014/124)
 
