@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Housing Accords and Special Housing Areas Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/72/en/2014-07-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/72/en/2015-01-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 July 2014
+**Version as at:** 8 January 2015
 
 **Assent:** 13 September 2013
 
@@ -381,6 +381,30 @@ This Act binds the Crown.
 
 2016-09-17
 
+[Housing Accords and Special Housing Areas (Wellington—New December 2015 Areas) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/306-housing-accords-and-special-housing-areas-wellingtonnew-december-2015-areas.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Auckland—New December 2015 Areas) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/305-housing-accords-and-special-housing-areas-aucklandnew-december-2015-areas-order.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Auckland—New October 2015 Areas) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/249-housing-accords-and-special-housing-areas-aucklandnew-october-2015-areas-order.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Tauranga—New October 2015 Area) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/250-housing-accords-and-special-housing-areas-tauranganew-october-2015-area-order.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
 [Housing Accords and Special Housing Areas (Auckland) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/446-housing-accords-and-special-housing-areas-auckland-order-2013.md)
 
 Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
@@ -394,6 +418,138 @@ Refer to 18(1): Every Order in Council made under section 16 is revoked on the c
 2016-09-17
 
 [Housing Accords and Special Housing Areas (Wellington) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/349-housing-accords-and-special-housing-areas-wellington-order-2014.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Auckland—New January 2015 Areas) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/10-housing-accords-and-special-housing-areas-aucklandnew-january-2015-areas-order.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Tauranga City) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/11-housing-accords-and-special-housing-areas-tauranga-city-order-2015.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Western Bay of Plenty District) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/49-housing-accords-and-special-housing-areas-western-bay-of-plenty-district-order.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Queenstown) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/136-housing-accords-and-special-housing-areas-queenstown-order-2015.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Auckland—New June 2015 Area) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/165-housing-accords-and-special-housing-areas-aucklandnew-june-2015-area-order-2015.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Tauranga—New June 2015 Areas) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/163-housing-accords-and-special-housing-areas-tauranganew-june-2015-areas-order-2015.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Wellington—New June 2015 Areas) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/164-housing-accords-and-special-housing-areas-wellingtonnew-june-2015-areas-order.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Auckland—New August 2015 Areas) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/192-housing-accords-and-special-housing-areas-aucklandnew-august-2015-areas-order.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Auckland—New February 2016 Areas) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/5-housing-accords-and-special-housing-areas-aucklandnew-february-2016-areas-order.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Nelson) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/6-housing-accords-and-special-housing-areas-nelson-order-2016.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Selwyn District) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/7-housing-accords-and-special-housing-areas-selwyn-district-order-2016.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Tauranga—New February 2016 Area) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/8-housing-accords-and-special-housing-areas-tauranganew-february-2016-area-order.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Wellington—New March 2016 Area) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/65-housing-accords-and-special-housing-areas-wellingtonnew-march-2016-area-order.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Tauranga—New March 2016 Area) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/66-housing-accords-and-special-housing-areas-tauranganew-march-2016-area-order-2016.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Auckland—New May 2016 Areas) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/92-housing-accords-and-special-housing-areas-aucklandnew-may-2016-areas-order-2016.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Tauranga—New May 2016 Areas) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/93-housing-accords-and-special-housing-areas-tauranganew-may-2016-areas-order-2016.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Wellington—New May 2016 Area) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/94-housing-accords-and-special-housing-areas-wellingtonnew-may-2016-area-order-2016.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Nelson—New May 2016 Area) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/95-housing-accords-and-special-housing-areas-nelsonnew-may-2016-area-order-2016.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Queenstown—New May 2016 Area) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/96-housing-accords-and-special-housing-areas-queenstownnew-may-2016-area-order-2016.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Queenstown—New June 2016 Areas) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/142-housing-accords-and-special-housing-areas-queenstownnew-june-2016-areas-order.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Queenstown—New July 2016 Area) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/160-housing-accords-and-special-housing-areas-queenstownnew-july-2016-area-order.md)
+
+Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+
+2016-09-17
+
+[Housing Accords and Special Housing Areas (Nelson—New July 2016 Areas) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/171-housing-accords-and-special-housing-areas-nelsonnew-july-2016-areas-order-2016.md)
 
 Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
 
@@ -1032,7 +1188,7 @@ Nothing in [sections 124](../2010/37-local-government-auckland-transitional-prov
   - (ii) [section 75(3)(c) and (4)(b)](../1991/69-resource-management-act-1991.md#DLM233681) does not apply to the extent that the relevant provisions of a proposed regional policy statement or proposed regional plan are more consistent with the purpose of this Act than a regional policy statement or a regional plan; and
 - (e) any other relevant provision of an enactment (such as the [Waitakere Ranges Heritage Area Act 2008](../../local/2008/1-waitakere-ranges-heritage-area-act-2008.md#DLM1076033)).
 
-(5) If an authorised agency determines under [section 32](../1991/69-resource-management-act-1991.md#DLM232582) that 1 or more further consents will be required, the authorised agency is not required to take any further action on the request for the plan change or variation to the proposed plan until the applications for the further consents have been lodged and accepted as complete under [section 88](../1991/69-resource-management-act-1991.md#DLM233858) of the Resource Management Act 1991 (as applied by [section 27](#DLM5204797) of this Act).
+(5) If an authorised agency determines under [section 32](#DLM5459826) that 1 or more further consents will be required, the authorised agency is not required to take any further action on the request for the plan change or variation to the proposed plan until the applications for the further consents have been lodged and accepted as complete under [section 88](../1991/69-resource-management-act-1991.md#DLM233858) of the Resource Management Act 1991 (as applied by [section 27](#DLM5204797) of this Act).
 
 (6) [Part 3](../1991/69-resource-management-act-1991.md#DLM241548) of Schedule 1 of the Resource Management Act 1991 applies to a plan change or a variation to a proposed plan requested under this subpart.
 
@@ -1558,19 +1714,25 @@ Auckland
 The district of each of the following territorial authorities:
 
 - Christchurch City Council
+- Hamilton City Council
 - Hutt City Council
 - Kapiti Coast District Council
+- Nelson City Council
 - Porirua City Council
 - Queenstown–Lakes District Council
+- Selwyn District Council
+- Tasman District Council
 - Tauranga City Council
 - Upper Hutt City Council
+- Waimakariri District Council
 - Wellington City Council
 - Western Bay of Plenty District Council
 
 <details><summary>Amendment history</summary>
 
-- Schedule: amended, on 17 July 2014, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/190-housing-accords-and-special-housing-areas-schedule-1-order-2014.md) of the Housing Accords and Special Housing Areas (Schedule 1) Order 2014 (LI 2014/190).
-- Schedule: amended, on 9 January 2014, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/493-housing-accords-and-special-housing-areas-schedule-1-order-2013.md) of the Housing Accords and Special Housing Areas (Schedule 1) Order 2013 (SR 2013/493).
+- Schedule 1: amended, on 8 January 2015, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/388-housing-accords-and-special-housing-areas-schedule-1-order-no-2-2014.md) of the Housing Accords and Special Housing Areas (Schedule 1) Order (No 2) 2014 (LI 2014/388).
+- Schedule 1: amended, on 17 July 2014, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/190-housing-accords-and-special-housing-areas-schedule-1-order-2014.md) of the Housing Accords and Special Housing Areas (Schedule 1) Order 2014 (LI 2014/190).
+- Schedule 1: amended, on 9 January 2014, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/493-housing-accords-and-special-housing-areas-schedule-1-order-2013.md) of the Housing Accords and Special Housing Areas (Schedule 1) Order 2013 (SR 2013/493).
 
 </details>
 
@@ -1700,6 +1862,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Housing Accords and Special Housing Areas (Schedule 1) Order (No 2) 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/388-housing-accords-and-special-housing-areas-schedule-1-order-no-2-2014.md) (LI 2014/388)
 
 [Housing Accords and Special Housing Areas (Schedule 1) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/190-housing-accords-and-special-housing-areas-schedule-1-order-2014.md) (LI 2014/190)
 
