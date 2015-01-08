@@ -10,7 +10,13 @@ gazetted: "2014-07-24"
 
 # Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/242-local-government-elected-members-2014-15-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/242-local-government-elected-members-2014-15-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/242-local-government-elected-members-2014-15-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/242/en/2014-07-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/242-local-government-elected-members-2014-15-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/242-local-government-elected-members-2014-15-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/242-local-government-elected-members-2014-15-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/242/en/2015-01-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 January 2015
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 Pursuant to [clause 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) of Schedule 7 of the Local Government Act 2002 and to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
@@ -387,7 +393,6 @@ This determination is deemed to have come into force on 1 July 2014.
 | Chairperson | 129,890 |
 | Deputy Chairperson/Regional Transport Committee Chairperson | 73,800 |
 | Regional Direction and Delivery Committee Chairperson | 65,600 |
-| Operations, Monitoring and Regulation Committee Chairperson | 63,550 |
 | Audit and Risk Committee Chairperson | 60,475 |
 | Public Transport Subcommittee Chairperson | 58,425 |
 | Māori Committee Chairperson | 58,425 |
@@ -524,7 +529,7 @@ This determination is deemed to have come into force on 1 July 2014.
 | --- | --- |
 | Chairperson | 144,203 |
 | Deputy Chairperson | 73,970 |
-| Committee Co-Chairperson Integrated: Catchment Management Committee (A) | 68,874 |
+| Committee Co-Chairperson Integrated: Catchment Management Committee (A) | 62,874 |
 | Committee Co-Chairperson Integrated: Catchment Management Committee (B) | 59,460 |
 | Committee Chairperson (6) | 65,435 |
 | Councillor | 56,900 |
@@ -566,6 +571,13 @@ This determination is deemed to have come into force on 1 July 2014.
 | --- |
 | **Chairperson car** |
 | N/A |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Bay of Plenty Regional Council: amended (with effect on 1 July 2014), on 8 January 2015, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/5-local-government-elected-members-2014-15-certain-local-authorities.md) of the Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 Amendment Determination 2014 (LI 2015/5).
+- Schedule 1 Waikato Regional Council: amended (with effect on 1 July 2014), on 8 January 2015, by [clause 4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/5-local-government-elected-members-2014-15-certain-local-authorities.md) of the Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 Amendment Determination 2014 (LI 2015/5).
+
+</details>
 
 <a id="DLM6205042"></a>
 
@@ -630,6 +642,7 @@ This determination is deemed to have come into force on 1 July 2014.
 | **Office** | **Annual salary ($)** |
 | --- | --- |
 | Mayor | 61,400 |
+| Acting Mayor (on and from 25 September 2014 to 28 October 2014) | 61,400 |
 | Deputy Mayor | 20,653 |
 | Councillor | 16,100 |
 
@@ -1082,7 +1095,7 @@ This determination is deemed to have come into force on 1 July 2014.
 | --- | --- |
 | Mayor | 132,003 |
 | Deputy Mayor | 67,418 |
-| Committee Chairperson (5) | 55,445 |
+| Committee Chairperson (3) | 55,445 |
 | Councillor | 48,200 |
 
 |  |  |
@@ -1340,7 +1353,7 @@ This determination is deemed to have come into force on 1 July 2014.
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 93,657 |
+| Mayor | 94,049 |
 | Deputy Mayor | 27,600 |
 | Chairperson, Corporate and Operations Committee | 27,600 |
 | Councillor | 24,000 |
@@ -1494,6 +1507,7 @@ This determination is deemed to have come into force on 1 July 2014.
 | **Office** | **Annual salary ($)** |
 | --- | --- |
 | Mayor | 124,816 |
+| Acting Mayor (on and from 6 October 2014 to 10 February 2015) | 128,500 |
 | Deputy Mayor | 51,072 |
 | Committee Chairperson (3) | 45,425 |
 | Chairperson, Audit and Risk Committee | 42,462 |
@@ -1508,7 +1522,8 @@ This determination is deemed to have come into force on 1 July 2014.
 |  |
 | --- |
 | **Mayoral car** |
-| Full private use |
+| Mayoral use only (on and from 6 October 2014 to 10 February 2015) |
+| Full private use (on and from 11 February 2015) |
 
 <a id="DLM6205442"></a>
 
@@ -1559,10 +1574,9 @@ This determination is deemed to have come into force on 1 July 2014.
 | --- | --- |
 | Mayor | 79,750 |
 | Deputy Mayor | 26,180 |
-| Committee Chairperson (a) | 23,375 |
-| Committee Chairperson (b) | 20,622 |
+| Committee Chairperson | 23,375 |
 | Deputy Committee Chairperson/Chairperson Chief Executive Review Committee | 21,792 |
-| Deputy Committee Chairperson | 20,622 |
+| Deputy Committee Chairperson (2) | 20,622 |
 | Councillor | 18,700 |
 
 |  |
@@ -2363,14 +2377,13 @@ This determination is deemed to have come into force on 1 July 2014.
 | --- | --- |
 | Mayor | 102,808 |
 | Deputy Mayor | 36,375 |
-| Committee Chairperson (3) | 34,920 |
-| Deputy Committee Chairperson (2) | 32,010 |
+| Portfolio Holders (8) | 32,000 |
 | Councillor | 29,100 |
 
 |  |  |
 | --- | --- |
 | **District Plan Review meetings** | **Conditions** |
-| $100 per day | Total maximum amount payable for all councillors for period beginning 1 July 2014 and ending 30 June 2015 must not exceed $10,246. |
+| $100 per day | Total maximum amount payable for all councillors for period beginning 1 July 2014 and ending 30 June 2015 must not exceed $13,775. |
 
 |  |
 | --- |
@@ -2560,6 +2573,21 @@ This determination is deemed to have come into force on 1 July 2014.
 | **Mayoral car** |
 | Private use |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Carterton District Council: amended (with effect on 25 September 2014), on 8 January 2015, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/5-local-government-elected-members-2014-15-certain-local-authorities.md) of the Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 Amendment Determination 2014 (LI 2015/5).
+- Schedule 2 Hutt City Council: amended (with effect on 1 July 2014), on 8 January 2015, by [clause 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/5-local-government-elected-members-2014-15-certain-local-authorities.md) of the Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 Amendment Determination 2014 (LI 2015/5).
+- Schedule 2 Matamata–Piako District Council: amended (with effect on 1 July 2014), on 8 January 2015, by [clause 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/5-local-government-elected-members-2014-15-certain-local-authorities.md) of the Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 Amendment Determination 2014 (LI 2015/5).
+- Schedule 2 Palmerston North City Council: amended (with effect on 6 October 2014), on 8 January 2015, by [clause 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/5-local-government-elected-members-2014-15-certain-local-authorities.md) of the Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 Amendment Determination 2014 (LI 2015/5).
+- Schedule 2 Palmerston North City Council: amended (with effect on 6 October 2014), on 8 January 2015, by [clause 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/5-local-government-elected-members-2014-15-certain-local-authorities.md) of the Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 Amendment Determination 2014 (LI 2015/5).
+- Schedule 2 Rangitikei District Council: amended (with effect on 1 July 2014), on 8 January 2015, by [clause 5(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/5-local-government-elected-members-2014-15-certain-local-authorities.md) of the Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 Amendment Determination 2014 (LI 2015/5).
+- Schedule 2 Rangitikei District Council: amended (with effect on 1 July 2014), on 8 January 2015, by [clause 5(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/5-local-government-elected-members-2014-15-certain-local-authorities.md) of the Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 Amendment Determination 2014 (LI 2015/5).
+- Schedule 2 Rangitikei District Council: amended (with effect on 1 July 2014), on 8 January 2015, by [clause 5(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/5-local-government-elected-members-2014-15-certain-local-authorities.md) of the Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 Amendment Determination 2014 (LI 2015/5).
+- Schedule 2 Wanganui District Council: amended (with effect on 29 October 2014), on 8 January 2015, by [clause 5(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/5-local-government-elected-members-2014-15-certain-local-authorities.md) of the Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 Amendment Determination 2014 (LI 2015/5).
+- Schedule 2 Wanganui District Council: amended (with effect on 29 October 2014), on 8 January 2015, by [clause 5(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/5-local-government-elected-members-2014-15-certain-local-authorities.md) of the Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 Amendment Determination 2014 (LI 2015/5).
+
+</details>
+
 Dated at Wellington this 22nd day of July 2014.
 
 John Errington,<br>Chairman.
@@ -2571,6 +2599,10 @@ D Morcom,<br>Member.
 <a id="DLM6205654"></a>
 
 ## Explanatory memorandum
+
+**Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 Amendment Determination 2014
 
 *This memorandum is not part of the determination, but is intended to indicate its general effect.*
 
@@ -2594,6 +2626,28 @@ The relationships between council size and remuneration, as well as any necessit
 
 There have been no changes made to the levels and conditions of allowances. There has, however, been an additional provision to allow for additional remuneration of members acting as a panel under the [Housing Accords and Special Housing Areas Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md), which replicates payment arrangements for resource consent hearings. The determination also clarifies the provisions regarding preparation time for resource consent hearings.
 
+**Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 Amendment Determination 2014
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 24 July 2014.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 that incorporates all the amendments to that determination as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 Amendment Determination 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/5-local-government-elected-members-2014-15-certain-local-authorities.md) (LI 2015/5)
