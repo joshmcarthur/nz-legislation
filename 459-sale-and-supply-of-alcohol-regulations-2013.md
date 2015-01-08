@@ -10,7 +10,9 @@ gazetted: "2013-11-21"
 
 # Sale and Supply of Alcohol Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/459/en/2013-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/459/en/2015-01-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 January 2015
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 18th day of November 2013
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [sections 264](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339778) and [397](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339957) of the Sale and Supply of Alcohol Act 2012 and section 38E of the Summary Offences Act 1981, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council (given, in relation to [regulations 40](#DLM5737133) and [41](#DLM5737134) and [forms 1](#DLM5737139) and [2](#DLM5737140) in the Schedule, on the advice of the Minister of Justice) makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Justice.
+
+Pursuant to [sections 264](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339778) and [397](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339957) of the Sale and Supply of Alcohol Act 2012 and [section 38E](../../../act/public/1981/113-summary-offences-act-1981.md#DLM53727) of the Summary Offences Act 1981, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council (given, in relation to [regulations 40](#DLM5737133) and [41](#DLM5737134) and [forms 1](#DLM5737139) and [2](#DLM5737140) in the Schedule, on the advice of the Minister of Justice) makes the following regulations.
 
 **Regulations**
 
@@ -461,29 +469,32 @@ The secretary of a licensing committee must, in relation to each special licence
 
 #### 23 Prescribed qualifications
 
-(1) Any qualification to which subclause (2) or (3) applies is a prescribed qualification for the purposes of [section 218](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339709) of the Act.
-
-(2) This subclause applies to a qualification if—
+(1) A qualification is a prescribed qualification for the purposes of [section 218](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339709) of the Act if—
 
 - (a) it relates to the management of licensed premises; and
-- (b) it was issued, in respect of an industry that involves the sale and supply of alcohol on licensed premises, by an industry training organisation recognised under the [Industry Training Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md); and
-- (c) before awarding it to any person, the organisation was satisfied that the person had successfully completed, after the commencement of these regulations, the 2 New Zealand Qualifications Authority unit standards described in subclause (4).
+- (b) it was issued, in respect of an industry that involves the sale and supply of alcohol on licensed premises, by an industry training organisation recognised under the [Industry Training and Apprenticeships Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md); and
+- (c) before awarding it to any person, the organisation was satisfied that the person had successfully completed the following 2 New Zealand Qualifications Authority unit standards:
+  - (i) version 8 (or any later version) of unit standard 4646 (which requires a person to demonstrate knowledge of the Act); and
+  - (ii) version 5 (or any later version) of unit standard 16705 (which requires a person to demonstrate knowledge of host responsibility requirements as a manager).
 
-(3) This subclause applies to a qualification if—
+(2) Until 1 January 2016, a qualification is also a prescribed qualification for the purposes of [section 218](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339709) of the Act if—
 
 - (a) it relates to the management of licensed premises; and
-- (b) it was issued, in respect of an industry that involves the sale and supply of alcohol on licensed premises, by an industry training organisation recognised under the [Industry Training Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md); and
-- (c) it is intended by the organisation to provide bridging training to enable holders of manager's certificates under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) to qualify for manager's certificates under the Act (and is known as the Licence Controller Qualification Bridging Test, or has some similar name); and
-- (d) when awarding it to any person, the organisation was satisfied that the person—
-  - (i) then either was deemed by subsection (1) of [section 411](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339976) of the Act to hold a manager's certificate (being a certificate that had not yet expired under subsection (2) of that section) or held a limited renewal certificate issued under subsection (3) of that section; and
-  - (ii) had successfully completed, before the commencement of these regulations, the 2 New Zealand Qualifications Authority unit standards described in subclause (4).
+- (b) it was issued, in respect of an industry that involves the sale and supply of alcohol on licensed premises, by an industry training organisation recognised under the [Industry Training and Apprenticeships Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md); and
+- (c) it is intended by the organisation to provide bridging training to enable the holders of manager’s certificates under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), and people with qualifications based on that Act, to qualify for manager’s certificates under the Act (and is known as the Licence Controller Qualification Bridging Test, or has some similar name); and
+- (d) before awarding it to any person, the organisation was satisfied that the person—
+  - (i) held a Licence Controller Qualification awarded under [regulation 21AAC(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the Sale of Liquor Regulations 1990; or
+  - (ii) had successfully completed the following 2 New Zealand Qualifications Authority unit standards:
+    - (A) version 7 (or any earlier version) of unit standard 4646 (which required a person to demonstrate knowledge of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)); and
+    - (B) version 4 (or any earlier version) of unit standard 16705 (which required a person to demonstrate knowledge of host responsibility requirements as a manager).
 
-(4) The 2 unit standards referred to in subclauses (2) and (3) are—
+(3) Every reference in subclause (1) to a numbered unit standard includes a reference to a unit standard that has been developed in substitution for it.
 
-- (a) unit standard 4646 (which requires a person to demonstrate knowledge of the Act, and formerly required a person to demonstrate knowledge of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)); and
-- (b) unit standard 16705 (which requires a person to demonstrate knowledge of host responsibility requirements as a manager).
+<details><summary>Amendment history</summary>
 
-(5) Every reference in subclause (4) to a numbered unit standard includes a reference to a unit standard that has been developed in substitution for it.
+- Regulation 23: replaced, on 8 January 2015, by [regulation 4](../2014/359-sale-and-supply-of-alcohol-amendment-regulations-2014.md#DLM6248586) of the Sale and Supply of Alcohol Amendment Regulations 2014 (LI 2014/359).
+
+</details>
 
 ### Information relating to managers
 
@@ -2481,61 +2492,24 @@ We, being electors of the trust, request that a poll be held on the amalgamation
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM5737169"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 18 December 2013, replace the [Sale of Liquor Regulations 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), and perform in respect of the [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) (the **new Act**) the functions that those regulations performed in respect of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md).
-
-They prescribe—
-
-- forms:
-- matters that must be recorded or notified:
-- how public notice of different matters must be given:
-- what qualifications managers must have:
-- what kinds of document can be used as an evidence of age document.
-
-In addition, however, they provide detail on how it is to be determined whether or not premises are a grocery store.
-
-So far as ordinary retail shops are concerned, [section 32(1)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339502) of the new Act provides that off-licences may be issued only for—
-
-- shops where at least 85% of the annual sales revenue is expected to be earned from the sale of alcohol for consumption somewhere else (that is to say, bottle stores); and
-- supermarkets with a floor area of at least 1 000 m<sup>2</sup>; and
-- grocery stores.
-
-So an applicant for an off-licence or the renewal of an off-licence for a shop with a floor area of less than 1 000 m<sup>2</sup> must satisfy a licensing committee that it is (or will be) either a bottle store or a grocery store.
-
-[Section 33](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3858100) of the new Act provides that an essential characteristic of a grocery store is that the principal business carried on in it is or will be the sale of food products. The section does not define food product, but provides that ready-to-eat prepared food and snack food are not food products.
-
-The detail is therefore—
-
-- what food is likely to be considered ready-to-eat prepared food or snack food; and
-- how the principal business carried on in a shop is to be determined.
-
-The new Act neither defines the terms ready-to-eat prepared food and snack food nor contains a power to define them by regulation. It does, however, contain a power to clarify the meanings of those terms by stating by regulation that they include or do not include food of certain descriptions. These regulations contain detailed lists of kinds of food that are declared to be, or not to be, ready-to-eat prepared food or snack food. The meanings of those terms will therefore be determined by ordinary usage, but as modified by the declarations made.
-
-The new Act does provide for the determination of the principal business carried on in a shop to be by a means prescribed by regulations. These regulations prescribe—
-
-- a means for determining the principal business carried on in a shop; and
-- information that an applicant for an off-licence or the renewal of an off-licence must provide so that a determination can be made.
-
-The means requires—
-
-- deducting from the gross annual sales revenue of the shop GST, and revenue from sales of lotto, Keno, Instant Kiwi, and other New Zealand lotteries:
-- assigning the remainder of that revenue to the following 5 categories:
-  - revenue from the sale of food products:
-  - revenue from the sale of alcohol:
-  - revenue from the sale of tobacco:
-  - revenue from the sale of convenience foods:
-  - revenue from other sources:
-- then,—
-  - if more of that remaining revenue has been assigned to one category than any of the other 4, treating as the principal business carried on in the shop the activities generating that revenue:
-  - if equal amounts of that remaining revenue assigned to 2 or more of the 5 categories are higher than those assigned to the others, treating as the principal business carried on in the shop the sale of goods other than food products (which has the effect that the principal business carried on in the shop is *not* the sale of food products).
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 21 November 2013.
 
-These regulations are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Sale and Supply of Alcohol Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Sale and Supply of Alcohol Amendment Regulations 2014](../2014/359-sale-and-supply-of-alcohol-amendment-regulations-2014.md#DLM6248578) (LI 2014/359)
