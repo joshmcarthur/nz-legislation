@@ -10,7 +10,9 @@ gazetted: "2014-08-21"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/283/en/2014-08-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/283/en/2015-01-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 9 January 2015
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 18th day of August 2014
 
 Present:<br>The Right Hon John Key presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 400(b) and (f)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441233) and [section 401(c)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441234) of the Immigration Act 2009, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -227,10 +235,10 @@ After [Schedule 2](../2010/241-immigration-visa-entry-permission-and-related-mat
 >
 > People who hold an Australian temporary visa of a kind specified in the following table, but only if—
 >
-> - (a) the visa permits the person concerned to travel to, and stay in, Australia; and
-> - (b) the visa is valid at the time of check-in for departure to New Zealand and on arrival in New Zealand; and
-> - (c) the person is seeking a New Zealand temporary visa that is current for no more than 3 months; and
-> - (d) the purpose of the visit to New Zealand does not include medical consultation or treatment.
+> - (a) the visa permits the person concerned to travel to, or stay in, Australia; and
+> - (b) the visa is valid at the time of check-in for departure to New Zealand; and
+> - (c) the person is a transit passenger or is seeking a New Zealand temporary visa that is current for not more than 3 months; and
+> - (d) in the case of a person seeking a New Zealand temporary visa, the purpose of the visit to New Zealand does not include medical consultation or treatment.
 >
 > | **Australian visa class** | **Sub-class** | **Description** |
 > | --- | --- | --- |
@@ -299,42 +307,32 @@ After [Schedule 2](../2010/241-immigration-visa-entry-permission-and-related-mat
 > | UU | 884 | Contributory aged parent |
 > | TF | 995 | Diplomatic |
 
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 9 January 2015, by [regulation 4](390-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6322414) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 Amendment Regulations 2014 (LI 2014/390).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="DLM6233629"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations amend the [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md#DLM3148100) (the **principal regulations**) in 3 respects.
-
-First, these regulations amend [regulation 26AAB](../2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md#DLM3463813) of the principal regulations (which provides for certain exemptions from or reductions in prescribed fees), with effect on 22 August 2014, so as to make clear that the present reduction of $92 in some fees applies to—
-
-- applications for a residence class visa by people who, on a previous application made on or after 1 July 2003, paid—
-  - the applicable fee for a temporary visa (Long-term Business), or a temporary visa (Entrepreneur Work Visa); or
-  - certain fees prescribed by the [Immigration Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md); and
-- applications for a temporary visa (Entrepreneur Work Visa) or a temporary work visa under the Work Partnership/Work to Residence (Talent, Arts, Culture, and Sports) immigration instructions, the Talent (Employer Accreditation) immigration instructions, or the Talent (Long-term Skills Shortage List) immigration instructions made by people who, on an earlier application made on or after 1 July 2003, paid the fee for a temporary visa (Long-term Business).
-
-The amendments also make clear that the reductions do not apply to fees for applications for a permanent resident visa or a resident visa made by a people who hold or have previously held a resident visa.
-
-Secondly, these regulations make several technical amendments, which take effect on 19 September 2014.
-
-They replace [regulation 4A](../2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md#DLM3463810) of the principal regulations (which prescribes fees), and make a consequential amendment to regulation 4 by inserting a new definition of **prescribed fee**. The new regulation 4A differs from the present provision in that it—
-
-- makes clear that the “New Zealand band” fee applies to all applications made in New Zealand, regardless of the citizenship of the people who make them:
-- makes clear (in relation to applications not made in New Zealand) that citizens of Cook Islands or Niue not travelling on a New Zealand passport, and citizens of Australia and Palau, pay the same fees as citizens of other states that are members of the Pacific Island Forum.
-
-They amend [regulation 26AA](../2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md#DLM3463812) of the principal regulations (which prescribes fees for certain matters for which fees are not prescribed elsewhere in the principal regulations) by deleting from the list of those matters the consideration of the first or any subsequent, or a change of, business plan in relation to a person within an investor category of immigration instructions.
-
-They rectify 2 omissions in [Schedule 4](../2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md#DLM3463818) of the principal regulations (which sets out various prescribed fees) by prescribing fees for applications made outside New Zealand for variations of conditions imposed on temporary entry class visas.
-
-Thirdly, these regulations waive, as from, 26 January 2015 the requirement to hold a transit visa or a visa permitting travel to New Zealand for people who hold specified Australian temporary visas. The waiver applies until 6 April 2015, at which time the provisions giving effect to the waiver are revoked. The purpose of the waiver is to allow people visiting Australia and New Zealand during the Cricket World Cup 2015 to visit both countries without having to apply for 2 separate visas.
-
-The formal provisions of these regulations come into force on 22 August 2014.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 21 August 2014.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 Amendment Regulations 2014](390-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6322406) (LI 2014/390)
