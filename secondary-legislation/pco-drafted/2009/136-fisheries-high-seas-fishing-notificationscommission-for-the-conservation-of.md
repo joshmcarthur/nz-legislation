@@ -10,9 +10,9 @@ gazetted: "2009-05-21"
 
 # Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Southern Bluefin Tuna) Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/136-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/136-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/136-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/136/en/2014-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/136-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/136-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/136-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/136/en/2015-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 February 2014
+**Version as at:** 15 January 2015
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -80,22 +80,33 @@ NOTE: only revoked in so far as it relates to the Commission for the Conservatio
 
 The conservation and management measures adopted by the Commission for the Conservation of Southern Bluefin Tuna are—
 
-- (a) Resolution on amendment of the Resolution on “Illegal, Unregulated and Unreported Fishing (IUU) and Establishment of a CCSBT Record of Vessels over 24 meters Authorized to Fish for Southern Bluefin Tuna” (adopted at CCSBT 15 in 2008):
+- (a) Resolution on amendment of the Resolution on “Illegal, Unregulated and Unreported Fishing (IUU) and Establishment of a CCSBT Record of Vessels over 24 meters Authorized to Fish for Southern Bluefin Tuna” (adopted at CCSBT 15 in 2008, as amended at CCSBT 21 in 2014):
 - (b) Resolution on the Establishment of a Record of Authorised Farms (adopted at CCSBT 15 in 2008, as amended at the fifth meeting of the Compliance Committee in 2010):
 - (c) Resolution on Establishing the CCSBT Vessel Monitoring System (adopted at CCSBT 15 in 2008):
-- (d) Resolution on the Implementation of a CCSBT Catch Documentation Scheme (adopted at CCSBT 15 in 2008, as amended at CCSBT 17 in 2010, CCSBT 19 in 2012, and CCSBT 20 in 2013):
-- (e) Resolution on Establishing a Program for Transshipment by Large-Scale Fishing Vessels (adopted at CCSBT 15 in 2008):
+- (d) Resolution on the Implementation of a CCSBT Catch Documentation Scheme (adopted at CCSBT 15 in 2008, as amended at CCSBT 17 in 2010, CCSBT 19 in 2012, CCSBT 20 in 2013, and CCSBT 21 in 2014):
+- (e) Resolution on Establishing a Program for Transshipment by Large-Scale Fishing Vessels (adopted at CCSBT 15 in 2008, as amended at CCSBT 21 in 2014):
 - (f) Recommendation to Mitigate the Impact on Ecologically Related Species of Fishing for Southern Bluefin Tuna (adopted at CCSBT 15 in 2008, and amended at CCSBT 18 in 2011 as in Attachment 17 to the report of that meeting):
 - (g) Recommendations for Ecologically Related Species (adopted at CCSBT 5 in 1999 as in Attachment 29 to the first part of the report of that meeting) adopting Guidelines for Design and Deployment of Tori Lines (adopted at CCSBT 5 in 1999 as in Attachment 30 to the first part of the report of that meeting):
 - (h) Recommendations to the Commission relating to Ecologically Related Species (adopted at CCSBT 4 in 1998 as in Attachment U to the first part of the report of that meeting). This Recommendation requires mandatory use by all Commission parties of Tori poles in all long-line Southern Bluefin Tuna fisheries below 30°S:
 - (i) Resolution on Action Plans to Ensure Compliance with Conservation and Management Measures (adopted at CCSBT 16 in 2009):
 - (j) Rules and Procedures for the Protection, Access to, and Dissemination of Data Compiled by the CCSBT (adopted at CCSBT 17 in 2010, and amended at CCSBT 18 in 2011 as in Attachment 19 to the report of that meeting):
 - (k) Resolution on the Adoption of a Management Procedure (adopted at CCSBT 18 in 2011 as in Attachment 12 to the report of that meeting):
-- (l) Resolution on Limited Carry-forward of Unfished Annual Total Allowable Catch of Southern Bluefin Tuna within Three Year Quota Blocks (adopted at CCSBT 18 in 2011 as in Attachment 13 to the report of that meeting):
+- (l) Resolution on Limited Carry-forward of Unfished Annual Total Allowable Catch of Southern Bluefin Tuna (adopted at CCSBT 18 in 2011 as in Attachment 13 to the report of that meeting, as amended at CCSBT 21 in 2014):
 - (m) Resolution on the Allocation of the Global Total Allowable Catch (adopted at CCSBT 18 in 2011 as in Attachment 15 to the report of that meeting):
 - (n) Resolution on Reporting all Sources of Mortality of Southern Bluefin Tuna (adopted at CCSBT 19 in 2012):
 - (o) Protocol for Ecologically Related Species Working Group Data Exchange (adopted at CCSBT 19 in 2012 as in Attachment 11 to the report of that meeting):
-- (p) Resolution on Establishing a List of Vessels Presumed to have Carried Out Illegal, Unreported and Unregulated Fishing Activities for Southern Bluefin Tuna (adopted at CCSBT 20 in 2013).
+- (p) Resolution on Establishing a List of Vessels Presumed to have Carried Out Illegal, Unreported and Unregulated Fishing Activities for Southern Bluefin Tuna (adopted at CCSBT 20 in 2013, as amended at CCSBT 21 in 2014).
+
+<details><summary>Amendment history</summary>
+
+- Schedule paragraph (a): amended, on 15 January 2015, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/402-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Southern Bluefin Tuna) Amendment Notice (No 2) 2014 (LI 2014/402).
+- Schedule paragraph (d): amended, on 15 January 2015, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/402-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Southern Bluefin Tuna) Amendment Notice (No 2) 2014 (LI 2014/402).
+- Schedule paragraph (e): amended, on 15 January 2015, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/402-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Southern Bluefin Tuna) Amendment Notice (No 2) 2014 (LI 2014/402).
+- Schedule paragraph (l): amended, on 15 January 2015, by [clause 4(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/402-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Southern Bluefin Tuna) Amendment Notice (No 2) 2014 (LI 2014/402).
+- Schedule paragraph (l): amended, on 15 January 2015, by [clause 4(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/402-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Southern Bluefin Tuna) Amendment Notice (No 2) 2014 (LI 2014/402).
+- Schedule paragraph (p): amended, on 15 January 2015, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/402-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Southern Bluefin Tuna) Amendment Notice (No 2) 2014 (LI 2014/402).
+
+</details>
 
 Dated at Wellington this 11th day of May 2009.
 
@@ -120,5 +131,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Southern Bluefin Tuna) Amendment Notice (No 2) 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/402-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) (LI 2014/402)
 
 [Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Southern Bluefin Tuna) Amendment Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/1-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) (LI 2014/1)
