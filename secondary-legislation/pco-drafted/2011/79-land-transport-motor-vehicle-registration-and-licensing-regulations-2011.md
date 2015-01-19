@@ -10,9 +10,9 @@ gazetted: "2011-03-31"
 
 # Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2015-01-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2014
+**Version as at:** 19 January 2015
 
 Anand Satyanand, Governor-General
 
@@ -60,11 +60,11 @@ In these regulations, unless the context otherwise requires,—
 
 **all-terrain vehicle** has the meaning given in Part 2 of the Land Transport Rule: Vehicle Standards Compliance 2002
 
-**continuous licensing requirement** means the requirement under section 242(2)(a) of the Act and, in relation to a particular motor vehicle, means the requirement as it relates to that motor vehicle
+**continuous licensing requirement** means the requirement under [section 242(2)(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701427) of the Act and, in relation to a particular motor vehicle, means the requirement as it relates to that motor vehicle
 
 **current licence**, in relation to a motor vehicle, means a licence that is issued for the motor vehicle under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Act and is in force
 
-**exclusive right to personalised plates** means the exclusive right to 1 or more letters or numbers, or a combination of both, allocated under section 259 of the Act for use on personalised plates
+**exclusive right to personalised plates** means the exclusive right to 1 or more letters or numbers, or a combination of both, allocated under [section 259](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701468) of the Act for use on personalised plates
 
 **licence fee** means the fee specified in [Part 2](#DLM2938475) of Schedule 5
 
@@ -124,7 +124,7 @@ In these regulations, unless the context otherwise requires,—
 
 #### 5 Entry on register and issue of certificates
 
-(1) Before issuing a certificate of registration for a motor vehicle under section 257(1)(c) of the Act, the Registrar must—
+(1) Before issuing a certificate of registration for a motor vehicle under [section 257(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3705398) of the Act, the Registrar must—
 
 - (a) be satisfied that the motor vehicle to be registered—
   - (i) belongs to a particular class; and
@@ -157,7 +157,7 @@ In these regulations, unless the context otherwise requires,—
 - (a) the registration plates and the current licence for the motor vehicle; or
 - (b) an explanation and, if required by the Registrar, a statutory declaration stating why the registration plates or licence are not available.
 
-(4) On receipt of the notification and either the registration plates and current licence or the explanation or statutory declaration (as the case may be), the Registrar must, if satisfied that the notification is in order, cancel the motor vehicle's registration under section 255 of the Act.
+(4) On receipt of the notification and either the registration plates and current licence or the explanation or statutory declaration (as the case may be), the Registrar must, if satisfied that the notification is in order, cancel the motor vehicle's registration under [section 255](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701459) of the Act.
 
 (5) For the purposes of—
 
@@ -188,7 +188,7 @@ In these regulations, unless the context otherwise requires,—
 
 (1) This regulation applies to motor vehicles that are subject to the continuous licensing requirement (not being motor vehicles listed in [Part 1](#DLM3612708) of Schedule 2).
 
-(2) In addition to the circumstances described in [regulation 6](#DLM2938324), the Registrar may cancel a motor vehicle's registration under section 255 of the Act if at least 12 months have elapsed since the date of expiry of the latest licence issued (or the temporary exemption from the continuous licensing requirement granted) for the motor vehicle and no new licence has been issued (or no temporary exemption has been granted) for the motor vehicle since that date.
+(2) In addition to the circumstances described in [regulation 6](#DLM2938324), the Registrar may cancel a motor vehicle's registration under [section 255](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701459) of the Act if at least 12 months have elapsed since the date of expiry of the latest licence issued (or the temporary exemption from the continuous licensing requirement granted) for the motor vehicle and no new licence has been issued (or no temporary exemption has been granted) for the motor vehicle since that date.
 
 <a id="DLM2938330"></a>
 
@@ -196,7 +196,7 @@ In these regulations, unless the context otherwise requires,—
 
 (1) This regulation applies to motor vehicles listed in [Part 1](#DLM3612708) of Schedule 2 (motor vehicles exempt from continuous licensing requirement).
 
-(2) In addition to the circumstances described in [regulations 6](#DLM2938324) and [7](#DLM2938329), the Registrar may cancel a motor vehicle's registration under section 255 of the Act if at least 24 months have elapsed since the date of expiry of the latest licence issued (or the stay granted under subclause (3)) for the motor vehicle and no new licence has been issued (or further stay granted) for the motor vehicle since that date.
+(2) In addition to the circumstances described in [regulations 6](#DLM2938324) and [7](#DLM2938329), the Registrar may cancel a motor vehicle's registration under [section 255](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701459) of the Act if at least 24 months have elapsed since the date of expiry of the latest licence issued (or the stay granted under subclause (3)) for the motor vehicle and no new licence has been issued (or further stay granted) for the motor vehicle since that date.
 
 (3) A registered person, or a person acting on the registered person’s behalf, may, prior to the date of cancellation, apply for a stay of cancellation of registration of the motor vehicle in respect of which the person is registered.
 
@@ -206,7 +206,7 @@ In these regulations, unless the context otherwise requires,—
 
 #### 9 Cancellation of registration if motor vehicle not registered or licensed in accordance with Act or regulations made under Act
 
-The Registrar may cancel a motor vehicle’s registration under section 255 of the Act if the Registrar is satisfied that the motor vehicle has not been registered or licensed in accordance with the Act or regulations made under the Act.
+The Registrar may cancel a motor vehicle’s registration under [section 255](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701459) of the Act if the Registrar is satisfied that the motor vehicle has not been registered or licensed in accordance with the Act or regulations made under the Act.
 
 <a id="DLM2938332"></a>
 
@@ -248,7 +248,7 @@ The Registrar may not issue a licence for a motor vehicle if the accident insura
 
 #### 13 Commencement of licences
 
-For the purposes of section 245 of the Act,—
+For the purposes of [section 245](../../../act/public/1998/110-land-transport-act-1998.md#DLM3705372) of the Act,—
 
 - (a) if a licence is to be issued for a motor vehicle that is exempt from the continuous licensing requirement by virtue of [regulation 19](#DLM2938343), the licence commences on the day of issue of the licence:
 - (b) if a licence is to be issued for a motor vehicle that is temporarily exempt from the continuous licensing requirement by virtue of [regulation 20](#DLM2938344), the licence commences on—
@@ -453,7 +453,7 @@ SR 1994/244 [r 3F](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 25 Issue of trade plates
 
-As soon as practicable after receiving an application made under section 262 of the Act, together with the prescribed fee and accident insurance levy, the Registrar may issue a trade plate to the applicant if the Registrar is satisfied that—
+As soon as practicable after receiving an application made under [section 262](../../../act/public/1998/110-land-transport-act-1998.md#DLM3705507) of the Act, together with the prescribed fee and accident insurance levy, the Registrar may issue a trade plate to the applicant if the Registrar is satisfied that—
 
 - (a) the applicant is eligible to apply for and receive trade plates; and
 - (b) the application is in order.
@@ -571,7 +571,7 @@ A registration plate with the following unique identifier cannot, therefore, be 
 - (a) a personalised plate; or
 - (b) a trade plate.
 
-(3) If the registration of a motor vehicle has been cancelled and an application is subsequently made under section 243 of the Act to register the motor vehicle and the relevant unique identifier has not yet been reallocated under this Part, then—
+(3) If the registration of a motor vehicle has been cancelled and an application is subsequently made under [section 243](../../../act/public/1998/110-land-transport-act-1998.md#DLM3705369) of the Act to register the motor vehicle and the relevant unique identifier has not yet been reallocated under this Part, then—
 
 - (a) the ordinary plates issued for the motor vehicle when it was previously registered may be reissued to that motor vehicle:
 - (b) the unique identifier assigned to the motor vehicle when it was previously registered may be reassigned to that motor vehicle.
@@ -730,7 +730,7 @@ SR 1995/136 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
   - (i) sell or dispose of the plates, or the exclusive right, to another person (**the transferee**); or
   - (ii) transfer the plates to another motor vehicle owned by the transferor.
 
-(2) Even if the transferor has not yet received the plates, the transferor may sell or otherwise dispose of the exclusive rights to them to another person in accordance with section 260(2)(a) of the Act.
+(2) Even if the transferor has not yet received the plates, the transferor may sell or otherwise dispose of the exclusive rights to them to another person in accordance with [section 260(2)(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3705503) of the Act.
 
 (3) Upon the sale or disposal under subclause (1)(b)(i) but before the plates are passed from the transferor to the transferee, both the transferor and the transferee must, in a form acceptable to the Registrar, notify the Registrar of the details of the sale or disposal.
 
@@ -796,7 +796,7 @@ SR 1995/136 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 46 Notice by person who sells motor vehicle
 
-(1) The particulars required to be notified to the Registrar for the purposes of section 247(1)(a) of the Act are—
+(1) The particulars required to be notified to the Registrar for the purposes of [section 247(1)(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701446) of the Act are—
 
 - (a) the date of the sale of the motor vehicle; and
 - (b) the full name of the person selling the motor vehicle and, at the Registrar's discretion, the full address of that person's place of residence, or place of business, within New Zealand and, if different, the full postal address of that person (in each case, as provided by that person); and
@@ -825,8 +825,8 @@ SR 1995/136 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (7) For the purposes of—
 
-- (a) subclauses (2), (3), and (5), **notice** means the notification required by section 247(1)(a) of the Act:
-- (b) subclauses (1) and (4), **notice** means the notification required by section 247(1)(b) of the Act.
+- (a) subclauses (2), (3), and (5), **notice** means the notification required by [section 247(1)(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701446) of the Act:
+- (b) subclauses (1) and (4), **notice** means the notification required by [section 247(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701446) of the Act.
 
 1986 No 6 [s 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
@@ -840,19 +840,19 @@ SR 1995/136 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 48 Notice by person who acquires motor vehicle
 
-(1) The particulars required to be notified to the Registrar for the purposes of section 247(1)(b) or (2) of the Act are—
+(1) The particulars required to be notified to the Registrar for the purposes of [section 247(1)(b) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701446) of the Act are—
 
 - (a) the date of purchase of the motor vehicle (at the Registrar's discretion); and
 - (b) the full name of the person to be registered in respect of the motor vehicle; and
 - (c) the full address of that person's place of residence, or place of business, within New Zealand; and
 - (d) the full postal address within New Zealand of that person (if different from the address given under paragraph (c)); and
 - (e) the date of birth of that person (if that person is a natural person); and
-- (f) evidence of the identity of the person to be registered in respect of the motor vehicle (such as a driver licence or a passport) that shows, to the satisfaction of the Registrar, that the person is eligible under section 243(2) of the Act to be the registered person; and
+- (f) evidence of the identity of the person to be registered in respect of the motor vehicle (such as a driver licence or a passport) that shows, to the satisfaction of the Registrar, that the person is eligible under [section 243(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3705369) of the Act to be the registered person; and
 - (g) any other information, documents, and evidence related to the motor vehicle or that person that may be required by the Registrar.
 
 (2) For the purposes of subclause (1)(g), different requirements may be imposed for different cases or for different classes of motor vehicles.
 
-(3) The notification required by section 247(1)(b) or (2) of the Act must be accompanied by—
+(3) The notification required by [section 247(1)(b) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701446) of the Act must be accompanied by—
 
 - (a) the prescribed fee; and
 - (b) the certificate of registration of the motor vehicle, if production of it is required by the Registrar.
@@ -877,7 +877,7 @@ SR 1995/198 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) This regulation applies—
 
-- (a) if, under section 243(5)(b) of the Act, more than 1 person is registered in respect of a motor vehicle; and
+- (a) if, under [section 243(5)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3705369) of the Act, more than 1 person is registered in respect of a motor vehicle; and
 - (b) if—
   - (i) those persons agree that one of them should be the sole registered person; or
   - (ii) one of those persons dies.
@@ -974,7 +974,7 @@ The questions are as follows:
 - (h) what are your reasons for not doing any of the following:
   - (i) collecting the information directly from the individual concerned:
   - (ii) collecting the information from a source other than the register:
-  - (iii) seeking confirmation from the Registrar under section 236(1)(b) of the Land Transport Act 1998 that a specified person is registered in respect of a specified motor vehicle:
+  - (iii) seeking confirmation from the Registrar under [section 236(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701404) of the Land Transport Act 1998 that a specified person is registered in respect of a specified motor vehicle:
   - (iv) asking for the information under the [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md#DLM64784); and
 - (i) what physical and computer security systems do you have in place to ensure that—
   - (i) information from the register is kept secure; and
@@ -1033,7 +1033,7 @@ The Registrar may make available 1 or more of the following methods for persons 
 
 #### 60 Replacement certificates and licences, and duplicate and replacement plates
 
-(1) An application by the registered person under section 264(1) of the Act must be in a form acceptable to the Registrar and must provide—
+(1) An application by the registered person under [section 264(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3705513) of the Act must be in a form acceptable to the Registrar and must provide—
 
 - (a) the full name of the registered person; and
 - (b) the full address of the registered person's place of residence, or place of business, within New Zealand; and
@@ -1042,7 +1042,7 @@ The Registrar may make available 1 or more of the following methods for persons 
 
 (2) The application must be accompanied by the prescribed fee.
 
-(3) Before issuing a replacement licence or certificate of registration or a duplicate or replacement plate under section 264, the Registrar may also require the applicant to—
+(3) Before issuing a replacement licence or certificate of registration or a duplicate or replacement plate under [section 264](../../../act/public/1998/110-land-transport-act-1998.md#DLM3705513), the Registrar may also require the applicant to—
 
 - (a) produce a statutory declaration by an appropriate person explaining the circumstances in which the certificate, licence, or plate was lost, stolen, damaged, or destroyed:
 - (b) produce evidence that, if a plate has been lost, stolen, or destroyed, the loss, theft, or destruction has been reported to the Police:
@@ -1060,7 +1060,7 @@ The Registrar may require a person operating a motor vehicle that has affixed to
 
 (1) If a registered person wishes to replace the motor vehicle’s existing registration plates (being plates specified in [regulation 33(4)(a)](#DLM2938362)) with reflectorised registration plates, the person may apply to the Registrar for the issue of reflectorised plates.
 
-(2) [Regulation 60(1) and (2)](#DLM2938407) apply to an application under subclause (1) as they apply to an application under section 264(1) of the Act.
+(2) [Regulation 60(1) and (2)](#DLM2938407) apply to an application under subclause (1) as they apply to an application under [section 264(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3705513) of the Act.
 
 (3) The Registrar must issue the reflectorised plates to the registered person on surrender of the existing plates.
 
@@ -1138,9 +1138,9 @@ The Registrar may waive, refund, or rebate any administration fee payable under 
 
 #### 66 Fees for information from register
 
-(1) The fees (if any) payable for any request for information under section 236(1)(a)(ii) of the Act are the reasonable cost of deciding whether to grant the request and, if granted, making the information available, having regard to the cost of labour and materials involved.
+(1) The fees (if any) payable for any request for information under [section 236(1)(a)(ii)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701404) of the Act are the reasonable cost of deciding whether to grant the request and, if granted, making the information available, having regard to the cost of labour and materials involved.
 
-(2) The fees payable for information that is supplied about a specified motor vehicle under section 237(1) of the Act or under an authorisation granted under [section 241](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214272) of the Act are specified in [Part 7](#DLM3223900) of Schedule 5.
+(2) The fees payable for information that is supplied about a specified motor vehicle under [section 237(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701412) of the Act or under an authorisation granted under [section 241](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214272) of the Act are specified in [Part 7](#DLM3223900) of Schedule 5.
 
 (3) The Registrar may—
 
@@ -1261,7 +1261,7 @@ A person commits an offence if the person uses information to which the person h
 
 #### 75 Impersonating another person
 
-A person commits an offence if the person impersonates another person in order to apply under section 236 of the Act for access to personal information relating to the other person.
+A person commits an offence if the person impersonates another person in order to apply under [section 236](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701404) of the Act for access to personal information relating to the other person.
 
 <a id="DLM2938429"></a>
 
@@ -1277,14 +1277,14 @@ For the purposes of any application or notification under [Part 17](../../../act
 
 #### 77 Operation of unregistered or unlicensed motor vehicle
 
-(1) A person commits an offence if the person operates a motor vehicle in contravention of section 242(1) of the Act by driving or using it on a road if the motor vehicle—
+(1) A person commits an offence if the person operates a motor vehicle in contravention of [section 242(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701427) of the Act by driving or using it on a road if the motor vehicle—
 
 - (a) is not registered and licensed in accordance with [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Act; or
 - (b) does not have affixed to it and displayed in the manner prescribed by these regulations—
   - (i) the registration plates issued for it; and
   - (ii) a current licence issued for it and appropriate for its use.
 
-(2) A person commits a stationary vehicle offence if the person operates a motor vehicle in contravention of section 242(1) of the Act by causing or permitting it to be on a road or driven on a road if the motor vehicle—
+(2) A person commits a stationary vehicle offence if the person operates a motor vehicle in contravention of [section 242(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701427) of the Act by causing or permitting it to be on a road or driven on a road if the motor vehicle—
 
 - (a) is not registered and licensed in accordance with [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Act; or
 - (b) does not have affixed to it and displayed in the manner prescribed by these regulations—
@@ -1304,11 +1304,20 @@ For the purposes of any application or notification under [Part 17](../../../act
   - (iv) evidence of the registration is carried on the vehicle; and
   - (v) a registration number allocated by the relevant State (or competent authority in the State) is displayed on the back of the motor vehicle along with an appropriate distinguishing sign that indicates the State of registration of the motor vehicle; and
   - (vi) the motor vehicle has been in New Zealand for a period of less than 18 months; or
-- (f) was a trailer designed exclusively for agricultural operations and used on a road only when proceeding to or from a farm or when being inspected, serviced, or repaired.
+- (f) was a trailer designed exclusively for agricultural operations and used on a road only when—
+  - (i) proceeding to or from a farm; or
+  - (ii) being inspected, serviced, or repaired.
+
+(3A) However, the defence provided by [regulation (3)(d) or (f)(i)](#DLM2938306) is not available if the trailer—
+
+- (a) is a—
+  - (i) heavy agricultural trailer designed principally for the carriage of goods; or
+  - (ii) heavy goods trailer; and
+- (b) is operated at a speed in excess of 40 km per hour.
 
 (4) In proceedings for an offence against subclause (1) or (2) that relates to an unlicensed motor vehicle, it is a defence if the defendant proves that—
 
-- (a) the motor vehicle was operated on a road only while being taken directly to a place of repair or inspection for the purpose of repair or obtaining evidence of vehicle inspection; and
+- (a) the motor vehicle was operated on a road only while being taken directly to a place of repair or inspection for the purpose of repair or obtaining evidence of vehicle inspection; or
 - (b) at the time of the alleged offence,—
   - (i) a licence was issued for the motor vehicle and the licence was appropriate for the motor vehicle’s use; and
   - (ii) the licence was affixed and displayed in the manner described in [regulation 16](#DLM2938339); and
@@ -1322,7 +1331,7 @@ For the purposes of any application or notification under [Part 17](../../../act
 - (a) in the case of the obligation to affix and display registration plates, the motor vehicle was not required to be registered; and
 - (b) in the case of the obligation to affix and display a current licence, the motor vehicle was not required to be licensed.
 
-(6) To avoid doubt, any existing licence issued in respect of a vehicle specified in Part 2 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/244-transport-vehicle-registration-and-licensing-regulations-1994.md) of the Transport (Vehicle Registration and Licensing) Regulations 1994 before this regulation comes into force is valid until it expires under the law in force immediately before this regulation comes into force.
+(6) To avoid doubt, any existing licence issued in respect of a vehicle specified in [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/244-transport-vehicle-registration-and-licensing-regulations-1994.md) of Schedule 1 of the Transport (Vehicle Registration and Licensing) Regulations 1994 before this regulation comes into force is valid until it expires under the law in force immediately before this regulation comes into force.
 
 (7) For the purposes of subclause (3)(f), **agricultural operations**—
 
@@ -1335,7 +1344,10 @@ For the purposes of any application or notification under [Part 17](../../../act
 
 <details><summary>Amendment history</summary>
 
+- Regulation 77(3)(f): replaced, on 19 January 2015, by [regulation 6(1)](../2014/378-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6323145) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2014 (LI 2014/378).
+- Regulation 77(3A): inserted, on 19 January 2015, by [regulation 6(2)](../2014/378-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6323145) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2014 (LI 2014/378).
 - Regulation 77(4)(a): replaced, on 1 October 2012, by [regulation 14](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687649) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Regulation 77(4)(a): amended, on 19 January 2015, by [regulation 6(3)](../2014/378-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6323145) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2014 (LI 2014/378).
 
 </details>
 
@@ -1343,7 +1355,7 @@ For the purposes of any application or notification under [Part 17](../../../act
 
 #### 78 Keeping motor vehicle continuously licensed and paying fees
 
-(1) A person commits an offence if the person, in contravention of section 242(2) of the Act, fails to—
+(1) A person commits an offence if the person, in contravention of [section 242(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701427) of the Act, fails to—
 
 - (a) keep the motor vehicle continuously licensed at all times in accordance with [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Act; and
 - (b) ensure that the prescribed fees and accident insurance levies are paid.
@@ -1391,7 +1403,7 @@ A person commits an offence if the person applies for a licence for a motor vehi
 
 #### 82 Failure to notify sale or acquisition
 
-(1) A person commits an offence if the person fails to notify the Registrar of particulars in accordance with section 247 of the Act.
+(1) A person commits an offence if the person fails to notify the Registrar of particulars in accordance with [section 247](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701446) of the Act.
 
 (2) In a prosecution for an offence against subclause (1), it is a defence if the defendant proves that the defendant notified the Registrar of the required particulars within 7 days of the sale or acquisition.
 
@@ -1473,9 +1485,9 @@ A person commits a stationary vehicle offence if the person—
 
 #### 89 Interference with prohibition notice
 
-A person commits an offence if the person removes, obscures, or renders indistinguishable a notice affixed to a motor vehicle under section 248 of the Act, unless—
+A person commits an offence if the person removes, obscures, or renders indistinguishable a notice affixed to a motor vehicle under [section 248](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701440) of the Act, unless—
 
-- (a) the person is a storage provider who is about to release the motor vehicle from storage under section 252 of the Act; or
+- (a) the person is a storage provider who is about to release the motor vehicle from storage under [section 252](../../../act/public/1998/110-land-transport-act-1998.md#DLM3705385) of the Act; or
 - (b) the notice has been revoked by—
   - (i) the Police, if it had been issued by an enforcement officer; or
   - (ii) a local authority, if it had been issued by an employee or agent of the local authority.
@@ -1484,7 +1496,7 @@ A person commits an offence if the person removes, obscures, or renders indistin
 
 #### 90 Failure to surrender registration plates and licences
 
-(1) A person commits an offence if the person fails to surrender a registration plate or facsimile plate to the Registrar when required to do so under section 257(4) or section 265(1) of the Act.
+(1) A person commits an offence if the person fails to surrender a registration plate or facsimile plate to the Registrar when required to do so under [section 257(4)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3705398) or [section 265(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701906) of the Act.
 
 (2) A person commits an offence if the person fails to surrender a registration plate or licence to the Registrar when required to do so under [regulation 10](#DLM2938332), [43(8)](#DLM2938374), [44(5)](#DLM2938377), [60(3)(c)](#DLM2938407), or [61](#DLM2938408).
 
@@ -1990,11 +2002,11 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 | [74](#DLM2938427) | Using personal information in breach of authorisation | 10,000 | 50,000 | — | — |
 | [75](#DLM2938428) | Impersonating someone to apply for his or her owner information | 10,000 | — | — | — |
 | [76](#DLM2938429) | Providing false or misleading information | 5,000 | 25,000 | 1,000 | 5,000 |
-| [77(1)(a)](#DLM2938433) | Operating unregistered motor vehicle by driving or using it on road in contravention of section 242(1) | 1,000 | — | 150 | — |
-| [77(1)(a)](#DLM2938433) | Operating unlicensed motor vehicle by driving or using it on road in contravention of section 242(1) | 1,000 | — | 100 | — |
+| [77(1)(a)](#DLM2938433) | Operating unregistered motor vehicle by driving or using it on road in contravention of [section 242(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701427) | 1,000 | — | 150 | — |
+| [77(1)(a)](#DLM2938433) | Operating unlicensed motor vehicle by driving or using it on road in contravention of [section 242(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701427) | 1,000 | — | 100 | — |
 | [77(1)(b)](#DLM2938433) | Operating motor vehicle on road without plates affixed | 1,000 | — | 150 | — |
 | [77(1)(b)](#DLM2938433) | Operating motor vehicle on road without licence affixed | 1,000 | — | 75 | — |
-| [77(2)(a)](#DLM2938433) | Causing or permitting unregistered or unlicensed motor vehicle to be on road in contravention of section 242(1) | 1,000 | 5,000 | 200 | 200 |
+| [77(2)(a)](#DLM2938433) | Causing or permitting unregistered or unlicensed motor vehicle to be on road in contravention of [section 242(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701427) | 1,000 | 5,000 | 200 | 200 |
 | [77(2)(b)](#DLM2938433) | Causing or permitting motor vehicle to be on road without plates or licence affixed | 1,000 | 5,000 | 200 | 200 |
 | [78](#DLM2938434) | Failing to comply with continuous licensing requirement | 1,000 | 5,000 | 200 | 1,000 |
 | [79](#DLM2938436) | Applying for registration of motor vehicle that the person knows or ought to know is registered | 1,000 | 5,000 | 200 | 1,000 |
@@ -2013,7 +2025,7 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 | [88(a)](#DLM3616140) | Operating on road motor vehicle with temporary exemption granted under [regulation 20](#DLM2938344) | 1,000 | — | 150 | — |
 | [88(b)](#DLM3616140) | Causing or permitting to be on road motor vehicle with temporary exemption granted under [regulation 20](#DLM2938344) | 1,000 | 5,000 | 200 | 200 |
 | [89](#DLM2938446) | Interfering with prohibition notice | 2,000 | — | 400 | — |
-| [90(1)](#DLM2938447) | Failing to surrender registration plate when required to do so under section 257(4) or 265(1) | 1,000 | 5,000 | 200 | 1,000 |
+| [90(1)](#DLM2938447) | Failing to surrender registration plate when required to do so under [section 257(4)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3705398) or [265(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701906) | 1,000 | 5,000 | 200 | 1,000 |
 | [90(2)](#DLM2938447) | Failing to surrender registration plate or licence when required to do so under [regulation 10](#DLM2938332), [43(9)](#DLM2938374), [44(5)](#DLM2938377), [60(3)(c)](#DLM2938407), or [61](#DLM2938408) | 1,000 | 5,000 | 200 | 1,000 |
 
 <details><summary>Amendment history</summary>
@@ -2053,8 +2065,8 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 
 | **Provision** | **Brief description** | **Demerit points** |
 | --- | --- | --- |
-| [77(1)(a)](#DLM2938433) | Operating unregistered motor vehicle by driving or using it on road in contravention of section 242(1) | 20 |
-| [77(1)(a)](#DLM2938433) | Operating unlicensed motor vehicle by driving or using it on road in contravention of section 242(1) | 15 |
+| [77(1)(a)](#DLM2938433) | Operating unregistered motor vehicle by driving or using it on road in contravention of [section 242(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701427) | 20 |
+| [77(1)(a)](#DLM2938433) | Operating unlicensed motor vehicle by driving or using it on road in contravention of [section 242(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701427) | 15 |
 | [77(1)(b)](#DLM2938433) | Operating motor vehicle on road without plates affixed | 20 |
 | [84](#DLM2938441) | Using trade plate when not eligible | 20 |
 | [85(1)(a)](#DLM2938442) | Operating motor vehicle displaying plates or licence not authorised for that motor vehicle | 25 |
@@ -2076,7 +2088,7 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 
 > |  |  |  |
 > | --- | --- | --- |
-> | 77(1)(a) | Operating motor vehicle by driving or using it on road in contravention of section 242(1) | 20 |
+> | 77(1)(a) | Operating motor vehicle by driving or using it on road in contravention of [section 242(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701427) | 20 |
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -2099,6 +2111,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2014](../2014/378-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6323158) (LI 2014/378):
 
 [Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2013](../2013/405-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM5637709) (SR 2013/405)
 
