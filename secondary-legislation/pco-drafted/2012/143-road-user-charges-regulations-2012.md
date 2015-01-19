@@ -10,9 +10,9 @@ gazetted: "2012-06-14"
 
 # Road User Charges Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/143/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/143/en/2015-01-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 19 January 2015
 
 Jerry Mateparae, Governor-General
 
@@ -279,7 +279,13 @@ The following information must be included on an additional licence:
 - (i) the additional weight covered by the additional licence:
 - (j) the prefix relating to the make of, and the serial number for, the distance recorder fitted to the RUC vehicle to which the licence relates.
 
-### RUC licence display requirements
+### RUC licence display or carriage requirements
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 19 January 2015, by [regulation 4](../2014/376-road-user-charges-amendment-regulations-no-2-2014.md#DLM6323203) of the Road User Charges Amendment Regulations (No 2) 2014 (LI 2014/376).
+
+</details>
 
 <a id="DLM4506483"></a>
 
@@ -356,6 +362,23 @@ The following information must be included on an additional licence:
 (3) If the vehicle is a single heavy RUC vehicle, the licence must be displayed in an upright position alongside or on the same display screen as the distance licence for the vehicle.
 
 (4) If the vehicle is a combination vehicle, the licence must be displayed in an upright position alongside or on the same display screen as the distance licence for the towing vehicle.
+
+<a id="DLM6373901"></a>
+
+#### 15A When licence may be carried but not displayed
+
+(1) This regulation applies in relation to a distance licence or an additional licence for a heavy RUC vehicle.
+
+(2) The licence is not required to be displayed in accordance with [regulations 12 to 15](#DLM4506483) if the licence, in printed or electronic format, is—
+
+- (a) carried in the vehicle; and
+- (b) able to be produced in accordance with [section 21](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3394970) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15A: inserted, on 19 January 2015, by [regulation 5](../2014/376-road-user-charges-amendment-regulations-no-2-2014.md#DLM6323204) of the Road User Charges Amendment Regulations (No 2) 2014 (LI 2014/376).
+
+</details>
 
 ### Distance recorders
 
@@ -573,6 +596,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Road User Charges Amendment Regulations (No 2) 2014](../2014/376-road-user-charges-amendment-regulations-no-2-2014.md#DLM6322595) (LI 2014/376)
 
 [Road User Charges Amendment Regulations 2014](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088242) (LI 2014/145)
 
