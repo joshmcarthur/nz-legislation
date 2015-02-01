@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2015-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 February 2015
 
 **Assent:** 26 June 1975
 
@@ -877,8 +877,6 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 
 ### Part 1 Government departments
 
-Canterbury Earthquake Recovery Authority
-
 Crown Law Office
 
 Department of Conservation
@@ -946,7 +944,7 @@ Treasury
 - Schedule 1 Part 1 Archives New Zealand: repealed, on 1 February 2011, by [section 19](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431136) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 - Schedule 1 Part 1 Archives New Zealand (Te Rua Mahara o te Kāwanatanga): repealed, on 1 February 2011, by [section 19](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431136) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 - Schedule 1 Part 1 Audit Department: repealed, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
-- Schedule 1 Part 1 Canterbury Earthquake Recovery Authority: inserted, on 29 March 2011, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/66-ombudsmen-act-schedule-1canterbury-earthquake-recovery-authority-order-2011.md) of the Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2011 (SR 2011/66).
+- Schedule 1 Part 1 Canterbury Earthquake Recovery Authority: repealed, on 1 February 2015, by [clause 3](../../../secondary-legislation/pco-drafted/2014/373-ombudsmen-act-schedule-1canterbury-earthquake-recovery-authority-order-2014.md#DLM6326513) of the Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2014 (LI 2014/373).
 - Schedule 1 Part 1 Customs Department: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Schedule 1 Part 1 Department for Courts: repealed, on 1 October 2003, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Schedule 1 Part 1 Department of Building and Housing: repealed, on 1 July 2012, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2012/90-ombudsmen-act-schedule-1ministry-of-business-innovation-and-employment-order.md#DLM4441506) of the Ombudsmen Act (Schedule 1—Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/90).
@@ -1927,6 +1925,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2014](../../../secondary-legislation/pco-drafted/2014/373-ombudsmen-act-schedule-1canterbury-earthquake-recovery-authority-order-2014.md#DLM6326507) (LI 2014/373)
+
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315)
 
 Te Urewera Act 2014 (2014 No 51): [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949)
@@ -1992,8 +1992,6 @@ Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../201
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 Legal Services Act 2011 (2011 No 4): [section 144](../2011/4-legal-services-act-2011.md#DLM3143015)
-
-[Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/66-ombudsmen-act-schedule-1canterbury-earthquake-recovery-authority-order-2011.md) (SR 2011/66)
 
 New Zealand Productivity Commission Act 2010 (2010 No 136): [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/136-new-zealand-productivity-commission-act-2010.md)
 
