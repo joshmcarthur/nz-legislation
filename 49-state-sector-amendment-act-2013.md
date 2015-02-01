@@ -9,11 +9,19 @@ assent: "2013-07-17"
 
 # State Sector Amendment Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/49-state-sector-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/49-state-sector-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/49/en/2013-07-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/49-state-sector-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/49-state-sector-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/49/en/2015-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 February 2015
 
 **Assent:** 17 July 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the State Services Commission.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -33,6 +41,12 @@ This Act is the State Sector Amendment Act 2013.
 - (b) 2 years after the date on which this Act receives the Royal assent.
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1)(a): section 60 and the Schedule brought into force, on 1 February 2015, by the [State Sector Amendment Act 2013 Commencement Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/371-state-sector-amendment-act-2013-commencement-order-2014.md) (LI 2014/371).
+
+</details>
 
 <a id="DLM4598811"></a>
 
@@ -1034,7 +1048,7 @@ Repeal [section 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 #### 60 New Schedule 1A inserted
 
-After [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), insert the Schedule 1A set out in the Schedule of this Act.
+After [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), insert the Schedule 1A set out in the [Schedule](#DLM4599145) of this Act.
 
 <a id="DLM5205913"></a>
 
@@ -1141,12 +1155,20 @@ After [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 > | --- | --- |
 > | **Departmental agency** | **Host department** |
 
-**Legislative history**
+**Reprints notes**
 
-2013-07-02 Divided from State Sector and Public Finance Reform Bill (Bill 55–2) by committee of the whole House as Bill 55–3A
+### 1 General
 
-2013-07-10 Third reading
+This is a reprint of the State Sector Amendment Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-07-17 Royal assent
+### 2 Legal status
 
-This Act is administered by the State Services Commission.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[State Sector Amendment Act 2013 Commencement Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/371-state-sector-amendment-act-2013-commencement-order-2014.md) (LI 2014/371)
