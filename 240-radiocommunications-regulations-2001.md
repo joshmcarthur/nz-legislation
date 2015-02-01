@@ -10,9 +10,9 @@ gazetted: "2001-09-13"
 
 # Radiocommunications Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/240/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/240/en/2015-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 February 2015
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 10th day of September 2001
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -52,13 +52,17 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM195575)
 
-**chief executive** means the chief executive of the Ministry of Economic Development
+**chief executive** means the chief executive of the Ministry of Business, Innovation, and Employment
 
-**exemption** means exemption from the requirement for a radio licence.
+**exemption** means exemption from the requirement for a radio licence
+
+**online service** means a service provided by, or on behalf of, the chief executive that allows payment of the fees under these regulations to be made by means of an Internet site.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **chief executive**: amended, on 1 February 2015, by [regulation 4(2)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6314685) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 - Regulation 3 **e.r.p.**: revoked, on 1 July 2003, by [regulation 3](../2003/145-radiocommunications-amendment-regulations-2003.md#DLM194044) of the Radiocommunications Amendment Regulations 2003 (SR 2003/145).
+- Regulation 3 **online service**: inserted, on 1 February 2015, by [regulation 4(1)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6314685) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 
 </details>
 
@@ -138,6 +142,7 @@ These regulations apply even though a licence, permit, or consent to install, op
 - (b) the frequency or frequencies or frequency band or frequency bands that apply to—
   - (i) the transmission of radio waves; or
   - (ii) the protection, if any, afforded from harmful interference from co-channel emissions; and
+- (ba) the location, locations, area, or areas where transmissions of radio waves are authorised; and
 - (c) the commencement date of the radio licence; and
 - (d) the class of radio licence, being a category and type of radiocommunication service.
 
@@ -147,6 +152,7 @@ These regulations apply even though a licence, permit, or consent to install, op
 - Regulation 8(1A): inserted, on 1 July 2003, by [regulation 5(2)](../2003/145-radiocommunications-amendment-regulations-2003.md#DLM194046) of the Radiocommunications Amendment Regulations 2003 (SR 2003/145).
 - Regulation 8(2): amended, on 1 July 2003, by [regulation 5(1)](../2003/145-radiocommunications-amendment-regulations-2003.md#DLM194046) of the Radiocommunications Amendment Regulations 2003 (SR 2003/145).
 - Regulation 8(3)(a): substituted, on 31 October 2006, by [section 35](../../../act/public/2006/54-radiocommunications-amendment-act-2006.md#DLM385295) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Regulation 8(3)(ba): inserted, on 1 February 2015, by [regulation 5](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6314688) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 
 </details>
 
@@ -154,9 +160,26 @@ These regulations apply even though a licence, permit, or consent to install, op
 
 #### 9 Grant of general user radio licence
 
-(1) The chief executive may, from time to time, by notice in the *Gazette*, grant a general user radio licence of a particular class, being a category and type of radiocommunication service.
+(1) The chief executive may, from time to time, grant a general user radio licence of a particular class, being a category and type of radiocommunication service.
 
-(2) General user radio licences grant every person the right to transmit on any frequency specified in the licence.
+(2) The chief executive must make a copy of the radio licence available on an Internet site maintained by or on behalf of the chief executive.
+
+(3) The chief executive must publish a notice of the grant of the radio licence in the *Gazette* within 10 working days after the date of the grant.
+
+(4) The notice must specify (at a minimum)—
+
+- (a) the frequencies or range of frequencies to which the licence applies; and
+- (b) the commencement date of the licence; and
+- (c) the class of licence; and
+- (d) the address of the Internet site on which the full general user radio licence is made available under subclause (2).
+
+(5) General user radio licences grant every person the right to transmit radio waves on any frequency specified in the licence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: replaced, on 1 February 2015, by [regulation 6](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6314689) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+
+</details>
 
 <a id="DLM71540"></a>
 
@@ -175,12 +198,20 @@ These regulations apply even though a licence, permit, or consent to install, op
 
 <a id="DLM71542"></a>
 
-#### 11 Validity
+#### 11 Validity of licences
 
-A radio licence is valid from the commencement date of the radio licence until the earlier of—
+A radio licence or a general user radio licence is valid—
 
-- (a) the revocation of the radio licence by the chief executive; or
-- (b) the expiry date of the radio licence if that date is specified on the radio licence.
+- (a) from the commencement date of the licence; and
+- (b) until the earlier of—
+  - (i) the date the licence is revoked by the chief executive; and
+  - (ii) the expiry date (if any) specified in the licence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: replaced, on 1 February 2015, by [regulation 7](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6314691) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+
+</details>
 
 <a id="DLM71543"></a>
 
@@ -228,11 +259,12 @@ A radio licence is valid from the commencement date of the radio licence until t
 - (a) under [regulation 15G](#DLM1219916); or
 - (b) if the licence provides that the licence may be transferred.
 
-(4) The chief executive may include in any radio licence, general user radio licence, or exemption any terms, conditions, and restrictions that the chief executive thinks fit.
+(4) The chief executive may include in any radio licence, general user radio licence, or exemption any additional terms, conditions, and restrictions (which must not be inconsistent with [Schedule 1](#DLM72113) or any other provision of these regulations) that the chief executive thinks fit.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 14(3)(a): amended, on 1 February 2008, by [regulation 6](../2007/366-radiocommunications-amendment-regulations-2007.md#DLM1213811) of the Radiocommunications Amendment Regulations 2007 (SR 2007/366).
+- Regulation 14(4): amended, on 1 February 2015, by [regulation 8](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6314693) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 
 </details>
 
@@ -422,6 +454,26 @@ The chief executive may transfer a radio licence—
 
 </details>
 
+### Spectrum licences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 February 2015, by [regulation 9](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6314694) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+
+</details>
+
+<a id="DLM6379726"></a>
+
+#### 15I Contents of spectrum licences
+
+Every spectrum licence granted under [section 48(1)(a) or (b)](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM196937) of the Act must specify the location, locations, area, or areas where transmissions are authorised under the licence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15I: inserted, on 1 February 2015, by [regulation 9](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6314694) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+
+</details>
+
 ### Licence to supply radio transmitters
 
 <a id="DLM71550"></a>
@@ -456,12 +508,13 @@ The supply of radio transmitters is prohibited, except under a licence to supply
 
 (2) The chief executive may, at the chief executive's discretion, grant a licence to supply radio transmitters without requiring that an application be made.
 
-(3) Every licence to supply radio transmitters includes a condition requiring that, if in any month the licensee supplies a radio transmitter to any person, the licensee must send to the chief executive, within 10 working days after the end of that month, a return as set out in [Schedule 2](#DLM72125).
+(3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 18(1): amended, on 1 July 2003, by [regulation 8](../2003/145-radiocommunications-amendment-regulations-2003.md#DLM194049) of the Radiocommunications Amendment Regulations 2003 (SR 2003/145).
 - Regulation 18(2): amended, on 1 July 2003, by [regulation 8](../2003/145-radiocommunications-amendment-regulations-2003.md#DLM194049) of the Radiocommunications Amendment Regulations 2003 (SR 2003/145).
+- Regulation 18(3): revoked, on 1 February 2015, by [regulation 10](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6314697) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 
 </details>
 
@@ -471,10 +524,13 @@ The supply of radio transmitters is prohibited, except under a licence to supply
 
 (1) Every licence to supply radio transmitters is subject to any terms, conditions, and restrictions that the chief executive thinks fit.
 
-(2) The chief executive may, from time to time, by notice in the *Gazette*,—
+(2) *\[Revoked\]*
 
-- (a) specify radio transmitters or classes of radio transmitters for which a return is not required under [regulation 18(3)](#DLM71553):
-- (b) amend any notice published under paragraph (a), or revoke the notice in whole or in part.
+<details><summary>Amendment history</summary>
+
+- Regulation 19(2): revoked, on 1 February 2015, by [regulation 11](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6314698) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+
+</details>
 
 <a id="DLM71556"></a>
 
@@ -650,13 +706,13 @@ The chief executive may, at the chief executive's discretion, recognise as the e
 - (b) prescribe the electromagnetic compatibility standards that apply to classes of interfering equipment and classes of susceptible equipment, being standards that specify the procedures and methods to be used for measuring—
   - (i) the radiation produced by the equipment and the limits within which that radiation must be suppressed; and
   - (ii) the susceptibility of the equipment and the limits of susceptibility that must be met:
-- (c) prescribe the codes of practice that apply to classes of interfering equipment and classes of susceptible equipment, being codes of practice that specify the requirements to be met for the installation and use of the equipment:
+- (c) prescribe the codes of practice that apply to classes of interfering equipment and classes of susceptible equipment, being codes of practice that specify requirements for the sale, installation, or use of the equipment:
 - (d) prescribe the levels of conformity that apply to classes of interfering equipment and classes of susceptible equipment, and the requirements to be met for those levels of conformity:
 - (e) prescribe the requirements to be met for labelling the interfering equipment and susceptible equipment:
 - (f) prescribe the form of a declaration of conformity:
 - (g) prescribe the requirements to be met for the security and availability of declarations of conformity and associated documentation:
 - (h) prescribe the documentation, test facilities, and competent persons that are approved by the chief executive in relation to the testing of interfering equipment and susceptible equipment, and any conditions or restrictions imposed in relation to the chief executive's approval:
-- (i) prescribe interfering equipment and susceptible equipment declared by the chief executive to be prohibited equipment:
+- (i) prohibit the installation, use, sale, distribution, manufacture, or importation of specified interfering equipment or susceptible equipment or classes of interfering equipment or susceptible equipment:
 - (j) prescribe the class or classes of interfering equipment and susceptible equipment (being a class or classes specified in the notice) that are exempt from the need to comply with a prescribed standard or required to be the subject of a declaration of conformity:
 - (k) prescribe, for the purposes of [regulation 35](#DLM71582), minimum field strengths that apply to radiocommunication reception.
 
@@ -664,36 +720,74 @@ The chief executive may, at the chief executive's discretion, recognise as the e
 
 (3) Nothing in these regulations applies to the installation, use, or manufacture of interfering equipment or susceptible equipment for the purpose of testing that equipment for compliance with the requirements of these regulations.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 32(1)(c): amended, on 1 February 2015, by [regulation 12(1)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6314699) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+- Regulation 32(1)(i): replaced, on 1 February 2015, by [regulation 12(2)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6314699) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+
+</details>
+
 <a id="DLM71580"></a>
 
 #### 33 Power to impose additional conditions
 
-The chief executive may, either by notice in the *Gazette* or by notice in writing to a person who has made a declaration of conformity, impose any additional conditions that the chief executive sees fit on the installation, use, sale, distribution, or manufacture of interfering equipment or susceptible equipment.
+The chief executive may, either by notice in the *Gazette* or by notice in writing to a person who has made a declaration of conformity, impose any additional conditions that the chief executive sees fit on the installation, use, sale, distribution, manufacture, or importation of interfering equipment or susceptible equipment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33: amended, on 1 February 2015, by [regulation 13](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315300) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+
+</details>
 
 <a id="DLM71581"></a>
 
 #### 34 Monitoring of compliance
 
-The chief executive may, at any time, by notice in writing to any person installing, using, selling, distributing, or manufacturing interfering equipment or susceptible equipment, require that person to submit samples of the equipment, test reports, technical construction files, or other associated documentation to the chief executive for the purpose of demonstrating that—
+The chief executive may, at any time, by notice in writing, require any person installing, using, selling, distributing, manufacturing, or importing interfering equipment or susceptible equipment to submit samples of the equipment, or test reports, technical construction files, or other associated documentation to the chief executive for the purpose of demonstrating that—
 
-- (a) the equipment complies with a standard or code prescribed in a notice under these regulations; or
-- (b) if no standard or code is prescribed, reasonable steps have been taken to ensure that the equipment is constructed and operated in a manner that minimises harmful interference that is generated by the equipment, or minimises the susceptibility of the equipment.
+- (a) one of the following applies:
+  - (i) the equipment complies with a standard or code prescribed in a notice under these regulations:
+  - (ii) if no standard or code is prescribed, reasonable steps have been taken to ensure that the equipment is constructed and operated in a manner that minimises harmful interference that is generated by the equipment, or minimises the susceptibility of the equipment; and
+- (b) any additional conditions imposed under [regulation 33](#DLM71580) are being complied with.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34: replaced, on 1 February 2015, by [regulation 14](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315301) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+
+</details>
 
 <a id="DLM71582"></a>
 
 #### 35 Interference with radiocommunications
 
-If the chief executive is satisfied that a minimum field strength, as prescribed by a notice in the *Gazette*, is present at the location of a radiocommunication receiver that is suffering harmful interference from interfering equipment, the chief executive may, by notice in writing to the person operating the interfering equipment, require that person to cease operating the equipment or to modify the operation of the equipment.
+(1) If the chief executive is satisfied that a minimum field strength, as prescribed by a notice in the *Gazette*, is present at the location of a radiocommunication receiver that is suffering harmful interference from interfering equipment, the chief executive may, by notice in writing to the person operating the interfering equipment, require that person to cease operating the equipment or to modify the operation of the equipment.
+
+(2) The chief executive may, by notice in writing, require a person operating interfering equipment to cease operating the equipment or to modify the operation of the equipment if—
+
+- (a) the chief executive is satisfied that a radiocommunication receiver is suffering harmful interference from the interfering equipment; and
+- (b) no minimum field strength has been prescribed under subclause (1) because it is not possible to determine a suitable minimum field strength.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35(2): inserted, on 1 February 2015, by [regulation 15](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315303) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+
+</details>
 
 <a id="DLM71583"></a>
 
 #### 36 Compulsory recall
 
-If a person has installed, used, sold, distributed, or manufactured interfering equipment or susceptible equipment that does not comply with a standard or code of practice applying to that equipment, or that has been declared by the chief executive to be prohibited equipment, the Minister may, either by notice in writing to that person or by notice in the *Gazette*, require that person, within a specified period and at that person's own expense, to do 1 or more of the following:
+If a person has installed, used, sold, distributed, manufactured, or imported interfering equipment or susceptible equipment that does not comply with a standard or code of practice applying to that equipment, or that has been declared by the chief executive to be prohibited equipment, the Minister may, either by notice in writing to that person or by notice in the *Gazette*, require that person, within a specified period and at that person's own expense, to do 1 or more of the following:
 
 - (a) cease the installation, use, sale, distribution, or manufacture of the equipment:
 - (b) recall the equipment:
 - (c) refund the price paid for the equipment to any person to whom the equipment was sold.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36: amended, on 1 February 2015, by [regulation 16](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315304) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+
+</details>
 
 <a id="DLM71584"></a>
 
@@ -701,20 +795,30 @@ If a person has installed, used, sold, distributed, or manufactured interfering 
 
 (1) Every person commits an infringement offence against the Act who—
 
-- (a) installs, uses, sells, distributes, or manufactures interfering equipment or susceptible equipment—
+- (a) installs, uses, offers to sell, sells, distributes, manufactures, or imports interfering equipment or susceptible equipment—
   - (i) without a declaration of conformity or an exemption from the requirement to make a declaration of conformity; or
   - (ii) that does not comply with a standard applying to that equipment; or
   - (iii) that has been declared by the chief executive to be prohibited equipment; or
   - (iv) that is the subject of a notice of recall by the Minister; or
 - (b) installs or uses interfering equipment or susceptible equipment in a manner that does not comply with a code of practice applying to that equipment; or
 - (c) fails to comply with any requirement or notice issued by the chief executive or the Minister under [regulations 32 to 36](#DLM71579); or
-- (d) makes a declaration of conformity knowing the declaration to be false; or
-- (e) labels or otherwise represents interfering equipment or susceptible equipment as complying with these regulations, knowing the representation to be false; or
+- (d) makes a false declaration of conformity; or
+- (e) incorrectly labels, or otherwise falsely represents, interfering equipment or susceptible equipment as complying with these regulations; or
+- (ea) fails to label interfering equipment or susceptible equipment as required by or under these regulations; or
 - (f) uses interfering equipment, being a radio transmitter, otherwise than in accordance with a radio licence, a general user radio licence, an exemption, or a spectrum licence registered in accordance with [Part 3](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM196526) of the Act.
 
-(2) For the purposes of [section 128B](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197373) of the Act, every infringement notice must be in the form prescribed in [Part 1](#DLM72138) of Schedule 5.
+(2) For the purposes of [section 128B](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197373) of the Act, every infringement notice must be in the form prescribed in Part 1 of [Schedule 5](#DLM72137).
 
-(3) The infringement fees for the infringement offences are set out in [Part 2](#DLM72142) of Schedule 5.
+(3) The infringement fees for the infringement offences are set out in Part 2 of [Schedule 5](#DLM72137).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37(1)(a): amended, on 1 February 2015, by [regulation 17(1)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315305) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+- Regulation 37(1)(d): replaced, on 1 February 2015, by [regulation 17(2)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315305) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+- Regulation 37(1)(e): replaced, on 1 February 2015, by [regulation 17(2)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315305) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+- Regulation 37(1)(ea): inserted, on 1 February 2015, by [regulation 17(2)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315305) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+
+</details>
 
 ### Fees
 
@@ -811,25 +915,28 @@ The fees prescribed in [Schedule 6](#DLM72144) are inclusive of goods and servic
 
 (2) The chief executive may waive, in whole or in part, the payment of any fee payable for a radio licence if, in order to make available for a different use any frequency or frequencies or frequency band or frequency bands specified in a licence, the chief executive grants a new radio licence that specifies a different frequency or different frequencies or a different frequency band or different frequency bands.
 
+(3) The chief executive may waive, in whole or in part, the payment of any fee for a radio licence or spectrum licence if the service to which the fee relates is in response to a state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44(3): inserted, on 1 February 2015, by [regulation 18](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315306) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+
+</details>
+
 <a id="DLM72100"></a>
 
 #### 44A Discount for payment using online service
 
-(1) A person paying an annual administration fee by the due date by credit card or direct debit using an online service is entitled to a 10% discount on the amount of the fee that would otherwise be payable.
+(1) A person paying an annual administration fee by the due date using an online service is entitled to a 10% discount on the amount of the fee that would otherwise be payable.
 
-**Example**
-
-**Example**
-
-The holder of a radio licence (for a multiple repeater with bandwidth of 12.5 kHz), which has an anniversary of 1 March 2008, pays the annual administration fee by credit card over the Ministry of Economic Development's website on 13 February 2008. The correct amount payable is $450 ($500 less 10%).
-
-(2) In this regulation, **online service** means a service provided by, or on behalf of, the chief executive that allows payment of the fees under these regulations to be made by means of the Internet.
+(2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 44A: inserted, on 1 December 2005, by [regulation 7](../2005/171-radiocommunications-amendment-regulations-2005.md#DLM334390) of the Radiocommunications Amendment Regulations 2005 (SR 2005/171).
-- Regulation 44A example: amended, on 1 February 2008, by [regulation 10(a)](../2007/366-radiocommunications-amendment-regulations-2007.md#DLM1213824) of the Radiocommunications Amendment Regulations 2007 (SR 2007/366).
-- Regulation 44A example: amended, on 1 February 2008, by [regulation 10(b)](../2007/366-radiocommunications-amendment-regulations-2007.md#DLM1213824) of the Radiocommunications Amendment Regulations 2007 (SR 2007/366).
+- Regulation 44A(1): amended, on 1 February 2015, by [regulation 19(1)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315307) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+- Regulation 44A(1) example: revoked, on 1 February 2015, by [regulation 19(2)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315307) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+- Regulation 44A(2): revoked, on 1 February 2015, by [regulation 19(3)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315307) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 
 </details>
 
@@ -876,11 +983,13 @@ The first 3 licences are eligible licences; the last one is not as it is describ
 
 Radio Licencee Limited elects to provide an interference report if complaining about harmful interference in relation to any of its eligible licences. It will pay its fees online. All fees are due on the same day.
 
-If Radio Licencee Limited pays by credit card over the Ministry of Economic Development's website, the correct amount payable would be $1,310 ($500 less 20%, plus $300 less 20%, plus $500 less 20%, plus $300 less 10%).
+If Radio Licencee Limited pays over the Ministry of Business, Innovation, and Employment’s website, the correct amount payable would be $1,310 ($500 less 20%, plus $300 less 20%, plus $500 less 20%, plus $300 less 10%).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 44B: inserted, on 1 February 2008, by [regulation 11](../2007/366-radiocommunications-amendment-regulations-2007.md#DLM1213825) of the Radiocommunications Amendment Regulations 2007 (SR 2007/366).
+- Regulation 44B example: amended, on 1 February 2015, by [regulation 20(a)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315308) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+- Regulation 44B example: amended, on 1 February 2015, by [regulation 20(b)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315308) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 
 </details>
 
@@ -895,7 +1004,7 @@ If Radio Licencee Limited pays by credit card over the Ministry of Economic Deve
 
 (2) The amount payable is the total of the amounts calculated in respect of each eligible licence using the following formula:
 
-![Image](240-radiocommunications-regulations-2001/radiocommunicationss44c2.jpg)
+![This graphic contains a formula](240-radiocommunications-regulations-2001/radiocommunicationss44c2.jpg)
 
 where—
 
@@ -988,14 +1097,17 @@ The forms set out in [Schedule 7](#DLM72148) are the forms to be used for the ma
 
 (1) No person may use any radio transmitter on any merchant ship or aircraft of any nationality or registration, or on any foreign ship of war or foreign military aircraft, within the territorial limits of New Zealand except in accordance with—
 
-- (a) a radio licence or authority issued for that radio transmitter by an International Telecommunication Union administration that New Zealand is required to recognise under the International Telecommunication Convention; and
+- (a) one of the following:
+  - (i) a radio licence or authority issued for that radio transmitter by or on behalf of a member state of the International Telecommunication Union:
+  - (ii) a radio licence, a general user radio licence, or an exemption granted by the chief executive under these regulations:
+  - (iii) a spectrum licence registered in accordance with [Part 3](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM196526) of the Act; and
 - (b) any instructions given to the operator of the radio transmitter by the chief executive.
 
 (2) Every person who operates any radio transmitter in contravention of subclause (1) commits an offence and is liable on conviction to a fine not exceeding $20,000.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 48(1)(a): amended, on 1 July 2003, by [regulation 12](../2003/145-radiocommunications-amendment-regulations-2003.md#DLM194056) of the Radiocommunications Amendment Regulations 2003 (SR 2003/145).
+- Regulation 48(1)(a): replaced, on 1 February 2015, by [regulation 21](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315309) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 - Regulation 48(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1116,7 +1228,13 @@ If a radio licence specifies that the operator of any radio transmitter operatin
 
 #### 9 Documents must be available for inspection
 
-The holder of a radio licence or exemption must arrange for the radio licence or exemption, as the case may be, to be available at all times for inspection by an authorised officer.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9: revoked, on 1 February 2015, by [regulation 22](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315310) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM72124"></a>
 
@@ -1130,15 +1248,11 @@ If an authorised officer is of the opinion that a contravention of the Act or th
 
 [r 18(3)](#DLM71553)
 
-Returns must include—
+<details><summary>Amendment history</summary>
 
-- (a) the name of the supplier; and
-- (b) the name of the person to whom the radio transmitter was supplied; and
-- (c) the address and telephone number of the person to whom the radio transmitter was supplied; and
-- (d) the date on which the radio transmitter was supplied; and
-- (e) the make and model of the radio transmitter that was supplied; and
-- (f) the serial number of the radio transmitter that was supplied; and
-- (g) the frequency or frequencies, or range or ranges of frequencies, fitted to the radio transmitter that was supplied.
+- Schedule 2: revoked, on 1 February 2015, by [regulation 23](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315311) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+
+</details>
 
 <a id="DLM72126"></a>
 
@@ -1148,16 +1262,22 @@ Returns must include—
 
 The classes of certificates of competency that may be granted by the chief executive are—
 
-- (a) general operator's certificate:
-- (b) general radiotelephone operator's certificate:
-- (c) restricted radiotelephone operator's certificate:
+- (a) *\[Revoked\]*
+- (b) *\[Revoked\]*
+- (c) *\[Revoked\]*
 - (d) general amateur operator's certificate:
+- (da) maritime VHF operator’s certificate:
 - (e) *\[Revoked\]*
-- (f) other classes of certificates prescribed in the International Radio Regulations.
+- (f) classes of certificates prescribed in the International Radio Regulations.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 paragraph (a): revoked, on 1 February 2015, by [regulation 24(2)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315312) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+- Schedule 3 paragraph (b): revoked, on 1 February 2015, by [regulation 24(2)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315312) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+- Schedule 3 paragraph (c): revoked, on 1 February 2015, by [regulation 24(2)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315312) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+- Schedule 3 paragraph (da): inserted, on 1 February 2015, by [regulation 24(3)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315312) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 - Schedule 3 paragraph (e): revoked, on 17 June 2004, by [regulation 10](../2004/126-radiocommunications-amendment-regulations-2004.md#DLM256884) of the Radiocommunications Amendment Act 2004 (SR 2004/126).
+- Schedule 3 paragraph (f): amended, on 1 February 2015, by [regulation 24(4)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315312) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 
 </details>
 
@@ -1171,40 +1291,83 @@ The classes of certificates of competency that may be granted by the chief execu
 
 #### 1 General operator's certificate
 
-To qualify for a general operator's certificate for operation in the global maritime distress and safety system, a candidate must pass the appropriate examination based on the syllabus prescribed in the International Radio Regulations.
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 1: revoked, on 1 February 2015, by [regulation 25(2)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315313) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM72130"></a>
 
 #### 2 General radiotelephone operator's certificate
 
-To qualify for a general radiotelephone operator's certificate, including endorsement for operating in the global maritime distress and safety system, a candidate must pass the appropriate examination based on the syllabus prescribed in the International Radio Regulations.
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 2: revoked, on 1 February 2015, by [regulation 25(2)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315313) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM72131"></a>
 
 #### 3 Restricted radiotelephone operator's certificate
 
-To qualify for a restricted radiotelephone operator's certificate, a candidate must pass the appropriate examination based on the syllabus prescribed in the International Radio Regulations.
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 3: revoked, on 1 February 2015, by [regulation 25(2)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315313) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM72132"></a>
 
 #### 4 General amateur operator's certificate
 
-To qualify for a general amateur operator's certificate for operation on all scheduled amateur frequencies, a candidate must pass a written examination approved by the chief executive for the purpose that demonstrates a theoretical knowledge of—
+(1) To qualify for a general amateur operator's certificate for operation on all scheduled amateur frequencies, a candidate must pass either—
+
+- (a) a written examination of the kind described in subclause (2) that is approved for the purpose by the chief executive; or
+- (b) an examination of the kind described in subclause (3) that is recognised for the purpose by the chief executive.
+
+(2) A written examination of the kind referred to in subclause (1)(a) must demonstrate a theoretical knowledge of—
 
 - (a) the legal framework of New Zealand radiocommunications, including—
-  - (i) the International Radio Regulations of the International Telecommunication Union; and
+  - (i) the International Radio Regulations; and
   - (ii) the Act; and
   - (iii) these regulations; and
   - (iv) the New Zealand amateur radio licence conditions and frequency allocations; and
-- (b) the methods of radiocommunication, including radiotelephony, radiotelegraphy, and data and image; and
+- (b) the methods of radiocommunication, including radio-telephony, radio-telegraphy, and data and image; and
 - (c) radio system theory, including theory relating to transmitters, receivers, antennas and propagation, and measurements; and
 - (d) electromagnetic radiation; and
 - (e) electromagnetic compatibility; and
 - (f) avoidance and resolution of radio frequency interference.
 
+(3) An examination of the kind referred to in subclause (1)(b) must meet the requirements for a Harmonised Amateur Radio Examination Certificate that are prescribed in Annex 6 to the European Conference of Postal and Telecommunications Administrations (CEPT) Recommendation T/R 61-02 revised in Vilnius on 12 February 2004.
+
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 4: substituted, on 17 June 2004, by [regulation 11](../2004/126-radiocommunications-amendment-regulations-2004.md#DLM256885) of the Radiocommunications Amendment Regulations 2004 (SR 2004/126).
+- Schedule 4 clause 4: replaced, on 1 February 2015, by [regulation 25(3)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315313) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+
+</details>
+
+<a id="DLM6379758"></a>
+
+#### 4A Maritime VHF operator’s certificate
+
+To qualify for a maritime VHF operator’s certificate, a candidate must pass an examination approved by the chief executive for the purpose that demonstrates knowledge of—
+
+- (a) the regulatory framework relating to maritime radiocommunications:
+- (b) the principles and basic operation of maritime radiocommunications:
+- (c) the typical configurations and features of maritime VHF installations:
+- (d) basic safety operating procedures and operating procedures for distress and emergency situations:
+- (e) the purpose and basic operation of Emergency Position Indicating Radio Beacons (EPIRBs).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 4A: inserted, on 1 February 2015, by [regulation 25(3)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315313) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 
 </details>
 
@@ -1244,7 +1407,7 @@ Date of notice:
 
 Issued under [section 128B](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197373) of the Radiocommunications Act 1989
 
-Enforcement Authority: Ministry of Economic Development
+Enforcement Authority: Ministry of Business, Innovation, and Employment
 
 - To \[*full name*\]
 - \[*full address*\]
@@ -1269,9 +1432,9 @@ The fee for this infringement is $
 
 ###### **Payment of infringement fee**
 
-The infringement fee is payable to the chief executive of the Ministry of Economic Development within 28 days after \[*date notice served*\].
+The infringement fee is payable to the chief executive of the Ministry of Business, Innovation, and Employment within 28 days after \[*date notice served*\].
 
-The infringement fee may be paid to the chief executive of the Ministry of Economic Development at \[*address*\].
+The infringement fee may be paid to the chief executive of the Ministry of Business, Innovation, and Employment at \[*address*\].
 
 Payments by cheque or money order should be crossed “a/c payee”.
 
@@ -1293,33 +1456,33 @@ Payments by cheque or money order should be crossed “a/c payee”.
 
 ###### **Defences**
 
-- (3) You have a complete defence against proceedings if the infringement fee has been paid to the Ministry of Economic Development at the place for payment shown on the front page of this notice before or within 28 days after you have been served with a reminder notice.
+- (3) You have a complete defence against proceedings if the infringement fee has been paid to the Ministry of Business, Innovation, and Employment at the place for payment shown on the front page of this notice before or within 28 days after you have been served with a reminder notice.
 - Late payment or payment at any other place will not be a defence.
 
 ###### **Further action**
 
 - (4) If you wish to—
-  - (a) raise any matter relating to the alleged offence for consideration by the Ministry of Economic Development; or
+  - (a) raise any matter relating to the alleged offence for consideration by the Ministry of Business, Innovation, and Employment; or
   - (b) deny liability for the offence and request a court hearing (refer to paragraph 5); or
   - (c) admit liability for the offence, but wish to have a court consider written submissions as to penalty or otherwise (refer to paragraph 7),—
-- you should write to the Ministry of Economic Development at the address shown on the front page of this notice. Any such letter must be personally signed.
-- (5) You have a right to request a hearing. If you deny liability for the offence and request a hearing, the Ministry of Economic Development will serve you with a notice of hearing that sets out the place and time at which the matter will be heard by the court (unless it decides not to start court proceedings).
+- you should write to the Ministry of Business, Innovation, and Employment at the address shown on the front page of this notice. Any such letter must be personally signed.
+- (5) You have a right to request a hearing. If you deny liability for the offence and request a hearing, the Ministry of Business, Innovation, and Employment will serve you with a notice of hearing that sets out the place and time at which the matter will be heard by the court (unless it decides not to start court proceedings).
 - If the court finds you guilty of the offence, costs will be imposed in addition to any penalty.
 - (6) A request for a hearing must—
   - (a) be in writing and signed by you; and
-  - (b) be delivered to the Ministry of Economic Development at the address specified on the front page of this notice; and
+  - (b) be delivered to the Ministry of Business, Innovation, and Employment at the address specified on the front page of this notice; and
   - (c) be delivered before, or within 28 days after, service on you of a reminder notice.
 - (7) If you admit liability for the offence but want the court to consider your submissions as to penalty or otherwise, you must, in your letter,—
   - (a) ask for a hearing; and
   - (b) admit the offence; and
   - (c) set out the written submissions you wish to be considered by the court.
-- The Ministry of Economic Development will then file your letter with the court (unless it decides not to commence court proceedings). There is no provision for an oral hearing before the court if you follow this course of action.
+- The Ministry of Business, Innovation, and Employment will then file your letter with the court (unless it decides not to commence court proceedings). There is no provision for an oral hearing before the court if you follow this course of action.
 - Costs will be imposed in addition to any penalty.
 
 ###### **Non-payment of fee**
 
-- (8) If you do not pay the infringement fee and do not request a hearing within 28 days after the issue of this notice, you will be served with a reminder notice (unless the Ministry of Economic Development decides otherwise).
-- (9) If you do not pay the infringement fee and do not request a hearing within 28 days after being served with the reminder notice, you will become liable to pay costs in addition to the infringement fee (unless the Ministry of Economic Development decides not to commence proceedings against you).
+- (8) If you do not pay the infringement fee and do not request a hearing within 28 days after the issue of this notice, you will be served with a reminder notice (unless the Ministry of Business, Innovation, and Employment decides otherwise).
+- (9) If you do not pay the infringement fee and do not request a hearing within 28 days after being served with the reminder notice, you will become liable to pay costs in addition to the infringement fee (unless the Ministry of Business, Innovation, and Employment decides not to commence proceedings against you).
 
 ###### **Queries and correspondence**
 
@@ -1327,11 +1490,12 @@ Payments by cheque or money order should be crossed “a/c payee”.
   - (a) the date of the infringement; and
   - (b) the infringement notice number; and
   - (c) your address for replies.
-- All queries and all correspondence regarding this infringement must be directed to the Ministry of Economic Development at the address shown on the front page of this notice.
+- All queries and all correspondence regarding this infringement must be directed to the Ministry of Business, Innovation, and Employment at the address shown on the front page of this notice.
 - Further details of your rights and obligations are set out in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 Part 1 form: amended, on 1 February 2015, by [regulation 26(1)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6314670) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 - Schedule 5 Part 1 form: amended, on 10 October 2006, by [regulation 4(a)](../2006/271-radiocommunications-amendment-regulations-2006.md#DLM407818) of the Radiocommunications Amendment Regulations 2006 (SR 2006/271).
 - Schedule 5 Part 1 form: amended, on 10 October 2006, by [regulation 4(b)](../2006/271-radiocommunications-amendment-regulations-2006.md#DLM407818) of the Radiocommunications Amendment Regulations 2006 (SR 2006/271).
 
@@ -1339,21 +1503,26 @@ Payments by cheque or money order should be crossed “a/c payee”.
 
 ###### Part 2 Infringement fees
 
-| **Infringement offence** |  | **Infringement fee**<br>**($)**<br>**Individual** | **Body corporate** |
-| --- | --- | --- | --- |
-| (a) | installation, use, sale, distribution, or manufacture of interfering equipment or susceptible equipment—<br>- (i) without a declaration of conformity or exemption from the requirement to make a declaration of conformity; or<br>- (ii) that does not comply with a standard applying to that equipment; or<br>- (iii) that has been declared by the chief executive to be prohibited equipment; or<br>- (iv) is the subject of a notice of recall by the Minister: | 250 | 1,250 |
-| (b) | installation or use of interfering equipment or susceptible equipment in a manner that does not comply with a code of practice applying to that equipment: | 250 | 1,250 |
-| (c) | failure to comply with any requirement or notice issued by the chief executive or the Minister under these regulations: | 350 | 1,700 |
-| (d) | completion of a declaration of conformity, knowing the declaration to be false: | 350 | 1,700 |
-| (e) | labelling or otherwise representing interfering equipment or susceptible equipment as complying with these regulations, knowing the representation to be false: | 350 | 1,700 |
-| (f) | using interfering equipment, being a radio transmitter, otherwise than in accordance with a radio licence, a general user radio licence, an exemption granted by the chief executive under these regulations, or a spectrum licence registered in accordance with [Part 3](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM196526) of the Act: | 250 | 1,250 |
-| (g) | failure of a rightholder or manager or holder of a radio licence to notify the Registrar of the person's new name or address in accordance with [section 24A](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM196548) of the Act | 250 | 1,250 |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 5 Part 2 item (g): added, on 1 February 2008, by [regulation 14](../2007/366-radiocommunications-amendment-regulations-2007.md#DLM1213841) of the Radiocommunications Amendment Regulations 2007 (SR 2007/366).
+- Schedule 5 Part 2: replaced, on 1 February 2015, by [regulation 26(2)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6314670) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 
 </details>
+
+| **Infringement offence** |  | **Infringement fee ($)**<br>**Individual** | **Body corporate** |
+| --- | --- | --- | --- |
+| (a) | installation, use, offers of sale, sale, distribution, manufacture, or importation of interfering equipment or susceptible equipment— |  |  |
+|  | - (i) without a declaration of conformity or exemption from the requirement to make a declaration of conformity; or | 250 | 1,250 |
+|  | - (ii) that does not comply with a standard applying to that equipment; or | 350 | 1,700 |
+|  | - (iii) that has been declared by the chief executive to be prohibited equipment; or | 250 | 1,250 |
+|  | - (iv) that is the subject of a notice of recall by the Minister: | 250 | 1,250 |
+| (b) | installation or use of interfering equipment or susceptible equipment in a manner that does not comply with a code of practice applying to that equipment: | 350 | 1,700 |
+| (c) | failure to comply with any requirement or notice issued by the chief executive or the Minister under these regulations: | 350 | 1,700 |
+| (d) | completion of a false declaration of conformity: | 350 | 1,700 |
+| (e) | incorrect labelling or otherwise falsely representing interfering equipment or susceptible equipment as complying with these regulations: | 350 | 1,700 |
+| (f) | using interfering equipment, being a radio transmitter, otherwise than in accordance with a radio licence, a general user radio licence, an exemption granted by the chief executive under these regulations, or a spectrum licence registered in accordance with [Part 3](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM196526) of the Act: | 350 | 1,700 |
+| (g) | failure of a rightholder or manager or holder of a radio licence to notify the Registrar of the person's new name or address in accordance with [section 24A](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM196548) of the Act: | 250 | 1,250 |
+| (h) | failing to label interfering equipment or susceptible equipment as required under these regulations | 250 | 1,250 |
 
 <a id="DLM72144"></a>
 
@@ -1449,11 +1618,11 @@ Payments by cheque or money order should be crossed “a/c payee”.
 
 **To** the Registrar of Radio Frequencies
 
-I, \[*full name*\], chief executive of the Ministry of Economic Development, apply for a record of management rights to be recorded for the radio frequencies specified in the Schedule of this application.
+I, \[*full name*\], chief executive of the Ministry of Business, Innovation, and Employment, apply for a record of management rights to be recorded for the radio frequencies specified in the Schedule of this application.
 
 The record of management rights is to specify, for those frequencies, the particulars specified in the Schedule.
 
-Chief executive of the Ministry of Economic Development.
+Chief executive of the Ministry of Business, Innovation, and Employment.
 
 Date:
 
@@ -1477,15 +1646,17 @@ Date:
 - \_\_\_\_  dBW at  \_\_\_\_  MHz to  \_\_\_\_  dBW at  \_\_\_\_  MHz.
 - **Note:** The adjacent frequencies emission limits applicable to frequencies within each specified range must be determined in accordance with the following formula:
 
-|  |  |
-| --- | --- |
-| y = mx + C |  |
-|  | where— |
-|  | y = dBW |
-|  | x = MHz |
-|  | ![Image](240-radiocommunications-regulations-2001/radiocommunicationssch7.jpg) |
-|  |  |
-|  | C = the value of y where x = 0 (the y intercept). |
+y = mx + C
+
+where—
+
+y = dBW
+
+x = MHz
+
+![This graphic contains a formula](240-radiocommunications-regulations-2001/radiocommunicationssch7.jpg)
+
+C = the value of y where x = 0 (the y intercept).
 
 - (3) Protection limit (expressed as the e.i.r.p. (in dBW) of that limit):
 - \_\_\_\_  dBW at  \_\_\_\_  MHz to  \_\_\_\_  dBW at  \_\_\_\_  MHz.
@@ -1493,15 +1664,17 @@ Date:
 - \_\_\_\_  dBW at  \_\_\_\_  MHz to  \_\_\_\_  dBW at  \_\_\_\_  MHz.
 - **Note:** The protection limit applicable to frequencies within each specified range must be determined in accordance with the following formula:
 
-|  |  |
-| --- | --- |
-| y = mx + C |  |
-|  | where— |
-|  | y = dBW |
-|  | x = MHz |
-|  | ![Image](240-radiocommunications-regulations-2001/radiocommunicationssch7.jpg) |
-|  |  |
-|  | C = the value of y where x = 0 (the y intercept). |
+y = mx + C
+
+where—
+
+y = dBW
+
+x = MHz
+
+![This graphic contains a formula](240-radiocommunications-regulations-2001/radiocommunicationssch7.jpg)
+
+C = the value of y where x = 0 (the y intercept).
 
 - (4) Power floor levels (expressed as the e.i.r.p. (in dBW) of that level):
 - \_\_\_\_  dBW at  \_\_\_\_  MHz to  \_\_\_\_  dBW at  \_\_\_\_  MHz.
@@ -1509,15 +1682,17 @@ Date:
 - \_\_\_\_  dBW at  \_\_\_\_  MHz to  \_\_\_\_  dBW at  \_\_\_\_  MHz.
 - **Note**: The power floor level applicable to frequencies within each specified range must be determined in accordance with the following formula:
 
-|  |  |
-| --- | --- |
-| y = mx + C |  |
-|  | where— |
-|  | y = dBW |
-|  | x = MHz |
-|  | ![Image](240-radiocommunications-regulations-2001/radiocommunicationssch7.jpg) |
-|  |  |
-|  | C = the value of y where x = 0 (the y intercept). |
+y = mx + C
+
+where—
+
+y = dBW
+
+x = MHz
+
+![This graphic contains a formula](240-radiocommunications-regulations-2001/radiocommunicationssch7.jpg)
+
+C = the value of y where x = 0 (the y intercept).
 
 - If no power level is specified, the power floor level is –50dBW at all frequencies.
 - (5) The conditions that apply to licences created in relation to the record of management rights are \[*specify the conditions*\].
@@ -1528,6 +1703,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7 form 1: amended, on 1 February 2015, by [regulation 27(2)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315316) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 - Schedule 7 form 1: amended, on 1 July 2003, by [regulation 14(2)](../2003/145-radiocommunications-amendment-regulations-2003.md#DLM194058) of the Radiocommunications Amendment Regulations 2003 (SR 2003/145).
 
 </details>
@@ -1578,15 +1754,19 @@ Full address:
 - \[*Repeat if a second new boundary is created as a result of the transfer*.\]
 - **Note:** The adjacent frequencies emission limits applicable to frequencies within each specified range must be determined in accordance with the following formula:
 
-|  |  |
-| --- | --- |
-| y = mx + C |  |
-|  | where— |
-|  | y = dBW |
-|  | x = MHz |
-|  | ![Image](240-radiocommunications-regulations-2001/radiocommunicationssch7.jpg) |
-|  |  |
-|  | C = the value of y where x = 0 (the y intercept). |
+y = mx + C
+
+where—
+
+y = dBW
+
+x = MHz
+
+![This graphic contains a formula](240-radiocommunications-regulations-2001/radiocommunicationssch7.jpg)
+
+C = the value of y where x = 0 (the y intercept).
+
+- (3) Date on which the transfer of management rights will take effect \[*which should not be more than 1 month after the date of the notice*\]:
 
 **Note:** This notice must be signed in duplicate.
 
@@ -1594,6 +1774,7 @@ This notice must be accompanied by a rightholder's consent if [section 42(2)](..
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7 form 2: amended, on 1 February 2015, by [regulation 27(3)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315316) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 - Schedule 7 form 2: amended, on 1 July 2005, by [regulation 9(1)](../2005/171-radiocommunications-amendment-regulations-2005.md#DLM334394) of the Radiocommunications Amendment Regulations 2005 (2005 No 171).
 
 </details>
@@ -1620,10 +1801,15 @@ Occupation:
 
 Full address:
 
+Date on which manager would like the management rights to be aggregated:
+
+(*Note: this date is not guaranteed*)
+
 **Note:** This application must be signed in duplicate.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7 form 3: amended, on 1 February 2015, by [regulation 27(4)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315316) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 - Schedule 7 form 3: amended, on 1 July 2003, by [regulation 14(2)](../2003/145-radiocommunications-amendment-regulations-2003.md#DLM194058) of the Radiocommunications Amendment Regulations 2003 (SR 2003/145).
 
 </details>
@@ -1636,7 +1822,7 @@ Full address:
 
 **To** the Registrar of Radio Frequencies
 
-We, \[*full name*\], chief executive of the Ministry of Economic Development, and \[*full name*\], manager under record of management rights number \[*specify reference number*\], have agreed to modify the power floor level that applies to that record of management rights.
+We, \[*full name*\], chief executive of the Ministry of Business, Innovation, and Employment, and \[*full name*\], manager under record of management rights number \[*specify reference number*\], have agreed to modify the power floor level that applies to that record of management rights.
 
 We give notice that the power floor level specified in the Schedule applies, under that agreement, to that record of management rights from the date specified in the Schedule.
 
@@ -1652,7 +1838,7 @@ Occupation:
 
 Full address:
 
-Signed by \[*name of chief executive of the Ministry of Economic Development*\]:
+Signed by \[*name of chief executive of the Ministry of Business, Innovation, and Employment*\]:
 
 in the presence of:
 
@@ -1674,15 +1860,17 @@ Full address:
 - \_\_\_\_  dBW at  \_\_\_\_  MHz to  \_\_\_\_  dBW at  \_\_\_\_  MHz.
 - **Note:** The power floor level applicable to frequencies within each specified range must be determined in accordance with the following formula:
 
-|  |  |
-| --- | --- |
-| y = mx + C |  |
-|  | where— |
-|  | y = dBW |
-|  | x = MHz |
-|  | ![Image](240-radiocommunications-regulations-2001/radiocommunicationssch7.jpg) |
-|  |  |
-|  | C = the value of y where x = 0 (the y intercept). |
+y = mx + C
+
+where—
+
+y = dBW
+
+x = MHz
+
+![This graphic contains a formula](240-radiocommunications-regulations-2001/radiocommunicationssch7.jpg)
+
+C = the value of y where x = 0 (the y intercept).
 
 - (2) The date from which the modified power floor level will apply is \[*specify date*\].
 
@@ -1690,6 +1878,7 @@ Full address:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7 form 4: amended, on 1 February 2015, by [regulation 27(5)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315316) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 - Schedule 7 form 4: amended, on 1 July 2003, by [regulation 14(2)](../2003/145-radiocommunications-amendment-regulations-2003.md#DLM194058) of the Radiocommunications Amendment Regulations 2003 (SR 2003/145).
 
 </details>
@@ -1702,7 +1891,7 @@ Full address:
 
 **To** the Registrar of Radio Frequencies
 
-We, \[*full name*\], chief executive of the Ministry of Economic Development, and \[*full name*\], manager under record of management rights number \[*specify reference number*\], have agreed to modify the protection limit that applies to that record of management rights.
+We, \[*full name*\], chief executive of the Ministry of Business, Innovation, and Employment, and \[*full name*\], manager under record of management rights number \[*specify reference number*\], have agreed to modify the protection limit that applies to that record of management rights.
 
 We give notice that the protection limit specified in the Schedule applies, under that agreement, to that record of management rights, from the date specified in the Schedule.
 
@@ -1718,7 +1907,7 @@ Occupation:
 
 Full address:
 
-Signed by \[*name of chief executive of the Ministry of Economic Development*\]:
+Signed by \[*name of chief executive of the Ministry of Business, Innovation, and Employment*\]:
 
 in the presence of:
 
@@ -1740,22 +1929,25 @@ Full address:
 - \_\_\_\_  dBW at  \_\_\_\_  MHz to  \_\_\_\_  dBW at  \_\_\_\_  MHz.
 - **Note:** The protection limit applicable to frequencies within each specified range must be determined in accordance with the following formula:
 
-|  |  |
-| --- | --- |
-| y = mx + C |  |
-|  | where— |
-|  | y = dBW |
-|  | x = MHz |
-|  | ![Image](240-radiocommunications-regulations-2001/radiocommunicationssch7.jpg) |
-|  |  |
-|  | C = the value of y where x = 0 (the y intercept). |
+y = mx + C
+
+where—
+
+y = dBW
+
+x = MHz
+
+![This graphic contains a formula](240-radiocommunications-regulations-2001/radiocommunicationssch7.jpg)
+
+C = the value of y where x = 0 (the y intercept).
 
 - (2) The date from which the modified protection limit will apply is \[*specify date*\].
 
-**Note:**: This notice must be signed in duplicate.
+**Note:** This notice must be signed in duplicate.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7 form 5: amended, on 1 February 2015, by [regulation 27(5)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315316) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 - Schedule 7 form 5: amended, on 1 July 2003, by [regulation 14(2)](../2003/145-radiocommunications-amendment-regulations-2003.md#DLM194058) of the Radiocommunications Amendment Regulations 2003 (SR 2003/145).
 
 </details>
@@ -1810,15 +2002,17 @@ Full address:
 - \_\_\_\_  dBW at  \_\_\_\_  MHz to  \_\_\_\_  dBW at  \_\_\_\_  MHz.
 - **Note:** The adjacent frequencies emission limits applicable to frequencies within each specified range must be determined in accordance with the following formula:
 
-|  |  |
-| --- | --- |
-| y = mx + C |  |
-|  | where— |
-|  | y = dBW |
-|  | x = MHz |
-|  | ![Image](240-radiocommunications-regulations-2001/radiocommunicationssch7.jpg) |
-|  |  |
-|  | C = the value of y where x = 0 (the y intercept). |
+y = mx + C
+
+where—
+
+y = dBW
+
+x = MHz
+
+![This graphic contains a formula](240-radiocommunications-regulations-2001/radiocommunicationssch7.jpg)
+
+C = the value of y where x = 0 (the y intercept).
 
 - (4) The date from which modified adjacent frequencies emission limits will apply is \[*specify date*\].
 
@@ -1899,15 +2093,17 @@ Full address:
 
 - **Note:** The unwanted emission limits applicable to frequencies within each specified range must be determined in accordance with the following formula:
 
-|  |  |
-| --- | --- |
-| y = mx + C |  |
-|  | where— |
-|  | y = dBW |
-|  | x = MHz |
-|  | ![Image](240-radiocommunications-regulations-2001/radiocommunicationssch7.jpg) |
-|  |  |
-|  | C = the value of y where x = 0 (the y intercept). |
+y = mx + C
+
+where—
+
+y = dBW
+
+x = MHz
+
+![This graphic contains a formula](240-radiocommunications-regulations-2001/radiocommunicationssch7.jpg)
+
+C = the value of y where x = 0 (the y intercept).
 
 - (5) The maximum power, designation of emissions, and horizontal radiation pattern permitted under this licence are as follows:
   - (a) maximum power of emissions:  \_\_\_\_  dBW (e.i.r.p.):
@@ -1963,7 +2159,10 @@ Full address:
     | \_\_\_\_ | / \_\_\_\_  to |
     | \_\_\_\_ | / \_\_\_\_ |
 
-  - (b) the maximum permitted interfering signal or signals that apply to the protection location or locations or the protection area are \[*specify all of the maximum permitted interfering signals in dBuV/m*\].
+  - (b) the maximum permitted interfering signal or signals that apply to the protection location or locations or the protection area are \[*specify in dBuV/m*\] \[*specify the reference bandwidth\* on which the signals are based if the reference bandwidth is not the bandwidth specified in paragraph 5(b)*\].
+
+    (\***Note**: The reference bandwidth must be the bandwidth specified in paragraph 5(b) or a bandwidth specified as a condition in paragraph 9.)
+
 - (8) The authorities that apply to this licence are as follows:
   - (a) this licence may be transferred \*by the rightholder acting alone \[*or*\] \*by agreement between the manager and the rightholder:
   - (b) this licence may be cancelled \*by the rightholder acting alone \[*or*\] \*by the manager acting alone \[*or*\] \*by agreement between the manager and the rightholder:
@@ -1982,6 +2181,7 @@ This licence must be signed in duplicate.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7 form 7: amended, on 1 February 2015, by [regulation 27(6)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315316) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 - Schedule 7 form 7: amended, on 1 July 2005, by [regulation 9(1)](../2005/171-radiocommunications-amendment-regulations-2005.md#DLM334394) of the Radiocommunications Amendment Regulations 2005 (2005 No 171).
 
 </details>
@@ -2096,12 +2296,15 @@ Occupation:
 
 Full address:
 
+Date on which the transfer of spectrum licences will take effect \[*which should not be more than 1 month after the date of the notice*\]:
+
 **Note:** This notice must be signed in duplicate.
 
 This notice must be accompanied by a consent from all relevant managers if [section 56(2) or (3)](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM196961) of the Radiocommunications Act 1989 applies.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7 form 9: amended, on 1 February 2015, by [regulation 27(7)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315316) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 - Schedule 7 form 9: amended, on 1 July 2003, by [regulation 14(3)](../2003/145-radiocommunications-amendment-regulations-2003.md#DLM194058) of the Radiocommunications Amendment Regulations 2003 (SR 2003/145).
 
 </details>
@@ -2892,9 +3095,9 @@ Full address:
 
 [Section 108(6) and (7)](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197309), Radiocommunications Act 1989
 
-**To** the chief executive of the Ministry of Economic Development
+**To** the chief executive of the Ministry of Business, Innovation, and Employment
 
-I, \[*full name*\], being the rightholder for spectrum licence number \[*specify reference number*\] (*or* the holder of radio licence number \[*specify reference number*\] *or* the owner of the radionavigation or safety receiver described as \[*specify description of receiver*\]), request under [section 108(6)](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197309) (*or* section 108(7)) of the Radiocommunications Act 1989 that the chief executive of the Ministry of Economic Development refer the matter described below to arbitration under [section 109](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197314) of that Act.
+I, \[*full name*\], being the rightholder for spectrum licence number \[*specify reference number*\] (*or* the holder of radio licence number \[*specify reference number*\] *or* the owner of the radionavigation or safety receiver described as \[*specify description of receiver*\]), request under [section 108(6)](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197309) (*or* section 108(7)) of the Radiocommunications Act 1989 that the chief executive of the Ministry of Business, Innovation, and Employment refer the matter described below to arbitration under [section 109](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197314) of that Act.
 
 - (1) The respondent's name is \[*specify full name of respondent*\].
 - (2) The respondent is the rightholder for spectrum licence number \[*specify reference number*\] (*or* the holder of radio licence number \[*specify reference number*\]).
@@ -2902,7 +3105,7 @@ I, \[*full name*\], being the rightholder for spectrum licence number \[*specify
 - (\*4) The action specified in the notice has not been taken within 10 working days of the notice being properly given.
 - (\*5) I continue to believe that the respondent's transmissions have caused or contributed to, or are causing or contributing to, harmful interference in my protection area.
 - (\*6) I continue to believe that the action that is specified in the notice is justified.
-- (7) The matters that the chief executive of the Ministry of Economic Development must be satisfied of in [section 109(1)(a) to (c) and (f)](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197314) of the Radiocommunications Act 1989 are satisfied because \[*specify sufficient information to satisfy the chief executive of the Ministry of Economic Development of the matters specified in section 109(1)(a) to (c) and (f) of the Radiocommunications Act 1989. Supporting documentation should be attached if appropriate*\].
+- (7) The matters that the chief executive of the Ministry of Business, Innovation, and Employment must be satisfied of in [section 109(1)(a) to (c) and (f)](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197314) of the Radiocommunications Act 1989 are satisfied because \[*specify sufficient information to satisfy the chief executive of the Ministry of Business, Innovation, and Employment of the matters specified in section 109(1)(a) to (c) and (f) of the Radiocommunications Act 1989. Supporting documentation should be attached if appropriate*\].
 - (8) The respondent and I have not agreed on a method of reaching an agreement to deal with the harmful interference or to refer the matter to arbitration.
 
 |  |
@@ -2910,7 +3113,7 @@ I, \[*full name*\], being the rightholder for spectrum licence number \[*specify
 | *or* |
 
 - (8) The respondent and I agreed on a method of reaching an agreement to deal with the harmful interference under [section 108(5)(c)](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197309) of the Radiocommunications Act 1989, but no agreement was reached within 20 working days of the notice being properly given.
-- (\*9) The chief executive of the Ministry of Economic Development has made the following directions under [section 108(3)](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197309) of the Radiocommunications Act 1989: \[*briefly describe the directions*\].
+- (\*9) The chief executive of the Ministry of Business, Innovation, and Employment has made the following directions under [section 108(3)](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197309) of the Radiocommunications Act 1989: \[*briefly describe the directions*\].
 - (10) My address for service is \[*specify address*\].
 
 \*Delete if inapplicable.
@@ -2931,13 +3134,14 @@ Address:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7 form 26: amended, on 1 February 2015, by [regulation 27(8)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315316) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 - Schedule 7 form 26: added, on 1 July 2003, by [regulation 14(4)](../2003/145-radiocommunications-amendment-regulations-2003.md#DLM194058) of the Radiocommunications Amendment Regulations 2003 (SR 2003/145).
 
 </details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 13 September 2001.
 
@@ -3065,50 +3269,23 @@ Diane Morcom,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 23 June 2005.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Radiocommunications Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Radiocommunications Regulations 2001 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Radiocommunications Amendment Regulations 2014](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6314677) (LI 2014/374)
 
 Radiocommunications Amendment Act 2012 (2012 No 65): [section 7](../../../act/public/2012/65-radiocommunications-amendment-act-2012.md#DLM4444410)
 
