@@ -9,9 +9,9 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2015-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 February 2015
 
 **Assent:** 30 March 1988
 
@@ -795,9 +795,9 @@ The Public Service comprises departments (and any departmental agencies that are
 
 **department** means a department specified in [Schedule 1](#DLM130706)
 
-**departmental agency** means a departmental agency specified in the first column of Schedule 1A, which is part of its host department
+**departmental agency** means a departmental agency specified in the first column of [Schedule 1A](#DLM6379002), which is part of its host department
 
-**host department** means the department identified as the host department of a departmental agency in the second column of Schedule 1A.
+**host department** means the department identified as the host department of a departmental agency in the second column of [Schedule 1A](#DLM6379002).
 
 (2) Unless the context otherwise requires, every reference in this or any other enactment to a department includes any departmental agency that is part of the department.
 
@@ -882,7 +882,7 @@ Except as provided in this or any other enactment,—
 
 (1) The Governor-General may, by Order in Council, amend [Schedule 1](#DLM130706) if a department is disestablished or its name is changed or a new department is established.
 
-(1A) The Governor-General may, by Order in Council, amend Schedule 1A if a departmental agency is disestablished, if its name, its host department's name, or its host department is changed, or if a new departmental agency is established.
+(1A) The Governor-General may, by Order in Council, amend [Schedule 1A](#DLM6379002) if a departmental agency is disestablished, if its name, its host department's name, or its host department is changed, or if a new departmental agency is established.
 
 (2) To avoid doubt, this section does not limit the need for a department or departmental agency that has been established by an Act of Parliament to be disestablished or have its name changed by an Act of Parliament.
 
@@ -1072,7 +1072,7 @@ A transfer of functions from one department (**Department A**) to another depart
 
 #### 30K Other saving and transitional matters arising from reorganisations within Public Service
 
-The Governor-General may, by Order in Council, provide for savings and transitional matters connected with the disestablishment  or change of name of a department, the transfer of functions between departments, or the establishment of a new department.
+The Governor-General may, by Order in Council, provide for savings and transitional matters connected with the disestablishment or change of name of a department, the transfer of functions between departments, or the establishment of a new department.
 
 <details><summary>Amendment history</summary>
 
@@ -1164,7 +1164,7 @@ The Governor-General may, by Order in Council, provide for savings and transitio
 (2) The independence provided in subsection (1) is subject to—
 
 - (a) the requirement in [section 50(4)](#DLM129598) that a chief executive may only appoint an employee to a key position with the Commissioner's agreement; and
-- (b) the requirement in [section 59(5)](#DLM5478467) that a chief executive have regard to the wishes of the relevant Minister in relation to decisions on ministerial staff.
+- (b) the requirement in [section 59(5)](#DLM129736) that a chief executive have regard to the wishes of the relevant Minister in relation to decisions on ministerial staff.
 
 <details><summary>Amendment history</summary>
 
@@ -1465,7 +1465,7 @@ for the time being appointed by the Commissioner to exercise and perform them, w
 (2D) A delegate described in subsection (2A) must comply with the following obligations in relation to the performance of a delegated function or the exercise of a delegated power (in the same way as a delegate described in subsection (1A) must comply with them):
 
 - (a) all relevant statutory obligations; and
-- (b) all relevant obligations in a code of conduct set by the Commissioner under [section 57(2)](#DLM5478454).
+- (b) all relevant obligations in a code of conduct set by the Commissioner under [section 57(2)](#DLM129724).
 
 (2E) Any information held by a delegate described in subsection (2A) in relation to the performance of a delegated function or the exercise of a delegated power is, for the purposes of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) (*see* [section 2(5)](../1982/156-official-information-act-1982.md#DLM64790) of that Act), deemed to be held by,—
 
@@ -1647,7 +1647,7 @@ Each chief executive of a department or departmental agency is responsible for�
 
 (1) The Commissioner may arrange for a State services employee to be seconded elsewhere in the State services (with the agreement of the employee and the relevant chief executives) for the purpose of developing senior leadership and management capability in the State services.
 
-(2) [Sections 60](#DLM5478469), [61](#DLM5478470), and [65](#DLM5478483) do not apply to the secondment.
+(2) [Sections 60](#DLM129739), [61](#DLM129740), and [65](#DLM129755) do not apply to the secondment.
 
 <details><summary>Amendment history</summary>
 
@@ -1852,7 +1852,7 @@ The Commissioner has the following functions in relation to this subpart:
 
 </details>
 
-<a id="DLM5478449"></a>
+<a id="DLM129719"></a>
 
 #### 56 General principles
 
@@ -1889,7 +1889,7 @@ The Commissioner has the following functions in relation to this subpart:
 
 </details>
 
-<a id="DLM5478454"></a>
+<a id="DLM129724"></a>
 
 #### 57 Commissioner may set minimum standards of integrity and conduct
 
@@ -1907,7 +1907,7 @@ The Commissioner has the following functions in relation to this subpart:
 
 (4) The Commissioner's functions include providing advice and guidance to the State services (except Crown Research Institutes and their subsidiaries) on matters, or at times, that affect the integrity and conduct of those within the State services (including, for example, on the interpretation of relevant standards and on the application of a code of conduct in specific cases).
 
-1988 No 20 [ss 6(ha)](#DLM129446), [57C(2)](#DLM5478460)
+1988 No 20 [ss 6(ha)](#DLM129446), [57C(2)](#DLM129731)
 
 <details><summary>Amendment history</summary>
 
@@ -1920,13 +1920,13 @@ The Commissioner has the following functions in relation to this subpart:
 
 </details>
 
-<a id="DLM5478456"></a>
+<a id="DLM129727"></a>
 
 #### 57A Agencies must comply with minimum standards except in particular circumstances
 
-(1) An agency (including its employees and individuals working as contractors or secondees in relation to a function, duty, or power of the agency) must comply with any standards that apply to it under [section 57](#DLM5478454).
+(1) An agency (including its employees and individuals working as contractors or secondees in relation to a function, duty, or power of the agency) must comply with any standards that apply to it under [section 57](#DLM129724).
 
-(2) However, an agency referred to in [section 57(1)(b) to (d)](#DLM5478454) may derogate from a particular standard if the agency has—
+(2) However, an agency referred to in [section 57(1)(b) to (d)](#DLM129724) may derogate from a particular standard if the agency has—
 
 - (a) obtained the prior written approval of its responsible Minister to the derogation; and
 - (b) sent a copy of the approval to the Commissioner.
@@ -1940,11 +1940,11 @@ The Commissioner has the following functions in relation to this subpart:
 
 </details>
 
-<a id="DLM5478458"></a>
+<a id="DLM129729"></a>
 
 #### 57B Breaches of minimum standards
 
-The Commissioner may advise the responsible Minister if, in the opinion of the Commissioner, a serious breach of any minimum standard applied to an agency under [section 57](#DLM5478454) has occurred, or is likely to occur.
+The Commissioner may advise the responsible Minister if, in the opinion of the Commissioner, a serious breach of any minimum standard applied to an agency under [section 57](#DLM129724) has occurred, or is likely to occur.
 
 <details><summary>Amendment history</summary>
 
@@ -1952,11 +1952,11 @@ The Commissioner may advise the responsible Minister if, in the opinion of the C
 
 </details>
 
-<a id="DLM5478460"></a>
+<a id="DLM129731"></a>
 
 #### 57C Commissioner's powers when setting and enforcing minimum standards
 
-(1) The Commissioner may, when acting under [sections 57 to 57B](#DLM5478454) in respect of any agency referred to in [section 57(1)(b) to (d)](#DLM5478454), exercise the powers in [sections 7 to 9](#DLM129454) that the Commissioner may exercise in respect of departments, including the powers in [section 25](#DLM129500).
+(1) The Commissioner may, when acting under [sections 57 to 57B](#DLM129724) in respect of any agency referred to in section 57(1)(b) to (d), exercise the powers in [sections 7 to 9](#DLM129454) that the Commissioner may exercise in respect of departments, including the powers in [section 25](#DLM129500).
 
 (2) *\[Repealed\]*
 
@@ -1967,7 +1967,7 @@ The Commissioner may advise the responsible Minister if, in the opinion of the C
 
 </details>
 
-<a id="DLM5478462"></a>
+<a id="DLM129733"></a>
 
 #### 58 Equal employment opportunities
 
@@ -1975,7 +1975,7 @@ The Commissioner may advise the responsible Minister if, in the opinion of the C
 
 (2) *\[Repealed\]*
 
-(3) For the purposes of this section and [section 56](#DLM5478449), an **equal employment opportunities programme** means a programme that is aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect to the employment of any persons or group of persons.
+(3) For the purposes of this section and [section 56](#DLM129719), an **equal employment opportunities programme** means a programme that is aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect to the employment of any persons or group of persons.
 
 1988 No 20 [s 6(g)](#DLM129446)
 
@@ -1989,7 +1989,7 @@ The Commissioner may advise the responsible Minister if, in the opinion of the C
 
 </details>
 
-<a id="DLM5478467"></a>
+<a id="DLM129736"></a>
 
 #### 59 Employees of departments
 
@@ -2003,13 +2003,13 @@ The Commissioner may advise the responsible Minister if, in the opinion of the C
 
 - (a) to have delegated to the chief executive of the departmental agency the following rights, duties, and powers:
   - (i) those described in subsection (1)(a), (b), and (c) and [section 69(a) and (c)](#DLM129770); and
-  - (ii) those described in [sections 60 to 64](#DLM5478469); and
+  - (ii) those described in [sections 60 to 64](#DLM129739); and
   - (iii) those described in [sections 82](#DLM130330) and [83](#DLM130332); and
 - (b) not to have those rights, duties, and powers in relation to those employees.
 
 (3) The chief executive of a departmental agency may exercise the rights, duties, and powers deemed to have been delegated to him or her under subsection (2) in the same manner, subject to the same restrictions, and with the same effect as if they had been conferred on him or her directly by this Act and not by delegation.
 
-(4) Appointments under subsection (1)(a) or (2)(a)(i) (except of ministerial staff) are provisional pending the outcome of any review under [section 65](#DLM5478483).
+(4) Appointments under subsection (1)(a) or (2)(a)(i) (except of ministerial staff) are provisional pending the outcome of any review under [section 65](#DLM129755).
 
 (5) The chief executive of the department that is responsible for the employment of ministerial staff across all Ministers' offices must have regard to the wishes of the relevant Minister in relation to ministerial staff.
 
@@ -2019,19 +2019,19 @@ The Commissioner may advise the responsible Minister if, in the opinion of the C
 
 </details>
 
-<a id="DLM5478469"></a>
+<a id="DLM129739"></a>
 
 #### 60 Appointments on merit
 
 A chief executive, in making an appointment under this Act, shall give preference to the person who is best suited to the position.
 
-<a id="DLM5478470"></a>
+<a id="DLM129740"></a>
 
 #### 61 Obligation to notify vacancies
 
 Where a chief executive of a department intends to fill a position that is vacant or is to become vacant in the department, the chief executive shall, wherever practicable, notify the vacancy or prospective vacancy in a manner sufficient to enable suitably qualified persons to apply for the position.
 
-<a id="DLM5478471"></a>
+<a id="DLM129741"></a>
 
 #### 61A Restriction of redundancy payments in certain situations
 
@@ -2048,11 +2048,11 @@ Where a chief executive of a department intends to fill a position that is vacan
   - (iv) is on terms and conditions of employment (including redundancy and superannuation conditions) that are no less favourable; and
   - (v) is on terms that treat service within the State services as if it were continuous service.
 
-(2) [Sections 60](#DLM5478469), [61](#DLM5478470), and [65](#DLM5478483) do not apply in relation to the offer of an alternative position.
+(2) [Sections 60](#DLM129739), [61](#DLM129740), and [65](#DLM129755) do not apply in relation to the offer of an alternative position.
 
 (3) This section overrides [Part 6A](../2000/24-employment-relations-act-2000.md#DLM59172) of the Employment Relations Act 2000.
 
-1988 No 20 [ss 30E](#DLM129523), [30F](#DLM129527), [61A](#DLM5478471), [61B(1)](#DLM5478474)
+1988 No 20 [ss 30E](#DLM129523), [30F](#DLM129527), 61A, [61B(1)](#DLM129745)
 
 <details><summary>Amendment history</summary>
 
@@ -2070,9 +2070,9 @@ Where a chief executive of a department intends to fill a position that is vacan
 
 (3) For the purposes of this section,—
 
-**new redundancy-related sections** means [sections 61A](#DLM5478471) and [61B](#DLM5478474) after their amendment by the [State Sector Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md)
+**new redundancy-related sections** means [sections 61A](#DLM129741) and [61B](#DLM129745) after their amendment by the [State Sector Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md)
 
-**old redundancy-related sections** means [sections 30C](#DLM129519), [30D](#DLM129521), [30E](#DLM129523), [30F](#DLM129527), [61A](#DLM5478471), and [61B](#DLM5478474) as they were in force immediately before their repeal by the [State Sector Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md).
+**old redundancy-related sections** means [sections 30C](#DLM129519), [30D](#DLM129521), [30E](#DLM129523), [30F](#DLM129527), [61A](#DLM129741), and [61B](#DLM129745) as they were in force immediately before their repeal by the [State Sector Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md).
 
 <details><summary>Amendment history</summary>
 
@@ -2080,13 +2080,13 @@ Where a chief executive of a department intends to fill a position that is vacan
 
 </details>
 
-<a id="DLM5478474"></a>
+<a id="DLM129745"></a>
 
 #### 61B Application of employee provisions to transfers of functions between Crown entities and departments
 
 (1) The following provisions apply both to a transfer of functions from a Crown entity to a department and to a transfer of functions from a department to a Crown entity:
 
-- (a) [sections 61A](#DLM5478471) and [61C](#DLM5478478):
+- (a) [sections 61A](#DLM129741) and [61C](#DLM129750):
 - (b) [sections 30H](#DLM129533), [30I](#DLM129536), and [61D](#DLM5485811) in so far as—
   - (i) those sections relate to a collective employment agreement that binds the chief executive of the Crown entity or department before the transfer of the functions; and
   - (ii) that collective employment agreement applies to an employee whose position in the Crown entity or department ceases to exist as a result of the transfer of functions.
@@ -2104,7 +2104,7 @@ Where a chief executive of a department intends to fill a position that is vacan
 
 </details>
 
-<a id="DLM5478478"></a>
+<a id="DLM129750"></a>
 
 #### 61C Union coverage where department ceases to be part of Public Service
 
@@ -2148,7 +2148,7 @@ When any department or part of any department ceases (other than as a result of 
 
 </details>
 
-<a id="DLM5478480"></a>
+<a id="DLM129752"></a>
 
 #### 62 Acting appointments
 
@@ -2158,7 +2158,7 @@ When any department or part of any department ceases (other than as a result of 
 
 1962 No 132 s 33
 
-<a id="DLM5478481"></a>
+<a id="DLM129753"></a>
 
 #### 63 Evidence of appointments
 
@@ -2168,13 +2168,13 @@ When any department or part of any department ceases (other than as a result of 
 
 1962 No 132 s 34
 
-<a id="DLM5478482"></a>
+<a id="DLM129754"></a>
 
 #### 64 Obligation to notify appointments
 
 The chief executive of a department shall notify to the employees within the department every appointment (other than that of an acting, temporary, or casual employee) made by the chief executive to an office or position in the department.
 
-<a id="DLM5478483"></a>
+<a id="DLM129755"></a>
 
 #### 65 Review of appointments
 
@@ -2191,11 +2191,11 @@ The chief executive of a department shall notify to the employees within the dep
 
 </details>
 
-<a id="DLM5478486"></a>
+<a id="DLM129758"></a>
 
 #### 66 Certain sections do not apply in relation to ministerial staff
 
-[Sections 60](#DLM5478469), [61](#DLM5478470), [64](#DLM5478482), and [65](#DLM5478483) do not apply in relation to ministerial staff.
+[Sections 60](#DLM129739), [61](#DLM129740), [64](#DLM129754), and [65](#DLM129755) do not apply in relation to ministerial staff.
 
 <details><summary>Amendment history</summary>
 
@@ -2705,7 +2705,7 @@ Education service chief executives and employees are immune from liability in ci
 
 - (a) representatives of the employers whose employees will be bound by the code of conduct, which representatives shall be employers, or organisations of employers, of persons employed in the education service; and
 - (b) the organisations of employees employed in the education service that represent the employees who will be bound by the code of conduct; and
-- (c) the Commissioner, and must have regard to any code of conduct issued by the Commissioner under [section 57](#DLM5478454).
+- (c) the Commissioner, and must have regard to any code of conduct issued by the Commissioner under [section 57](#DLM129724).
 
 (4) Nothing in this section prevents the prescribing by an employer of standards of integrity or conduct that are to apply to that employer's employees (being standards which are not inconsistent with any code of conduct issued by the chief executive of the Ministry under this section and which apply in relation to employees of that employer).
 
@@ -3571,8 +3571,6 @@ Without limiting the provisions of the Acts Interpretation Act 1924, it is hereb
 
 </details>
 
-Canterbury Earthquake Recovery Authority
-
 Crown Law Office
 
 Department of Conservation
@@ -3634,7 +3632,7 @@ The Treasury
 - Schedule 1 Archives New Zealand: repealed, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
 - Schedule 1 Archives New Zealand (Te Rua Mahara o te Kāwanatanga): repealed, on 1 February 2011, by [section 19](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431136) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 - Schedule 1 Audit Department: repealed, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
-- Schedule 1 Canterbury Earthquake Recovery Authority: inserted, on 29 March 2011, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/65-state-sector-canterbury-earthquake-recovery-authority-order-2011.md) of the State Sector (Canterbury Earthquake Recovery Authority) Order 2011 (SR 2011/65).
+- Schedule 1 Canterbury Earthquake Recovery Authority: repealed, on 1 February 2015, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/372-state-sector-establishment-of-canterbury-earthquake-recovery-authority-as.md) of the State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014 (LI 2014/372).
 - Schedule 1 Customs Department: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Schedule 1 Department for Courts: repealed, on 1 October 2003, by [section 7(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Schedule 1 Department of Building and Housing: repealed, on 1 July 2012, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/91-state-sector-ministry-of-business-innovation-and-employment-order-2012.md) of the State Sector (Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/91).
@@ -3690,6 +3688,29 @@ The Treasury
 - Schedule 1 State Insurance Office: repealed, on 28 June 1990, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md) of the State Insurance Act 1990 (1990 No 36).
 - Schedule 1 Statistics New Zealand: inserted, on 15 December 1994, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) of the Statistics Amendment Act 1994 (1994 No 159).
 - Schedule 1 Valuation Department: repealed, on 1 July 1998, by [section 14(2)](../1998/70-valuation-department-restructuring-act-1998.md#DLM427790) of the Valuation Department (Restructuring) Act 1998 (1998 No 70).
+
+</details>
+
+<a id="DLM6379002"></a>
+
+## Schedule 1A
+
+[ss 27A](#DLM5485261), [30A](#DLM129513)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: inserted, on 1 February 2015, by [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+
+</details>
+
+|  |  |
+| --- | --- |
+| **Departmental agency** | **Host department** |
+| Canterbury Earthquake Recovery Authority | Department of the Prime Minister and Cabinet |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: amended, on 1 February 2015, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/372-state-sector-establishment-of-canterbury-earthquake-recovery-authority-as.md) of the State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014 (LI 2014/372).
 
 </details>
 
@@ -4262,6 +4283,40 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 17 May 2012.
 
+**State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 8th day of December 2014
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to sections 30A, 30C, 30K, and 61AB of the State Sector Act 1988, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+
+**Order**
+
+#### 1 Title
+
+This order is the [State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/372-state-sector-establishment-of-canterbury-earthquake-recovery-authority-as.md).
+
+#### 2 Commencement
+
+This order comes into force on 1 February 2015.
+
+#### 3 State Sector Act 1988 amended
+
+(1), (2) *Amendment(s) incorporated in the Act(s)*.
+
+(3) Sections 30E and 30F of the State Sector Act 1988 apply to the transfer of functions from the department Canterbury Earthquake Recovery Authority to the departmental agency Canterbury Earthquake Recovery Authority.
+
+(4) Sections 30H and 30I of the State Sector Act 1988 apply to things coming into force, entered into, or created during the transitional period beginning on 1 February 2015 and ending on 18 April 2016 after the transfer of functions referred to in subclause (3).
+
+Michael Webster,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 11 December 2014.
+
 **Reprints notes**
 
 ### 1 General
@@ -4278,6 +4333,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/372-state-sector-establishment-of-canterbury-earthquake-recovery-authority-as.md) (LI 2014/372)
+
 [State Sector Amendment Act (No 2) 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/133-state-sector-amendment-act-no-2-2013.md) (2013 No 133)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
@@ -4291,8 +4348,6 @@ Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/136-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) (SR 2011/136)
-
-[State Sector (Canterbury Earthquake Recovery Authority) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/65-state-sector-canterbury-earthquake-recovery-authority-order-2011.md) (SR 2011/65)
 
 Public Records Amendment Act (No 2) 2010 (2010 No 133): [section 19](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431136)
 
