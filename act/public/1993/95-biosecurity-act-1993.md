@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2014-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2015-02-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 June 2014
+**Version as at:** 28 July 2014
 
 **Assent:** 26 August 1993
 
@@ -595,7 +595,7 @@ A provision in this Act that applies in the territorial sea must be interpreted 
 - (a) to the extent provided in subsections (1), (5), and (6), and [sections 7A to 7D](#DLM315235); and
 - (b) to the extent that those enactments are expressly amended by [section 168(1)](#DLM316769),—
 
-this Act must not be construed so as to affect or derogate in any way from the provisions of the [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364), the [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625), the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), the [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965), the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410).
+this Act must not be construed so as to affect or derogate in any way from the provisions of the [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364), the [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625), the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), the [Te Urewera Act 2014](../2014/51-te-urewera-act-2014.md#DLM6183600), the [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965), the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410).
 
 (3) This Act must not be construed so as to affect or derogate in any way from the provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and, in particular, the provisions of this Act do not affect the obligations of any person under the Customs and Excise Act 1996 in relation to goods.
 
@@ -616,6 +616,7 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 <details><summary>Amendment history</summary>
 
 - Section 7: replaced, on 26 November 1997, by [section 4](../1997/89-biosecurity-amendment-act-1997.md#DLM415921) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 7(2): amended, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
 - Section 7(2): amended, on 28 June 2013, by [section 169(2)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670816) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 7(2): amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
 - Section 7(2)(a): amended, on 28 June 2013, by [section 169(1)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670816) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
@@ -6235,6 +6236,12 @@ The purpose of this Part is to provide a framework that enables the government a
 
 (4) The order is deemed to have been revoked at the close of 31 December in the year after the year in which it was made unless it has been confirmed by an Act of Parliament passed before or on that day.
 
+2016-07-01
+
+[Biosecurity (Readiness and Response—Kiwifruit Levy) Order 2015](../../../secondary-legislation/pco-drafted/2015/12-biosecurity-readiness-and-responsekiwifruit-levy-order-2015.md#DLM6375236)
+
+Unless confirmed, order is revoked on close of 30 June 2016. See s 100ZH(2).
+
 <details><summary>Amendment history</summary>
 
 - Section 100ZH: inserted, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -7635,12 +7642,6 @@ it shall be deemed to have been revoked with the close of 30 June in that next y
 - (b) has not ceased, and will not cease, to have effect on or before 1 January in the year after the next year by virtue of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012,—
 
 it shall be deemed to have been revoked with the close of 31 December in the year after the year in which it was made, unless it has been confirmed by an Act of Parliament passed on or before that day.
-
-2015-07-01
-
-[Biosecurity (System Entry Levy) (Border Processing––Trade Single Window) Amendment Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/156-biosecurity-system-entry-levy-border-processingtrade-single-window-amendment.md)
-
-This Order deemed revoked on close of 30 June 2015 unless confirmed prior to that date.
 
 <details><summary>Amendment history</summary>
 
@@ -11596,6 +11597,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Urewera Act 2014 (2014 No 51): [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949)
 
 [Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965802) (2014 No 11)
 
