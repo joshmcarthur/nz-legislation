@@ -10,13 +10,13 @@ gazetted: "2005-09-29"
 
 # Big Wednesday Rules 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/273/en/2011-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/273/en/2015-02-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2011
+**Version as at:** 5 February 2015
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These rules are administered by the New Zealand Lotteries Commission.
 
@@ -73,7 +73,7 @@ In these rules, unless the context otherwise requires,—
 
 **Act** means the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496)
 
-**advance game entry**—
+**advance selection**—
 
 - (a) means a selection in relation to a game or games that follow the game that is current at the time of selection; but
 - (b) does not include a multi-draw selection
@@ -132,8 +132,6 @@ In these rules, unless the context otherwise requires,—
 
 **letter selection** means the selection of the letter “H” or the letter “T” made in conjunction with a numbers selection
 
-**mail order retailer** means a retailer appointed by the Commission as a mail order selling agent for Big Wednesday
-
 **maximum number of games** means, for each of division 1 and division 2, the maximum number of consecutive games determined by the Commission under [rule 23(1)(a)(ii)](#DLM353211)
 
 **multi-draw selection** means a selection for 2 or more consecutive games
@@ -142,9 +140,16 @@ In these rules, unless the context otherwise requires,—
 
 **payment** includes the handing over of a prize
 
+**play it again selection** means a selection made using a play it again ticket in accordance with these rules
+
+**play it again ticket** means a ticket that—
+
+- (a) has been issued in printed form by a terminal; and
+- (b) the Commission has determined as being valid for the purpose of processing a new ticket
+
 **player** means a person participating in a game
 
-**players agent** means an agent approved by the Commission to undertake, on behalf of players, the services described in [rule 18](#DLM353204)
+**players agent** means an agent approved by the Commission to undertake, on behalf of players, the services described in [rule 18](#DLM1768615)
 
 **prize** means—
 
@@ -158,7 +163,7 @@ In these rules, unless the context otherwise requires,—
 **purchased electronically**, in relation to a ticket,—
 
 - (a) means purchased from the Commission by electronic means; but
-- (b) does not include a purchase made from any other retailer or a purchase made by post or other delivery service
+- (b) does not include a purchase made from any other retailer
 
 **retailer**—
 
@@ -177,7 +182,7 @@ In these rules, unless the context otherwise requires,—
 
 **syndicate** means a combination of persons, whether formal or informal, having as its purpose, or as one of its purposes, the sharing directly or indirectly in the prizes of a game
 
-**terminal** means an online computer terminal installed by the Commission for the purpose of issuing tickets and entering, receiving, and processing Big Wednesday transactions
+**terminal** means an online computer terminal installed or approved by the Commission for the purpose of issuing tickets and entering, receiving, and processing Big Wednesday transactions
 
 **threshold amount** means, for each of division 1 and division 2, the amount determined by the Commission under [rule 23(1)(a)(i)](#DLM353211)
 
@@ -202,15 +207,22 @@ In these rules, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Rule 3 **advance game entry**: revoked, on 5 February 2015, by [rule 4(1)](../2015/3-big-wednesday-amendment-rules-2014.md#DLM6322923) of the Big Wednesday Amendment Rules 2014 (LI 2015/3).
+- Rule 3 **advance selection**: inserted, on 5 February 2015, by [rule 4(1)](../2015/3-big-wednesday-amendment-rules-2014.md#DLM6322923) of the Big Wednesday Amendment Rules 2014 (LI 2015/3).
 - Rule 3 **board** paragraph (a)(i): amended, on 8 September 2011, by [rule 4(1)](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848524) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
 - Rule 3 **combo selection** paragraph (a)(i): amended, on 8 September 2011, by [rule 4(2)](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848524) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
 - Rule 3 **combo selection** paragraph (a)(ii): amended, on 8 September 2011, by [rule 4(2)](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848524) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
 - Rule 3 **coupon**: substituted, on 28 March 2008, by [rule 5(1)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221009) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
 - Rule 3 **dip selection** paragraph (a): amended, on 8 September 2011, by [rule 4(3)](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848524) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
 - Rule 3 **electronic**: inserted, on 28 March 2008, by [rule 5(2)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221009) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 3 **mail order retailer**: revoked, on 5 February 2015, by [rule 4(2)](../2015/3-big-wednesday-amendment-rules-2014.md#DLM6322923) of the Big Wednesday Amendment Rules 2014 (LI 2015/3).
 - Rule 3 **maximum number of games**: substituted, on 3 October 2010, by [rule 4(1)](../2010/274-big-wednesday-amendment-rules-2010.md#DLM3166107) of the Big Wednesday Amendment Rules 2010 (SR 2010/274).
 - Rule 3 **numbers selection**: amended, on 8 September 2011, by [rule 4(4)](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848524) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
+- Rule 3 **play it again selection**: inserted, on 5 February 2015, by [rule 4(3)](../2015/3-big-wednesday-amendment-rules-2014.md#DLM6322923) of the Big Wednesday Amendment Rules 2014 (LI 2015/3).
+- Rule 3 **play it again ticket**: inserted, on 5 February 2015, by [rule 4(3)](../2015/3-big-wednesday-amendment-rules-2014.md#DLM6322923) of the Big Wednesday Amendment Rules 2014 (LI 2015/3).
 - Rule 3 **purchased electronically**: inserted, on 28 March 2008, by [rule 5(2)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221009) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 3 **purchased electronically** paragraph (b): amended, on 5 February 2015, by [rule 4(4)](../2015/3-big-wednesday-amendment-rules-2014.md#DLM6322923) of the Big Wednesday Amendment Rules 2014 (LI 2015/3).
+- Rule 3 **terminal**: amended, on 5 February 2015, by [rule 4(5)](../2015/3-big-wednesday-amendment-rules-2014.md#DLM6322923) of the Big Wednesday Amendment Rules 2014 (LI 2015/3).
 - Rule 3 **threshold amount**: substituted, on 3 October 2010, by [rule 4(2)](../2010/274-big-wednesday-amendment-rules-2010.md#DLM3166107) of the Big Wednesday Amendment Rules 2010 (SR 2010/274).
 - Rule 3 **ticket**: substituted, on 28 March 2008, by [rule 5(3)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221009) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
 - Rule 3 **winning numbers**: amended, on 8 September 2011, by [rule 4(5)](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848524) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
@@ -246,24 +258,32 @@ The Commission may require a player to make, at any one time, a minimum number o
 
 <a id="DLM352792"></a>
 
-#### 7 General selection requirements for tickets issued in printed form by terminal
+#### 7 Making selections
 
-(1) For a ticket issued in printed form by a terminal, a selection is made by a player marking, by hand, boxes on a board on a coupon constituting the player's—
+(1) The Commission may permit a player to make a selection by any 1 or more of the following means:
 
-- (a) numbers selection; and
-- (b) letter selection.
+- (a) for a ticket issued in printed form by a terminal,—
+  - (i) by marking a coupon by hand, submitting that coupon to a retailer for processing, and requesting that the retailer—
+    - (A) issue a ticket recording the selection marked on the coupon; or
+    - (B) modify the selection recorded on the coupon in a manner permitted by the Commission’s computer system and issue a ticket that records the modified selection:
+  - (ii) by requesting from a retailer a dip selection or combo dip selection:
+  - (iii) by submitting a play it again ticket to a retailer for processing and requesting that the retailer—
+    - (A) issue a ticket that records a selection that is identical to the selection recorded on the play it again ticket; or
+    - (B) modify the selection that is recorded on the play it again ticket in a manner permitted by the Commission’s computer system and issue a ticket that records the modified selection:
+- (b) for a ticket purchased electronically,—
+  - (i) by making the selection electronically on a coupon and electronically submitting the coupon:
+  - (ii) by making the selection electronically in any other manner permitted by the Commission:
+  - (iii) by indicating electronically, in a manner permitted by the Commission, that the player wants a dip selection or a combo dip selection.
 
-(2) The player must mark the boxes specified in subclause (1) with a vertical line that does not extend beyond the outline of the box.
+(2) If a player—
 
-(3) A board that is not marked by hand in accordance with subclause (1), but is marked by a machine or some other means, is invalid and must not be processed by the retailer.
-
-(4) A player may submit a coupon completed in accordance with this rule to a retailer for processing through the terminal to obtain a ticket recording the player selections marked on the coupon.
+- (a) makes or requests a letter selection when requesting a dip selection, the player’s letter selection applies in conjunction with each numbers selection made by the Commission’s computer system:
+- (b) requests that the Commission’s computer system choose on a random basis the player’s letter selection, the selection made by the Commission’s computer system applies in conjunction with each numbers selection made or requested by the player:
+- (c) requests or selects a cover option, the cover option applies in conjunction with each numbers selection made or requested by the player.
 
 <details><summary>Amendment history</summary>
 
-- Rule 7 heading: amended, on 28 March 2008, by [rule 6(1)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221020) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
-- Rule 7(1): substituted, on 28 March 2008, by [rule 6(2)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221020) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
-- Rule 7(3): amended, on 28 March 2008, by [rule 6(3)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221020) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 7: replaced, on 5 February 2015, by [rule 5](../2015/3-big-wednesday-amendment-rules-2014.md#DLM6322934) of the Big Wednesday Amendment Rules 2014 (LI 2015/3).
 
 </details>
 
@@ -271,28 +291,25 @@ The Commission may require a player to make, at any one time, a minimum number o
 
 #### 7A General selection requirements for tickets purchased electronically
 
-(1) For a ticket purchased electronically, a selection is made by a player making a selection electronically on a coupon.
-
-(2) A player may electronically submit a coupon completed in accordance with this rule to electronically purchase a ticket recording the player selections made on the coupon.
-
 <details><summary>Amendment history</summary>
 
-- Rule 7A: inserted, on 28 March 2008, by [rule 7](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221021) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 7A: revoked, on 5 February 2015, by [rule 5](../2015/3-big-wednesday-amendment-rules-2014.md#DLM6322934) of the Big Wednesday Amendment Rules 2014 (LI 2015/3).
 
 </details>
 
+*\[Revoked\]*
+
 <a id="DLM352793"></a>
 
-#### 8 Making selection
+#### 8 Requirements for marking coupon by hand
 
-A player makes a selection by—
+(1) A player who marks a coupon must mark, by hand, 1 or more boxes on a board on the coupon with a line that does not extend beyond the outline of the box of the number marked.
 
-- (a) marking or selecting electronically 6 boxes that constitute the player's numbers selection; and
-- (b) marking or selecting electronically a letter selection on the same board on which the numbers selection has been made.
+(2) A board on a coupon that is not marked by hand in accordance with subclause (1), but is marked by a machine or some other means, is invalid and must not be processed by the retailer.
 
 <details><summary>Amendment history</summary>
 
-- Rule 8: substituted, on 28 March 2008, by [rule 8](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221023) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 8: replaced, on 5 February 2015, by [rule 5](../2015/3-big-wednesday-amendment-rules-2014.md#DLM6322934) of the Big Wednesday Amendment Rules 2014 (LI 2015/3).
 
 </details>
 
@@ -300,73 +317,37 @@ A player makes a selection by—
 
 #### 9 Combo selection
 
-(1) The Commission is not required to, but may, in the case of a ticket issued in printed form by a terminal or a ticket purchased electronically, or in both cases, permit players to make their selections by means of 1 or more systems for a combo selection.
-
-(2) A combo selection is made by a player marking, or selecting electronically, a combo selection on a board.
-
-(3) For the purposes of subclause (2), a player making a combo selection must also mark, by hand, with a vertical line, or select electronically, the appropriate combo selection box adjacent to the board on the coupon corresponding to the combo selection chosen.
-
 <details><summary>Amendment history</summary>
 
-- Rule 9(1): substituted, on 28 March 2008, by [rule 9(1)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221025) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
-- Rule 9(2): amended, on 28 March 2008, by [rule 9(2)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221025) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
-- Rule 9(3): amended, on 28 March 2008, by [rule 9(3)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221025) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 9: revoked, on 5 February 2015, by [rule 5](../2015/3-big-wednesday-amendment-rules-2014.md#DLM6322934) of the Big Wednesday Amendment Rules 2014 (LI 2015/3).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM352795"></a>
 
 #### 10 Dip selection
 
-(1) If a player requests or selects a dip selection,—
-
-- (a) the retailer (without requiring a coupon) may, through the terminal, issue a ticket that has recorded on it the dip selection; or
-- (b) a ticket may be issued electronically that has recorded on it the dip selection.
-
-(2) For the purposes of this rule, a player may make a letter selection in conjunction with a numbers selection (made in accordance with subclause (1)) by—
-
-- (a) advising the retailer, when making a dip selection,—
-  - (i) of the player’s letter selection; or
-  - (ii) that the player wants the Commission’s computer system to randomly choose the player’s letter selection; or
-- (b) doing either of the following:
-  - (i) selecting electronically a letter selection; or
-  - (ii) indicating electronically that the player wants the Commission’s computer system to randomly choose the player’s letter selection.
-
-(3) If a player—
-
-- (a) advises the retailer of his or her letter selection in accordance with subclause (2)(a)(i) or selects electronically his or her letter selection in accordance with subclause (2)(b)(i), that selection applies in conjunction with each numbers selection made by the Commission's computer system:
-- (b) requests that the Commission's computer system choose his or her letter selection in accordance with subclause (2)(a)(ii) or (b)(ii), the Commission's computer system will, in conjunction with each numbers selection made by the computer, randomly choose the player's letter selection.
-
 <details><summary>Amendment history</summary>
 
-- Rule 10(1): substituted, on 28 March 2008, by [rule 10(1)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221026) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
-- Rule 10(2): substituted, on 28 March 2008, by [rule 10(1)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221026) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
-- Rule 10(3)(a): amended, on 28 March 2008, by [rule 10(2)(a)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221026) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
-- Rule 10(3)(b): amended, on 28 March 2008, by [rule 10(2)(b)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221026) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 10: revoked, on 5 February 2015, by [rule 5](../2015/3-big-wednesday-amendment-rules-2014.md#DLM6322934) of the Big Wednesday Amendment Rules 2014 (LI 2015/3).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM352796"></a>
 
 #### 11 Player may select cover option for each numbers selection
 
-(1) Despite [rules 8](#DLM352793), [9](#DLM352794), and [10](#DLM352795), a player may, instead of making or requesting a letter selection, select the cover option to apply in relation to each numbers selection made or requested by the player as the case may be.
-
-(2) A player selects the cover option—
-
-- (a) in the case of a selection under [rule 8](#DLM352793) or a combo selection under [rule 9](#DLM352794), by marking, or selecting electronically, the box headed “both H & T” on the same coupon on which his or her numbers selection has been made:
-- (b) in the case of a dip selection under [rule 10](#DLM352795), by advising the retailer, or indicating electronically, that the player wants the cover option to apply in relation to each of the player's numbers selections.
-
-(3) To avoid doubt, the selection of the cover option for each numbers selection results in 2 separate selections being recorded on 1 or more tickets for each numbers selection, one being the numbers selection made in conjunction with the letter “H” and the other being the numbers selection made in conjunction with the letter “T”.
-
 <details><summary>Amendment history</summary>
 
-- Rule 11(1): amended, on 28 March 2008, by [rule 11(1)(a)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221027) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
-- Rule 11(1): amended, on 28 March 2008, by [rule 11(1)(b)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221027) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
-- Rule 11(2)(a): amended, on 28 March 2008, by [rule 11(2)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221027) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
-- Rule 11(2)(b): amended, on 28 March 2008, by [rule 11(3)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221027) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 11: revoked, on 5 February 2015, by [rule 5](../2015/3-big-wednesday-amendment-rules-2014.md#DLM6322934) of the Big Wednesday Amendment Rules 2014 (LI 2015/3).
 
 </details>
+
+*\[Revoked\]*
 
 ### General provisions
 
@@ -406,7 +387,13 @@ A player makes a selection by—
 
 (4) If a ticket is cancelled, all selections recorded on the ticket are cancelled.
 
-(5) This rule is subject to [rules 14(4)](#DLM1768604), [17(6)](#DLM1768614), [18(7)](#DLM1768615), [39(2)](#DLM353232), [45(5)](#DLM353240), and [48(2)](#DLM353244).
+(5) This rule is subject to [rules 14(4)](#DLM1768604), [18(7)](#DLM1768615), [39(2)](#DLM353232), [45(5)](#DLM353240), and [48(2)](#DLM353244).
+
+<details><summary>Amendment history</summary>
+
+- Rule 13(5): amended, on 5 February 2015, by [rule 6](../2015/3-big-wednesday-amendment-rules-2014.md#DLM6322937) of the Big Wednesday Amendment Rules 2014 (LI 2015/3).
+
+</details>
 
 <a id="DLM1768604"></a>
 
@@ -432,42 +419,34 @@ A player makes a selection by—
 
 <a id="DLM1768607"></a>
 
-#### 15 Advance game entries
+#### 15 Advance selections
 
-(1) The Commission may give players the option of making an advance game entry for a game.
+(1) The Commission may, but is not required to, permit a player to make an advance selection by advising a retailer, or indicating electronically, that the player wishes to make an advance selection.
 
-(2) To make an advance game entry for a game, a player (in addition to marking the player's selections on the coupon) advises the retailer that he or she wishes to make an advance game entry.
+(2) In all other respects, the selection must be made in accordance with these rules.
 
-(3) In the case of a player requesting a dip selection or a combo dip selection, the player makes an advance game selection entry by advising the retailer accordingly.
+<details><summary>Amendment history</summary>
 
-(4) In all other respects, the entry must be completed and selections made in accordance with these rules.
+- Rule 15: replaced, on 5 February 2015, by [rule 7](../2015/3-big-wednesday-amendment-rules-2014.md#DLM6322938) of the Big Wednesday Amendment Rules 2014 (LI 2015/3).
+
+</details>
 
 <a id="DLM1768608"></a>
 
 #### 16 Multi-draw selections
 
-(1) The Commission may give players the option of making a multi-draw selection for 2 or more consecutive games.
+(1) The Commission may, but is not required to, permit a player to make a multi-draw selection for 2 or more consecutive games by—
 
-(2) When a multi-draw selection is available, coupons must—
+- (a) marking by hand, or indicating electronically, the appropriate multi-draw box on a coupon to indicate the number of consecutive games for which the player’s selections have been made; or
+- (b) advising the retailer of, or indicating electronically, the number of consecutive games for which the player wishes the player’s selections to apply.
 
-- (a) show boxes designated multi-draw; and
-- (b) state the number of consecutive games that a player can enter.
+(2) In all other respects, the selections must be made in accordance with these rules.
 
-(3) To make a multi-draw selection for a game, a player (in addition to marking, or indicating electronically, his or her selections on a coupon) must mark, or indicate electronically, the appropriate multi-draw box on the coupon to indicate the number of consecutive games for which his or her player selections have been made.
-
-(4) To make a multi-draw selection in conjunction with a dip selection, the player must advise the retailer of, or, as the case may be, indicate electronically, the number of consecutive multi-draw games that the player wishes to play.
-
-(5) In all other respects, the entry must be completed and selections made in accordance with these rules.
-
-(6) If a ticket for a multi-draw selection that is issued in printed form by a terminal entitles the bearer of the ticket to be paid a prize, the bearer of that winning ticket must, on surrender of the ticket, be issued with a substitute ticket for any games entered that have not been drawn at the time the ticket is surrendered.
+(3) If a ticket for a multi-draw selection that is issued in printed form by a terminal entitles the bearer of the ticket to be paid a prize, the bearer of the ticket must, on surrender of the ticket, be issued with a substitute ticket for any games entered that have not been drawn at the time the ticket is surrendered.
 
 <details><summary>Amendment history</summary>
 
-- Rule 16(2)(a): amended, on 28 March 2008, by [rule 14(1)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221031) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
-- Rule 16(3): amended, on 28 March 2008, by [rule 14(2)(a)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221031) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
-- Rule 16(3): amended, on 28 March 2008, by [rule 14(2)(b)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221031) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
-- Rule 16(4): amended, on 28 March 2008, by [rule 14(3)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221031) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
-- Rule 16(6): amended, on 28 March 2008, by [rule 14(4)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221031) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 16: replaced, on 5 February 2015, by [rule 7](../2015/3-big-wednesday-amendment-rules-2014.md#DLM6322938) of the Big Wednesday Amendment Rules 2014 (LI 2015/3).
 
 </details>
 
@@ -475,21 +454,13 @@ A player makes a selection by—
 
 #### 17 Selection by post or other delivery service
 
-(1) Coupons or a written request for a selection, in each case accompanied by the required payment and a stamped (with correct postage) self-addressed envelope, may be delivered by post or other delivery service to the office of the Commission or to a mail order retailer.
+<details><summary>Amendment history</summary>
 
-(2) All coupons or written requests delivered by post or other delivery service to the Commission, or to a mail order retailer, may be entered in the next game following the game that is current at the time that the items referred to in subclause (1) are received by the Commission or by the mail order retailer.
+- Rule 17: revoked, on 5 February 2015, by [rule 7](../2015/3-big-wednesday-amendment-rules-2014.md#DLM6322938) of the Big Wednesday Amendment Rules 2014 (LI 2015/3).
 
-(3) If, at the time of processing a coupon, a selection is found to be invalid or deficient, the authorised person processing the coupon must,—
+</details>
 
-- (a) if there are too many numbers or letters marked, delete the highest number or, as appropriate, one of the letters from the selection:
-- (b) if there are too few numbers or letters marked, select 1 or more numbers or letters, as the case may be, at random to complete the player's selection:
-- (c) in any other case, at the discretion of the Commission or the mail order retailer processing the coupon, either remedy the error and process the coupon, or refer the error back to the player for correction.
-
-(4) Players making selections by post or other delivery service facility must bear and accept (without recourse to either the Commission or the mail order retailer) the consequences of any failure to win a prize or prizes due to delays, errors, or omissions on the part of the Commission or on the part of a mail order retailer in processing coupons or written requests, or arising from loss of coupons, written requests, or tickets in transit.
-
-(5) Tickets must be forwarded to a player by post using the stamped self-addressed envelope supplied by the player.
-
-(6) A ticket issued to a player making a selection by post or other delivery service facility may not be cancelled.
+*\[Revoked\]*
 
 <a id="DLM1768615"></a>
 
@@ -1045,16 +1016,16 @@ If the Commission decides to withdraw Big Wednesday it must, as soon as is reaso
 
 <a id="DLM353244"></a>
 
-#### 48 Effect on advance game entries and multi-draw selections
+#### 48 Effect on advance selections and multi-draw selections
 
-(1) For a ticket issued in printed form by a terminal, if a player has made an advance game entry or multi-draw selection for a game of Big Wednesday that is withdrawn, the player may either—
+(1) For a ticket issued in printed form by a terminal, if a player has made an advance selection or a multi-draw selection for a game of Big Wednesday that is withdrawn, the player may—
 
-- (a) retain his or her ticket in relation to the game or games that will be held before the withdrawal; or
-- (b) obtain a refund for the selections he or she made in relation to the game or games for which a drawing will be held before the withdrawal.
+- (a) retain the player’s ticket in relation to the game or games that will be held before the withdrawal; or
+- (b) obtain a refund for the selections the player made in relation to the game or games for which a drawing will be held before the withdrawal.
 
-(2) For a ticket issued in printed form by a terminal, if, for any reason, a drawing for Big Wednesday to which an advance game entry or multi-draw selection relates is not held, the player, despite [rules 17(6)](#DLM353203) or [18(7)](#DLM353204), is entitled,—
+(2) For a ticket issued in printed form by a terminal, if, for any reason, a drawing for Big Wednesday to which an advance selection or a multi-draw selection relates is not held, the player, despite [rule 18(7)](#DLM1768615), is entitled,—
 
-- (a) within 12 months, to return for cancellation any ticket on which any multi-draw selections or advance game entries are recorded; and
+- (a) within 12 months, to return for cancellation any ticket on which any multi-draw selections or advance selections are recorded; and
 - (b) on the cancellation of that ticket, to a refund equal to the cost of his or her selections for each game for which a drawing was not held.
 
 (3) If a ticket is not cancelled under subclause (2) within 12 months, the money paid to the Commission for the purchase of the ticket must be transferred into the prize reserve fund.
@@ -1063,9 +1034,7 @@ If the Commission decides to withdraw Big Wednesday it must, as soon as is reaso
 
 <details><summary>Amendment history</summary>
 
-- Rule 48(1): amended, on 28 March 2008, by [rule 20(1)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221039) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
-- Rule 48(2): amended, on 28 March 2008, by [rule 20(2)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221039) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
-- Rule 48(4): added, on 28 March 2008, by [rule 20(3)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221039) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 48: replaced, on 5 February 2015, by [rule 8](../2015/3-big-wednesday-amendment-rules-2014.md#DLM6322941) of the Big Wednesday Amendment Rules 2014 (LI 2015/3).
 
 </details>
 
@@ -1102,7 +1071,7 @@ The Common Seal of the New Zealand Lotteries Commission was, pursuant to a resol
 
 \[Seal\]
 
-John Goulter, <br>Presiding Member,
+John Goulter,<br>Presiding Member,
 
 \[Seal\]
 
@@ -1112,54 +1081,27 @@ Dated at Auckland this 2nd day of September 2005.
 
 G W Hawkins,<br>Minister of Internal Affairs.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 29 September 2005.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Big Wednesday Rules 2005. The reprint incorporates all the amendments to the rules as at 8 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Big Wednesday Rules 2005 that incorporates all the amendments to those rules as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Big Wednesday Amendment Rules 2014](../2015/3-big-wednesday-amendment-rules-2014.md#DLM6322915) (LI 2015/3)
 
 [Big Wednesday Amendment Rules 2011](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848517) (SR 2011/258)
 
