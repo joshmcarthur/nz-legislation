@@ -10,13 +10,13 @@ gazetted: "1994-09-22"
 
 # Keno Rules 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/205/en/2008-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/205/en/2015-02-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 March 2008
+**Version as at:** 5 February 2015
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These rules are administered by the New Zealand Lotteries Commission.
 
@@ -63,7 +63,7 @@ Pursuant to section 90 of the Gaming and Lotteries Act 1977 (as substituted by s
 
 In these rules, unless the context otherwise requires,—
 
-**Act** means the Gaming and Lotteries Act 1977
+**Act** means the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496)
 
 **advance selection** means—
 
@@ -76,7 +76,7 @@ in a game specified by the Commission (being the game next following or up to su
 
 **board** means any one of the grids of numbers showing all the numbers in the range on a coupon
 
-**Commission** means the New Zealand Lotteries Commission established under the Act
+**Commission** means the New Zealand Lotteries Commission continued under the Act
 
 **computer generated selection** means the numbers in the range that, instead of being chosen by the player, are chosen on a random basis by the Commission's computer system
 
@@ -96,11 +96,16 @@ in a game specified by the Commission (being the game next following or up to su
 
 **keno** has the meaning given to it by [rule 3](#DLM196007)
 
-**mail order retailers** means any retailer appointed by the Commission as a mail order selling agent for keno
-
 **match** means a selection matching all, some, or none of the winning numbers drawn in a game
 
-**multi-draw selection** has the meaning given to it by [rule 9(2)](#DLM196015)
+**multi-draw selection** means a selection for 2 or more games of Keno
+
+**play it again selection** means a selection made using a play it again ticket in accordance with these rules
+
+**play it again ticket** means a ticket that—
+
+- (a) has been issued in printed form by a terminal; and
+- (b) the Commission has determined as being valid for the purpose of processing a new ticket
 
 **player** means any person participating in a game
 
@@ -117,7 +122,7 @@ in a game specified by the Commission (being the game next following or up to su
 **purchased electronically**, in relation to a ticket,—
 
 - (a) means purchased from the Commission by electronic means; but
-- (b) does not include a purchase made from any other retailer or a purchase made by post or other delivery service
+- (b) does not include a purchase made from any other retailer
 
 **range** means the numbers between 1 and the number from time to time determined by the Commission as being the highest number from which winning numbers will be drawn in respect of a particular game so that a range could be, for example, the numbers between 1 and 80 (inclusive) or the numbers between 1 and 70 (inclusive)
 
@@ -125,14 +130,7 @@ in a game specified by the Commission (being the game next following or up to su
 
 **Secretary** means the Secretary for Internal Affairs
 
-**selection** means—
-
-- (a) an advance selection; or
-- (b) a computer generated selection; or
-- (c) a player selection; or
-- (d) a multi-draw selection; or
-- (e) a systems computer generated selection; or
-- (f) a systems selection
+**selection** means the selection of numbers from the range made in accordance with these rules
 
 **syndicate** means any combination of persons, whether formal or informal, having as its purpose, or as one of its purposes, participation directly or indirectly in the prizes of any game
 
@@ -143,7 +141,7 @@ in a game specified by the Commission (being the game next following or up to su
 - (a) the combination of numbers derived from combining the different sets of numbers within a board chosen by way of a player selection or computer generated selection and marked on the coupon in accordance with instructions printed on it or issued by the Commission; or
 - (b) the combination of numbers derived from combining the set of numbers on a board chosen by way of a player selection or computer generated selection with the set of numbers selected by a player selection or computer generated selection on any other board of the coupon as directed by the player in accordance with instructions printed on the coupon or issued by the Commission
 
-**terminal** means the on-line computer terminal that has been installed by the Commission for the purpose of issuing tickets and entering, receiving, and processing keno transactions
+**terminal** means the on-line computer terminal that has been installed or approved by the Commission for the purpose of issuing tickets and entering, receiving, and processing keno transactions
 
 **ticket** means a ticket that—
 
@@ -154,10 +152,19 @@ in a game specified by the Commission (being the game next following or up to su
 
 <details><summary>Amendment history</summary>
 
+- Rule 2 **Act**: replaced, on 5 February 2015, by [rule 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
+- Rule 2 **Commission**: amended, on 5 February 2015, by [rule 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
 - Rule 2 **coupon**: substituted, on 28 March 2008, by [rule 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) of the Keno Amendment Rules 2008 (SR 2008/80).
 - Rule 2 **electronic**: inserted, on 28 March 2008, by [rule 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) of the Keno Amendment Rules 2008 (SR 2008/80).
+- Rule 2 **mail order retailers**: revoked, on 5 February 2015, by [rule 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
+- Rule 2 **multi-draw selection**: replaced, on 5 February 2015, by [rule 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
+- Rule 2 **play it again selection**: inserted, on 5 February 2015, by [rule 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
+- Rule 2 **play it again ticket**: inserted, on 5 February 2015, by [rule 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
 - Rule 2 **Prize Reserve Fund**: substituted, on 9 January 1997, by [rule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) of the Keno Rules 1994, Amendment No 1 (SR 1997/4).
 - Rule 2 **purchased electronically**: inserted, on 28 March 2008, by [rule 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) of the Keno Amendment Rules 2008 (SR 2008/80).
+- Rule 2 **purchased electronically** paragraph (b): amended, on 5 February 2015, by [rule 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
+- Rule 2 **selection**: replaced, on 5 February 2015, by [rule 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
+- Rule 2 **terminal**: amended, on 5 February 2015, by [rule 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
 - Rule 2 **ticket**: substituted, on 28 March 2008, by [rule 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) of the Keno Amendment Rules 2008 (SR 2008/80).
 
 </details>
@@ -180,47 +187,40 @@ The cost of each ticket shall be the sum of the cost of the selections for that 
 
 <a id="DLM196010"></a>
 
-#### 5 Making selection for game: tickets issued in printed form by terminal
+#### 5 Making selections
 
-(1) For a ticket issued in printed form by a terminal,—
+The Commission may, but is not required to, permit a player to make a selection by any 1 or more of the following means:
 
-- (a) each player selection is made by a player marking, by hand on a coupon, the quantity of numbers selected and the actual numbers (corresponding with that quantity) selected from the range; and
-- (b) each systems selection is made by a player marking on the coupon for a systems selection the sets of numbers on a board to be combined with any other set of numbers within the board or between or among boards on the coupon.
-
-(2) The marking for a player selection must be a vertical line that does not extend beyond the outline of the box.
-
-(3) The marking for a systems selection must be made in accordance with the instructions for the making of a systems selection that are printed on the coupon or issued by the Commission.
-
-(4) The completed coupon must then be submitted to the retailer for processing through the terminal that will issue the ticket recording the selections marked on the coupon.
-
-(5) Any machine-completed coupons must not be processed by the retailer.
-
-(6) At the request of a player wanting computer generated selections, the retailer must, through the terminal, issue a ticket that has recorded on it the quantity of numbers selected and numbers allocated by the computer for the game for which the ticket has been issued.
-
-(7) The Commission may, from time to time, specify the number of computer generated selections for which a ticket issued in printed form by a terminal may be issued in any game.
+- (a) for a ticket issued in printed form by a terminal,—
+  - (i) by marking a coupon by hand, submitting that coupon to a retailer for processing, and requesting that the retailer—
+    - (A) issue a ticket recording the selection marked on the coupon; or
+    - (B) modify the selection recorded on the coupon in a manner permitted by the Commission’s computer system and issue a ticket that records the modified selection:
+  - (ii) by requesting from a retailer a computer generated selection or a systems computer generated selection:
+  - (iii) by submitting a play it again ticket to a retailer for processing and requesting that the retailer—
+    - (A) issue a ticket that records a selection that is identical to the selection recorded on the play it again ticket; or
+    - (B) modify the selection that is recorded on the play it again ticket in a manner permitted by the Commission’s computer system and issue a ticket that records the modified selection:
+- (b) for a ticket purchased electronically,—
+  - (i) by making the selection electronically on a coupon and electronically submitting the coupon:
+  - (ii) by making the selection electronically in any other manner permitted by the Commission:
+  - (iii) by indicating electronically, in a manner permitted by the Commission, that the player wants a computer generated selection or a systems computer generated selection.
 
 <details><summary>Amendment history</summary>
 
-- Rule 5: substituted, on 28 March 2008, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) of the Keno Amendment Rules 2008 (SR 2008/80).
+- Rule 5: replaced, on 5 February 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
 
 </details>
 
 <a id="DLM1230815"></a>
 
-#### 5A Making selection for game: tickets purchased electronically
+#### 5A Requirements for marking coupon by hand
 
-(1) For a ticket purchased electronically,—
+(1) A player who marks a coupon must mark, by hand, 1 or more boxes on a board on the coupon with a line that does not extend beyond the outline of the box of the number marked.
 
-- (a) each player selection is made by a player selecting electronically on a coupon the quantity of numbers selected and the actual numbers (corresponding with that quantity) selected from the range; and
-- (b) each systems selection is made by a player selecting electronically on the coupon for a systems selection the sets of numbers on a board to be combined with any other set of numbers within the board or between or among boards on the coupon.
-
-(2) A player may electronically submit a coupon completed in accordance with this rule to electronically purchase a ticket that records the selections made on the coupon.
-
-(3) The Commission may, from time to time, specify the number of computer generated selections for which a ticket purchased electronically may be issued in any game.
+(2) A board on a coupon that is not marked by hand in accordance with subclause (1), but is marked by a machine or some other means, is invalid and must not be processed by the retailer.
 
 <details><summary>Amendment history</summary>
 
-- Rule 5A: inserted, on 28 March 2008, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) of the Keno Amendment Rules 2008 (SR 2008/80).
+- Rule 5A: replaced, on 5 February 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
 
 </details>
 
@@ -252,7 +252,7 @@ The cost of each ticket shall be the sum of the cost of the selections for that 
 
 #### 7 Cancellation of ticket
 
-(1) Subject to [rules 10(7)](#DLM196017) and [11(8)](#DLM196018), a ticket for a game may be cancelled only if, on the same day as the day on which it was purchased, it is returned to the issuing retailer before the earlier of—
+(1) Subject to [rule 11(8)](#DLM196018), a ticket for a game may be cancelled only if, on the same day as the day on which it was purchased, it is returned to the issuing retailer before the earlier of—
 
 - (a) the close-off time for the returning of tickets that are to be cancelled for that game; or
 - (b) the close of ticket sales on that day.
@@ -261,6 +261,7 @@ The cost of each ticket shall be the sum of the cost of the selections for that 
 
 <details><summary>Amendment history</summary>
 
+- Rule 7(1): amended, on 5 February 2015, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
 - Rule 7(1): amended, on 19 November 1998, by [rule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/361-keno-amendment-rules-1998.md) of the Keno Amendment Rules 1998 (SR 1998/361).
 
 </details>
@@ -289,31 +290,20 @@ The cost of each ticket shall be the sum of the cost of the selections for that 
 
 <a id="DLM196015"></a>
 
-#### 9 Multi-draw tickets
+#### 9 Multi-draw selections
 
-(1) To give players the option of having the selections marked, or selected electronically, on the coupon entered for 2 or more games, coupons—
+(1) The Commission may, but is not required to, permit a player to make a multi-draw selection for 2 or more games by—
 
-- (a) shall show boxes designated “multi draw”; and
-- (b) shall specify the number of games that a player can enter.
+- (a) marking by hand, or indicating electronically, the appropriate multi-draw box on a coupon to indicate the number of games for which the player’s selections have been made; or
+- (b) advising the retailer of, or indicating electronically, the number of games for which the player wishes the player’s selections to apply.
 
-(2) The option provided for in subclause (1) is referred to in these rules as a multi-draw selection.
+(2) In all other respects, the selections must be made in accordance with these rules.
 
-(3) To make a multi-draw selection, a player (in addition to marking, or selecting electronically, the player selections on the coupon) shall mark, or select electronically, the appropriate multi-draw box on the coupon in accordance with the instructions on the coupon so as to indicate the number of games for which player selections have been made. In the case of a player requesting a computer generated selection, the player may also make a multi-draw selection by advising the retailer of, or, as the case may be, selecting electronically, the multi-draw selection option required from the options available.
-
-(4) In all other respects the multi-draw entry shall be completed and selections made in accordance with these rules.
-
-(5) Should a ticket issued for a multi-draw selection win and be paid a prize, the bearer of that winning ticket shall, on surrender of that ticket, be issued with a substitute ticket for any games entered that are not drawn at the time the prize is paid.
+(3) If a ticket for a multi-draw selection that is issued in printed form by a terminal entitles the bearer of the ticket to be paid a prize, the bearer of the ticket must, on surrender of the ticket, be issued with a substitute ticket for any games entered that have not been drawn at the time the ticket is surrendered.
 
 <details><summary>Amendment history</summary>
 
-- Rule 9(1): amended, on 28 March 2008, by [rule 9(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) of the Keno Amendment Rules 2008 (SR 2008/80).
-- Rule 9(1): amended, on 10 May 2004, by [rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/100-keno-amendment-rules-2004.md) of the Keno Amendment Rules 2004 (SR 2004/100).
-- Rule 9(1)(a): amended, on 28 March 2008, by [rule 9(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) of the Keno Amendment Rules 2008 (SR 2008/80).
-- Rule 9(1)(b): amended, on 10 May 2004, by [rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/100-keno-amendment-rules-2004.md) of the Keno Amendment Rules 2004 (SR 2004/100).
-- Rule 9(3): amended, on 28 March 2008, by [rule 9(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) of the Keno Amendment Rules 2008 (SR 2008/80).
-- Rule 9(3): amended, on 28 March 2008, by [rule 9(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) of the Keno Amendment Rules 2008 (SR 2008/80).
-- Rule 9(3): amended, on 28 March 2008, by [rule 9(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) of the Keno Amendment Rules 2008 (SR 2008/80).
-- Rule 9(3): amended, on 10 May 2004, by [rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/100-keno-amendment-rules-2004.md) of the Keno Amendment Rules 2004 (SR 2004/100).
+- Rule 9: replaced, on 5 February 2015, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
 
 </details>
 
@@ -321,25 +311,13 @@ The cost of each ticket shall be the sum of the cost of the selections for that 
 
 #### 10 Selections by post or other delivery service
 
-(1) The Commission may choose to accept entries for a game delivered to it or to a mail order retailer by post or other delivery service.
+<details><summary>Amendment history</summary>
 
-(2) Where the Commission chooses to accept entries by post or other delivery service, coupons or a written instruction for a computer generated selection completed in accordance with these rules and in each case accompanied by the required payment and a stamped (with correct postage) self-addressed envelope must be delivered to the office of the Commission or to any mail order retailer.
+- Rule 10: revoked, on 5 February 2015, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
 
-(3) The Commission and a mail order retailer shall use all reasonable efforts to ensure that completed entries for a game received by them by post or other delivery service shall be entered in the game that, in the Commission's opinion or the retailer's opinion, as the case may require, is most likely to take place after the date that the ticket in respect of the entries has been returned by post or other delivery service to the addressee of the entry.
+</details>
 
-(4) If, at the time of processing a coupon, any selection is found to be invalid or deficient, the person authorised by the Commission to process the coupon shall,—
-
-- (a) where there are too many numbers marked, delete the highest number or numbers from that selection:
-- (b) where there are too few numbers marked, select 1 or more numbers at random to complete the selection:
-- (c) in any other case, at the discretion of the Commission or the mail order retailer processing the coupon, either—
-  - (i) remedy the error and process the coupon; or
-  - (ii) refer the error back to the player for correction.
-
-(5) Players using the entry by post or other delivery service facility shall bear and accept (without recourse to either the Commission or the mail order retailer) the consequences of any failure to win a prize or prizes due to delays, errors, or omissions on the part of the Commission or on the part of a mail order retailer in processing entries or arising from loss of entries or tickets in transit.
-
-(6) The ticket shall be returned to the player by post in the stamped self-addressed envelope supplied by the player.
-
-(7) Any ticket issued to a player who used the entry by post or other delivery service facility to obtain that ticket may not be cancelled.
+*\[Revoked\]*
 
 <a id="DLM196018"></a>
 
@@ -366,6 +344,20 @@ The cost of each ticket shall be the sum of the cost of the selections for that 
 (7) Every player who uses a players agent shall bear and accept (without recourse to either the Commission or the players agent) the consequences of any failure to win a prize or prizes due to delays, errors, or omissions on the part of a players agent in processing entries or arising from loss of entries or tickets in transit.
 
 (8) Any ticket issued to a player who uses the services of a players agent to obtain that ticket may not be cancelled.
+
+<a id="DLM6381720"></a>
+
+#### 11A Advance selections
+
+(1) The Commission may, but is not required to, permit a player to make an advance selection by advising a retailer, or indicating electronically, that the player wishes to make an advance selection.
+
+(2) In all other respects, the selection must be completed in accordance with these rules.
+
+<details><summary>Amendment history</summary>
+
+- Rule 11A: inserted, on 5 February 2015, by [rule 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
+
+</details>
 
 <a id="DLM196019"></a>
 
@@ -495,7 +487,7 @@ Drawings shall be conducted in accordance with the Act, at times and places and 
 (1) The Commission shall pay into the Prize Reserve Fund—
 
 - (a) such amounts as the Commission may set aside for payment into the fund pursuant to [rule 17(3)](#DLM196026) or [rule 18(5)](#DLM196027) or [rule 19(4)](#DLM196028) or rule 19(5); and
-- (b) prize money in respect of tickets that do not comply with the requirements contained in [rule 25](#DLM196039) and any provision of Part 7 of the Act; and
+- (b) prize money in respect of tickets that do not comply with the requirements contained in [rule 25](#DLM196039) and any provision of [subpart 2](../../../act/public/2003/51-gambling-act-2003.md#DLM209728) of Part 3 of the Act; and
 - (c) prize money unclaimed after 12 months from the date of the drawing in which the prize was won.
 
 (2) The Commission may from time to time, at its discretion, allocate from the Prize Reserve Fund such sum or sums of money as it sees fit to—
@@ -504,13 +496,15 @@ Drawings shall be conducted in accordance with the Act, at times and places and 
 - (b) some or all of the prize tiers in a game:
 - (c) any jackpot in a game.
 
-(3) These rules allow the payment into the Prize Reserve Fund of sums of money and the allocation from the Prize Reserve Fund of sums of money, but do not otherwise affect the provisions of the Lotto Rules 1996.
+(3) These rules allow the payment into the Prize Reserve Fund of sums of money and the allocation from the Prize Reserve Fund of sums of money, but do not otherwise affect the provisions of the [Lotto Rules 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md).
 
 <details><summary>Amendment history</summary>
 
 - Rule 20(1): amended, on 9 January 1997, by [rule 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) of the Keno Rules 1994, Amendment No 1 (SR 1997/4).
-- Rule 20(2) : amended, on 9 January 1997, by [rule 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) of the Keno Rules 1994, Amendment No 1 (SR 1997/4).
+- Rule 20(1)(b): amended, on 5 February 2015, by [rule 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
+- Rule 20(2): amended, on 9 January 1997, by [rule 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) of the Keno Rules 1994, Amendment No 1 (SR 1997/4).
 - Rule 20(3): added, on 9 January 1997, by [rule 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) of the Keno Rules 1994, Amendment No 1 (SR 1997/4).
+- Rule 20(3): amended, on 5 February 2015, by [rule 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
 
 </details>
 
@@ -639,19 +633,35 @@ shall be deemed to be void and ineligible for any prize.
 
 ## Part 5 Advance entries
 
+<details><summary>Amendment history</summary>
+
+- Part 5: revoked, on 5 February 2015, by [rule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
+
+</details>
+
 <a id="DLM196043"></a>
 
 #### 28 Advance selections
 
-The Commission may from time to time authorise the issuance of, and issue advance selections for, games specified by the Commission.
+<details><summary>Amendment history</summary>
+
+- Rule 28: revoked, on 5 February 2015, by [rule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM196044"></a>
 
 #### 29 Advance entries
 
-(1) To make an advance selection entry a player shall (in addition to marking the player's selections on the coupon) either mark, in accordance with instructions on the coupon, the box designated “advance” (if such a box is provided on the coupon) or advise the retailer that it is an advance selection entry. In the case of a player requesting a computer generated selection or a systems computer generated selection, the player may make an advance selection entry by advising the retailer or marking the coupon accordingly.
+<details><summary>Amendment history</summary>
 
-(2) In all other respects the entry shall be completed and selections made in accordance with these rules.
+- Rule 29: revoked, on 5 February 2015, by [rule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM196045"></a>
 
@@ -772,58 +782,29 @@ Dated at Wellington this 14th day of September 1994.
 
 Warren Cooper<br>Minister of Internal Affairs.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 22 September 1994.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Keno Rules 1994. The reprint incorporates all the amendments to the rules as at 28 March 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Keno Rules 1994 that incorporates all the amendments to those rules as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Keno Amendment Rules 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) (LI 2015/2)
 
 [Keno Amendment Rules 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) (SR 2008/80)
-
-[Keno Amendment Rules 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/100-keno-amendment-rules-2004.md) (SR 2004/100)
 
 Public Audit Act 2001 (2001 No 10): [section 52](../../../act/public/2001/10-public-audit-act-2001.md#DLM88956)
 
