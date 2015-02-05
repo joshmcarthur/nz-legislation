@@ -10,13 +10,13 @@ gazetted: "2001-01-11"
 
 # Lotto Rules 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/1/en/2010-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/1/en/2015-02-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 October 2010
+**Version as at:** 5 February 2015
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These rules are administered by the New Zealand Lotteries Commission.
 
@@ -75,15 +75,15 @@ These rules come into force on 1 February 2001.
 
 In these rules, unless the context otherwise requires,—
 
-**Act** means the Gaming and Lotteries Act 1977
+**Act** means the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496)
 
-**advance game entry**,—
+**advance selection**,—
 
-- (a) in relation to a game or games specified by the Commission that follow the game current at the time of selection, means—
+- (a) in relation to a game or games specified by the Commission that follow the game that is current at the time of selection, means—
   - (i) a standard lotto selection; or
   - (ii) a lotto powerball selection; or
   - (iii) a lotto strike selection; but
-- (b) does not include a multi draw selection
+- (b) does not include a multi-draw selection
 
 **board** means,—
 
@@ -111,7 +111,7 @@ In these rules, unless the context otherwise requires,—
 - (a) obtains direct or indirect financial gain for forming, conducting, assisting in forming or conducting, or promoting the syndicate; or
 - (b) advertises, by any means, that he or she will receive money for the syndicate
 
-**Commission** means the New Zealand Lotteries Commission established under the Act
+**Commission** means the New Zealand Lotteries Commission continued under the Act
 
 **coupon** means a coupon provided by the Commission in printed form or by electronic means that contains at least 1 board for use in making a player selection
 
@@ -151,9 +151,14 @@ In these rules, unless the context otherwise requires,—
 - (b) in relation to lotto powerball, a number chosen from the numbers between 1 and 10 (inclusive) on a random basis by the Commission's computer system:
 - (c) in relation to lotto strike, 4 different numbers that are chosen from the numbers between 1 and 40 (inclusive) on a random basis by the Commission's computer system
 
-**mail order retailer** means any retailer appointed by the Commission as a mail order selling agent for 1 or more forms of lotto
+**multi-draw selection** means a selection for 2 or more games of standard lotto, lotto powerball, or lotto strike
 
-**multi draw selection** means a selection for 2 or more consecutive games of standard lotto, lotto powerball, or lotto strike
+**play it again selection** means a selection made using a play it again ticket in accordance with these rules
+
+**play it again ticket** means a ticket that—
+
+- (a) is issued in printed form by a terminal; and
+- (b) the Commission has determined as being valid for the purpose of processing a new ticket
 
 **player** means a person participating in a game
 
@@ -172,7 +177,7 @@ In these rules, unless the context otherwise requires,—
 **purchased electronically**, in relation to a ticket,—
 
 - (a) means purchased from the Commission by electronic means; but
-- (b) does not include a purchase made from any other retailer or a purchase made by post or other delivery service
+- (b) does not include a purchase made from any other retailer
 
 **retailer**—
 
@@ -187,17 +192,13 @@ In these rules, unless the context otherwise requires,—
 
 **standard lotto** means the form of lotto in which a player attempts to match his or her standard lotto selection with the standard lotto winning numbers
 
-**standard lotto selection**—
-
-- (a) means the selection of 6 numbers between 1 and 40 (inclusive) in accordance with these rules; and
-- (b) includes a standard lotto selection made by a combo selection; and
-- (c) includes the numbers selected
+**standard lotto selection** means the selection of 6 numbers between 1 and 40 (inclusive) in accordance with these rules; and includes the numbers selected
 
 **standard lotto winning numbers** means the first 6 numbers between 1 and 40 (inclusive) that are selected on a random basis at each drawing
 
 **syndicate** means any combination of persons, whether formal or informal, having as its purpose, or as one of its purposes, the sharing directly or indirectly in the prizes of a game
 
-**terminal** means an on-line computer terminal installed by the Commission for the purpose of issuing tickets and entering, receiving, and processing lotto transactions
+**terminal** means an on-line computer terminal installed or approved by the Commission for the purpose of issuing tickets and entering, receiving, and processing lotto transactions
 
 **ticket** means a ticket that—
 
@@ -225,9 +226,13 @@ In these rules, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Rule 3 **Act**: replaced, on 5 February 2015, by [rule 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+- Rule 3 **advance game entry**: revoked, on 5 February 2015, by [rule 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+- Rule 3 **advance selection**: inserted, on 5 February 2015, by [rule 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 - Rule 3 **board** paragraph (b)(i): amended, on 28 October 2007, by [rule 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/284-lotto-amendment-rules-2007.md) of the Lotto Amendment Rules 2007 (SR 2007/284).
 - Rule 3 **board** paragraph (b)(ii): amended, on 28 October 2007, by [rule 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/284-lotto-amendment-rules-2007.md) of the Lotto Amendment Rules 2007 (SR 2007/284).
 - Rule 3 **bonus number**: substituted, on 8 August 2004, by [rule 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
+- Rule 3 **Commission**: amended, on 5 February 2015, by [rule 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 - Rule 3 **coupon**: substituted, on 28 March 2008, by [rule 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
 - Rule 3 **drawing**: substituted, on 8 August 2004, by [rule 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
 - Rule 3 **electronic**: inserted, on 28 March 2008, by [rule 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
@@ -236,8 +241,15 @@ In these rules, unless the context otherwise requires,—
 - Rule 3 **lotto powerball winning number**: substituted, on 8 August 2004, by [rule 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
 - Rule 3 **lotto powerball winning number**: amended, on 28 October 2007, by [rule 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/284-lotto-amendment-rules-2007.md) of the Lotto Amendment Rules 2007 (SR 2007/284).
 - Rule 3 **lucky dip selection** paragraph (b): amended, on 28 October 2007, by [rule 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/284-lotto-amendment-rules-2007.md) of the Lotto Amendment Rules 2007 (SR 2007/284).
+- Rule 3 **mail order retailer**: revoked, on 5 February 2015, by [rule 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+- Rule 3 **multi-draw selection**: replaced, on 5 February 2015, by [rule 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+- Rule 3 **play it again selection**: inserted, on 5 February 2015, by [rule 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+- Rule 3 **play it again ticket**: inserted, on 5 February 2015, by [rule 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 - Rule 3 **player selection** paragraph (b): amended, on 28 October 2007, by [rule 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/284-lotto-amendment-rules-2007.md) of the Lotto Amendment Rules 2007 (SR 2007/284).
 - Rule 3 **purchased electronically**: inserted, on 28 March 2008, by [rule 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
+- Rule 3 **purchased electronically** paragraph (b): amended, on 5 February 2015, by [rule 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+- Rule 3 **standard lotto selection**: replaced, on 5 February 2015, by [rule 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+- Rule 3 **terminal**: amended, on 5 February 2015, by [rule 4(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 - Rule 3 **ticket**: substituted, on 28 March 2008, by [rule 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
 
 </details>
@@ -310,17 +322,27 @@ The Commission may require a player to make, at any one time, a minimum number o
 
 <a id="DLM19587"></a>
 
-#### 10 Player selection requirements for tickets issued in printed form by terminal
+#### 10 Making a selection
 
-(1) For a ticket issued in printed form by a terminal, a player selection is made by a player marking, by hand, 1 or more numbered boxes on a board on a coupon with a vertical line that does not extend beyond the outline of the box of the number marked.
+The Commission may permit a player to make a selection by any 1 or more of the following means:
 
-(2) A player may submit a coupon completed in accordance with subclause (1) to a retailer for processing through the terminal to obtain a ticket recording the player selections marked on the coupon.
-
-(3) However, a board that is not marked by hand in accordance with subclause (1), but is marked by a machine or some other means, is invalid and must not be processed by the retailer.
+- (a) for a ticket issued in printed form by a terminal,—
+  - (i) by marking a coupon by hand, submitting that coupon to a retailer for processing, and requesting that the retailer—
+    - (A) issue a ticket recording the selection marked on the coupon; or
+    - (B) modify the selection recorded on the coupon in a manner permitted by the Commission’s computer system and issue a ticket that records the modified selection:
+  - (ii) by requesting from a retailer a lucky dip selection or a combo lucky dip selection:
+  - (iii) by submitting a play it again ticket to a retailer for processing and requesting that the retailer—
+    - (A) issue a ticket that records a selection that is identical to the selection recorded on the play it again ticket; or
+    - (B) modify the selection that is recorded on the play it again ticket in a manner permitted by the Commission’s computer system and issue a ticket that records the modified selection:
+  - (iv) by requesting from a retailer a lotto powerball selection of the player’s choosing:
+- (b) for a ticket purchased electronically,—
+  - (i) by making the selection electronically on a coupon and electronically submitting the coupon:
+  - (ii) by making the selection electronically in any other manner permitted by the Commission:
+  - (iii) by indicating electronically, in a manner permitted by the Commission, that the player wants a lucky dip selection or a combo lucky dip selection.
 
 <details><summary>Amendment history</summary>
 
-- Rule 10: substituted, on 28 March 2008, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
+- Rule 10: replaced, on 5 February 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 
 </details>
 
@@ -328,49 +350,68 @@ The Commission may require a player to make, at any one time, a minimum number o
 
 #### 10A Player selection requirements for tickets purchased electronically
 
-(1) For a ticket purchased electronically, a player selection is made by a player making a selection electronically on a coupon.
-
-(2) A player may electronically submit a coupon completed in accordance with subclause (1) to obtain a ticket recording the player selections made on the coupon.
-
 <details><summary>Amendment history</summary>
 
-- Rule 10A: inserted, on 28 March 2008, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
+- Rule 10A: revoked, on 5 February 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM2570403"></a>
 
 ##### Standard lotto
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 5 February 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+
+</details>
+
 <a id="DLM19589"></a>
 
-#### 11 Making standard lotto selection
+#### 11 Lotto powerball
 
-(1) A player selection for standard lotto is made by a player marking or selecting electronically 6 numbered boxes on a board for standard lotto.
+(1) If a player—
 
-(2) Subclause (1) does not apply to a combo selection.
+- (a) requests from a retailer a lotto powerball selection or makes electronically a lotto powerball selection, the lotto powerball selection applies—
+  - (i) in conjunction with each standard lotto selection chosen by the player on his or her coupon:
+  - (ii) in respect of a lucky dip selection or a combo lucky dip selection, in conjunction with each standard lotto selection made by the Commission’s computer system:
+- (b) requests that the Commission’s computer system choose on a random basis the player’s lotto powerball selection, the selection made by the Commission’s computer system applies—
+  - (i) in conjunction with each standard lotto selection chosen by player on his or her coupon:
+  - (ii) in respect of a lucky dip selection or a combo lucky dip selection, in conjunction with each standard lotto selection made by the Commission’s computer system.
+
+(2) Subclause (3) applies if, under subclause (1)(a), a player requests or selects—
+
+- (a) fewer lotto powerball selections than the number of standard lotto selections on the player’s coupon; or
+- (b) in respect of a lucky dip selection or a combo lucky dip selection, fewer lotto powerball selections than the number of standard lotto selections made by the Commission’s computer system.
+
+(3) If this subclause applies and unless otherwise specified by a player on his or her coupon, the player’s lotto powerball selections apply in conjunction with the first standard lotto selection, and then the second standard lotto selection, and so on, until each lotto powerball selection applies in conjunction with a standard lotto selection.
+
+(4) Subclause (5) applies if, under subclause (1)(b), a player requests—
+
+- (a) fewer lotto powerball selections than the number of standard lotto selections on the player’s coupon; or
+- (b) in respect of a lucky dip selection or a combo lucky dip selection, fewer lotto powerball selections than the number of standard lotto selections made by the Commission’s computer system.
+
+(5) If this subclause applies, the Commission’s computer system chooses, on a random basis, the player’s lotto powerball selections in conjunction with the first standard lotto selection, and then the second standard lotto selection, and so on, until each lotto powerball selection applies in conjunction with a standard lotto selection.
 
 <details><summary>Amendment history</summary>
 
-- Rule 11(1): amended, on 28 March 2008, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
+- Rule 11: replaced, on 5 February 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 
 </details>
 
 <a id="DLM19590"></a>
 
-#### 12 Making combo selection
+#### 12 Requirements for marking coupon by hand
 
-The Commission is not required to, but may, in the case of a ticket issued in printed form by a terminal or a ticket purchased electronically, or in both cases, permit players to make their selections by means of 1 or more systems for a combo selection.
+(1) A player who marks a coupon must mark, by hand, 1 or more boxes on a board on the coupon with a line that does not extend beyond the outline of the box of the number marked.
 
-(2) A combo selection is made by a player marking or selecting electronically, on a board for a combo selection, 5, 7, 8, 9, 10, 11, 12, 13, 14, or 15 numbered boxes.
-
-(3) For the purposes of subclause (2), a player making a combo selection must also mark with a vertical line or select electronically the appropriate combo selection box adjacent to the board on the coupon corresponding to the combo selection chosen.
+(2) A board on a coupon that is not marked by hand in accordance with subclause (1), but is marked by a machine or some other means, is invalid and must not be processed by the retailer.
 
 <details><summary>Amendment history</summary>
 
-- Rule 12(1): substituted, on 28 March 2008, by [rule 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
-- Rule 12(2): amended, on 28 March 2008, by [rule 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
-- Rule 12(3): amended, on 28 March 2008, by [rule 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
+- Rule 12: replaced, on 5 February 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 
 </details>
 
@@ -378,187 +419,115 @@ The Commission is not required to, but may, in the case of a ticket issued in pr
 
 #### 13 Making standard lotto lucky dip selection
 
-(1) For a ticket issued in printed form by a terminal, a player who requests a standard lotto lucky dip selection or a combo lucky dip selection may, without a coupon, be issued by the retailer with a ticket through the terminal that has recorded on it the lucky dip selection or the combo lucky dip selection requested by the player.
-
-(2) For a ticket purchased electronically, a player who selects electronically a standard lotto lucky dip selection or a combo lucky dip selection will be issued with a ticket that has recorded on it the lucky dip selection or the combo lucky dip selection requested by the player.
-
 <details><summary>Amendment history</summary>
 
-- Rule 13: substituted, on 28 March 2008, by [rule 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
+- Rule 13: revoked, on 5 February 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM2570404"></a>
 
 ##### Lotto powerball
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 5 February 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+
+</details>
+
 <a id="DLM19593"></a>
 
 #### 14 Making lotto powerball selection
 
-(1) For a ticket issued in printed form by a terminal, a player may make a lotto powerball selection by marking a standard lotto selection (other than a combo selection) on a coupon, and either—
-
-- (a) marking a lotto powerball selection on a board (if provided) on the same coupon that the standard lotto selection has been made denoted by the same letter of the alphabet as the player's standard lotto selection; or
-- (b) advising the retailer, when handing the coupon to the retailer for processing,—
-  - (i) of the player’s lotto powerball selection; or
-  - (ii) that the player wants the Commission’s computer system to choose, on a random basis, the player’s lotto powerball selection.
-
-(1A) For a ticket purchased electronically, a player may make a lotto powerball selection by selecting electronically—
-
-- (a) a standard lotto selection (other than a combo selection) on a coupon; and
-- (b) a lotto powerball selection on a board (if provided) on the same coupon that the standard lotto selection has been made.
-
-(2) Subject to subclause (3), if a player—
-
-- (a) advises a retailer of his or her lotto powerball selection in accordance with subclause (1)(b)(i) or selects electronically a lotto powerball selection in accordance with subclause (1A)(b), the lotto powerball selection applies in conjunction with each standard lotto selection chosen by the player on his or her coupon:
-- (b) requests that the Commission's computer system choose his or her lotto powerball selection in accordance with subclause (1)(b)(ii), the Commission's computer system will, in conjunction with each standard lotto selection chosen by the player on his or her coupon, choose on a random basis the player's lotto powerball selection.
-
-(3) For the purposes of subclauses (1)(b) and (1A)(b), if a player makes fewer lotto powerball selections than the number of standard lotto selections on his or her coupon, the lotto powerball selections apply in conjunction with the standard lotto selection denoted by the highest letter of the alphabet, and then to the standard lotto selection denoted by the next highest letter of the alphabet, and so on, until each lotto powerball selection applies in conjunction with a standard lotto selection.
-
-(4) For the purposes of subclause (3), the highest letter of the alphabet is “A”, and the next highest letter of the alphabet is “B”, and so on.
-
 <details><summary>Amendment history</summary>
 
-- Rule 14(1): substituted, on 28 March 2008, by [rule 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
-- Rule 14(1A): inserted, on 28 March 2008, by [rule 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
-- Rule 14(2)(a): amended, on 28 March 2008, by [rule 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
-- Rule 14(3): amended, on 28 March 2008, by [rule 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
+- Rule 14: revoked, on 5 February 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM19594"></a>
 
 #### 15 Making lotto powerball selection with combo selection
 
-(1) For a ticket issued in printed form by a terminal, a player may make a lotto powerball selection in conjunction with a combo selection by marking a combo selection on a coupon, and either—
-
-- (a) marking a lotto powerball selection on a board (if provided) on the same coupon that the combo selection has been made; or
-- (b) advising the retailer, when handing the coupon to the retailer for processing,—
-  - (i) of the player’s lotto powerball selection; or
-  - (ii) that the player wants the Commission’s computer system to choose on a random basis the player’s lotto powerball selection.
-
-(1A) For a ticket purchased electronically, a player may make a lotto powerball selection in conjunction with a combo selection by indicating electronically a combo selection on a coupon, and either—
-
-- (a) indicating electronically a lotto powerball selection on a board (if provided) on the same coupon that the combo selection has been made; or
-- (b) indicating electronically that the player wants the Commission’s computer system to choose on a random basis the player’s lotto powerball selection.
-
-(2) A player's lotto powerball selection applies in conjunction with each standard lotto selection made under the combo selection.
-
 <details><summary>Amendment history</summary>
 
-- Rule 15(1): substituted, on 28 March 2008, by [rule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
-- Rule 15(1A): inserted, on 28 March 2008, by [rule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
+- Rule 15: revoked, on 5 February 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM19595"></a>
 
 #### 16 Making lotto powerball selection with lucky dip selection
 
-(1) A player may make a lotto powerball selection in conjunction with a standard lotto lucky dip selection (made in accordance with [rule 13](#DLM19591)) by doing either of the following when making the lucky dip selection:
-
-- (a) advising the retailer of, or indicating electronically, the player’s lotto powerball selection; or
-- (b) advising the retailer, or indicating electronically, that the player wants the Commission’s computer system to choose, on a random basis, the player’s lotto powerball selection.
-
-(2) Subject to subclauses (3) and (4), if a player—
-
-- (a) advises the retailer of, or indicates electronically, his or her lotto powerball selection in accordance with subclause (1)(a), the selection applies in conjunction with each standard lotto selection made by the computer:
-- (b) requests, whether electronically or otherwise, that the Commission's computer system choose his or her lotto powerball selection in accordance with subclause (1)(b), the Commission's computer system will, in conjunction with each standard lotto selection made by the computer, choose on a random basis the lotto powerball selection.
-
-(3) If under subclause (1)(a), a player makes fewer lotto powerball selections than the number of standard lotto lucky dip selections, whether electronically or otherwise, the player's lotto powerball selection will apply in conjunction with the first standard lotto selection made by the Commission's computer system, and then the second standard lotto selection made by the computer, and so on, until each lotto powerball selection applies in conjunction with a standard lotto lucky dip selection.
-
-(4) If under subclause (1)(b), a player requests fewer lotto powerball selections than standard lotto lucky dip selections, whether electronically or otherwise, the Commission's computer system will choose, on a random basis, the player's lotto powerball selection in conjunction with the first standard lotto selection made by the computer, and then the second standard lotto selection made by the computer, and so on, until each lotto powerball selection applies in conjunction with a standard lotto lucky dip selection.
-
 <details><summary>Amendment history</summary>
 
-- Rule 16(1): substituted, on 28 March 2008, by [rule 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
-- Rule 16(2)(a): amended, on 28 March 2008, by [rule 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
-- Rule 16(2)(b): amended, on 28 March 2008, by [rule 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
-- Rule 16(3): amended, on 28 March 2008, by [rule 12(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
-- Rule 16(4): amended, on 28 March 2008, by [rule 12(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
+- Rule 16: revoked, on 5 February 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM19596"></a>
 
 #### 17 Making lotto powerball selection with combo lucky dip selection
 
-(1) A player may make a lotto powerball selection in conjunction with a combo lucky dip selection by doing either of the following when making the combo lucky dip selection:
-
-- (a) advising the retailer of, or indicating electronically, the player’s lotto powerball selection; or
-- (b) advising the retailer, or indicating electronically, that the player wants the Commission’s computer system to choose, on a random basis, the player’s lotto powerball selection.
-
-(2) A player's lotto powerball selection applies in conjunction with each standard lotto selection made under the combo lucky dip selection.
-
 <details><summary>Amendment history</summary>
 
-- Rule 17(1): substituted, on 28 March 2008, by [rule 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
+- Rule 17: revoked, on 5 February 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM2570405"></a>
 
 ##### Lotto strike
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 5 February 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+
+</details>
+
 <a id="DLM19598"></a>
 
 #### 18 Making lotto strike selection
 
-(1) To make a lotto strike selection (except in conjunction with a standard lotto lucky dip selection or a combo lucky dip selection), a player indicates that he or she wishes to play lotto strike—
-
-- (a) by advising the retailer when handing the retailer the player's standard lotto coupon; or
-- (b) by marking, or indicating electronically, a lotto strike selection on a lotto strike coupon.
-
-(2) If each of the lines on a board on a coupon for lotto strike shows each number between 1 and 40 (inclusive), the lotto strike selection is made by the player marking, or indicating electronically, 1 of the numbers shown on each of the lines comprising the board.
-
-(3) If each of the lines on a board on a coupon for lotto strike shows only the numbers 1 to 9 (inclusive) and the numbers 10, 20, 30, and 40, the lotto strike selection is made by the player marking, or indicating electronically, on each of the lines comprising the board either—
-
-- (a) 1 of the numbers shown; or
-- (b) if the player wishes to select a number (other than a number shown), the 2 numbers (one being a number between 1 and 9 (inclusive) and the other being the number 10 or the number 20 or the number 30) whose sum represents the number selected (so that, for example, if the number selected is 23, the numbers marked would be 3 and 20).
-
 <details><summary>Amendment history</summary>
 
-- Rule 18(1)(b): amended, on 28 March 2008, by [rule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
-- Rule 18(2): amended, on 28 March 2008, by [rule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
-- Rule 18(3): amended, on 28 March 2008, by [rule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
+- Rule 18: revoked, on 5 February 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM19599"></a>
 
 #### 19 Making lotto strike lucky dip selection
 
-(1) For a lotto strike lucky dip ticket issued in printed form by a terminal,—
-
-- (a) the retailer (without requiring a coupon) may, through the terminal, issue a ticket recording a lotto strike selection if a player requests a lotto strike lucky dip selection; and
-- (b) the Commission may require the player to advise the retailer of the request at the time the player hands his or her completed standard lotto coupon to the retailer.
-
-(2) For a lotto strike lucky dip ticket purchased electronically,—
-
-- (a) a ticket may be issued electronically if a player requests a lotto strike lucky dip selection; and
-- (b) the Commission may require the player to make the request immediately after he or she has selected electronically his or her completed standard lotto coupon.
-
-(3) If a player wants to make a lotto strike selection in conjunction with a standard lotto lucky dip selection or a combo lucky dip selection, the lotto strike selections required by the player must be chosen either—
-
-- (a) on a random basis by the Commission’s computer system; or
-- (b) by the player completing a coupon in accordance with rule 18 and the player, as the case may be, either—
-  - (i) presenting the completed coupon to the retailer when the player advises the retailer that he or she wishes both to purchase a standard lotto lucky dip selection or combo lucky dip selection and to play in the lotto strike game run in conjunction with the standard lotto game for which the lucky dip selection would be made; or
-  - (ii) indicating electronically that he or she wishes both to purchase a standard lotto lucky dip selection or combo lucky dip selection and to play in the lotto strike game run in conjunction with the standard lotto game for which the lucky dip selection would be made.
-
-(4) A ticket may be issued recording the lotto strike lucky dip selections,—
-
-- (a) for a ticket issued in printed form by a terminal, by the retailer through the terminal; or
-- (b) for a ticket purchased electronically, by electronic means.
-
 <details><summary>Amendment history</summary>
 
-- Rule 19: substituted, on 28 March 2008, by [rule 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
+- Rule 19: revoked, on 5 February 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM2570406"></a>
 
 ##### General provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 5 February 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+
+</details>
 
 <a id="DLM1227518"></a>
 
@@ -588,13 +557,19 @@ The Commission is not required to, but may, in the case of a ticket issued in pr
 
 #### 21 Cancellation of ticket
 
-(1) Subject to [rules 23(4)](#DLM19704), [26(6)](#DLM19707), [27(7)](#DLM19708), and [56(2)](#DLM20404), a ticket may be cancelled only if, on the same day that it is purchased, it is returned to the issuing retailer before the close of ticket sales on that day.
+(1) Subject to [rules 23(4)](#DLM19704), [27(7)](#DLM19708), and [56(2)](#DLM20404), a ticket may be cancelled only if, on the same day that it is purchased, it is returned to the issuing retailer before the close of ticket sales on that day.
 
 (2) Subject to [rule 56(2)](#DLM20404), a ticket purchased on the day of drawing and eligible for that drawing may be cancelled only if on that day it is returned to the issuing retailer before ticket sales for the game close.
 
 (3) On cancellation of a ticket, the player is entitled to a refund from the retailer equal to the cost of the ticket.
 
 (4) If a ticket for any form of lotto is cancelled, all selections recorded on the ticket are cancelled.
+
+<details><summary>Amendment history</summary>
+
+- Rule 21(1): amended, on 5 February 2015, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+
+</details>
 
 <a id="DLM19703"></a>
 
@@ -632,44 +607,36 @@ The Commission is not required to, but may, in the case of a ticket issued in pr
 
 <a id="DLM19705"></a>
 
-#### 24 Advance game entries
+#### 24 Advance selections
 
-(1) The Commission may give players the option of making an advance game entry for any game of lotto.
+(1) The Commission may, but is not required to, permit a player to make an advance selection by advising the retailer, or indicating electronically, that the player wishes to make an advance selection.
 
-(2) To make an advance game entry for a game of lotto, a player (in addition to marking the player's selections on the coupon) advises the retailer that he or she wishes to make an advance game entry.
-
-(3) In the case of a player requesting a lucky dip selection or a combo lucky dip selection, the player makes an advance game selection entry by advising the retailer accordingly.
-
-(4) In all other respects, the entry must be completed and selections made in accordance with these rules.
-
-<a id="DLM19706"></a>
-
-#### 25 Multi draw selections
-
-(1) The Commission may give players the option of making a multi draw selection for 2 or more consecutive games of lotto.
-
-(2) When a multi draw selection is available, coupons must—
-
-- (a) show boxes designated multi draw; and
-- (b) state the number of consecutive games that a player can enter.
-
-(3) To make a multi draw selection for a game of lotto, a player (in addition to marking, or indicating electronically, his or her player selections on a coupon) must mark, or indicate electronically, the appropriate multi draw box on the coupon to indicate the number of consecutive games of lotto for which his or her player selections have been made.
-
-(4) If the Commission requires, a multi draw selection for lotto powerball or lotto strike must be for the same number of draws as the multi draw selection made for the games of standard lotto being played in conjunction with the games of lotto powerball or lotto strike, as the case may be.
-
-(5) To make a multi draw selection in conjunction with a lucky dip selection, the player must advise the retailer of, or, as the case may be, indicate electronically the number of consecutive multi draw games for which the player wishes his or her selections to apply.
-
-(6) In all other respects, the entry must be completed and selections made in accordance with these rules.
-
-(7) If a ticket for a multi draw selection that is issued in printed form by a terminal entitles the bearer of the ticket to be paid a prize, the bearer of that winning ticket must, on surrender of the ticket, be issued with a substitute ticket for any games entered that have not been drawn at the time the ticket is surrendered.
+(2) In all other respects, the advance selection must be made in accordance with these rules.
 
 <details><summary>Amendment history</summary>
 
-- Rule 25(2)(a): amended, on 28 March 2008, by [rule 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
-- Rule 25(3): amended, on 28 March 2008, by [rule 18(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
-- Rule 25(3): amended, on 28 March 2008, by [rule 18(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
-- Rule 25(5): amended, on 28 March 2008, by [rule 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
-- Rule 25(7): amended, on 28 March 2008, by [rule 18(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
+- Rule 24: replaced, on 5 February 2015, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+
+</details>
+
+<a id="DLM19706"></a>
+
+#### 25 Multi-draw selections
+
+(1) The Commission may, but is not required to, permit a player to make a multi-draw selection for 2 or more games of lotto by—
+
+- (a) marking by hand the appropriate multi-draw box on a coupon to indicate the number of games for which the player’s selections have been made; or
+- (b) advising the retailer of, or indicating electronically, the number of games for which the player wishes the player’s selections to apply.
+
+(2) The Commission may require a player making a multi-draw selection for lotto powerball or lotto strike to make that selection for the same number of games as the multi-draw selection for standard lotto being played in conjunction with the games of lotto powerball or lotto strike.
+
+(3) In all other respects, the entry must be completed and selections made in accordance with these rules.
+
+(4) If a ticket for a multi-draw selection that is issued in printed form by a terminal entitles the bearer of the ticket to be paid a prize, the bearer of the winning ticket must, on surrender of the ticket, be issued with a substitute ticket for any games entered that have not been drawn at the time the ticket is surrendered.
+
+<details><summary>Amendment history</summary>
+
+- Rule 25: replaced, on 5 February 2015, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 
 </details>
 
@@ -677,21 +644,13 @@ The Commission is not required to, but may, in the case of a ticket issued in pr
 
 #### 26 Selection by post or other delivery service
 
-(1) Coupons or a written request for a selection, in each case accompanied by the required payment and a stamped (with correct postage) self-addressed envelope, may be delivered by post or other delivery service to the office of the Commission or to any mail order retailer.
+<details><summary>Amendment history</summary>
 
-(2) All coupons or written requests delivered by post or other delivery service to the Commission or to a mail order retailer may be entered in the game next following the game current at the time that the items referred to in subclause (1) are received by the Commission or by the mail order retailer.
+- Rule 26: revoked, on 5 February 2015, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 
-(3) If, at the time of processing a coupon, any selection is found to be invalid or deficient, the authorised person processing the coupon must,—
+</details>
 
-- (a) if there are too many numbers marked, delete the highest number or numbers from the selection:
-- (b) if there are too few numbers marked, select 1 or more numbers at random to complete the player's selection:
-- (c) in any other case, at the discretion of the Commission or the mail order retailer processing the coupon, either remedy the error and process the coupon, or refer the error back to the player for correction.
-
-(4) Players making selections by post or other delivery service facility must bear and accept (without recourse to either the Commission or the mail order retailer) the consequences of any failure to win a prize or prizes due to delays, errors, or omissions on the part of the Commission or on the part of a mail order retailer in processing coupons or written requests, or arising from loss of coupons, written requests, or tickets in transit.
-
-(5) Tickets must be forwarded to a player by post using the stamped self-addressed envelope supplied by that player.
-
-(6) A ticket issued to a player making a selection by post or other delivery service facility may not be cancelled.
+*\[Revoked\]*
 
 <a id="DLM19708"></a>
 
@@ -785,7 +744,7 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 
 (3) There must also be included in the available prize pool or, as applicable, in a particular division or divisions of the available prize pool,—
 
-- (a) any additional amounts in accordance with [rule 36](#DLM19749); and
+- (a) any additional amounts in accordance with [rule 35A](#DLM6381451); and
 - (b) any allocations made by the Commission from the prize reserve fund; and
 - (c) any reallocation of the prize pool in accordance with [rule 38](#DLM19769) or [rule 39](#DLM19770).
 
@@ -800,6 +759,7 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 - Rule 31(1)(d): substituted, on 8 August 2004, by [rule 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
 - Rule 31(1)(f): amended, on 8 August 2004, by [rule 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232)
 - Rule 31(2): substituted, on 8 August 2004, by [rule 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
+- Rule 31(3)(a): amended, on 5 February 2015, by [rule 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 
 </details>
 
@@ -920,7 +880,7 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 
 (3) There must also be included in the available prize pool or, as applicable, in a particular division or divisions of the available prize pool,—
 
-- (a) any additional amounts in accordance with [rule 36](#DLM19749); and
+- (a) any additional amounts in accordance with [rules 36B](#DLM19759) and [36C](#DLM19763); and
 - (b) any allocations made by the Commission from the prize reserve fund; and
 - (c) any reallocation of the prize pool in accordance with [rule 38](#DLM19769) or [rule 39](#DLM19770).
 
@@ -933,6 +893,7 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 - Rule 33(1)(d)(ii): substituted, on 8 August 2004, by [rule 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
 - Rule 33(1)(f)(ii): amended, on 8 August 2004, by [rule 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
 - Rule 33(2): substituted, on 3 October 2010, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/275-lotto-amendment-rules-2010.md) of the Lotto Amendment Rules 2010 (SR 2010/275).
+- Rule 33(3)(a): amended, on 5 February 2015, by [rule 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 
 </details>
 
@@ -973,33 +934,99 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 
 (3) There must also be included in the available prize pool or, as applicable, in a particular division or divisions of the available prize pool,—
 
-- (a) any additional amounts in accordance with [rule 36](#DLM19749); and
+- (a) any additional amounts in accordance with [rules 35C](#DLM6381455) and [35D](#DLM6381457); and
 - (b) any allocations made by the Commission from the prize reserve fund; and
 - (c) any reallocation of the prize pool in accordance with [rule 38](#DLM19769) or [rule 39](#DLM19770).
 
 (4) In all prize divisions, except division four, the allocation of the available prize pool between prize divisions is not subject to rounding off.
 
+<details><summary>Amendment history</summary>
+
+- Rule 35(3)(a): amended, on 5 February 2015, by [rule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+
+</details>
+
+<a id="DLM6381451"></a>
+
+#### 35A Jackpots for standard lotto
+
+(1) If, as a result of any drawing, there is no division one winning selection for a game of standard lotto, then the portion of the available prize pool for the game that was allocated to division one in that drawing must be added (**jackpotted**), subject to the restriction in [rule 31A](#DLM19723) and subclause (2), to the division one allocation in the next following game of standard lotto.
+
+(2) No jackpot may occur for more than 4 consecutive games of lotto.
+
+(3) If there is no division one winning selection in 4 consecutive games of standard lotto and in the fifth consecutive game there is also no division one winning selection, the total of the jackpot together with the division one prize pool allocation for the fifth game of standard lotto must be added to the prize pool allocation for the next lowest prize division of that game with 1 or more winning selections.
+
+<details><summary>Amendment history</summary>
+
+- Rule 35A: inserted, on 5 February 2015, by [rule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+
+</details>
+
+<a id="DLM6382112"></a>
+
+#### 35B Threshold amount, maximum number of games, and specified lotto strike date
+
+(1) For the purposes of [rules 35C](#DLM6381455) and [35D](#DLM6381457), the Commission—
+
+- (a) must determine for division one—
+  - (i) the maximum amount of the allocation of the prize pool (the **lotto strike threshold amount**); and
+  - (ii) the maximum number of games of lotto strike for which a jackpot may occur (the **maximum number of lotto strike games**):
+- (b) may nominate a specified date on which, if there is no division one winning selection in the drawing of the lotto strike game on that date, the total division one prize pool that may be won in that game must be added to the prize pool allocation for the next lowest prize division of that game with 1 or more winning selections (the **specified lotto strike date**).
+
+(2) The Commission may, from time to time, revoke a determination made under subclause (1)(a) and make another determination under that subclause that takes effect after the division one prize pool has been won or allocated under the determination being revoked.
+
+(3) The Commission must, as soon as is reasonably practicable after making a determination or a nomination under subclause (1), give public notice of the determination or nomination in the manner that the Commission thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Rule 35B: inserted, on 5 February 2015, by [rule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+
+</details>
+
+<a id="DLM6381455"></a>
+
+#### 35C Jackpots for lotto strike
+
+(1) This rule applies if, as a result of any drawing, there is no division one winning selection for a game of lotto strike.
+
+(2) The portion of the available prize pool for the game that was allocated to division one in that drawing must be added, subject to subclause (3), to the division one allocation in the next game (**jackpot**).
+
+(3) A jackpot may not occur—
+
+- (a) if, as at the conclusion of the drawing referred to in subclause (1), the jackpot would result in the division one allocation in the next game exceeding the lotto strike threshold amount for division one; or
+- (b) for more than the maximum number of lotto strike games for division one.
+
+(4) If a jackpot may not occur because of subclause (3), the division one allocation must be added to the prize pool allocation for the next lowest prize division with 1 or more winning selections.
+
+<details><summary>Amendment history</summary>
+
+- Rule 35C: inserted, on 5 February 2015, by [rule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+
+</details>
+
+<a id="DLM6381457"></a>
+
+#### 35D Specified lotto strike date
+
+If there is no division one winning selection in a game of lotto strike on a specified lotto strike date, the division one prize pool allocation for that game (including any additions under [rule 35C](#DLM6381455)) must be added to the prize pool allocation for the next lowest prize division with 1 or more winning selections.
+
+<details><summary>Amendment history</summary>
+
+- Rule 35D: inserted, on 5 February 2015, by [rule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+
+</details>
+
 <a id="DLM19749"></a>
 
 #### 36 Jackpots for standard lotto and lotto strike
 
-(1) If, as a result of any drawing, there is no division one winning selection for a game of standard lotto or lotto strike, then the portion of the available prize pool for the game that was allocated to division one in that drawing must be added (**jackpotted**), subject to the restriction in [rule 31A](#DLM19723) and subclause (2), to the division one allocation in the next following game of standard lotto or lotto strike, as the case may be.
-
-(2) No jackpot may occur—
-
-- (a) for more than 4 consecutive games of standard lotto:
-- (b) for more than 9 consecutive games of lotto strike.
-
-(3) If there is no division one winning selection in 4 consecutive games of standard lotto and in the fifth consecutive game there is also no division one winning selection, the total of the jackpot together with the division one prize pool allocation for the fifth game of standard lotto must be added to the prize pool allocation for the next lowest prize division with 1 or more winning selections.
-
-(4) If there is no division one winning selection in 9 consecutive games of lotto strike and in the tenth consecutive game there is also no division one winning selection, the total of the jackpot together with the division one prize pool allocation for the tenth game of lotto strike must be added to the prize pool allocation for the next lowest prize division with 1 or more winning selections (except division four).
-
 <details><summary>Amendment history</summary>
 
-- Rule 36: substituted, on 8 August 2004, by [rule 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
-- Rule 36(1): amended, on 3 October 2010, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/275-lotto-amendment-rules-2010.md) of the Lotto Amendment Rules 2010 (SR 2010/275).
+- Rule 36: revoked, on 5 February 2015, by [rule 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM19754"></a>
 
@@ -1008,7 +1035,7 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 (1) For the purposes of [rules 36B](#DLM19759) and [36C](#DLM19763), the Commission—
 
 - (a) must determine for division one—
-  - (i) the maximum amount of the allocation of the prize pool (the **threshold amount**); and
+  - (i) the maximum amount of the allocation of the prize pool (the **lotto powerball threshold amount**); and
   - (ii) the maximum number of games of lotto powerball for which a jackpot may occur (the **maximum number of lotto powerball games**):
 - (b) may nominate a specified date on which, if there is no division one winning selection in the drawing of the lotto powerball game on that date, the total division one prize pool that may be won in that game must be added to the prize pool allocation for the next lowest prize division of that game with 1 or more winning selections (the **specified lotto powerball date**).
 
@@ -1020,6 +1047,7 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 
 - Rule 36A: inserted, on 1 July 2002, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/189-lotto-amendment-rules-2002.md) of the Lotto Amendment Rules 2002 (SR 2002/189).
 - Rule 36A(1)(a): substituted, on 3 October 2010, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/275-lotto-amendment-rules-2010.md) of the Lotto Amendment Rules 2010 (SR 2010/275).
+- Rule 36A(1)(a)(i): amended, on 5 February 2015, by [rule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 
 </details>
 
@@ -1065,9 +1093,9 @@ If there is no division one winning selection in a game of lotto powerball on a 
 - (a) those amounts that the Commission—
   - (i) may set aside for payment into the fund under [rule 30(2)](#DLM19715), [rule 32(2)](#DLM19738), or [rule 34(2)](#DLM19747); or
   - (ii) must pay into the fund under [rule 39(3)](#DLM19770); and
-- (b) prize money in respect of tickets that do not comply with the requirements in [rule 46](#DLM19790), and any provision of Part 7 of the Act; and
+- (b) prize money in respect of tickets that do not comply with the requirements in [rule 46](#DLM19790), and any provision of [subpart 2](../../../act/public/2003/51-gambling-act-2003.md#DLM209728) of Part 3 of the Act; and
 - (c) prize money unclaimed after 12 months from the date of the drawing as a result of which the prize was won; and
-- (d) those sums of money that are permitted or required, by rules made under section 90 of the Act, to be paid into the prize reserve fund.
+- (d) those sums of money that are permitted or required, by rules made under [section 243](../../../act/public/2003/51-gambling-act-2003.md#DLM209744) of the Act or section 90 of the Gaming and Lotteries Act 1977, to be paid into the prize reserve fund.
 
 (2) The Commission may, either before or after a drawing, allocate from the prize reserve fund any sum of money that it sees fit—
 
@@ -1077,13 +1105,16 @@ If there is no division one winning selection in a game of lotto powerball on a 
 
 (2A) *\[Revoked\]*
 
-(3) Any sum of money may be allocated from the prize reserve fund, in accordance with rules made under section 90 of the Act, for the purposes of any New Zealand lottery, New Zealand instant game, or New Zealand prize competition.
+(3) Any sum of money may be allocated from the prize reserve fund, in accordance with rules made under [section 243](../../../act/public/2003/51-gambling-act-2003.md#DLM209744) of the Act or section 90 of the Gaming and Lotteries Act 1977, for the purposes of any New Zealand lottery, New Zealand instant game, or New Zealand prize competition.
 
 <details><summary>Amendment history</summary>
 
 - Rule 37(1)(a): substituted, on 1 July 2002, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/189-lotto-amendment-rules-2002.md) of the Lotto Amendment Rules 2002 (SR 2002/189).
+- Rule 37(1)(b): amended, on 5 February 2015, by [rule 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+- Rule 37(1)(d): amended, on 5 February 2015, by [rule 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 - Rule 37(2): amended, on 28 October 2007, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/284-lotto-amendment-rules-2007.md) of the Lotto Amendment Rules 2007 (SR 2007/284).
 - Rule 37(2A): revoked, on 8 August 2004, by [rule 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
+- Rule 37(3): amended, on 5 February 2015, by [rule 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 
 </details>
 
@@ -1441,25 +1472,23 @@ If the Commission decides to withdraw lotto powerball or lotto strike (or both) 
 
 <a id="DLM20404"></a>
 
-#### 56 Effect on advance game entries and multi draw selections
+#### 56 Effect on advance selections and multi-draw selections
 
-(1) For a ticket issued in printed form by a terminal, if a player has made an advance game entry or multi draw selection for a game of lotto powerball or lotto strike and that form of lotto is withdrawn, the player may either—
+(1) For a ticket issued in printed form by a terminal, if a player has made an advance selection or a multi-draw selection for a game of lotto powerball or lotto strike and that form of lotto is withdrawn, the player may—
 
-- (a) retain his or her ticket in relation to the game or games that will be held before the withdrawal; or
-- (b) obtain a refund for the selections he or she made in relation to the game or games for which a draw will be held before the withdrawal.
+- (a) retain the player’s ticket in relation to the game or games that will be held before the withdrawal; or
+- (b) obtain a refund for the selections the player made in relation to the game or games for which a draw will be held before the withdrawal, in which case the refund must be obtained before the draw to which it relates.
 
-(2) For a ticket issued in printed form by a terminal, if, for any reason, a drawing for lotto powerball or lotto strike to which an advance game entry or multi draw selection relates is not held, the player is entitled, despite [rules 26(6)](#DLM19707) and [27(7)](#DLM19708),—
+(2) For a ticket issued in printed form by a terminal, if, for any reason, a drawing for lotto powerball or lotto strike to which an advance selection or a multi-draw selection relates is not held, a player is entitled, despite [rule 27(7)](#DLM19708),—
 
-- (a) to return for cancellation any ticket on which any multi draw selections or advance game entries are recorded; and
-- (b) on the cancellation of that ticket, to a refund equal to the cost of his or her selections for each game for which a drawing was not held.
+- (a) to return for cancellation any ticket on which any advance selections or multi-draw selections are recorded; and
+- (b) on the cancellation of that ticket, to a refund equal to the cost of the player’s selections for each game for which a drawing was not held.
 
-(3) For a ticket purchased electronically, if, for any reason, a drawing for lotto powerball or lotto strike to which a multi draw selection relates is withdrawn or not held, the player is entitled to a refund equal to the cost of his or her selections for each game for which a drawing was not held.
+(3) For a ticket purchased electronically, if, for any reason, a drawing for lotto powerball or lotto strike to which an advance selection or a multi-draw selection relates is withdrawn or not held, the player is entitled to a refund equal to the cost of his or her selections for each game for which a drawing was not held.
 
 <details><summary>Amendment history</summary>
 
-- Rule 56(1): amended, on 28 March 2008, by [rule 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
-- Rule 56(2): amended, on 28 March 2008, by [rule 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
-- Rule 56(3): added, on 28 March 2008, by [rule 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
+- Rule 56: replaced, on 5 February 2015, by [rule 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 
 </details>
 
@@ -1510,54 +1539,27 @@ Dated at Wellington this 22nd day of December 2000.
 
 George Hawkins,<br>Minister of Internal Affairs.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 11 January 2001
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Lotto Rules 2000. The reprint incorporates all the amendments to the rules as at 3 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Lotto Rules 2000 that incorporates all the amendments to those rules as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Lotto Amendment Rules 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) (LI 2015/1)
 
 [Lotto Amendment Rules 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/275-lotto-amendment-rules-2010.md) (SR 2010/275)
 
