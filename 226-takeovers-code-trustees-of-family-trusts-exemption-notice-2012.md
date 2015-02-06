@@ -10,7 +10,15 @@ gazetted: "2012-08-30"
 
 # Takeovers Code (Trustees of Family Trusts) Exemption Notice 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/226-takeovers-code-trustees-of-family-trusts-exemption-notice-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/226-takeovers-code-trustees-of-family-trusts-exemption-notice-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/226-takeovers-code-trustees-of-family-trusts-exemption-notice-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/226/en/2012-08-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/226-takeovers-code-trustees-of-family-trusts-exemption-notice-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/226-takeovers-code-trustees-of-family-trusts-exemption-notice-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/226-takeovers-code-trustees-of-family-trusts-exemption-notice-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/226/en/2015-02-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 February 2015
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Takeovers Panel.
 
 Pursuant to [section 45](../../../act/public/1993/107-takeovers-act-1993.md#DLM326754) of the Takeovers Act 1993, the Takeovers Panel gives the following notice (to which is appended a statement of reasons of the Takeovers Panel).
 
@@ -42,7 +50,7 @@ This notice applies to acts or omissions occurring on or after 21 August 2012.
 
 **code company** has the same meaning as in [section 2(1)](../../../act/public/1993/107-takeovers-act-1993.md#DLM325516) of the Act
 
-**family trust**  means a trust that is established for or mainly for the benefit of 1 or more of the following persons:
+**family trust** means a trust that is established for or mainly for the benefit of 1 or more of the following persons:
 
 - (a) the settlor or appointer of that trust:
 - (b) relatives of the settlor or appointer:
@@ -78,7 +86,15 @@ The exemption in [clause 4](#DLM4679075) is subject to the conditions that—
 - (c) the appointment of a new trustee or reduction in the number of trustees in the family trust—
   - (i) reflects a bona fide reorganisation of the family trust or is the result of an event beyond the control of the trustees; and
   - (ii) does not have a collateral purpose of enabling a person to increase the person's voting control, or the extent to which that person shares in the voting control in a code company, otherwise than in compliance with the [Code](../2000/210-takeovers-code-approval-order-2000.md#DLM10106); and
-- (d) but for rule 6(2) of the [Code](../2000/210-takeovers-code-approval-order-2000.md#DLM10106), the reorganisation would not result in any increase in the percentage of voting rights in the code company held or controlled by the trustees or the extent to which the trustees share in the voting control in the code company.
+- (d) but for rule 6(2) of the [Code](../2000/210-takeovers-code-approval-order-2000.md#DLM10106), the reorganisation would not result in any increase in the percentage of voting rights in the code company held or controlled by the trustees or the extent to which the trustees share in the voting control in the code company; and
+- (e) the person appointed as a new trustee of the family trust did not hold or control voting rights in the code company immediately before their appointment as a trustee.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(d): amended, on 6 February 2015, by [clause 4(1)](../2015/15-takeovers-code-trustees-of-family-trusts-exemption-amendment-notice-2015.md#DLM6376414) of the Takeovers Code (Trustees of Family Trusts) Exemption Amendment Notice 2015 (LI 2015/15).
+- Clause 5(e): inserted, on 6 February 2015, by [clause 4(2)](../2015/15-takeovers-code-trustees-of-family-trusts-exemption-amendment-notice-2015.md#DLM6376414) of the Takeovers Code (Trustees of Family Trusts) Exemption Amendment Notice 2015 (LI 2015/15).
+
+</details>
 
 Dated at Auckland this 21st day of August 2012.
 
@@ -91,6 +107,10 @@ D M Flacks,<br>Member.
 <a id="DLM4679064"></a>
 
 ## Statement of reasons
+
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Takeovers Code (Trustees of Family Trusts) Exemption Amendment Notice 2015**
 
 This notice applies to acts or omissions occurring on or after 21 August 2012.
 
@@ -115,8 +135,28 @@ The Panel considers that it is appropriate and consistent with the objectives of
 - in the case of a person being appointed as a trustee, there would be no disadvantage to the shareholders of a code company in not having the opportunity to vote on a trustee's appointment as trustee of the trust, as it would not have any real effect on those shareholders; and
 - the exemption avoids unnecessary compliance costs that would be incurred if it were not granted.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Takeovers Code (Trustees of Family Trusts) Exemption Amendment Notice 2015**
+
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 30 August 2012.
 
-This notice is administered by the Takeovers Panel.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Takeovers Code (Trustees of Family Trusts) Exemption Notice 2012 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Takeovers Code (Trustees of Family Trusts) Exemption Amendment Notice 2015](../2015/15-takeovers-code-trustees-of-family-trusts-exemption-amendment-notice-2015.md#DLM6376406) (LI 2015/15)
