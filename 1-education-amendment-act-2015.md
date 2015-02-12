@@ -9,7 +9,7 @@ assent: "2015-02-12"
 
 # Education Amendment Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/1-education-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/1-education-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/1/en/2015-02-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/1-education-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/1-education-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/1/en/2015-02-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 12 February 2015
 
@@ -42,11 +42,17 @@ This Act is the Education Amendment Act 2015.
 
 This Act amends the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (the **principal Act**).
 
+OIC LI 2015/105 2015-07-01
+
+[Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+Applies to sections 6, 39(2), 40, 41(2), 41(3), and 42 to 50. See section 2(1)
+
 2016-09-01
 
 [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-Unless earlier brought into force by OIC. Applies to sections 6, 24 to 29, 39(2), 40, 41(2), 41(3), and 42 to 50. See section 2(1)
+Unless earlier brought into force by OIC. Applies to sections 24 to 29. See section 2(1)
 
 2015-02-13
 
@@ -1584,7 +1590,7 @@ After [section 347](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 >
 > (2) The Government Superannuation Fund Act 1956 applies to the person in all respects as if the person's service as an employee of the Education Council were government service.
 >
-> (3) Nothing in subsection (2) entitles a person to become a contributor to the Government Superannuation Fund or to the State Sector Retirement Savings Scheme if the person has ceased to be a contributor.
+> (3) Nothing in subsection (1) entitles a person to become a contributor to the Government Superannuation Fund or to the State Sector Retirement Savings Scheme if the person has ceased to be a contributor.
 >
 > (4) For the purpose of applying the Government Superannuation Fund Act 1956, the chief executive of the Education Council is the controlling authority.
 >
@@ -1980,7 +1986,7 @@ After [section 347](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 (2) In [Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113), Part 2, repeal the item relating to the New Zealand Teachers Council.
 
-2016-09-01
+OIC LI 2015/105 2015-07-01
 
 [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)
 
@@ -1998,7 +2004,7 @@ Unless earlier brought into force by OIC. See section 2(1)
 
 (4) In [section 69(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md), replace “section 120” with “section 348”.
 
-2016-09-01
+OIC LI 2015/105 2015-07-01
 
 [Education Standards Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md)
 
@@ -2014,7 +2020,7 @@ Unless earlier brought into force by OIC. See section 2(1)
 
 (3) In [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204), Part 2, repeal the item relating to the New Zealand Teachers Council.
 
-2016-09-01
+OIC LI 2015/105 2015-07-01
 
 [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983)
 
@@ -2028,7 +2034,7 @@ Unless earlier brought into force by OIC. See section 2(1)
 
 (2) In [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), definition of **specified agency**, replace “New Zealand Teachers Council” with “Education Council of Aotearoa New Zealand”.
 
-2016-09-01
+OIC LI 2015/105 2015-07-01
 
 [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
@@ -2042,7 +2048,7 @@ Unless earlier brought into force by OIC. See section 2(1)
 
 (2) In [section 77C(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), replace “New Zealand Teachers Council” with “Education Council of Aotearoa New Zealand”.
 
-2016-09-01
+OIC LI 2015/105 2015-07-01
 
 [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
@@ -2058,7 +2064,7 @@ Unless earlier brought into force by OIC. See section 2(1)
 
 (2) In [regulation 36A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md), definition of **recognised qualification**, replace “New Zealand Teachers Council” with “Education Council of Aotearoa New Zealand”.
 
-2016-09-01
+OIC LI 2015/105 2015-07-01
 
 [Education (Early Childhood Centres) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md)
 
@@ -2072,7 +2078,7 @@ Unless earlier brought into force by OIC. See section 2(1)
 
 (2) In [regulation 3](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md#DLM1412506), definition of **recognised qualification**, paragraph (a), replace “New Zealand Teachers Council” with “Education Council of Aotearoa New Zealand”.
 
-2016-09-01
+OIC LI 2015/105 2015-07-01
 
 [Education (Early Childhood Services) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md#DLM1412500)
 
@@ -2086,7 +2092,7 @@ Unless earlier brought into force by OIC. See section 2(1)
 
 (2) In [regulation 9(1)(c)](../../../secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md#DLM276759), replace “New Zealand Teachers Council” with “Education Council of Aotearoa New Zealand”.
 
-2016-09-01
+OIC LI 2015/105 2015-07-01
 
 [Education (Registration of Early Childhood Services Teachers) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md#DLM276729)
 
@@ -2102,7 +2108,7 @@ Unless earlier brought into force by OIC. See section 2(1)
 
 > - (10) The chief executive of the Education Council of Aotearoa New Zealand.
 
-2016-09-01
+OIC 2015/105 2015-07-01
 
 [New Zealand Council for Educational Research (Electoral College) Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/92-new-zealand-council-for-educational-research-electoral-college-order-2009.md)
 
@@ -2276,13 +2282,13 @@ Unless earlier brought into force by OIC. See section 2(1)
 >   - (i) the date on which the practising certificate would have expired under this Act before it was amended by section 40 of the Education Amendment Act 2015; or
 >   - (ii) 24 months after the commencement of this clause; and
 > - (c) any person who, immediately before the commencement of this clause, holds a limited authority to teach is to be treated as holding a limited authority to teach under this Act as amended by section 40 of the Education Amendment Act 2015; but that limited authority to teach expires when it would have expired under this Act if this Act had not been amended by section 40 of the Education Amendment Act 2015; and
-> - (d) where, immediately before the commencement of this clause, a person was provisionally registered under section 123, or registered subject to confirmation under section 124(2), the person’s practising certificate must include a statement to that effect; and
+> - (d) where, immediately before the commencement of this clause, a person was provisionally registered under section 123, or registered subject to confirmation under section 124(3), the person’s practising certificate must include a statement to that effect; and
 > - (e) every register of teachers or list of holders of limited authorities to teach made by the New Zealand Teachers Council under this Act that is in existence immediately before the commencement of this clause is to be treated as a register or list made by the Education Council under this Act as amended by section 40 of the Education Amendment Act 2015; and
 > - (f) any rules made under this Act that are in force immediately before the commencement of this clause (other than the New Zealand Teachers Council Election Rules 2002) are to be treated as rules made under this Act as amended by section 40 of the Education Amendment Act 2015, but expire 12 months after the commencement of this clause if they are not replaced by rules made under this Act after the commencement of this clause; and
 > - (g) any system for co-ordinating Police vetting established under this Act that is in existence immediately before the commencement of this clause is to be treated as being established under this Act as amended by section 40 of the Education Amendment Act 2015; and
 > - (h) any arrangement to facilitate the matching of register information and information about payment of teacher salaries established under this Act that is in existence immediately before the commencement of this clause is to be treated as an arrangement established under this Act as amended by section 40 of the Education Amendment Act 2015); and
 > - (i) any person who was a member of a disciplinary body immediately before the commencement of this clause is to be treated as a person appointed as a member of that disciplinary body under this Act as amended by section 40 of the Education Amendment Act 2015; and
-> - (j) any rules described in paragraph (e) that are inconsistent with any provision of this Act after this Act is amended by section 40 of the Education Amendment Act 2015 are to be treated as expired and do not apply; and
+> - (j) any rules described in paragraph (f) that are inconsistent with any provision of this Act after this Act is amended by section 40 of the Education Amendment Act 2015 are to be treated as expired and do not apply; and
 > - (k) all standards made under this Act for teacher registration or the issue of practising certificates that were in force immediately before the commencement of this clause are to be treated as standards and criteria for ongoing practice or (as the case may be) the issue of practising certificates made under this Act as amended by section 40 of the Education Amendment Act 2015, but expire on the earlier of—
 >   - (i) their replacement by standards and criteria made under this Act after the commencement of this clause:
 >   - (ii) the day 24 months after the commencement of this clause.
