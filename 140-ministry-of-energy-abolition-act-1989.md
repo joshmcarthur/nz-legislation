@@ -9,9 +9,9 @@ assent: "1989-12-19"
 
 # Energy (Fuels, Levies, and References) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2015-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 24 February 2015
 
 **Former title:** Ministry of Energy (Abolition) Act 1989
 
@@ -19,11 +19,11 @@ assent: "1989-12-19"
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <details><summary>Amendment history</summary>
 
@@ -245,7 +245,12 @@ Any consent, licence, permit, approval, or remission, given or granted by the Mi
 
 - (a) the inspection, monitoring, and related services to which they relate and matters incidental to those services, being services carried out by the Ministry under any Act or related arbitration services; and
 - (b) the dissemination of information concerning safety in relation to the industries to which the levies relate by the Ministry; and
+- (ba) compliance by the Crown with New Zealand’s obligation, under Article 2 of the International Energy Agreement, to maintain the emergency reserve commitment set out in that Article; and
 - (c) the recovery of those levies.
+
+(3) Levies recovered under [section 24](#DLM195028) may be applied for the purpose of meeting the reasonable costs and expenses incurred by the Crown for the purpose set out in subsection (2)(ba) on and from 1 July 2013, even though subsection (2)(ba) commences after that date.
+
+(4) In this section, **International Energy Agreement** has the meaning given in [section 2](../1976/155-international-energy-agreement-act-1976.md#DLM440515) of the International Energy Agreement Act 1976.
 
 <details><summary>Amendment history</summary>
 
@@ -254,6 +259,9 @@ Any consent, licence, permit, approval, or remission, given or granted by the Mi
 - Section 14(1)(a)(iii): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 14(1)(b): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 14(1)(c): amended, on 1 November 2010, by [section 159](../2010/116-electricity-industry-act-2010.md#DLM2634599) of the Electricity Industry Act 2010 (2010 No 116).
+- Section 14(2)(ba): inserted, on 24 February 2015, by [section 4(1)](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM5720914) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
+- Section 14(3): inserted, on 24 February 2015, by [section 4(2)](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM5720914) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
+- Section 14(4): inserted, on 24 February 2015, by [section 4(2)](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM5720914) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
 
 </details>
 
@@ -453,20 +461,13 @@ shall supply the Secretary with true and accurate returns of the energy content 
 
 #### 26 Rebates
 
-(1) On the application of any person who has paid or is liable to pay any levy under [section 24](#DLM195028), the Secretary may grant a rebate in respect of the whole or any part of the levy to which the application relates.
-
-(2) Before deciding to grant or not to grant a rebate under this section, the Secretary shall have regard to—
-
-- (a) [section 14](#DLM194794); and
-- (b) the number of inspections of the operation concerned that were carried out during the period in respect of which the levy was paid or is payable.
-
-1977 No 33 s 15KC; 1989 No 28 s 9
-
 <details><summary>Amendment history</summary>
 
-- Section 26(1): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 26: repealed, on 24 February 2015, by [section 6](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM5720918) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM195041"></a>
 
@@ -494,9 +495,16 @@ If any levy is not paid on or before the date on which it is payable, the person
 
 #### 29 Recovery of levies
 
-All money payable to the Secretary under this Part shall be deemed to be payable to the Crown, and may be recovered from the person liable to pay it as a debt due to the Crown.
+All money payable to the Secretary or the New Zealand Customs Service under this Part is—
 
-1977 No 33 s 15O; 1987 No 97 s 3(1)
+- (a) a debt due to the Crown; and
+- (b) recoverable by the Crown in a court of competent jurisdiction.
+
+<details><summary>Amendment history</summary>
+
+- Section 29: replaced, on 24 February 2015, by [section 7](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM5720919) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
+
+</details>
 
 <a id="DLM195045"></a>
 
@@ -568,13 +576,33 @@ under this section as witnesses have in courts of law.
 
 <a id="DLM195049"></a>
 
-#### 33 Rates of levies, etc, may be prescribed
+#### 33 Regulations prescribing levy rates
 
-(1) Without limiting the general power to make regulations conferred by [section 35](#DLM195052) but subject to subsection (2) of this section, regulations may be made under that section prescribing amounts or rates of levies, or formulas for calculating levies, lower than the amounts or rates set out in this Part.
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing, for levies that are payable under this Part,—
 
-(2) No such lower amount or rate, or formula, shall be prescribed unless the Minister has consulted those persons or organisations considered by the Minister to represent the persons affected by the levy concerned.
+- (a) amounts or rates of the levies; or
+- (b) formulas for calculating amounts or rates of the levies.
 
-1977 No 33 s 15S; 1989 No 28 s 11
+(2) However, an amount or rate prescribed, or calculated using a prescribed formula, must not exceed any maximum amount or rate set out in this Part.
+
+(3) Before recommending that regulations be made under this section, the Minister must consult persons or organisations considered by the Minister to represent the persons affected by the levy concerned.
+
+(4) Regulations made under subsection (1),—
+
+- (a) if made on or before 30 June in any year, expire on the close of 31 December of that year unless they are expressly confirmed by an Act of Parliament passed during that year; and
+- (b) if made on or after 1 July in any year, expire on the close of 31 December in the following year unless they are expressly confirmed by an Act of Parliament passed before the end of that following year.
+
+2017-01-01
+
+[Energy (Petroleum or Engine Fuel Monitoring Levy) Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/304-energy-petroleum-or-engine-fuel-monitoring-levy-regulations-2015.md)
+
+These regulations deemed revoked on close of 31 December 2016, unless confirmed prior to that date.
+
+<details><summary>Amendment history</summary>
+
+- Section 33: replaced, on 24 February 2015, by [section 9](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM5720922) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
+
+</details>
 
 <a id="DLM195050"></a>
 
@@ -940,7 +968,7 @@ It is hereby declared that the levies payable under this Part are exclusive of g
 
 <a id="DLM195052"></a>
 
-#### 35 Regulations
+#### 35 Other regulations
 
 (1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
@@ -963,6 +991,7 @@ It is hereby declared that the levies payable under this Part are exclusive of g
 - (eg) prescribing the records that are required to be kept under [section 35B](#DLM1661015) and the length of time they must be kept:
 - (eh) prescribing the form of search warrants issued under [section 37A](#DLM1661056):
 - (f) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section, and the amounts of the fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $10,000:
+- (fa) prescribing, in respect of the levy that is payable under [section 24](#DLM195028), the types of petroleum or engine fuels for which the levy is payable:
 - (g) providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
 (1A) *\[Repealed\]*
@@ -982,6 +1011,7 @@ It is hereby declared that the levies payable under this Part are exclusive of g
 
 <details><summary>Amendment history</summary>
 
+- Section 35 heading: replaced, on 24 February 2015, by [section 10(1)](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM5720925) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
 - Section 35(1)(b): amended, on 20 September 2007, by [section 8](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968246) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
 - Section 35(1)(c): amended, on 1 October 2008, by [section 10(1)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 35(1)(c): amended, on 20 September 2007, by [section 8](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968246) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
@@ -996,7 +1026,8 @@ It is hereby declared that the levies payable under this Part are exclusive of g
 - Section 35(1)(ef): repealed, on 23 December 2008, by [section 5(2)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763922) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 - Section 35(1)(eg): inserted, on 1 October 2008, by [section 10(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 35(1)(eh): inserted, on 1 October 2008, by [section 10(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 35 (1)(f): amended, on 28 July 1997, by [section 2](../1997/50-ministry-of-energy-abolition-amendment-act-1997.md#DLM410395) of the Ministry of Energy (Abolition) Amendment Act 1997 (1997 No 50).
+- Section 35(1)(f): amended, on 28 July 1997, by [section 2](../1997/50-ministry-of-energy-abolition-amendment-act-1997.md#DLM410395) of the Ministry of Energy (Abolition) Amendment Act 1997 (1997 No 50).
+- Section 35(1)(fa): inserted, on 24 February 2015, by [section 10(2)](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM5720925) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
 - Section 35(1A): repealed, on 23 December 2008, by [section 5(3)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763922) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 - Section 35(2): added, on 7 May 1999, by [section 2](../1999/40-ministry-of-energy-abolition-amendment-act-1999.md#DLM24725) of the Ministry of Energy (Abolition) Amendment Act 1999 (1999 No 40).
 - Section 35(2): amended, on 23 December 2008, by [section 5(4)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763922) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
@@ -1755,13 +1786,15 @@ This is a reprint of the Energy (Fuels, Levies, and References) Act 1989 that in
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Energy (Fuels, Levies, and References) Amendment Act 2015](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM5720902) (2015 No 2)
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
