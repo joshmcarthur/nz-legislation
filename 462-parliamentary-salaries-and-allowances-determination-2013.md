@@ -10,9 +10,9 @@ gazetted: "2013-11-21"
 
 # Parliamentary Salaries and Allowances Determination 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/462/en/2014-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/462/en/2015-02-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2014
+**Version as at:** 26 February 2015
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 <details><summary>Amendment history</summary>
 
-- Parliamentary Salaries and Allowances Determination 2013: expired, on 30 June 2014, by [clause 3](#DLM5736824).
+- Parliamentary Salaries and Allowances Determination 2013: revoked (with effect on 1 July 2014), on 26 February 2015 (after expiring on 30 June 2014), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) of the Parliamentary Salaries and Allowances Determination 2015 (LI 2015/41).
 
 </details>
 
@@ -234,6 +234,9 @@ D Morcom,<br>Member.
 
 - (4) **Superannuation**
 - The Authority has made no adjustment to the percentage contribution payable to members’ superannuation. This contribution is capped at 20% of an ordinary member's salary.
+
+\_\_\_\_
+
 - (5) **Backdating**
 - This determination is backdated to 1 July 2013. Because the Authority is a follower rather than a setter of salary trends, it is necessary for the Authority to have up-to-date data on remuneration movements, changes in the Consumers Price Index, and the usage of members' travel entitlements before it can form any views on appropriate remuneration changes. Coupled with the statutory requirement to consult before finalising the determination, this means that backdating cannot be avoided.
 
@@ -256,5 +259,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Parliamentary Salaries and Allowances Determination 2015 (LI 2015/41): [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md)
 
 Parliamentary Salaries and Allowances Determination 2013 (SR 2013/462): [clause 3](#DLM5736824)
