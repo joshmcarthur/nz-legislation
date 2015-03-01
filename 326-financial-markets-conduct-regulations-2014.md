@@ -10,7 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2014-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2015-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2015
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 3rd day of November 2014
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [subpart 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091803) of Part 9, [sections 344](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091501), [382](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091556), [448](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091658), [576](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091849), and [581](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091854), and [clause 29](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092439) of Schedule 1 of the Financial Markets Conduct Act 2013, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Commerce and Consumer Affairs made in accordance with sections 344(3), 382(3), 448(2), [547(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808), [549](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702294), [550](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091811), 576(2), and 581(2) and clause 29(3) of Schedule 1 of that Act, makes the following regulations.
 
@@ -4314,7 +4322,7 @@ The reports that a DIMS licensee must provide to the FMA after the expiry of eac
 
 **insolvency event** has the meaning given in [section 6(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Act
 
-**obligations relating to exchange-traded derivatives**  means obligations incurred by a derivatives issuer in connection with margining or settling dealings in exchange-traded derivatives on behalf of an investor
+**obligations relating to exchange-traded derivatives** means obligations incurred by a derivatives issuer in connection with margining or settling dealings in exchange-traded derivatives on behalf of an investor
 
 **trust account** means an account at a specified bank that is in the name of the derivatives issuer and that is designated as a trust account.
 
@@ -5459,6 +5467,12 @@ The prescribed date for the purposes of [clause 57(1)(a)](../../../act/public/20
 
 (8) If [Part 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) of the Act does not apply to an offer of derivatives under subclause (6), the offer is not a regulated offer.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 17(6): ceased to apply, on 1 March 2015, by clause 17(7).
+
+</details>
+
 <a id="DLM6293864"></a>
 
 #### 18 Handling of derivatives investor money and property
@@ -5707,9 +5721,9 @@ During the transitional period, in [section 474(1)(a)](../../../act/public/2013/
 
 **most recent period** means the issuing group's most recently completed accounting period before the date of the PDS
 
-**P<sub>-1</sub>**  means the issuing group's accounting period that immediately precedes the most recent period
+**P<sub>-1</sub>** means the issuing group's accounting period that immediately precedes the most recent period
 
-**P<sub>-2</sub>**  means the issuing group's accounting period that immediately precedes P<sub>-1</sub>
+**P<sub>-2</sub>** means the issuing group's accounting period that immediately precedes P<sub>-1</sub>
 
 **relevant period**—
 
@@ -6955,13 +6969,13 @@ If the issuer is an NBDT, the register entry must also contain the following:
 
 **most recent period** means the issuing group's most recently completed accounting period before the date of the PDS
 
-**P<sub>-1</sub>**  means the issuing group's accounting period that immediately precedes the most recent period
+**P<sub>-1</sub>** means the issuing group's accounting period that immediately precedes the most recent period
 
-**P<sub>-2</sub>**  means the issuing group's accounting period that immediately precedes P<sub>-1</sub>
+**P<sub>-2</sub>** means the issuing group's accounting period that immediately precedes P<sub>-1</sub>
 
-**P<sub>+1</sub>**  means the issuing group's accounting period that will immediately follow the most recent period
+**P<sub>+1</sub>** means the issuing group's accounting period that will immediately follow the most recent period
 
-**P<sub>+2</sub>**  means the issuing group's accounting period that will immediately follow P<sub>+1</sub>
+**P<sub>+2</sub>** means the issuing group's accounting period that will immediately follow P<sub>+1</sub>
 
 **relevant period**—
 
@@ -9811,9 +9825,9 @@ The annual report must include a statement—
 
 **most recent period** means the scheme’s most recently completed accounting period before the date of the PDS
 
-**P<sub>+1</sub>**  means the scheme’s accounting period that will immediately follow the most recent period
+**P<sub>+1</sub>** means the scheme’s accounting period that will immediately follow the most recent period
 
-**P<sub>+2</sub>**  means the scheme’s accounting period that will immediately follow P<sub>+1</sub>
+**P<sub>+2</sub>** means the scheme’s accounting period that will immediately follow P<sub>+1</sub>
 
 **relevant period**—
 
@@ -10298,10 +10312,10 @@ This table provides selected financial information about \[*name of scheme*\]. F
 
 (2) The gearing ratio must be calculated using the following formula:
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| Gearing ratio | = |  | total interest-bearing liabilities |
-|  |  | total assets |  |
+|  |  |  |
+| --- | --- | --- |
+| Gearing ratio = |  | total interest-bearing liabilities |
+|  | total assets |  |
 
 (3) For the purposes of subclause (2),—
 
@@ -10311,10 +10325,10 @@ This table provides selected financial information about \[*name of scheme*\]. F
 
 (4) The interest cover ratio for the scheme must be calculated using the following formula:
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| Interest cover ratio | = |  | (EBITDA − unrealised gains) + unrealised losses |
-|  |  | interest expense |  |
+|  |  |  |
+| --- | --- | --- |
+| Interest cover ratio = |  | (EBITDA − unrealised gains) + unrealised losses |
+|  | interest expense |  |
 
 (5) For the purposes of subclause (4),—
 
@@ -13467,7 +13481,7 @@ A scheme participant meets the requirements of this clause if the manager (in th
 
 |  |  |  |
 | --- | --- | --- |
-| m | = | a |
+| m = |  | a |
 |  | y + 1 |  |
 
 where—
@@ -14977,14 +14991,7 @@ In general, if the present-day value of the payment/payments\* being offered is 
 
 The total present-day value of the payment or payments being offered is the amount calculated in accordance with the following formula:
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-|  | n |  | R<sub>p</sub> |
-| ∑ |  |  |  |
-|  |  |  |  |
-| (1 + i)<sup>tp</sup> |  |  |  |
-|  |  |  |  |
-| p | = | 1 |  |
+![formula](326-financial-markets-conduct-regulations-2014/financialsch20pt2cl1.jpg)
 
 where—
 
@@ -16106,144 +16113,24 @@ The dispute resolution process described in this offer document is available onl
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6294956"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 December 2014, prescribe matters for the purposes of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503) (the **Act**).
-
-These regulations support the purposes of the Act to promote the confident and informed participation of businesses, investors, and consumers in the financial markets, and to promote and facilitate the development of fair, efficient, and transparent financial markets (*see* [sections 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090585) and [4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090586) of the Act). In particular, these regulations—
-
-- provide for timely, accurate, and understandable information to be provided to investors to assist those persons to make decisions relating to financial products and certain financial services:
-- ensure that appropriate governance arrangements apply to financial products and certain financial services that allow for effective monitoring and reduce governance risks.
-
-The regulations replace the [Financial Markets Conduct (Phase 1) Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/50-financial-markets-conduct-phase-1-regulations-2014.md) (the **phase 1 regulations**).
-
-Some of the main features of these regulations are as follows.
-
-### Preliminary provisions
-
-*[Part 1](#DLM6292906)* (preliminary provisions)—
-
-- defines terms that are used in these regulations:
-- contains a general provision relating to provisions of these regulations that require statements to be included in a particular form or to use prescribed wording:
-- prescribes a time for the purposes of the definition of derivative in [section 8(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Act.
-
-### Fair dealing
-
-*[Part 2](#DLM6293092)* (fair dealing) declares that being a creditor under a credit contract is not a financial service for the purposes of [Part 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090947) of the Act. Instead, misleading or deceptive conduct relating to that service is regulated by the [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96438).
-
-### Disclosure of offers of financial products
-
-*[Part 3](#DLM6293094)* (disclosure of offers of financial products)—
-
-- provides for the content of a product disclosure statement (**PDS**) for an offer of debt securities, an offer of equity securities, an offer of interests in a managed fund, an offer of other managed investment products, and an offer of derivatives. The PDS is the primary disclosure document for providing information that is likely to assist a prudent but non-expert investor to make an investment decision:
-- prescribes length restrictions for each type of PDS:
-- provides for most PDSs to contain a key information summary (**KIS**). The purpose of a KIS is to provide the issuer’s assessment of the most significant aspects of the offer:
-- provides for a presentation requirement that the format, font, and font size of the PDS are easily readable (in addition to the requirement in [section 61](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091008) of the Act for the PDS to be worded and presented in a clear, concise, and effective manner):
-- prescribes circumstances in which a PDS does not have to be given to an investor:
-- provides for various miscellaneous matters relating to PDSs, including rules relating to incorporation by reference and additional information that a PDS may contain:
-- provides for the content of, and other rules relating to, register entries. A register entry for an offer of financial products is, generally speaking, required to contain all material information relating to the offer that is not contained in the PDS:
-- requires an issuer that lodges a PDS to supply the Registrar with evidence of its board’s consent to the lodgement:
-- contains a restriction on lodging a supplementary document to a PDS:
-- provides for how an offeror must act (under [section 80](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091031) of the Act) in dealing with applications for financial products where a condition referred to in the PDS is not met or the disclosure is defective:
-- prescribes requirements for dealing with money for financial products while that money is held on trust (for example, for the money to be paid into a trust account and to be separate from the offeror’s own money):
-- provides for an annual confirmation from an issuer, in respect of an open offer, that [section 82(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091033) of the Act does not apply (section 82 contains a prohibition where disclosure is defective):
-- provides for the updating of register entries:
-- provides for a duty for a manager of a managed fund to make a quarterly fund update for each fund publicly available:
-- provides for annual reports for registered schemes:
-- provides for confirmation information to be made available to investors when financial products are issued, transferred, or redeemed. In the case of KiwiSaver schemes, superannuation schemes, and workplace savings schemes, confirmation information is made available in respect of each accounting period of the manager:
-- provides for limited disclosure and other requirements for the purposes of exclusions under [Schedule 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092365) of the Act.
-
-### Governance of financial products
-
-*[Part 4](#DLM6293219)* (governance of financial products)—
-
-- requires trust deeds for debt securities, and governing documents for registered schemes, to adequately provide for certain matters (for example, for reporting by the issuer to the supervisor):
-- provides for terms to be implied into trust deeds for debt securities and governing documents for registered schemes (including duties relating to the appointment of auditors):
-- provides for each NBDT to regularly report to the supervisor of its debt securities:
-- provides for meetings of holders of debt securities and managed investment products:
-- provides for superannuation scheme rules (including rules related to permitted withdrawals):
-- prescribes an additional initial and ongoing registration requirement for workplace savings schemes (relating to the transfer of a scheme participant’s accumulation to another scheme):
-- prescribes rules relating to the custodianship of scheme property (including a requirement for an assurance engagement by a qualified auditor for the purpose of assessing the custodian’s processes, procedures, and controls for safeguarding scheme property):
-- prescribes circumstances in which a statement of investment policy and objectives does not need to be lodged:
-- provides for reporting and other matters relating to limit breaks, pricing errors, and failures to comply with pricing methodologies:
-- provides for matters relating to related party transactions:
-- provides for the audit or review of registers of regulated products:
-- provides for matters relating to Schedule 3 schemes, including reporting obligations and terms implied into trust deeds.
-
-### Dealing in financial products on markets
-
-*[Part 5](#DLM6293319)* (dealing in financial products on markets)—
-
-- provides for an exemption from the market manipulation provisions for market stabilisation arrangements that meet the requirements of the regulations. Market stabilisation is a process for stabilising the market for financial products offered under an initial public offer. These regulations are broadly similar to the [Securities Markets (Market Manipulation) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/373-securities-markets-market-manipulation-regulations-2007.md):
-- provides for the disclosure of interests of substantial product holders in listed issuers. A person is a substantial product holder if the person has a relevant interest in 5% or more of a class of quoted voting products of a listed issuer. These regulations are broadly similar to the [Securities Markets (Substantial Security Holders) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/372-securities-markets-substantial-security-holders-regulations-2007.md). The regulations—
-  - treat a person as holding a certain number of financial products that underlie a derivative in which the person has a relevant interest; and
-  - provide for the form and delivery method of event disclosures (using either the licensed market operator’s form or a default form set out in the regulations); and
-  - provide for the information to be disclosed and for relevant agreements to be attached to event disclosures; and
-  - specify exemptions from event disclosure obligations, including where the substantial holding is in an overseas issuer with only secondary listing on a domestic licensed market or where the substantial holding is held for hedging by a derivatives issuer acting in a client-serving capacity:
-- provides for the disclosure of relevant interests in quoted financial products or specified derivatives by directors and senior managers of listed issuers. These regulations are broadly similar to the [Securities Markets (Disclosure of Relevant Interests by Directors and Officers) Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/382-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md). The regulations—
-  - provide for the form and delivery method of disclosures (using either the licensed market operator’s form or a default form set out in the regulations); and
-  - provide for the information to be disclosed; and
-  - specify exemptions from disclosure obligations, including an exemption relating to overseas-regulated markets:
-- prescribes forms for products transfers and brokers transfers that may be used for the purpose of transferring financial products. These forms replace the forms currently in the [Securities Transfer Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md):
-- sets out rules for unsolicited offers. Generally speaking, an unsolicited offer is an offer to acquire a financial product made by a person (**A**) to another person (**B**) where the offer is unsolicited by B and is not made on a licensed market, is not a takeover offer under the takeovers code, and is not a buy-back by a company of its own shares. The regulations have the objective of preventing unfair practices in the making of unsolicited offers. These regulations are broadly similar to the [Securities Markets (Unsolicited Offers) Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/331-securities-markets-unsolicited-offers-regulations-2012.md).
-
-### Licensing and other regulation of market services
-
-*[Part 6](#DLM6293515)* (licensing and other regulation of market services)—
-
-- prescribes exemptions from the market services licensing requirement for certain types of discretionary investment management services (**DIMS**). In addition to the exemptions in the phase 1 regulations, these regulations include exemptions for lawyers acting under enduring powers of attorney, court-appointed persons, and financial advisers acting temporarily or in the event of an unexpected contingency:
-- prescribes crowd funding services and peer-to-peer lending services as prescribed intermediary services and prescribes additional licensing criteria for those services. This is relevant to the disclosure exclusion in [clause 6](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092383) of Schedule 1 of the Act (exclusion for offers of financial products through licensed intermediaries):
-- prescribes conditions for various market service licence holders, including a general condition to report various matters to the Financial Markets Authority (the **FMA**):
-- prescribes additional conditions that the FMA may impose on a market services licence, including a condition about professional indemnity insurance for licence holders:
-- prescribes disclosure obligations for DIMS, including providing for—
-  - a service disclosure statement (**SDS**), which is provided to an investor before the investment authority is granted; and
-  - ongoing reporting on transactions made by the DIMS provider on behalf of the investor; and
-  - annual information to be provided to the investor:
-- prescribes disclosure obligations for crowd funding services and peer-to-peer lending services, including providing for—
-  - an SDS to be provided before the investor enters into a client agreement for the service; and
-  - ongoing reporting on transactions made by the investor under the service:
-- applies client agreement requirements in [subpart 5](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091618) of Part 6 of the Act to crowd funding services and peer-to-peer lending services:
-- prescribes client agreement requirements for DIMS, crowd funding services, and peer-to-peer lending services, including implying into those agreements a term that the service provider must exercise the care, diligence, and skill that a prudent licensee for the service would exercise in the same circumstances:
-- provides additional regulation of DIMS, including reports about limit breaks and provisions about related party benefits.
-
-### Financial reporting
-
-*[Part 7](#DLM6293686)* (financial reporting) provides that an entity that has made an offer in reliance upon the small offer exclusion in [Schedule 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092365) of the Act ([clause 12](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092407) of that schedule) is an FMC reporting entity if it has 50 or more shareholders who acquired shares under a small offer and 50 or more parcels of such shares. As an FMC reporting entity, the entity would have to prepare, have audited, and lodge financial statements under [Part 7](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702238) of the Act.
-
-### Enforcement, liability, and appeals
-
-*[Part 8](#DLM6293693)* (enforcement, liability, and appeals) provides for infringement offence fees and the forms for infringement notices and reminder notices.
-
-### Mutual recognition, interest rates, and other miscellaneous provisions
-
-*[Subparts 1 to 3](#DLM6293698) of Part 9* provide for the mutual recognition of securities offerings with Australia. The provisions are similar in effect to the [Securities (Mutual Recognition of Securities Offerings—Australia) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md). These regulations implement an agreement between the New Zealand and Australian Governments for the mutual recognition of securities offerings in their respective countries (dated 22 February 2006). In particular,—
-
-- *[subpart 2](#DLM6293728)* allows debt securities, equity securities, and managed investment products that are interests in an Australian registered scheme to be offered in New Zealand on the basis of Australian law (in particular the Corporations Act 2001 (Aust) and regulations under that Act). In this case, Australian law applies rather than [Parts 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) and [4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091073) of the Act. In order for this to apply, certain preconditions must be satisfied (including that the offer is an Australian regulated offer and that notice of the offer is lodged with the Registrar). The offer is subject to certain terms and conditions (including that the offer must comply with Australian securities legislation):
-- *[subpart 3](#DLM6293753)* provides for the application of New Zealand financial markets conduct law to debt securities, equity securities, or managed investment products that are interests in a New Zealand registered scheme that are offered in Australia. A New Zealand offeror who intends to make such an offer in Australia must lodge a notice with the Registrar of that intention.
-
-*[Subpart 4](#DLM6293757)*—
-
-- prescribes an interest rate of 10% per annum for the purposes of various provisions of the Act that require amounts to be paid together with interest (for example, [section 80(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091031), which provides for application money to be repaid where disclosure is defective or a condition has not been satisfied); and
-- provides for the status of PDSs; and
-- revokes the phase 1 regulations.
-
-**Regulatory impact statements**
-
-The Ministry of Business, Innovation, and Employment produced regulatory impact statements in June 2013, June 2014, and July 2014 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-Copies of these regulatory impact statements can be found at—
-
-- http://www.med.govt.nz/business/business-law/current-business-law-work/financial-markets-conduct-act/financial-market-conduct-regulations-decisions-2013-june-2013
-- http://www.med.govt.nz/business/business-law/current-business-law-work/dims-and-custody/ris-financial-adviser-discretionary-investment-management-services.pdf
-- http://www.med.govt.nz/business/business-law/current-business-law-work/financial-markets-conduct-act/cabinet-decisions-july-2014
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 4 November 2014.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Markets Conduct Regulations 2014 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Markets Conduct Regulations 2014 (LI 2014/326): [clause 17(7)](#DLM6293863)
