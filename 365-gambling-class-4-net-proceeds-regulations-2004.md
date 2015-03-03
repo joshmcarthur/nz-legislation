@@ -10,9 +10,9 @@ gazetted: "2004-10-21"
 
 # Gambling (Class 4 Net Proceeds) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/365/en/2014-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/365/en/2015-03-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2014
+**Version as at:** 3 March 2015
 
 Silvia Cartwright, Governor-General
 
@@ -54,11 +54,17 @@ These regulations are the Gambling (Class 4 Net Proceeds) Regulations 2004.
 
 **Act** means the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496)
 
-**gross proceeds**, in relation to gambling, means the turnover of the gambling plus interest or other investment return on that turnover plus proceeds from the sale of fittings, chattels, and gambling equipment purchased from that turnover or investment return, less prizes
+**gross proceeds**, in relation to gambling, means the turnover of the gambling, less prizes, plus interest or other investment return on that turnover, plus any gain above the book value from the sale or disposal of gambling assets
 
 **net proceeds committee** means a committee established under [regulation 8](#DLM294061).
 
 (2) Unless the context otherwise requires, terms and expressions that are not defined in these regulations but that are defined in the Act have the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **gross proceeds**: replaced, on 3 March 2015, by [section 130(2)](../../../act/public/2015/3-gambling-amendment-act-2015.md#DLM1170778) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM294056"></a>
 
@@ -151,15 +157,27 @@ A licence holder must ensure that, in respect of gambling equipment used to cond
 
 <a id="DLM294062"></a>
 
-## Part 2 Additional requirements for holders of class 4 operator’s licence that conducts class 4 gambling mainly to distribute net proceeds to community
+## Part 2 Additional requirements for holders of class 4 operator’s licence that mainly or wholly distribute net proceeds to community
+
+<details><summary>Amendment history</summary>
+
+- Part 2 heading: amended, on 3 March 2015, by [section 130(3)](../../../act/public/2015/3-gambling-amendment-act-2015.md#DLM1170778) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM294063"></a>
 
 #### 9 Application of this Part
 
-(1) This Part applies to a holder of a class 4 operator’s licence that conducts class 4 gambling mainly to distribute net proceeds to the community.
+(1) This Part applies to a holder of a class 4 operator’s licence that mainly or wholly distributes net proceeds to the community.
 
 (2) The requirements of this Part are additional to the requirements of [Part 1](#DLM294056).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1): amended, on 3 March 2015, by [section 130(4)](../../../act/public/2015/3-gambling-amendment-act-2015.md#DLM1170778) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM294064"></a>
 
@@ -363,6 +381,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Gambling Amendment Act 2015 (2015 No 3): [section 130](../../../act/public/2015/3-gambling-amendment-act-2015.md#DLM1170778)
 
 [Gambling (Class 4 Net Proceeds) Amendment Regulations 2014](../2014/264-gambling-class-4-net-proceeds-amendment-regulations-2014.md#DLM6213612) (LI 2014/264)
 
