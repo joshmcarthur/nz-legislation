@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2014-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2015-03-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2014
+**Version as at:** 3 March 2015
 
 **Assent:** 18 September 2003
 
@@ -77,13 +77,20 @@ This Act is the Gambling Act 2003.
 The purpose of this Act is to—
 
 - (a) control the growth of gambling; and
-- (b) prevent and minimise the harm caused by gambling, including problem gambling; and
+- (b) prevent and minimise harm from gambling, including problem gambling; and
 - (c) authorise some gambling and prohibit the rest; and
 - (d) facilitate responsible gambling; and
 - (e) ensure the integrity and fairness of games; and
-- (f) limit opportunities for crime or dishonesty associated with gambling; and
+- (f) limit opportunities for crime or dishonesty associated with gambling and the conduct of gambling; and
 - (g) ensure that money from gambling benefits the community; and
 - (h) facilitate community involvement in decisions about the provision of gambling.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(b): amended, on 3 March 2015, by [section 4(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170608) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 3(f): amended, on 3 March 2015, by [section 4(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170608) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM207804"></a>
 
@@ -91,7 +98,12 @@ The purpose of this Act is to—
 
 (1) In this Act, unless the context otherwise requires,—
 
-**allocation**, in relation to an instant game (including a New Zealand lottery that is an instant game), means the determination of the winning tickets or the money or other reward that tickets bear, conducted before or simultaneously with the sale of tickets, randomly or wholly by chance
+**allocate**, in relation to tickets in an instant game,—
+
+- (a) that is a New Zealand lottery or part of a New Zealand lottery, means to determine, in accordance with [section 248](#DLM209752), the tickets that are prize-bearing tickets or the prize that each ticket bears:
+- (b) that is not a New Zealand lottery or part of a New Zealand lottery, means to determine wholly by chance the tickets that are prize-bearing tickets or the prize that each ticket bears
+
+**apply**, in relation to the application by a corporate society of net proceeds from class 4 gambling to an authorised purpose, means spending the net proceeds directly on the corporate society’s own authorised purpose
 
 **approved evidence of age document** has the meaning given by [section 5(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012
 
@@ -164,7 +176,7 @@ The purpose of this Act is to—
 - (a) a licence granted under [section 52](#DLM208299); or
 - (b) an existing gaming machine licence
 
-**class 4 venue** means a place used to conduct class 4 gambling
+**class 4 venue** means a place used to operate class 4 gambling
 
 **class 4 venue agreement** means an agreement or agreements between the holder of, or applicant for, a class 4 operator’s licence or a class 4 venue licence and the venue operator that sets out their respective rights and responsibilities
 
@@ -194,7 +206,11 @@ The purpose of this Act is to—
 
 **Department** means the Department of Internal Affairs or any other department of State that has assumed responsibility for the administration of this Act
 
+**distribute**, in relation to the distribution by a corporate society of net proceeds from class 4 gambling to an authorised purpose, means the corporate society making a grant to another person for that person to spend on an authorised purpose
+
 **draw**, in relation to a lottery, means to determine by lot, or wholly by chance, the participants entitled to a prize
+
+**EFTPOS device** means an electronic funds transfer at point of sale device
 
 **electioneering purpose** means the purpose of a group or an individual standing for election to public office (including, for example, candidates in a national or local body election or candidates for election to community trusts or energy trusts)
 
@@ -228,6 +244,8 @@ The purpose of this Act is to—
 - (a) for a class 4 venue, that part of the venue that is specified by the Secretary, under [section 70(2)(h)](#DLM208622), as an area where class 4 gambling is permitted or, if the Secretary does not specify an area under that section, the class 4 venue; or
 - (b) for a casino venue, that part of the venue that is specified by the Gambling Commission under [section 139](#DLM209312) or the Casino Control Authority under the Casino Control Act 1990 as an area where casino gambling is permitted or, if the Gambling Commission does not specify an area under that section or the Casino Control Authority has not specified an area, the casino venue
 
+**gambling assets** means assets acquired to enable the conduct of gambling, including, but not limited to, any fittings or chattels
+
 **Gambling Commission** means the commission established by [section 220](#DLM209711)
 
 **Gambling Commissioner** means a person appointed under [section 221](#DLM209712) as a member of the Gambling Commission
@@ -248,13 +266,16 @@ The purpose of this Act is to—
 
 **gaming machine**—
 
-- (a) means a device, whether totally or partly mechanically or electronically operated, that is adapted or designed and constructed for use in gambling; and
+- (a) means a device, whether totally or partly mechanically or electronically operated, that—
+  - (i) is adapted or designed and constructed for gambling; and
+  - (ii) is played or confers a right to participate, whether totally or partly, by the insertion of money into it or by the direct or indirect payment of money by any other means; and
 - (b) includes a device for gambling that is conducted partly by a machine and partly by other means; and
 - (c) includes a device, or type of device, that is declared to be a gaming machine by regulations made under [section 368](#DLM210729); but
 - (d) does not include—
   - (i) a device used only to draw a lottery; or
   - (ii) a random selection device used in a game of housie; or
   - (iii) a device used only to dispense tickets that is not capable of being used to decide the outcome of gambling; or
+  - (iiia) a jackpot device that links a series of gaming machines and that can only be played through those gaming machines; or
   - (iv) a communication device that is used both to dispense tickets in and draw a lottery that is a sales promotion scheme; and
 - (e) does not include a device, or type of device, that is declared not to be a gaming machine by regulations made under [section 368](#DLM210729); and
 - (f) does not include a device operated by the Lotteries Commission
@@ -278,14 +299,14 @@ The purpose of this Act is to—
   - (iii) the winners are participants who mark or cover any given arrangement of the numbers on their card and announce that fact openly to the other participants and to the organisers; and
 - (b) includes any other game played in a similar manner to that specified in paragraph (a)
 
-**illegal gambling** means gambling described as illegal in [section 9](#DLM208233) or [section 17(2)](#DLM208241)
+**illegal gambling** means gambling declared as illegal by [section 9](#DLM208233), [17(3)](#DLM208241), or [17A(2)](#DLM6398712)
 
 **infringement offence** means—
 
 - (a) an offence against a section listed in [Schedule 6](#DLM211293):
-- (b) a breach of any regulations made under this Act that is prescribed as an infringement offence
+- (b) an offence prescribed as an infringement offence by regulations made under [section 360](#DLM210717)
 
-**instant game** means gambling when a winning ticket or the money or other reward that a winning ticket bears is determined, before or simultaneously with the sale of tickets, randomly or wholly by chance
+**instant game** means a form of gambling where prizes are allocated before, or simultaneously with, the sale of a ticket
 
 **junket** means entering New Zealand for a limited period of time with the primary purpose of gambling in a casino where—
 
@@ -308,7 +329,7 @@ The purpose of this Act is to—
   - (iva) any other person whom the Secretary reasonably believes to have a significant interest in the management, ownership, or operation of a venue operator, except for the following persons holding office, elected, or appointed under the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302):
     - (A) a member of a licensing trust elected in accordance with [sections 308 to 314](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339841) of that Act or appointed under [section 315](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339848) of that Act; or
     - (B) a trustee of a community trust holding office under [section 369](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339922) of that Act or elected in accordance with [sections 370 to 373](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339923) of that Act or appointed under [section 374](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339927) of that Act:
-  - (v) a person contracted to service gambling equipment at a class 4 venue; and
+  - (v) a person who services gambling equipment at a class 4 venue; and
 - (c) in relation to a licensed promoter’s licence, a person who—
   - (i) is a director of, or holds office in, a company that is an applicant for, or holder of, a licensed promoter’s licence:
   - (ii) is the chief executive (or performs that function) of a company that is the applicant for, or holder of, a licensed promoter’s licence:
@@ -343,17 +364,19 @@ The purpose of this Act is to—
 - (b) the right to money; and
 - (c) deferral or cancellation of some or all of an obligation to pay money
 
-**net proceeds**, in relation to gambling, means the turnover of the gambling plus interest or other investment return on that turnover plus proceeds from the sale of fittings, chattels, and gambling equipment purchased from that turnover or investment return less—
+**net proceeds**, in relation to gambling, means the turnover of the gambling (less prizes) plus interest or other investment return on that turnover plus any gain above the book value from the sale of gambling assets less—
 
-- (a) the actual, reasonable, and necessary costs (including prizes), levies, and taxes incurred in conducting the gambling; and
+- (a) the actual, reasonable, and necessary costs, levies, and taxes incurred in conducting the gambling; and
 - (b) the actual, reasonable, and necessary costs incurred in complying with whichever of the following apply to the gambling:
   - (i) this Act or any other relevant Act:
   - (ii) an operator’s licence:
-  - (iii) a venue licence
+  - (iii) a venue licence; and
+- (c) the amount by which any gambling asset is depreciated in each year in accordance with generally accepted accounting practice (as defined in [section 108](#DLM208671)) and, where applicable, the depreciation rates set under [section 116](#DLM208683); and
+- (d) any loss from selling or disposing of a gambling asset at a price or value below the gambling asset's book value at the time of the sale or disposal
 
 **New Zealand lottery**—
 
-- (a) means a form of gambling promoted by the Lotteries Commission under [subpart 2](#DLM209728) of Part 3 by means of—
+- (a) means a form of gambling conducted by the Lotteries Commission under [subpart 2](#DLM209728) of Part 3 that is—
   - (i) a lottery; or
   - (ii) a prize competition; or
   - (iii) an instant game; or
@@ -445,34 +468,37 @@ The purpose of this Act is to—
 **relevant offence** means—
 
 - (a) a crime involving dishonesty; or
-- (b) a crime considered by the Secretary or the Gambling Commission, as the case may be, to be relevant and serious; or
+- (b) an offence considered by the Secretary or the Gambling Commission (as the case may be) to be relevant; or
 - (c) an offence against this Act, the previous gaming Acts, the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md), or the Racing Act 1971; or
 - (d) an offence against a regulation made under the previous gaming Acts, the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md), or the Racing Act 1971
 
 **remote interactive gambling**—
 
-- (a) includes gambling by a person at a distance by interaction through a communication device; but
+- (a) includes—
+  - (i) gambling by a person at a distance by interaction through a communication device; or
+  - (ii) the conduct of gambling described in subparagraph (i) by a person; but
 - (b) does not include—
-  - (i) gambling promoted by the Lotteries Commission; or
+  - (i) gambling conducted by the Lotteries Commission; or
   - (ii) gambling authorised under the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md); or
   - (iii) gambling by a person in New Zealand conducted by a gambling operator located outside New Zealand; or
   - (iv) a sales promotion scheme that is in the form of a lottery and is conducted in New Zealand
 
-**responsible gambling** means lawful participation in gambling that is—
+**responsible gambling** means lawful participation in gambling—
 
-- (a) lawful, fair, and honest; and
+- (a) that is lawful, fair, and honest; and
 - (b) conducted—
   - (i) in a safe and secure environment; and
-  - (ii) without pressure or devices designed to encourage gambling at levels that may cause harm; and
-  - (iii) by informed participants who understand the nature of the activity and do not participate in ways that may cause harm
+  - (ii) without pressure or devices that encourage or may encourage gambling at levels that cause or may cause harm; and
+- (c) by informed participants who understand the nature of the activity and do not participate in ways that cause or may cause harm; and
+- (d) conducted in a manner that is consistent with the general law of New Zealand, including being consistent with the maintenance of law and order
 
 **responsible Ministers** means the Minister responsible for the department developing and implementing the integrated problem gambling strategy and the Minister responsible for this Act
 
-**sales promotion scheme** means gambling that does not involve a gaming machine nor a prize prohibited under [section 17](#DLM208241), used by a creator, distributor, or vendor of goods or services to promote the sale of those goods or services if—
+**sales promotion scheme** means gambling that does not involve a gaming machine nor a prize restricted or prohibited under [section 17](#DLM208241), used by a creator, distributor, or vendor of goods or services to promote the sale of those goods or services if—
 
 - (a) participation in the gambling requires a person to purchase the goods or services promoted for a price not exceeding the usual retail price; and
 - (b) the date or period on or over which the outcome of the gambling will be determined is clear to the participant at the time and place of sale; and
-- (c) the person is not required to pay direct or indirect consideration other than to purchase the goods or services promoted; and
+- (c) the person is not required to pay direct or indirect consideration other than to purchase the goods or services promoted (except the cost, at the standard rate, incurred in submitting an entry into the promotion, for example, the cost of postage at the standard rate or sending a telecommunication by mobile telephone at the standard rate); and
 - (d) the outcome is determined—
   - (i) randomly or wholly by chance; or
   - (ii) partly by chance (whether chance plays the greater or lesser part) and partly by the application of some knowledge or skill
@@ -502,37 +528,74 @@ The purpose of this Act is to—
 
 **venue manager** means 1 natural person responsible for supervising the gambling and venue personnel at a class 4 venue and for banking the proceeds of class 4 gambling
 
-**venue operator** means the occupier of a class 4 venue to which [section 65(3)](#DLM208616) applies who owns the primary business at the venue
+**venue operator** means the occupier of a class 4 venue for which the licence application was required under [section 65(3)](#DLM208616) to be accompanied by a class 4 venue agreement where the occupier owns the primary business at the venue
 
 **venue personnel** means a person who works at a class 4 venue or a casino and whose work involves dealing with gambling equipment, gamblers, or the proceeds of gambling.
 
 (2) *\[Repealed\]*
 
+(2A) For the purposes of the definition of **sales promotion scheme**, the reference to standard rate means a rate that—
+
+- (a) is determined solely by a telecommunications provider or other service provider who is not associated with the sales promotion scheme; and
+- (b) relates solely to the communication cost incurred in submitting an entry into the promotion and does not reflect cost incurred in participating in the promotion.
+
+(2B) In this Act, a reference to possibility, in relation to problem gambling or underage gambling, is a reference to risk, and vice versa.
+
 (3) References to this Act include regulations made or continued under this Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1) **allocate**: inserted, on 3 March 2015, by [section 5(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **allocation**: repealed, on 3 March 2015, by [section 5(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **apply**: inserted, on 3 March 2015, by [section 5(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **approved evidence of age document**: inserted, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 4(1) **class 4 venue**: amended, on 3 March 2015, by [section 5(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **distribute**: inserted, on 3 March 2015, by [section 5(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **EFTPOS device**: inserted, on 3 March 2015, by [section 5(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **gambling assets**: inserted, on 3 March 2015, by [section 5(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **gaming machine** paragraph (a): replaced, on 3 March 2015, by [section 5(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **gaming machine** paragraph (d)(iiia): inserted, on 3 March 2015, by [section 5(5)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **game rules**: amended, on 15 December 2005, by [section 3(1)](../2005/104-gambling-amendment-act-no-2-2005.md#DLM361751) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
 - Section 4(1) **harm** paragraph (b)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4(1) **housie** paragraph (a): amended, on 15 December 2005, by [section 3(2)](../2005/104-gambling-amendment-act-no-2-2005.md#DLM361751) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 4(1) **illegal gambling**: replaced, on 3 March 2015, by [section 5(6)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **infringement offence** paragraph (b): replaced, on 3 March 2015, by [section 5(7)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **instant game**: replaced, on 3 March 2015, by [section 5(8)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **key person** paragraph (b)(iv): substituted, on 21 April 2005, by [section 3](../2005/35-gambling-amendment-act-2005.md#DLM341222) of the Gambling Amendment Act 2005 (2005 No 35).
 - Section 4(1) **key person** paragraph (b)(iva): replaced, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 4(1) **key person** paragraph (b)(v): amended, on 3 March 2015, by [section 5(9)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **net proceeds**: replaced, on 3 March 2015, by [section 5(10)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **New Zealand lottery** paragraph (a): amended, on 3 March 2015, by [section 5(11)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **relevant offence** paragraph (b): replaced, on 3 March 2015, by [section 5(12)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **remote interactive gambling** paragraph (a): replaced, on 3 March 2015, by [section 5(13)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **remote interactive gambling** paragraph (b)(i): amended, on 3 March 2015, by [section 5(14)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **responsible gambling**: replaced, on 3 March 2015, by [section 5(15)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **sales promotion scheme**: amended, on 3 March 2015, by [section 5(16)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **sales promotion scheme** paragraph (c): replaced, on 3 March 2015, by [section 5(17)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **venue operator**: replaced, on 3 March 2015, by [section 5(18)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(2): repealed, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 4(2A): inserted, on 3 March 2015, by [section 5(19)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(2B): inserted, on 3 March 2015, by [section 5(19)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
 
 <a id="DLM208224"></a>
 
-#### 5 Meaning of conducting gambling
+#### 5 Extended meaning of conduct
 
-In this Act, **conducting gambling** includes any of the following activities:
+In this Act, **conduct**, in relation to gambling, includes any of the following activities:
 
 - (a) organising, using, managing, supervising, and operating (but not playing) gambling or gambling equipment:
 - (b) distributing the turnover of gambling (for example, by paying prizes, meeting costs, or making grants):
 - (c) selling tickets to participate in gambling:
 - (d) promoting gambling:
 - (e) assisting in activities described in paragraphs (a) to (d).
+
+<details><summary>Amendment history</summary>
+
+- Section 5: replaced, on 3 March 2015, by [section 6](../2015/3-gambling-amendment-act-2015.md#DLM1170641) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208226"></a>
 
@@ -567,6 +630,18 @@ In this Act, each terminal or player station of a multi-terminal or multi-player
 (3) The Secretary may then determine whether or not the person has a significant influence in a casino, having regard to submissions and information provided under subsection (2).
 
 (4) A determination under subsection (3) that a person has a significant influence in a casino from a particular date does not prevent the Secretary deciding that a person had a significant influence before that date.
+
+<a id="DLM6398702"></a>
+
+#### 8A Act binds the Crown
+
+This Act binds the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 3 March 2015, by [section 7](../2015/3-gambling-amendment-act-2015.md#DLM1170644) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208231"></a>
 
@@ -609,18 +684,27 @@ A person must not increase the opportunities for casino gambling.
 
 #### 12 What is increase in casino gambling
 
-(1) Decisions on what constitutes an increase in the opportunities for casino gambling are a function and responsibility of the Casino Control Authority, until [section 297](#DLM210227) of this Act comes into force, and of the Gambling Commission after that.
+(1) Decisions on what constitutes an increase in the opportunities for casino gambling are a function of the Gambling Commission.
 
 (2) An increase in the opportunities for casino gambling includes but is not limited to—
 
-- (a) an increase in the number of gaming machines unless the increase is accompanied by a reduction in the number of table games that the Casino Control Authority, or the Gambling Commission, believes is proportionate:
-- (b) an increase in the number of table games unless the increase is accompanied by a reduction in the number of gaming machines that the Casino Control Authority, or the Gambling Commission, believes is proportionate:
-- (c) an increase in total player space at table games unless the increase is accompanied by a reduction in other opportunities for casino gambling that the Casino Control Authority, or the Gambling Commission, believes is proportionate.
+- (a) an increase in the number of gaming machines unless the increase is accompanied by a reduction in the number of table games that the Gambling Commission believes is proportionate:
+- (b) an increase in the number of table games unless the increase is accompanied by a reduction in the number of gaming machines that the Gambling Commission believes is proportionate:
+- (c) an increase in total player space at table games unless the increase is accompanied by a reduction in other opportunities for casino gambling that the Gambling Commission believes is proportionate.
 
 (3) Opportunities for casino gambling are not increased—
 
 - (a) by increases, in the Auckland casino, that comply with the Order for the Variation of Conditions of Casino Premises Licence dated 6 December 2002:
 - (b) by gambling conducted by the New Zealand Racing Board referred to in [section 120](#DLM208689).
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1): replaced, on 3 March 2015, by [section 8(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170647) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 12(2)(a): amended, on 3 March 2015, by [section 8(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170647) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 12(2)(b): amended, on 3 March 2015, by [section 8(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170647) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 12(2)(c): amended, on 3 March 2015, by [section 8(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170647) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208237"></a>
 
@@ -669,7 +753,7 @@ No compensation is payable by the Crown to any person for any loss or damage ari
 - (b) an advertisement for services to prevent, minimise, or treat harm; or
 - (c) a message about preventing, minimising, or treating harm; or
 - (d) an advertisement for gambling equipment intended for distribution only to buyers of gambling equipment; or
-- (e) an overseas gambling advertisement in which the publicising or promotion of gambling or a gambling operator is incidental to the purpose of the advertisement.
+- (e) an advertisement in which the publicising or promotion of gambling or a gambling operator is incidental to the purpose of the advertisement.
 
 (3) A person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
@@ -677,26 +761,48 @@ No compensation is payable by the Crown to any person for any loss or damage ari
 
 <details><summary>Amendment history</summary>
 
+- Section 16(2)(e): amended, on 3 March 2015, by [section 9](../2015/3-gambling-amendment-act-2015.md#DLM1170648) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 16(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
 <a id="DLM208241"></a>
 
-#### 17 Regulations may specify property that must not be used to reward winners
+#### 17 Regulations may restrict or prohibit prizes
 
-(1) The Governor-General may, by Order in Council, make regulations that specify property or a class of property that must not be—
+(1) The Governor-General may, by Order in Council, make regulations that, consistent with the purpose of this Act, restrict or prohibit any property (whether real or personal) or services being offered or used as a prize for gambling.
 
-- (a) offered as a reward for gambling; or
-- (b) used to reward a winner of gambling.
+(2) Regulations made under subsection (1) may—
 
-(2) Gambling that offers or uses property or a class of property as a reward in breach of regulations made under subsection (1) is illegal gambling.
+- (a) specify a quantity or dollar value of any property or services that may not be offered or used as a prize for gambling:
+- (b) specify circumstances in which—
+  - (i) any property or services may not be offered or used as a prize for gambling:
+  - (ii) a quantity or dollar value of any property or services may not be offered or used as a prize for gambling:
+- (c) apply to all gambling or to particular games, or categories, classes, or forms of gambling.
 
-(3) This section overrides anything in this Act to the contrary.
+(3) Gambling that offers or uses any property or services as a prize in breach of regulations made under subsection (1) is illegal gambling.
 
-(4) A notice given under section 70 of the Gaming and Lotteries Act 1977 continues in force (despite the repeal of that Act) until a regulation made under subsection (1) replaces it.
+(4) In this section, **property or services** includes an entitlement to property or services.
 
-1997 No 34 s 70
+<details><summary>Amendment history</summary>
+
+- Section 17: replaced, on 3 March 2015, by [section 10](../2015/3-gambling-amendment-act-2015.md#DLM1170649) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
+<a id="DLM6398712"></a>
+
+#### 17A Retail value of non-cash prize must be stated
+
+(1) A person who is conducting gambling must inform participants, at the time and place of sale of the tickets, of the retail value and characteristics of any non-cash prize offered or used as a prize for the gambling.
+
+(2) Gambling that offers or uses any non-cash prize in breach of subsection (1) is illegal gambling.
+
+<details><summary>Amendment history</summary>
+
+- Section 17A: inserted, on 3 March 2015, by [section 11](../2015/3-gambling-amendment-act-2015.md#DLM1170652) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208242"></a>
 
@@ -767,15 +873,16 @@ A sales promotion scheme is authorised by this Act.
 
 #### 21 Secretary may categorise gambling
 
-(1) The Secretary may declare, by notice in the *Gazette*, that gambling that is ordinarily within a class is gambling of another class if—
+(1) The Secretary may, by notice in the *Gazette*, categorise any game, or category or class of game, or form of gambling, as being included in or excluded from a class of gambling if the Secretary considers that—
 
-- (a) the gambling does not satisfy the game rules that apply to the class into which the gambling would ordinarily fall; and
-- (b) the Secretary considers that the level of risk associated with the gambling justifies the declaration.
+- (a) the categorisation contributes to achieving the purpose of this Act; and
+- (b) the level of risk associated with the game, or category or class of game, or form of gambling justifies the categorisation.
 
 (2) A notice given under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 21(1): replaced, on 3 March 2015, by [section 12](../2015/3-gambling-amendment-act-2015.md#DLM1170654) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 21(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -794,7 +901,8 @@ In this Act, **class 1 gambling** is gambling that satisfies the following crite
 - (b) the total value of prizes offered or awarded to the winners of the gambling activity, or to the winners in 1 session (if the gambling is conducted in sessions of more than 1 game), does not exceed $500; and
 - (c) the potential turnover involved in the gambling activity, or in 1 session of gambling (if the gambling is conducted in sessions of more than 1 game), does not exceed $500; and
 - (d) if the gambling is conducted in sessions of more than 1 game, a society conducts no more than 1 session per day; and
-- (e) the gambling satisfies relevant regulations and game rules; and
+- (da) there are game rules for the gambling; and
+- (e) the gambling, and the conduct of the gambling, satisfies relevant regulations and game rules; and
 - (f) the gambling does not utilise or involve a gaming machine, directly or indirectly; and
 - (g) no commission is offered or paid to, or received by, a person for conducting the gambling; and
 - (h) no remuneration is offered or paid to, or received by, a person for conducting the gambling, except a caller of housie or an authorised representative of a society if the gambling is conducted by a society; and
@@ -803,6 +911,8 @@ In this Act, **class 1 gambling** is gambling that satisfies the following crite
 <details><summary>Amendment history</summary>
 
 - Section 22(a)(i): amended, on 15 December 2005, by [section 4](../2005/104-gambling-amendment-act-no-2-2005.md#DLM361752) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 22(da): inserted, on 3 March 2015, by [section 13(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170655) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 22(e): amended, on 3 March 2015, by [section 13(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170655) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
 
@@ -824,7 +934,8 @@ Class 1 gambling may be conducted by a person without a licence under this Act.
 - (b) the total value of prizes offered or awarded to the winners of the gambling activity, or to the winners in 1 session (if the gambling is conducted in sessions of more than 1 game), does not exceed $5,000; and
 - (c) the potential turnover involved in the gambling activity, or in 1 session of gambling (if the gambling is conducted in sessions of more than 1 game), does not exceed $25,000; and
 - (d) if the gambling is conducted in sessions of more than 1 game, a society conducts no more than 1 session per week; and
-- (e) the gambling satisfies relevant regulations and game rules; and
+- (da) there are game rules for the gambling; and
+- (e) the gambling, and the conduct of the gambling, satisfies relevant regulations and game rules; and
 - (f) the gambling does not utilise or involve a gaming machine, directly or indirectly; and
 - (g) no commission is offered or paid to, or received by, a person for conducting the gambling; and
 - (h) no remuneration is offered or paid to, or received by, a person for conducting the gambling, except a caller of housie or an authorised representative of a society; and
@@ -836,6 +947,8 @@ Class 1 gambling may be conducted by a person without a licence under this Act.
 
 - Section 24(1)(b): amended, on 15 December 2005, by [section 5(1)](../2005/104-gambling-amendment-act-no-2-2005.md#DLM361753) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
 - Section 24(1)(c): amended, on 15 December 2005, by [section 5(1)](../2005/104-gambling-amendment-act-no-2-2005.md#DLM361753) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 24(1)(da): inserted, on 3 March 2015, by [section 14(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170656) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 24(1)(e): amended, on 3 March 2015, by [section 14(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170656) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 24(2): added, on 15 December 2005, by [section 5(2)](../2005/104-gambling-amendment-act-no-2-2005.md#DLM361753) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
 
 </details>
@@ -890,10 +1003,18 @@ In this Act, **class 3 gambling** is gambling that satisfies the following crite
 
 - (a) the net proceeds from the gambling are applied or distributed to authorised purposes; and
 - (b) the total value of the prizes offered or awarded to the winners of the gambling activity, or to the winners of 1 session (if the gambling is conducted in sessions of more than 1 game), exceeds $5,000; and
-- (c) the gambling satisfies relevant game rules; and
+- (ba) there are game rules for the gambling; and
+- (c) the gambling, and the conduct of the gambling, satisfies relevant game rules; and
 - (d) the gambling does not utilise or involve a gaming machine, directly or indirectly; and
 - (e) no commission is offered or paid to, or received by, a person for conducting the gambling, except a licensed promoter; and
 - (f) the Secretary has not categorised the gambling as another class of gambling.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(ba): inserted, on 3 March 2015, by [section 15(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170657) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 27(c): amended, on 3 March 2015, by [section 15(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170657) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208263"></a>
 
@@ -919,14 +1040,21 @@ A licence issued under section 8 of the Gaming and Lotteries Act 1977 (except fo
 
 #### 30 Meaning of class 4 gambling
 
-In this Act, **class 4 gambling** is—
+In this Act, **class 4 gambling** is gambling that satisfies the following criteria:
 
-- (a) gambling that is not gambling of another class and that satisfies the following criteria:
-  - (i) the net proceeds from the gambling are applied to or distributed for authorised purposes:
-  - (ii) no commission is paid to, or received by, a person for conducting the gambling:
-  - (iii) the gambling satisfies relevant game rules; and
-- (b) gambling that utilises or involves a gaming machine; or
-- (c) gambling categorised by the Secretary as class 4 gambling.
+- (a) the net proceeds from the gambling are applied to, or distributed for, authorised purposes; and
+- (b) no commission is paid to, or received by, a person for conducting the gambling; and
+- (c) there are game rules for the gambling; and
+- (d) the gambling, and the conduct of the gambling, satisfies relevant game rules; and
+- (e) either—
+  - (i) the Secretary has categorised the gambling as class 4 gambling and not as another class of gambling; or
+  - (ii) the gambling utilises or involves a gaming machine.
+
+<details><summary>Amendment history</summary>
+
+- Section 30: replaced, on 3 March 2015, by [section 16](../2015/3-gambling-amendment-act-2015.md#DLM1170658) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208269"></a>
 
@@ -951,25 +1079,45 @@ Class 4 gambling may be conducted only by a corporate society that holds—
 
 #### 33 Status of New Zealand Racing Board and racing clubs
 
-(1) The New Zealand Racing Board and societies that are racing clubs under the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) must be treated as corporate societies for the purposes of—
+(1) The New Zealand Racing Board and societies that are racing clubs under the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) must be treated as corporate societies—
 
-- (a) a class 4 operator’s licence or class 4 venue licence; or
-- (b) an application for, or the renewal or amendment of, either licence.
+- (a) for the purposes of—
+  - (i) a class 4 operator's licence or class 4 venue licence; or
+  - (ii) an application for, or the renewal or amendment of, either licence; and
+- (b) that, for the purposes of a class 4 operator's licence or a class 4 venue licence, apply net proceeds from class 4 gambling to an authorised purpose.
+
+(1A) Despite subsection (1)(b) and to avoid doubt, [section 52A](#DLM6399322) does not apply to the New Zealand Racing Board or a racing club.
 
 (2) A class 4 venue licence may be issued to the New Zealand Racing Board or a racing club to conduct class 4 gambling only at—
 
 - (a) a venue owned or leased by the New Zealand Racing Board and used mainly for racing betting or sports betting; or
 - (b) a racecourse.
 
+<details><summary>Amendment history</summary>
+
+- Section 33(1): replaced, on 3 March 2015, by [section 17](../2015/3-gambling-amendment-act-2015.md#DLM1328603) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 33(1A): inserted, on 3 March 2015, by [section 17](../2015/3-gambling-amendment-act-2015.md#DLM1328603) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
 <a id="DLM208272"></a>
 
 #### 34 Meaning of casino gambling
 
-In this Act, **casino gambling** means gambling—
+In this Act, **casino gambling**—
 
-- (a) that satisfies relevant game rules; and
-- (b) to which both a casino venue licence and casino operator’s licence apply; but
-- (c) that does not include the gambling conducted by the New Zealand Racing Board referred to in [section 120](#DLM208689).
+- (a) means gambling—
+  - (i) for which there are game rules; and
+  - (ii) that satisfies those game rules; and
+  - (iii) which is conducted in accordance with those game rules; and
+  - (iv) to which both a casino venue licence and casino operator’s licence apply; but
+- (b) does not include gambling conducted by the New Zealand Racing Board referred to in [section 120](#DLM208689).
+
+<details><summary>Amendment history</summary>
+
+- Section 34: replaced, on 3 March 2015, by [section 18](../2015/3-gambling-amendment-act-2015.md#DLM1170661) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208273"></a>
 
@@ -1017,12 +1165,19 @@ In this Act, **casino gambling** means gambling—
 
 (3) If a racing code is required to provide information about a person, then it must provide any information that it holds that relates to—
 
-- (a) breaches, within the last 10 years, by the person of any rules of racing made under the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971; or
-- (b) the conviction, within the last 10 years, of the person for an offence against the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971.
+- (a) breaches, within the last 7 years, by the person of any rules of racing made under the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971; or
+- (b) the conviction, within the last 7 years, of the person for an offence against the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971.
 
 (4) A person required to provide information under this section must provide the information as promptly as is reasonable in the circumstances.
 
 (5) Subsection (2) does not limit subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 36(3)(a): amended, on 3 March 2015, by [section 19](../2015/3-gambling-amendment-act-2015.md#DLM1328604) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 36(3)(b): amended, on 3 March 2015, by [section 19](../2015/3-gambling-amendment-act-2015.md#DLM1328604) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 ### Grant of class 3 operator’s licence
 
@@ -1064,7 +1219,7 @@ In this Act, **casino gambling** means gambling—
 
 (2) The conditions that the Secretary may add to a class 3 operator’s licence include—
 
-- (a) conditions intended to minimise risks of players becoming problem gamblers:
+- (a) conditions intended to minimise the risk of problem gambling:
 - (b) conditions concerning the management of the gambling, including the records that must be maintained and reporting requirements:
 - (c) conditions concerning the management, application, and distribution of funds derived from gambling and from the investment of those funds:
 - (d) conditions that restrict the authorised purposes to or for which net proceeds from the class 3 gambling may be applied or distributed:
@@ -1081,6 +1236,30 @@ In this Act, **casino gambling** means gambling—
 
 - (a) the right to appeal the decision; and
 - (b) the process to be followed for an appeal under [section 46](#DLM208289).
+
+<details><summary>Amendment history</summary>
+
+- Section 38(2)(a): amended, on 3 March 2015, by [section 20](../2015/3-gambling-amendment-act-2015.md#DLM1328605) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
+<a id="DLM6398734"></a>
+
+#### 38A Continuing obligations of class 3 operator
+
+Every society that holds a class 3 operator’s licence must, in relation to class 3 gambling conducted by the society, ensure that at all times—
+
+- (a) the purpose of that gambling is to raise money for authorised purposes; and
+- (b) the net proceeds from that gambling are maximised and the operating costs of that gambling are minimised; and
+- (c) the costs incurred in conducting that gambling are actual, reasonable, and necessary; and
+- (d) the net proceeds from that gambling are applied to or distributed for authorised purposes; and
+- (e) all applicable regulatory requirements are complied with.
+
+<details><summary>Amendment history</summary>
+
+- Section 38A: inserted, on 3 March 2015, by [section 21](../2015/3-gambling-amendment-act-2015.md#DLM6174118) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208280"></a>
 
@@ -1115,7 +1294,7 @@ In this Act, **casino gambling** means gambling—
 
 #### 41 Renewal of class 3 operator’s licence
 
-(1) A corporate society that operates class 3 gambling regularly may apply to the Secretary for a renewal of its class 3 operator’s licence before the expiry of the licence.
+(1) A corporate society that conducts class 3 gambling regularly may apply to the Secretary for a renewal of its class 3 operator’s licence before the expiry of the licence.
 
 (2) An application must be on the relevant standard form and be accompanied by any items listed in [section 35](#DLM208275) that the Secretary requests in order to consider the application and effect the renewal.
 
@@ -1126,12 +1305,21 @@ In this Act, **casino gambling** means gambling—
 (5) The Secretary must refuse to renew a class 3 operator’s licence if—
 
 - (a) any investigations carried out by the Secretary cause the Secretary not to be satisfied about any of the matters specified in [section 37](#DLM208278); or
-- (b) the Secretary is not satisfied that the applicant will comply with all relevant requirements of this Act, licence conditions, game rules, and minimum standards.
+- (ab) the Secretary is not satisfied that the applicant complies with [section 38A](#DLM6398734); or
+- (b) the Secretary is not satisfied that the applicant will comply with all relevant requirements of this Act, including the obligations set out in [section 38A](#DLM6398734), licence conditions, game rules, and minimum standards.
 
 (6) A class 3 operator’s licence continues in force after its expiry date if—
 
 - (a) the corporate society has applied for a renewal before the expiry date; and
 - (b) the application has not been refused.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(1): amended, on 3 March 2015, by [section 22(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170664) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 41(5)(ab): inserted, on 3 March 2015, by [section 22(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170664) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 41(5)(b): amended, on 3 March 2015, by [section 22(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170664) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208284"></a>
 
@@ -1151,7 +1339,14 @@ In this Act, **casino gambling** means gambling—
 (5) The Secretary must refuse to amend a class 3 operator’s licence if—
 
 - (a) any investigations carried out by the Secretary cause the Secretary not to be satisfied about any of the matters specified in [section 37](#DLM208278); or
-- (b) the Secretary is not satisfied that the applicant will comply with all relevant requirements of this Act, licence conditions, game rules, and minimum standards.
+- (b) the Secretary is not satisfied that the applicant complies with [section 38A](#DLM6398734); or
+- (c) the Secretary is not satisfied that the applicant will comply with all relevant requirements of this Act, including the obligations set out in [section 38A](#DLM6398734), minimum standards, game rules, and licence conditions.
+
+<details><summary>Amendment history</summary>
+
+- Section 42(5): replaced, on 3 March 2015, by [section 23](../2015/3-gambling-amendment-act-2015.md#DLM6174120) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 ### Suspension, cancellation, or refusal to amend or renew class 3 operator’s licence
 
@@ -1162,10 +1357,22 @@ In this Act, **casino gambling** means gambling—
 (1) The Secretary may suspend for up to 6 months, or cancel, a class 3 operator’s licence if the Secretary is satisfied that—
 
 - (a) any of the grounds in [section 37](#DLM208278) are no longer met; or
-- (b) the society is failing, or has failed, to comply with any relevant requirement of this Act, licence conditions, and game rules; or
+- (b) the society is failing, or has failed, to comply with the obligations set out in [section 38A](#DLM6398734) or with any other relevant requirements, minimum standards, game rules, or licence conditions of this Act; or
 - (c) the society supplied information that is materially false or misleading in its application for the licence, or for a renewal or amendment of the licence.
 
 (2) In deciding whether to suspend or cancel a class 3 operator’s licence, the Secretary must take into account the matters in [section 37](#DLM208278).
+
+(3) The Secretary may exercise the power of suspension conferred by this section in respect of any breach that falls within any of paragraphs (a) to (c) of subsection (1), whether or not—
+
+- (a) the breach continues at the time that the power is exercised or is proposed to be exercised:
+- (b) a penalty is prescribed for the breach.
+
+<details><summary>Amendment history</summary>
+
+- Section 43(1)(b): replaced, on 3 March 2015, by [section 24(1)](../2015/3-gambling-amendment-act-2015.md#DLM6174121) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 43(3): inserted, on 3 March 2015, by [section 24(2)](../2015/3-gambling-amendment-act-2015.md#DLM6174121) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208287"></a>
 
@@ -1190,9 +1397,14 @@ In this Act, **casino gambling** means gambling—
 
 - (a) the date that the suspension takes effect; and
 - (b) the suspension period (up to 6 months); and
-- (c) the reason for the suspension; and
-- (d) the matters to be dealt with in order for the Secretary to consider withdrawing the suspension before the end of the suspension period; and
-- (e) the consequences of not dealing with the matters identified.
+- (c) the reason for the suspension.
+- (d) *\[Repealed\]*
+- (e) *\[Repealed\]*
+
+(4A) Where the licence is suspended because of a continuing breach, the Secretary must notify the society of—
+
+- (a) the matters to be dealt with in order for the Secretary to consider withdrawing the suspension before the end of the suspension period; and
+- (b) the consequences of not dealing with the matters identified.
 
 (5) If the Secretary decides to cancel or refuse to amend or renew a licence, the Secretary must notify the society of—
 
@@ -1203,6 +1415,15 @@ In this Act, **casino gambling** means gambling—
 
 - (a) the right to appeal the decision; and
 - (b) the process to be followed for an appeal under [section 46](#DLM208289).
+
+<details><summary>Amendment history</summary>
+
+- Section 44(4)(c): replaced, on 3 March 2015, by [section 25(1)](../2015/3-gambling-amendment-act-2015.md#DLM6174122) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 44(4)(d): repealed, on 3 March 2015, by [section 25(1)](../2015/3-gambling-amendment-act-2015.md#DLM6174122) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 44(4)(e): repealed, on 3 March 2015, by [section 25(1)](../2015/3-gambling-amendment-act-2015.md#DLM6174122) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 44(4A): inserted, on 3 March 2015, by [section 25(2)](../2015/3-gambling-amendment-act-2015.md#DLM6174122) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208288"></a>
 
@@ -1302,15 +1523,26 @@ A class 3 operator’s licence is not transferable.
 
 - (a) a copy of the applicant’s governing document; and
 - (b) details of the authorised purposes to or for which net proceeds from the class 4 gambling will be applied or distributed; and
-- (c) a statement by the applicant of how it proposes to minimise the risks of problem gambling (including the society’s policy for identifying problem gamblers); and
+- (c) a statement by the applicant of how it proposes to minimise the risk of problem gambling (including the corporate society’s policy for identifying problem gamblers); and
 - (d) information about the financial viability of the proposed gambling operation and the means proposed to maximise the net proceeds from the class 4 gambling to be applied to or distributed for authorised purposes; and
-- (e) in the case of an applicant that operates mainly to distribute net proceeds from the class 4 gambling to the community, details of the methods, systems, and policies for consideration of applications and distribution of net proceeds; and
-- (f) a profile of each key person, including details of their experience in class 4 gambling, history in gambling, character, and qualifications; and
+- (da) in the case of an applicant that proposes to apply some or all of its net proceeds from the class 4 gambling to an authorised purpose, information to assist the Secretary to determine whether the applicant meets the requirements of [section 52A(1)](#DLM6399322); and
+- (e) in the case of an applicant that mainly or wholly distributes net proceeds from the class 4 gambling to the community, details of the methods, systems, and policies for consideration of applications and distribution of net proceeds; and
+- (f) a profile of each key person, including details of their experience in conducting class 4 gambling, character, and qualifications; and
 - (g) an application, and accompanying information, for a class 4 venue licence for each venue at which the applicant proposes to operate class 4 gambling; and
 - (h) any information requested by the Secretary to assist the Secretary to determine whether the applicant is suitable; and
 - (i) any information requested by the Secretary to show that the applicant will meet the requirements of this Act and the conditions of the proposed licence.
 
 (3) The Secretary may return an incomplete application, and the accompanying documents and any fee, to an applicant.
+
+<details><summary>Amendment history</summary>
+
+- Section 50(2)(c): amended, on 3 March 2015, by [section 26(1)(a)](../2015/3-gambling-amendment-act-2015.md#DLM1170665) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 50(2)(c): amended, on 3 March 2015, by [section 26(1)(b)](../2015/3-gambling-amendment-act-2015.md#DLM1170665) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 50(2)(da): inserted, on 3 March 2015, by [section 26(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170665) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 50(2)(e): amended, on 3 March 2015, by [section 26(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170665) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 50(2)(f): amended, on 3 March 2015, by [section 26(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170665) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208297"></a>
 
@@ -1326,12 +1558,19 @@ A class 3 operator’s licence is not transferable.
 
 (3) If a racing code is required to provide information about a person, then it must provide any information that it holds that relates to—
 
-- (a) breaches, within the last 10 years, by the person of any rules of racing made under the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971; or
-- (b) the conviction, within the last 10 years, of the person for an offence against the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971.
+- (a) breaches, within the last 7 years, by the person of any rules of racing made under the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971; or
+- (b) the conviction, within the last 7 years, of the person for an offence against the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971.
 
 (4) A person required to provide information under this section must provide the information as promptly as is reasonable in the circumstances.
 
 (5) Subsection (2) does not limit subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 51(3)(a): amended, on 3 March 2015, by [section 27](../2015/3-gambling-amendment-act-2015.md#DLM1328606) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 51(3)(b): amended, on 3 March 2015, by [section 27](../2015/3-gambling-amendment-act-2015.md#DLM1328606) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 ### Grant of class 4 operator’s licence
 
@@ -1347,10 +1586,10 @@ A class 3 operator’s licence is not transferable.
 - (d) the applicant will maximise the net proceeds from the class 4 gambling and minimise the operating costs of that gambling; and
 - (e) the net proceeds from the class 4 gambling will be applied to or distributed for authorised purposes; and
 - (f) the applicant is able to comply with applicable regulatory requirements; and
-- (g) the applicant will minimise the risks of problem gambling; and
+- (g) the applicant will minimise the risk of problem gambling; and
 - (h) any investigations carried out by the Secretary do not cause the Secretary not to be satisfied about the suitability of the applicant or any key person, in terms of subsection (4); and
 - (i) there are no factors that are likely to detract from achieving the purpose of this Act; and
-- (j) a key person is not a key person in relation to a class 4 venue licence held, or applied for, by the applicant (except in the case of a club that intends to operate gambling equipment on its own non-commercial premises, the New Zealand Racing Board, or a racing club).
+- (j) a key person is not a key person in relation to a class 4 venue licence held, or applied for, by the applicant (except in the case of a class 4 venue licence application, which was not or is not required under [section 65(3) or (4)](#DLM208616) to be accompanied by a class 4 venue agreement).
 
 (2) In assessing financial viability under subsection (1)(c), the Secretary must consider, among other things, the ability of the applicant to reward winners and pay levies, taxes, and other costs, as well as apply or distribute the net proceeds from the class 4 gambling to or for authorised purposes.
 
@@ -1358,11 +1597,14 @@ A class 3 operator’s licence is not transferable.
 
 (4) In determining whether an applicant is suitable for a class 4 operator’s licence, the Secretary may investigate and take into account the following things:
 
-- (a) whether the applicant or a key person has, within the last 10 years,—
+- (a) whether the applicant or a key person has, within the last 7 years,—
   - (i) been convicted of a relevant offence:
   - (ii) held, or been a key person in relation to a class 3 or class 4 operator’s licence, a class 4 venue licence, a casino licence, or a licensed promoter’s licence under this Act or any licence under previous gaming Acts that has been cancelled, suspended, or for which an application for renewal has been refused:
-  - (iii) been placed in receivership, gone into liquidation, or been adjudged bankrupt; and
-- (b) the financial position of the applicant and the credit history of the applicant and each key person; and
+  - (iii) been placed in receivership, gone into liquidation, or been adjudged bankrupt:
+  - (iv) been a director of a company that has been placed in receivership or put into liquidation, and been involved in the events leading to the company being placed in receivership or put into liquidation:
+  - (v) been prohibited or disqualified from acting as a director or promoter of, or in any way, whether directly or indirectly, being concerned or taking part in the management of, a company under [section 382](../1993/105-companies-act-1993.md#DLM323249), [383](../1993/105-companies-act-1993.md#DLM323252), or [385](../1993/105-companies-act-1993.md#DLM323259) of the Companies Act 1993:
+  - (vi) been prohibited from acting as a director or directly or indirectly being concerned, or taking part, in the management of a company under [section 299](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006; and
+- (b) the financial position and credit history of the applicant and each key person; and
 - (c) the profile of past compliance by the applicant and each key person with—
   - (i) this Act, minimum standards, game rules, *Gazette* notices, and licence conditions; and
   - (ii) the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971 (and any rules of racing made under either of those Acts); and
@@ -1377,11 +1619,46 @@ A class 3 operator’s licence is not transferable.
 - (b) the right to appeal the decision; and
 - (c) the process to be followed for an appeal under [section 61](#DLM208610).
 
+<details><summary>Amendment history</summary>
+
+- Section 52(1)(g): amended, on 3 March 2015, by [section 28(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170666) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 52(1)(j): amended, on 3 March 2015, by [section 28(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170666) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 52(4)(a): amended, on 3 March 2015, by [section 28(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170666) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 52(4)(a)(iii): amended, on 3 March 2015, by [section 28(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170666) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 52(4)(a)(iv): inserted, on 3 March 2015, by [section 28(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170666) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 52(4)(a)(v): inserted, on 3 March 2015, by [section 28(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170666) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 52(4)(a)(vi): inserted, on 3 March 2015, by [section 28(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170666) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 52(4)(b): replaced, on 3 March 2015, by [section 28(5)](../2015/3-gambling-amendment-act-2015.md#DLM1170666) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
+<a id="DLM6399322"></a>
+
+#### 52A Circumstances in which corporate society may apply net proceeds to authorised purpose
+
+(1) A corporate society may apply some or all of its net proceeds to an authorised purpose only if the Secretary is satisfied that the corporate society’s primary activity is itself an authorised purpose and the conduct of gambling by the corporate society is only incidental to that activity.
+
+(2) When considering whether subsection (1) applies to a corporate society, the Secretary may take the following into account:
+
+- (a) whether the corporate society can demonstrate a significant history of carrying out activities that are authorised purposes; and
+- (b) whether the corporate society’s governing document is consistent with the corporate society having a primary objective of carrying out activities that are authorised purposes.
+
+(3) When considering whether subsection (1) applies to a corporate society that is a club, the Secretary may also take the following into account:
+
+- (a) whether the club has, or had before merging under [section 95](#DLM208652), a significant history of operating as a club for club purposes; and
+- (b) whether the club has substantial active membership.
+
+<details><summary>Amendment history</summary>
+
+- Section 52A: inserted, on 3 March 2015, by [section 29](../2015/3-gambling-amendment-act-2015.md#DLM1170667) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
 <a id="DLM208600"></a>
 
 #### 53 Content and conditions of class 4 operator’s licence
 
-(1) A class 4 operator’s licence granted after the commencement of this section must include the following information and conditions:
+(1) A class 4 operator’s licence must include the following information and conditions:
 
 - (a) the name of the corporate society that holds the licence; and
 - (b) the commencement date and expiry date (which must be not later than 18 months after the commencement date) of the licence; and
@@ -1390,7 +1667,7 @@ A class 3 operator’s licence is not transferable.
 
 (2) The conditions that the Secretary may add to a class 4 operator’s licence include—
 
-- (a) conditions intended to minimise risks of players becoming problem gamblers:
+- (a) conditions intended to minimise the risk of problem gambling:
 - (b) conditions concerning the management of the gambling, including the records that must be maintained and reporting requirements:
 - (c) conditions concerning the management, application, and distribution of funds derived from gambling and from the investment of those funds:
 - (d) conditions that restrict the authorised purposes to or for which net proceeds from the class 4 gambling may be applied or distributed:
@@ -1407,6 +1684,32 @@ A class 3 operator’s licence is not transferable.
 
 - (a) the right to appeal the decision; and
 - (b) the process to be followed for an appeal under [section 61](#DLM208610).
+
+<details><summary>Amendment history</summary>
+
+- Section 53(1): amended, on 3 March 2015, by [section 30(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170669) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 53(2)(a): amended, on 3 March 2015, by [section 30(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170669) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
+<a id="DLM6399327"></a>
+
+#### 53A Continuing obligations of class 4 operator
+
+Every corporate society that holds a class 4 operator’s licence must, in relation to class 4 gambling conducted by the corporate society, ensure that, at all times,—
+
+- (a) the purpose of conducting that gambling is to raise money for authorised purposes; and
+- (b) the net proceeds from that gambling are maximised and the operating costs of that gambling are minimised; and
+- (c) the costs incurred in conducting that gambling are actual, reasonable, and necessary; and
+- (d) the net proceeds from that gambling are applied to, or distributed for, authorised purposes; and
+- (e) the risks of problem gambling posed by that gambling are minimised; and
+- (f) all applicable regulatory requirements are complied with.
+
+<details><summary>Amendment history</summary>
+
+- Section 53A: inserted, on 3 March 2015, by [section 31](../2015/3-gambling-amendment-act-2015.md#DLM6174123) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208601"></a>
 
@@ -1458,12 +1761,19 @@ A class 3 operator’s licence is not transferable.
 (5) The Secretary must refuse to renew a class 4 operator’s licence if—
 
 - (a) any investigations carried out by the Secretary cause the Secretary not to be satisfied about any of the matters specified in [section 52](#DLM208299); or
-- (b) the Secretary is not satisfied that the applicant will comply with all relevant requirements of this Act, licence conditions, game rules, and minimum standards.
+- (b) the Secretary is not satisfied that the applicant complies with [section 53A](#DLM6399327); or
+- (c) the Secretary is not satisfied that the applicant will comply with all applicable regulatory requirements of this Act, including the obligations set out in [section 53A](#DLM6399327), minimum standards, game rules, *Gazette* notices, and licence conditions.
 
 (6) A class 4 operator’s licence continues in force after its expiry date if—
 
 - (a) the corporate society has applied for renewal before the expiry date; and
 - (b) the application has not been refused.
+
+<details><summary>Amendment history</summary>
+
+- Section 56(5): replaced, on 3 March 2015, by [section 32](../2015/3-gambling-amendment-act-2015.md#DLM6174125) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208605"></a>
 
@@ -1489,7 +1799,14 @@ A class 3 operator’s licence is not transferable.
 (5) The Secretary must refuse to amend a class 4 operator’s licence if—
 
 - (a) any investigations carried out by the Secretary cause the Secretary not to be satisfied about any of the matters specified in [section 52](#DLM208299); or
-- (b) the Secretary is not satisfied that the applicant will comply with all relevant requirements of this Act, licence conditions, game rules, and minimum standards.
+- (b) the Secretary is not satisfied that the applicant complies with [section 53A](#DLM6399327); or
+- (c) the Secretary is not satisfied that the applicant will comply with all relevant requirements of this Act, including the obligations set out in [section 53A](#DLM6399327), minimum standards, game rules, *Gazette* notices, and licence conditions.
+
+<details><summary>Amendment history</summary>
+
+- Section 57(5): replaced, on 3 March 2015, by [section 33](../2015/3-gambling-amendment-act-2015.md#DLM6174126) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 ### Suspension, cancellation, or refusal to amend or renew class 4 operator’s licence
 
@@ -1500,7 +1817,7 @@ A class 3 operator’s licence is not transferable.
 (1) The Secretary may suspend for up to 6 months, or cancel, a class 4 operator’s licence if the Secretary is satisfied that—
 
 - (a) any of the grounds in [section 52](#DLM208299) are no longer met; or
-- (b) the corporate society is failing, or has failed, to comply with any relevant requirement of this Act, licence conditions, game rules, and minimum standards; or
+- (b) the corporate society is failing, or has failed, to comply with all relevant requirements of this Act, including the obligations set out in [section 53A](#DLM6399327), minimum standards, game rules, *Gazette* notices, and licence conditions; or
 - (c) the class 4 venue agreement is no longer consistent with ensuring compliance with this Act or the licence; or
 - (d) the corporate society supplied information that is materially false or misleading in its application for—
   - (i) a class 4 operator’s licence; or
@@ -1509,6 +1826,18 @@ A class 3 operator’s licence is not transferable.
   - (iv) a renewal or an amendment of a class 4 venue licence.
 
 (2) In deciding whether to suspend or cancel a class 4 operator’s licence, the Secretary must take into account the matters in [section 52](#DLM208299).
+
+(3) The Secretary may exercise the power of suspension conferred by this section in respect of any breach that falls within any of paragraphs (a) to (d) of subsection (1) whether or not—
+
+- (a) the breach continues at the time that the power is exercised or is proposed to be exercised:
+- (b) a penalty is prescribed for the breach.
+
+<details><summary>Amendment history</summary>
+
+- Section 58(1)(b): replaced, on 3 March 2015, by [section 34(1)](../2015/3-gambling-amendment-act-2015.md#DLM6174127) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 58(3): replaced, on 3 March 2015, by [section 34(2)](../2015/3-gambling-amendment-act-2015.md#DLM6174127) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208608"></a>
 
@@ -1533,9 +1862,14 @@ A class 3 operator’s licence is not transferable.
 
 - (a) the date that the suspension takes effect; and
 - (b) the suspension period (up to 6 months); and
-- (c) the reason for the suspension; and
-- (d) the matters to be dealt with in order for the Secretary to consider withdrawing the suspension before the end of the suspension period; and
-- (e) the consequences of not dealing with the matters identified.
+- (c) the reason for the suspension.
+- (d) *\[Repealed\]*
+- (e) *\[Repealed\]*
+
+(4A) Where the licence is suspended because of a continuing breach, the Secretary must notify the society of—
+
+- (a) the matters to be dealt with in order for the Secretary to consider withdrawing the suspension before the end of the suspension period; and
+- (b) the consequences of not dealing with the matters identified.
 
 (5) If the Secretary decides to cancel or refuse to amend or renew a licence, the Secretary must notify the corporate society of,—
 
@@ -1546,6 +1880,15 @@ A class 3 operator’s licence is not transferable.
 
 - (a) the right to appeal the decision; and
 - (b) the process to be followed for an appeal under [section 61](#DLM208610).
+
+<details><summary>Amendment history</summary>
+
+- Section 59(4)(c): replaced, on 3 March 2015, by [section 35(1)](../2015/3-gambling-amendment-act-2015.md#DLM6174128) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 59(4)(d): repealed, on 3 March 2015, by [section 35(1)](../2015/3-gambling-amendment-act-2015.md#DLM6174128) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 59(4)(e): repealed, on 3 March 2015, by [section 35(1)](../2015/3-gambling-amendment-act-2015.md#DLM6174128) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 59(4A): inserted, on 3 March 2015, by [section 35(2)](../2015/3-gambling-amendment-act-2015.md#DLM6174128) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208609"></a>
 
@@ -1642,14 +1985,14 @@ A class 4 operator’s licence is not transferable.
 - (a) a description of the venue and its location; and
 - (b) a territorial authority consent if required under [section 98](#DLM208656); and
 - (c) a copy of a class 4 venue agreement if required under subsection (3); and
-- (d) a statement by the applicant of how it proposes to minimise the risks of problem gambling and underage gambling at the class 4 venue; and
-- (e) a profile of the venue manager and the venue operator, including details of their experience in class 4 gambling, history in gambling, character, and qualifications; and
+- (d) a statement by the applicant of how it proposes to minimise the risk of problem gambling and underage gambling at the class 4 venue; and
+- (e) a profile of the venue manager and the venue operator, including details of their experience in conducting class 4 gambling, character, and qualifications; and
 - (f) details of gambling equipment that the applicant intends to operate at the venue and evidence that it meets relevant minimum standards; and
 - (g) if the application relates to a venue that is licensed to another corporate society, notice from the other corporate society that it is surrendering its venue licence for the venue; and
 - (h) if relevant, evidence that on issue of the licence the applicant will own any gambling equipment (except for electronic monitoring systems) that it proposes to operate; and
 - (i) evidence that any gambling equipment that the applicant proposes to operate under the licence is not and will not be financed by the manufacturer, distributor, or vendor of the equipment; and
 - (j) evidence that the class 4 venue is not to be used mainly for operating gaming machines; and
-- (k) for a class 4 venue that is not established before the commencement of this section, evidence that the class 4 venue is not to be part of a place at which another class 4 venue or a casino is located; and
+- (k) if the application relates to a venue for which a class 4 venue licence was not held at the time of commencement of this section, evidence that the class 4 venue is not to be part of a place at which another class 4 venue or a casino is located; and
 - (l) evidence that the venue is suitable in all other respects to be a class 4 venue.
 
 (3) The application must also be accompanied by a class 4 venue agreement unless the Secretary is satisfied that the applicant is a club that intends to operate gambling equipment at a non-commercial class 4 venue that—
@@ -1662,6 +2005,14 @@ A class 4 operator’s licence is not transferable.
 (5) The Secretary may return an incomplete application, and the accompanying documents and any fee, to an applicant.
 
 (6) The Secretary may request from the applicant any further information that the Secretary considers necessary to consider the application properly.
+
+<details><summary>Amendment history</summary>
+
+- Section 65(2)(d): amended, on 3 March 2015, by [section 36(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170671) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 65(2)(e): amended, on 3 March 2015, by [section 36(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170671) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 65(2)(k): amended, on 3 March 2015, by [section 36(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170671) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208617"></a>
 
@@ -1682,12 +2033,20 @@ A class 4 operator’s licence is not transferable.
 
 (4) If a racing code is required to provide information about a person, then it must provide any information that it holds that relates to—
 
-- (a) breaches, within the last 10 years, by the person of any rules of racing made under the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971; or
-- (b) the conviction, within the last 10 years, of the person for an offence against the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971.
+- (a) breaches, within the last 7 years, by the person of any rules of racing made under the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971; or
+- (b) the conviction, within the last 7 years, of the person for an offence against the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971.
 
 (5) A person required to provide information under this section must provide the information as promptly as is reasonable in the circumstances.
 
-(6) Subsection (3) does not limit subsection (1).
+(6) Subsection (3) does not limit subsection (1) or (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 66(4)(a): amended, on 3 March 2015, by [section 37(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170672) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 66(4)(b): amended, on 3 March 2015, by [section 37(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170672) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 66(6): amended, on 3 March 2015, by [section 37(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170672) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 ### Grant of class 4 venue licence
 
@@ -1698,7 +2057,7 @@ A class 4 operator’s licence is not transferable.
 (1) The Secretary must refuse to grant a class 4 venue licence unless the Secretary is satisfied that—
 
 - (a) the applicant holds a class 4 operator’s licence; and
-- (b) the possibility of persons under 18 years old gaining access to class 4 gambling at the class 4 venue is minimal; and
+- (b) the possibility of persons under 18 years old gaining access to class 4 gambling at the class 4 venue is minimised; and
 - (c) the venue manager is an individual and any investigations carried out by the Secretary do not cause the Secretary not to be satisfied about his or her suitability, in terms of [section 68](#DLM208620), to supervise—
   - (i) the conduct of class 4 gambling at the venue; and
   - (ii) venue personnel; and
@@ -1712,8 +2071,8 @@ A class 4 operator’s licence is not transferable.
   - (i) enables the class 4 gambling conducted at the class 4 venue to comply with this Act and the proposed class 4 venue licence; and
   - (ii) includes the information specified in [section 69](#DLM208621); and
 - (k) the class 4 venue is not used mainly for operating gaming machines; and
-- (l) for a class 4 venue that is not established before the commencement of this section, the class 4 venue is not to be part of a place at which another class 4 venue or a casino is located; and
-- (m) for an application to which [section 65(3)](#DLM208616) applies, no person will be both a key person in relation to the relevant class 4 operator’s licence and a key person in relation to the class 4 venue licence; and
+- (l) if the application relates to a venue for which a class 4 venue licence was not held at the time of commencement of this section, the class 4 venue is not to be part of a place at which another class 4 venue or a casino is located; and
+- (m) for an application that is required under [section 65(3)](#DLM208616) to be accompanied by a class 4 venue agreement, no person will be both a key person in relation to the relevant class 4 operator’s licence and a key person in relation to the class 4 venue licence; and
 - (n) if the New Zealand Racing Board is the applicant, the class 4 venue is either—
   - (i) owned or leased by the New Zealand Racing Board and used mainly for racing betting or sports betting; or
   - (ii) a racecourse; and
@@ -1721,7 +2080,7 @@ A class 4 operator’s licence is not transferable.
 - (p) the risk of problem gambling at the class 4 venue is minimised; and
 - (q) the proposed venue is suitable in all other respects to be a class 4 venue; and
 - (r) there are no other factors that are likely to detract from achieving the purpose of this Act; and
-- (s) any other requirement set out in regulations or licence conditions is, or will be, met.
+- (s) the applicant is able to comply with all other applicable regulatory requirements.
 
 (2) If the Secretary decides to refuse to grant a class 4 venue licence, the Secretary must notify the applicant, or, if there is a venue agreement, the parties to the agreement, and the venue manager of—
 
@@ -1729,16 +2088,28 @@ A class 4 operator’s licence is not transferable.
 - (b) the right to appeal the decision; and
 - (c) the process to be followed for an appeal under [section 77](#DLM208631).
 
+<details><summary>Amendment history</summary>
+
+- Section 67(1)(b): amended, on 3 March 2015, by [section 38(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170673) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 67(1)(l): amended, on 3 March 2015, by [section 38(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170673) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 67(1)(m): amended, on 3 March 2015, by [section 38(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170673) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 67(1)(s): replaced, on 3 March 2015, by [section 38(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170673) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
 <a id="DLM208620"></a>
 
 #### 68 Determining suitability for class 4 venue licence
 
 (1) In determining whether a key person is a suitable person for the purpose of [sections 66](#DLM208617) and [67](#DLM208619), the Secretary may investigate and take into account the following things:
 
-- (a) whether he or she has, within the last 10 years,—
+- (a) whether he, she, or it has, within the last 7 years,—
   - (i) been convicted of a relevant offence:
   - (ii) held, or been a key person in relation to, a class 3 or class 4 operator’s licence, a class 4 venue licence, a casino licence, or a licensed promoter’s licence under this Act or any licence under previous gaming Acts that has been cancelled, suspended, or for which an application for renewal has been refused:
   - (iii) been placed in receivership, gone into liquidation, or been adjudged bankrupt:
+  - (iv) been a director of a company that has been placed in receivership or put into liquidation, and been involved in the events leading to the company being placed in receivership or put into liquidation:
+  - (v) been prohibited or disqualified from acting as a director or promoter of, or in any way, whether directly or indirectly, being concerned or taking part in the management of, a company under [section 382](../1993/105-companies-act-1993.md#DLM323249), [383](../1993/105-companies-act-1993.md#DLM323252), or [385](../1993/105-companies-act-1993.md#DLM323259) of the Companies Act 1993:
+  - (vi) been prohibited from acting as a director or directly or indirectly being concerned, or taking part, in the management of a company under [section 299](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006:
 - (b) the financial position and the credit history of the key person:
 - (c) the profile of past compliance by the key person with—
   - (i) this Act, minimum standards, game rules, *Gazette* notices, and licence conditions; and
@@ -1747,6 +2118,15 @@ A class 4 operator’s licence is not transferable.
   - (iv) a licence or a site approval issued under a previous gaming Act.
 
 (2) The Secretary may take into account matters of a similar nature to those listed in subsection (1) that occurred outside New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 68(1)(a): amended, on 3 March 2015, by [section 39(a)](../2015/3-gambling-amendment-act-2015.md#DLM1170674) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 68(1)(iv): inserted, on 3 March 2015, by [section 39(b)](../2015/3-gambling-amendment-act-2015.md#DLM1170674) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 68(1)(v): inserted, on 3 March 2015, by [section 39(b)](../2015/3-gambling-amendment-act-2015.md#DLM1170674) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 68(1)(vi): inserted, on 3 March 2015, by [section 39(b)](../2015/3-gambling-amendment-act-2015.md#DLM1170674) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208621"></a>
 
@@ -1766,15 +2146,36 @@ A class 4 operator’s licence is not transferable.
 
 (4) Approval of a class 4 venue agreement lapses if the corporate society ceases to hold a class 4 operator’s licence or a class 4 venue licence for that venue.
 
+<a id="DLM6399614"></a>
+
+#### 69A Continuing obligations of corporate society in relation to class 4 venue licence
+
+A corporate society that holds a class 4 venue licence must, in relation to class 4 gambling conducted at the class 4 venue for which the licence is held, ensure that, at all times,—
+
+- (a) the possibility of persons under 18 years old gaining access to class 4 gambling at the venue is minimised; and
+- (b) the corporate society owns all gambling equipment (except for electronic monitoring systems) that it operates at the venue; and
+- (c) the corporate society does not operate any gambling equipment that is financed by the manufacturer, distributor, or vendor of the equipment; and
+- (d) all gambling equipment operated at the venue meets relevant minimum standards; and
+- (e) the venue is not used mainly for operating gaming machines; and
+- (f) if the New Zealand Racing Board is the licensee, the venue is used mainly for racing betting or sports betting; and
+- (g) the risk of problem gambling is minimised.
+
+<details><summary>Amendment history</summary>
+
+- Section 69A: inserted, on 3 March 2015, by [section 40](../2015/3-gambling-amendment-act-2015.md#DLM6174129) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
 <a id="DLM208622"></a>
 
 #### 70 Content and conditions of class 4 venue licence
 
-(1) A class 4 venue licence granted after the commencement of this section must include the following information and conditions:
+(1) A class 4 venue licence must include the following information and conditions:
 
 - (a) the name of the corporate society that holds the licence; and
 - (b) the commencement date and expiry date (which must be not later than 18 months after the commencement date) of the licence; and
 - (c) the authorised purpose of the corporate society; and
+- (ca) the name of the class 4 venue; and
 - (d) the name of the venue operator; and
 - (e) the name of the venue manager; and
 - (f) a description of the class 4 venue and its location; and
@@ -1785,15 +2186,16 @@ A class 4 operator’s licence is not transferable.
 
 (2) The conditions that the Secretary may add to a class 4 venue licence include—
 
-- (a) procedures to ensure that both the venue operator and the venue manager can supervise effectively—
+- (a) conditions to ensure that both the venue operator and the venue manager can supervise effectively—
   - (i) the class 4 gambling at the venue; and
   - (ii) the venue personnel:
 - (b) conditions to minimise the possibility of persons under 18 years old gaining access to class 4 gambling at the class 4 venue:
-- (c) procedures for banking money from the gambling:
+- (c) conditions concerning the banking of money from the gambling:
 - (d) conditions regarding the application or distribution of net proceeds from the class 4 gambling to or for authorised purposes:
 - (e) if the corporate society accepts applications for the distribution of net proceeds from gambling, conditions about the process for making, and the provision of information about how to make, an application:
 - (f) conditions regarding the display of the class 4 venue licence at the venue:
-- (g) procedures to encourage responsible gambling at the venue:
+- (fa) conditions to minimise the possibility of problem gambling at the venue:
+- (g) conditions encouraging responsible gambling at the venue:
 - (h) conditions specifying areas within a class 4 venue as the only areas permitted for conducting class 4 gambling:
 - (i) any other conditions consistent with this Act that the Secretary considers will promote or ensure compliance with this Act.
 
@@ -1811,6 +2213,17 @@ A class 4 operator’s licence is not transferable.
 
 (6) For the purposes of subsection (1)(i), if the class 4 venue is a racecourse, the primary activity of the venue must be treated as including the provision of sports, recreation, entertainment, and convention facilities.
 
+<details><summary>Amendment history</summary>
+
+- Section 70(1): amended, on 3 March 2015, by [section 41(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170675) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 70(1)(ca): inserted, on 3 March 2015, by [section 41(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170675) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 70(2)(a): amended, on 3 March 2015, by [section 41(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170675) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 70(2)(c): amended, on 3 March 2015, by [section 41(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170675) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 70(2)(fa): inserted, on 3 March 2015, by [section 41(5)](../2015/3-gambling-amendment-act-2015.md#DLM1170675) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 70(2)(g): amended, on 3 March 2015, by [section 41(6)](../2015/3-gambling-amendment-act-2015.md#DLM1170675) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
 <a id="DLM208623"></a>
 
 #### 71 Significant changes in relation to class 4 venue licence must be notified
@@ -1821,15 +2234,23 @@ A class 4 operator’s licence is not transferable.
 - (b) a key person in relation to the class 4 venue licence is placed in receivership, goes into liquidation, or is adjudged bankrupt:
 - (c) a key person in relation to a class 4 venue licence breaches a rule of racing made under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003:
 - (d) the venue manager ceases to be the venue manager or is incapable of performing the duties of his or her position:
+- (da) the venue manager changes:
 - (e) the venue operator changes:
 - (f) the nature of the class 4 venue changes:
-- (g) the corporate society has not conducted class 4 gambling at the venue for a period of more than 4 weeks (in which case the class 4 venue licence must be surrendered unless the Secretary agrees that the venue may remain inactive for a further specified period).
+- (g) the corporate society has not conducted class 4 gambling at the venue for a period of more than 4 weeks (in which case the class 4 venue licence must be surrendered, under [section 79(1)(a)](#DLM208634), unless the Secretary agrees that the venue may remain inactive for a further specified period).
 
 (2) Notification must be made before, or as soon as practicable after, an event listed in subsection (1) occurs.
 
 (3) The powers and obligations in [section 66](#DLM208617) apply to a notification as if the notification were an application for a class 4 venue licence.
 
 (4) The Secretary may require the corporate society to apply for an amendment under [section 73](#DLM208626), or may invoke the suspension or cancellation provisions under [sections 74](#DLM208628) and [75](#DLM208629), as a result of the notification.
+
+<details><summary>Amendment history</summary>
+
+- Section 71(1)(da): inserted, on 3 March 2015, by [section 42(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170676) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 71(1)(g): amended, on 3 March 2015, by [section 42(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170676) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 ### Renewal or amendment of class 4 venue licence
 
@@ -1849,12 +2270,19 @@ A class 4 operator’s licence is not transferable.
 
 - (a) the applicant does not hold the associated operator’s licence; or
 - (b) any investigations carried out by the Secretary cause the Secretary not to be satisfied about any of the matters specified in [section 67](#DLM208619); or
-- (c) the Secretary is not satisfied that the applicant will comply with all relevant requirements of this Act, licence conditions, game rules, and minimum standards.
+- (c) the Secretary is not satisfied that the applicant complies with [section 69A](#DLM6399614); or
+- (d) the Secretary is not satisfied that the applicant will comply with all relevant requirements of this Act, including the obligations set out in [section 69A](#DLM6399614), minimum standards, game rules, *Gazette* notices, and licence conditions.
 
 (6) Unless the associated operator’s licence is cancelled, suspended, or not renewed, a class 4 venue licence continues in force after its expiry date if—
 
 - (a) the corporate society has applied for renewal before the expiry date; and
 - (b) the application has not been refused.
+
+<details><summary>Amendment history</summary>
+
+- Section 72(5): replaced, on 3 March 2015, by [section 43](../2015/3-gambling-amendment-act-2015.md#DLM6174131) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208626"></a>
 
@@ -1874,8 +2302,16 @@ A class 4 operator’s licence is not transferable.
 
 (5) The Secretary must refuse to amend a class 4 venue licence if—
 
-- (a) any investigations carried out by the Secretary cause the Secretary not to be satisfied about any of the matters specified in [section 67](#DLM208619); or
-- (b) the Secretary is not satisfied that the applicant will comply with all relevant requirements of this Act, licence conditions, game rules, and minimum standards.
+- (a) the applicant does not hold the associated operator’s licence; or
+- (b) any investigations carried out by the Secretary cause the Secretary not to be satisfied about any of the matters specified in [section 67](#DLM208619); or
+- (c) the Secretary is not satisfied that the applicant complies with [section 69A](#DLM6399614); or
+- (d) the Secretary is not satisfied that the applicant will comply with all relevant requirements of this Act, including the obligations set out in [section 69A](#DLM6399614), minimum standards, game rules, *Gazette* notices, and licence conditions.
+
+<details><summary>Amendment history</summary>
+
+- Section 73(5): replaced, on 3 March 2015, by [section 44](../2015/3-gambling-amendment-act-2015.md#DLM6174132) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 ### Suspension, cancellation, or refusal to amend or renew class 4 venue licence
 
@@ -1886,7 +2322,7 @@ A class 4 operator’s licence is not transferable.
 (1) The Secretary may suspend for up to 6 months, or cancel, a class 4 venue licence if the Secretary is satisfied that—
 
 - (a) any of the grounds in [section 67](#DLM208619) are no longer met; or
-- (b) the corporate society is failing, or has failed, to comply with any relevant requirement of this Act, licence conditions, game rules, and minimum standards; or
+- (b) the corporate society is failing, or has failed, to comply with all relevant requirements of this Act, including the obligations set out in [section 69A](#DLM6399614), minimum standards, game rules, *Gazette* notices, and licence conditions; or
 - (c) the class 4 venue agreement is no longer consistent with ensuring compliance with this Act or the licence; or
 - (d) the corporate society supplied information that is materially false or misleading in its application for—
   - (i) a class 4 venue licence; or
@@ -1895,6 +2331,18 @@ A class 4 operator’s licence is not transferable.
   - (iv) a renewal or an amendment of a class 4 operator’s licence.
 
 (2) In deciding whether to suspend or cancel a class 4 venue licence, the Secretary must take into account the matters in [section 67](#DLM208619).
+
+(3) The Secretary may exercise the power of suspension conferred by this section in respect of any breach that falls within any of paragraphs (a) to (d) of subsection (1) whether or not—
+
+- (a) the breach continues at the time that the power is exercised or is proposed to be exercised:
+- (b) a penalty is prescribed for the breach.
+
+<details><summary>Amendment history</summary>
+
+- Section 74(1)(b): replaced, on 3 March 2015, by [section 45(1)](../2015/3-gambling-amendment-act-2015.md#DLM6174133) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 74(3): inserted, on 3 March 2015, by [section 45(2)](../2015/3-gambling-amendment-act-2015.md#DLM6174133) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208629"></a>
 
@@ -1919,9 +2367,14 @@ A class 4 operator’s licence is not transferable.
 
 - (a) the date that the suspension takes effect; and
 - (b) the suspension period (up to 6 months); and
-- (c) the reason for the suspension; and
-- (d) the matters to be dealt with in order for the Secretary to consider withdrawing the suspension before the end of the suspension period; and
-- (e) the consequences of not dealing with the matters identified.
+- (c) the reason for the suspension.
+- (d) *\[Repealed\]*
+- (e) *\[Repealed\]*
+
+(4A) Where the licence is suspended because of a continuing breach, the Secretary must notify the society of—
+
+- (a) the matters to be dealt with in order for the Secretary to consider withdrawing the suspension before the end of the suspension period; and
+- (b) the consequences of not dealing with the matters identified.
 
 (5) If the Secretary decides to cancel or refuse to amend or renew a licence, the Secretary must notify the corporate society or the parties to the venue agreement, and the venue manager of,—
 
@@ -1932,6 +2385,15 @@ A class 4 operator’s licence is not transferable.
 
 - (a) the right to appeal the decision; and
 - (b) the process to be followed for an appeal under [section 77](#DLM208631).
+
+<details><summary>Amendment history</summary>
+
+- Section 75(4)(c): replaced, on 3 March 2015, by [section 46(1)](../2015/3-gambling-amendment-act-2015.md#DLM6174134) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 75(4)(d): repealed, on 3 March 2015, by [section 46(1)](../2015/3-gambling-amendment-act-2015.md#DLM6174134) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 75(4)(e): repealed, on 3 March 2015, by [section 46(1)](../2015/3-gambling-amendment-act-2015.md#DLM6174134) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 75(4A): inserted, on 3 March 2015, by [section 46(2)](../2015/3-gambling-amendment-act-2015.md#DLM6174134) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208630"></a>
 
@@ -2043,9 +2505,9 @@ A class 4 venue licence is not transferable.
 
 - (a) the commencement date and expiry date of the class 4 venue licence:
 - (b) contact details for the holder of the class 4 venue licence:
-- (c) if the net proceeds from gambling at the class 4 venue are distributed to the community,—
+- (c) if the net proceeds from gambling at the class 4 venue are mainly or wholly distributed to the community,—
   - (i) details of how and where to apply for a grant of net proceeds; and
-  - (ii) details of where to complain if an application for a grant of net proceeds is unsuccessful; and
+  - (ii) the corporate society’s contact details for submitting complaints regarding the distribution of net proceeds; and
   - (iii) a statement that the law does not permit venue personnel to be involved in decisions about, or to manage or provide applications for, grants to the community:
 - (d) that complaints about the conduct of gambling in the venue or the conduct of a holder of a class 4 operator’s licence may be made to the Secretary.
 
@@ -2060,6 +2522,8 @@ A class 4 venue licence is not transferable.
 
 <details><summary>Amendment history</summary>
 
+- Section 82(1)(c): amended, on 3 March 2015, by [section 47(a)](../2015/3-gambling-amendment-act-2015.md#DLM1170678) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 82(1)(c)(ii): replaced, on 3 March 2015, by [section 47(b)](../2015/3-gambling-amendment-act-2015.md#DLM1170678) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 82(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -2068,15 +2532,20 @@ A class 4 venue licence is not transferable.
 
 #### 83 Obligation on disposal of gaming machines
 
-(1) The holder of a class 4 operator’s licence must provide the following information to the Secretary within 20 working days of disposing of a gaming machine:
+(1) The holder or former holder of a class 4 operator’s licence must provide the following information to the Secretary within 20 working days of disposing of a gaming machine:
 
+- (aa) the manufacturer, model, and serial number of the gaming machine and any other details necessary to identify the gaming machine with ease; and
 - (a) the means of disposal; and
-- (b) the name of the acquirer of the gaming machine and the details necessary to contact the acquirer with ease.
+- (b) if relevant, the name of the acquirer of the gaming machine and the details necessary to contact the acquirer with ease.
 
-(2) The holder of a class 4 operator’s licence who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $5,000.
+(2) The holder or former holder of a class 4 operator’s licence who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 83(1): amended, on 3 March 2015, by [section 48(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170679) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 83(1)(aa): inserted, on 3 March 2015, by [section 48(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170679) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 83(1)(b): amended, on 3 March 2015, by [section 48(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170679) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 83(2): amended, on 3 March 2015, by [section 48(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170679) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 83(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -2118,13 +2587,22 @@ A class 4 venue licence is not transferable.
 - (b) all gambling equipment at a venue; or
 - (c) all or some gambling equipment at various venues.
 
-(6) If a fault in the electronic monitoring system or the telecommunications system used to operate the electronic monitoring system causes gambling equipment not to operate, the Crown is not liable for any compensation to any person for loss or damage caused by the failure of the equipment to operate.
+(6) If a fault in the electronic monitoring system or the telecommunications system used to operate the electronic monitoring system causes gambling equipment not to operate, the Crown or a person appointed under [section 88](#DLM208644) to implement and operate the system is not liable for any compensation to any person for loss or damage caused by the failure of the equipment to operate.
+
+<details><summary>Amendment history</summary>
+
+- Section 85(6): amended, on 3 March 2015, by [section 49](../2015/3-gambling-amendment-act-2015.md#DLM1170680) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208642"></a>
 
 #### 86 Holder of class 4 operator’s licence must connect to electronic monitoring system
 
-(1) The holder of a class 4 operator’s licence must connect gaming machines under the holder’s control to an electronic monitoring system specified by the Secretary in a notice to the holder.
+(1) The holder of a class 4 operator’s licence must connect the following gambling equipment to an electronic monitoring system specified by the Secretary in a notice to the holder:
+
+- (a) all gaming machines under the holder’s control; and
+- (b) any other gambling equipment, or classes of gambling equipment, specified by the Secretary by notice in the *Gazette*.
 
 (2) The holder of a class 4 operator’s licence—
 
@@ -2133,12 +2611,23 @@ A class 4 venue licence is not transferable.
 
 (3) The holder of a class 4 operator’s licence must comply with subsection (1) by the date or dates notified to that holder by the Secretary, and the Secretary may notify particular dates that apply—
 
-- (a) to particular societies or classes of society:
+- (a) to particular corporate societies or classes of corporate society:
 - (b) to particular class 4 venues or classes of class 4 venues.
 
-(4) However, the date or dates notified by the Secretary must not be later than 3 years and 6 months after the date that this Act receives the Royal assent.
+(4) *\[Repealed\]*
 
 (5) The holder of a class 4 operator’s licence must not operate gaming machines after the date or dates notified to the holder by the Secretary unless the machines are connected to an electronic monitoring system specified by the Secretary.
+
+(6) A notice under subsection (1)(b) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 86(1): replaced, on 3 March 2015, by [section 50(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170681) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 86(3)(a): replaced, on 3 March 2015, by [section 50(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170681) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 86(4): repealed, on 3 March 2015, by [section 50(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170681) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 86(6): inserted, on 3 March 2015, by [section 50(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170681) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208643"></a>
 
@@ -2162,7 +2651,15 @@ A class 4 venue licence is not transferable.
 
 #### 88 Secretary may select monitor
 
-The Secretary may appoint 1 person that the Secretary considers to be suitable to implement and operate an electronic monitoring system.
+(1) The Secretary may appoint 1 person that the Secretary considers to be suitable to implement and operate an electronic monitoring system.
+
+(2) Despite subsection (1), the Secretary may appoint 1 or more persons that the Secretary considers to be suitable to implement and operate 1 or more electronic monitoring systems in order to facilitate the transfer of an electronic monitoring system from the person appointed under subsection (1) to another person.
+
+<details><summary>Amendment history</summary>
+
+- Section 88(2): inserted, on 3 March 2015, by [section 51](../2015/3-gambling-amendment-act-2015.md#DLM1170682) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 ### Particular limits on numbers of gaming machines
 
@@ -2217,14 +2714,21 @@ No compensation is payable by the Crown or a territorial authority to any person
 - (a) a class 4 venue licence was held on 17 October 2001; and
 - (b) there has not been a period of 6 months or more since 17 October 2001 when no class 4 venue licence was held.
 
-(2) A society must not operate more than 18 gaming machines at a class 4 venue.
+(2) A corporate society must not operate more than 18 gaming machines at a class 4 venue.
 
-(3) The number of gaming machines notified to the Secretary under [section 89(1)](#DLM208646), and the models and serial numbers of the gaming machines, must be treated as a condition of the class 4 venue licence and the society must not change the gaming machines, or operate more than that number of gaming machines at the venue, unless—
+(3) The number of gaming machines notified to the Secretary under [section 89(1)](#DLM208646), and the models and serial numbers of the gaming machines, must be treated as a condition of the class 4 venue licence and the corporate society must not change the gaming machines, or operate more than that number of gaming machines at the venue, unless—
 
 - (a) a new class 4 venue licence is obtained that allows the change; or
 - (b) the licence is amended to allow the change.
 
 (4) The limit in subsection (2) and the condition as to number imposed under subsection (3) may be overridden under [section 95](#DLM208652) or reduced by regulations made under [section 314(1)(a)](#DLM210251).
+
+<details><summary>Amendment history</summary>
+
+- Section 92(2): amended, on 3 March 2015, by [section 52](../2015/3-gambling-amendment-act-2015.md#DLM1170683) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 92(3): amended, on 3 March 2015, by [section 52](../2015/3-gambling-amendment-act-2015.md#DLM1170683) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208650"></a>
 
@@ -2235,33 +2739,36 @@ No compensation is payable by the Crown or a territorial authority to any person
 - (a) to which [section 92](#DLM208649) does not apply; and
 - (b) for which a class 4 venue licence is held that was granted after 17 October 2001 but before the commencement of this section.
 
-(2) A society must not operate more than 9 gaming machines at a class 4 venue.
+(2) A corporate society must not operate more than 9 gaming machines at a class 4 venue.
 
-(3) A society must remove from a class 4 venue the number of gaming machines that exceed 9 by the close of the day after the commencement of this section.
+(3) *\[Repealed\]*
 
-(4) A society must also apply for a territorial authority consent for a class 4 venue within 6 months after the commencement of this section.
+(4) *\[Repealed\]*
 
-(5) A society must, within 15 working days after receiving notification of the territorial authority’s determination of an application for a territorial authority consent,—
+(5) *\[Repealed\]*
 
-- (a) provide a copy of the determination to the Secretary; and
-- (b) remove from the class 4 venue—
-  - (i) all gaming machines if the territorial authority refuses consent; or
-  - (ii) the number of gaming machines that exceeds the maximum number specified in any condition of the consent if the maximum number specified is less than 9.
+(6) *\[Repealed\]*
 
-(6) The Secretary must amend a class 4 venue licence as necessary to reflect the number of gaming machines that the society may operate as a result of subsections (3) and (5).
+(7) *\[Repealed\]*
 
-(7) If the Secretary decides to cancel a class 4 venue licence because the society has not applied for a territorial authority consent in accordance with subsection (4) or the territorial authority refuses consent—
-
-- (a) the Secretary is not required to follow the cancellation procedure under [section 75](#DLM208629); and
-- (b) the Secretary must notify the society or the parties to any venue agreement, and the venue manager that the class 4 venue licence is cancelled from the date of notification; and
-- (c) there is no right of appeal from the decision.
-
-(8) The number of gaming machines notified to the Secretary under [section 89(1)](#DLM208646), and the models and serial numbers of the gaming machines, must be treated as a condition of the class 4 venue licence and the society must not change the gaming machines, or operate more than that number of gaming machines at the venue, unless—
+(8) The number of gaming machines notified to the Secretary under [section 89(1)](#DLM208646), and the models and serial numbers of the gaming machines, must be treated as a condition of the class 4 venue licence and the corporate society must not change the gaming machines, or operate more than that number of gaming machines at the venue, unless—
 
 - (a) a new class 4 venue licence is obtained that allows the change; or
 - (b) the licence is amended to allow the change.
 
 (9) The limit in subsection (2) and the condition as to number imposed under subsection (8) may be overridden under [section 96](#DLM208653), or reduced by regulations made under [section 314(1)(a)](#DLM210251).
+
+<details><summary>Amendment history</summary>
+
+- Section 93(2): amended, on 3 March 2015, by [section 53(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170684) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 93(3): repealed, on 3 March 2015, by [section 53(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170684) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 93(4): repealed, on 3 March 2015, by [section 53(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170684) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 93(5): repealed, on 3 March 2015, by [section 53(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170684) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 93(6): repealed, on 3 March 2015, by [section 53(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170684) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 93(7): repealed, on 3 March 2015, by [section 53(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170684) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 93(8): amended, on 3 March 2015, by [section 53(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170684) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208651"></a>
 
@@ -2289,17 +2796,14 @@ No compensation is payable by the Crown or a territorial authority to any person
 - (b) can each demonstrate a significant history of—
   - (i) operating as clubs for club purposes; and
   - (ii) operating the number of machines specified in any class 4 venue licences held immediately before making an application to the Minister under subsection (2); and
-- (c) can each demonstrate that they intend to merge into a single club operating at a single class 4 venue to which [section 92](#DLM208649) applies; and
+- (c) can each demonstrate that they intend to merge into a single club operating at a single class 4 venue; and
 - (d) can demonstrate to the Minister’s satisfaction that the proposed class 4 venue is not a commercial premises; and
 - (e) can demonstrate to the Minister’s satisfaction that the merged club will have a substantial active membership; and
 - (f) have obtained a territorial authority consent for the venue, either without a condition on numbers of gaming machines or with a condition on numbers that is consistent with the number of gaming machines that it is proposed to operate at the venue.
 
 (2) The corporate societies may apply jointly to the Minister for approval to operate up to the number of gaming machines consented to by the territorial authority at the proposed venue.
 
-(3) The Minister may approve an application under subsection (2) as the Minister thinks fit, but may not consider an application before the earlier of the following dates:
-
-- (a) when an electronic monitoring system approved by the Secretary is operating at the proposed venue:
-- (b) 1 January 2005.
+(3) The Minister may approve an application under subsection (2) as the Minister sees fit.
 
 (4) The Minister’s approval must specify the number of gaming machines that may be operated, but the number—
 
@@ -2315,10 +2819,19 @@ No compensation is payable by the Crown or a territorial authority to any person
 
 (6) On issue of the class 4 venue licence,—
 
-- (a) the Secretary must cancel the previous class 4 venue licences held by the corporate societies, and there is no right of appeal against that cancellation; and
-- (b) the Secretary must not consider an application for a class 4 venue licence for any of the venues for which the corporate societies held class 4 venue licences within 6 months after the cancellation.
+- (a) the Secretary must cancel any previous class 4 venue licences held by the corporate societies, and there is no right of appeal against that cancellation; and
+- (b) a corporate society may not, within 6 months after the cancellation, submit an application for a class 4 venue licence in relation to any of the class 4 venues referred to in paragraph (a).
 
 (7) The limits in subsection (4) may be reduced by regulations made under [section 314(1)(a)](#DLM210251).
+
+<details><summary>Amendment history</summary>
+
+- Section 95(1)(c): amended, on 3 March 2015, by [section 54(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170685) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 95(3): replaced, on 3 March 2015, by [section 54(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170685) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 95(6)(a): amended, on 3 March 2015, by [section 54(3)(a)](../2015/3-gambling-amendment-act-2015.md#DLM1170685) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 95(6)(b): replaced, on 3 March 2015, by [section 54(3)(b)](../2015/3-gambling-amendment-act-2015.md#DLM1170685) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208653"></a>
 
@@ -2336,10 +2849,7 @@ No compensation is payable by the Crown or a territorial authority to any person
 
 (2) The corporate society may apply to the Minister for approval to operate up to 18 gaming machines at the proposed venue.
 
-(3) The Minister may approve an application under subsection (2) as the Minister thinks fit, but may not consider an application before the earlier of the following dates:
-
-- (a) when an electronic monitoring system approved by the Secretary is operating at the proposed venue:
-- (b) 1 January 2005.
+(3) The Minister may approve an application under subsection (2) as the Minister sees fit.
 
 (4) The Minister’s approval must specify the number of gaming machines that may be operated but the number—
 
@@ -2348,7 +2858,19 @@ No compensation is payable by the Crown or a territorial authority to any person
 
 (5) The corporate society may then apply to the Secretary for a class 4 venue licence for the venue in accordance with [section 65](#DLM208616) or, if it holds a class 4 venue licence for the venue, an amendment to the licence in accordance with [section 73](#DLM208626).
 
+(5A) On the issue of a new class 4 venue licence,—
+
+- (a) the Secretary must cancel any previous class 4 venue licences held by the corporate society, and there is no right of appeal against that cancellation; and
+- (b) a corporate society may not, within 6 months after the cancellation, submit an application for a class 4 venue licence in relation to any of the class 4 venues referred to in paragraph (a).
+
 (6) The limits in subsection (4) may be reduced by regulations made under [section 314(1)(a)](#DLM210251).
+
+<details><summary>Amendment history</summary>
+
+- Section 96(3): replaced, on 3 March 2015, by [section 55(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170686) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 96(5A): inserted, on 3 March 2015, by [section 55(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170686) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208654"></a>
 
@@ -2386,21 +2908,17 @@ The Secretary’s power to issue, renew, or amend a class 4 operator’s licence
 
 <a id="DLM208656"></a>
 
-#### 98 When territorial authority consent is required
+#### 98 When territorial authority consent required
 
 A territorial authority consent is required in the following circumstances:
 
-- (a) if a society proposes to increase the number of machines that may be operated at a class 4 venue (whether by way of an application for, or amendment to, a class 4 venue licence, and whether or not in association with an application for ministerial discretion under [section 95](#DLM208652) or [section 96](#DLM208653)):
-- (b) unless paragraph (c) or paragraph (d) applies, the first time there is an application for a class 4 venue licence for a venue for which a class 4 venue licence was not held on 17 October 2001:
-- (c) if a corporate society applies for a class 4 venue licence and a class 4 venue licence has not been held by any society for the venue within the last 6 months:
-- (d) on the commencement of this section, in accordance with [section 93](#DLM208650) for a class 4 venue—
-  - (i) to which [section 92](#DLM208649) does not apply; and
-  - (ii) for which there is a class 4 venue licence granted after 17 October 2001 and before the commencement of this section:
-- (e) a society proposes, in accordance with a relocation policy of the territorial authority, to change the venue to which a class 4 venue licence currently applies.
+- (a) if a corporate society proposes to increase the number of gaming machines that may be operated at a class 4 venue (whether by way of an application for, or amendment to, a class 4 venue licence, and whether or not in association with an application for ministerial discretion under [section 95](#DLM208652) or [96](#DLM208653)):
+- (b) if a corporate society applies for a class 4 venue licence and a class 4 venue licence has not been held by any corporate society for the venue within the last 6 months:
+- (c) if a corporate society proposes, in accordance with a relocation policy of the territorial authority, to change the venue to which a class 4 venue licence currently applies.
 
 <details><summary>Amendment history</summary>
 
-- Section 98(e): inserted, on 14 September 2013, by [section 8](../2013/71-gambling-gambling-harm-reduction-amendment-act-2013.md#DLM5282208) of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).
+- Section 98: replaced, on 3 March 2015, by [section 56](../2015/3-gambling-amendment-act-2015.md#DLM1170687) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
 
@@ -2426,9 +2944,9 @@ A territorial authority consent is required in the following circumstances:
 
 (1) A territorial authority must—
 
-- (a) consider an application for a territorial authority consent in accordance with its class 4 venue policy; and
+- (a) consider and determine an application for a territorial authority consent in accordance with its class 4 venue policy; and
 - (b) then either—
-  - (i) grant a consent with or without a condition specifying the maximum number of gaming machines that may be operated at the venue; or
+  - (i) grant a consent with or without a condition specifying the maximum number of gaming machines that may be operated at the venue (but with no other condition); or
   - (ii) not grant a consent.
 
 (2) However, if a corporate society applies for a territorial authority consent for an amendment to a class 4 venue licence to allow an increase in the number of gaming machines that may be operated at a venue, a territorial authority—
@@ -2443,11 +2961,16 @@ A territorial authority consent is required in the following circumstances:
 
 (4) A territorial authority must not consider an application for a territorial authority consent before it has a class 4 venue policy.
 
+(5) A territorial authority consent for a class 4 venue expires 6 months after its date of issue if no application for a class 4 venue licence in relation to the venue has been submitted.
+
 <details><summary>Amendment history</summary>
 
+- Section 100(1)(a): amended, on 3 March 2015, by [section 57(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170689) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 100(1)(a): amended, on 15 December 2005, by [section 6](../2005/104-gambling-amendment-act-no-2-2005.md#DLM361754) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 100(1)(b)(i): amended, on 3 March 2015, by [section 57(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170689) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 100(3)(b): amended, on 15 December 2005, by [section 6](../2005/104-gambling-amendment-act-no-2-2005.md#DLM361754) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
 - Section 100(4): amended, on 15 December 2005, by [section 6](../2005/104-gambling-amendment-act-no-2-2005.md#DLM361754) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 100(5): inserted, on 3 March 2015, by [section 57(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170689) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
 
@@ -2490,7 +3013,7 @@ A territorial authority consent is required in the following circumstances:
 
 (1) A policy on class 4 venues under [section 101](#DLM208660) must be adopted in accordance with the special consultative procedure in [section 83](../2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002 and, for the purpose of subsection (1)(e) of that section, the territorial authority must give notice of the proposed policy, in a manner that the territorial authority considers appropriate, to—
 
-- (a) each society that holds a class 4 venue licence for a venue in the territorial authority district; and
+- (a) each corporate society that holds a class 4 venue licence for a venue in the territorial authority district; and
 - (b) organisations representing Māori in the territorial authority district.
 
 (2) A policy may be amended or replaced only in accordance with the special consultative procedure, and this section applies to that amendment or replacement.
@@ -2509,6 +3032,7 @@ A territorial authority consent is required in the following circumstances:
 
 <details><summary>Amendment history</summary>
 
+- Section 102(1)(a): amended, on 3 March 2015, by [section 58](../2015/3-gambling-amendment-act-2015.md#DLM1170690) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 102(5A): inserted, on 14 September 2013, by [section 11](../2013/71-gambling-gambling-harm-reduction-amendment-act-2013.md#DLM5282212) of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).
 - Section 102(5B): inserted, on 14 September 2013, by [section 11](../2013/71-gambling-gambling-harm-reduction-amendment-act-2013.md#DLM5282212) of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).
 
@@ -2520,8 +3044,14 @@ A territorial authority consent is required in the following circumstances:
 
 On request from a territorial authority, the Secretary must provide—
 
-- (a) the name and address of each society that holds a class 4 venue licence for a venue in the territorial authority district; and
+- (a) the name and address of each corporate society that holds a class 4 venue licence for a venue in the territorial authority district; and
 - (b) the name and address of each class 4 venue in the territorial authority district and the number of gaming machines permitted to operate there.
+
+<details><summary>Amendment history</summary>
+
+- Section 103(a): amended, on 3 March 2015, by [section 59](../2015/3-gambling-amendment-act-2015.md#DLM1170691) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 ### Net proceeds and costs of class 4 gambling
 
@@ -2529,24 +3059,31 @@ On request from a territorial authority, the Secretary must provide—
 
 #### 104 Gaming machine profits must be banked
 
-(1) A venue manager must bank all gaming machine profits from class 4 gambling into a dedicated account at a registered bank in the name of the holder of the class 4 operator’s licence.
+(1) A venue manager must bank all gaming machine profits from class 4 gambling directly into a dedicated account for gaming machine profits specified by, and in the name of, the holder of the class 4 operator’s licence at a registered bank in New Zealand.
 
-(2) The gaming machine profits must be banked within the time frame specified in [regulations](../../../secondary-legislation/pco-drafted/2006/40-gambling-class-4-banking-regulations-2006.md#DLM369689) made under [section 371](#DLM210732) or, if no time frame is specified, as soon as reasonably practicable.
+(2) The venue manager must bank the gaming machine profits within the time frame specified in [regulations](../../../secondary-legislation/pco-drafted/2006/40-gambling-class-4-banking-regulations-2006.md#DLM369689) made under [section 371](#DLM210732) or, if no time frame is specified, as soon as reasonably practicable.
 
-(3) If a venue manager contravenes this section, the holder of the class 4 operator’s licence—
+(3) If a venue manager contravenes subsection (1) or (2), the holder of the class 4 operator’s licence—
 
-- (a) must take immediate steps to disconnect all gaming machines at the class 4 venue and advise the Secretary of the disconnection; and
-- (b) must not reconnect the gaming machines at the venue until the gaming machine profits have been banked.
+- (a) must advise the Secretary of the contravention as soon as possible after becoming aware of the contravention; and
+- (b) must immediately—
+  - (i) take steps to disable all gaming machines at the class 4 venue and advise the Secretary of the disablement; or
+  - (ii) request the Secretary to disable all gaming machines at the class 4 venue by means of the electronic monitoring system; and
+- (c) must not subsequently enable, or if paragraph (b)(ii) applies, request the Secretary to enable, the gaming machines at the class 4 venue until the gaming machine profits have been banked in accordance with subsection (1).
 
-(4) A person who contravenes subsection (1) or (3) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+(4) A person who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
-(5) In this section and [section 105](#DLM208667), **gaming machine profits** for a specified period means the turnover of the class 4 gambling in that period minus the total prizes paid in that period.
+(5) In this section and [sections 105](#DLM208667) and [105A](#DLM6400020), **gaming machine profits** means the turnover of class 4 gambling minus the total prizes paid.
 
 <details><summary>Amendment history</summary>
 
+- Section 104(1): replaced, on 3 March 2015, by [section 60(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170692) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 104(2): amended, on 3 March 2015, by [section 60(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170692) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 104(2): time frame specified as within 5 working days beginning on the day that the profits are, or ought to be, calculated, on 6 April 2006, by [regulation 4](../../../secondary-legislation/pco-drafted/2006/40-gambling-class-4-banking-regulations-2006.md#DLM370002) of the Gambling (Class 4 Banking) Regulations 2006 (SR 2006/40).
+- Section 104(3): replaced, on 3 March 2015, by [section 60(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170692) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 104(4): amended, on 3 March 2015, by [section 60(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170692) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 104(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 104(5): substituted, on 15 December 2005, by [section 7](../2005/104-gambling-amendment-act-no-2-2005.md#DLM361755) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 104(5): replaced, on 3 March 2015, by [section 60(5)](../2015/3-gambling-amendment-act-2015.md#DLM1170692) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
 
@@ -2554,20 +3091,38 @@ On request from a territorial authority, the Secretary must provide—
 
 #### 105 Interest, etc, on gaming machine profits
 
-(1) The holder of a class 4 operator’s licence must ensure that the interest or other investment return on the gaming machine profits referred to in [section 104](#DLM208664), plus the proceeds from the sale of any fittings, chattels, or gambling equipment purchased from those profits, is credited to or banked into (as the case may be) a dedicated account in the name of the class 4 operator at a registered bank.
+(1) The holder of a class 4 operator’s licence must ensure that the interest or other investment return on the gaming machine profits referred to in [section 104](#DLM208664), plus any gain above the book value from the sale of gambling assets, is credited directly to or banked directly into (as the case may be) a dedicated account for gaming machine profits in the name of the holder of the class 4 operator’s licence at a registered bank in New Zealand.
 
 (2) The interest, investment return, or proceeds must be banked within the time frame specified in regulations made under [section 371](#DLM210732) or, if no time frame is specified, as soon as reasonably practicable.
 
-(3) Unless the Secretary gives consent to the interest, investment return, or proceeds being transferred to another bank account, the funds must remain in the dedicated account specified in subsection (1) until the class 4 operator applies the funds—
-
-- (a) to meet the costs of the class 4 gambling operation; or
-- (b) to an authorised purpose.
+(3) *\[Repealed\]*
 
 (4) A holder of a class 4 operator’s licence who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 105(1): replaced, on 3 March 2015, by [section 61(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170693) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 105(3): repealed, on 3 March 2015, by [section 61(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170693) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 105(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="DLM6400020"></a>
+
+#### 105A Management of gaming machine profits bank account
+
+(1) The holder of a class 4 operator’s licence must not meet the costs of the class 4 gambling operation or apply funds to, or distribute funds for, authorised purposes except from a dedicated account for gaming machine profits referred to in [section 104(1)](#DLM208664) or [105(1)](#DLM208667).
+
+(2) Unless the Secretary gives consent to some or all of the gaming machine profits, interest, investment return, and any gain above the book value from the sale of gambling assets being transferred to another bank account, the gaming machine profits, interest, investment return, and any gain above the book value from the sale of gambling assets must remain in the account for the gaming machine profits until the class 4 operator either—
+
+- (a) uses the gaming machine profits, interest, investment return, and any gain above the book value from the sale of gambling assets to meet the costs of the class 4 gambling operation; or
+- (b) applies the gaming machine profits, interest, investment return, and any gain above the book value from the sale of gambling assets to, or distributes the gaming machine profits, interest, investment return, and any gain above the book value from the sale of gambling assets for, authorised purposes.
+
+(3) A holder of a class 4 operator’s licence who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 105A: inserted, on 3 March 2015, by [section 62](../2015/3-gambling-amendment-act-2015.md#DLM1170694) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
 
@@ -2577,12 +3132,14 @@ On request from a territorial authority, the Secretary must provide—
 
 (1) A corporate society must apply or distribute the net proceeds from class 4 gambling only to or for an authorised purpose specified in the corporate society’s licence.
 
+(1A) To avoid doubt, the requirement in subsection (1) for a corporate society to apply or distribute the net proceeds from class 4 gambling is subject to the restriction in [section 52A](#DLM6399322) relating to the circumstances in which a corporate society may apply, rather than distribute, those net proceeds.
+
 (2) A corporate society that fails to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 (3) A court that convicts a corporate society of an offence under this section may—
 
 - (a) make whatever orders are necessary to recover an amount of proceeds wrongly applied or distributed or to safeguard an amount not applied or distributed; and
-- (b) order the application or distribution of an amount of proceeds not yet distributed.
+- (b) order the application or distribution of an amount of proceeds not yet applied or distributed.
 
 (4) The effect of a conviction under this section is that—
 
@@ -2591,7 +3148,9 @@ On request from a territorial authority, the Secretary must provide—
 
 <details><summary>Amendment history</summary>
 
+- Section 106(1A): inserted, on 3 March 2015, by [section 63(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170696) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 106(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 106(3)(b): amended, on 3 March 2015, by [section 63(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170696) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
 
@@ -2629,7 +3188,7 @@ On request from a territorial authority, the Secretary must provide—
 
 (1) An annual report must include—
 
-- (a) an itemised statement of the application or distribution of net proceeds from class 4 gambling for authorised purposes; and
+- (a) an itemised statement of the application or distribution of net proceeds from class 4 gambling to or for authorised purposes; and
 - (b) financial statements prepared in accordance with generally accepted accounting practice.
 
 (2) In this section,—
@@ -2641,6 +3200,7 @@ On request from a territorial authority, the Secretary must provide—
 <details><summary>Amendment history</summary>
 
 - Section 108: replaced, on 1 April 2014, by [section 90](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740468) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 108(1)(a): amended, on 3 March 2015, by [section 64](../2015/3-gambling-amendment-act-2015.md#DLM1170697) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
 
@@ -2703,13 +3263,19 @@ On request from a territorial authority, the Secretary must provide—
 
 #### 109 Annual review of criteria for distribution of net proceeds
 
-A corporate society that operates mainly to distribute net proceeds to the community must, at least annually, review the criteria, methods, systems, and policies it uses for consideration of applications for the distribution of net proceeds.
+A corporate society that mainly or wholly distributes net proceeds to the community must, at least annually, review the criteria, methods, systems, and policies it uses for consideration of applications for the distribution of net proceeds.
+
+<details><summary>Amendment history</summary>
+
+- Section 109: amended, on 3 March 2015, by [section 65](../2015/3-gambling-amendment-act-2015.md#DLM1170698) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208677"></a>
 
 #### 110 Publication requirements for corporate societies
 
-(1) This section applies to a corporate society that conducts class 4 gambling mainly to distribute net proceeds to the community.
+(1) This section applies to a corporate society that mainly or wholly distributes net proceeds to the community.
 
 (2) A corporate society must publish, at intervals of not more than 3 months, the availability of net proceeds for authorised purposes.
 
@@ -2717,7 +3283,7 @@ A corporate society that operates mainly to distribute net proceeds to the commu
 
 - (a) details of where to obtain an application form for a grant, who will consider applications, and the criteria against which they will be considered; and
 - (b) the names of the persons who hold office in the corporate society and a brief summary of their background; and
-- (c) the process that the corporate society follows for dealing with complaints regarding distribution of proceeds.
+- (c) the process that the corporate society follows for dealing with complaints regarding distribution of net proceeds.
 
 (4) A corporate society must publish at least annually, or more frequently if specified in regulations made under [section 114](#DLM208681),—
 
@@ -2734,6 +3300,8 @@ A corporate society that operates mainly to distribute net proceeds to the commu
 
 <details><summary>Amendment history</summary>
 
+- Section 110(1): amended, on 3 March 2015, by [section 66(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170699) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 110(3)(c): amended, on 3 March 2015, by [section 66(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170699) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 110(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -2742,17 +3310,23 @@ A corporate society that operates mainly to distribute net proceeds to the commu
 
 #### 111 Application or distribution of net proceeds when corporate society ceases class 4 gambling
 
-(1) A corporate society that has not conducted class 4 gambling for a period of more than 4 weeks must, unless it has notified the Secretary and the Secretary has agreed that it may remain inactive for a further specified period,—
+(1) A corporate society that has not operated class 4 gambling for a period of more than 4 weeks must, unless it has notified the Secretary and the Secretary has agreed that it may remain inactive for a further specified period,—
 
-- (a) apply or distribute remaining net proceeds from its class 4 gambling within 20 working days of the cessation; and
-- (b) report to the Secretary, on the relevant standard form, on—
-  - (i) the turnover of the gambling, and proceeds from the sale of fittings, chattels, and gambling equipment purchased from that turnover or investment return; and
-  - (ii) the final application or distribution of net proceeds from class 4 gambling under this section.
+- (a) report to the Secretary within 20 working days of the end of that 4-week period on how and when it proposes to apply or distribute the remaining net proceeds to or for authorised purposes; and
+- (b) promptly sell all gambling assets and apply or distribute any gain above the book value from the sale of gambling assets to or for authorised purposes; and
+- (c) promptly apply or distribute all other remaining net proceeds from its conduct of class 4 gambling to or for authorised purposes.
+
+(1A) A corporate society that has applied or distributed net proceeds in accordance with subsection (1)(b) or (c) must report to the Secretary on the relevant standard form, within 5 working days of the application or distribution to or for authorised purposes, on—
+
+- (a) any gain above the book value from the sale of gambling assets; and
+- (b) the final application or distribution of net proceeds from class 4 gambling under subsection (1).
 
 (2) A corporate society that fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 111(1): replaced, on 3 March 2015, by [section 67](../2015/3-gambling-amendment-act-2015.md#DLM1170700) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 111(1A): inserted, on 3 March 2015, by [section 67](../2015/3-gambling-amendment-act-2015.md#DLM1170700) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 111(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -2781,21 +3355,32 @@ A corporate society that operates mainly to distribute net proceeds to the commu
 
 #### 113 Key persons must not be involved in certain activities or decisions
 
-(1) A key person in relation to a venue to which [section 65(3)](#DLM208616) applies must not—
+(1) A key person in relation to a class 4 venue licence, the application for which was required under [section 65(3)](#DLM208616) to be accompanied by a class 4 venue agreement, must not—
 
 - (a) provide application forms for persons or groups in the community to complete in order to apply for grants of net proceeds from class 4 gambling; or
 - (b) be involved in decisions about, or in managing, the application or distribution of net proceeds from class 4 gambling conducted by a corporate society that operates at the venue (whether or not the net proceeds derive from that venue); or
-- (c) provide, or be involved in decisions about who will provide, to the corporate society that conducts class 4 gambling at the venue, goods or services other than services listed in the class 4 venue agreement; or
+- (c) provide, or be involved in decisions about who will provide, goods or services to the corporate society that conducts gambling at the class 4 venue; or
 - (d) provide, or be involved in decisions about who will provide, goods or services to recipients of grants of net proceeds from class 4 gambling conducted by a corporate society at the venue if the goods or services constitute at least part of the authorised purpose for which net proceeds were granted; or
 - (e) be involved in decisions about who will provide goods or services to recipients of grants of net proceeds from class 4 gambling conducted by a corporate society that operates at the venue (whether or not the net proceeds derive from that venue) if the goods or services constitute at least part of the authorised purpose for which net proceeds were granted.
 
-(2) A key person in relation to a venue who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
+(1A) Subsection (1)(c) does not apply—
 
-(3) A key person in relation to an operator’s licence or the holder of a class 4 operator’s licence who knowingly allows a key person in relation to a venue to contravene this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
+- (a) to a person who is a key person in relation to the class 4 venue licence only because that person services gambling equipment at the class 4 venue; or
+- (b) to the provision of services listed in the class 4 venue agreement.
+
+(2) A key person in relation to a class 4 venue licence who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+(3) A key person in relation to an operator’s licence or the holder of a class 4 operator’s licence who knowingly allows a key person in relation to a class 4 venue licence to contravene this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 113(1): amended, on 3 March 2015, by [section 68(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170701) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 113(1): amended, on 3 March 2015, by [section 68(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170701) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 113(1)(c): replaced, on 3 March 2015, by [section 68(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170701) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 113(1A): inserted, on 3 March 2015, by [section 68(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170701) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 113(2): amended, on 3 March 2015, by [section 68(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170701) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 113(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 113(3): amended, on 3 March 2015, by [section 68(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170701) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 113(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -2806,8 +3391,8 @@ A corporate society that operates mainly to distribute net proceeds to the commu
 
 (1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes relating to the application and distribution of net proceeds from class 4 gambling:
 
-- (a) prescribing the amount (or a minimum amount) that a corporate society must apply or distribute to or for authorised purposes, and that amount may be prescribed as a specific amount or as a percentage (for example, as a percentage of turnover, player expenditure, or net proceeds):
-- (b) prescribing a time period within which the application or distribution of net proceeds from class 4 gambling must occur:
+- (a) prescribing the amount (or a minimum amount) that a corporate society must allocate for application, apply, or distribute to or for authorised purposes, and that amount may be prescribed as a specific amount or as a percentage (for example, as a percentage of turnover, player expenditure, or net proceeds):
+- (b) prescribing a time period within which the application or distribution to or for authorised purposes of net proceeds from class 4 gambling must occur:
 - (c) prescribing requirements for advertising the availability of net proceeds from class 4 gambling for distribution:
 - (d) prescribing requirements for the methods and processes used to deal with applications for the distribution of net proceeds from class 4 gambling:
 - (e) prescribing requirements for the publication of information about the application and distribution of net proceeds from class 4 gambling, including what amounts to publication for the purposes of [section 110](#DLM208677):
@@ -2829,6 +3414,8 @@ A corporate society that operates mainly to distribute net proceeds to the commu
 
 <details><summary>Amendment history</summary>
 
+- Section 114(1)(a): amended, on 3 March 2015, by [section 69(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170702) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 114(1)(b): amended, on 3 March 2015, by [section 69(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170702) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 114(3): inserted, on 14 September 2013, by [section 12](../2013/71-gambling-gambling-harm-reduction-amendment-act-2013.md#DLM5282213) of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).
 
 </details>
@@ -2847,11 +3434,31 @@ A corporate society that operates mainly to distribute net proceeds to the commu
 
 </details>
 
+<a id="DLM6400042"></a>
+
+#### 115A Duty on grant recipients
+
+(1) A grant recipient who receives a grant of net proceeds from class 4 gambling must use the grant—
+
+- (a) only for the specific authorised purpose for which it was granted; and
+- (b) in accordance with any conditions consistent with this Act attaching to the grant.
+
+(2) A grant recipient who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 115A: inserted, on 3 March 2015, by [section 70](../2015/3-gambling-amendment-act-2015.md#DLM1170703) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
 <a id="DLM208683"></a>
 
 #### 116 Secretary may limit or exclude costs of corporate society
 
-(1) The Secretary may, by notice in the *Gazette*, set limits on, or exclude, the costs that may be incurred by a corporate society that conducts class 4 gambling.
+(1) The Secretary may, by notice in the *Gazette*,—
+
+- (a) set limits on, or exclude, the costs that may be incurred by a corporate society that conducts class 4 gambling:
+- (b) set the rates of depreciation for gambling assets acquired by a corporate society in respect of class 4 gambling.
 
 (2) The costs that may be limited or excluded by the Secretary include the following:
 
@@ -2878,6 +3485,7 @@ A corporate society that operates mainly to distribute net proceeds to the commu
 
 <details><summary>Amendment history</summary>
 
+- Section 116(1): replaced, on 3 March 2015, by [section 71](../2015/3-gambling-amendment-act-2015.md#DLM6174135) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 116(6): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -2886,7 +3494,7 @@ A corporate society that operates mainly to distribute net proceeds to the commu
 
 #### 117 Secretary may investigate and audit licensees, grant recipients, and businesses at class 4 venues
 
-(1) The Secretary may, to the extent that is necessary to determine compliance with this Act, investigate and audit the generation and distribution of the proceeds from class 4 gambling, which may include—
+(1) The Secretary may, to the extent that is necessary to determine compliance with this Act, investigate and audit the generation, application, and distribution of the proceeds from class 4 gambling, which may include—
 
 - (a) an investigation and audit of the holder of a class 4 operator’s licence or a class 4 venue licence:
 - (b) an investigation and audit of a grant recipient:
@@ -2905,6 +3513,7 @@ A corporate society that operates mainly to distribute net proceeds to the commu
 
 <details><summary>Amendment history</summary>
 
+- Section 117(1): amended, on 3 March 2015, by [section 72](../2015/3-gambling-amendment-act-2015.md#DLM1170705) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 117(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -2928,6 +3537,8 @@ A corporate society that operates mainly to distribute net proceeds to the commu
 - (a) a grant recipient or potential grant recipient:
 - (b) a key person in relation to a class 4 venue licence.
 
+(3A) Any other person involved in making decisions on grant applications made to the holder of a class 4 operator’s licence must not knowingly receive or seek money, a benefit, an advantage, a privilege, or a gift from a grant recipient (or potential grant recipient) if the receipt has a condition attached to it, and whether the receipt or condition is direct, indirect, formal, informal, or otherwise.
+
 (4) Subsections (2) and (3) do not prevent the holder of a class 4 operator’s licence paying a key person in relation to a class 4 venue costs associated with the class 4 venue if the costs—
 
 - (a) do not exceed the amounts specified in any venue agreement; and
@@ -2938,12 +3549,15 @@ A corporate society that operates mainly to distribute net proceeds to the commu
 
 (6) To avoid doubt, this section applies whether—
 
-- (a) the condition is attached either before or after the money is received by the person concerned; or
-- (b) any money is actually received by the person concerned.
+- (a) the condition is attached either before or after the money, benefit, advantage, privilege, or gift is received by the person concerned; or
+- (b) any money, benefit, advantage, privilege, or gift is actually received by the person concerned.
 
 <details><summary>Amendment history</summary>
 
+- Section 118(3A): inserted, on 3 March 2015, by [section 73(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170706) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 118(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 118(6)(a): amended, on 3 March 2015, by [section 73(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170706) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 118(6)(b): amended, on 3 March 2015, by [section 73(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170706) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
 
@@ -3029,6 +3643,8 @@ Directions given by the Authority under section 70 of the Casino Control Act 199
   - (i) whether the applicant or person with a significant influence has ever been adjudged bankrupt; and
   - (ii) whether the applicant or person with a significant influence has been directly involved in the management of a company that went into receivership or liquidation; and
   - (iii) whether the applicant or person with a significant influence has sufficient financial resources; and
+  - (iv) whether the applicant or person has been prohibited or disqualified from acting as a director or promoter of, or in any way, whether directly or indirectly, being concerned or taking part in the management of, a company under [section 382](../1993/105-companies-act-1993.md#DLM323249), [383](../1993/105-companies-act-1993.md#DLM323252), or [385](../1993/105-companies-act-1993.md#DLM323259) of the Companies Act 1993; and
+  - (v) whether the applicant or person has been prohibited from acting as a director or directly or indirectly being concerned, or taking part, in the management of a company under [section 299](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006; and
 - (c) the business skills of the applicant or person with a significant influence, including—
   - (i) whether the applicant or person with a significant influence has sufficient business management experience; and
   - (ii) whether the applicant or person with a significant influence has sufficient experience in casino operation or the operation of similar ventures; and
@@ -3040,6 +3656,13 @@ Directions given by the Authority under section 70 of the Casino Control Act 199
 - (e) any other matter the Gambling Commission considers relevant.
 
 1990 No 62 s 23
+
+<details><summary>Amendment history</summary>
+
+- Section 124(2)(b)(iv): inserted, on 3 March 2015, by [section 74](../2015/3-gambling-amendment-act-2015.md#DLM1170707) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 124(2)(b)(v): inserted, on 3 March 2015, by [section 74](../2015/3-gambling-amendment-act-2015.md#DLM1170707) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM208694"></a>
 
@@ -3278,10 +3901,16 @@ Before deciding whether to renew a casino venue licence, the Gambling Commission
 (2) A condition of a casino licence specified under subsection (1)—
 
 - (a) must be consistent with this Act; and
-- (b) must contribute to achieving the purposes of this Act; and
+- (b) must contribute to achieving the purpose of this Act; and
 - (c) must contribute to the efficient and effective administration of this Act; and
 - (d) must not permit an increase in the opportunities for casino gambling; and
 - (e) may relate to any matter, including the matters specified in [Schedule 1](#DLM210739), within the confines of paragraphs (a) to (d).
+
+<details><summary>Amendment history</summary>
+
+- Section 39(2)(b): amended, on 3 March 2015, by [section 75](../2015/3-gambling-amendment-act-2015.md#DLM1170708) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM209313"></a>
 
@@ -3420,15 +4049,22 @@ The Secretary may apply to the Gambling Commission for an order that a casino li
 - (a) 1 or more of the grounds in [section 144](#DLM209318) are met; and
 - (b) it considers it desirable to do so.
 
+(1A) The Gambling Commission may exercise the power of suspension conferred by this section in respect of any breach that falls within [section 144(a) or (c)](#DLM209318) whether or not—
+
+- (a) the breach continues at the time that the power is exercised or is proposed to be exercised:
+- (b) a penalty is prescribed for the breach.
+
 (2) If the Gambling Commission decides to suspend a casino licence, the Gambling Commission must notify the licence holder of—
 
 - (a) the duration of the suspension (up to 6 months); and
 - (b) the reasons for the suspension; and
-- (c) the matters to be dealt with in order for the Gambling Commission to consider withdrawing the suspension before the end of the suspension period; and
-- (d) the consequences of not dealing with the matters identified; and
-- (e) the right to appeal the decision under [section 148](#DLM209322).
+- (c) where the casino licence is suspended because of a continuing breach,—
+  - (i) the matters to be dealt with in order for the Gambling Commission to consider withdrawing the suspension before the end of the suspension period; and
+  - (ii) the consequences of not dealing with the matters identified; and
+- (d) *\[Repealed\]*
+- (e) the right to appeal the decision under [section 235](#DLM209727).
 
-(3) If the Gambling Commission decides to cancel a casino licence, the Gambling Commission must notify the licence holder of the date on which the cancellation takes effect, the reasons for the cancellation, and the right to appeal the decision under [section 148](#DLM209322).
+(3) If the Gambling Commission decides to cancel a casino licence, the Gambling Commission must notify the licence holder of the date on which the cancellation takes effect, the reasons for the cancellation, and the right to appeal the decision under [section 235](#DLM209727).
 
 (4) The Gambling Commission may revoke a suspension if it is satisfied that the reasons for the suspension have been resolved.
 
@@ -3437,6 +4073,16 @@ The Secretary may apply to the Gambling Commission for an order that a casino li
 (6) A person is not entitled to a refund of fees, taxes, or levies paid if the Gambling Commission suspends or cancels a casino licence.
 
 1990 No 62 s 91
+
+<details><summary>Amendment history</summary>
+
+- Section 146(1A): inserted, on 3 March 2015, by [section 76(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170709) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 146(2)(c): replaced, on 3 March 2015, by [section 76(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170709) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 146(2)(d): repealed, on 3 March 2015, by [section 76(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170709) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 146(2)(e): amended, on 3 March 2015, by [section 76(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170709) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 146(3): amended, on 3 March 2015, by [section 76(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170709) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM209321"></a>
 
@@ -3458,17 +4104,13 @@ The Secretary may apply to the Gambling Commission for an order that a casino li
 
 #### 148 Appeal against cancellation or suspension
 
-(1) The holder of a casino licence may appeal to the High Court against a decision of the Gambling Commission to cancel or suspend the casino licence.
+<details><summary>Amendment history</summary>
 
-(2) An appeal must be made within 10 working days after the date on which the suspension or cancellation takes effect.
+- Section 148: repealed, on 3 March 2015, by [section 77](../2015/3-gambling-amendment-act-2015.md#DLM1170710) of the Gambling Amendment Act 2015 (2015 No 3).
 
-(3) The High Court has the power to reconsider the suspension or cancellation and may confirm, vary, or reverse the decision of the Gambling Commission or refer the decision back to the Gambling Commission with directions to reconsider the decision.
+</details>
 
-(4) A party to an appeal under subsection (1) who is dissatisfied with a decision of the High Court on a point of law may appeal to the Court of Appeal.
-
-(5) The casino licence remains in force (unless it expires or is surrendered) until all appeals are decided, or the period for appeal expires.
-
-1990 No 62 s 95
+*\[Repealed\]*
 
 ### Associated persons
 
@@ -3578,7 +4220,13 @@ A casino licence holder must advise the Secretary that a person has acquired a s
 
 (2) The Secretary may revoke the approval of a person as an associated person if, after a review, the Secretary considers that the person does not satisfy the suitability requirements specified in [section 124](#DLM208693).
 
-(3) The Secretary must notify the relevant person, and each casino licence holder with whom that person is associated, of a revocation under subsection (1).
+(3) The Secretary must notify the relevant person, and each casino licence holder with whom that person is associated, of a revocation under subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 155(3): amended, on 3 March 2015, by [section 78](../2015/3-gambling-amendment-act-2015.md#DLM1328610) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM209333"></a>
 
@@ -3665,13 +4313,23 @@ An application for a certificate of approval must be made to the Secretary on th
 - (b) the financial position of the applicant, including—
   - (i) whether the applicant has been adjudged bankrupt; and
   - (ii) whether the applicant was directly involved in the management of a company that went into receivership or liquidation during the period of the applicant’s involvement; and
-  - (iii) the credit history of the applicant.
+  - (iii) the credit history of the applicant; and
+  - (iv) whether the applicant has been prohibited or disqualified from acting as a director or promoter of, or in any way, whether directly or indirectly, being concerned or taking part in the management of, a company under [section 382](../1993/105-companies-act-1993.md#DLM323249), [383](../1993/105-companies-act-1993.md#DLM323252), or [385](../1993/105-companies-act-1993.md#DLM323259) of the Companies Act 1993; and
+  - (v) whether the applicant has been prohibited from acting as a director or directly or indirectly being concerned, or taking part, in the management of a company under [section 299](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006.
 
 (2) The Secretary may take into account matters of a similar nature to those listed in subsection (1) that occurred outside New Zealand.
 
 (3) The Secretary must not grant an application unless he or she is satisfied that the applicant is a suitable person to work in a casino.
 
 1990 No 62 s 55
+
+<details><summary>Amendment history</summary>
+
+- Section 161(1)(b)(iii): amended, on 3 March 2015, by [section 79](../2015/3-gambling-amendment-act-2015.md#DLM1170711) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 161(1)(b)(iv): inserted, on 3 March 2015, by [section 79](../2015/3-gambling-amendment-act-2015.md#DLM1170711) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 161(1)(b)(v): inserted, on 3 March 2015, by [section 79](../2015/3-gambling-amendment-act-2015.md#DLM1170711) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM209340"></a>
 
@@ -3705,10 +4363,19 @@ A certificate of approval expires—
 
 - (a) if the certificate of approval is cancelled by the Secretary under [section 167](#DLM209345); or
 - (b) if the holder of the certificate of approval surrenders it under [section 169(1)(b)](#DLM209347); or
-- (c) 12 months after the holder of the certificate of approval ceases to be employed by, or contracted to, the holder of a casino licence to do any of the activities listed in [section 158(2)](#DLM209336) or any of the activities specified in regulations made under [section 158(3)](#DLM209336); or
+- (c) 12 months after the holder of the certificate of approval ceases to be employed by, or contracted to, the holder of a casino licence—
+  - (i) to do activities to which [section 158(2)](#DLM209336) applies; or
+  - (ii) to perform the services referred to in [section 158(4)](#DLM209336); or
+  - (iii) as a casino employee in any class prescribed in regulations made under [section 371(1)(f)](#DLM210732); or
 - (d) if the holder of the certificate of approval dies.
 
 1990 No 62 s 58
+
+<details><summary>Amendment history</summary>
+
+- Section 164(c): replaced, on 3 March 2015, by [section 80](../2015/3-gambling-amendment-act-2015.md#DLM1170712) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM209343"></a>
 
@@ -3749,7 +4416,7 @@ A certificate of approval expires—
   - (i) he or she may make a written submission to the Secretary on the application; and
   - (ii) he or she may request, and appear at, a hearing (whether personally or by counsel) and may call, examine, and cross-examine witnesses.
 
-(6) If the applicant requests a hearing or the Secretary decides to hold a hearing, the Secretary must—
+(6) If the holder of the certificate of approval requests a hearing or the Secretary decides to hold a hearing, the Secretary must—
 
 - (a) fix the earliest practicable date for the hearing; and
 - (b) notify the holder of the certificate of approval and the applicant of the date, time, and place of the hearing, which must be no earlier than 15 working days after the notification.
@@ -3764,6 +4431,7 @@ A certificate of approval expires—
 <details><summary>Amendment history</summary>
 
 - Section 166(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 166(6): amended, on 3 March 2015, by [section 81](../2015/3-gambling-amendment-act-2015.md#DLM1170713) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
 
@@ -3998,17 +4666,22 @@ Despite the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of
 
 <a id="DLM209358"></a>
 
-#### 179 Obligation on disposing of gaming machine
+#### 179 Obligation on disposal of gaming machines
 
 (1) The holder of a casino operator’s licence must provide the following information to the Secretary within 20 working days of disposing of a gaming machine:
 
-- (a) the method of disposal:
-- (b) the name of the acquirer and the details necessary to contact the acquirer with ease.
+- (aa) the manufacturer, model, and serial number of the gaming machine and any other details necessary to identify the gaming machine with ease; and
+- (a) the method of disposal; and
+- (b) if relevant, the name of the acquirer and the details necessary to contact the acquirer with ease.
 
 (2) The holder of a casino operator’s licence who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 179 heading: amended, on 3 March 2015, by [section 82(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170714) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 179(1)(aa): inserted, on 3 March 2015, by [section 82(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170714) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 179(1)(a): amended, on 3 March 2015, by [section 82(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170714) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 179(1)(b): amended, on 3 March 2015, by [section 82(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170714) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 179(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -4375,20 +5048,23 @@ The Secretary may appoint an administrator—
 
 #### 201 Grounds for granting licensed promoter’s licence
 
-(1) The Secretary must refuse to grant a licensed promoter’s licence unless the Secretary is satisfied that the applicant is suitable.
+(1) The Secretary must refuse to grant a licensed promoter’s licence unless the Secretary is satisfied that the applicant is suitable and will comply with all relevant requirements of this Act.
 
-(2) In determining whether an applicant is suitable for a licensed promoter’s licence, the Secretary may investigate and take into account the following things:
+(2) In determining whether an applicant is suitable for a licensed promoter's licence, the Secretary may investigate and take into account the following things:
 
-- (a) whether the applicant or a key person has, within the last 10 years,—
+- (a) whether the applicant or a key person has, within the last 7 years,—
   - (i) been convicted of a relevant offence:
   - (ii) held, or been a key person in relation to, a licence under this Act or previous gaming Acts that has been cancelled, or suspended, or for which an application for renewal has been refused:
   - (iii) been placed in receivership, gone into liquidation, or been adjudged bankrupt:
-  - (iv) the profile of past compliance by the applicant and each key person with—
-    - (A) this Act, minimum standards, game rules, *Gazette* notices, and licence conditions; and
-    - (B) the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971 (and any rules of racing made under either of those Acts); and
-    - (C) previous gaming Acts, and regulations made under previous gaming Acts; and
-    - (D) a licence or a site approval issued under a previous gaming Act; and
-- (b) the financial position of the applicant and the credit history of the applicant and each key person.
+  - (iv) been a director of a company that has been placed in receivership or put into liquidation, and been involved in the events leading to the company being placed in receivership or put into liquidation:
+  - (v) been prohibited or disqualified from acting as a director or promoter of, or in any way, whether directly or indirectly, being concerned or taking part in the management of, a company under [section 382](../1993/105-companies-act-1993.md#DLM323249), [383](../1993/105-companies-act-1993.md#DLM323252), or [385](../1993/105-companies-act-1993.md#DLM323259) of the Companies Act 1993:
+  - (vi) been prohibited from acting as a director or directly or indirectly being concerned, or taking part, in the management of a company under [section 299](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006:
+- (b) the profile of past compliance by the applicant and each key person with—
+  - (i) this Act, minimum standards, game rules, *Gazette* notices, and licence conditions; and
+  - (ii) the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971 (and any rules of racing made under either of those Acts); and
+  - (iii) previous gaming Acts, and regulations made under previous gaming Acts; and
+  - (iv) a licence or a site approval issued under a previous gaming Act; and
+- (c) the financial position and credit history of the applicant and each key person.
 
 (3) The Secretary may take into account matters of a similar nature to those listed in subsection (2) that occurred outside New Zealand.
 
@@ -4402,6 +5078,13 @@ The Secretary may appoint an administrator—
 - (a) the reason for the decision; and
 - (b) the right to appeal the decision; and
 - (c) the process to be followed for an appeal under [section 209](#DLM209396).
+
+<details><summary>Amendment history</summary>
+
+- Section 201(1): amended, on 3 March 2015, by [section 83(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170716) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 201(2): replaced, on 3 March 2015, by [section 83(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170716) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM209386"></a>
 
@@ -4474,6 +5157,24 @@ The Secretary may appoint an administrator—
 
 </details>
 
+<a id="DLM6400089"></a>
+
+#### 203A Significant changes in relation to licensed promoter’s licence must be notified
+
+(1) A licensed promoter must notify the Secretary and provide details of significant changes to the information supplied in, or accompanying, an application for a licence or an amendment to or renewal of a licence.
+
+(2) Notification must occur before, or as soon as practicable after, the changes occur.
+
+(3) The powers and obligations in [section 200](#DLM209384) apply to a notification of changes as if the notification were an application for a licensed promoter’s licence.
+
+(4) The Secretary may require the licensed promoter to apply for an amendment to the licence under [section 205A](#DLM6400097) or may invoke the suspension or cancellation provisions under [section 206](#DLM209393) or [207](#DLM209394) as a result of the notification of changes.
+
+<details><summary>Amendment history</summary>
+
+- Section 203A: inserted, on 3 March 2015, by [section 84](../2015/3-gambling-amendment-act-2015.md#DLM1170717) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
 <a id="DLM209389"></a>
 
 #### 204 Secretary must keep register of licensed promoters
@@ -4490,7 +5191,13 @@ The Secretary may appoint an administrator—
 
 </details>
 
-### Renewal of licensed promoter’s licence
+### Renewal or amendment of licensed promoter’s licence
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 3 March 2015, by [section 85](../2015/3-gambling-amendment-act-2015.md#DLM1170719) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM209391"></a>
 
@@ -4503,7 +5210,7 @@ The Secretary may appoint an administrator—
 - (a) a bond that satisfies [section 195](#DLM209378); or
 - (b) if the Secretary thinks fit, a statement by the existing approved surety that the surety is willing to continue to act as a surety for the licensed promoter and the prescribed bond amount.
 
-(3) [Sections 200](#DLM209384) and [201](#DLM209385) apply to an application for renewal as if it were an application for a licensed promoter’s licence.
+(3) [Sections 193](#DLM209375), [200](#DLM209384), and [201](#DLM209385) apply to an application for renewal as if it were an application for a licensed promoter’s licence.
 
 (4) The Secretary must not renew a licence unless the bond or statement required under subsection (2)(a) or (b) has been lodged or given, as the case may be.
 
@@ -4511,6 +5218,32 @@ The Secretary may appoint an administrator—
 
 - (a) the licensed promoter has applied for renewal of the licence before the expiry date; and
 - (b) the application has not been refused.
+
+<details><summary>Amendment history</summary>
+
+- Section 205(3): amended, on 3 March 2015, by [section 86](../2015/3-gambling-amendment-act-2015.md#DLM1170720) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
+<a id="DLM6400097"></a>
+
+#### 205A Amending licensed promoter’s licence
+
+(1) A licensed promoter must apply to the Secretary to amend that licensed promoter’s licence if he, she, or it proposes to make any change that impacts on the licensed promoter’s ability to continue to comply with this Act or the licence.
+
+(2) An application must be on the relevant standard form.
+
+(3) The Secretary may return an incomplete application, and the accompanying documents and any fee, to an applicant.
+
+(4) [Sections 200](#DLM209384) and [201](#DLM209385) apply to an application for amendment as if it were an application for a licensed promoter’s licence.
+
+(5) The Secretary must refuse to amend a licensed promoter’s licence if any investigations carried out by the Secretary cause the Secretary not to be satisfied about any of the matters specified in [section 201](#DLM209385).
+
+<details><summary>Amendment history</summary>
+
+- Section 205A: inserted, on 3 March 2015, by [section 87](../2015/3-gambling-amendment-act-2015.md#DLM1170721) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 ### Suspension, cancellation, or refusal to renew licensed promoter’s licence
 
@@ -4936,6 +5669,33 @@ A Gambling Commission is established.
 
 (4) Powers conferred on the Gambling Commission by this subpart are additional to powers conferred on the Gambling Commission by the application of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130).
 
+<a id="DLM6400202"></a>
+
+#### 225A Protection of Gambling Commission and Department
+
+(1) The Chief Gambling Commissioner, a Gambling Commissioner, or a person providing services to the Gambling Commission under [section 228](#DLM209719) is not liable—
+
+- (a) for any act or omission by reason only of being the Chief Gambling Commissioner, a Gambling Commissioner, or a person providing those services; or
+- (b) for any act or omission by him or her, in the performance or intended performance of the Gambling Commission’s functions, unless done in bad faith.
+
+(2) The Secretary may indemnify the Chief Gambling Commissioner, a Gambling Commissioner, or a person providing services to the Gambling Commission under [section 228](#DLM209719) for costs incurred by him or her in a proceeding that relates to acts or omissions by him or her in good faith in the performance or intended performance of the Gambling Commission’s functions.
+
+(3) The Secretary may effect insurance for the Chief Gambling Commissioner, a Gambling Commissioner, or a person providing services to the Gambling Commission under [section 228](#DLM209719) in relation to—
+
+- (a) liability (other than criminal liability) for any act or omission in the performance or intended performance of the Gambling Commission’s functions; and
+- (b) costs incurred in any proceeding relating to that liability or in any criminal proceedings.
+
+(4) In this section,—
+
+- (a) references to the Chief Gambling Commissioner, a Gambling Commissioner, or a person providing services to the Gambling Commission include references to a former Chief Gambling Commissioner, a former Gambling Commissioner, and a person who formerly provided services to the Gambling Commission under [section 228](#DLM209719):
+- (b) **effect insurance** and **indemnify** have the same meanings as in [section 294](#DLM210219).
+
+<details><summary>Amendment history</summary>
+
+- Section 225A: inserted, on 3 March 2015, by [section 88](../2015/3-gambling-amendment-act-2015.md#DLM1170723) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
 <a id="DLM209717"></a>
 
 #### 226 Gambling Commission may engage experts and receive wide evidence
@@ -4955,19 +5715,30 @@ A Gambling Commission is established.
 
 <a id="DLM209718"></a>
 
-#### 227 Gambling Commission to sit in divisions
+#### 227 Gambling Commission may sit in divisions
 
-(1) A division of the Gambling Commission must carry out the functions of the Gambling Commission under [section 224(1)(g) to (n)](#DLM209715), and a division of the Gambling Commission may, but is not obliged to, carry out its other functions. A decision to sit as a division must be made by the full Gambling Commission.
+(1) The Gambling Commission may, as it thinks fit, sit as a division to carry out any of its functions under [section 224](#DLM209715).
 
-(2) A division may consist of the Chief Gambling Commissioner alone or the Chief Gambling Commissioner and not more than 2 other Gambling Commissioners.
+(2) If the Gambling Commission decides to sit as a division, the division must consist of up to 3 members, including the Chief Gambling Commissioner or a Gambling Commissioner acting on behalf of the Chief Gambling Commissioner.
 
 (3) The Chief Gambling Commissioner decides who will sit in a division.
 
-(4) An applicant to the Gambling Commission under [section 224(1)(d) to (j)](#DLM209715) and the Secretary are entitled to make written submissions to a division of the Gambling Commission.
+(4) *\[Repealed\]*
 
-(5) A division of the Gambling Commission may call for written submissions from any person that the Chief Gambling Commissioner considers may be able to assist that division.
+(5) *\[Repealed\]*
 
-(6) A division may, on the application of a party entitled to make submissions under subsection (4), or on its own motion, hold an oral hearing. If a division holds a hearing, it is not bound by formal process.
+(6) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 227 heading: amended, on 3 March 2015, by [section 89(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170727) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 227(1): replaced, on 3 March 2015, by [section 89(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170727) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 227(2): replaced, on 3 March 2015, by [section 89(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170727) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 227(4): repealed, on 3 March 2015, by [section 89(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170727) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 227(5): repealed, on 3 March 2015, by [section 89(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170727) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 227(6): repealed, on 3 March 2015, by [section 89(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170727) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM209719"></a>
 
@@ -5056,9 +5827,18 @@ The following enactments apply to the Gambling Commission:
 - (a) on a point of law only; and
 - (b) with the leave of the Court of Appeal.
 
-(4) An appeal under subsection (1) or subsection (3) must be made within 15 working days of the date of the notice of the Gambling Commission’s decision, or any longer period that the High Court or the Court of Appeal may allow.
+(4) An appeal under subsection (1) or subsection (3) must be made within 15 working days of the date of the notice of the Gambling Commission’s decision or the date of the High Court decision (as the case may be), or any longer period that the High Court or the Court of Appeal may allow.
+
+(4A) To avoid doubt, a casino licence remains in force (unless it expires or is surrendered) until all appeals are decided, or the period for appeal expires.
 
 (5) There is no appeal to a court against a decision of the Gambling Commission in performing the functions in [section 224(1)(g) to (q)](#DLM209715).
+
+<details><summary>Amendment history</summary>
+
+- Section 235(4): amended, on 3 March 2015, by [section 90(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170728) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 235(4A): inserted, on 3 March 2015, by [section 90(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170728) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM209728"></a>
 
@@ -5103,11 +5883,17 @@ The following enactments apply to the Gambling Commission:
 The functions of the Lotteries Commission are—
 
 - (a) to promote, organise, and conduct New Zealand lotteries for the purpose of generating profits for distribution by the New Zealand Lottery Grants Board, or for a community purpose for which a special purpose lottery is promoted under [section 245](#DLM209746):
-- (b) to maximise profits so generated, subject to ensuring that the risks of problem gambling and underage gambling are minimised:
+- (b) to maximise profits so generated, subject to ensuring that the risk of problem gambling and underage gambling is minimised:
 - (c) to make rules regulating the conduct and operation of New Zealand lotteries in accordance with [section 243](#DLM209744):
 - (d) to advise the Minister on matters relating to New Zealand lotteries.
 
 1977 No 84 s 83
+
+<details><summary>Amendment history</summary>
+
+- Section 238(b): amended, on 3 March 2015, by [section 91](../2015/3-gambling-amendment-act-2015.md#DLM1328611) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM209735"></a>
 
@@ -5125,13 +5911,14 @@ The functions of the Lotteries Commission are—
 
 #### 240 Board of Lotteries Commission
 
-(1) The board of the Lotteries Commission consists of 5 members.
+(1) The board of the Lotteries Commission consists of at least 2, and not more than 9, members.
 
 (2) Members of the Lotteries Commission are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
 <details><summary>Amendment history</summary>
 
 - Section 240: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 240(1): amended, on 3 March 2015, by [section 92](../2015/3-gambling-amendment-act-2015.md#DLM6174136) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
 
@@ -5973,12 +6760,13 @@ There may be paid out of the undistributed profits of New Zealand lotteries the 
 
 #### 291 Crown entity
 
-The Board is is, for the purposes of [subpart 2](../1989/44-public-finance-act-1989.md#DLM162719) of Part 5 of the Public Finance Act 1989, an organisation named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544) of that Act.
+The Board is, for the purposes of [subpart 2](../1989/44-public-finance-act-1989.md#DLM162719) of Part 5 of the Public Finance Act 1989, an organisation named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544) of that Act.
 
 1977 No 84 s 116YA
 
 <details><summary>Amendment history</summary>
 
+- Section 291: amended, on 3 March 2015, by [section 93](../2015/3-gambling-amendment-act-2015.md#DLM1170730) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 291: amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
@@ -6061,62 +6849,59 @@ Despite [sections 277](#DLM209796), [278](#DLM209798), [376](#DLM210737), and [3
 
 ### Subpart 4 Casino Control Authority
 
+<details><summary>Amendment history</summary>
+
+- Subpart 4: repealed, on 3 March 2015, by [section 94](../2015/3-gambling-amendment-act-2015.md#DLM1170731) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
 <a id="DLM210227"></a>
 
 #### 297 Casino Control Authority abolished
 
-(1) The Authority is dissolved 3 months after this section comes into force.
+<details><summary>Amendment history</summary>
 
-(2) Members’ terms expire the day before the Authority is dissolved.
+- Section 297: repealed, on 3 March 2015, by [section 94](../2015/3-gambling-amendment-act-2015.md#DLM1170731) of the Gambling Amendment Act 2015 (2015 No 3).
 
-(3) The Authority must deliver to the Minister, before the date of dissolution, a report on its operations for the previous financial year and for the period until dissolution.
+</details>
 
-(4) The Minister must present a copy of that report to the House of Representatives in accordance with section 44A of the Public Finance Act 1989.
+*\[Repealed\]*
 
 <a id="DLM210228"></a>
 
 #### 298 Consequences of dissolution
 
-(1) On the dissolution of the Authority under [section 297](#DLM210227),—
+<details><summary>Amendment history</summary>
 
-- (a) all property belonging to the Authority vests in the Crown; and
-- (b) all money payable to or by the Authority becomes payable to or by the Crown; and
-- (c) all rights, liabilities, contracts, and engagements of the Authority become the rights, liabilities, contracts, and engagements of the Crown; and
-- (d) all proceedings by or against the Authority may be continued, completed, or enforced by or against the Crown.
+- Section 298: repealed, on 3 March 2015, by [section 94](../2015/3-gambling-amendment-act-2015.md#DLM1170731) of the Gambling Amendment Act 2015 (2015 No 3).
 
-(2) In this section, **property**—
+</details>
 
-- (a) means every type of property; and
-- (b) includes—
-  - (i) every type of estate and interest in property; and
-  - (ii) money.
+*\[Repealed\]*
 
 <a id="DLM210230"></a>
 
 #### 299 Third parties
 
-The transfers under [section 298](#DLM210228)—
+<details><summary>Amendment history</summary>
 
-- (a) do not entitle a person to terminate, alter, or affect in any way the thing transferred; and
-- (b) occur despite any restriction or requirement concerning transfer in an enactment or in the thing transferred.
+- Section 299: repealed, on 3 March 2015, by [section 94](../2015/3-gambling-amendment-act-2015.md#DLM1170731) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM210231"></a>
 
 #### 300 Employees of Authority
 
-(1) An employee of the Authority is not entitled to receive any payment or other benefit on the ground that his or her position has ceased to exist if—
+<details><summary>Amendment history</summary>
 
-- (a) the position ceases to exist as a result of a transfer of functions from the Authority to the Department; and
-- (b) in connection with that transfer of functions,—
-  - (i) the employee is offered equivalent employment in the Department (whether or not the employee accepts the offer); or
-  - (ii) the employee is offered, and accepts, other employment in the Department.
+- Section 300: repealed, on 3 March 2015, by [section 94](../2015/3-gambling-amendment-act-2015.md#DLM1170731) of the Gambling Amendment Act 2015 (2015 No 3).
 
-(2) **Equivalent employment** to the employee’s employment in the Authority is employment in the Department—
+</details>
 
-- (a) in substantially the same position; and
-- (b) in the same general locality; and
-- (c) on terms and conditions of employment that are no less favourable than those that apply to the employee immediately before the offer of equivalent employment (including any service-related, redundancy, and superannuation conditions); and
-- (d) on terms that treat the period of service with the Authority (and any other period of service recognised by the Authority as continuous service) as if it were continuous service with the Department.
+*\[Repealed\]*
 
 <a id="DLM210233"></a>
 
@@ -6145,7 +6930,7 @@ The transfers under [section 298](#DLM210228)—
 
 (4) It is a defence to a charge under subsection (2) or subsection (3) if the defendant proves that the defendant had reasonable grounds to believe that the person to whom the charge relates was 18 years or over.
 
-(5) Without limiting subsection (4), reasonable grounds exist for the purposes of that subsection if the defendant proves that he or she had sighted an evidence of age document of the person to whom the charge relates, indicating that the person was 18 years or over.
+(5) Without limiting subsection (4), reasonable grounds exist for the purposes of that subsection if the defendant proves that the defendant had sighted an evidence of age document of the person to whom the charge relates, indicating that the person was 18 years or over.
 
 (6) Every person who commits an offence—
 
@@ -6158,6 +6943,7 @@ The transfers under [section 298](#DLM210228)—
 
 <details><summary>Amendment history</summary>
 
+- Section 301(5): amended, on 3 March 2015, by [section 95](../2015/3-gambling-amendment-act-2015.md#DLM1170733) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 301(6)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 301(6)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 301(7): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
@@ -6179,9 +6965,9 @@ The transfers under [section 298](#DLM210228)—
 - (a) the offence was committed without the knowledge of the defendant; and
 - (b) the defendant had reasonable grounds to believe that there were effective procedures operating to minimise the possibility of a person under 18 years participating in class 4 gambling.
 
-(5) It is a defence to a charge under subsection (3) if the defendant proves that he or she had reasonable grounds to believe that the person to whom the charge relates was 18 years or over.
+(5) It is a defence to a charge under subsection (3) if the defendant proves that the defendant had reasonable grounds to believe that the person to whom the charge relates was 18 years or over.
 
-(6) Without limiting subsection (5), reasonable grounds exist for the purposes of that subsection if the defendant proves that he or she had sighted an evidence of age document of the person to whom the charge relates, indicating that the person was 18 years or over.
+(6) Without limiting subsection (5), reasonable grounds exist for the purposes of that subsection if the defendant proves that the defendant had sighted an evidence of age document of the person to whom the charge relates, indicating that the person was 18 years or over.
 
 (7) Every person who commits an offence—
 
@@ -6191,6 +6977,8 @@ The transfers under [section 298](#DLM210228)—
 
 <details><summary>Amendment history</summary>
 
+- Section 302(5): amended, on 3 March 2015, by [section 96](../2015/3-gambling-amendment-act-2015.md#DLM1170734) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 302(6): amended, on 3 March 2015, by [section 96](../2015/3-gambling-amendment-act-2015.md#DLM1170734) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 302(7)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 302(7)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 302(7)(c): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -6211,9 +6999,9 @@ The transfers under [section 298](#DLM210228)—
 - (a) to participate in casino gambling; or
 - (b) to enter, or remain in, the gambling area of a casino.
 
-(3) It is a defence to a charge under subsection (2) if the defendant proves that he or she had reasonable grounds to believe that the person to whom the charge relates was 20 years or over.
+(3) It is a defence to a charge under subsection (2) if the defendant proves that the defendant had reasonable grounds to believe that the person to whom the charge relates was 20 years or over.
 
-(4) Without limiting subsection (3), reasonable grounds exist for the purposes of that subsection if the defendant proves that he or she had sighted an evidence of age document of the person to whom the charge relates, indicating that the person was 20 years or over.
+(4) Without limiting subsection (3), reasonable grounds exist for the purposes of that subsection if the defendant proves that the defendant had sighted an evidence of age document of the person to whom the charge relates, indicating that the person was 20 years or over.
 
 (5) Every person who commits an offence—
 
@@ -6224,6 +7012,8 @@ The transfers under [section 298](#DLM210228)—
 
 <details><summary>Amendment history</summary>
 
+- Section 303(3): amended, on 3 March 2015, by [section 97](../2015/3-gambling-amendment-act-2015.md#DLM1170735) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 303(4): amended, on 3 March 2015, by [section 97](../2015/3-gambling-amendment-act-2015.md#DLM1170735) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 303(5)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 303(5)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -6317,18 +7107,23 @@ If a person is convicted under [section 301(1)](#DLM210235) or [section 302(1)](
 
 (2) The policy must include any procedures prescribed by regulations made under [section 316](#DLM210253).
 
-(3) The holder of a class 4 venue licence or casino operator’s licence must display a notice in the gambling area of the class 4 or casino venue advising customers—
+(3) The venue manager or the holder of a casino operator’s licence must display a notice in the gambling area of the class 4 or casino venue advising customers—
 
 - (a) that the venue has a policy for identifying problem gamblers; and
 - (b) that a copy of the policy will be made available on request.
 
-(4) The persons required by subsection (1) to develop a policy for identifying problem gamblers must take all reasonable steps to use that policy to identify actual or potential problem gamblers.
+(4) A venue manager or the holder of a casino operator’s licence, or a person acting on behalf of either of those persons, must take all reasonable steps to ensure that the policy is used to identify actual or potential problem gamblers.
 
 (5) A venue manager, or holder of a casino operator’s licence, who contravenes subsection (3) commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
+(6) A venue manager or the holder of a casino operator’s licence, or a person acting on behalf of either of those persons, who contravenes subsection (4) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
 <details><summary>Amendment history</summary>
 
+- Section 308(3): amended, on 3 March 2015, by [section 98(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170688) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 308(4): replaced, on 3 March 2015, by [section 98(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170688) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 308(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 308(6): inserted, on 3 March 2015, by [section 98(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170688) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
 
@@ -6336,16 +7131,40 @@ If a person is convicted under [section 301(1)](#DLM210235) or [section 302(1)](
 
 #### 309 Exclusion order may be issued to problem gambler identified under section 308
 
-(1) The venue manager or the holder of a casino operator’s licence, or a person acting on behalf of either of those persons, must, after identifying a person under [section 308(4)](#DLM210244) who he or she has reasonable grounds to believe is a problem gambler, approach the person and offer information or advice to the person about problem gambling.
+(1) The venue manager or the holder of a casino operator’s licence, or a person acting on behalf of either of those persons, must, after identifying a person under [section 308(4)](#DLM210244) who he, she, or it has reasonable grounds to believe is a problem gambler, approach the person and offer information or advice to the person about problem gambling.
 
 (2) The information or advice offered under subsection (1) must include a description of—
 
 - (a) the self-exclusion procedure available under [section 310](#DLM210246); and
 - (b) any procedures prescribed by regulations made under [section 316](#DLM210253).
 
-(3) A venue manager or the holder of a casino operator’s licence may, after offering advice or information to a person under subsection (1), issue an exclusion order to the person that prohibits the person from entering the gambling area of the class 4 venue or casino venue (as the case may be) for a period of up to 2 years.
+(3) A venue manager or the holder of a casino operator’s licence, or a person acting on behalf of either of those persons, may, after offering advice or information to a person under subsection (1), issue an exclusion order to the person that prohibits the person from entering the gambling area of the class 4 venue or casino venue (as the case may be) for a period of up to 2 years.
 
-(4) If an exclusion order is issued under this section, the venue manager or holder of the casino operator’s licence may require the person to whom it is issued, as a condition of re-entry, to participate, during the period of exclusion, in a procedure prescribed by regulations made under [section 316(1)(e)](#DLM210253).
+(4) If an exclusion order is issued under this section, the venue manager or holder of the casino operator’s licence, or a person acting on behalf of either of those persons, may require the person to whom it is issued, as a condition of re-entry, to participate, during the period of exclusion, in a procedure prescribed by regulations made under [section 316(1)(e)](#DLM210253).
+
+<details><summary>Amendment history</summary>
+
+- Section 309(1): amended, on 3 March 2015, by [section 99(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170737) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 309(3): amended, on 3 March 2015, by [section 99(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170737) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 309(4): amended, on 3 March 2015, by [section 99(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170737) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
+<a id="DLM6400239"></a>
+
+#### 309A Duty to assist problem gambler if ongoing concern exists
+
+A venue manager or the holder of a casino operator’s licence, or a person acting on behalf of either of those persons, must take all reasonable steps to assist a person including, if appropriate, issuing the person with an exclusion order under [section 309(3)](#DLM210245) if—
+
+- (a) the venue manager or the holder of the casino operator’s licence, or a person acting on behalf of either of those persons, has already approached the person and provided information or advice to the person about problem gambling under [section 309(1)](#DLM210245); and
+- (b) the person has not requested that he or she be issued with an exclusion order under [section 310(1)](#DLM210246) (which relates to the exclusion of a self-identified problem gambler); and
+- (c) the person’s ongoing gambling or other behaviour at the venue means that the venue manager or the holder of the casino operator’s licence, or a person acting on behalf of either of those persons, still has reasonable grounds to believe that the person is a problem gambler.
+
+<details><summary>Amendment history</summary>
+
+- Section 309A: inserted, on 3 March 2015, by [section 100](../2015/3-gambling-amendment-act-2015.md#DLM1170738) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM210246"></a>
 
@@ -6353,10 +7172,27 @@ If a person is convicted under [section 301(1)](#DLM210235) or [section 302(1)](
 
 (1) A venue manager or the holder of a casino operator’s licence, or a person acting on behalf of either of those persons, must, promptly after being requested, issue an exclusion order to a person that prohibits the person from entering the gambling area of the class 4 venue or casino venue (as the case may be) for a period of up to 2 years if the person—
 
-- (a) has identified himself or herself to the venue manager or the holder of a casino operator’s licence as being a problem gambler; and
-- (b) has requested that the venue manager or the holder of a casino operator’s licence prohibit the person from entering the venue concerned.
+- (a) has identified himself or herself to the venue manager or the holder of a casino operator’s licence, or a person acting on behalf of either of those persons, as being a problem gambler; and
+- (b) has requested that the venue manager or the holder of a casino operator’s licence, or a person acting on behalf of either of those persons, prohibit the person from entering the gambling area of the venue concerned.
 
-(2) A venue manager or the holder of a casino operator’s licence may require a person to whom an exclusion order is issued, as a condition of re-entry, to participate, during the period of exclusion, in a procedure prescribed by regulations made under [section 316(1)(e)](#DLM210253).
+(1A) A venue manager or the holder of a casino operator’s licence, or a person acting on behalf of either of those persons, may refuse to issue an exclusion order under subsection (1) if—
+
+- (a) the person requesting the order fails or refuses to comply with a request to—
+  - (i) provide the person’s name and date of birth; and
+  - (ii) either provide a recent photograph of the person or consent to a photograph of him or her being taken; or
+- (b) the quality of the photograph referred to in paragraph (a)(ii) is such that the person cannot be readily identified.
+
+(2) A venue manager or the holder of a casino operator’s licence, or a person acting on behalf of either of those persons, may require a person to whom an exclusion order is issued, as a condition of re-entry, to participate, during the period of exclusion, in a procedure prescribed by regulations made under [section 316(1)(e)](#DLM210253).
+
+<details><summary>Amendment history</summary>
+
+- Section 310(1)(a): amended, on 3 March 2015, by [section 101(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170740) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 310(1)(b): amended, on 3 March 2015, by [section 101(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170740) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 310(1)(b): amended, on 3 March 2015, by [section 101(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170740) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 310(1A): inserted, on 3 March 2015, by [section 101(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170740) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 310(2): amended, on 3 March 2015, by [section 101(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170740) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM210247"></a>
 
@@ -6378,25 +7214,51 @@ If a person is convicted under [section 301(1)](#DLM210235) or [section 302(1)](
 
 (1) Every person commits an offence who enters the gambling area of a class 4 venue or casino venue—
 
-- (a) in breach of an exclusion order issued under [section 309(3)](#DLM210245) or [section 310(1)](#DLM210246); or
-- (b) in breach of a condition of re-entry imposed under [section 309(4)](#DLM210245) or [section 310(2)](#DLM210246).
+- (a) in breach of an exclusion order issued under [section 309(3)](#DLM210245) or [310(1)](#DLM210246); or
+- (b) in breach of a condition of re-entry imposed under [section 309(4)](#DLM210245) or [310(2)](#DLM210246).
 
-(2) Every venue manager, or holder of a casino operator’s licence, commits an offence who, after having received a request under [section 310(1)](#DLM210246), knowingly fails to issue an exclusion order to a self-identified problem gambler.
+(2) Every venue manager or the holder of a casino operator’s licence, or a person acting on behalf of either of those persons, commits an offence who, after having received a request under [section 310(1)](#DLM210246) that includes the information specified in section 310(1A), fails to issue an exclusion order to a self-identified problem gambler.
 
-(3) Every venue manager, or holder of a casino operator’s licence, or person acting on behalf of either of those persons, commits an offence who knowingly allows a person to enter the gambling area of a class 4 venue or casino venue, or knowingly fails to remove a person who has entered those areas,—
+(3) Every venue manager or the holder of a casino operator’s licence, or a person acting on behalf of either of those persons, commits an offence who—
 
-- (a) in breach of an exclusion order issued under [section 310(1)](#DLM210246); or
-- (b) in breach of a condition of re-entry imposed under [section 310(2)](#DLM210246).
+- (a) allows a person who is subject to an exclusion order under [section 310(1)](#DLM210246) to enter the gambling area of a class 4 venue or casino venue; or
+- (b) fails to remove a person who has entered those areas—
+  - (i) in breach of an exclusion order issued under [section 310(1)](#DLM210246); or
+  - (ii) in breach of a condition of re-entry imposed under [section 310(2)](#DLM210246).
 
-(4) Every person who commits an offence—
+(4) It is a defence to a charge under subsection (3) if the defendant proves that—
+
+- (a) there were procedures in place at the venue to prevent a person subject to an exclusion order issued under [section 310(1)](#DLM210246) from entering, or remaining in, the gambling area of the class 4 venue or casino venue; and
+- (b) the defendant had reasonable grounds to believe that those procedures would be effective in preventing a person subject to an exclusion order issued under [section 310(1)](#DLM210246) from entering, or remaining in, the gambling area of the class 4 venue or casino venue; and
+- (c) despite the breach of subsection (3), the defendant took all reasonable steps to ensure that those procedures were complied with.
+
+(5) Every person who commits an offence—
 
 - (a) against subsection (1) is liable on conviction to a fine not exceeding $500:
-- (b) against subsection (2) or subsection (3) is liable on conviction to a fine not exceeding $10,000.
+- (b) against subsection (2) or (3) is liable on conviction to a fine not exceeding $5,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 312(4)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 312(4)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 312: replaced, on 3 March 2015, by [section 102](../2015/3-gambling-amendment-act-2015.md#DLM1170741) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
+<a id="DLM6400261"></a>
+
+#### 312A Duty to keep record of excluded persons
+
+Every holder of a class 4 venue licence or casino operator’s licence must,—
+
+- (a) in relation to each person excluded from the class 4 venue or casino venue (as the case may be), keep a record of—
+  - (i) the person’s name and date of birth (if provided); and
+  - (ii) whether the person was excluded from the venue under [section 309](#DLM210245) or [310](#DLM210246); and
+  - (iii) the date on which the exclusion order was issued and the date of its expiry; and
+  - (iv) any conditions imposed on the person’s re-entry to the venue; and
+- (b) provide the person's initials and date of birth and the information referred to in paragraph (a)(ii) to (iv) to the Secretary if requested to do so by the Secretary.
+
+<details><summary>Amendment history</summary>
+
+- Section 312A: inserted, on 3 March 2015, by [section 103](../2015/3-gambling-amendment-act-2015.md#DLM1170743) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
 
@@ -6412,18 +7274,22 @@ If a person is convicted under [section 301(1)](#DLM210235) or [section 302(1)](
 
 - (a) prescribing the maximum stake that may be placed in gambling authorised by this Act:
 - (b) prescribing the maximum prize limit for gambling authorised by this Act:
+- (ba) restricting or prohibiting inducements to gamble:
 - (c) prescribing requirements for the design, layout, and furnishing of a class 4 venue or casino venue:
 - (d) declaring a venue or class of venue as suitable or unsuitable to be a class 4 venue:
-- (e) regulating the intensity of gambling that may be conducted at a specified venue, including—
+- (e) regulating the intensity of gambling, including—
   - (i) the frequency at which successive games may be played or successive bets may be placed:
   - (ii) the concentration of gambling positions at a venue, for example, the number and spacing of gaming machines or gaming tables, and the number of seats at those machines or tables:
-  - (iii) the kinds or frequency of messages that must be displayed to gamblers during a playing session, for example, the duration of the session, losses during the session, reminders about the desirability of breaks in the session, warnings about problem gambling and advice about sources of assistance for problem gambling:
-- (f) prescribing the information or messages that gambling operators must provide to persons about particular forms of gambling or classes of gambling:
-- (g) prescribing codes requiring the advertising of any form of gambling, or of gambling venues, to be responsible:
+  - (iii) the kinds or frequency of information or messages that must be displayed to gamblers during a playing session, for example, the duration of the session, losses during the session, reminders about the desirability of breaks in the session, warnings about problem gambling and advice about sources of assistance for problem gambling:
+- (ea) regulating the transfer of money to a gaming machine:
+- (f) prescribing the information or messages that gambling operators must provide:
+- (g) restricting or prohibiting the advertising of gambling, gambling delivery mechanisms, gambling venues, gambling prizes, or any other thing related to gambling, or prescribing codes requiring such advertising to be responsible:
 - (h) requiring gambling operators to provide problem gambling awareness training for employees involved in supervising gambling:
+- (ha) specifying minimum standards or content for problem gambling awareness training:
 - (i) prescribing systems or processes ancillary to gambling, including—
   - (i) the method of paying prizes:
   - (ii) the availability of automatic teller machines at a venue:
+  - (iia) the availability of EFTPOS devices in close proximity to gambling equipment at a venue:
   - (iii) the disabling of a bank note acceptor device associated with a gaming machine at a venue:
 - (j) providing for any other matters related to harm prevention or minimisation that are contemplated by, or necessary for giving full effect to, this Act and its due administration.
 
@@ -6432,7 +7298,21 @@ If a person is convicted under [section 301(1)](#DLM210235) or [section 302(1)](
 - (a) to specified licence holders or classes of licence holder:
 - (b) to specified venues or classes of venue:
 - (c) to specified gambling equipment or classes of gambling equipment:
-- (d) to specified games or classes of games or specified classes of gambling.
+- (d) to any particular games, or classes of games, or categories, classes, or forms of gambling.
+
+<details><summary>Amendment history</summary>
+
+- Section 313(1)(ba): inserted, on 3 March 2015, by [section 104(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170745) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 313(1)(e): amended, on 3 March 2015, by [section 104(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170745) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 313(1)(e)(iii): amended, on 3 March 2015, by [section 104(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170745) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 313(1)(ea): inserted, on 3 March 2015, by [section 104(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170745) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 313(1)(f): amended, on 3 March 2015, by [section 104(5)](../2015/3-gambling-amendment-act-2015.md#DLM1170745) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 313(1)(g): replaced, on 3 March 2015, by [section 104(6)](../2015/3-gambling-amendment-act-2015.md#DLM1170745) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 313(1)(ha): inserted, on 3 March 2015, by [section 104(7)](../2015/3-gambling-amendment-act-2015.md#DLM1170745) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 313(1)(i)(iia): inserted, on 3 March 2015, by [section 104(8)](../2015/3-gambling-amendment-act-2015.md#DLM1170745) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 313(2)(d): replaced, on 3 March 2015, by [section 104(9)](../2015/3-gambling-amendment-act-2015.md#DLM1170745) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM210251"></a>
 
@@ -6480,18 +7360,25 @@ If a person is convicted under [section 301(1)](#DLM210235) or [section 302(1)](
 
 (1) The Governor-General may, by Order in Council, make regulations—
 
-- (a) prescribing 1 or more procedures to enable the holder of a class 4 operator’s licence or a casino operator’s licence to identify problem gamblers (including the sources of information that may be considered or sought to assist in identifying problem gamblers):
+- (a) prescribing 1 or more procedures to enable a venue manager, the holder of a class 4 operator’s licence or the holder of a casino operator’s licence, or a person acting on behalf of any of those persons, to identify problem gamblers (including the sources of information that must or may be considered or sought to assist in identifying problem gamblers):
 - (b) prescribing procedures for prohibiting identified problem gamblers from entering the gambling area of a class 4 venue or casino venue:
 - (c) prescribing procedures for removing a person who a venue manager or the holder of a casino operator’s licence has reasonable grounds to believe is a problem gambler:
 - (d) ensuring that access to the gambling area of class 4 venues and casino venues by identified problem gamblers is restricted:
 - (e) prescribing 1 or more procedures that must be completed by a problem gambler as a condition of re-entry to the gambling area of a class 4 venue or casino venue.
 
-(2) Regulations made under subsection (1) must—
+(2) Regulations made under subsection (1) may—
 
 - (a) specify the grounds on which a person may be identified as a problem gambler:
 - (b) set out the steps to be taken to identify a person as a problem gambler:
 - (c) prescribe the persons (including the qualifications of those persons) who are authorised to perform specific functions in relation to identifying and excluding problem gamblers:
 - (d) set out the rights, including the rights of appeal against specified decisions, of a person who is subject to the procedure.
+
+<details><summary>Amendment history</summary>
+
+- Section 316(1)(a): replaced, on 3 March 2015, by [section 105(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170746) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 316(2): amended, on 3 March 2015, by [section 105(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170746) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM210254"></a>
 
@@ -6520,7 +7407,7 @@ If a person is convicted under [section 301(1)](#DLM210235) or [section 302(1)](
 - (b) prepare a strategy in draft; and
 - (c) develop costings for the draft strategy; and
 - (d) in the case of the initial levy period, estimate the costs of the department that has responsibility for the integrated problem gambling strategy during the transition to the strategy in the period before the introduction of the initial levy; and
-- (e) take into account any under-recovery or over-recovery of levy in the previous levy period; and
+- (e) take into account any under-recovery or over-recovery of levy (gambling sector by gambling sector) in previous levy periods; and
 - (f) estimate annual funding requirements for the strategy for a 3-year period; and
 - (g) estimate, using the formula set out in [section 320](#DLM210258), levy rates for each gambling sector liable to pay the levy; and
 - (h) consult on the matters outlined in paragraphs (a) to (g) with—
@@ -6547,6 +7434,12 @@ If a person is convicted under [section 301(1)](#DLM210235) or [section 302(1)](
 (5) Within 10 working days of the meeting convened under subsection (3), the Gambling Commission must submit a report to the responsible Ministers making recommendations on the total annual amount of the problem gambling levy for the relevant 3-year period and the levy rate for each gambling sector or each gambling operator or each class of gambling operator that is subject to the levy.
 
 (6) To avoid doubt, the Gambling Commission may engage an expert under subsection (3) in any area that it considers relevant (for example, facilitation or mediation).
+
+<details><summary>Amendment history</summary>
+
+- Section 318(1)(e): replaced, on 3 March 2015, by [section 106](../2015/3-gambling-amendment-act-2015.md#DLM1170747) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM210257"></a>
 
@@ -6583,7 +7476,7 @@ If a person is convicted under [section 301(1)](#DLM210235) or [section 302(1)](
 
 |  |  |
 | --- | --- |
-| levy rate = | (((A × W1) + (B × W2)) × C) |
+| levy rate = | (((A × W1) + (B × W2)) × C) ± R |
 | D |  |
 
 where—
@@ -6596,24 +7489,23 @@ where—
 
 *D* is the forecast player expenditure in a sector for the period during which the levy is payable
 
+*R* is the estimated under-recovery or over-recovery of levy from a sector in previous levy periods
+
 *W1 and W2* are weights, the sum of which is 1.
 
-(3) In calculating the levy rate under subsection (2),—
+(3) In this section,—
 
-- (a) **player expenditure**, in amount A,—
+- (a) **player expenditure**,—
   - (i) for the New Zealand Racing Board, has the same meaning as betting profits in [section 4(2) and (3)](../1971/34-gaming-duties-act-1971.md#DLM398784) of the Gaming Duties Act 1971; and
-  - (ii) for a gaming machine operator (including the New Zealand Racing Board), has the same meaning as gaming machine profits in [section 12B](../1971/34-gaming-duties-act-1971.md#DLM399031) of the Gaming Duties Act 1971; and
+  - (ii) for a gaming machine operator (including the New Zealand Racing Board), has the same meaning as gaming machine profits in [section 104(5)](#DLM208664); and
   - (iii) for a casino operator, has the same meaning as casino win in [section 12M](../1971/34-gaming-duties-act-1971.md#DLM399201) of the Gaming Duties Act 1971; and
   - (iv) for the Lotteries Commission, means turnover less prizes paid and payable:
 - (b) the proposed amounts of A and B, and the periods to which they apply, must take into account the latest, most reliable, and most appropriate sources of information from—
-  - (i) the Inland Revenue Department on expenditure; and
+  - (i) the Inland Revenue Department or the department responsible for the administration of this Act on expenditure; and
   - (ii) the department responsible for the integrated problem gambling strategy on customer presentations to problem gambling services:
-- (c) the proposed amount of C must take into account—
-  - (i) the approximate cost to Government of the integrated problem gambling strategy in the 3-year period for which the levy is payable; and
-  - (ii) in the case of the initial levy period, the estimated costs of the department that has responsibility for the integrated problem gambling strategy during the transition to the strategy in the period before the introduction of the initial levy; and
-  - (iii) any under-recovery or over-recovery of levy in the previous period:
+- (c) the proposed amount of C must take into account the approximate cost to Government of the integrated problem gambling strategy in the 3-year period for which the levy is payable:
 - (d) the proposed amount of D must take into account—
-  - (i) the latest, most reliable, and most appropriate sources of information on past expenditure available from the Inland Revenue Department; and
+  - (i) the latest, most reliable, and most appropriate sources of information on past expenditure available from the Inland Revenue Department or the department responsible for the administration of this Act; and
   - (ii) advice from the Secretary on an appropriate forecasting method:
 - (e) the values of W1 and W2 must be specified in the regulations.
 
@@ -6624,24 +7516,47 @@ where—
 - (a) the amount of player expenditure may be for less than a year (for example, a week, a month, or a quarter); and
 - (b) the levy may be calculated and collected at intervals of less than a year (for example weekly, monthly, or quarterly).
 
+<details><summary>Amendment history</summary>
+
+- Section 320(2) formula: amended, on 3 March 2015, by [section 107(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170748) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 320(2) formula item R: inserted, on 3 March 2015, by [section 107(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170748) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 320(3): amended, on 3 March 2015, by [section 107(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170748) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 320(3)(a): amended, on 3 March 2015, by [section 107(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170748) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 320(3)(a)(ii): amended, on 3 March 2015, by [section 107(5)](../2015/3-gambling-amendment-act-2015.md#DLM1170748) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 320(3)(b)(i): amended, on 3 March 2015, by [section 107(6)](../2015/3-gambling-amendment-act-2015.md#DLM1170748) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 320(3)(c): replaced, on 3 March 2015, by [section 107(7)](../2015/3-gambling-amendment-act-2015.md#DLM1170748) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 320(3)(d)(i): amended, on 3 March 2015, by [section 107(8)](../2015/3-gambling-amendment-act-2015.md#DLM1170748) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
+<a id="DLM6401009"></a>
+
+#### 320A Levy may be calculated for period of less than 3 years
+
+(1) [Sections 319](#DLM210257) and [320](#DLM210258) authorise (but do not require) the calculation of the levy on the basis that—
+
+- (a) it will be payable only for a period that commences part-way through the 3-year period to which it relates; but
+- (b) it is set at a rate sufficient to recover the full cost of the integrated problem gambling strategy for the whole of that 3-year period.
+
+(2) Subsection (1) is for the avoidance of doubt.
+
+<details><summary>Amendment history</summary>
+
+- Section 320A: inserted, on 3 March 2015, by [section 108](../2015/3-gambling-amendment-act-2015.md#DLM6174137) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
 <a id="DLM210265"></a>
 
 #### 321 Initial levy
 
-(1) For the first levy period the levy is payable by the following gambling operators:
+<details><summary>Amendment history</summary>
 
-- (a) the New Zealand Racing Board:
-- (b) a gaming machine operator, which (for this purpose) has the same meaning as in [section 12B](../1971/34-gaming-duties-act-1971.md#DLM399031) of the Gaming Duties Act 1971:
-- (c) a casino operator which (for this purpose) has the same meaning as in [section 12M](../1971/34-gaming-duties-act-1971.md#DLM399201) of the Gaming Duties Act 1971:
-- (d) the Lotteries Commission.
+- Section 321: repealed, on 3 March 2015, by [section 109](../2015/3-gambling-amendment-act-2015.md#DLM1170749) of the Gambling Amendment Act 2015 (2015 No 3).
 
-(2) To avoid doubt, [sections 319](#DLM210257) and [320](#DLM210258) authorise an initial levy—
+</details>
 
-- (a) that commences part-way through a financial year; and
-- (b) that is set at a rate sufficient to recover the full cost of an integrated problem gambling strategy for—
-  - (i) that financial year; and
-  - (ii) each of the other 2 years in the relevant 3-year period; and
-  - (iii) in the case of the initial levy period, the full costs of the transition to the strategy incurred in the period before the introduction of the initial levy.
+*\[Repealed\]*
 
 <a id="DLM210266"></a>
 
@@ -6669,20 +7584,13 @@ The department responsible for the integrated problem gambling strategy must rep
 
 #### 325 Problem gambling committee
 
-(1) In this section, the **problem gambling committee** means the body that was approved under section 116ZJ of the Gaming and Lotteries Act 1977.
+<details><summary>Amendment history</summary>
 
-(2) The problem gambling committee must prepare and provide the following documents to the Minister, within 3 months after the expiry of its last financial year or within a longer period if the Minister allows:
+- Section 325: repealed, on 3 March 2015, by [section 110](../2015/3-gambling-amendment-act-2015.md#DLM1170750) of the Gambling Amendment Act 2015 (2015 No 3).
 
-- (a) a report on the meetings and activities of the committee during that financial year or longer period; and
-- (b) a copy of the committee’s audited accounts for the committee’s final year or, if the committee’s final accounts span a longer period, that longer period.
+</details>
 
-(3) The Minister must present the report and audited accounts to the House of Representatives as soon as practicable after the Minister receives them.
-
-(4) The problem gambling committee may agree with the department responsible for the integrated problem gambling strategy to transfer its assets, property, rights, and liabilities to that department, or may authorise that department to act on its behalf in providing any goods or services, or in managing assets or liabilities.
-
-(5) No gift duty is payable on any gift made under an agreement referred to in subsection (4).
-
-(6) Transfer of the kind referred to in subsection (4) is not a supply of goods or services for the purposes of goods and services tax.
+*\[Repealed\]*
 
 <a id="DLM210271"></a>
 
@@ -6700,6 +7608,43 @@ The department responsible for the integrated problem gambling strategy must rep
 - (b) if the Secretary has declared under subsection (1) that gambling equipment must be approved by the Secretary as complying with minimum standards, that such an approval has been granted.
 
 (3) The Secretary may require a society or the holder of a casino operator’s licence to provide the Secretary with written confirmation from a specified body that a particular item or model of gambling equipment complies with relevant minimum standards.
+
+<a id="DLM6401015"></a>
+
+#### 326A Temporary operation of gambling equipment for research or evaluation purposes
+
+(1) Despite [section 326](#DLM210272), the Secretary may, by notice in the *Gazette*, declare that any gambling equipment may be temporarily operated at a class 4 venue or casino venue without complying with minimum standards if—
+
+- (a) the operation of the gambling equipment is primarily for research or evaluation purposes for the purpose of this Act; and
+- (b) the methodology of the research or evaluation proposal is approved by the department responsible for the integrated problem gambling strategy; and
+- (c) the gambling equipment used for the research or evaluation purposes is to be operated for no longer than 12 months; and
+- (d) the operation of the gambling equipment complies with all other relevant requirements of this Act.
+
+(2) A declaration made under subsection (1) must include the following information and conditions:
+
+- (a) the purpose of the research or evaluation; and
+- (b) the commencement and expiry date of the research or evaluation; and
+- (c) the name of the gambling operator who will conduct the gambling at the venue at which the research or evaluation will take place; and
+- (d) the address and a description of the venue at which the gambling will be conducted; and
+- (e) details of the gambling equipment that may be operated at the venue for the research or evaluation purposes; and
+- (f) any other conditions that the Secretary thinks fit, including conditions relating to—
+  - (i) the management of the research or evaluation:
+  - (ii) the ownership of the data generated by the research or evaluation:
+  - (iii) the management of the gambling that will be conducted, including records that must be kept and reporting requirements:
+  - (iv) the need to minimise the possibility of problem gambling while conducting the research or evaluation:
+  - (v) the need to encourage responsible gambling while conducting the research or evaluation:
+  - (vi) the areas within a venue that are the only areas permitted for operating gambling equipment in conducting the research or evaluation; and
+- (g) any other conditions consistent with this Act that the Secretary considers will promote or ensure compliance with this Act.
+
+(3) The Secretary may revoke an approval given under subsection (1) at any time during the conduct of the research or evaluation.
+
+(4) The Secretary may consider a request from any person to make a declaration under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 326A: inserted, on 3 March 2015, by [section 111](../2015/3-gambling-amendment-act-2015.md#DLM1170751) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM210273"></a>
 
@@ -6793,12 +7738,19 @@ A gambling inspector must ensure, to the extent that is reasonably practicable, 
 
 - (a) inspecting, monitoring, and auditing, to the extent that is necessary, the conduct of gambling (including inspecting gambling equipment):
 - (b) inspecting, monitoring, and auditing, to the extent that is necessary, the counting of money and chips:
-- (c) conducting compliance audits of all aspects of the operations of societies, businesses operating at class 4 venues, and grant recipients, to the extent that is necessary to determine compliance with this Act:
-- (d) detecting, investigating, and prosecuting offences against this Act and crimes involving dishonesty that involve or relate to gambling, whether committed by a licensed gambling operator or any other person:
+- (c) conducting compliance audits of all aspects of the operations of gambling operators, businesses operating at class 4 venues, and grant recipients, to the extent that is necessary to determine compliance with this Act:
+- (d) detecting, investigating, and prosecuting offences against this Act and crimes involving dishonesty that involve or relate to gambling or conducting gambling, whether committed by a licensed gambling operator or any other person:
 - (e) liaising and co-operating with other enforcement agencies:
 - (f) investigating complaints from members of the public about the conduct of gambling:
 - (g) reporting to the Gambling Commission on any matter requested by the Gambling Commission:
 - (h) reporting to the Secretary on any matters relating to the gambling inspector’s functions.
+
+<details><summary>Amendment history</summary>
+
+- Section 332(c): amended, on 3 March 2015, by [section 112(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170753) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 332(d): amended, on 3 March 2015, by [section 112(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170753) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM210281"></a>
 
@@ -6809,11 +7761,17 @@ A gambling inspector must ensure, to the extent that is reasonably practicable, 
 - (a) to provide to the inspector, within the time and in the manner specified in the notice, any information or class of information specified in the notice; or
 - (b) to produce to the inspector, or to any person specified in the notice as acting on behalf of the inspector, any document or class of documents specified in the notice.
 
-(2) A person required to provide information under subsection (1) must provide the information as promptly as is reasonable in the circumstances.
+(2) A person required to provide information or documents under subsection (1) must provide the information or documents as promptly as is reasonable in the circumstances.
 
 (3) A person (other than a licence holder) is not required to provide any information, or to produce any documents, if the supply of the information or documents would or could tend to incriminate the person.
 
 (4) Before the inspector requires a person (other than a licence holder) to provide any information, or to produce any documents, the person must be informed of the right specified in subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 333(2): amended, on 3 March 2015, by [section 113](../2015/3-gambling-amendment-act-2015.md#DLM1170754) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM210282"></a>
 
@@ -6822,7 +7780,7 @@ A gambling inspector must ensure, to the extent that is reasonably practicable, 
 (1) A gambling inspector may, for the purpose of carrying out his or her functions, enter, at all reasonable times, and remain at a place (not being a private residence)—
 
 - (a) to which a venue licence applies, or at which a gambling inspector has reasonable grounds to believe that gambling has been, or is being, conducted; or
-- (b) where the holder, or the former holder, of an operator’s licence or a licensed promoter’s licence has a registered office or keeps records that relate to the operation of gambling by the holder, or former holder, of the licence.
+- (b) where the holder, or the former holder, of an operator’s licence or a licensed promoter’s licence has a registered office or keeps records that relate to the conduct of gambling by the holder, or former holder, of the licence.
 
 (2) A gambling inspector must not enter a place under subsection (1) at any time that the place is not open to the public unless—
 
@@ -6831,7 +7789,7 @@ A gambling inspector must ensure, to the extent that is reasonably practicable, 
 
 (3) During an inspection, a gambling inspector may—
 
-- (a) require the production of, and examine, any books, accounts, records, tickets, or other documents (including electronic records or documents), or machine or equipment that relates to, or is used in, gambling; and
+- (a) require the production of, and examine, any books, accounts, records, tickets, or other documents (including electronic records or documents), or machine or equipment that relates to, or is used in, gambling or the conduct of gambling; and
 - (b) inspect any gambling equipment found on the premises to ensure that it conforms with minimum standards as required by [section 326](#DLM210272); and
 - (c) disable and seal any gambling equipment that the gambling inspector has reasonable grounds to believe does not conform with minimum standards, is faulty, or has been tampered with; and
 - (d) demand from the occupier of the place any other information that the gambling inspector may reasonably require for the purpose of the inspection; and
@@ -6844,6 +7802,13 @@ A gambling inspector must ensure, to the extent that is reasonably practicable, 
 (6) Before an inspector requires a person (other than a licence holder) to answer a question, the person must be informed of the right specified in subsection (5).
 
 1977 No 84 s 135; 1990 No 62 s 86
+
+<details><summary>Amendment history</summary>
+
+- Section 334(1)(b): amended, on 3 March 2015, by [section 114(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170755) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 334(3)(a): amended, on 3 March 2015, by [section 114(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170755) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM210283"></a>
 
@@ -6885,12 +7850,13 @@ A gambling inspector must ensure, to the extent that is reasonably practicable, 
 (6) In this section, **offence** means—
 
 - (a) an offence against this Act; or
-- (b) a crime involving dishonesty that involves or relates to gambling.
+- (b) a crime involving dishonesty that involves or relates to gambling or the conduct of gambling.
 
 <details><summary>Amendment history</summary>
 
 - Section 336(3): replaced, on 1 October 2012, by [section 254(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136991) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 336(5): repealed, on 1 October 2012, by [section 254(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2136991) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 336(6)(b): amended, on 3 March 2015, by [section 115](../2015/3-gambling-amendment-act-2015.md#DLM1170756) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
 
@@ -6954,7 +7920,7 @@ Every constable—
 (4) In this section and [section 344](#DLM210295), **offence** means—
 
 - (a) an offence against this Act; or
-- (b) a crime involving dishonesty that involves or relates to gambling.
+- (b) a crime involving dishonesty that involves or relates to gambling or the conduct of gambling.
 
 1977 No 84 s 117
 
@@ -6967,6 +7933,7 @@ Every constable—
 - Section 340(3A): inserted, on 1 October 2012, by [section 254(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2136991) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 340(3B): inserted, on 1 October 2012, by [section 254(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2136991) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 340(4): amended, on 1 October 2012, by [section 254(10)](../2012/24-search-and-surveillance-act-2012.md#DLM2136991) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 340(4)(b): amended, on 3 March 2015, by [section 116](../2015/3-gambling-amendment-act-2015.md#DLM1170757) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
 
@@ -7315,13 +8282,15 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 - (a) prescribing infringement offences for the breach of any regulations or game rules made under this Act:
 - (b) setting the infringement fee for infringement offences specified by or prescribed under this Act, which,—
-  - (i) in the case of a licence holder, may not exceed $50,000:
-  - (ii) in the case of an individual, may not exceed $10,000:
+  - (i) in the case of a licence holder, may not exceed $5,000:
+  - (ii) in the case of an individual, may not exceed $2,500:
 - (c) prescribing the forms that must be used for issuing an infringement notice.
 
 <details><summary>Amendment history</summary>
 
 - Section 360(b): amended, on 15 December 2005, by [section 10](../2005/104-gambling-amendment-act-no-2-2005.md#DLM361759) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 360(b)(i): amended, on 3 March 2015, by [section 117(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170758) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 360(b)(ii): amended, on 3 March 2015, by [section 117(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170758) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
 
@@ -7353,7 +8322,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 (1) The presence of a document or thing designed, adapted, or intended for use in bookmaking at a place is, in the absence of evidence to the contrary, sufficient proof—
 
 - (a) that the owner or occupier of the place was causing or permitting the place to be used for bookmaking in contravention of [section 19(1)](#DLM208243):
-- (b) that the owner and occupier was conducting bookmaking in contravention of [section 19(1)](#DLM208243).
+- (b) that the owner or occupier was conducting bookmaking in contravention of [section 19(1)](#DLM208243).
 
 (2) In proceedings for a bookmaking offence, it is not necessary for the prosecution to prove that a bet was made in the presence of a gambling inspector or constable.
 
@@ -7366,6 +8335,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 <details><summary>Amendment history</summary>
 
+- Section 362(1)(b): amended, on 3 March 2015, by [section 118](../2015/3-gambling-amendment-act-2015.md#DLM1170759) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 362(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -7435,6 +8405,19 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 (3) A person who is required by the Secretary to provide information under subsection (1) or subsection (2) must provide that information within 10 working days, or any longer time frame that the Secretary may allow.
 
+(4) For the purposes of this section, the Secretary—
+
+- (a) may specify the types of information that may be required under subsection (1) or (2); and
+- (b) may specify the manner and form in which that information must be collected and provided to the Secretary; and
+- (c) may require that information to be provided regularly, at specified intervals or in respect of specified periods; and
+- (d) must make any statistical information collated by the Secretary from that information available on the Department's Internet site, or in another electronic form that is easily accessible to the public, within a reasonable time after that information is collated.
+
+<details><summary>Amendment history</summary>
+
+- Section 365(4): inserted, on 3 March 2015, by [section 119](../2015/3-gambling-amendment-act-2015.md#DLM1328612) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
 <a id="DLM210726"></a>
 
 #### 366 Secretary may issue standard forms
@@ -7447,8 +8430,8 @@ The Secretary may issue standard forms for the purposes of this Act and must mak
 
 (1) The Secretary may make rules and amend or revoke rules made—
 
-- (a) for playing or participating in particular games, categories, classes, or forms of gambling; and
-- (b) for the systems, processes, information, and documentation to be associated with particular games, categories, classes, or forms of gambling.
+- (a) for playing or participating in particular games or classes of games, or categories, classes, or forms of gambling; and
+- (b) for the systems, processes, information, and documentation associated with particular games or classes of games, or categories, classes, or forms of gambling.
 
 (2) The Secretary must publish a notice in the *Gazette* containing the following information, as soon as reasonably practicable after making, amending, or revoking game rules under subsection (1):
 
@@ -7468,8 +8451,7 @@ The Secretary may issue standard forms for the purposes of this Act and must mak
 
 <details><summary>Amendment history</summary>
 
-- Section 367(1)(a): amended, on 15 December 2005, by [section 11](../2005/104-gambling-amendment-act-no-2-2005.md#DLM361760) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
-- Section 367(1)(b): amended, on 15 December 2005, by [section 11](../2005/104-gambling-amendment-act-no-2-2005.md#DLM361760) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 367(1): replaced, on 3 March 2015, by [section 120](../2015/3-gambling-amendment-act-2015.md#DLM1170760) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 367(7): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -7480,10 +8462,17 @@ The Secretary may issue standard forms for the purposes of this Act and must mak
 
 The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) declaring any act, behaviour, or transaction not to be gambling for the purposes of this Act:
-- (b) declaring any machine, device, or thing to be or not to be gambling equipment for the purposes of this Act:
+- (a) declaring any act, behaviour, or transaction, or type of act, behaviour, or transaction not to be gambling for the purposes of this Act:
+- (b) declaring any machine, device, or thing, or type of machine, device, or thing to be or not to be gambling equipment for the purposes of this Act:
 - (c) declaring any device, or type of device, to be or not to be a gaming machine for the purposes of this Act:
 - (d) declaring a form of gambling to be or not to be a New Zealand lottery.
+
+<details><summary>Amendment history</summary>
+
+- Section 368(a): amended, on 3 March 2015, by [section 121(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170761) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 368(b): amended, on 3 March 2015, by [section 121(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170761) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM210730"></a>
 
@@ -7530,6 +8519,23 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (e) the circumstances in which penalty for default in payment is payable or the payment of the whole or a part of those fees or charges may be remitted or waived:
 - (f) the manner in which the fees or charges are to be paid.
 
+<a id="DLM6401032"></a>
+
+#### 370A Regulations relating to offences
+
+The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+
+- (a) prescribing offences in respect of the contravention of any regulation or game rule made under this Act:
+- (b) prescribing the penalty for each offence under paragraph (a), which,—
+  - (i) in the case of a licence holder, must not exceed $10,000:
+  - (ii) in the case of an individual, must not exceed $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 370A: inserted, on 3 March 2015, by [section 122](../2015/3-gambling-amendment-act-2015.md#DLM1170762) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
 <a id="DLM210732"></a>
 
 #### 371 Other regulations
@@ -7539,7 +8545,9 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (a) prescribing systems for the management and operation of gambling and gambling equipment:
 - (b) auditing, reporting on, and monitoring persons who conduct or promote gambling:
 - (c) requiring specified persons to retain documents and information relating to gambling and gambling equipment:
-- (d) specifying the time frame within which, and the accounts into which, the profits from class 4 gambling must be banked:
+- (d) specifying the time frame within which, and the accounts into which, the profits from gambling must be banked:
+- (da) specifying the time frame within which, and the accounts from which, the costs incurred in conducting gambling must be met:
+- (db) specifying the time frame within which, and the accounts from which, funds must be applied to or distributed for authorised purposes:
 - (e) prescribing systems or processes to ensure compliance with this Act:
 - (f) prescribing classes of persons who are casino employees who require a certificate of approval:
 - (g) prohibiting junkets or specifying the terms on which the holder of a casino licence may associate with a junket organiser or may participate in a junket:
@@ -7551,13 +8559,22 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (a) to particular persons or classes of person:
 - (b) to a particular place or class of place:
 - (c) to particular gambling equipment or classes of gambling equipment:
-- (d) to particular games or classes of game.
+- (d) to particular games or classes of games, or categories, classes, or forms of gambling.
+
+<details><summary>Amendment history</summary>
+
+- Section 371(1)(d): amended, on 3 March 2015, by [section 123(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170764) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 371(1)(da): inserted, on 3 March 2015, by [section 123(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170764) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 371(1)(db): inserted, on 3 March 2015, by [section 123(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170764) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 371(2)(d): amended, on 3 March 2015, by [section 123(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170764) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM210733"></a>
 
 #### 372 Consultation before regulation
 
-(1) This section applies to regulations proposed to be made under [sections 17](#DLM208241), [21](#DLM208247), [114](#DLM208681), [116](#DLM208683), [172](#DLM209351), [219](#DLM209708), [301](#DLM210235), [313 to 316](#DLM210250), [327](#DLM210273), [360](#DLM210717), [367](#DLM210727), [368](#DLM210729), [370](#DLM210731), and [371](#DLM210732).
+(1) This section applies to regulations proposed to be made under [sections 17](#DLM208241), [21](#DLM208247), [86](#DLM208642), [114](#DLM208681), [116](#DLM208683), [172](#DLM209351), [219](#DLM209708), [301](#DLM210235), [313 to 316](#DLM210250), [327](#DLM210273), [360](#DLM210717), [367](#DLM210727), [368](#DLM210729), [370](#DLM210731), [370A](#DLM6401032), and [371](#DLM210732).
 
 (2) Before making regulations under those sections, the Minister must consult, or be satisfied that the Secretary has consulted, in accordance with subsections (3) and (4).
 
@@ -7571,11 +8588,24 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 (5) A failure to comply with this section does not affect the validity of regulations made.
 
+<details><summary>Amendment history</summary>
+
+- Section 372(1): amended, on 3 March 2015, by [section 124(a)](../2015/3-gambling-amendment-act-2015.md#DLM1170765) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 372(1): amended, on 3 March 2015, by [section 124(b)](../2015/3-gambling-amendment-act-2015.md#DLM1170765) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
 <a id="DLM210734"></a>
 
 #### 373 Amendments to Casino Control Act 1990 and Gaming and Lotteries Act 1977
 
-The Casino Control Act 1990 and the Gaming and Lotteries Act 1977 are amended in the manner set out in [Schedule 7](#DLM211295).
+<details><summary>Amendment history</summary>
+
+- Section 373: repealed, on 3 March 2015, by [section 125](../2015/3-gambling-amendment-act-2015.md#DLM1170767) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM210735"></a>
 
@@ -7608,9 +8638,15 @@ OIC
 - (b) all game rules made under section 63 of the Casino Control Act 1990 currently in force:
 - (c) all rules made by the New Zealand Lotteries Commission under section 90 of the Gaming and Lotteries Act 1977, except the rules specified in [section 375(2)](#DLM210736).
 
-(2) Until all of [subpart 4](#DLM208294) of Part 2 is in force, both the Gaming and Lotteries Act 1977 and those relevant parts of this Act in force apply to existing gaming machine licences.
+(2) *\[Repealed\]*
 
 (3) However, if there is any inconsistency between the provisions of this Act and any provisions of the Gaming and Lotteries Act 1977, this Act prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 376(2): repealed, on 3 March 2015, by [section 126](../2015/3-gambling-amendment-act-2015.md#DLM1170768) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM210738"></a>
 
@@ -8721,8 +9757,9 @@ The powers of a distribution committee are not affected by any vacancy in its me
 | [s 82](#DLM208637) | Certain information that must be displayed at class 4 venue | $2,500 |
 | [s 83](#DLM208638) | Obligation to provide information on disposal of gaming machines | $2,500 |
 | [s 84](#DLM208639) | Prohibition on certain gaming machines in class 4 venue | $5,000 |
-| [s 104](#DLM208664) | Requirement to bank gaming machine profits | $2,500 |
-| [s 105](#DLM208667) | Requirement to bank interest, investment return, etc, on gaming machine profits | $2,500 |
+| [s 104](#DLM208664) | Banking and other related requirements for gaming machine profits | $2,500 |
+| [s 105](#DLM208667) | Banking requirements for interest, investment return, etc, on gaming machine profits | $2,500 |
+| [s 105A](#DLM6400020) | Management of bank accounts for gaming machine profits | $2,500 |
 | [s 110](#DLM208677) | Publication requirements for corporate societies | $2,500 |
 | [s 117](#DLM208684) | Failure to provide information Secretary requires for investigation and audit | $2,500 |
 | [s 121](#DLM208690) | Casino branding | $5,000 |
@@ -8734,13 +9771,22 @@ The powers of a distribution committee are not affected by any vacancy in its me
 | [s 203(6)](#DLM209387) | Licensed promoter may only be employed by society as licensed promoter | $500 |
 | [s 213](#DLM209701) | Requirement of licensed promoter to render an account to a society | $1,000 |
 | [s 251(2)](#DLM209755) | Person other than broadcaster who publishes or broadcasts announced result of New Zealand lottery | $100 |
-| [s 267](#DLM209780) | Protection of name of Lotteries Commission | $2,500 |
-| [s 268](#DLM209781) | Protection of product names of Lotteries Commission | $2,500 |
+| [s 267(2)](#DLM209780) | Protection of name of Lotteries Commission | $2,500 |
+| [s 268(1)](#DLM209781) | Protection of product names of Lotteries Commission | $2,500 |
 | [s 301(1)](#DLM210235) | Restriction on purchasing a ticket in an instant game or similar game by person under 18 years | $500 |
 | [s 302(1)](#DLM210236) | Restriction on class 4 gambling by person under 18 years | $500 |
 | [s 303(1)](#DLM210237) | Restriction on casino gambling by person under 20 years | $500 |
 | [s 308(5)](#DLM210244) | Requirement to display notice of policy for identifying problem gamblers | $2,500 |
 | [s 312(1)](#DLM210248) | Breach of an exclusion order issued under [section 309](#DLM210245) or [section 310](#DLM210246) | $500 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: amended, on 3 March 2015, by [section 127(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170769) of the Gambling Amendment Act 2015 (2015 No 3).
+- Schedule 6: amended, on 3 March 2015, by [section 127(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170769) of the Gambling Amendment Act 2015 (2015 No 3).
+- Schedule 6: amended, on 3 March 2015, by [section 127(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170769) of the Gambling Amendment Act 2015 (2015 No 3).
+- Schedule 6: amended, on 3 March 2015, by [section 127(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170769) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
 
 <a id="DLM211295"></a>
 
@@ -8748,17 +9794,11 @@ The powers of a distribution committee are not affected by any vacancy in its me
 
 [s 373](#DLM210734)
 
-<a id="DLM1931502"></a>
+<details><summary>Amendment history</summary>
 
-#### Casino Control Act 1990 (1990 No 62)
+- Schedule 7: repealed, on 3 March 2015, by [section 128](../2015/3-gambling-amendment-act-2015.md#DLM1170771) of the Gambling Amendment Act 2015 (2015 No 3).
 
-*Amendment(s) incorporated in the Act(s)*.
-
-<a id="DLM1931504"></a>
-
-#### Gaming and Lotteries Act 1977 (1977 No 84)
-
-*Amendment(s) incorporated in the Act(s)*.
+</details>
 
 <a id="DLM211307"></a>
 
@@ -8916,8 +9956,6 @@ Insert, after [section 81(4)(e)](../1994/166-tax-administration-act-1994.md#DLM3
 >   - (i) which that officer is authorised by the Department to receive; and
 >   - (ii) which the Commissioner considers is not undesirable to disclose and is essential to enable that officer to carry out any duty lawfully conferred on the officer relating to the determination of the problem gambling levy rate:
 
-.
-
 Insert in [section 87(5)(a)(i)](../1994/166-tax-administration-act-1994.md#DLM353116), after the expression “(e),”, the expression “(ea),”.
 
 <a id="DLM1931533"></a>
@@ -8925,6 +9963,48 @@ Insert in [section 87(5)(a)(i)](../1994/166-tax-administration-act-1994.md#DLM35
 #### Trans-Tasman Mutual Recognition Act 1997 (1997 No 60)
 
 *Amendment(s) incorporated in the [Act(s)](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411389)*.
+
+**Gambling Amendment Act 2015**
+
+2015-03-02
+
+see section 2
+
+<a id="DLM6401054"></a>
+
+#### 1 Title
+
+This Act is the [Gambling Amendment Act 2015](../2015/3-gambling-amendment-act-2015.md#DLM1170600).
+
+<a id="DLM6401055"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="DLM6401056"></a>
+
+#### 3 Principal Act amended
+
+This Act amends the Gambling Act 2003.
+
+<a id="DLM6401060"></a>
+
+## Part 4 Repeals and other amendments
+
+### Transitional provisions
+
+<a id="DLM6401079"></a>
+
+#### 132 Notices under section 116(1)(b) to have prospective effect only
+
+A notice under section 116(1)(b) of the principal Act, as enacted by section 71 of this Act, does not apply in respect of any financial year of a corporate society that commenced before the commencement of this Act.
+
+<a id="DLM6401080"></a>
+
+#### 133 New definition of net proceeds to have prospective effect only
+
+The net proceeds of a corporate society in any financial year that commenced before the commencement of this Act must be determined as if section 5(10) had not been enacted.
 
 **Reprints notes**
 
@@ -8941,6 +10021,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Gambling Amendment Act 2015](../2015/3-gambling-amendment-act-2015.md#DLM1170600) (2015 No 3)
 
 Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375)
 
