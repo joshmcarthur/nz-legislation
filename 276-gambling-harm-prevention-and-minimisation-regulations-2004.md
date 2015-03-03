@@ -10,9 +10,9 @@ gazetted: "2004-09-02"
 
 # Gambling (Harm Prevention and Minimisation) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/276/en/2004-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/276/en/2015-03-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 September 2004
+**Version as at:** 3 March 2015
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 30th day of August 2004
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Department of Internal Affairs.
 
@@ -213,85 +213,39 @@ The holder of a class 4 venue licence or casino operator’s licence must, at a 
 
 - (a) approach a player that the manager or employee has reasonable grounds to believe may be experiencing difficulties related to gambling:
 - (b) provide information to a player about the characteristics of problem gambling (including recognised signs of problem gambling):
-- (c) provide information to a player about the potential risks and consequences of problem gambling:
+- (c) provide information to a player about the potential dangers of problem gambling:
 - (d) provide information to a player about how to access problem gambling services:
 - (e) remind a player that the venue manager or the holder of a casino operator’s licence (as the case may be) may identify a person that the manager or operator has reasonable grounds to believe is a problem gambler and ban the player from the gambling area of the venue concerned for up to 2 years:
 - (f) remind a player that he or she can identify himself or herself as a problem gambler and request that the venue manager or casino operator (as the case may be) exclude the player from the gambling area of the venue for up to 2 years.
 
 (3) The holder of a class 4 venue licence must ensure that an employee who has received problem gambling awareness training is present at the class 4 venue at all times when gambling activities are available to players.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 12(2)(c): amended, on 3 March 2015, by [section 131(2)](../../../act/public/2015/3-gambling-amendment-act-2015.md#DLM1328613) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM283963"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which (except *[regulations 5](#DLM283950) and [7 to 12](#DLM283954)*) come into force on 1 October 2004, prescribe matters relating to harm prevention and minimisation under the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496).
-
-[*Regulation 4*](#DLM283949) lists the venues that are declared as unsuitable to be a class 4 venue.
-
-[*Regulation 5*](#DLM283950), which comes into force on 1 April 2005, restricts the availability of automatic teller machines at class 4 and casino venues.
-
-[*Regulation 6*](#DLM283952) sets out the stake and prize limits for class 4 gambling.
-
-*[Regulations 7](#DLM283954) and [8](#DLM283955)* provide that gaming machines must display certain messages and include a feature that interrupts play while the machine is being used by a player. These regulations come into force on—
-
-- 1 October 2005, as far as they relate to new gaming machines:
-- 1 July 2009, as far as they relate to all other gaming machines.
-
-*[Regulations 9](#DLM283957) and [10](#DLM283958)*, which come into force on 1 October 2005, restrict jackpot advertising and jackpot branding at class 4 and casino venues.
-
-[*Regulation 11*](#DLM283960), which comes into force on 1 April 2005, requires the holder of class 4 venue licence or casino operator’s licence to provide information to players about problem gambling at the venue at which it conducts gambling.
-
-[*Regulation 12*](#DLM283961), which comes into force on 1 October 2005, requires the holder of a class 4 venue licence or casino operator’s licence to provide problem gambling awareness training to certain employees of the venue at which it conducts gambling.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 2 September 2004.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Gambling (Harm Prevention and Minimisation) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 3 September 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Gambling (Harm Prevention and Minimisation) Regulations 2004 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Gambling Amendment Act 2015 (2015 No 3): [section 131](../../../act/public/2015/3-gambling-amendment-act-2015.md#DLM1328613)
