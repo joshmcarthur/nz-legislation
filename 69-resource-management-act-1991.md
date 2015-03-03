@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2014-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2015-03-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2014
+**Version as at:** 3 March 2015
 
 **Assent:** 22 July 1991
 
@@ -3059,18 +3059,18 @@ An authority conducting a hearing on a matter described in [section 39(1)](#DLM2
 
 (4) The person must provide the briefs of evidence at least 5 working days before the hearing.
 
-(5) If the authority has exercised a power under this section, [section 101(2)](#DLM234345) does not apply. Instead, subsection (6) or (7) of this section applies.
+(5) *\[Repealed\]*
 
-(6) If [section 87I](#DLM2414720), [198G](#DLM2420489), or 198N applies, the authority must hold the hearing no more than 30 working days after the date on which it knows that the section applies.
+(6) *\[Repealed\]*
 
-(7) In any other case, the authority must hold the hearing within 40 working days after the closing date for submissions.
+(7) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 41B: inserted, on 10 August 2005, by [section 25(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359960) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 41B(5): replaced, on 1 October 2009, by [section 37](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285931) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 41B(6): inserted, on 1 October 2009, by [section 37](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285931) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 41B(7): inserted, on 1 October 2009, by [section 37](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285931) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 41B(5): repealed, on 3 March 2015, by [section 88](../2013/63-resource-management-amendment-act-2013.md#DLM5463715) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 41B(6): repealed, on 3 March 2015, by [section 88](../2013/63-resource-management-amendment-act-2013.md#DLM5463715) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 41B(7): repealed, on 3 March 2015, by [section 88](../2013/63-resource-management-amendment-act-2013.md#DLM5463715) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -3209,12 +3209,12 @@ and upon the date that such order ceases to have effect, the provisions of the [
 - (a) require an officer of the local authority to prepare the report; or
 - (b) commission a consultant or any other person employed for the purpose to prepare the report.
 
-(1A) The report does not need to repeat material from an assessment of environmental effects provided by the applicant.
+(1A) The report does not need to repeat information included in the applicant's application under [section 88(2)](#DLM233858).
 
 (1B) Instead, the report may—
 
-- (a) adopt the whole assessment; or
-- (b) adopt any part of the assessment by referring to the part adopted.
+- (a) adopt all of the information; or
+- (b) adopt any part of the information by referring to the part adopted.
 
 (2) Any report prepared under subsection (1) may be considered at any hearing conducted by the local authority.
 
@@ -3238,8 +3238,8 @@ and upon the date that such order ceases to have effect, the provisions of the [
 - Section 42A: inserted, on 7 July 1993, by [section 30](../1993/65-resource-management-amendment-act-1993.md#DLM303335) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 42A(1): replaced, on 4 September 2013, by [section 10](../2013/63-resource-management-amendment-act-2013.md#DLM5463509) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 42A(1AA): inserted, on 4 September 2013, by [section 10](../2013/63-resource-management-amendment-act-2013.md#DLM5463509) of the Resource Management Amendment Act 2013 (2013 No 63).
-- Section 42A(1A): inserted, on 1 October 2009, by [section 40(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285932) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 42A(1B): inserted, on 1 October 2009, by [section 40(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285932) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 42A(1A): replaced, on 3 March 2015, by [section 89](../2013/63-resource-management-amendment-act-2013.md#DLM5463716) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 42A(1B): replaced, on 3 March 2015, by [section 89](../2013/63-resource-management-amendment-act-2013.md#DLM5463716) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 42A(3): replaced, on 1 October 2009, by [section 40(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285932) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 42A(4): replaced, on 1 October 2009, by [section 40(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285932) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 42A(5): inserted, on 1 October 2009, by [section 40(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285932) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -5686,7 +5686,7 @@ In this Act, the term **resource consent** means any of the following:
 
 (2) The application is referred to the Environment Court by the applicant,—
 
-- (a) within 10 working days after receiving the report, lodging with the Environment Court a notice of motion in the prescribed form applying for the grant of the resource consent (or the change or cancellation of the condition) and specifying the grounds upon which the application for the grant of the resource consent (or the change or cancellation of the condition) is made, and a supporting affidavit as to the matters giving rise to that application; and
+- (a) within 15 working days after receiving the report, lodging with the Environment Court a notice of motion in the prescribed form applying for the grant of the resource consent (or the change or cancellation of the condition) and specifying the grounds upon which the application for the grant of the resource consent (or the change or cancellation of the condition) is made, and a supporting affidavit as to the matters giving rise to that application; and
 - (b) as soon as is reasonably practicable after lodging the notice of motion, serving a copy of the notice of motion and affidavit on—
   - (i) the consent authority that granted the applicant's request under [section 87D](#DLM2414715); and
   - (ii) every person who made a submission to the authority on the application; and
@@ -5716,6 +5716,7 @@ In this Act, the term **resource consent** means any of the following:
 
 - Section 87G: inserted, on 1 October 2009, by [section 69](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218601) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 87G(2): replaced, on 4 September 2013, by [section 15(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463519) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 87G(2)(a): amended, on 3 March 2015, by [section 90](../2013/63-resource-management-amendment-act-2013.md#DLM5463717) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 87G(4): amended, on 4 September 2013, by [section 15(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463519) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 87G(5): amended, on 4 September 2013, by [section 15(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463519) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 87G(8): inserted, on 1 October 2011, by [section 20](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958902) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
@@ -5743,14 +5744,16 @@ The consent authority that would have determined the application had the Environ
 - (a) an applicant receives a report under [section 87F(5)](#DLM2414472); and
 - (b) either—
   - (i) the applicant advises the authority that the applicant does not intend to lodge a notice of motion with the Environment Court under [section 87G(2)](#DLM2414473); or
-  - (ii) the applicant does not lodge a notice of motion with the Environment Court under [section 87G(2)](#DLM2414473); and
-- (c) the applicant continues to want the application determined.
+  - (ii) the applicant does not lodge a notice of motion with the Environment Court under [section 87G(2)](#DLM2414473).
+- (c) *\[Repealed\]*
 
 (2) The application must be determined by the consent authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 87I: inserted, on 1 October 2009, by [section 69](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218601) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 87I(1)(b)(ii): amended, on 3 March 2015, by [section 91(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463718) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 87I(1)(c): repealed, on 3 March 2015, by [section 91(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463718) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -5765,11 +5768,16 @@ The consent authority that would have determined the application had the Environ
 (2) An application must—
 
 - (a) be made in the prescribed form and manner; and
-- (b) include, in accordance with [Schedule 4](#DLM242008), an assessment of environmental effects in such detail as corresponds with the scale and significance of the effects that the activity may have on the environment.
+- (b) include the information relating to the activity, including an assessment of the activity's effects on the environment, as required by [Schedule 4](#DLM242008).
 
 (2A) An application for a coastal permit to undertake an aquaculture activity must include a copy for the Ministry of Fisheries.
 
-(3) If an application does not include an adequate assessment of environmental effects or the information required by regulations, a consent authority may, within 5 working days after the application was first lodged, determine that the application is incomplete and return the application, with written reasons for the determination, to the applicant.
+(3) A consent authority may, within 10 working days after an application was first lodged, determine that the application is incomplete if the application does not—
+
+- (a) include the information prescribed by regulations; or
+- (b) include the information required by [Schedule 4](#DLM242008).
+
+(3A) The consent authority must immediately return an incomplete application to the applicant, with written reasons for the determination.
 
 (4) If, after an application has been returned as incomplete, that application is lodged again with the consent authority, that application is to be treated as a new application.
 
@@ -5779,8 +5787,10 @@ The consent authority that would have determined the application had the Environ
 
 - Section 88: replaced, on 1 August 2003, by [section 37](../2003/23-resource-management-amendment-act-2003.md#DLM196300) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 88(1): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 88(2): replaced, on 3 March 2015, by [section 92(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463719) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 88(2A): inserted, on 1 October 2011, by [section 21](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959744) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 88(3): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 88(3): replaced, on 3 March 2015, by [section 92(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463719) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88(3A): inserted, on 3 March 2015, by [section 92(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463719) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 88(4): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 88(5): amended, on 10 August 2005, by [section 50](../2005/87-resource-management-amendment-act-2005.md#DLM360103) of the Resource Management Amendment Act 2005 (2005 No 87).
 
@@ -5819,32 +5829,26 @@ The consent authority that would have determined the application had the Environ
 
 <a id="DLM233869"></a>
 
-#### 88B Time limits from which time periods are excluded
+#### 88B Time limits from which time periods are excluded in relation to applications
 
-(1) Subsection (2) lists the time limits from which certain time periods must be excluded. Subsection (3) lists the time periods that must be excluded from the time limits.
+(1) This section provides for the deferral of certain time limits relating to applications.
 
-(2) The time limits are those in the following provisions:
+(2) The first column of the table lists the provisions specifying time limits from which certain time periods must be excluded.
 
-- (a) [section 95](#DLM234326), which deals with the time limit for notification:
-- (b) [section 41B(6) and (7)](#DLM233084), which deal with the time limits for the commencement of a hearing if a direction is given under section 41B:
-- (c) section [87F(3)](#DLM2414717), which deals with the time limit for the preparation of a consent authority report where an application is to be determined by the Environment Court under [section 87G](#DLM2414718):
-- (d) [section 101(2)](#DLM234345), which deals with the time limits for the commencement of a hearing if no direction is given under [section 41B](#DLM233084):
-- (e) [section 115](#DLM234861), which deals with the time limit for notification of the decision on an application for a resource consent:
-- (f) [section 173](#DLM236248), which deals with the time limit for notification of the decision on a designation:
-- (g) [section 198D(3)](#DLM2420486), which deals with the time limit for the preparation of a territorial authority report where an application is to be determined by the Environment Court under [section 198E](#DLM2420487):
-- (h) [section 198J(2)](#DLM2420492), which deals with the time limit for the preparation of a territorial authority report where an application is to be determined by the Environment Court under [section 198K](#DLM2420493).
+(3) The second column lists the provisions describing time periods that must be excluded from the corresponding time limits.
 
-(3) The time periods are those described in the following provisions:
-
-- (a) [section 88C(2), (4), and (6)](#DLM233872):
-- (b) [section 88D(2), (4), (6), (8), (10), (12), and (14)](#DLM2416138):
-- (c) [section 88E(2), (4), and (6)](#DLM2416141).
-
-(4) Despite subsection (3), any applicable time periods described in [section 88D(2) and (8)](#DLM2416138) must not be excluded from the time limits in [section 95](#DLM234326).
+| **Provisions specifying time limits** | **Provisions describing time periods to be excluded** |
+| --- | --- |
+| [Section 95](#DLM234326) (which relates to the time limit for notification) | [Section 88C(2), (4), or (6)](#DLM233872)<br>[Section 88E(2) or (4)](#DLM2416141)<br>[Section 88F(2)](#DLM4119031) |
+| [Section 87F(3)](#DLM2414717) (which relates to the time limit for a consent authority report on an application to be directly referred to the Environment Court) | [Section 88C(4) or (6)](#DLM233872)<br>[Section 88E(2), (6), or (8)](#DLM2416141)<br>[Section 88F(2)](#DLM4119031) |
+| [Section 101(2)](#DLM234345) (which relates to the time limit for commencement of a hearing of a non-notified application) | [Section 88C(2), (4), or (6)](#DLM233872)<br>[Section 88E(2) or (4)](#DLM2416141)<br>[Section 88F(2)](#DLM4119031) |
+| [Section 103A](#DLM2416465) (which relates to the time limit for completion of a hearing of a notified application) | [Section 88C(4) or (6)](#DLM233872)<br>[Section 88D(2), (4), or (6)](#DLM2416138)<br>[Section 88E(2), (6), or (8)](#DLM2416141)<br>[Section 88F(2)](#DLM4119031) |
+| [Section 115(3)](#DLM234861) (which relates to the time limit for notification of the decision on a non-notified application for which no hearing is held) | [Section 88C(2), (4), or (6)](#DLM233872)<br>[Section 88E(2) or (4)](#DLM2416141)<br>[Section 88F(2)](#DLM4119031) |
+| [Section 115(4)](#DLM234861) (which relates to the time limit for notification of the decision on a notified application for which no hearing is held) | [Section 88C(4) or (6)](#DLM233872)<br>[Section 88D(2), (4), or (6)](#DLM2416138)<br>[Section 88E(2), (6), or (8)](#DLM2416141)<br>[Section 88F(2)](#DLM4119031) |
 
 <details><summary>Amendment history</summary>
 
-- Section 88B: replaced, on 1 October 2009, by [section 71](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218614) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 88B: replaced, on 3 March 2015, by [section 93](../2013/63-resource-management-amendment-act-2013.md#DLM5463720) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -5852,14 +5856,15 @@ The consent authority that would have determined the application had the Environ
 
 #### 88C Excluded time periods relating to provision of further information
 
+**Request for further information**
+
 (1) Subsection (2) applies when—
 
 - (a) an authority has requested an applicant, under [section 92(1)](#DLM233884), to provide further information on the applicant's application; and
-- (b) the request is the first request made by the authority to the applicant under that provision—
-  - (i) at all; or
-  - (ii) after the closing date for submissions.
+- (b) the request is the first request made by the authority to the applicant under that provision; and
+- (c) the request is made before the authority decides whether to notify the application.
 
-(2) The period that must be excluded from every applicable provision listed in [section 88B(2)](#DLM233869) is the period—
+(2) The period that must be excluded from every applicable time limit under [section 88B](#DLM233869) is the period—
 
 - (a) starting with the date of the request under [section 92(1)](#DLM233884); and
 - (b) ending as follows:
@@ -5869,22 +5874,26 @@ The consent authority that would have determined the application had the Environ
   - (iv) if the applicant does not respond to the request within 15 working days, the date on which the period of 15 working days ends:
   - (v) if the applicant refuses within 15 working days to provide the information, the date on which the applicant refuses to provide the information.
 
+**Commissioning of report—applicant agrees**
+
 (3) Subsection (4) applies when—
 
 - (a) an authority has notified an applicant, under [section 92(2)(b)](#DLM233884), of its wish to commission a report; and
 - (b) the applicant agrees, under [section 92B(1)](#DLM233897), to the commissioning of the report.
 
-(4) The period that must be excluded from every applicable provision listed in [section 88B(2)](#DLM233869) is the period—
+(4) The period that must be excluded from every applicable time limit under [section 88B](#DLM233869) is the period—
 
 - (a) starting with the date of the notification under [section 92(2)(b)](#DLM233884); and
 - (b) ending with the date on which the authority receives the report.
+
+**Commissioning of report—applicant disagrees**
 
 (5) Subsection (6) applies when—
 
 - (a) an authority has notified an applicant, under [section 92(2)(b)](#DLM233884), of its wish to commission a report; and
 - (b) the applicant does not agree, under [section 92B(1)](#DLM233897), to the commissioning of the report.
 
-(6) The period that must be excluded from every applicable provision listed in [section 88B(2)](#DLM233869) is the period—
+(6) The period that must be excluded from every applicable time limit under [section 88B](#DLM233869) is the period—
 
 - (a) starting with the date of the notification under [section 92(2)(b)](#DLM233884); and
 - (b) ending with the earlier of the following:
@@ -5894,77 +5903,66 @@ The consent authority that would have determined the application had the Environ
 <details><summary>Amendment history</summary>
 
 - Section 88C: replaced, on 1 October 2009, by [section 71](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218614) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 88C(1) heading: inserted, on 3 March 2015, by [section 94(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463723) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88C(1)(b): replaced, on 3 March 2015, by [section 94(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463723) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88C(1)(c): inserted, on 3 March 2015, by [section 94(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463723) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88C(2): amended, on 3 March 2015, by [section 94(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463723) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88C(3) heading: inserted, on 3 March 2015, by [section 94(4)](../2013/63-resource-management-amendment-act-2013.md#DLM5463723) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88C(4): amended, on 3 March 2015, by [section 94(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463723) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88C(5) heading: inserted, on 3 March 2015, by [section 94(5)](../2013/63-resource-management-amendment-act-2013.md#DLM5463723) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88C(6): amended, on 3 March 2015, by [section 94(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463723) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
 <a id="DLM2416138"></a>
 
-#### 88D Excluded time periods relating to direct referral (for resource consents and also for notices of requirement)
+#### 88D Excluded time periods relating to direct referral
 
-(1) Subsection (2) applies when an applicant makes a request under [section 87D(1)](#DLM2414715).
+**Request for direct referral declined and no objection**
 
-(2) The period that must be excluded from every applicable provision listed in [section 88B(2)](#DLM233869) (except section 88B(2)(a)) is the period—
+(1) Subsection (2) applies when—
+
+- (a) an applicant makes a request under [section 87D(1)](#DLM2414715); and
+- (b) the consent authority declines the request under [section 87E(5) to (6A)](#DLM2414716); and
+- (c) the applicant does not object under [section 357A(1)(e)](#DLM239356).
+
+(2) The period that must be excluded from every applicable time limit under [section 88B](#DLM233869) is the period—
 
 - (a) starting with the date on which the consent authority receives the request; and
-- (b) ending with the earliest of the following:
-  - (i) if [section 87E(5)](#DLM2414716) applies, the date on which the 15 working days end:
-  - (ii) if [section 87E(6)](#DLM2414716) applies, the date on which the 15 working days end:
-  - (iii) the date on which the authority gives the applicant the authority's decision on the request.
+- (b) ending with the date on which the 15 working days referred to in [section 357C(1)](#DLM239360) end.
 
-(3) Subsection (4) applies when an applicant objects to a consent authority against the authority's decision not to grant the applicant's request under [section 87D](#DLM2414715).
+**Request for direct referral declined and objection dismissed**
 
-(4) The period that must be excluded from every applicable provision listed in [section 88B(2)](#DLM233869) is the period—
+(3) Subsection (4) applies when—
 
-- (a) starting with the date on which the consent authority receives the objection; and
-- (b) ending with the date on which the authority notifies the applicant of its decision on the objection.
+- (a) an applicant makes a request under [section 87D(1)](#DLM2414715); and
+- (b) the consent authority declines the request under [section 87E(5) to (6A)](#DLM2414716); and
+- (c) the consent authority dismisses the applicant's objection under [section 357D](#DLM239362).
 
-(5) Subsection (6) applies when an applicant receives a report provided under [section 87F(5)(a)](#DLM2414717).
+(4) The period that must be excluded from every applicable time limit under [section 88B](#DLM233869) is the period—
 
-(6) The period that must be excluded from every applicable provision listed in [section 88B(2)](#DLM233869) is the period—
+- (a) starting with the date on which the consent authority receives the request; and
+- (b) ending with the date on which the consent authority notifies the applicant of its decision to dismiss the objection.
 
-- (a) starting with the date on which the consent authority provides the report; and
+**Request for direct referral granted or objection upheld**
+
+(5) Subsection (6) applies when—
+
+- (a) an applicant makes a request under [section 87D(1)](#DLM2414715); and
+- (b) either—
+  - (i) the consent authority grants the request under [section 87E(5) to (6A)](#DLM2414716); or
+  - (ii) the consent authority declines the request under [section 87E(5) to (6A)](#DLM2414716), but upholds the applicant's objection under [section 357D](#DLM239362).
+
+(6) The period that must be excluded from every applicable time limit under [section 88B](#DLM233869) is the period—
+
+- (a) starting with the date on which the consent authority receives the request; and
 - (b) ending with the earlier of the following:
-  - (i) the date on which the 10 working days referred to in [section 87G(2)(a)](#DLM2414718) end; and
-  - (ii) the date on which the applicant notifies the authority, in writing or electronically, that the applicant does not intend to lodge a notice of motion under [section 87G(2)(a)](#DLM2414718) (if the applicant chooses to notify the authority of this).
-
-(7) Subsection (8) applies when a requiring authority or heritage protection authority makes a request under [section 198B(1)](#DLM2420484).
-
-(8) The period that must be excluded from every applicable provision listed in [section 88B(2)](#DLM233869) (except section 88B(2)(a)) is the period—
-
-- (a) starting with the date on which the territorial authority receives the request; and
-- (b) ending with the earliest of the following:
-  - (i) if [section 198C(4)](#DLM2420485) applies, the date on which the 15 working days end:
-  - (ii) if [section 198C(5)](#DLM2420485) applies, the date on which the 15 working days end:
-  - (iii) the date on which the authority gives the requiring authority or heritage protection authority the authority's decision on the request.
-
-(9) Subsection (10) applies when a requiring authority or heritage protection authority objects to a territorial authority against the authority's decision not to grant the requiring authority's or heritage protection authority's request under [section 198B(1)](#DLM2420484).
-
-(10) The period that must be excluded from every applicable provision listed in [section 88B(2)](#DLM233869) is the period—
-
-- (a) starting with the date on which the territorial authority receives the objection; and
-- (b) ending with the date on which the authority notifies the requiring authority or heritage protection authority of its decision on the objection.
-
-(11) Subsection (12) applies when a requiring authority or heritage protection authority receives a report provided under [section 198D(5)(a)](#DLM2420486).
-
-(12) The period that must be excluded from every applicable provision listed in [section 88B(2)](#DLM233869) is the period—
-
-- (a) starting with the date on which the territorial authority provides the report; and
-- (b) ending with the earlier of the following:
-  - (i) the date on which the 10 working days referred to in [section 198E(2)(a)](#DLM2420487) end; and
-  - (ii) the date on which the requiring authority or heritage protection authority notifies the territorial authority, in writing or electronically, that the requiring authority or heritage protection authority does not intend to lodge a notice of motion under [section 198E(2)(a)](#DLM2420487) (if the requiring authority or heritage protection authority chooses to notify the territorial authority of this).
-
-(13) Subsection (14) applies when a territorial authority provides a report under [section 198J(4)](#DLM2420492).
-
-(14) The period that must be excluded from every applicable provision listed in [section 88B(2)](#DLM233869) is the period—
-
-- (a) starting with the date on which the territorial authority provides the report; and
-- (b) ending with the earlier of the following:
-  - (i) the date on which the 10 working days referred to in [section 198K(1)(a)](#DLM2420493) end; and
-  - (ii) the date on which the territorial authority decides not to lodge a notice of motion under [section 198K(1)(a)](#DLM2420493) (if it decides this).
+  - (i) the date on which the 15 working days referred to in [section 87G(2)(a)](#DLM2414718) end; and
+  - (ii) the date on which the applicant advises the consent authority that the applicant does not intend to lodge a notice of motion with the Environment Court under [section 87G(2)](#DLM2414718).
 
 <details><summary>Amendment history</summary>
 
-- Section 88D: inserted, on 1 October 2009, by [section 71](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218614) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 88D: replaced, on 3 March 2015, by [section 95](../2013/63-resource-management-amendment-act-2013.md#DLM5463724) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -5972,37 +5970,62 @@ The consent authority that would have determined the application had the Environ
 
 #### 88E Excluded time periods relating to other matters
 
+**Deferral pending application for additional consents**
+
 (1) Subsection (2) applies when a consent authority determines, under [section 91(1)](#DLM233881), not to proceed with the notification or hearing of an application for a resource consent.
 
-(2) The period that must be excluded from every applicable provision listed in [section 88B(2)](#DLM233869) is the period—
+(2) The period that must be excluded from every applicable time limit under [section 88B](#DLM233869) is the period—
 
 - (a) starting with the date of the notification of the determination to the applicant under [section 91(2)](#DLM233881); and
 - (b) ending with—
   - (i) the date of the receipt of applications for the resource consents that the authority considers, under [section 91(1)(b)](#DLM233881), should be applied for; or
   - (ii) the date of an Environment Court order revoking the authority's determination.
 
-(3) Subsection (4) applies when an applicant tries, for the purposes of [sections 95E(3)](#DLM2416413) and [95F](#DLM2416414), to obtain the approval of persons who may be adversely affected.
+**Approval sought from affected persons or groups**
 
-(4) The period that must be excluded from every applicable provision listed in [section 88B(2)](#DLM233869) is the time taken by the applicant in trying to obtain the approvals, whether or not they are obtained.
+(3) Subsection (4) applies when an applicant tries, for the purposes of [section 95E(3)](#DLM2416413), [95F](#DLM2416414), or [95G](#DLM3688785), to obtain approval for an activity from any person or group that may otherwise be considered an affected person, affected protected customary rights group, or affected customary marine title group in relation to the activity.
+
+(4) The period that must be excluded from every applicable time limit under [section 88B](#DLM233869) is the time taken by the applicant in trying to obtain the approvals, whether or not they are obtained.
+
+**Referral to mediation**
 
 (5) Subsection (6) applies when a consent authority refers persons to mediation under [section 99A](#DLM234340).
 
-(6) The period that must be excluded from every applicable provision listed in [section 88B(2)](#DLM233869) is the period—
+(6) The period that must be excluded from every applicable time limit under [section 88B](#DLM233869) is the period—
 
 - (a) starting with the date of the reference; and
 - (b) ending with the earlier of the following:
   - (i) the date on which one of the persons referred to mediation gives the other persons referred and the mediator a written notice withdrawing the person's consent to the mediation; and
   - (ii) the date on which the mediator reports the outcome of the mediation to the authority.
 
+**Suspension of application processing**
+
+(7) Subsection (8) applies when the processing of an application is suspended under [section 91A](#DLM6397905).
+
+(8) The period that must be excluded from every applicable time limit under [section 88B](#DLM233869) is the period—
+
+- (a) starting with the date on which the suspension started:
+- (b) ending with the date on which the suspension ceased.
+
 <details><summary>Amendment history</summary>
 
 - Section 88E: inserted, on 1 October 2009, by [section 71](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218614) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 88E(1) heading: inserted, on 3 March 2015, by [section 96(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463726) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88E(2): amended, on 3 March 2015, by [section 96(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463726) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88E(3) heading: inserted, on 3 March 2015, by [section 96(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463726) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88E(3): replaced, on 3 March 2015, by [section 96(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463726) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88E(4): amended, on 3 March 2015, by [section 96(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463726) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88E(5) heading: inserted, on 3 March 2015, by [section 96(4)](../2013/63-resource-management-amendment-act-2013.md#DLM5463726) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88E(6): amended, on 3 March 2015, by [section 96(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463726) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88E(7) heading: inserted, on 3 March 2015, by [section 96(5)](../2013/63-resource-management-amendment-act-2013.md#DLM5463726) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88E(7): inserted, on 3 March 2015, by [section 96(5)](../2013/63-resource-management-amendment-act-2013.md#DLM5463726) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88E(8): inserted, on 3 March 2015, by [section 96(5)](../2013/63-resource-management-amendment-act-2013.md#DLM5463726) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
 <a id="DLM4119031"></a>
 
-#### 88F Excluded time relating to pre-request aquaculture agreements
+#### 88F Excluded time periods relating to pre-request aquaculture agreements
 
 (1) Subsection (2) applies when—
 
@@ -6010,7 +6033,7 @@ The consent authority that would have determined the application had the Environ
 - (b) the applicant requests the consent authority to defer determining the application so that the applicant can negotiate a pre-request aquaculture agreement under [section 186ZM](../1996/88-fisheries-act-1996.md#DLM4075831) of the Fisheries Act 1996; and
 - (c) it is the first request made by the applicant for that purpose.
 
-(2) The period that must be excluded from every applicable provision listed in [section 88B(2)](#DLM233869) is the period—
+(2) The period that must be excluded from every applicable time limit under [section 88B](#DLM233869) is the period—
 
 - (a) starting with the date on which the request is made; and
 - (b) ending with the earlier of the following:
@@ -6020,6 +6043,8 @@ The consent authority that would have determined the application had the Environ
 <details><summary>Amendment history</summary>
 
 - Section 88F: inserted, on 1 October 2011, by [section 22](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959745) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 88F heading: replaced, on 3 March 2015, by [section 97(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463727) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88F(2): amended, on 3 March 2015, by [section 97(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463727) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -6107,6 +6132,85 @@ then the authority may hear and decide the application as if the application rel
 <details><summary>Amendment history</summary>
 
 - Section 91(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+
+</details>
+
+<a id="DLM6397905"></a>
+
+#### 91A Applicant may have processing of application suspended
+
+(1) A consent authority must suspend the processing of a notified application when a request is received in accordance with this section.
+
+(2) The applicant may request the consent authority to suspend the processing of an application at any time in the period—
+
+- (a) starting when the application is notified; and
+- (b) ending when—
+  - (i) the hearing is completed, if a hearing is held for the application; or
+  - (ii) the consent authority gives notice to the applicant of its decision on the application, if a hearing is not held for the application.
+
+(3) However, a request must not be made if—
+
+- (a) the applicant has lodged a notice of motion with the Environment Court under [section 87G(2)(a)](#DLM2414718); or
+- (b) the Minister has made a direction under [section 142(2)](#DLM235402) in relation to the application; or
+- (c) a total of 130 or more working days have been excluded from time limits under [section 88B](#DLM233869) in relation to the application (which, under [section 88E(8)](#DLM2416141), includes time during which the application has been suspended).
+
+(4) The request must be made by written or electronic notice.
+
+(5) If processing is suspended under this section, the consent authority must give written or electronic notice to the applicant specifying the date on which the suspension started.
+
+<details><summary>Amendment history</summary>
+
+- Section 91A: inserted, on 3 March 2015, by [section 98](../2013/63-resource-management-amendment-act-2013.md#DLM5463728) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
+<a id="DLM6399093"></a>
+
+#### 91B When suspension of processing ceases
+
+(1) A consent authority must cease to suspend the processing of an application when—
+
+- (a) a request is received in accordance with this section; or
+- (b) the applicant lodges a notice of motion with the Environment Court under [section 87G(2)(a)](#DLM2414718); or
+- (c) the Minister makes a direction under [section 142(2)](#DLM235402) in relation to the application; or
+- (d) the consent authority decides under [section 91C](#DLM6397397) to continue to process the application.
+
+(2) The applicant may request the consent authority to cease to suspend the processing of an application if it is currently suspended.
+
+(3) The request must be made by written or electronic notice.
+
+(4) If a suspension is ceased under this section, the consent authority must give written or electronic notice to the applicant specifying the date on which the suspension ceased.
+
+<details><summary>Amendment history</summary>
+
+- Section 91B: inserted, on 3 March 2015, by [section 98](../2013/63-resource-management-amendment-act-2013.md#DLM5463728) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
+<a id="DLM6397397"></a>
+
+#### 91C Application may be returned if suspended after certain period
+
+(1) Subsection (2) applies if—
+
+- (a) a total of 130 or more working days have been excluded from time limits under [section 88B](#DLM233869) in relation to an application (which, under [section 88E(8)](#DLM2416141), includes time during which the application has been suspended); and
+- (b) the application is suspended at the time.
+
+(2) The consent authority must decide to—
+
+- (a) return the application to the applicant; or
+- (b) continue to process the application.
+
+(3) If the consent authority decides to return the application,—
+
+- (a) it must be returned together with a written explanation as to why it is being returned; but
+- (b) the applicant may object to the consent authority under [section 357(3A)](#DLM239342).
+
+(4) If, after an application has been returned, the application is lodged again with the consent authority, the application is to be treated as a new application.
+
+<details><summary>Amendment history</summary>
+
+- Section 91C: inserted, on 3 March 2015, by [section 98](../2013/63-resource-management-amendment-act-2013.md#DLM5463728) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -6309,7 +6413,7 @@ then the authority may hear and decide the application as if the application rel
 
 #### 95 Time limit for public notification or limited notification
 
-A consent authority must, within 10 working days after the day an application for a resource consent is first lodged,—
+A consent authority must, within 20 working days after the day an application for a resource consent is first lodged,—
 
 - (a) decide whether to give public or limited notification of the application; and
 - (b) notify the application if it decides to do so.
@@ -6317,6 +6421,7 @@ A consent authority must, within 10 working days after the day an application fo
 <details><summary>Amendment history</summary>
 
 - Section 95: replaced, on 1 October 2009, by [section 76](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218638) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 95: amended, on 3 March 2015, by [section 99](../2013/63-resource-management-amendment-act-2013.md#DLM5463732) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -6504,11 +6609,17 @@ A consent authority must decide that a customary marine title group is an affect
 
 #### 97 Time limit for submissions
 
-The closing date for serving submissions on a consent authority shall be the 20th working day after public notification or limited notification of the relevant application.
+(1) This section specifies the closing date for serving submissions on a consent authority that has notified an application.
+
+(2) If public notification was given, the closing date is the 20th working day after the date of public notification.
+
+(3) If limited notification was given, the closing date is the 20th working day after the date of limited notification.
+
+(4) However, if limited notification was given, the consent authority may adopt as an earlier closing date the day on which the consent authority has received from all affected persons a submission, written approval for the application, or written notice that the person will not make a submission.
 
 <details><summary>Amendment history</summary>
 
-- Section 97: amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 97: replaced, on 3 March 2015, by [section 100](../2013/63-resource-management-amendment-act-2013.md#DLM5463733) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -6662,11 +6773,7 @@ A hearing need not be held in accordance with this Act in respect of an applicat
 
 (1) If a hearing of an application for a resource consent is to be held, the consent authority shall fix a commencement date and time, and the place, of the hearing.
 
-(2) The date for the commencement of the hearing is as follows:
-
-- (a) if [section 87I](#DLM2414720), [198G](#DLM2420489), or [198M](#DLM2420495) applies, the date must be no more than 15 working days after the date on which the authority knows that the section applies:
-- (b) if none of [sections 87I](#DLM2414720), [198G](#DLM2420489), and [198M](#DLM2420495) applies and the application was not notified, the date must be within 25 working days after the date the application was first lodged with the authority:
-- (c) if none of [sections 87I](#DLM2414720), [198G](#DLM2420489) and [198M](#DLM2420495) applies and the application was notified, the date must be within 25 working days after the closing date for submissions on the application.
+(2) If the application was not notified, the date for the commencement of the hearing must be within 35 working days after the date the application was first lodged with the consent authority.
 
 (2A) *\[Repealed\]*
 
@@ -6679,7 +6786,7 @@ A hearing need not be held in accordance with this Act in respect of an applicat
 
 <details><summary>Amendment history</summary>
 
-- Section 101(2): replaced, on 1 October 2009, by [section 79](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285963) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 101(2): replaced, on 3 March 2015, by [section 101](../2013/63-resource-management-amendment-act-2013.md#DLM5463735) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 101(2A): repealed, on 1 October 2009, by [section 79](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285963) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 101(4): amended, on 7 July 1993, by [section 51(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303369) of the Resource Management Amendment Act 1993 (1993 No 65).
 
@@ -6746,18 +6853,48 @@ and any consent shall be issued by the relevant consent authority accordingly.
 
 <a id="DLM2416465"></a>
 
-#### 103A Time limit for completion of adjourned hearing
+#### 103A Time limit for completion of hearing of notified application
 
-(1) Subsection (2) applies to a hearing of an application for a resource consent if—
+(1) This section applies to a hearing of an application for a resource consent that was notified.
 
-- (a) the hearing is adjourned; and
-- (b) the adjournment takes effect after the applicant's right of reply has been exercised.
+(2) If public notification was given, the hearing must be completed no later than 75 working days after the closing date for submissions on the application.
 
-(2) The hearing must be concluded no later than 10 working days after the right of reply has been exercised (whether exercised orally or in writing).
+(3) If limited notification was given, the hearing must be completed no later than 45 working days after the closing date for submissions on the application.
 
 <details><summary>Amendment history</summary>
 
-- Section 103A: inserted, on 1 October 2009, by [section 82](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218652) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 103A: replaced, on 3 March 2015, by [section 102](../2013/63-resource-management-amendment-act-2013.md#DLM5463736) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
+<a id="DLM6399400"></a>
+
+#### 103B Requirement to provide report and other evidence before hearing
+
+(1) This section applies to a hearing of an application for a resource consent that was notified.
+
+(2) The consent authority must provide the following (the **authority's evidence**) to the applicant, and to every person who made a submission and stated a wish to be heard at the hearing, at least 15 working days before the hearing:
+
+- (a) a copy of any written report prepared under [section 42A(1)](#DLM233096); and
+- (b) briefs of any other evidence to be called by the authority.
+
+(3) The applicant must provide briefs of evidence (the **applicant's evidence**) to the consent authority at least 10 working days before the hearing.
+
+(4) A person who has made a submission and who is intending to call expert evidence must provide briefs of the evidence (the **submitter's evidence**) to the consent authority and the applicant at least 5 working days before the hearing.
+
+(5) The consent authority must make the following available at its office to the persons specified:
+
+- (a) the authority's evidence, to any person who made a submission and did not state a wish to be heard:
+- (b) the applicant's evidence, to any person who made a submission:
+- (c) any submitter's evidence, to any other person who made a submission.
+
+(6) The consent authority must give written or electronic notice that evidence is available at its office to each person to whom the evidence is made available.
+
+(7) This section overrides [sections 41B](#DLM233084) and [42A(3) to (5)](#DLM233096).
+
+<details><summary>Amendment history</summary>
+
+- Section 103B: inserted, on 3 March 2015, by [section 102](../2013/63-resource-management-amendment-act-2013.md#DLM5463736) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -7113,12 +7250,12 @@ and that it is consistent with the purpose of this Act to do so.
 - (a) an area—
   - (i) that is or was subject to a lease, licence, marine farming permit, or spat catching permit that was deemed under [section 10](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324760), [20](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324773), or [21](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324774) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 to be a coastal permit granted under this Act; and
   - (ii) where, since the date on which the lease, licence, marine farming permit, or spat catching permit was deemed to be a coastal permit, aquaculture activities have been continuously authorised under that permit or another permit granted under this Act; or
-- (b) an area that is or was subject to the coastal permit referred to in section 20A of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 and where, since the date the coastal permit was deemed to be granted, aquaculture activities have been continuously authorised under that permit or another permit granted under this Act; or
+- (b) an area that is or was subject to the coastal permit referred to in [section 20A](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM4121212) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 and where, since the date the coastal permit was deemed to be granted, aquaculture activities have been continuously authorised under that permit or another permit granted under this Act; or
 - (c) an area in a gazetted aquaculture area within the meaning of [section 35](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324791) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004.
 
 (3) The consent authority must take the following actions:
 
-- (a) unless the application is returned under [section 88(3)](#DLM233829), forward a copy of the application as soon as is reasonably practicable to the chief executive of the Ministry of Fisheries:
+- (a) unless the application is returned under [section 88(3A)](#DLM233858), forward a copy of the application as soon as is reasonably practicable to the chief executive of the Ministry of Fisheries:
 - (b) if information or a report is obtained in relation to the application under [section 41C](#DLM233086), [42A](#DLM233096), [92](#DLM233884), or [149](#DLM235417), forward that information or report as soon as is reasonably practicable to the chief executive:
 - (c) if the application is notified, as soon as is reasonably practicable after the closing date for submissions, send to the chief executive a copy of the submissions received.
 
@@ -7127,6 +7264,7 @@ and that it is consistent with the purpose of this Act to do so.
 <details><summary>Amendment history</summary>
 
 - Section 107F: inserted, on 1 October 2011, by [section 26](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959750) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 107F(3)(a): amended, on 3 March 2015, by [section 103](../2013/63-resource-management-amendment-act-2013.md#DLM5463742) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -7441,11 +7579,12 @@ there shall be implied a condition that the holder shall at all times throughout
 
 (4) If the application was notified and a hearing is not held, notice of the decision must be given within 20 working days after the closing date for submissions on the application.
 
-(5) However, if [section 87I](#DLM2414720) applies and a hearing is not held, the notice must be given within 10 working days after the date on which the authority knows that the section applies.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 115: replaced, on 1 October 2009, by [section 87](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285964) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 115(5): repealed, on 3 March 2015, by [section 104](../2013/63-resource-management-amendment-act-2013.md#DLM5463743) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -9894,7 +10033,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 - (a) it had been made to the local authority under [section 88(1)](#DLM233858); and
 - (b) it had been lodged on the date that the local authority received notification from the EPA under [section 149Y(3)](#DLM2417798); and
-- (c) [section 88(3)](#DLM233858) did not apply to the application.
+- (c) [section 88(3) and (3A)](#DLM233858) did not apply to the application.
 
 (3) If the matter is a notice of requirement for a designation or to alter a designation, the local authority must treat the notice as if it had been—
 
@@ -9923,6 +10062,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 <details><summary>Amendment history</summary>
 
 - Section 149Z: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149Z(2)(c): amended, on 3 March 2015, by [section 105](../2013/63-resource-management-amendment-act-2013.md#DLM5463744) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -11681,14 +11821,14 @@ In this section and [sections 165ZFD to 165ZFH](#DLM4119126),—
 
 - (a) receives advice from all the applicants in respect of affected applications that the applicants continue to want the affected applications to be determined by the Environment Court, the regional council must give notice to each applicant that—
   - (i) the applicant’s affected application is to be determined by the Environment Court; and
-  - (ii) the applicant must lodge a notice of motion with the Environment Court that complies with [section 87G(2)(a)](#DLM2414718) within 10 working days after the date of the regional council’s notice or the applicant’s affected application may be cancelled in accordance with subsection (11); or
+  - (ii) the applicant must lodge a notice of motion with the Environment Court that complies with [section 87G(2)(a)](#DLM2414718) within 15 working days after the date of the regional council’s notice or the applicant’s affected application may be cancelled in accordance with subsection (11); or
 - (b) does not receive advice from all the applicants in respect of affected applications that the applicants continue to want the affected applications to be determined by the Environment Court, the regional council must—
   - (i) give notice to each applicant that the applicant’s affected application is to be determined by the regional council; and
   - (ii) continue to process and hear together the affected applications in accordance with this section and [section 165ZFF](#DLM4119130).
 
 (10) [Section 87G(2)(b) and (c), (3), and (4)](#DLM2414718) apply in relation to the notice of motion referred to in subsection (9)(a)(ii) with any necessary modifications.
 
-(11) If an applicant does not lodge a notice of motion with the Environment Court within 10 working days after the date of the notice under subsection (9)(a), the regional council must—
+(11) If an applicant does not lodge a notice of motion with the Environment Court within 15 working days after the date of the notice under subsection (9)(a), the regional council must—
 
 - (a) give notice to the relevant applicant that unless the applicant lodges the notice of motion within 5 working days of the date of the notice, the applicant’s affected application will be cancelled; and
 - (b) if, within the period notified, or such greater period as the regional council may think reasonable in the circumstances, the applicant does not lodge the notice of motion the regional council must cancel the applicant’s affected application.
@@ -11702,6 +11842,8 @@ In this section and [sections 165ZFD to 165ZFH](#DLM4119126),—
 - Section 165ZFE: inserted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 165ZFE(4A): inserted, on 4 September 2013, by [section 34(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463540) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 165ZFE(7): amended, on 4 September 2013, by [section 34(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463540) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 165ZFE(9)(a)(ii): amended, on 3 March 2015, by [section 106(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463745) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 165ZFE(11): amended, on 3 March 2015, by [section 106(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463745) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -11963,11 +12105,12 @@ In this subpart, unless the context otherwise requires,—
 
 (3) Section 36AA and any regulations made under [section 360(1)(hj)](#DLM239372) do not apply in relation to a concurrent application.
 
-(4) The following provisions of [Part 6](#DLM233845) do not apply to a concurrent application: [sections 88A to 88E](#DLM233863), [95 to 95G](#DLM234326), [96(7)](#DLM234329), [97](#DLM234332), [99 to 103A](#DLM234338), [115](#DLM234861), and [121(1)(c)](#DLM234897).
+(4) The following provisions of [Part 6](#DLM233845) do not apply to a concurrent application: [sections 88A to 88E](#DLM233863), [91A](#DLM6397905), [95 to 95G](#DLM234326), [96(7)](#DLM234329), [97](#DLM234332), [99 to 103A](#DLM234338), [115](#DLM234861), and [121(1)(c)](#DLM234897).
 
 <details><summary>Amendment history</summary>
 
 - Section 165ZM: inserted, on 1 October 2011, by [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZM(4): amended, on 3 March 2015, by [section 107](../2013/63-resource-management-amendment-act-2013.md#DLM5463746) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -12015,7 +12158,7 @@ In this subpart, unless the context otherwise requires,—
 
 #### 165ZP Incomplete concurrent application
 
-(1) This section applies if a concurrent application is returned, under [section 88(3)](#DLM233858), as incomplete.
+(1) This section applies if a concurrent application is returned, under [section 88(3A)](#DLM233858), as incomplete.
 
 (2) The regional council is not required to take any further action on the plan change request unless the application is lodged again within the time specified in subsection (3).
 
@@ -12024,6 +12167,7 @@ In this subpart, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 165ZP: inserted, on 1 October 2011, by [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZP(1): amended, on 3 March 2015, by [section 108](../2013/63-resource-management-amendment-act-2013.md#DLM5463747) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -12033,14 +12177,16 @@ In this subpart, unless the context otherwise requires,—
 
 (1) If the regional council makes a determination under [section 91(1)](#DLM233881), it must do so within 20 working days after—
 
-- (a) the expiry of the 5 working days specified in [section 88(3)](#DLM233858), if the application is not returned as incomplete:
-- (b) the day after the application is lodged again under [section 165ZP(3)](#DLM4119161), if the application was returned as incomplete under [section 88(3)](#DLM233858).
+- (a) the expiry of the 10 working days specified in [section 88(3)](#DLM233858), if the application is not returned as incomplete:
+- (b) the day after the application is lodged again under [section 165ZP(3)](#DLM4119161), if the application was returned as incomplete under [section 88(3A)](#DLM233858).
 
 (2) If the regional council determines that 1 or more further consents will be required, the regional council is not required to take any further action on the plan change request until the applications for the further consents have been lodged and accepted as complete under [section 88(3)](#DLM233858).
 
 <details><summary>Amendment history</summary>
 
 - Section 165ZQ: inserted, on 1 October 2011, by [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZQ(1)(a): amended, on 3 March 2015, by [section 109(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463748) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 165ZQ(1)(b): amended, on 3 March 2015, by [section 109(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463748) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -12339,6 +12485,12 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 
 (2) [Sections 96](#DLM234329), [97](#DLM234332), and [99 to 103](#DLM234338) apply to the notice of requirement with the modifications described in subsection (1A).
 
+(2AA) However, [section 101(2)](#DLM234345) does not apply to the notice of requirement, and the date for the commencement of the hearing is as follows:
+
+- (a) if the notice of requirement was not notified, the date must be within 25 working days after the date the notice of requirement was given by the territorial authority:
+- (b) if the notice of requirement was notified and the territorial authority gives a direction under [section 41B](#DLM233084), the date must be within 40 working days after the closing date for submissions on the notice of requirement:
+- (c) if the notice of requirement was notified and the territorial authority does not give a direction under [section 41B](#DLM233084), the date must be within 25 working days after the closing date for submissions on the notice of requirement.
+
 (2A) When considering a requirement and any submissions received, a territorial authority must not have regard to trade competition or the effects of trade competition.
 
 (3) When considering a requirement and any submissions received, a territorial authority must, subject to [Part 2](#DLM231904), consider the effects on the environment of allowing the requirement, having particular regard to—
@@ -12371,6 +12523,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 - Section 168A(1A): amended, on 4 September 2013, by [section 35](../2013/63-resource-management-amendment-act-2013.md#DLM5463541) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 168A(1B): inserted, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 168A(2): replaced, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 168A(2AA): inserted, on 3 March 2015, by [section 110](../2013/63-resource-management-amendment-act-2013.md#DLM5463749) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 168A(2A): inserted, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 168A(3): replaced, on 1 August 2003, by [section 61(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196347) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 168A(4): replaced, on 1 August 2003, by [section 61(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196347) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -12388,17 +12541,27 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 - (b) a reference to an applicant were a reference to the requiring authority; and
 - (c) a reference to an application for a resource consent were a reference to the notice of requirement; and
 - (d) a reference to a consent authority were a reference to the territorial authority; and
-- (e) a reference to an activity were a reference to the designation.
+- (e) a reference to an activity were a reference to the designation; and
+- (f) the time limit specified by [section 95](#DLM234326) were 10 working days.
 
 (2) Unless the territorial authority applies [section 170](#DLM236240), [sections 92 to 92B](#DLM233884) and [96 to 103](#DLM234329) apply to the notice of requirement with all necessary modifications and—
 
 - (a) with the modifications described in subsection (1); and
 - (b) as if a reference to a decision on the application for a resource consent were a reference to a recommendation by the territorial authority under [section 171](#DLM236241).
 
+(3) However, [section 101(2)](#DLM234345) does not apply to the notice of requirement, and the date for the commencement of the hearing is as follows:
+
+- (a) if the notice of requirement was not notified, the date must be within 25 working days after the date the notice of requirement was given to the territorial authority:
+- (b) if the notice of requirement was notified and the territorial authority gives a direction under [section 41B](#DLM233084), the date must be within 40 working days after the closing date for submissions on the notice of requirement:
+- (c) if the notice of requirement was notified and the territorial authority does not give a direction under [section 41B](#DLM233084), the date must be within 25 working days after the closing date for submissions on the notice of requirement.
+
 <details><summary>Amendment history</summary>
 
 - Section 169: replaced, on 1 October 2009, by [section 103](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286120) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 169(1): amended, on 4 September 2013, by [section 36](../2013/63-resource-management-amendment-act-2013.md#DLM5463542) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 169(1)(e): amended, on 3 March 2015, by [section 111(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463750) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 169(1)(f): inserted, on 3 March 2015, by [section 111(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463750) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 169(3): inserted, on 3 March 2015, by [section 111(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463750) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -12706,7 +12869,7 @@ and may confirm or reverse the decision appealed against or modify the decision 
 
 (1) A requiring authority that is responsible for a designation may at any time give notice to the territorial authority of its requirement to alter the designation.
 
-(2) Subject to subsection (3), [sections 168 to 179](#DLM236221) shall, with all necessary modifications, apply to a requirement referred to in subsection (1) as if it were a requirement for a new designation.
+(2) Subject to subsection (3), [sections 168 to 179](#DLM236221) and [198AA to 198AD](#DLM6398659) shall, with all necessary modifications, apply to a requirement referred to in subsection (1) as if it were a requirement for a new designation.
 
 (3) A territorial authority may at any time alter a designation in its district plan or a requirement in its proposed district plan if—
 
@@ -12716,12 +12879,14 @@ and may confirm or reverse the decision appealed against or modify the decision 
 - (b) written notice of the proposed alteration has been given to every owner or occupier of the land directly affected and those owners or occupiers agree with the alteration; and
 - (c) both the territorial authority and the requiring authority agree with the alteration—
 
-and [sections 168 to 179](#DLM236221) shall not apply to any such alteration.
+and [sections 168 to 179](#DLM236221) and [198AA to 198AD](#DLM6398659) shall not apply to any such alteration.
 
 (4) This section shall apply, with all necessary modifications, to a requirement by a territorial authority to alter its own designation or requirement within its own district.
 
 <details><summary>Amendment history</summary>
 
+- Section 181(2): amended, on 3 March 2015, by [section 112](../2013/63-resource-management-amendment-act-2013.md#DLM5463751) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 181(3): amended, on 3 March 2015, by [section 112](../2013/63-resource-management-amendment-act-2013.md#DLM5463751) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 181(3): amended, on 1 August 2003, by [section 66(1)](../2003/23-resource-management-amendment-act-2003.md#DLM196355) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 181(3): amended, on 1 August 2003, by [section 66(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196355) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 181(3)(a)(ii): amended, on 1 August 2003, by [section 66(2)](../2003/23-resource-management-amendment-act-2003.md#DLM196355) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -13009,6 +13174,12 @@ all functions, powers, and duties of the body corporate under this Act in relati
 
 (9) [Sections 99 to 103](#DLM234338) apply to the notice of requirement with the modifications described in subsection (2).
 
+(9A) However, [section 101(2)](#DLM234345) does not apply to the notice of requirement, and the date for the commencement of the hearing is as follows:
+
+- (a) if the notice of requirement was not notified, the date must be within 25 working days after the date the notice of requirement was given by the territorial authority:
+- (b) if the notice of requirement was notified and the territorial authority gives a direction under [section 41B](#DLM233084), the date must be within 40 working days after the closing date for submissions on the notice of requirement:
+- (c) if the notice of requirement was notified and the territorial authority does not give a direction under [section 41B](#DLM233084), the date must be within 25 working days after the closing date for submissions on the notice of requirement.
+
 (10) In considering the requirement, the territorial authority must have regard to—
 
 - (a) the matters set out in [section 191](#DLM236729); and
@@ -13024,6 +13195,7 @@ all functions, powers, and duties of the body corporate under this Act in relati
 
 - Section 189A: replaced, on 1 October 2009, by [section 112](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218737) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 189A(2): amended, on 4 September 2013, by [section 37](../2013/63-resource-management-amendment-act-2013.md#DLM5463543) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 189A(9A): inserted, on 3 March 2015, by [section 113](../2013/63-resource-management-amendment-act-2013.md#DLM5463752) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -13037,7 +13209,8 @@ all functions, powers, and duties of the body corporate under this Act in relati
 - (b) a reference to an applicant were a reference to the heritage protection authority; and
 - (c) a reference to an application for a resource consent were a reference to the notice of requirement; and
 - (d) a reference to a consent authority were a reference to the territorial authority; and
-- (e) a reference to an activity were a reference to the heritage order.
+- (e) a reference to an activity were a reference to the heritage order; and
+- (f) the time limit specified by [section 95](#DLM234326) were 10 working days.
 
 (2) If the requirement is publicly notified, any person may make a submission about it to the territorial authority.
 
@@ -13058,10 +13231,19 @@ all functions, powers, and duties of the body corporate under this Act in relati
 - (a) with the modifications described in subsection (1); and
 - (b) as if a reference to a decision on the application for a resource consent were a reference to a recommendation by the territorial authority under [section 191](#DLM236729).
 
+(8) However, [section 101(2)](#DLM234350) does not apply to the notice of requirement, and the date for the commencement of the hearing is as follows:
+
+- (a) if the notice of requirement was not notified, the date must be within 25 working days after the date the notice of requirement was given to the territorial authority:
+- (b) if the notice of requirement was notified and the territorial authority gives a direction under [section 41B](#DLM233084), the date must be within 40 working days after the closing date for submissions on the notice of requirement:
+- (c) if the notice of requirement was notified and the territorial authority does not give a direction under [section 41B](#DLM233084), the date must be within 25 working days after the closing date for submissions on the notice of requirement.
+
 <details><summary>Amendment history</summary>
 
 - Section 190: replaced, on 1 October 2009, by [section 113](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286128) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 190(1): amended, on 4 September 2013, by [section 38](../2013/63-resource-management-amendment-act-2013.md#DLM5463544) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 190(1)(e): amended, on 3 March 2015, by [section 114(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463753) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 190(1)(f): inserted, on 3 March 2015, by [section 114(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463753) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 190(8): inserted, on 3 March 2015, by [section 114(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463753) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -13232,7 +13414,7 @@ and may confirm or reverse the decision appealed against or modify the decision 
 
 (1) A heritage protection authority that is responsible for a heritage order may at any time give notice to the territorial authority of its requirement to alter the heritage order.
 
-(2) [Sections 189 to 195](#DLM236720) apply, with all necessary modifications, to a requirement to alter a heritage order as if it were a requirement for a new heritage order.
+(2) [Sections 189 to 195](#DLM236720) and [198AA to 198AD](#DLM6398659) apply, with all necessary modifications, to a requirement to alter a heritage order as if it were a requirement for a new heritage order.
 
 (3) However, a territorial authority may at any time alter a heritage order in its district plan or a requirement in its proposed district plan if—
 
@@ -13242,13 +13424,15 @@ and may confirm or reverse the decision appealed against or modify the decision 
 - (b) written notice of the proposed alteration has been given to every owner or occupier of the land directly affected and those owners or occupiers agree with the alteration; and
 - (c) the territorial authority and the heritage protection authority agree with the alteration.
 
-(4) [Sections 189 to 195](#DLM236720) do not apply to an alteration under subsection (3).
+(4) [Sections 189 to 195](#DLM236720) and [198AA to 198AD](#DLM6398659) do not apply to an alteration under subsection (3).
 
 (5) This section applies, with all necessary modifications, to a requirement by a territorial authority to alter its own heritage order or requirement within its own district.
 
 <details><summary>Amendment history</summary>
 
 - Section 195A: inserted, on 1 October 2009, by [section 118](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286133) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 195A(2): amended, on 3 March 2015, by [section 115](../2013/63-resource-management-amendment-act-2013.md#DLM5463754) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 195A(4): amended, on 3 March 2015, by [section 115](../2013/63-resource-management-amendment-act-2013.md#DLM5463754) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -13308,6 +13492,185 @@ the Environment Court may make an order giving the heritage protection authority
 - Section 198(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 198(4)(a): amended, on 1 July 1996, pursuant to section 2(1) of the Survey Amendment Act 1996 (1996 No 55).
 - Section 198(4)(b): amended, on 1 July 1996, pursuant to section 2(1) of the Survey Amendment Act 1996 (1996 No 55).
+
+</details>
+
+### Time limits from which time periods are excluded in relation to designations and heritage orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 March 2015, by [section 116](../2013/63-resource-management-amendment-act-2013.md#DLM5463755) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
+<a id="DLM6398659"></a>
+
+#### 198AA Time limits from which time periods are excluded in relation to designations and heritage orders
+
+(1) This section provides for the deferral of certain time limits relating to designations and heritage orders.
+
+(2) The first column of the table lists the provisions specifying time limits from which certain time periods must be excluded.
+
+(3) The second column lists the provisions describing time periods that must be excluded from the corresponding time limits.
+
+| **Provisions specifying time limits** | **Provisions describing time periods to be excluded** |
+| --- | --- |
+| [Section 95](#DLM234326) (which relates to the time limit for notification) as applied by [section 169(1)](#DLM236237) or [190(1)](#DLM236725) to a notice of requirement given to a territorial authority | [Section 198AB(2), (4), or (6)](#DLM6398627)<br>[Section 198AD(2)](#DLM6398629) |
+| [Section 198D(3)](#DLM2420486) (which relates to the time limit for a territorial authority report on a notice of requirement, given to a territorial authority, to be directly referred to the Environment Court) | [Section 198AB(2), (4), or (6)](#DLM6398627)<br>[Section 198AD(4)](#DLM6398629) |
+| [Section 198J(2)](#DLM2420492) (which relates to the time limit for a territorial authority report on a notice of requirement, given by a territorial authority, to be directly referred to the Environment Court) | [Section 198AD(4)](#DLM6398629) |
+| [Section 168A(2AA)(a)](#DLM236227) or [189A(9A)(a)](#DLM236722) (which relates to the time limit for commencement of a hearing of a non-notified notice of requirement given by a territorial authority) | [Section 198AD(2)](#DLM6398629) |
+| [Section 168A(2AA)(b) or (c)](#DLM236227) or [189A(9A)(b) or (c)](#DLM236722) (which relates to the time limit for commencement of a hearing of a notified notice of requirement given by a territorial authority) | [Section 198AC(8)](#DLM6398643)<br>[Section 198AD(4)](#DLM6398629) |
+| [Section 169(3)(a)](#DLM236237) or [190(8)(a)](#DLM236725) (which relates to the time limit for commencement of a hearing of a non-notified notice of requirement given to a territorial authority) | [Section 198AB(2), (4), or (6)](#DLM6398627)<br>[Section 198AD(2)](#DLM6398629) |
+| [Section 169(3)(b) or (c)](#DLM236237) or [190(8)(b) or (c)](#DLM236725) (which relates to the time limit for commencement of a hearing of a notified notice of requirement given to a territorial authority) | [Section 198AB(2), (4), or (6)](#DLM6398627)<br>[Section 198AC(2), (4), or (6)](#DLM6398643)<br>[Section 198AD(4)](#DLM6398629) |
+
+<details><summary>Amendment history</summary>
+
+- Section 198AA: inserted, on 3 March 2015, by [section 116](../2013/63-resource-management-amendment-act-2013.md#DLM5463755) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
+<a id="DLM6398627"></a>
+
+#### 198AB Excluded time periods relating to provision of further information
+
+**Request for further information**
+
+(1) Subsection (2) applies when—
+
+- (a) a territorial authority has requested a requiring authority or heritage protection authority, under [section 92(1)](#DLM233884), to provide further information on a notice of requirement; and
+- (b) the request is the first request made by the territorial authority to the requiring authority or heritage protection authority under that provision—
+  - (i) at all; or
+  - (ii) after the closing date for submissions.
+
+(2) The period that must be excluded from every applicable time limit under [section 198AA](#DLM6398659) is the period—
+
+- (a) starting with the date of the request under [section 92(1)](#DLM233884); and
+- (b) ending as follows:
+  - (i) if the requiring authority or heritage protection authority provides the information within 15 working days, the date on which it provides the information:
+  - (ii) if the requiring authority or heritage protection authority agrees within 15 working days to provide the information and provides the information, the date on which it provides the information:
+  - (iii) if the requiring authority or heritage protection authority agrees within 15 working days to provide the information and does not provide the information, the date set under [section 92A(2)(a)](#DLM233895):
+  - (iv) if the requiring authority or heritage protection authority does not respond to the request within 15 working days, the date on which the period of 15 working days ends:
+  - (v) if the requiring authority or heritage protection authority refuses within 15 working days to provide the information, the date on which it refuses to provide the information.
+
+**Commissioning of report—other authority agrees**
+
+(3) Subsection (4) applies when—
+
+- (a) a territorial authority has notified a requiring authority or heritage protection authority, under [section 92(2)(b)](#DLM233884), of its wish to commission a report; and
+- (b) the requiring authority or heritage protection authority agrees, under [section 92B(1)](#DLM233897), to the commissioning of the report.
+
+(4) The period that must be excluded from every applicable time limit under [section 198AA](#DLM6398659) is the period—
+
+- (a) starting with the date of the notification under [section 92(2)(b)](#DLM233884); and
+- (b) ending with the date on which the territorial authority receives the report.
+
+**Commissioning of report—other authority disagrees**
+
+(5) Subsection (6) applies when—
+
+- (a) a territorial authority has notified a requiring authority or heritage protection authority, under [section 92(2)(b)](#DLM233884), of its wish to commission a report; and
+- (b) the requiring authority or heritage protection authority does not agree, under [section 92B(1)](#DLM233897), to the commissioning of the report.
+
+(6) The period that must be excluded from every applicable time limit under [section 198AA](#DLM6398659) is the period—
+
+- (a) starting with the date of the notification under [section 92(2)(b)](#DLM233884); and
+- (b) ending with the earlier of the following:
+  - (i) the date on which the period of 15 working days ends; and
+  - (ii) the date on which the territorial authority receives the requiring authority's or heritage protection authority's refusal, under [section 92B(1)](#DLM233897), to agree to the commissioning of the report.
+
+<details><summary>Amendment history</summary>
+
+- Section 198AB: inserted, on 3 March 2015, by [section 116](../2013/63-resource-management-amendment-act-2013.md#DLM5463755) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
+<a id="DLM6398643"></a>
+
+#### 198AC Excluded time periods relating to direct referral
+
+**Request for direct referral declined and no objection**
+
+(1) Subsection (2) applies when—
+
+- (a) a requiring authority or heritage protection authority makes a request under [section 198B(1)](#DLM2420484); and
+- (b) the territorial authority declines the request under [section 198C(4) to (5A)](#DLM2420485); and
+- (c) the requiring authority or heritage protection authority does not object under [section 357(8)](#DLM239342).
+
+(2) The period that must be excluded from every applicable time limit under [section 198AA](#DLM6398659) is the period—
+
+- (a) starting with the date on which the territorial authority receives the request; and
+- (b) ending with the date on which the 15 working days referred to in [section 357C(1)](#DLM239360) end.
+
+**Request for direct referral declined and objection dismissed**
+
+(3) Subsection (4) applies when—
+
+- (a) a requiring authority or heritage protection authority makes a request under [section 198B(1)](#DLM2420484); and
+- (b) the territorial authority declines the request under [section 198C(4) to (5A)](#DLM2420485); and
+- (c) the territorial authority dismisses the requiring authority's or heritage protection authority's objection under [section 357D](#DLM239362).
+
+(4) The period that must be excluded from every applicable time limit under [section 198AA](#DLM6398659) is the period—
+
+- (a) starting with the date on which the territorial authority receives the request; and
+- (b) ending with the date on which the territorial authority notifies the requiring authority or heritage protection authority of its decision to dismiss the objection.
+
+**Request for direct referral granted or objection upheld**
+
+(5) Subsection (6) applies when—
+
+- (a) a requiring authority or heritage protection authority makes a request under [section 198B(1)](#DLM2420484); and
+- (b) either—
+  - (i) the territorial authority grants the request under [section 198C(4) to (5A)](#DLM2420485); or
+  - (ii) the territorial authority declines the request under [section 198C(4) to (5A)](#DLM2420485), but upholds the requiring authority's or heritage protection authority's objection under [section 357D](#DLM239362).
+
+(6) The period that must be excluded from every applicable time limit under [section 198AA](#DLM6398659) is the period—
+
+- (a) starting with the date on which the territorial authority receives the request; and
+- (b) ending with the earlier of the following:
+  - (i) the date on which the 15 working days referred to in [section 198E(2)(a)](#DLM2420487) end; and
+  - (ii) the date on which the requiring authority or heritage protection authority advises the territorial authority that it does not intend to lodge a notice of motion with the Environment Court under [section 198E(2)](#DLM2420487).
+
+**Decision to make direct referral to Environment Court**
+
+(7) Subsection (8) applies when a territorial authority makes a decision under [section 198H(1)](#DLM2420490).
+
+(8) The period that must be excluded from every applicable time limit under [section 198AA](#DLM6398659) is the period—
+
+- (a) starting with the date on which the territorial authority makes the decision; and
+- (b) ending with the earlier of the following:
+  - (i) the date on which the 15 working days referred to in [section 198K(1)(a)](#DLM2420493) end; and
+  - (ii) the date on which the territorial authority decides not to lodge a notice of motion with the Environment Court under [section 198K(1)](#DLM2420493).
+
+<details><summary>Amendment history</summary>
+
+- Section 198AC: inserted, on 3 March 2015, by [section 116](../2013/63-resource-management-amendment-act-2013.md#DLM5463755) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
+<a id="DLM6398629"></a>
+
+#### 198AD Excluded time periods relating to other matters
+
+**Approval sought from affected persons or groups**
+
+(1) Subsection (2) applies when a requiring authority or heritage protection authority tries, for the purposes of [section 95E(3)](#DLM2416413), [95F](#DLM2416414), or [95G](#DLM3688785), to obtain approval for an activity from any person or group that may otherwise be considered an affected person, affected protected customary rights group, or affected customary marine title group in relation to the activity.
+
+(2) The period that must be excluded from every applicable time limit under [section 198AA](#DLM6398659) is the time taken by the requiring authority or heritage protection authority in trying to obtain the approvals, whether or not they are obtained.
+
+**Referral to mediation**
+
+(3) Subsection (4) applies when a territorial authority refers persons to mediation under [section 99A](#DLM234340).
+
+(4) The period that must be excluded from every applicable time limit under [section 198AA](#DLM6398659) is the period—
+
+- (a) starting with the date of the reference; and
+- (b) ending with the earlier of the following:
+  - (i) the date on which one of the persons referred to mediation gives the other persons referred and the mediator a written notice withdrawing the person's consent to the mediation; and
+  - (ii) the date on which the mediator reports the outcome of the mediation to the territorial authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 198AD: inserted, on 3 March 2015, by [section 116](../2013/63-resource-management-amendment-act-2013.md#DLM5463755) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -13448,7 +13811,7 @@ the Environment Court may make an order giving the heritage protection authority
 
 (2) The requirement is referred to the Environment Court by the requiring authority or heritage protection authority,—
 
-- (a) within 10 working days after receiving the report, lodging with the Environment Court a notice of motion in the prescribed form applying for confirmation of the requirement and specifying the grounds upon which the application for confirmation is made, and a supporting affidavit as to the matters giving rise to that application; and
+- (a) within 15 working days after receiving the report, lodging with the Environment Court a notice of motion in the prescribed form applying for confirmation of the requirement and specifying the grounds upon which the application for confirmation is made, and a supporting affidavit as to the matters giving rise to that application; and
 - (b) as soon as is reasonably practicable after lodging the notice of motion, serving a copy of the notice of motion and affidavit on—
   - (i) the territorial authority that granted the requiring authority's or heritage protection authority's request under [section 198B](#DLM2420484); and
   - (ii) every person who made a submission to the territorial authority on the requirement; and
@@ -13486,6 +13849,7 @@ the Environment Court may make an order giving the heritage protection authority
 
 - Section 198E: inserted, on 1 October 2009, by [section 119](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286135) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 198E(2): replaced, on 4 September 2013, by [section 41(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463547) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198E(2)(a): amended, on 3 March 2015, by [section 117](../2013/63-resource-management-amendment-act-2013.md#DLM5463762) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 198E(4): amended, on 4 September 2013, by [section 41(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463547) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 198E(5): amended, on 4 September 2013, by [section 41(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463547) of the Resource Management Amendment Act 2013 (2013 No 63).
 
@@ -13511,15 +13875,18 @@ The territorial authority that would have dealt with the requirement had the Env
 
 - (a) a requiring authority or heritage protection authority receives a report under [section 198D(5)](#DLM2420486); and
 - (b) either—
-  - (i) the requiring authority or heritage protection authority advises the territorial authority that the requiring authority does not intend to lodge a notice of motion with the Environment Court under [section 198E(2)](#DLM2420487); or
-  - (ii) the requiring authority or heritage protection authority does not lodge a notice of motion with the Environment Court under [section 198E(2)](#DLM2420487); and
-- (c) the requiring authority or heritage protection authority continues to want the requirement dealt with.
+  - (i) the requiring authority or heritage protection authority advises the territorial authority that it does not intend to lodge a notice of motion with the Environment Court under [section 198E(2)](#DLM2420487); or
+  - (ii) the requiring authority or heritage protection authority does not lodge a notice of motion with the Environment Court under [section 198E(2)](#DLM2420487).
+- (c) *\[Repealed\]*
 
 (2) The territorial authority must deal with the requirement.
 
 <details><summary>Amendment history</summary>
 
 - Section 198G: inserted, on 1 October 2009, by [section 119](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286135) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 198G(1)(b)(i): amended, on 3 March 2015, by [section 118(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463763) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198G(1)(b)(ii): amended, on 3 March 2015, by [section 118(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463763) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198G(1)(c): repealed, on 3 March 2015, by [section 118(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463763) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -13607,7 +13974,7 @@ The territorial authority that would have dealt with the requirement had the Env
 
 (1) If the territorial authority continues to want the requirement to be determined by the Environment Court, the requirement is referred to the court by the territorial authority,—
 
-- (a) within 10 working days after preparing the report, lodging with the Environment Court a notice of motion in the prescribed form applying for confirmation of the requirement and specifying the grounds upon which the application for confirmation is made, and a supporting affidavit as to the matters giving rise to that application; and
+- (a) within 15 working days after preparing the report, lodging with the Environment Court a notice of motion in the prescribed form applying for confirmation of the requirement and specifying the grounds upon which the application for confirmation is made, and a supporting affidavit as to the matters giving rise to that application; and
 - (b) as soon as is reasonably practicable after lodging the notice of motion, serving a copy of the notice of motion and affidavit on every person who made a submission to the territorial authority on the requirement; and
 - (c) telling the Registrar of the Environment Court by written notice when the copies have been served.
 
@@ -13643,6 +14010,7 @@ The territorial authority that would have dealt with the requirement had the Env
 
 - Section 198K: inserted, on 1 October 2009, by [section 119](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286135) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 198K(1): replaced, on 4 September 2013, by [section 43(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463549) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198K(1)(a): amended, on 3 March 2015, by [section 119](../2013/63-resource-management-amendment-act-2013.md#DLM5463764) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 198K(3): amended, on 4 September 2013, by [section 43(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463549) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 198K(4): amended, on 4 September 2013, by [section 43(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463549) of the Resource Management Amendment Act 2013 (2013 No 63).
 
@@ -13667,14 +14035,16 @@ The territorial authority that would have dealt with the requirement had the Env
 (1) This section applies when—
 
 - (a) a territorial authority prepares a report under [section 198J](#DLM2420492); and
-- (b) the territorial authority does not lodge a notice of motion with the Environment Court under [section 198K(1)](#DLM2420493); and
-- (c) the territorial authority continues to want the requirement dealt with.
+- (b) the territorial authority does not lodge a notice of motion with the Environment Court under [section 198K(1)](#DLM2420493).
+- (c) *\[Repealed\]*
 
 (2) The territorial authority must deal with the requirement.
 
 <details><summary>Amendment history</summary>
 
 - Section 198M: inserted, on 1 October 2009, by [section 119](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286135) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 198M(1)(b): amended, on 3 March 2015, by [section 120(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463765) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198M(1)(c): repealed, on 3 March 2015, by [section 120(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463765) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -13842,17 +14212,24 @@ shall endeavour, in his or her submission,—
 
 (2) *\[Repealed\]*
 
-(3) [Sections 39 to 42](#DLM233065) and [99 to 100](#DLM234338) and [101](#DLM234345) shall, with all necessary modifications, apply in respect of an application to a special tribunal as if—
+(3) [Sections 39](#DLM233065), [40 to 42](#DLM233077), [99 to 100](#DLM234338), and [101](#DLM234345) shall, with all necessary modifications, apply in respect of an application to a special tribunal as if—
 
 - (a) every reference in those sections to a consent authority were a reference to the special tribunal; and
 - (b) every reference in those sections to a resource consent were a reference to a water conservation order.
 
-(4) Without limiting [sections 39 to 42](#DLM233065), and [99](#DLM234338), [100](#DLM234343), and [101(1), (2), and (3)](#DLM234345), every inquiry shall be held in public at a place determined by the special tribunal as being near to the water body to which the application relates.
+(3A) However, [section 101(2)](#DLM234345) does not apply to the application, and the date for the commencement of the hearing is as follows:
+
+- (a) if the special tribunal gives a direction under [section 41B](#DLM233084), the date must be within 40 working days after the closing date for submissions on the application:
+- (b) if the special tribunal does not give a direction under [section 41B](#DLM233084), the date must be within 25 working days after the closing date for submissions on the application.
+
+(4) In addition, any hearing must be held at a place determined by the special tribunal that is near the water body to which the application relates.
 
 <details><summary>Amendment history</summary>
 
 - Section 206(2): repealed, on 1 October 2009, by [section 122(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218754) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 206(3): amended, on 1 October 2009, by [section 122(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218754) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 206(3): amended, on 3 March 2015, by [section 121(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463766) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 206(3A): inserted, on 3 March 2015, by [section 121(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463766) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 206(4): replaced, on 3 March 2015, by [section 121(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463766) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -18676,6 +19053,8 @@ any of those persons may apply to the Environment Court for an order authorising
 
 (3) A person whose application to a consent authority is determined to be incomplete under [section 88(3)](#DLM233858) has a right of objection to the consent authority.
 
+(3A) A person has a right of objection to a consent authority that decides to return the person's application under [section 91C(2)](#DLM6397397).
+
 (4) A person whose application or submission is declined to be processed or considered by a board of inquiry exercising the powers of a consent authority under [section 99(8)](#DLM234338) has a right of objection to the board.
 
 (5) A person who requests a certificate of compliance from the EPA under [section 139(13)(a)](#DLM235278) has a right of objection to the EPA about the EPA's decision on the request.
@@ -18691,6 +19070,7 @@ any of those persons may apply to the Environment Court for an order authorising
 <details><summary>Amendment history</summary>
 
 - Section 357: replaced, on 1 October 2009, by [section 142](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286143) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 357(3A): inserted, on 3 March 2015, by [section 122](../2013/63-resource-management-amendment-act-2013.md#DLM5463767) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 357(8): amended, on 4 September 2013, by [section 59](../2013/63-resource-management-amendment-act-2013.md#DLM5463571) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
@@ -18815,7 +19195,7 @@ There is a right of objection,—
 
 #### 358 Appeals against certain decisions or objections
 
-(1) Any person who has made an objection under [section 357](#DLM239342) or [section 357A(1)(a), (d), (f), or (g)](#DLM239356) or [section 357B](#DLM239358) may appeal to the Environment Court against the decision on the objection. Appeals from objections under section 357(4) or (8) or, for objections only to a board of inquiry, under section 357(2) are excluded.
+(1) Any person who has made an objection under [section 357](#DLM239342) or [section 357A(1)(a), (d), (f), or (g)](#DLM239356) or [section 357B](#DLM239358) may appeal to the Environment Court against the decision on the objection. Appeals from objections under [section 357(3A), (4), or (8)](#DLM239342) or, for objections only to a board of inquiry, under section 357(2) are excluded.
 
 (2) Notice of an appeal under this section shall be in the prescribed form, stating the reasons for the appeal, and shall be lodged with the court within 15 working days after the decision on the objection being notified to that person under [section 357D(2)](#DLM239362) or within such further time as the Environment Court may in any case allow.
 
@@ -18826,6 +19206,7 @@ There is a right of objection,—
 <details><summary>Amendment history</summary>
 
 - Section 358(1): replaced, on 7 July 1993, by [section 162](../1993/65-resource-management-amendment-act-1993.md#DLM303591) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 358(1): amended, on 3 March 2015, by [section 123](../2013/63-resource-management-amendment-act-2013.md#DLM5463768) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 358(1): amended, on 1 October 2009, by [section 146(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218788) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 358(1): amended, on 1 October 2009, by [section 146(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218788) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 358(1): amended, on 10 August 2005, by [section 125(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360631) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -22141,13 +22522,14 @@ A local authority may amend, without using the process in this schedule, an oper
 
 (1) A request made under [clause 21](#DLM241515) shall be made to the appropriate local authority in writing and shall explain the purpose of, and reasons for, the proposed plan or change to a policy statement or plan and contain an evaluation report prepared in accordance with [section 32](#DLM232582) for the proposed plan or change.
 
-(2) Where environmental effects are anticipated, the request shall describe those effects, taking into account the provisions of [Schedule 4](#DLM242008), in such detail as corresponds with the scale and significance of the actual or potential environmental effects anticipated from the implementation of the change, policy statement, or plan.
+(2) Where environmental effects are anticipated, the request shall describe those effects, taking into account [clauses 6](#DLM6399039) and [7](#DLM6399041) of Schedule 4, in such detail as corresponds with the scale and significance of the actual or potential environmental effects anticipated from the implementation of the change, policy statement, or plan.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 22: replaced, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 22(1): amended, on 3 December 2013, for all purposes, by [section 85](../2013/63-resource-management-amendment-act-2013.md#DLM5463712) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Schedule 1 clause 22(1): amended, on 1 August 2003, by [section 92(13)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Schedule 1 clause 22(2): amended, on 3 March 2015, by [section 124](../2013/63-resource-management-amendment-act-2013.md#DLM5463769) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -22760,39 +23142,25 @@ The quality of the water shall not be altered in those characteristics which hav
 
 <a id="DLM242008"></a>
 
-## Schedule 4 Assessment of effects on the environment
+## Schedule 4 Information required in application for resource consent
 
 [s 88](#DLM233858), [Schedule 1](#DLM240686)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 heading: amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Schedule 4: replaced, on 3 March 2015, by [section 125](../2013/63-resource-management-amendment-act-2013.md#DLM5463770) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
 <a id="DLM242009"></a>
 
-#### 1 Matters that should be included in an assessment of effects on the environment
+#### 1 Information must be specified in sufficient detail
 
-Subject to the provisions of any policy statement or plan, an assessment of effects on the environment for the purposes of [section 88](#DLM233858) should include—
-
-- (a) a description of the proposal:
-- (b) where it is likely that an activity will result in any significant adverse effect on the environment, a description of any possible alternative locations or methods for undertaking the activity:
-- (c) *\[Repealed\]*
-- (d) an assessment of the actual or potential effect on the environment of the proposed activity:
-- (e) where the activity includes the use of hazardous substances and installations, an assessment of any risks to the environment which are likely to arise from such use:
-- (f) where the activity includes the discharge of any contaminant, a description of—
-  - (i) the nature of the discharge and the sensitivity of the proposed receiving environment to adverse effects; and
-  - (ii) any possible alternative methods of discharge, including discharge into any other receiving environment:
-- (g) a description of the mitigation measures (safeguards and contingency plans where relevant) to be undertaken to help prevent or reduce the actual or potential effect:
-- (h) identification of the persons affected by the proposal, the consultation undertaken, if any, and any response to the views of any person consulted:
-- (i) where the scale or significance of the activity's effect are such that monitoring is required, a description of how, once the proposal is approved, effects will be monitored and by whom.
+Any information required by this schedule, including an assessment under [clause 2(1)(f) or (g)](#DLM242018), must be specified in sufficient detail to satisfy the purpose for which it is required.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 1: amended, on 1 August 2003, by [section 94(a)](../2003/23-resource-management-amendment-act-2003.md#DLM196394) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Schedule 4 clause 1(c): repealed, on 7 July 1993, by [section 225](../1993/65-resource-management-amendment-act-1993.md#DLM303758) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 4 clause 1(h): replaced, on 10 August 2005, by [section 129(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 4 clause 1: replaced, on 3 March 2015, by [section 125](../2013/63-resource-management-amendment-act-2013.md#DLM5463770) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -22800,41 +23168,168 @@ Subject to the provisions of any policy statement or plan, an assessment of effe
 
 #### 1AA
 
-To avoid doubt, [clause 1(h)](#DLM242009) obliges an applicant to report as to the persons identified as being affected by the proposal, but does not—
-
-- (a) oblige the applicant to consult with any person; or
-- (b) create any ground for expecting that the applicant will consult with any person.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 1AA: inserted, on 10 August 2005, by [section 129(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 4 clause 1AA: repealed, on 3 March 2015, by [section 125](../2013/63-resource-management-amendment-act-2013.md#DLM5463770) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM242016"></a>
 
 #### 1A Matters to be included in assessment of effects on environment
 
-An assessment of effects on the environment for the purposes of [section 88](#DLM233858) must include, in a case where the activity for which a resource consent is sought will, or is likely to, have adverse effects that are more than minor on the exercise of a protected customary right, a description of possible alternative locations or methods for the exercise of the proposed activity (unless written approval for the proposed activity is given by the protected customary rights group).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 1A: replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Schedule 4 clause 1A: repealed, on 3 March 2015, by [section 125](../2013/63-resource-management-amendment-act-2013.md#DLM5463770) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM242018"></a>
 
-#### 2 Matters that should be considered when preparing an assessment of effects on the environment
+#### 2 Information required in all applications
 
-Subject to the provisions of any policy statement or plan, any person preparing an assessment of the effects on the environment should consider the following matters:
+(1) An application for a resource consent for an activity (the **activity**) must include the following:
 
-- (a) any effect on those in the neighbourhood and, where relevant, the wider community including any socio-economic and cultural effects:
+- (a) a description of the activity:
+- (b) a description of the site at which the activity is to occur:
+- (c) the full name and address of each owner or occupier of the site:
+- (d) a description of any other activities that are part of the proposal to which the application relates:
+- (e) a description of any other resource consents required for the proposal to which the application relates:
+- (f) an assessment of the activity against the matters set out in [Part 2](#DLM231904):
+- (g) an assessment of the activity against any relevant provisions of a document referred to in [section 104(1)(b)](#DLM234355).
+
+(2) The assessment under subclause (1)(g) must include an assessment of the activity against—
+
+- (a) any relevant objectives, policies, or rules in a document; and
+- (b) any relevant requirements, conditions, or permissions in any rules in a document; and
+- (c) any other relevant requirements in a document (for example, in a national environmental standard or other regulations).
+
+(3) An application must also include an assessment of the activity's effects on the environment that—
+
+- (a) includes the information required by [clause 6](#DLM6399039); and
+- (b) addresses the matters specified in [clause 7](#DLM6399041); and
+- (c) includes such detail as corresponds with the scale and significance of the effects that the activity may have on the environment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 2: replaced, on 3 March 2015, by [section 125](../2013/63-resource-management-amendment-act-2013.md#DLM5463770) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
+<a id="DLM6399446"></a>
+
+#### 3 Additional information required in some applications
+
+An application must also include any of the following that apply:
+
+- (a) if any permitted activity is part of the proposal to which the application relates, a description of the permitted activity that demonstrates that it complies with the requirements, conditions, and permissions for the permitted activity (so that a resource consent is not required for that activity under [section 87A(1)](#DLM2414711)):
+- (b) if the application is affected by [section 124](#DLM235206) or [165ZH(1)(c)](#DLM236097) (which relate to existing resource consents), an assessment of the value of the investment of the existing consent holder (for the purposes of [section 104(2A)](#DLM234355)):
+- (c) if the activity is to occur in an area within the scope of a planning document prepared by a customary marine title group under [section 85](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597401) of the Marine and Coastal Area (Takutai Moana) Act 2011, an assessment of the activity against any resource management matters set out in that planning document (for the purposes of [section 104(2B)](#DLM234355)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 3: inserted, on 3 March 2015, by [section 125](../2013/63-resource-management-amendment-act-2013.md#DLM5463770) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
+<a id="DLM6399448"></a>
+
+#### 4 Additional information required in application for subdivision consent
+
+An application for a subdivision consent must also include information that adequately defines the following:
+
+- (a) the position of all new boundaries:
+- (b) the areas of all new allotments, unless the subdivision involves a cross lease, company lease, or unit plan:
+- (c) the locations and areas of new reserves to be created, including any esplanade reserves and esplanade strips:
+- (d) the locations and areas of any existing esplanade reserves, esplanade strips, and access strips:
+- (e) the locations and areas of any part of the bed of a river or lake to be vested in a territorial authority under [section 237A](#DLM237276):
+- (f) the locations and areas of any land within the coastal marine area (which is to become part of the common marine and coastal area under [section 237A](#DLM237276)):
+- (g) the locations and areas of land to be set aside as new roads.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 4: inserted, on 3 March 2015, by [section 125](../2013/63-resource-management-amendment-act-2013.md#DLM5463770) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
+<a id="DLM6399450"></a>
+
+#### 5 Additional information required in application for reclamation
+
+An application for a resource consent for reclamation must also include information to show the area to be reclaimed, including the following:
+
+- (a) the location of the area:
+- (b) if practicable, the position of all new boundaries:
+- (c) any part of the area to be set aside as an esplanade reserve or esplanade strip.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 5: inserted, on 3 March 2015, by [section 125](../2013/63-resource-management-amendment-act-2013.md#DLM5463770) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
+### Assessment of environmental effects
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 March 2015, by [section 125](../2013/63-resource-management-amendment-act-2013.md#DLM5463770) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
+<a id="DLM6399039"></a>
+
+#### 6 Information required in assessment of environmental effects
+
+(1) An assessment of the activity's effects on the environment must include the following information:
+
+- (a) if it is likely that the activity will result in any significant adverse effect on the environment, a description of any possible alternative locations or methods for undertaking the activity:
+- (b) an assessment of the actual or potential effect on the environment of the activity:
+- (c) if the activity includes the use of hazardous substances and installations, an assessment of any risks to the environment that are likely to arise from such use:
+- (d) if the activity includes the discharge of any contaminant, a description of—
+  - (i) the nature of the discharge and the sensitivity of the receiving environment to adverse effects; and
+  - (ii) any possible alternative methods of discharge, including discharge into any other receiving environment:
+- (e) a description of the mitigation measures (including safeguards and contingency plans where relevant) to be undertaken to help prevent or reduce the actual or potential effect:
+- (f) identification of the persons affected by the activity, any consultation undertaken, and any response to the views of any person consulted:
+- (g) if the scale and significance of the activity's effects are such that monitoring is required, a description of how and by whom the effects will be monitored if the activity is approved:
+- (h) if the activity will, or is likely to, have adverse effects that are more than minor on the exercise of a protected customary right, a description of possible alternative locations or methods for the exercise of the activity (unless written approval for the activity is given by the protected customary rights group).
+
+(2) A requirement to include information in the assessment of environmental effects is subject to the provisions of any policy statement or plan.
+
+(3) To avoid doubt, subclause (1)(f) obliges an applicant to report as to the persons identified as being affected by the proposal, but does not—
+
+- (a) oblige the applicant to consult any person; or
+- (b) create any ground for expecting that the applicant will consult any person.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 6: inserted, on 3 March 2015, by [section 125](../2013/63-resource-management-amendment-act-2013.md#DLM5463770) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
+<a id="DLM6399041"></a>
+
+#### 7 Matters that must be addressed by assessment of environmental effects
+
+(1) An assessment of the activity's effects on the environment must address the following matters:
+
+- (a) any effect on those in the neighbourhood and, where relevant, the wider community, including any social, economic, or cultural effects:
 - (b) any physical effect on the locality, including any landscape and visual effects:
 - (c) any effect on ecosystems, including effects on plants or animals and any physical disturbance of habitats in the vicinity:
-- (d) any effect on natural and physical resources having aesthetic, recreational, scientific, historical, spiritual, or cultural, or other special value for present or future generations:
-- (e) any discharge of contaminants into the environment, including any unreasonable emission of noise and options for the treatment and disposal of contaminants:
+- (d) any effect on natural and physical resources having aesthetic, recreational, scientific, historical, spiritual, or cultural value, or other special value, for present or future generations:
+- (e) any discharge of contaminants into the environment, including any unreasonable emission of noise, and options for the treatment and disposal of contaminants:
 - (f) any risk to the neighbourhood, the wider community, or the environment through natural hazards or the use of hazardous substances or hazardous installations.
+
+(2) The requirement to address a matter in the assessment of environmental effects is subject to the provisions of any policy statement or plan.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 7: inserted, on 3 March 2015, by [section 125](../2013/63-resource-management-amendment-act-2013.md#DLM5463770) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
 
 <a id="DLM242019"></a>
 
@@ -24549,7 +25044,7 @@ Maungaharuru-Tangitū Hapū Claims Settlement Act 2014 (2014 No 12): [section 50
 
 Raukawa Claims Settlement Act 2014 (2014 No 7): [section 41](../2014/7-raukawa-claims-settlement-act-2014.md#DLM5323587)
 
-Resource Management Amendment Act 2013 (2013 No 63): [Parts 1](../2013/63-resource-management-amendment-act-2013.md#DLM5463901), [2](../2013/63-resource-management-amendment-act-2013.md#DLM5463902)
+[Resource Management Amendment Act 2013](../2013/63-resource-management-amendment-act-2013.md#DLM4921601) (2013 No 63)
 
 Waitaha Claims Settlement Act 2013 (2013 No 38): [section 40](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732523)
 
