@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2015-03-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 4 March 2015
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -22,7 +22,7 @@ At Wellington this 28th day of September 2009
 
 Present:<br>His Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -272,7 +272,7 @@ In these regulations, unless the context otherwise requires, **class**,—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4(h): inserted, on 1 January 2011, by [regulation 5](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256603) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 4(h): inserted, on 1 January 2011, by [regulation 5](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256603) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Regulation 4(i): replaced, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 </details>
@@ -593,9 +593,7 @@ where—
 
 *EF* is the emissions factor for the class of LPG
 
-*EF<sub>LPG</sub>* is the carbon dioxide emissions factor for LPG calculated as follows:<br>|  |
-| --- |
-| ![Image](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009/climater14.jpg) |<br>where—<br>*v<sub>PRO</sub>* is the volume fraction of propane in the LPG
+*EF<sub>LPG</sub>* is the carbon dioxide emissions factor for LPG calculated as follows:<br>![formula](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009/climater14.jpg)<br>where—<br>*v<sub>PRO</sub>* is the volume fraction of propane in the LPG
 
 *EF<sub>M+N</sub>* is the aggregate emission factor for CH<sub>4</sub> and N<sub>2</sub>O emissions for natural gas expressed in tCO<sub>2</sub>e/t from [table 5](#DLM2391207) in Schedule 2
 
@@ -939,10 +937,10 @@ A person who wishes to use the standard method option 2 to calculate emissions f
     - (B) the calorific value of the used or waste oil; and
 - (b) calculate emissions from the class of used or waste oil, used tyres, or municipal waste as follows:
 
-  |  |  |  |  |  |  |  |  |
-  | --- | --- | --- | --- | --- | --- | --- | --- |
-  | E<sub>2</sub> | = |  | ( | D | − B × CV) | × | EF |
-  |  |  | U |  |  |  |  |  |
+  |  |  |  |
+  | --- | --- | --- |
+  | E<sub>2</sub> = ( | D | − B × CV) × EF |
+  | U |  |  |
 
   where—
 
@@ -994,7 +992,7 @@ A person who wishes to use the standard method option 2 to calculate emissions f
 
   |  |  |  |
   | --- | --- | --- |
-  | mr<sub>gastype</sub> | = | mw<sub>gastype</sub> × P × F × C |
+  | mr<sub>gastype</sub> = |  | mw<sub>gastype</sub> × P × F × C |
   |  | R × T |  |
 
   where—
@@ -1340,10 +1338,10 @@ The following information must be collected and recorded in relation to aluminiu
 
 (1) Emissions in relation to aluminium produced by the person in the year must be calculated in accordance with the following formula:
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| TE | = |  | (A + B + C) + \[D × F × | (G × H) + (I × J) | \] |
-|  |  | 1000 |  |  |  |
+|  |  |  |  |
+| --- | --- | --- | --- |
+| TE = (A + B + C) + \[D × F × |  | (G × H) + (I × J) | \] |
+|  | 1000 |  |  |
 
 where—
 
@@ -1363,7 +1361,7 @@ where—
 
 *I* is the slope coefficient for CF<sub>4</sub>, as recorded under [regulation 34(f)](#DLM2391668)
 
-*J* is 7 490 (the global warming potential for CF<sub>4</sub>)
+*J* is 7 390 (the global warming potential for CF<sub>4</sub>)
 
 *TE* is the total emissions for the activity of producing aluminium for the year in tonnes.
 
@@ -1372,7 +1370,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Regulation 35(1) formula item H: amended, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 10(1)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578718) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
-- Regulation 35(1) formula item J: amended, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 10(2)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578718) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
+- Regulation 35(1) formula item J: amended, on 4 March 2015 (applying from 31 December 2014), by [regulation 5](../2014/365-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6313842) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2014 (LI 2014/365).
 
 </details>
 
@@ -1552,7 +1550,7 @@ Emissions in relation to an item of electrical switchgear that uses sulphur hexa
 
 |  |  |  |
 | --- | --- | --- |
-| TE = |  | GWP × \[(A – (Σ (B – C)) + (Σ (D – E))\] |
+| TE = |  | GWP × \[(A − (Σ (B − C)) + (Σ (D − E))\] |
 |  | 1000 |  |
 
 where—
@@ -1617,7 +1615,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Heading: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 
 </details>
 
@@ -1629,7 +1627,7 @@ A person must comply with [regulations 44H to 44N](#DLM3513345) if the person, i
 
 <details><summary>Amendment history</summary>
 
-- Regulation 44G: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 44G: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Regulation 44G: amended, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 </details>
@@ -1659,7 +1657,7 @@ The person must collect and record—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 44I: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 44I: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 
 </details>
 
@@ -1686,7 +1684,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 44J: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 44J: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 
 </details>
 
@@ -1742,7 +1740,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Heading: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 
 </details>
 
@@ -1754,7 +1752,7 @@ A person must comply with [regulations 44P](#DLM3513364) and [44Q](#DLM3513365) 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 44O: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 44O: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Regulation 44O: amended, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 </details>
@@ -1772,7 +1770,7 @@ The person must collect and record the following information in relation to each
 
 <details><summary>Amendment history</summary>
 
-- Regulation 44P: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 44P: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 
 </details>
 
@@ -1805,7 +1803,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 44Q: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 44Q: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 
 </details>
 
@@ -1813,7 +1811,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Heading: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 
 </details>
 
@@ -1835,7 +1833,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 44R: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 44R: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 
 </details>
 
@@ -2015,9 +2013,7 @@ where—
 
 *EF* is the emissions factor for the class of LPG in tCO<sub>2</sub>e/t
 
-*EF<sub>LPG</sub>* is the carbon dioxide emissions factor for LPG calculated as follows:<br>|  |
-| --- |
-| ![Image](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009/climater14.jpg) |<br>where—<br>*v<sub>PRO</sub>* is the volume fraction of propane in the LPG
+*EF<sub>LPG</sub>* is the carbon dioxide emissions factor for LPG calculated as follows:<br>![formula](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009/climater14.jpg)<br>where—<br>*v<sub>PRO</sub>* is the volume fraction of propane in the LPG
 
 *EF<sub>M+N</sub>* is the aggregate emissions factor for CH<sub>4</sub> and N<sub>2</sub>O emissions for natural gas expressed in tCO<sub>2</sub>e/t from [table 5](#DLM2391207) in Schedule 2
 
@@ -2211,10 +2207,10 @@ During 2013, 40 000 tonnes of imported lignite are added to the stockpile and 30
 
 (3) S in the formula in [regulation 8(1)](#DLM2390322) or [47(1)](#DLM2390335) must be calculated in accordance with the following formula:
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| S | = |  | TC<sub>added</sub> – (TS<sub>removed</sub> × | (SC<sub>opening</sub> + TC<sub>added</sub>) | ) |
-|  |  | TS |  |  |  |
+|  |  |  |  |
+| --- | --- | --- | --- |
+| S = TC<sub>added</sub> − (TS<sub>removed</sub> × |  | (SC<sub>opening</sub> + TC<sub>added</sub>) | ) |
+|  | TS |  |  |
 
 where—
 
@@ -2248,7 +2244,7 @@ During the year 60 000 tonnes of imported lignite were added (40 000 of a new cl
 
 Three calculations are necessary. Two to determine the stockpile adjustment for the two classes of imported coal and 1 for the class of purchased coal.
 
-Paragraph (a)(ii) of the definition of TS<sub>removed</sub> applies. Compared to the base stockpile of 20 000 tonnes, 50 000 tonnes have been removed. TS<sub>removed</sub> is 30 000 (50 000 – 20 000).
+Paragraph (a)(ii) of the definition of TS<sub>removed</sub> applies. Compared to the base stockpile of 20 000 tonnes, 50 000 tonnes have been removed. TS<sub>removed</sub> is 30 000 (50 000 − 20 000).
 
 **Imported coal of the class to which the default emissions factor applies**
 
@@ -2391,7 +2387,7 @@ Using the figures from the example for clause 5, if the participant referred to 
 
 |  |  |  |
 | --- | --- | --- |
-| CV<sub>2</sub> | = | (SC<sub>opening</sub> × CV<sub>opening</sub>) + (TC<sub>added</sub> × CVT<sub>added</sub>) |
+| CV<sub>2</sub> = |  | (SC<sub>opening</sub> × CV<sub>opening</sub>) + (TC<sub>added</sub> × CVT<sub>added</sub>) |
 |  | SC<sub>opening</sub> + TC<sub>added</sub> |  |
 
 where—
@@ -2414,7 +2410,7 @@ A participant has a stockpile of lignite. In the first stockpile adjustment year
 
 |  |  |  |
 | --- | --- | --- |
-| CV<sub>2</sub> | = | (SC<sub>opening</sub> × CV<sub>opening</sub>) + (TC<sub>added</sub> × CVT<sub>added</sub>) |
+| CV<sub>2</sub> = |  | (SC<sub>opening</sub> × CV<sub>opening</sub>) + (TC<sub>added</sub> × CVT<sub>added</sub>) |
 |  | SC<sub>opening</sub> + TC<sub>added</sub> |  |
 
 **Imported lignite**
@@ -2460,7 +2456,7 @@ SC<sub>opening</sub> for the next year is ∑(SY). This was 20 000 for the impor
 
 ## Schedule 2 Emissions and oxidation factors
 
-[rr 3](#DLM2393488), [8](#DLM2390322), [14](#DLM2390329), [17](#DLM2390317), [20](#DLM2391611), [23](#DLM2391627), [29](#DLM2393495), 29C, [32](#DLM2391657), [38](#DLM2391684), [41](#DLM2393499), [44](#DLM2393414), [47](#DLM2390335), [50](#DLM2390339)
+[rr 3](#DLM2393488), [8](#DLM2390322), [14](#DLM2390329), [17](#DLM2390317), [20](#DLM2391611), [23](#DLM2391627), [29](#DLM2393495), [29C](#DLM5881603), [32](#DLM2391657), [38](#DLM2391684), [41](#DLM2393499), [44](#DLM2393414), [47](#DLM2390335), [50](#DLM2390339)
 
 <details><summary>Amendment history</summary>
 
@@ -2561,11 +2557,12 @@ In this schedule—
 
 | **Class**<br>**Geothermal fluid used by** | **Emissions** <br>**factor** | **Unit** |
 | --- | --- | --- |
-| Kawerau II | 0.0286 | tCO<sub>2</sub>e/t steam |
-| Kawerau Industrial | 0.0286 | tCO<sub>2</sub>e/t steam |
-| Kawerau KA24 | 0.0286 | tCO<sub>2</sub>e/t steam |
-| Mokai I and II | 0.0088 | tCO<sub>2</sub>e/t steam |
-| Ngawha I and II | 0.2223 | tCO<sub>2</sub>e/t steam |
+| Kawerau II | 0.0194 | tCO<sub>2</sub>e/t steam |
+| Kawerau Industrial | 0.0194 | tCO<sub>2</sub>e/t steam |
+| Kawerau KA24 | 0.0194 | tCO<sub>2</sub>e/t steam |
+| Mokai I and II | 0.0052 | tCO<sub>2</sub>e/t steam |
+| Nga Awa Purua | 0.0176 | tCO<sub>2</sub>e/t steam |
+| Ngawha I and II | 0.0930 | tCO<sub>2</sub>e/t steam |
 | Ohaaki | 0.0591 | tCO<sub>2</sub>e/t steam |
 | Poihipi Road | 0.0049 | tCO<sub>2</sub>e/t steam |
 | Rotokawa I | 0.0220 | tCO<sub>2</sub>e/t steam |
@@ -2631,22 +2628,23 @@ In this schedule—
 
 ### Table 10 Mining or purchasing natural gas
 
-|  |  |  |
-| --- | --- | --- |
 | **Class** | **Emissions factor** | **Unit** |
-| Kaimiro | 55.08 | tCO<sub>2</sub>e/TJ |
-| Kapuni | 53.30 | tCO<sub>2</sub>e/TJ |
-| Kapuni LTS | 84.15 | tCO<sub>2</sub>e/TJ |
-| Kupe | 53.70 | tCO<sub>2</sub>e/TJ |
-| McKee | 53.99 | tCO<sub>2</sub>e/TJ |
-| Mangahewa | 53.33 | tCO<sub>2</sub>e/TJ |
-| Maui | 52.45 | tCO<sub>2</sub>e/TJ |
-| Ngatoro | 55.08 | tCO<sub>2</sub>e/TJ |
-| Pohokura | 53.73 | tCO<sub>2</sub>e/TJ |
-| Rimū/Kauri | 51.87 | tCO<sub>2</sub>e/TJ |
-| TAWN | 52.78 | tCO<sub>2</sub>e/TJ |
-| Turangi | 54.37 | tCO<sub>2</sub>e/TJ |
-| National average (2011 calendar year) | 53.35 | tCO<sub>2</sub>e/TJ |
+| --- | --- | --- |
+| Kaimiro | 54.60 | tCO<sub>2</sub>e/TJ |
+| Kapuni | 53.89 | tCO<sub>2</sub>e/TJ |
+| Kapuni LTS | 85.90 | tCO<sub>2</sub>e/TJ |
+| Kowhai | 53.34 | tCO<sub>2</sub>e/TJ |
+| Kupe | 54.13 | tCO<sub>2</sub>e/TJ |
+| Maari | 51.63 | tCO<sub>2</sub>e/TJ |
+| Mangahewa | 53.31 | tCO<sub>2</sub>e/TJ |
+| Maui | 52.37 | tCO<sub>2</sub>e/TJ |
+| McKee | 53.59 | tCO<sub>2</sub>e/TJ |
+| Ngatoro | 54.60 | tCO<sub>2</sub>e/TJ |
+| Pohokura | 53.77 | tCO<sub>2</sub>e/TJ |
+| Rimū/Kauri | 52.10 | tCO<sub>2</sub>e/TJ |
+| TWN | 52.78 | tCO<sub>2</sub>e/TJ |
+| Turangi | 55.03 | tCO<sub>2</sub>e/TJ |
+| National average (2012 year) | 53.53 | tCO<sub>2</sub>e/TJ |
 
 <details><summary>Amendment history</summary>
 
@@ -2655,12 +2653,18 @@ In this schedule—
 - Schedule 2 table 3 Part A: amended, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 11(4)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578719) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
 - Schedule 2 table 3 Part B: amended, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 11(4)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578719) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
 - Schedule 2 table 5: amended, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 11(5)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578719) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
+- Schedule 2 table 6 Part A: amended, on 4 March 2015 (applying from 31 December 2014), by [regulation 6(1)](../2014/365-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6313810) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2014 (LI 2014/365).
+- Schedule 2 table 6 Part A: amended, on 4 March 2015 (applying from 31 December 2014), by [regulation 6(2)](../2014/365-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6313810) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2014 (LI 2014/365).
+- Schedule 2 table 6 Part A: amended, on 4 March 2015 (applying from 31 December 2014), by [regulation 6(3)](../2014/365-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6313810) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2014 (LI 2014/365).
+- Schedule 2 table 6 Part A: amended, on 4 March 2015 (applying from 31 December 2014), by [regulation 6(4)](../2014/365-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6313810) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2014 (LI 2014/365).
+- Schedule 2 table 6 Part A: amended, on 4 March 2015 (applying from 31 December 2014), by [regulation 6(5)](../2014/365-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6313810) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2014 (LI 2014/365).
+- Schedule 2 table 6 Part A: amended, on 4 March 2015 (applying from 31 December 2014), by [regulation 6(6)](../2014/365-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6313810) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2014 (LI 2014/365).
 - Schedule 2 table 6 Part A: amended, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 11(6)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578719) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
 - Schedule 2 table 6 Part A: amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Schedule 2 table 6 Part A: amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(2)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Schedule 2 table 7: replaced (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(3)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Schedule 2 table 8A: inserted, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 11(7)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578719) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
-- Schedule 2 table 10: replaced, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 16](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077347) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Schedule 2 table 10: replaced, on 4 March 2015 (applying from 31 December 2014), by [regulation 6(7)](../2014/365-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6313810) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2014 (LI 2014/365).
 
 </details>
 
@@ -2672,7 +2676,7 @@ In this schedule—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2A: inserted, on 1 January 2011, by [regulation 18](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256607) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Schedule 2A: inserted, on 1 January 2011, by [regulation 18](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256607) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 
 </details>
 
@@ -2833,13 +2837,15 @@ This is a reprint of the Climate Change (Stationary Energy and Industrial Proces
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2014](../2014/365-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6313833) (LI 2014/365)
 
 [Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578700) (SR 2013/381)
 
