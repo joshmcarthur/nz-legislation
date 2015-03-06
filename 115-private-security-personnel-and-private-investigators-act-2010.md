@@ -9,9 +9,9 @@ assent: "2010-09-20"
 
 # Private Security Personnel and Private Investigators Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/115/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/115/en/2015-03-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2014
+**Version as at:** 6 March 2015
 
 **Assent:** 20 September 2010
 
@@ -64,7 +64,11 @@ In this Act, unless the context otherwise requires,—
 
 **confidential document destruction agent employee** has the meaning given to it in [section 16](#DLM2840719)
 
+**consumer goods** has the same meaning as in [section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of the Credit Contracts and Consumer Finance Act 2003
+
 **credit bureau** means a person, or an association of persons whether incorporated or unincorporated, who, in consideration of the payment of a subscription, fee, or levy, supplies to a subscriber to the service provided by that person or association, or to a member of that association, but to no other person, information relating to the financial position of a person
+
+**creditor** has the same meaning as in [section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of the Credit Contracts and Consumer Finance Act 2003, and includes a creditor referred to in section 83B(2)(b) of that Act
 
 **crowd controller** has the meaning given to it in [section 11](#DLM1594509)
 
@@ -120,6 +124,10 @@ In this Act, unless the context otherwise requires,—
   - (ii) obtain a copy of or an extract from; or
 - (b) a newspaper within the meaning of [section 2](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313301) of the Films, Videos, and Publications Classification Act 1993
 
+**repossession agent** has the meaning given to it in [section 8A](#DLM6400916)
+
+**repossession employee** has the meaning given to it in [section 16A](#DLM6400920)
+
 **responsible department** means the department of State that is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
 **responsible employee** means any or all of the classes of employee defined in [sections 13 to 19](#DLM2840713)
@@ -133,6 +141,15 @@ In this Act, unless the context otherwise requires,—
 **security technician** has the meaning given to it in [section 6](#DLM1594499)
 
 **security technician employee** has the meaning given to it in [section 14](#DLM2840715).
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **consumer goods**: inserted, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 4 **creditor**: inserted, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 4 **repossession agent**: inserted, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 4 **repossession employee**: inserted, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
 
 <a id="DLM1594495"></a>
 
@@ -161,7 +178,13 @@ In this Act, unless the context otherwise requires,—
   - (v) for any cultural or historical purpose or for any purpose relating to education, literature, or science; or
   - (vi) relating only to the person by whom he or she is engaged or retained; or
   - (vii) in the course of and for the purposes of the business of a bank, or of a credit bureau, or of a debt collecting agency; or
-- (b) he or she is a security technician, security consultant, confidential document destruction agent, property guard, personal guard, or crowd controller.
+- (b) he or she is a security technician, security consultant, confidential document destruction agent, repossession agent, property guard, personal guard, or crowd controller.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(4)(b): amended, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
 
 <a id="DLM1594499"></a>
 
@@ -194,6 +217,18 @@ In this Act, **confidential document destruction agent** means a person who for 
 
 - (a) collecting, for destruction, documents identified as being of a confidential nature; and
 - (b) destroying those documents.
+
+<a id="DLM6400916"></a>
+
+#### 8A Meaning of repossession agent
+
+In this Act, **repossession agent** means a person who for valuable consideration, either by himself or herself or in partnership with any other person, carries on a business of repossessing consumer goods on behalf of a creditor.
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
 
 <a id="DLM1594505"></a>
 
@@ -234,7 +269,7 @@ In this Act, **personal guard** means a person who for valuable consideration, e
 - (b) keeping order in a place (more than merely being expected to draw the attention of others to behaviour that is inappropriate or threatens to become inappropriate):
 - (c) removing any person from a place.
 
-(2) A person is not a crowd controller solely because he or she does the work described in section 10.
+(2) A person is not a crowd controller solely because he or she does the work described in [section 10](#DLM1594507).
 
 <a id="DLM1594511"></a>
 
@@ -289,6 +324,21 @@ In this Act, **confidential document destruction agent employee** means an indiv
 - (a) collects, for destruction, documents identified as being of a confidential nature; and
 - (b) destroys those documents.
 
+<a id="DLM6400920"></a>
+
+#### 16A Meaning of repossession employee
+
+In this Act, **repossession employee**—
+
+- (a) means an individual who in the course of his or her employment, or engagement as a contractor, by a repossession agent or a creditor repossesses, or holds himself or herself out as being authorised to repossess, consumer goods; and
+- (b) includes a creditor who carries out a repossession himself or herself, regardless of whether the creditor is, in fact, an employee.
+
+<details><summary>Amendment history</summary>
+
+- Section 16A: inserted, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
+
 <a id="DLM2840721"></a>
 
 #### 17 Meaning of property guard employee
@@ -333,18 +383,26 @@ In this Act, **personal guard employee** means an individual who in the course o
 
 <a id="DLM3223423"></a>
 
-#### 20 Governor-General may by Order in Council exclude persons from definition of property guard employee, personal guard employee, and crowd controller employee
+#### 20 Governor-General may by Order in Council exclude persons from definition of repossession employee, property guard employee, personal guard employee, and crowd controller employee
 
-(1) The Governor-General may, by Order in Council, made on the recommendation of the Minister, declare that certain persons or classes of persons are not any one of the classes of responsible employee described in [sections 17](#DLM2840721), [18](#DLM2840723), and [19](#DLM2840725)—
+(1) The Governor-General may, by Order in Council, made on the recommendation of the Minister, declare that certain persons or classes of persons are not any one of the classes of responsible employee described in [sections 16A](#DLM6400920), [17](#DLM2840721), [18](#DLM2840723), and [19](#DLM2840725)—
 
 - (a) by reason only of the fact that they do anything described in the order; or
-- (b) if they do anything described in [section 17](#DLM2840721), [18](#DLM2840723), or [19](#DLM2840725), as the case may be, only in the circumstances described in the order; or
+- (b) if they do anything described in [section 16A](#DLM6400920), [17](#DLM2840721), [18](#DLM2840723), or [19](#DLM2840725), as the case may be, only in the circumstances described in the order; or
 - (c) for the purpose of their work at a specified event or type of event provided that conditions specified in the order are complied with.
 
 (2) The Minister must not make a recommendation under subsection (1) unless the Minister—
 
 - (a) has consulted the persons or organisations that, in the opinion of the Minister, have an interest in the proposed declaration and is satisfied that there is no material benefit to be gained by requiring the persons concerned to hold certificates of approval; or
 - (b) is satisfied that the benefit to be gained by requiring the persons concerned to hold certificates of approval is outweighed by the public interest in ensuring that there are sufficient persons doing the work described in [sections 17 to 19](#DLM2840721) available to work at a major event declared under [section 7](../2007/35-major-events-management-act-2007.md#DLM413043) of the Major Events Management Act 2007, or events (whether or not organised by the major event organiser) associated with the major event.
+
+<details><summary>Amendment history</summary>
+
+- Section 20 heading: amended, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 20(1): amended, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 20(1)(b): amended, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
 
 <a id="DLM1594520"></a>
 
@@ -385,6 +443,7 @@ Nothing in this Act—
 - (b) a security technician:
 - (c) a security consultant:
 - (d) a confidential document destruction agent:
+- (da) a repossession agent:
 - (e) a property guard:
 - (f) a personal guard:
 - (g) a crowd controller.
@@ -396,6 +455,7 @@ Nothing in this Act—
 
 <details><summary>Amendment history</summary>
 
+- Section 23(1)(da): inserted, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 23(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -541,7 +601,7 @@ Nothing in this Act—
 If an application relates to more than 1 class of private security business the Licensing Authority—
 
 - (a) must assess the application in respect of each class of business to which it relates; and
-- (b) may, under section 33,—
+- (b) may, under [section 33](#DLM1594543),—
   - (i) grant the application in respect of all those classes of business; or
   - (ii) grant the application in respect of only 1 or more of those classes of business and refuse it in respect of the other 1 or more of those classes of business to which the application relates; or
   - (iii) refuse the application entirely.
@@ -743,6 +803,7 @@ The Licensing Authority must, after issuing a licence, notify the Commissioner o
 - (b) a security technician employee:
 - (c) a security consultant employee:
 - (d) a confidential document destruction agent employee:
+- (da) a repossession employee:
 - (e) a property guard employee:
 - (f) a personal guard employee:
 - (g) a crowd controller employee.
@@ -752,10 +813,11 @@ The Licensing Authority must, after issuing a licence, notify the Commissioner o
 - (a) is employed, engaged as a contractor, acts, or holds himself or herself out to any person or to the public as a person of any kind specified in subsection (1); and
 - (b) does not hold a certificate of approval authorising him or her as a responsible employee of that kind.
 
-(3) This section is subject to section 61.
+(3) This section is subject to [section 61](#DLM2840733).
 
 <details><summary>Amendment history</summary>
 
+- Section 44(1)(da): inserted, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 44(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -765,6 +827,8 @@ The Licensing Authority must, after issuing a licence, notify the Commissioner o
 #### 45 Offences by licensees, etc, relating to requirements to hold certificate of approval
 
 (1) No person who holds a licence may employ, engage as a contractor, or permit to act as a responsible employee any individual who does not hold an appropriate certificate of approval.
+
+(1A) No person, not being the holder of a licence, may employ, engage as a contractor, or permit to act as a repossession employee any individual who does not hold a certificate of approval as a repossession employee.
 
 (2) No person, not being the holder of a licence, may employ, engage as a contractor, or permit to act as a crowd controller employee any individual who does not hold a certificate of approval as a crowd controller employee.
 
@@ -776,6 +840,7 @@ The Licensing Authority must, after issuing a licence, notify the Commissioner o
 
 <details><summary>Amendment history</summary>
 
+- Section 45(1A): inserted, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 45(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -882,7 +947,7 @@ The Licensing Authority must, after issuing a licence, notify the Commissioner o
 If an application relates to more than 1 class of responsible employee, the Licensing Authority—
 
 - (a) must assess the application in respect of each class of responsible employee to which it relates; and
-- (b) may, under section 53,—
+- (b) may, under [section 53](#DLM1594575),—
   - (i) grant the application in respect of all those classes of responsible employee; or
   - (ii) grant the application in respect of only 1 or more of those classes of responsible employee and refuse it in respect of the other 1 or more of those classes of responsible employee to which the application relates; or
   - (iii) refuse the application entirely.
@@ -893,7 +958,7 @@ If an application relates to more than 1 class of responsible employee, the Lice
 
 (1) The Licensing Authority may grant an application only if—
 
-- (a) in the case of an applicant applying for a certificate as a responsible employee of a class in [section 13](#DLM2840713), [14](#DLM2840715), [17](#DLM2840721), [18](#DLM2840723), or [19](#DLM2840725), the applicant is of or over the age of 18 years; and
+- (a) in the case of an applicant applying for a certificate as a responsible employee of a class in [section 13](#DLM2840713), [14](#DLM2840715), [16A](#DLM6400920), [17](#DLM2840721), [18](#DLM2840723), or [19](#DLM2840725), the applicant is of or over the age of 18 years; and
 - (b) the requirements of [section 46](#DLM1594565) are satisfied.
 
 (2) Subsection (3) applies if the Licensing Authority is satisfied that no grounds of disqualification under [section 62](#DLM2840738) apply to the applicant.
@@ -913,6 +978,12 @@ If an application relates to more than 1 class of responsible employee, the Lice
 
 (8) The Licensing Authority must give written notice to the applicant and the Police (if an objection was filed) when it grants or refuses to grant an application, and give reasons for the grant or refusal of the application.
 
+<details><summary>Amendment history</summary>
+
+- Section 53(1)(a): amended, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
+
 ### Issue, duration, etc, of certificate of approval
 
 <a id="DLM1594577"></a>
@@ -930,10 +1001,19 @@ If an application relates to more than 1 class of responsible employee, the Lice
 
 #### 55 Effect of certificate of approval
 
-Subject to this Act and to any conditions imposed by the Authority, a certificate of approval authorises the holder to work during the currency of the certificate—
+(1) Subject to this Act and to any conditions imposed by the Authority, a certificate of approval authorises the holder to work during the currency of the certificate—
 
 - (a) as a responsible employee of any licensee carrying on the business to which the certificate of approval relates; or
-- (b) in the case of a crowd controller, as a responsible employee of any person.
+- (b) in the case of a crowd controller employee or a repossession employee, as a responsible employee of any person.
+
+(2) Subject to this Act, to the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511), and to any conditions imposed by the Authority, a certificate of approval that is held by a creditor referred to in [section 16A(b)](#DLM6400920) authorises the creditor to carry out a repossession of consumer goods himself or herself.
+
+<details><summary>Amendment history</summary>
+
+- Section 55(1)(b): replaced, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 55(2): inserted, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
 
 <a id="DLM1594579"></a>
 
@@ -985,7 +1065,7 @@ The Licensing Authority must, after issuing a certificate of approval, notify th
 
 (2) The Licensing Authority may issue a temporary certificate of approval at any time after receiving a correct application for a certificate of approval under [section 46](#DLM1594565) if,—
 
-- (a) in the case of an applicant applying for a certificate as a responsible employee of a class in [section 13](#DLM2840713), [14](#DLM2840715), [17](#DLM2840721), [18](#DLM2840723), or [19](#DLM2840725), the applicant is of or over the age of 18 years; and
+- (a) in the case of an applicant applying for a certificate as a responsible employee of a class in [section 13](#DLM2840713), [14](#DLM2840715), [16A](#DLM6400920), [17](#DLM2840721), [18](#DLM2840723), or [19](#DLM2840725), the applicant is of or over the age of 18 years; and
 - (b) the prescribed fee (if any) is paid; and
 - (c) except as provided for in subsection (3)(b), the application does not disclose any ground on which the applicant is disqualified under [section 62](#DLM2840738); and
 - (d) there is no reason to believe that the application contains statements that are incorrect; and
@@ -999,6 +1079,12 @@ The Licensing Authority must, after issuing a certificate of approval, notify th
 (4) A temporary certificate of approval issued under subsection (2) gives the holder all the rights and duties of a certificate of approval issued under [section 54](#DLM1594577) to be a responsible employee of the class or classes to which the application relates.
 
 (5) A temporary certificate of approval is in force for a period of 3 months after the date of its issue, or until a certificate of approval is issued to the applicant under [section 54](#DLM1594577), whichever comes first.
+
+<details><summary>Amendment history</summary>
+
+- Section 60(2)(a): amended, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
 
 ### Emergency appointments of responsible employees
 
@@ -1045,6 +1131,7 @@ The grounds of disqualification for an individual applicant for a licence, or an
   - (i) offence under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md); or
   - (ii) offence under any of [sections 216H to 216J](../1961/43-crimes-act-1961.md#DLM329855) of the Crimes Act 1961; or
   - (iii) offence under [section 10](../1986/121-fair-trading-act-1986.md#DLM96904), [11](../1986/121-fair-trading-act-1986.md#DLM96905), [12A](../1986/121-fair-trading-act-1986.md#DLM6156605), [13](../1986/121-fair-trading-act-1986.md#DLM96908), [16](../1986/121-fair-trading-act-1986.md#DLM96923), [19](../1986/121-fair-trading-act-1986.md#DLM96945), [21](../1986/121-fair-trading-act-1986.md#DLM96947), [24](../1986/121-fair-trading-act-1986.md#DLM96950), [47F](../1986/121-fair-trading-act-1986.md#DLM97335), or [47J](../1986/121-fair-trading-act-1986.md#DLM97343) of the Fair Trading Act 1986; or
+  - (iiia) offence under [section 103(1)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213185) of the Credit Contracts and Consumer Finance Act 2003 that involves a breach of any provision of Part 3A of that Act; or
   - (iv) offence under [section 8](../1997/92-harassment-act-1997.md#DLM417733) or [25](../1997/92-harassment-act-1997.md#DLM417765) of the Harassment Act 1997; or
   - (v) offence against [section 6](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) of the Misuse of Drugs Act 1975 in relation to a Class A controlled drug, a Class B controlled drug, or a Class C controlled drug, in relation to which the amount, level, or quantity at and over which the drug is presumed to be for supply is specified in [Schedule 5](../1975/116-misuse-of-drugs-act-1975.md#DLM436784) of that Act; or
   - (vi) offence of dishonesty; or
@@ -1058,6 +1145,7 @@ The grounds of disqualification for an individual applicant for a licence, or an
 <details><summary>Amendment history</summary>
 
 - Section 62(f)(iii): amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 62(f)(iiia): inserted, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 
 </details>
 
@@ -1071,6 +1159,7 @@ The grounds of disqualification for an individual applicant for a licence, or an
 
 - (a) the company has, within the preceding 7 years, been convicted of any—
   - (i) offence under [section 10](../1986/121-fair-trading-act-1986.md#DLM96904), [11](../1986/121-fair-trading-act-1986.md#DLM96905), [12](../1986/121-fair-trading-act-1986.md#DLM96906), [12A](../1986/121-fair-trading-act-1986.md#DLM6156605), [16](../1986/121-fair-trading-act-1986.md#DLM96923), [19](../1986/121-fair-trading-act-1986.md#DLM96945), [21](../1986/121-fair-trading-act-1986.md#DLM96947), [24](../1986/121-fair-trading-act-1986.md#DLM96950), [47F](../1986/121-fair-trading-act-1986.md#DLM97335), or [47J](../1986/121-fair-trading-act-1986.md#DLM97343) of the Fair Trading Act 1986; or
+  - (ia) offence under [section 103(1)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213185) of the Credit Contracts and Consumer Finance Act 2003 that involves a breach of any provision of Part 3A of that Act; or
   - (ii) offence of dishonesty; or
   - (iii) offence against [section 6](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) of the Misuse of Drugs Act 1975 in relation to a Class A controlled drug, a Class B controlled drug, or a Class C controlled drug, in relation to which the amount, level, or quantity at and over which the drug is presumed to be for supply is specified in [Schedule 5](../1975/116-misuse-of-drugs-act-1975.md#DLM436784) of that Act; or
   - (iv) offence under this Act of operating while unlicensed or employing or engaging a person without a certificate of approval, or an offence under [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md), or [52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) of the Private Investigators and Security Guards Act 1974; or
@@ -1085,6 +1174,7 @@ The grounds of disqualification for an individual applicant for a licence, or an
 <details><summary>Amendment history</summary>
 
 - Section 63(1)(a)(i): amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 63(1)(a)(ia): inserted, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 
 </details>
 
@@ -1195,10 +1285,11 @@ The grounds of disqualification for an individual applicant for a licence, or an
 
 #### 69 Licensee and certificate holder to keep records
 
-A licensee or certificate holder or person who employs or engages any crowd controller employee commits an offence and is liable on conviction to a fine not exceeding $2,000 who fails without reasonable excuse to comply with any requirement to keep records that is prescribed in regulations made under [section 114](#DLM1594649).
+A licensee or certificate holder or person who employs or engages any repossession employee or crowd controller employee commits an offence and is liable on conviction to a fine not exceeding $2,000 who fails without reasonable excuse to comply with any requirement to keep records that is prescribed in regulations made under [section 114](#DLM1594649).
 
 <details><summary>Amendment history</summary>
 
+- Section 69: amended, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 69: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1207,20 +1298,23 @@ A licensee or certificate holder or person who employs or engages any crowd cont
 
 #### 70 Access by Police and Complaints, Investigation, and Prosecution Unit to records
 
-(1) A licensee or certificate holder or person who employs or engages any crowd controller employee must, when required to do so by a constable or a person authorised by the chief investigator of the Complaints, Investigation, and Prosecution Unit (**authorised person**),—
+(1) A licensee or certificate holder or person who employs or engages any repossession employee or crowd controller employee must, when required to do so by a constable or a person authorised by the chief investigator of the Complaints, Investigation, and Prosecution Unit (**authorised person**),—
 
 - (a) show the constable or authorised person without delay any record or document that is required by regulations made under this Act to be kept by the licensee or certificate holder:
 - (b) make a copy of all or specified parts of a record or document of a kind referred to in paragraph (a) and give it to the constable or authorised person, or if that is impracticable, give the constable or authorised person the record or document or specified part of it.
 
-(2) If a licensee or certificate holder or person who employs or engages any crowd controller employee gives a constable or authorised person a record or document, or a specified part of it, under subsection (1)(b), the constable or authorised person must—
+(2) If a licensee or certificate holder or person who employs or engages any repossession employee or crowd controller employee gives a constable or authorised person a record or document, or a specified part of it, under subsection (1)(b), the constable or authorised person must—
 
 - (a) give a receipt for the record or document or specified part of it; and
 - (b) return it within 2 hours.
 
-(3) A licensee or certificate holder or person who employs or engages any crowd controller employee commits an offence and is liable on conviction to a fine not exceeding $2,000 if the licensee or certificate holder or person fails without reasonable excuse to comply with subsection (1).
+(3) A licensee or certificate holder or person who employs or engages any repossession employee or crowd controller employee commits an offence and is liable on conviction to a fine not exceeding $2,000 if the licensee or certificate holder or person fails without reasonable excuse to comply with subsection (1).
 
 <details><summary>Amendment history</summary>
 
+- Section 70(1): amended, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 70(2): amended, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 70(3): amended, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 70(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1935,8 +2029,8 @@ A person who commits an offence under this Act, or against any regulations made 
 
 (1) This section applies to the following classes of private security personnel:
 
-- (a) a property guard, personal guard, crowd controller:
-- (b) a property guard employee, personal guard employee, or crowd controller employee.
+- (a) a repossession agent, property guard, personal guard, crowd controller:
+- (b) a repossession employee, property guard employee, personal guard employee, or crowd controller employee.
 
 (2) No person who does not hold a licence or certificate of approval as a class of person to whom this section applies may, with the intention of misleading any other person to believe that he or she is the holder of a licence or certificate of approval,—
 
@@ -1947,6 +2041,8 @@ A person who commits an offence under this Act, or against any regulations made 
 
 <details><summary>Amendment history</summary>
 
+- Section 110(1)(a): amended, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 110(1)(b): amended, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 110(3): amended, on 5 December 2013, by [section 6](../2013/128-private-security-personnel-and-private-investigators-amendment-act-2013.md#DLM5623810) of the Private Security Personnel and Private Investigators Amendment Act 2013 (2013 No 128).
 
 </details>
@@ -2014,7 +2110,7 @@ If the Licensing Authority is satisfied that a holder of a licence or certificat
   - (ii) requiring a person to have met a specified standard or other measure of competency, knowledge, and skills:
 - (i) prescribe the organisation or organisations that may provide the courses of study or training referred to in paragraph (h)(i) and provide for the monitoring of those organisations by the Licensing Authority:
 - (j) prescribing requirements and other matters relating to the making of emergency appointments under [section 61](#DLM2840733):
-- (k) requiring records or other documents to be kept by any class or classes of licensees, certificate holders, or persons other than licensees who employ or engage crowd controller employees under the Act:
+- (k) requiring records or other documents to be kept by any class or classes of licensees, certificate holders, or persons other than licensees who employ or engage repossession employees or crowd controller employees under the Act:
 - (l) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section or [section 115](#DLM2840750), and prescribing the amount of any fine that may be imposed in respect of such offence, being an amount not exceeding $2,000 and, where the offence is a continuing one, a further amount not exceeding $20 for every day during which the offence has continued:
 - (m) providing for any other matters contemplated by this Act, necessary for its full administration, or necessary for giving it full effect.
 
@@ -2025,6 +2121,12 @@ If the Licensing Authority is satisfied that a holder of a licence or certificat
   - (ii) different types of work within a class of private security business or class of responsible employees:
 - (b) exempt certain persons or classes of persons from all or part of the prescribed requirements:
 - (c) without limiting paragraph (b), provide that a standard or other measure of competency, knowledge, and skills met within a certain period before a specified date be accepted as meeting the requirements prescribed under subsection (1)(h)(ii).
+
+<details><summary>Amendment history</summary>
+
+- Section 114(1)(k): amended, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
 
 <a id="DLM2840750"></a>
 
@@ -2181,6 +2283,31 @@ The following enactments are revoked:
 (4) A person who performs the work of a crowd controller employee described in [section 19](#DLM2840725) is not required to hold a certificate of approval under this Act in respect of that class of work until the specified date.
 
 (5) In this section, **specified date** means the date that is specified for the purpose of this section by the Governor-General by Order in Council.
+
+<a id="DLM6400954"></a>
+
+#### 126A Transitional provisions relating to repossession agents and repossession employees
+
+(1) A person who is a repossession agent within the meaning of [section 8A](#DLM6400916) is not required to hold a licence under this Act in respect of that class of business until the specified date.
+
+(2) A person who performs the work of a repossession employee described in [section 16A](#DLM6400920) is not required to hold a certificate of approval under this Act in respect of that class of work until the specified date.
+
+(3) In this section, **specified date** means the date that is specified for the purpose of this section by the Governor-General by Order in Council.
+
+(4) In the case of an applicant for a licence as a repossession agent, [section 62(j)](#DLM2840738) must be applied as if the ground for disqualification is that the individual has not, within the preceding 5 years, had 12 months' relevant experience—
+
+- (a) of carrying on a business of repossessing consumer goods on behalf of a creditor (whether that business is carried on by himself or herself or in partnership with any other person); or
+- (b) of repossessing consumer goods in the course of his or her employment, or engagement as a contractor, by a person who carries on a business referred to in paragraph (a) or by a creditor.
+
+(5) Subsection (4) also applies for the purposes of [section 63(1)(f)](#DLM2840740) (as well as [section 62(j)](#DLM2840738)).
+
+(6) Subsections (4) and (5) do not apply to applications for licences made after the day that is 5 years after the date on which this section comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 126A: inserted, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
 
 <a id="DLM1594660"></a>
 
@@ -2344,6 +2471,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630)
 
 Fair Trading Amendment Act 2013 (2013 No 143): [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107)
 
