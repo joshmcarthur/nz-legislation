@@ -9,9 +9,9 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2015-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2015-03-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2015
+**Version as at:** 6 March 2015
 
 **Assent:** 30 March 1988
 
@@ -2442,7 +2442,9 @@ Except as otherwise provided in this Act, the [Employment Relations Act 2000](..
 
 - (a) the nature of the proposed strike, including whether or not the proposed action will be continuous; and
 - (b) the school or schools that will be affected by the proposed strike; and
-- (c) the period of the proposed strike, which is to be specified by giving the date on which the proposed strike is to commence and the date on which the proposed strike is to end.
+- (c) the period of the proposed strike, which is to be specified by giving—
+  - (i) the date and time on which the proposed strike is to commence; and
+  - (ii) the date and time on which, or an event on the occurrence of which, the proposed strike is to end.
 
 (3) The notice must be signed by a representative of the employees' union.
 
@@ -2452,11 +2454,15 @@ Except as otherwise provided in this Act, the [Employment Relations Act 2000](..
 - (b) the strike relates to the negotiation of a collective agreement that will bind the employee; and
 - (c) the employee's name has not been notified to the Commissioner in a current notice given under [section 74AD](#DLM129799).
 
+(4A) A notice required under subsection (1) may be withdrawn at any time by a representative of the employees' union giving written or electronic notice of the withdrawal to the Commissioner and each Board of Trustees.
+
 (5) The provisions of this section are in addition to, and not in derogation of, the provisions of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
 
 <details><summary>Amendment history</summary>
 
 - Section 74AC: inserted, on 6 April 2004, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/15-state-sector-amendment-act-2004.md) of the State Sector Amendment Act 2004 (2004 No 15).
+- Section 74AC(2)(c): replaced, on 6 March 2015, by [section 78](../2014/61-employment-relations-amendment-act-2014.md#DLM5160344) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 74AC(4A): inserted, on 6 March 2015, by [section 78](../2014/61-employment-relations-amendment-act-2014.md#DLM5160344) of the Employment Relations Amendment Act 2014 (2014 No 61).
 
 </details>
 
@@ -4334,6 +4340,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/372-state-sector-establishment-of-canterbury-earthquake-recovery-authority-as.md) (LI 2014/372)
+
+Employment Relations Amendment Act 2014 (2014 No 61): [section 78](../2014/61-employment-relations-amendment-act-2014.md#DLM5160344)
 
 [State Sector Amendment Act (No 2) 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/133-state-sector-amendment-act-no-2-2013.md) (2013 No 133)
 
