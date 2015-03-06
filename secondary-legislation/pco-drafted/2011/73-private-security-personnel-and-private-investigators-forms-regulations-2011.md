@@ -10,9 +10,9 @@ gazetted: "2011-03-31"
 
 # Private Security Personnel and Private Investigators (Forms) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/73-private-security-personnel-and-private-investigators-forms-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/73-private-security-personnel-and-private-investigators-forms-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/73-private-security-personnel-and-private-investigators-forms-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/73/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/73-private-security-personnel-and-private-investigators-forms-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/73-private-security-personnel-and-private-investigators-forms-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/73-private-security-personnel-and-private-investigators-forms-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/73/en/2015-03-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2014
+**Version as at:** 6 March 2015
 
 Anand Satyanand, Governor-General
 
@@ -114,7 +114,7 @@ A certificate of approval issued under [section 54](../../../act/public/2010/115
 
 ## Schedule Forms
 
-[rr 4](#DLM3608926)–11
+[rr 4–11](#DLM3608926)
 
 <a id="DLM3608903"></a>
 
@@ -196,6 +196,8 @@ Personal guard
 
 Crowd controller
 
+Repossession agent
+
 ###### Grounds of disqualification under section 62
 
 *Note: [Section 62](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM2840738) of the Private Security Personnel and Private Investigators Act 2010 lists certain grounds that may disqualify you from being granted a licence or certificate of approval. However, if you answer that you have met any of the grounds of disqualification listed below, you may provide evidence to the Licensing Authority with your application relating to your character, circumstances, or background. The Licensing Authority may still grant your application, but only if the Authority is satisfied that you are suitable to carry on the class or classes of business to which the application relates. Please note that no refund is payable if your application is unsuccessful.*
@@ -216,6 +218,8 @@ I have/have not\*, within the past 7 years, been convicted of an offence under a
 
 I have/have not\*, within the past 7 years, been convicted of an offence under [section 10](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96904), [11](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96905), [12A](../../../act/public/1986/121-fair-trading-act-1986.md#DLM6156605), [13](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96908), [16](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96923), [19](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96945), [21](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96947), [24](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96950), [47F](../../../act/public/1986/121-fair-trading-act-1986.md#DLM97335), or [47J](../../../act/public/1986/121-fair-trading-act-1986.md#DLM97343) of the Fair Trading Act 1986.
 
+I have/have not\*, within the past 7 years, been convicted of an offence under [section 103(1)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213185) of the Credit Contracts and Consumer Finance Act 2003 that involves a breach of any provision of Part 3A of that Act.
+
 I have/have not\*, within the past 7 years, been convicted of an offence under [section 8](../../../act/public/1997/92-harassment-act-1997.md#DLM417733) or [25](../../../act/public/1997/92-harassment-act-1997.md#DLM417765) of the Harassment Act 1997.
 
 I have/have not\*, within the past 7 years, been convicted of an offence against [section 6](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436222) of the Misuse of Drugs Act 1975 in relation to a Class A controlled drug, a Class B controlled drug, or a Class C controlled drug, in relation to which the amount, level, or quantity at and over which the drug is presumed to be for supply is specified in [Schedule 5](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436784) of that Act.
@@ -232,7 +236,14 @@ I have/have not\*, within the past 7 years, had a licence or certificate of appr
 
 I do not meet/meet\* any requirements prescribed in regulations made under [section 114(1)(h)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594649) of the Private Security Personnel and Private Investigators Act 2010 (which relate to the competency, knowledge, and skills required for licences and certificates of approval). \[*You must provide proof of meeting those requirements with this application*.\]
 
-I have not/have\*, within the past 5 years, had 12 months' relevant experience as a licensee or responsible employee in the class or classes of private security business to which the application relates. \[*You must provide details of relevant experience with this application.*\]
+I have not/have\*, within the past 5 years, had 12 months' relevant experience as a licensee or responsible employee in the class or classes of private security business to which the application relates.
+
+*Note: This ground applies only to applications for licences for a class of private security business other than that of repossession agent. You must provide details of relevant experience with this application.*
+
+I am applying for a licence as a repossession agent and I have/have not\*, within the past 5 years, had 12 months’ relevant experience—
+
+- (a) of carrying on a business of repossessing consumer goods (either by myself or in partnership with any other person) on behalf of a creditor; or
+- (b) of repossessing consumer goods in the course of my employment, or engagement as a contractor, by a person who carries on a business referred to in paragraph (a) or by a creditor. \[*You must provide details of relevant experience with this application.*\]
 
 |  |
 | --- |
@@ -325,6 +336,11 @@ Name: \[*print name*\]
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 1: amended, on 6 March 2015, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) of the Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015 (LI 2015/24).
+- Schedule form 1: amended, on 6 March 2015, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) of the Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015 (LI 2015/24).
+- Schedule form 1: amended, on 6 March 2015, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) of the Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015 (LI 2015/24).
+- Schedule form 1: amended, on 6 March 2015, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) of the Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015 (LI 2015/24).
+- Schedule form 1: amended, on 6 March 2015, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) of the Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015 (LI 2015/24).
 - Schedule form 1: amended, on 17 June 2014, by [section 41(2)](../../../act/public/2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Schedule form 1: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -394,6 +410,8 @@ Personal guard
 
 Crowd controller
 
+Repossession agent
+
 ###### Other business carried on by company
 
 *Describe the nature of all other business carried on or proposed to be carried on by the company.*
@@ -405,6 +423,8 @@ Nature of business:
 *Note: [Section 63](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM2840740) of the Private Security Personnel and Private Investigators Act 2010 lists certain grounds that may disqualify a company from being granted a licence. However, if you answer that any of the grounds of disqualification listed below apply, or any of the grounds of disqualification relating to company officers apply (see below), you may provide evidence to the Licensing Authority with your application relating to the suitability of the company to hold a licence. The Licensing Authority may still grant the company a licence, but only if the Authority is satisfied that the company is suitable to carry on business in the class or classes of business to which the application relates. Please note that no refund is payable if your application is unsuccessful.*
 
 The company has/has not\*, within the past 7 years, been convicted of an offence under [section 10](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96904), [11](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96905), [12](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96906), [12A](../../../act/public/1986/121-fair-trading-act-1986.md#DLM6156605), [16](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96923), [19](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96945), [21](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96947), [24](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96950), [47F](../../../act/public/1986/121-fair-trading-act-1986.md#DLM97335), or [47J](../../../act/public/1986/121-fair-trading-act-1986.md#DLM97343) of the Fair Trading Act 1986.
+
+The company has/has not\*, within the past 7 years, been convicted of an offence under [section 103(1)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213185) of the Credit Contracts and Consumer Finance Act 2003 that involves a breach of any provision of Part 3A of that Act.
 
 The company has/has not\*, within the past 7 years, been convicted of an offence of dishonesty, as defined in [section 4](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594439) of the Private Security Personnel and Private Investigators Act 2010.
 
@@ -530,7 +550,14 @@ I have/have not\*, within the past 7 years, had a licence or certificate of appr
 
 I do not meet/meet\* any requirements prescribed in regulations made under [section 114(1)(h)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594649) of the Private Security Personnel and Private Investigators Act 2010 (which relate to the competency, knowledge, and skills required for licences and certificates of approval). \[*You must provide proof of meeting those requirements with this application*.\]
 
-I have not/have\*, within the past 5 years, had 12 months' relevant experience as a licensee or responsible employee in the class or classes of private security business to which the application relates. \[*You must provide details of relevant experience with this application.*\]
+I have not/have\*, within the past 5 years, had 12 months' relevant experience as a licensee or responsible employee in the class or classes of private security business to which the application relates.
+
+*Note: This ground applies only to applications for licences for a class of private security business other than that of repossession agent. You must provide details of relevant experience with this application.*
+
+The company is applying for a licence as a repossession agent and I have/have not\*, within the past 5 years, had 12 months’ relevant experience—
+
+- (a) of carrying on a business of repossessing consumer goods (either by myself or in partnership with any other person) on behalf of a creditor; or
+- (b) of repossessing consumer goods in the course of my employment, or engagement as a contractor, by a person who carries on a business referred to in paragraph (a) or by a creditor. \[*You must provide details of relevant experience with this application.*\]
 
 |  |
 | --- |
@@ -571,6 +598,11 @@ Name: \[*print name*\]
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 2: amended, on 6 March 2015, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) of the Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015 (LI 2015/24).
+- Schedule form 2: amended, on 6 March 2015, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) of the Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015 (LI 2015/24).
+- Schedule form 2: amended, on 6 March 2015, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) of the Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015 (LI 2015/24).
+- Schedule form 2: amended, on 6 March 2015, by [regulation 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) of the Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015 (LI 2015/24).
+- Schedule form 2: amended, on 6 March 2015, by [regulation 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) of the Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015 (LI 2015/24).
 - Schedule form 2: amended, on 17 June 2014, by [section 41(2)](../../../act/public/2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Schedule form 2: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -758,6 +790,8 @@ I have/have not\*, within the past 7 years, been convicted of an offence under a
 
 I have/have not\*, within the past 7 years, been convicted of an offence under [section 10](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96904), [11](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96905), [12A](../../../act/public/1986/121-fair-trading-act-1986.md#DLM6156605), [13](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96908), [16](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96923), [19](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96945), [21](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96947), [24](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96950), [47F](../../../act/public/1986/121-fair-trading-act-1986.md#DLM97335), or [47J](../../../act/public/1986/121-fair-trading-act-1986.md#DLM97343) of the Fair Trading Act 1986.
 
+I have/have not\*, within the past 7 years, been convicted of an offence under [section 103(1)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213185) of the Credit Contracts and Consumer Finance Act 2003 that involves a breach of any provision of Part 3A of that Act.
+
 I have/have not\*, within the past 7 years, been convicted of an offence under [section 8](../../../act/public/1997/92-harassment-act-1997.md#DLM417733) or [25](../../../act/public/1997/92-harassment-act-1997.md#DLM417765) of the Harassment Act 1997.
 
 I have/have not\*, within the past 7 years, been convicted of an offence against [section 6](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436222) of the Misuse of Drugs Act 1975 in relation to a Class A controlled drug, a Class B controlled drug, or a Class C controlled drug, in relation to which the amount, level, or quantity at and over which the drug is presumed to be for supply is specified in [Schedule 5](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436784) of that Act.
@@ -774,7 +808,14 @@ I have/have not\*, within the past 7 years, had a licence or certificate of appr
 
 I do not meet/meet\* any requirements prescribed in regulations made under [section 114(1)(h)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594649) of the Private Security Personnel and Private Investigators Act 2010 (which relate to the competency, knowledge, and skills required for licences and certificates of approval). \[*You must provide proof of meeting those requirements with this application*.\]
 
-I have not/have\*, within the past 5 years, had 12 months' relevant experience as a licensee or responsible employee in the class or classes of private security business to which the application relates. \[*You must provide details of relevant experience with this application.*\]
+I have not/have\*, within the past 5 years, had 12 months' relevant experience as a licensee or responsible employee in the class or classes of private security business to which the application relates.
+
+*Note: This ground applies only if the company has a licence for a class of private security business other than that of repossession agent. You must provide details of relevant experience with this application.*
+
+The company has a licence as a repossession agent and I have/have not\*, within the past 5 years, had 12 months’ relevant experience—
+
+- (a) of carrying on a business of repossessing consumer goods (either by myself or in partnership with any other person) on behalf of a creditor; or
+- (b) of repossessing consumer goods in the course of my employment, or engagement as a contractor, by a person who carries on a business referred to in paragraph (a) or by a creditor. \[*You must provide details of relevant experience with this application.*\]
 
 |  |
 | --- |
@@ -804,6 +845,10 @@ Name: \[*print name*\]
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 6: amended, on 6 March 2015, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) of the Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015 (LI 2015/24).
+- Schedule form 6: amended, on 6 March 2015, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) of the Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015 (LI 2015/24).
+- Schedule form 6: amended, on 6 March 2015, by [regulation 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) of the Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015 (LI 2015/24).
+- Schedule form 6: amended, on 6 March 2015, by [regulation 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) of the Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015 (LI 2015/24).
 - Schedule form 6: amended, on 17 June 2014, by [section 41(2)](../../../act/public/2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Schedule form 6: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -881,6 +926,8 @@ Personal guard employee
 
 Crowd controller employee
 
+Repossession employee
+
 ###### Current employer(s)
 
 *Specify the names of all your current employers, if you are employed.*
@@ -907,6 +954,8 @@ I have/have not\*, within the past 7 years, been convicted of an offence under a
 
 I have/have not\*, within the past 7 years, been convicted of an offence under [section 10](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96904), [11](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96905), [12A](../../../act/public/1986/121-fair-trading-act-1986.md#DLM6156605), [13](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96908), [16](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96923), [19](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96945), [21](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96947), [24](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96950), [47F](../../../act/public/1986/121-fair-trading-act-1986.md#DLM97335), or [47J](../../../act/public/1986/121-fair-trading-act-1986.md#DLM97343) of the Fair Trading Act 1986.
 
+I have/have not\*, within the past 7 years, been convicted of an offence under [section 103(1)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213185) of the Credit Contracts and Consumer Finance Act 2003 that involves a breach of any provision of Part 3A of that Act.
+
 I have/have not\*, within the past 7 years, been convicted of an offence under [section 8](../../../act/public/1997/92-harassment-act-1997.md#DLM417733) or [25](../../../act/public/1997/92-harassment-act-1997.md#DLM417765) of the Harassment Act 1997.
 
 I have/have not\*, within the past 7 years, been convicted of an offence against [section 6](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436222) of the Misuse of Drugs Act 1975 in relation to a Class A controlled drug, a Class B controlled drug, or a Class C controlled drug, in relation to which the amount, level, or quantity at and over which the drug is presumed to be for supply is specified in [Schedule 5](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436784) of that Act.
@@ -922,8 +971,6 @@ I do/do not\* hold a licence or certificate of approval that has been suspended.
 I have/have not\*, within the past 7 years, had a licence or certificate of approval cancelled under the [Private Security Personnel and Private Investigators Act 2010](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400) or the [Private Investigators and Security Guards Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md).
 
 I do not meet/meet\* any requirements prescribed in regulations made under [section 114(1)(h)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594649) of the Private Security Personnel and Private Investigators Act 2010 (which relate to the competency, knowledge, and skills required for licences and certificates of approval). \[*You must provide proof of meeting those requirements with this application*.\]
-
-I have not/have\*, within the past 5 years, had 12 months' relevant experience as a licensee or responsible employee in the class or classes of private security business to which the application relates. \[*You must provide details of relevant experience with this application.*\]
 
 |  |
 | --- |
@@ -1012,6 +1059,9 @@ Name: \[*print name*\]
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 7: amended, on 6 March 2015, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) of the Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015 (LI 2015/24).
+- Schedule form 7: amended, on 6 March 2015, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) of the Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015 (LI 2015/24).
+- Schedule form 7: amended, on 6 March 2015, by [regulation 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) of the Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015 (LI 2015/24).
 - Schedule form 7: amended, on 17 June 2014, by [section 41(2)](../../../act/public/2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Schedule form 7: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -1058,6 +1108,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) (LI 2015/24)
 
 Fair Trading Amendment Act 2013 (2013 No 143): [section 41(2)](../../../act/public/2013/143-fair-trading-amendment-act-2013.md#DLM3673107)
 
