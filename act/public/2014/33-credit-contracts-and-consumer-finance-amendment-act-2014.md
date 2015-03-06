@@ -9,11 +9,19 @@ assent: "2014-06-06"
 
 # Credit Contracts and Consumer Finance Amendment Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/33/en/2014-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/33/en/2015-03-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 March 2015
 
 **Assent:** 6 June 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -38,6 +46,12 @@ This Act is the Credit Contracts and Consumer Finance Amendment Act 2014.
 (5) To the extent that it is not previously brought into force under subsection (1), (2), (3), or (4), the rest of this Act comes into force on the day that is 12 months after the date on which this Act receives the Royal assent.
 
 (6) In this section, **provision** includes any item, or any part of an item, in any of the schedules.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(4): section 82 brought into force, but only for the purpose of the item in Schedule 3 relating to the Private Security Personnel and Private Investigators Act 2010, on 6 March 2015, by the [Credit Contracts and Consumer Finance Amendment Act 2014 Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/26-credit-contracts-and-consumer-finance-amendment-act-2014-commencement-order-2015.md#DLM6375407) (LI 2015/26).
+
+</details>
 
 <a id="DLM6108901"></a>
 
@@ -1625,7 +1639,7 @@ After [section 83](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#
 > - (b) the reasonable costs of the creditor of, and incidental to, repossessing, holding, storing, repairing, maintaining, valuing, and preparing for the sale of the consumer goods and of returning them to the order of the debtor; and
 > - (c) the costs reasonably and actually incurred by the creditor in doing anything necessary to remedy any default by the debtor.
 >
-> (3) The costs referred to in  paragraphs (b) and (c) of the definition of amount required to reinstate the contract are subject to subpart 6 of Part 2 (which applies with all necessary modifications as if any cost that is imposed is a credit fee or a fee or charge to which section 45 applies (as the case may be)).
+> (3) The costs referred to in paragraphs (b) and (c) of the definition of amount required to reinstate the contract are subject to subpart 6 of Part 2 (which applies with all necessary modifications as if any cost that is imposed is a credit fee or a fee or charge to which section 45 applies (as the case may be)).
 >
 > 1997 No 85 s 28
 >
@@ -2444,7 +2458,7 @@ After [section 141](../2003/52-credit-contracts-and-consumer-finance-act-2003.md
 
 #### 79 New Schedule 1AA inserted
 
-Before [Schedule 1](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213543), insert the Schedule 1AA set out in Schedule 1 of this Act.
+Before [Schedule 1](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213543), insert the Schedule 1AA set out in [Schedule 1](#DLM5146679) of this Act.
 
 <a id="DLM6109203"></a>
 
@@ -2500,7 +2514,7 @@ Before [Schedule 1](../2003/52-credit-contracts-and-consumer-finance-act-2003.md
 
 #### 81 New Schedules 3A and 3B inserted
 
-After [Schedule 3](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213547), insert the Schedules 3A and  3B set out in Schedule 2 of this Act.
+After [Schedule 3](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213547), insert the Schedules 3A and 3B set out in [Schedule 2](#DLM5146688) of this Act.
 
 <a id="DLM5146630"></a>
 
@@ -2903,12 +2917,20 @@ In [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749), definit
 
 .
 
-**Legislative history**
+**Reprints notes**
 
-2014-05-13 Divided from Credit Contracts and Consumer Finance Amendment Bill (Bill 104–2) as Bill 104–3A
+### 1 General
 
-2014-05-27 Third reading
+This is a reprint of the Credit Contracts and Consumer Finance Amendment Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2014-06-06 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Credit Contracts and Consumer Finance Amendment Act 2014 Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/26-credit-contracts-and-consumer-finance-amendment-act-2014-commencement-order-2015.md#DLM6375407) (LI 2015/26)
