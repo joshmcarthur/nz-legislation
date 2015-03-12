@@ -10,9 +10,9 @@ gazetted: "2000-09-21"
 
 # Employment Relations Authority Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/186/en/2004-12-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/186/en/2015-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 December 2004
+**Version as at:** 12 March 2015
 
 Michael Hardie Boys, Governor-General
 
@@ -22,11 +22,11 @@ At Wellington this 18th day of September 2000
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the Department of Labour.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 237](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61481) of the Employment Relations Act 2000, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -107,7 +107,13 @@ SR 1991/227 r 3
 
 (2) A person commences proceedings by lodging with an officer of the Authority 2 copies of an application that complies with these regulations.
 
-(3) Except as provided in [regulations 10](#DLM8208) and [12](#DLM8212), the application must be in [form 1](#DLM8243).
+(3) Except as provided in [regulations 9A](#DLM6407804), [10](#DLM8208), and [12](#DLM8212), the application must be in [form 1](#DLM8243).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(3): amended, on 12 March 2015, by [regulation 4](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377534) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
+
+</details>
 
 <a id="DLM8201"></a>
 
@@ -139,13 +145,22 @@ SR 1991/227 r 3
 
 (1) Subject to any directions given by the Authority in relation to any particular case, a party who has been served with an application lodged under [regulation 5](#DLM8200) or [regulation 10](#DLM8208) or [regulation 12](#DLM8212) and who intends to reply or respond to the application must, within 14 days after the date of the service of the application on that party, lodge with an officer of the Authority 2 copies of a statement in reply.
 
-(2) The statement in reply must be in [form 3](#DLM8245).
+(2) The statement in reply must be—
+
+- (a) in [form 5](#DLM8247) if it relates to an application for a determination as to whether bargaining has concluded:
+- (b) in [form 3](#DLM8245) in any other case.
 
 (3) If a party fails to lodge a statement in reply within the time specified in subclause (1), that party is entitled to reply or respond to the application only with the leave of the Authority.
 
 (4) Leave may be granted on such terms and conditions as the Authority thinks fit.
 
 (5) In subclause (1), **days** does not include any day in the period beginning with 25 December in any year and ending with 5 January in the following year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(2): replaced, on 12 March 2015, by [regulation 5](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377535) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
+
+</details>
 
 <a id="DLM8205"></a>
 
@@ -162,6 +177,30 @@ The Authority may, in a particular case, if it considers it appropriate, commenc
 
 </details>
 
+### Determination as to whether collective bargaining has concluded
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 March 2015, by [regulation 6](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377536) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
+
+</details>
+
+<a id="DLM6407804"></a>
+
+#### 9A Determination as to whether bargaining has concluded
+
+Every application under [section 50K](../../../act/public/2000/24-employment-relations-act-2000.md#DLM6400851) of the Act for a determination as to whether bargaining has concluded must—
+
+- (a) be lodged with an officer of the Authority; and
+- (b) be in [form 4](#DLM8246); and
+- (c) be accompanied by the prescribed fee.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9A: inserted, on 12 March 2015, by [regulation 6](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377536) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
+
+</details>
+
 ### Reopening investigation
 
 <a id="DLM8208"></a>
@@ -171,8 +210,14 @@ The Authority may, in a particular case, if it considers it appropriate, commenc
 Every application under [clause 4](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61777) of Schedule 2 of the Act to reopen an investigation must—
 
 - (a) be lodged with an officer of the Authority; and
-- (b) be in [form 4](#DLM8246); and
+- (b) be in [form 6](#DLM8248); and
 - (c) be accompanied by the prescribed fee.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(b): amended, on 12 March 2015, by [regulation 7](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377539) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
+
+</details>
 
 ### Referral of question of law
 
@@ -197,10 +242,16 @@ SR 1991/227 r 22
 Every application under [section 178](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60965) of the Act for the removal of a matter, or part of a matter, to the court must—
 
 - (a) be lodged with an officer of the Authority; and
-- (b) be in [form 5](#DLM8247); and
+- (b) be in [form 7](#DLM8249); and
 - (c) be accompanied by the prescribed fee.
 
 SR 1991/227 r 23
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(b): amended, on 12 March 2015, by [regulation 8](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377540) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
+
+</details>
 
 ### Place for lodging documents
 
@@ -348,13 +399,14 @@ SR 1991/227 r 42
 
 (4) The Authority may make an order varying the time for an overseas party to lodge an objection or a statement.
 
-(5) An application that the Authority has given leave to serve on the overseas party must be accompanied when served by a notice in [form 8](#DLM8250).
+(5) An application that the Authority has given leave to serve on the overseas party must be accompanied when served by a notice in [form 10](#DLM6408901).
 
 (6) [Regulations 15 to 19](#DLM8217) apply to service on the overseas party, with any necessary modifications.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 19A: inserted, on 10 December 2004, by [regulation 5](../2004/423-employment-relations-authority-amendment-regulations-2004.md#DLM302150) of the Employment Relations Authority Amendment Regulations 2004 (SR 2004/423).
+- Regulation 19A(5): amended, on 12 March 2015, by [regulation 9](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377541) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
 
 </details>
 
@@ -391,7 +443,13 @@ Every investigation meeting or interview must be held at such place as the Autho
 
 (1) If the Authority is to hold an investigation meeting, an officer of the Authority must, unless the parties to the proceedings otherwise agree or the Authority otherwise orders, give at least 7 clear days' notice to those parties of the investigation meeting.
 
-(2) The notice must be in [form 6](#DLM8248).
+(2) The notice must be in [form 8](#DLM8250).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(2): amended, on 12 March 2015, by [regulation 10](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377542) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
+
+</details>
 
 ### Witness summons
 
@@ -399,7 +457,7 @@ Every investigation meeting or interview must be held at such place as the Autho
 
 #### 22 Witness summons
 
-(1) A summons issued under [clause 5](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61780) of Schedule 2 of the Act (being a summons to a person to appear and give evidence before the Authority) must be in [form 7](#DLM8249).
+(1) A summons issued under [clause 5](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61780) of Schedule 2 of the Act (being a summons to a person to appear and give evidence before the Authority) must be in [form 9](#DLM6408900).
 
 (2) The summons must be in triplicate in respect of each person on whom it is to be served.
 
@@ -415,6 +473,12 @@ Every investigation meeting or interview must be held at such place as the Autho
 (6) If the summons is being issued on the application of a party to the proceedings, the officer of the Authority who signs the summons must retain 1 copy and issue the summons and the other copy to the applicant for service.
 
 SR 1991/227 r 43
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(1): amended, on 12 March 2015, by [regulation 11](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377543) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
+
+</details>
 
 <a id="DLM8231"></a>
 
@@ -435,9 +499,15 @@ SR 1991/227 r 44
 
 #### 24 Witnesses' expenses
 
-At the time of the service of a summons in [form 7](#DLM8249), or at some other reasonable time before the date on which the witness is required to attend, there must be paid or tendered to the witness the sum fixed under [clause 6(3)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61781) of Schedule 2 of the Act.
+At the time of the service of a summons in [form 9](#DLM6408900), or at some other reasonable time before the date on which the witness is required to attend, there must be paid or tendered to the witness the sum fixed under [clause 6(3)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61781) of Schedule 2 of the Act.
 
 SR 1991/227 r 45
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24: amended, on 12 March 2015, by [regulation 12](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377544) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
+
+</details>
 
 ### Disbursements and witnesses' expenses
 
@@ -500,116 +570,116 @@ SR 1997/122 rr 3(1), 4, 5
 
 [r 3(2)(b)](#DLM7982)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1: replaced, on 12 March 2015, by [regulation 13](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377516) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
+
+</details>
+
 <a id="DLM8243"></a>
 
-### 1 Application to Employment Relations Authority
+### 1 Application to Authority
 
 [rr 5](#DLM8200), [6](#DLM8201)
 
 [Section 158](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60935), Employment Relations Act 2000
 
-Between
+Between \[*full name, address, telephone number, email address*\]
 
-Full name of applicant:  \_\_\_\_
+(applicant)
 
-Address of applicant:  \_\_\_\_
+And \[*full name, address, telephone number, email address*\]
+
+(respondent)
+
+###### To the Employment Relations Authority
 
 and
 
-Full name of respondent:  \_\_\_\_
+**To** the respondent
 
-Address of respondent:  \_\_\_\_
+###### Statement of problem or matter
 
-**To** the Employment Relations Authority
+- (1) The problem or matter that I wish the Authority to resolve is: \[*state details fully, fairly, and clearly*\].
+- (2) The facts that have given rise to the problem or matter are: \[*state details fully, fairly, and clearly*\].
+- (3) I would like the problem or matter to be resolved in the following way: \[*state details fully, fairly, and clearly*\].\*
 
-**And to** the respondent
+  |  |
+  | --- |
+  | \*Please include reference to any specific remedy (being a remedy under any enactment or rule of law) that you are seeking. If the applicant is an employee who is seeking, by this application, an order, under [section 127(1)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60370) of the Employment Relations Act 2000, for the employee's interim reinstatement, the applicant must, at the time of lodging this application, file a signed undertaking in [form 2](#DLM8244). |
 
-###### **Statement of problem (or matter)**
+- (4) I attach a copy of the applicable employment agreement and the following documents that I think are relevant to the problem or matter:\*
 
-- (1) The problem (*or* matter) that I wish the Authority to resolve is:<sup>1</sup>
+  |  |
+  | --- |
+  | \*List all the documents or letters that you wish to rely on, or documents required under other legislation, etc. |
 
-  \_\_\_\_
+###### Mediation
 
-  \_\_\_\_
+- (5) Have the parties tried to resolve this problem or matter by using mediation services provided by the Ministry of Business, Innovation, and Employment? Yes/No\*
 
-- (2) The facts that have given rise to the problem (*or* matter) are:<sup>1</sup>
+  |  |
+  | --- |
+  | \*Select one. |
 
-  \_\_\_\_
+  If the answer to this question is “Yes”, please provide the date or dates of the mediation: \[*date(s)*\].
 
-  \_\_\_\_
+- (6) Have the parties tried to resolve this problem or matter by using mediation services provided by someone other than the Ministry of Business, Innovation, and Employment? Yes/No\*
 
-  \_\_\_\_
+  |  |
+  | --- |
+  | \*Select one. |
 
-  \_\_\_\_
+- (7) If you, the applicant, have answered “No” to both the question in paragraph 5 and the question in paragraph 6, please indicate why you have not used mediation services to try to resolve the problem or matter: \[*state details fully but concisely*\].
+- (8) Have you, the applicant, taken any other steps of any kind to resolve the problem or matter? Yes/No\*
 
-- (3) I would like the problem (*or* matter) to be resolved in the following way:<sup>1</sup> <sup>2</sup>
+  |  |
+  | --- |
+  | \*Select one. |
 
-  \_\_\_\_
+  If the answer to this question is “Yes”, specify the other steps taken: \[*state details fully but concisely*\].
 
-  \_\_\_\_
-
-  \_\_\_\_
-
-  |  |  |
-  | --- | --- |
-  | <sup>1</sup> | Give enough detail to ensure that the Authority and the respondent are fully, fairly, and clearly informed. |
-  | <sup>2</sup> | Please include reference to any specific remedy (being a remedy under any enactment or rule of law) that you are seeking. If the applicant is an employee who is seeking, by this application, an order, under [section 127(1)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60370) of the Employment Relations Act 2000, for the employee's interim reinstatement, the applicant must, at the time of lodging this application, file a signed undertaking in [form 2](#DLM8244). |
-
-- (4) I attach copies of the following documents (which I think are relevant to the problem):<sup>3</sup>
-
-  \_\_\_\_
-
-  \_\_\_\_
-
-  \_\_\_\_
-
-  |  |  |
-  | --- | --- |
-  | <sup>3</sup> | List here **all** the documents that are attached, eg, your employment agreement or letters that you wish to rely on, or documents required under any other legislation, etc. |
-
-###### **Mediation**
-
-- (5) Have you, the applicant, tried to resolve this problem (*or* matter) by using mediation services provided by the Department of Labour? \_\_\_\_ Yes □ \_\_\_\_ No □
-- (6) Have you, the applicant, tried to resolve this problem (*or* matter) by using mediation provided by someone other than the Department of Labour? \_\_\_\_ Yes □ \_\_\_\_ No □
-- (7) Have you, the applicant, taken any other steps of any kind to resolve the problem (*or* matter)? \_\_\_\_ Yes □ \_\_\_\_ No □
-
-  If the answer to this question is “Yes”, specify the other steps taken:
-
-  \_\_\_\_
-
-  \_\_\_\_
-
-- (8) If you, the applicant, have answered “No” to both the question in paragraph 5 and the question in paragraph 6, please indicate why you have not used mediation to try to resolve the problem (*or* matter):
-
-  \_\_\_\_
-
-  \_\_\_\_
-
-###### **Fee**
+###### Prescribed fee
 
 - (9) This application is accompanied by the prescribed fee.
 
-Signature of applicant:  \_\_\_\_ <br>Date:  \_\_\_\_
+###### Address for service
 
-###### *Notice to the respondent*
+- (10) This application is lodged by \[*full name of applicant*\]/\[*name of representative*\] on behalf of \[*full name of applicant*\]\*.
 
-- (1) If you intend to respond to this application, you must, within 14 days after the date of the service of this application on you, lodge 2 copies of a statement in reply with an officer of the Employment Relations Authority at \[*location*\].
-- (2) The term **days** (in paragraph 1) does not include any day in the period beginning with 25 December in any year and ending with 5 January in the following year.
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (11) The applicant’s address for service is \[*full physical or postal address to which any document may be sent*\], telephone number is \[*telephone number*\], fax number for service is \[*fax number*\], document exchange number for service is \[*document exchange number*\], and email address for service is \[*email address*\].\*
+
+  |  |
+  | --- |
+  | \*Although a full address must always be supplied, the supply of a telephone number and a fax number, a document exchange number, or an email address is optional. |
+
+Date:
+
+Signature:
+
+(applicant)
+
+###### Notice to respondent
+
+- (1) If you intend to respond to this application, you must, within 14 days after the date of the service of this application on you, lodge 2 copies of a statement in reply with an officer of the Employment Relations Authority at \[*place*\].
+- (2) The term **days** does not include any day in the period beginning with 25 December in any year and ending with 5 January in the following year.
 - (3) You will be notified of the place, date, and time at which the Authority will conduct any investigation meeting in respect of this application.
 
-Officer of the Employment Relations Authority:  \_\_\_\_ <br>Date:  \_\_\_\_
+Date:
 
-This application is lodged by  \_\_\_\_ , whose address for service is  \_\_\_\_  and whose telephone number is  \_\_\_\_  and whose fax number for service is  \_\_\_\_  and whose document exchange number for service is  \_\_\_\_  and whose email address for service is  \_\_\_\_ <sup>4</sup>
+Signature:
 
-|  |
-| --- |
-| *or* |
+(Officer of the Employment Relations Authority)
 
-This application is lodged by  \_\_\_\_ , on behalf of the above-named applicant, whose address for service is  \_\_\_\_  and whose telephone number is  \_\_\_\_  and whose fax number for service is  \_\_\_\_  and whose document exchange number for service is  \_\_\_\_  and whose email address for service is  \_\_\_\_ <sup>4</sup>
+<details><summary>Amendment history</summary>
 
-|  |  |
-| --- | --- |
-| <sup>4</sup> | Although a full postal address must always be supplied, the supply of a telephone number and the supply for service of any 1 or more of the following, namely, a fax number, a document exchange number, or an email address are optional. |
+- Schedule 1 form 1: replaced, on 12 March 2015, by [regulation 13](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377516) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
+
+</details>
 
 <a id="DLM8244"></a>
 
@@ -619,28 +689,31 @@ This application is lodged by  \_\_\_\_ , on behalf of the above-named applicant
 
 [Section 127(2)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60370), Employment Relations Act 2000
 
-Between
+Between \[*full name, address, telephone number, email address*\]
 
-Full name of applicant:  \_\_\_\_
+(applicant)
 
-Address of applicant:  \_\_\_\_
+And \[*full name, address, telephone number, email address*\]
 
-and
+(respondent)
 
-Full name of respondent:  \_\_\_\_
+- (1) I, \[*full name*\], am, by an application lodged at the same time as this undertaking, applying for an order under [section 127(1)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60370) of the Employment Relations Act 2000 for interim reinstatement with my employer, \[*full name of employer*\], in the position of \[*job title*\].
+- (2) I raised the grievance with my employer on \[*date*\].
+- (3) I agree that I will abide by any order that the Employment Relations Authority may make in respect of damages—
+  - (a) that are sustained by the respondent through the granting of the order for interim reinstatement; and
+  - (b) that the Employment Relations Authority decides that I ought to pay.
 
-Address of respondent:  \_\_\_\_
+Date:
 
-I, \[*full name*\], am, by an application lodged at the same time as this undertaking, applying for an order under [section 127(1)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60370) of the Employment Relations Act 2000 for interim reinstatement with my employer, \[*full name*\], in the position of \[*job title*\].
+Signature:
 
-I raised the grievance with my employer on \[*date*\].
+(applicant)
 
-I agree that I will abide by any order that the Employment Relations Authority may make in respect of damages—
+<details><summary>Amendment history</summary>
 
-- (a) that are sustained by the respondent through the granting of the order for interim reinstatement; and
-- (b) that the Employment Relations Authority decides that I ought to pay.
+- Schedule 1 form 2: replaced, on 12 March 2015, by [regulation 13](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377516) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
 
-Signature of applicant:  \_\_\_\_ <br>Date:  \_\_\_\_
+</details>
 
 <a id="DLM8245"></a>
 
@@ -648,325 +721,572 @@ Signature of applicant:  \_\_\_\_ <br>Date:  \_\_\_\_
 
 [r 8](#DLM8204)
 
-Under the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316)
+[Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316)
 
-Between
+Between \[*full name, address, telephone number, email address*\]
 
-Full name of applicant:  \_\_\_\_
+(applicant)
 
-Address of applicant:  \_\_\_\_
+And \[*full name, address, telephone number, email address*\]
+
+(respondent)
+
+###### To the applicant
 
 and
 
-Full name of respondent:  \_\_\_\_
+**To** the Employment Relations Authority
 
-Address of respondent:  \_\_\_\_
+- (1) The respondent's view in relation to the problem or matter specified in the application is: \[*state details fully, fairly, and clearly*\].
+- (2) The respondent's account of the relevant facts is: \[*state details fully, fairly, and clearly*\].
+- (3) The respondent makes the following comments and supplies the following further information: \[*state details fully, fairly, and clearly*\].
+- (4) I attach copies of the applicable employment agreement and the following documents that I think are relevant to the problem or matter:\*
 
-**To** the applicant
+  |  |
+  | --- |
+  | \*List all the documents or letters that you wish to rely on, or documents required under other legislation, etc. |
 
-**And to** the Employment Relations Authority
+###### Mediation
 
-- (1) The respondent's view in relation to the problem (*or* matter) specified in the application is:<sup>1</sup>
+- (5) Have the parties tried to resolve this problem or matter by using mediation services provided by the Ministry of Business, Innovation, and Employment? Yes/No\*
 
-  \_\_\_\_
+  |  |
+  | --- |
+  | \*Select one. |
 
-  \_\_\_\_
+- (6) Have the parties tried to resolve this problem or matter by using mediation services provided by someone other than the Ministry of Business, Innovation, and Employment? Yes/No\*
 
-- (2) The respondent's account of the relevant facts is:<sup>1</sup>
+  |  |
+  | --- |
+  | \*Select one. |
 
-  \_\_\_\_
+- (7) Have you, the respondent, taken any other steps of any kind to resolve the problem or matter? Yes/No\*
 
-  \_\_\_\_
+  |  |
+  | --- |
+  | \*Select one. |
 
-  \_\_\_\_
+  If the answer to this question is “Yes”, specify the other steps taken: \[*state details fully but concisely*\].
 
-  \_\_\_\_
+- (8) If you, the respondent, have answered “No” to both the question in paragraph 5 and the question in paragraph 6, please indicate why you have not used mediation to try to resolve the problem or matter: \[*state details fully but concisely*\].
 
-  \_\_\_\_
+###### Address for service
 
-  \_\_\_\_
+- (9) This statement in reply is lodged by \[*full name of respondent*\]/\[*name of representative*\] on behalf of \[*full name of respondent*\]\*.
 
-- (3) The respondent makes the following comments and supplies the following further information:<sup>1</sup>
+  |  |
+  | --- |
+  | \*Select one. |
 
-  \_\_\_\_
+- (10) The respondent’s address for service is \[*full physical or postal address to which any document may be sent*\], telephone number is \[*telephone number*\], fax number for service is \[*fax number*\], document exchange number for service is \[*document exchange number*\], and email address for service is \[*email address*\].\*
 
-  \_\_\_\_
+  |  |
+  | --- |
+  | \*Although a full address must always be supplied, the supply of a telephone number and a fax number, a document exchange number, or an email address is optional. |
 
-  \_\_\_\_
+Date:
 
-  |  |  |
-  | --- | --- |
-  | <sup>1</sup> | Give enough detail to ensure that the Authority and the applicant are fully, fairly, and clearly informed. |
+Signature:
 
-- (4) I attach copies of the following documents (which I think are relevant to the problem (*or* matter)):<sup>2</sup>
+(respondent)
 
-  \_\_\_\_
+<details><summary>Amendment history</summary>
 
-  \_\_\_\_
+- Schedule 1 form 3: replaced, on 12 March 2015, by [regulation 13](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377516) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
 
-  \_\_\_\_
-
-  |  |  |
-  | --- | --- |
-  | <sup>2</sup> | List here **all** the documents that are attached, eg, your employment agreement or letters that you wish to rely on, or documents required under any other legislation, etc. |
-
-###### **Mediation**
-
-- (5) Have you, the respondent, tried to resolve this problem (*or* matter) by using mediation services provided by the Department of Labour? \_\_\_\_ Yes □ \_\_\_\_ No □
-- (6) Have you, the respondent, tried to resolve this problem (*or* matter) by using mediation provided by someone other than the Department of Labour? \_\_\_\_ Yes □ \_\_\_\_ No □
-- (7) Have you, the respondent, taken any other steps of any kind to resolve the problem (*or* matter)? \_\_\_\_ Yes □ \_\_\_\_ No □
-
-  If the answer to this question is “Yes”, specify the other steps taken:
-
-  \_\_\_\_
-
-  \_\_\_\_
-
-- (8) If you, the respondent, have answered “No” to both the question in paragraph 5 and the question in paragraph 6, please indicate why you have not used mediation to try to resolve the problem (*or* matter):
-
-  \_\_\_\_
-
-  \_\_\_\_
-
-Signature of respondent:  \_\_\_\_ <br>Date:  \_\_\_\_
-
-This statement in reply is lodged by  \_\_\_\_ , whose address for service is  \_\_\_\_  and whose telephone number is  \_\_\_\_  and whose fax number for service is  \_\_\_\_  and whose document exchange number for service is  \_\_\_\_  and whose email address for service is  \_\_\_\_ <sup>3</sup>
-
-|  |
-| --- |
-| *or* |
-
-This statement in reply is lodged by  \_\_\_\_ , on behalf of the above-named respondent, whose address for service is  \_\_\_\_  and whose telephone number is  \_\_\_\_  and whose fax number for service is  \_\_\_\_  and whose document exchange number for service is  \_\_\_\_  and whose email address for service is  \_\_\_\_ <sup>3</sup>
-
-|  |  |
-| --- | --- |
-| <sup>3</sup> | Although a full postal address must always be supplied, the supply of a telephone number and the supply for service of any l or more of the following, namely, a fax number, a document exchange number, or an email address are optional. |
+</details>
 
 <a id="DLM8246"></a>
 
-### 4 Application for investigation to be reopened
+### 4 Application for determination as to whether bargaining has concluded
 
-[r 10](#DLM8208)
+[r 9A](#DLM6407804)
 
-[Schedule 2](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61772),[clause 4](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61707), Employment Relations Act 2000
+[Section 50K](../../../act/public/2000/24-employment-relations-act-2000.md#DLM6400851), Employment Relations Act 2000
 
-Between
+Between \[*full name, address, telephone number, email address*\]
 
-Full name of applicant:  \_\_\_\_
+(applicant)
 
-Address of applicant:  \_\_\_\_
+And \[*full name, address, telephone number, email address*\]
+
+(respondent)
+
+###### To the Employment Relations Authority
 
 and
 
-Full name of respondent:  \_\_\_\_
+**To** the respondent
 
-Address of respondent:  \_\_\_\_
+###### Problem or matter arising in collective bargaining
 
-**To** the respondent (*or* the applicant)
+- (1) The problem or matter that has arisen during collective bargaining is: \[*state details fully, fairly, and clearly*\].
+- (2) The facts that have given rise to this problem or matter are: \[*state details fully, fairly, and clearly*\].
+- (3) I would like the problem or matter to be resolved by a declaration that bargaining has/has not\* concluded.
 
-**And to** the Employment Relations Authority
+  |  |
+  | --- |
+  | \*Select one. |
 
-I apply to the Employment Relations Authority at \[*location*\] for the reopening of the investigation to which the Authority's determination (*or* order) of \[*date*\] relates.
+- (4) I attach the following documents that I think are relevant to the problem or matter:\*
 
-The file number of the Authority's determination (*or* order) is  \_\_\_\_
+  |  |
+  | --- |
+  | \*List all the documents or letters that you wish to rely on, or documents required under other legislation, etc, including, if applicable, the current or expired collective agreement. |
 
-A copy of the Authority's determination (*or* order) is attached to this application.
+###### Mediation
 
-###### **Grounds**
+- (5) Have the parties tried to resolve this problem or matter by using mediation services provided by the Ministry of Business, Innovation, and Employment? Yes/No\*
 
-This application is made on the following grounds: \[*State fully but concisely the grounds on which the application is made*.\]
+  |  |
+  | --- |
+  | \*Select one. |
 
-\_\_\_\_
+  If the answer to this question is “Yes”, please provide the date or dates of the mediation: \[*date(s)*\].
 
-\_\_\_\_
+- (6) Have the parties tried to resolve this problem or matter by using mediation services provided by someone other than the Ministry of Business, Innovation, and Employment? Yes/No\*
 
-\_\_\_\_
+  |  |
+  | --- |
+  | \*Select one. |
 
-\_\_\_\_
+###### Facilitation
 
-###### **Fee**
+- (7) If you, the applicant, have answered “No” to both the question in paragraph 5 and the question in paragraph 6, have you resolved the problem or matter by facilitation? Yes/No\*
 
-This application is accompanied by the prescribed fee.
+  |  |
+  | --- |
+  | \*Select one. |
 
-Signature of applicant (*or* respondent):  \_\_\_\_ <br>Date:  \_\_\_\_
+- (8) If you, the applicant, have answered “No” to the question in paragraph 7, please indicate why you have not used facilitation to try to resolve the problem or matter: \[*state details fully but concisely*\].
+- (9) Have you, the applicant, taken any other steps of any kind to resolve the problem or matter? Yes/No\*
 
-###### *Notice to the respondent (or the applicant)*
+  |  |
+  | --- |
+  | \*Select one. |
 
-- (1) If you intend to oppose the application for the reopening of the investigation, you must, within 14 days after the date of the service of this notice on you, lodge 2 copies of a statement in reply with an officer of the Employment Relations Authority at \[*location*\].
-- (2) The term **days** (in paragraph 1) does not include any day in the period beginning with 25 December in any year and ending with 5 January in the following year.
-- (3) You will be notified of the place, date, and time at which this application will be considered.
+  If the answer to this question is “Yes”, specify the other steps taken: \[*state details fully but concisely*\].
 
-Officer of the Employment Relations Authority:  \_\_\_\_ <br>Date:  \_\_\_\_
+###### Prescribed fee
 
-This application for an investigation to be reopened is lodged by  \_\_\_\_ , whose address for service is  \_\_\_\_  and whose telephone number is  \_\_\_\_  and whose fax number for service is  \_\_\_\_  and whose document exchange number for service is  \_\_\_\_  and whose email address for service is  \_\_\_\_ <sup>1</sup>
+- (10) This application is accompanied by the prescribed fee.
 
-|  |
-| --- |
-| *or* |
+###### Address for service
 
-This application for an investigation to be reopened is lodged by  \_\_\_\_ , on behalf of the above-named applicant (*or* the above-named respondent), whose address for service is  \_\_\_\_  and whose telephone number is  \_\_\_\_  and whose fax number for service is  \_\_\_\_  and whose document exchange number for service is  \_\_\_\_  and whose email address for service is  \_\_\_\_ <sup>1</sup>
+- (11) This application is lodged by \[*full name of applicant*\]/\[*name of representative*\] on behalf of \[*full name of applicant*\]\*.
 
-|  |  |
-| --- | --- |
-| <sup>1</sup> | Although a full postal address must always be supplied, the supply of a telephone number and the supply for service of any 1 or more of the following, namely, a fax number, a document exchange number, or an email address are optional. |
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (12) The applicant’s address for service is \[*full physical or postal address to which any document may be sent*\], telephone number is \[*telephone number*\], fax number for service is \[*fax number*\], document exchange number for service is \[*document exchange number*\], and email address for service is \[*email address*\].\*
+
+  |  |
+  | --- |
+  | \*Although a full address must always be supplied, the supply of a telephone number and a fax number, a document exchange number, or an email address is optional. |
+
+Date:
+
+Signature:
+
+(applicant)
+
+###### Notice to respondent
+
+- (1) If you intend to respond to this application, you must, within 14 days after the date of the service of this application on you, lodge 2 copies of a statement in reply with an officer of the Employment Relations Authority at \[*place*\].
+- (2) The term **days** does not include any day in the period beginning with 25 December in any year and ending with 5 January in the following year.
+- (3) You will be notified of the place, date, and time at which the Authority will conduct any investigation meeting in respect of this application.
+
+Date:
+
+Signature:
+
+(Officer of the Employment Relations Authority)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 4: replaced, on 12 March 2015, by [regulation 13](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377516) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
+
+</details>
 
 <a id="DLM8247"></a>
 
-### 5 Application for removal of matter to Employment Court
+### 5 Statement in reply in relation to application for determination as to whether bargaining has concluded
+
+[r 8](#DLM8204)
+
+[Section 50K](../../../act/public/2000/24-employment-relations-act-2000.md#DLM6400851), Employment Relations Act 2000
+
+Between \[*full name, address, telephone number, email address*\]
+
+(applicant)
+
+And \[*full name, address, telephone number, email address*\]
+
+(respondent)
+
+###### To the applicant
+
+and
+
+**To** the Employment Relations Authority
+
+- (1) The respondent's view in relation to the problem or matter that has arisen during collective bargaining is: \[*state details fully, fairly, and clearly*\].
+- (2) The respondent's account of the relevant facts is: \[*state details fully, fairly, and clearly*\].
+- (3) The respondent makes the following comments and supplies the following further information: \[*state details fully, fairly, and clearly*\].
+- (4) I attach the following documents that I think are relevant to the problem or matter:\*
+
+  |  |
+  | --- |
+  | \*List all the documents or letters that you wish to rely on, or documents required under other legislation, etc, including, if applicable, the current or expired collective agreement. |
+
+###### Mediation
+
+- (5) Have the parties tried to resolve this problem or matter by using mediation services provided by the Ministry of Business, Innovation, and Employment? Yes/No\*
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (6) Have the parties tried to resolve this problem or matter by using mediation provided by someone other than the Ministry of Business, Innovation, and Employment? Yes/No\*
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (7) If you, the respondent, have answered “No” to both the question in paragraph 5 and the question in paragraph 6, please indicate why you have not used mediation to try to resolve the problem or matter: \[*state details fully but concisely*\].
+
+###### Facilitation
+
+- (8) If you, the respondent, have answered “No” to both the question in paragraph 5 and the question in paragraph 6, have you resolved the problem or matter by facilitation? Yes/No\*
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (9) If you, the respondent, have answered “No” to the question in paragraph 8, please indicate why you have not used facilitation to try to resolve the problem or matter: \[*state details fully but concisely*\].
+- (10) Have you, the respondent, taken any other steps of any kind to resolve the problem or matter? Yes/No\*
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+  If the answer to this question is “Yes”, specify the other steps taken: \[*state details fully but concisely*\].
+
+###### Address for service
+
+- (11) This application is lodged by \[*full name of respondent*\]/\[*name of representative*\] on behalf of \[*full name of respondent*\]\*.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (12) The respondent’s address for service is \[*full physical or postal address to which any document may be sent*\], telephone number is \[*telephone number*\], fax number for service is \[*fax number*\], document exchange number for service is \[*document exchange number*\], and email address for service is \[*email address*\].\*
+
+  |  |
+  | --- |
+  | \*Although a full address must always be supplied, the supply of a telephone number and a fax number, a document exchange number, or an email address is optional. |
+
+Date:
+
+Signature:
+
+(respondent)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 5: replaced, on 12 March 2015, by [regulation 13](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377516) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
+
+</details>
+
+<a id="DLM8248"></a>
+
+### 6 Application for investigation to be reopened
+
+[r 10](#DLM8208)
+
+Schedule 2, [clause 4](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61777), Employment Relations Act 2000
+
+Between \[*full name, address, telephone number, email address*\]
+
+(applicant)
+
+And \[*full name, address, telephone number, email address*\]
+
+(respondent)
+
+###### To the applicant/respondent\*
+
+and
+
+**To** the Employment Relations Authority
+
+|  |
+| --- |
+| \*Select one. |
+
+- (1) I apply to the Employment Relations Authority at \[*place*\] for the reopening of the investigation to which the Authority's determination/order\* of \[*date*\] relates.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) The file number of the Authority's determination/order\* is \[*number*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (3) A copy of the Authority's determination/order\* is attached to this application.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+###### Grounds
+
+- (4) This application is made on the following grounds: \[*state grounds fully but concisely*\].
+
+###### Prescribed fee
+
+- (5) This application is accompanied by the prescribed fee.
+
+###### Address for service
+
+- (6) This application is lodged by \[*full name of applicant/respondent\**\]/\[*name of representative*\] on behalf of \[*full name of applicant/respondent\**\]\*.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (7) The \[*full name of applicant/respondent\**\] address for service is \[*full physical or postal address to which any document may be sent*\], telephone number is \[*telephone number*\], fax number for service is \[*fax number*\], document exchange number for service is \[*document exchange number*\], and email address for service is \[*email address*\].†
+
+  |  |
+  | --- |
+  | \*Select one. |
+  | †Although a full address must always be supplied, the supply of a telephone number and a fax number, a document exchange number, or an email address is optional. |
+
+Date:
+
+Signature:
+
+(applicant/respondent\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Notice to other party
+
+- (1) If you intend to oppose the application for the reopening of the investigation, you must, within 14 days after the date of the service of this notice on you, lodge 2 copies of a statement in reply with an officer of the Employment Relations Authority at \[*place*\].
+- (2) The term **days** does not include any day in the period beginning with 25 December in any year and ending with 5 January in the following year.
+- (3) You will be notified of the place, date, and time at which this application will be considered.
+
+Date:
+
+Signature:
+
+(Officer of the Employment Relations Authority)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 6: replaced, on 12 March 2015, by [regulation 13](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377516) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
+
+</details>
+
+<a id="DLM8249"></a>
+
+### 7 Application for removal of matter to Employment Court
 
 [r 12](#DLM8212)
 
 [Section 178](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60965), Employment Relations Act 2000
 
-Between
+Between \[*full name, address, telephone number, email address*\]
 
-Full name of applicant:  \_\_\_\_
+(applicant)
 
-Address of applicant:  \_\_\_\_
+And \[*full name, address, telephone number, email address*\]
+
+(respondent)
+
+###### To the respondent/applicant\*
 
 and
 
-Full name of respondent:  \_\_\_\_
-
-Address of respondent:  \_\_\_\_
-
-**To** the respondent (*or* the applicant)
-
-**And to** the Employment Relations Authority
-
-I apply to the Employment Relations Authority at \[*location*\] for the removal to the Employment Court at \[*location*\] for hearing and determination of the following matter (*or* the following part of the following matter) lodged under \[*insert file number*\]:
-
-\_\_\_\_
-
-\_\_\_\_
-
-\_\_\_\_
-
-###### **Grounds**
-
-This application is made on the following grounds: \[*State fully but concisely the grounds on which this application is made*.\]
-
-\_\_\_\_
-
-\_\_\_\_
-
-###### **Fee**
-
-This application is accompanied by the prescribed fee.
-
-Signature of applicant (*or* respondent):  \_\_\_\_ <br>Date:  \_\_\_\_
-
-###### *Notice to the respondent (or the applicant)*
-
-- (1) If you intend to defend the application for removal, you must, within 14 days after the date of the service of this application on you, lodge 2 copies of a statement in reply with an officer of the Employment Relations Authority at \[*location*\].
-- (2) The term **days** (in paragraph 1) does not include any day in the period beginning with 25 December in any year and ending with 5 January in the following year.
-- (3) You will be notified of the place, date, and time at which this application for removal will be considered.
-
-Officer of the Employment Relations Authority:  \_\_\_\_ <br>Date:  \_\_\_\_
-
-This application is lodged by  \_\_\_\_ , whose address for service is  \_\_\_\_  and whose telephone number is  \_\_\_\_  and whose fax number for service is  \_\_\_\_  and whose document exchange number for service is  \_\_\_\_  and whose email address for service is  \_\_\_\_ <sup>1</sup>
+**To** the Employment Relations Authority
 
 |  |
 | --- |
-| *or* |
+| \*Select one. |
 
-This application is lodged by  \_\_\_\_ , on behalf of the above-named applicant (*or* the above-named respondent), whose address for service is  \_\_\_\_  and whose telephone number is  \_\_\_\_  and whose fax number for service is  \_\_\_\_  and whose document exchange number for service is  \_\_\_\_  and whose email address for service is  \_\_\_\_ <sup>1</sup>
+- (1) I apply to the Employment Relations Authority at \[*place*\] for the removal to the Employment Court at \[*place*\] for hearing and determination of the following matter/following part of the following matter\* lodged under \[*file number*\].
 
-|  |  |
-| --- | --- |
-| <sup>1</sup> | Although a full postal address must always be supplied, the supply of a telephone number and the supply for service of any 1 or more of the following, namely, a fax number, a document exchange number, or an email address are optional. |
+  |  |
+  | --- |
+  | \*Select one. |
 
-<a id="DLM8248"></a>
+###### Grounds
 
-### 6 Notice of investigation meeting
+- (2) This application is made on the following grounds: \[*state grounds fully but concisely*\].
+
+###### Prescribed fee
+
+- (3) This application is accompanied by the prescribed fee.
+
+###### Address for service
+
+- (4) This application is lodged by \[*full name of applicant/respondent\**\]/\[*name of representative*\] on behalf of \[*full name of applicant/respondent\**\]\*.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (5) The \[*full name of applicant/respondent\**\] address for service is \[*full physical or postal address to which any document may be sent*\], telephone number is \[*telephone number*\], fax number for service is \[*fax number*\], document exchange number for service is \[*document exchange number*\], and email address for service is \[*email address*\].†
+
+  |  |
+  | --- |
+  | \*Select one. |
+  | †Although a full address must always be supplied, the supply of a telephone number and a fax number, a document exchange number, or an email address is optional. |
+
+Date:
+
+Signature:
+
+(applicant/respondent\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Notice to other party
+
+- (1) If you intend to defend the application for removal, you must, within 14 days after the date of the service of this application on you, lodge 2 copies of a statement in reply with an officer of the Employment Relations Authority at \[*place*\].
+- (2) The term **days** does not include any day in the period beginning with 25 December in any year and ending with 5 January in the following year.
+- (3) You will be notified of the place, date, and time at which this application for removal will be considered.
+
+Date:
+
+Signature:
+
+(Officer of the Employment Relations Authority)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 7: replaced, on 12 March 2015, by [regulation 13](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377516) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
+
+</details>
+
+<a id="DLM8250"></a>
+
+### 8 Notice of investigation meeting
 
 [r 21](#DLM8228)
 
-Under the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316)
+[Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316)
 
-|  |
-| --- |
-| File No:  \_\_\_\_ |
+File No:
 
-Between
+Between \[*full name, address, telephone number, email address*\]
 
-Full name of applicant:  \_\_\_\_
+(applicant)
 
-Address of applicant:  \_\_\_\_
+And \[*full name, address, telephone number, email address*\]
+
+(respondent)
+
+###### To the applicant
 
 and
 
-Full name of respondent:  \_\_\_\_
+**To** the respondent
 
-Address of respondent:  \_\_\_\_
-
-**To** the applicant
-
-**And to** the respondent
-
-Take notice that the Employment Relations Authority will hold an investigation meeting in relation to the matter of \[*insert description of matter*\] at \[*address*\] on \[*date*\] at \[*time*\].
-
-Officer of the Employment Relations Authority:  \_\_\_\_ <br>Date:  \_\_\_\_
+Take notice that the Employment Relations Authority will hold an investigation meeting in relation to the problem or matter of \[*describe problem or matter*\] at \[*address, date, time*\].
 
 ###### Notes
 
 - (1) If the applicant does not attend the investigation meeting, the matter may be dismissed and costs may be awarded against the applicant.
-- (2) If the respondent does not attend the investigation meeting, the Authority may, without obtaining any further information in relation to the problem (*or* matter), issue a determination in favour of the applicant.
-- (3) If in doubt, please contact an officer of the Employment Relations Authority immediately.
+- (2) If the respondent does not attend the investigation meeting, the Authority may, without hearing evidence from the respondent, issue a determination in favour of the applicant.
+- (3) Hearing fees may be payable. The first day is free. For the second and any subsequent day, hearing fees of \[*fee*\] per half day are payable by the party who started the proceedings.
+- (4) Any legal costs incurred by the other party may be awarded should you not be successful in bringing or defending the claim.
+- (5) If in doubt, contact an officer of the Employment Relations Authority at \[*address*\], \[*telephone number*\], or \[*email address*\] immediately.
 
-<a id="DLM8249"></a>
+Date:
 
-### 7 Witness summons
+Signature:
 
-[r 22](#DLM8230)
-
-[Schedule 2](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61772), [clause 5](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61780), Employment Relations Act 2000
-
-Between
-
-Full name of applicant:  \_\_\_\_
-
-Address of applicant:  \_\_\_\_
-
-and
-
-Full name of respondent:  \_\_\_\_
-
-Address of respondent:  \_\_\_\_
-
-**To** \[*name*\], of \[*address*\]
-
-You are required to attend before the Employment Relations Authority at \[*location*\] on \[*date*\] at \[*time*\] and from then until you are no longer required to attend, to give evidence in relation to a matter before the Authority.
-
-And you are ordered to bring with you and produce at the same time and place \[*set out details of the books, papers, documents, records, or things, in the person's possession or under the person's control, to be produced*\].
-
-This summons is issued by the Employment Relations Authority at \[*location*\] on the application of \[*full name*\], the \[*state the party, ie, applicant, respondent, etc*\], under the seal of the Employment Relations Authority at \[*place*\] on \[*date*\].
-
-|  |
-| --- |
-| *or* |
-
-This summons is issued by the Employment Relations Authority at \[*location*\], of its own volition, under the seal of the Employment Relations Authority at \[*place*\] on \[*date*\].
-
-Officer of the Employment Relations Authority:  \_\_\_\_
-
-<a id="DLM8250"></a>
-
-### 8 Notice accompanying application served outside New Zealand
-
-[r 19A](#DLM8222)
-
-[Schedule 2](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61772), [clause 4A](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61707), Employment Relations Act 2000
-
-- (1) The applicant named in the attached application has commenced proceedings against you by making an application to the Employment Relations Authority.
-- (2) Even though you are outside New Zealand, the Authority may hear and determine these proceedings. It may do so if the proceedings come within its jurisdiction. The grounds on which the applicant says that the proceedings come within the Authority's jurisdiction are set out in the application.
-- (3) Even if the proceedings come within the Authority's jurisdiction, it may decide not to hear and determine them. It may do so if it is satisfied that it is more appropriate for the matter to be resolved in a place outside New Zealand, that the applicant will have a fair opportunity in the place to make the applicant's case, that the applicant will receive proper justice in the place, and that the respondent will suffer unfair disadvantage if the proceedings are heard in New Zealand.
-- (4) The notice to you on the application tells you that, if you want to respond to the application, you must lodge 2 copies of a statement in reply within 30 (*or* 50 *or the appropriate number if the Authority has varied the time*) days after the date of the service of the application on you.
-- (5) However, you may want to say that the proceedings do not come within the Authority's jurisdiction or that, even if they do, the Authority should decide not to hear and determine them. If so, you do not lodge a statement in reply. Instead, you lodge an objection to the Authority's jurisdiction. You must do this within 30 (*or* 50 *or the appropriate number if the Authority has varied the time*) days after the date of the service of the application on you.
+(Officer of the Employment Relations Authority)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 8: added, on 10 December 2004, by [regulation 6(2)](../2004/423-employment-relations-authority-amendment-regulations-2004.md#DLM302153) of the Employment Relations Authority Amendment Regulations 2004 (SR 2004/423).
+- Schedule 1 form 8: replaced, on 12 March 2015, by [regulation 13](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377516) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
+
+</details>
+
+<a id="DLM6408900"></a>
+
+### 9 Witness summons
+
+[r 22](#DLM8230)
+
+Schedule 2, [clause 5](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61780), Employment Relations Act 2000
+
+Between \[*full name, address, telephone number, email address*\]
+
+(applicant)
+
+And \[*full name, address, telephone number, email address*\]
+
+(respondent)
+
+###### To \[*name, address*\]
+
+- (1) You are required to attend before the Employment Relations Authority at \[*place, date, time*\] and from then until you are no longer required to attend, to give evidence in relation to a matter before the Authority.
+- (2) And you are ordered to bring with you and produce at the same time and place \[*state details of the books, papers, documents, records, or things, in the person's possession or under the person's control, to be produced*\].
+- (3) This summons is issued by the Employment Relations Authority at \[*place*\] on the application of \[*full name*\], the \[*party*\]/of its own volition\* under the seal of the Employment Relations Authority at \[*place, date*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+Date:
+
+Signature:
+
+(Officer of the Employment Relations Authority)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 9: inserted, on 12 March 2015, by [regulation 13](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377516) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
+
+</details>
+
+<a id="DLM6408901"></a>
+
+### 10 Notice accompanying application served outside New Zealand
+
+[r 19A](#DLM8222)
+
+Schedule 2, [clause 4A](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61778), Employment Relations Act 2000
+
+- (1) The applicant named in the attached application has commenced proceedings against you by making an application to the Employment Relations Authority.
+- (2) Even though you are outside New Zealand, the Authority may hear and determine these proceedings. It may do so if the proceedings come within its jurisdiction. The grounds on which the applicant says that the proceedings come within the Authority's jurisdiction are set out in the application.
+- (3) Even if the proceedings come within the Authority's jurisdiction, it may decide not to hear and determine them. It may do so if it is satisfied that it is more appropriate for the matter to be resolved in a place outside New Zealand, that the applicant will have a fair opportunity in that place to make the applicant's case, that the applicant will receive proper justice in that place, and that the respondent will suffer unfair disadvantage if the proceedings are heard in New Zealand.
+- (4) The notice to you on the application tells you that, if you want to respond to the application, you must lodge 2 copies of a statement in reply within 30/50/\[*insert number if the Authority has varied the time*\]\* days after the date of the service of the application on you.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (5) However, you may want to say that the proceedings do not come within the Authority's jurisdiction or that, even if they do, the Authority should decide not to hear and determine them. If so, do not lodge a statement in reply. Instead, lodge an objection to the Authority's jurisdiction. You must do this within 30/50/\[*insert number if the Authority has varied the time*\]\* days after the date of the service of the application on you.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 10: inserted, on 12 March 2015, by [regulation 13](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377516) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
 
 </details>
 
@@ -979,59 +1299,39 @@ Officer of the Employment Relations Authority:  \_\_\_\_
 |  |  | $ |
 | --- | --- | --- |
 | 1 | Lodging application under [regulation 5](#DLM8200) | 70 |
+| 1A | Lodging application for determination as to whether bargaining has concluded | 70 |
 | 2 | Lodging application for investigation to be reopened | 150 |
 | 3 | Lodging application for removal of a matter, or part of a matter, to the Employment Court | 150 |
 | 4 | Investigation meeting fee, for each half day or part thereof after the first day | 150 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 item 1A: inserted, on 12 March 2015, by [regulation 14](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377545) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
+
+</details>
+
 Martin Bell,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 21 September 2000.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Employment Relations Authority Regulations 2000. The reprint incorporates all the amendments to the regulations as at 10 December 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Employment Relations Authority Regulations 2000 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Employment Relations Authority Amendment Regulations 2015](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377526) (LI 2015/13)
 
 [Employment Relations Authority Amendment Regulations 2004](../2004/423-employment-relations-authority-amendment-regulations-2004.md#DLM302139) (SR 2004/423)
