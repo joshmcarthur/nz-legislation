@@ -10,9 +10,9 @@ gazetted: "2000-09-21"
 
 # Employment Relations (Prescribed Matters) Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/185/en/2004-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/185/en/2015-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2004
+**Version as at:** 12 March 2015
 
 Michael Hardie Boys, Governor-General
 
@@ -22,11 +22,11 @@ At Wellington this 18th day of September 2000
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the Department of Labour.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 237](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61481) of the Employment Relations Act 2000, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -127,17 +127,153 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_
 
 [Section 98(a)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM59998), Employment Relations Act 2000
 
-![Image](185-employment-relations-prescribed-matters-regulations-2000/employmentschform3g1.jpg)
+###### Instructions for completing this form
 
-![Image](185-employment-relations-prescribed-matters-regulations-2000/employmentschform3g2.jpg)
+- (1) Complete 1 form for each full strike, partial strike, or lockout.
+- (2) If the full strike, partial strike, or lockout was in more than 1 location, complete 1 form for each location.
+- (3) When you have completed this form, return it within 1 month after the end of each strike or lockout to:
 
-![Image](185-employment-relations-prescribed-matters-regulations-2000/employmentschform3g3.jpg)
+  strike.notices@mbie.govt.nz
 
-|  |
-| --- |
-| *Meaning of strike and lockout in the Employment Relations Act 2000* |
-| - (81) **Meaning of strike**<br>- (1) In this Act, **strike** means an act that—<br>- (a) is the act of a number of employees who are or have been in the employment of the same employer or of different employers—<br>- (i) in discontinuing that employment, whether wholly or partially, or in reducing the normal performance of it; or<br>- (ii) in refusing or failing after any such discontinuance to resume or return to their employment; or<br>- (iii) in breaking their employment agreements; or<br>- (iv) in refusing or failing to accept engagement for work in which they are usually employed; or<br>- (v) in reducing their normal output or their normal rate of work; and<br>- (b) is due to a combination, agreement, common understanding, or concerted action, whether express or implied, made or entered into by the employees.<br>- (2) In this Act, **strike** does not include an employees’ meeting authorised—<br>- (a) by an employer; or<br>- (b) by an employment agreement; or<br>- (c) by this Act.<br>- (3) In this Act, **to strike** means to become a party to a strike. |
-| - (82) **Meaning of lockout**<br>- (1) In this Act, **lockout** means an act that—<br>- (a) is the act of an employer—<br>- (i) in closing the employer’s place of business, or suspending or discontinuing the employer’s business or any branch of that business; or<br>- (ii) in discontinuing the employment of any employees; or<br>- (iii) in breaking some or all of the employer’s employment agreements; or<br>- (iv) in refusing or failing to engage employees for any work for which the employer usually employs employees; and<br>- (b) is done with a view to compelling employees, or to aid another employer in compelling employees, to—<br>- (i) accept terms of employment; or<br>- (ii) comply with demands made by the employer.<br>- (2) In this Act, **to lock out** means to become a party to a lockout. |
+  *or*
+
+  Work Stoppages
+
+  Ministry of Business, Innovation, and Employment
+
+  PO Box 1473
+
+  Wellington
+
+###### Information to be provided
+
+- (1) Name of your business:
+- (2) Main industry of your business:
+- (3) What type of industrial action was involved? (tick the type that applies and use a separate form for each type)
+  - (□) a full strike (*see* notes below)
+  - (□) a partial strike (*see* notes below)
+  - (□) lockout (*see* notes below)
+- (4) If the industrial action was a partial strike, what type or types of action was involved? (tick as appropriate)
+  - (□) a partial discontinuance of work through a refusal or failure to accept engagement for work that forms part of the employees’ normal duties, eg, a ban on particular types of work, an overtime ban, or similar
+  - (□) a reduction in the employees’ normal performance of work, normal output, or normal rate of work, eg, a “go slow”, a “work to rule”, or similar
+  - (□) employees breaking their employment agreement, whether or not that act involves any reduction in the employees’ normal performance of work, normal output, or normal rate of work
+- (5) Where did the strike or lockout take place? \[*state nearest city or town*\]
+- (6) How many employees were involved in the strike or lockout? \[*state number, including non-striking employees suspended because of the unavailability of normal work during a strike or lockout*\]
+- (7) Describe the group of employees involved according to their membership of a union, an occupation, or other relevant characteristic:
+- (8) Do the employees involved include any of the following? (tick as appropriate)
+  - (□) part-time employees
+  - (□) shift workers
+  - (□) employees whose normal span of hours includes weekends
+- (9) When did the strike or lockout begin? \[*state date and time*\]
+- (10) When did the strike or lockout end? \[*state date and time*\]
+- (11) On how many days was work affected by the strike or lockout? \[*state number of days*\]
+
+  Answer questions 12 to 14 if the strike or lockout included—
+
+  - (a) a total withdrawal of labour by some or all of the employees; or
+  - (b) a lockout; or
+  - (c) wages or salaries deducted by you for the duration of the strike or lockout.
+
+  Otherwise, go to question 15.
+
+- (12) What was the duration of the strike or lockout? \[*state duration in hours*\]
+- (13) How many hours were lost by all employees during the strike or lockout (including all hours normally worked at all times and regular overtime that would have been worked)? \[*For example, total lost time = duration of strike or lockout (hours) × number of employees involved. Include all hours normally worked at all times and regular overtime and penal rates that would have been worked*\]
+- (14) What was the total amount of wages and salaries lost by all employees during the total time of the strike or lockout? \[*state amount, including all wages and salary normally earned at all times and regular overtime and penal rates that would have been paid*\]
+- (15) What were the main reasons for the strike or lockout? (tick all that apply)
+  - (□) dispute over whether the parties acted in good faith
+  - (□) dispute arising from negotiation of coverage of employment agreement
+  - (□) dispute over wage provisions of an employment agreement
+  - (□) dispute over a safety or health issue
+  - (□) dispute over the way the employment agreement is interpreted or applied
+  - (□) dispute over alleged breach of agreement
+  - (□) dispute over hours of work provisions of employment agreement
+  - (□) dispute over redundancy provisions of employment agreement
+  - (□) dispute over leave provisions of employment agreement
+  - (□) dispute over overtime or shift provisions of employment agreement
+  - (□) other \[*describe*\]
+- (16) How was this underlying dispute finally resolved? (tick 1 only)
+  - (□) not resolved
+  - (□) negotiations between employer and employees or their representatives
+  - (□) mediation services provided by the Ministry of Business, Innovation, and Employment
+  - (□) mediation services provided by a private provider
+  - (□) a determination or an order of the Employment Relations Authority
+  - (□) a decision of the Employment Court or other third party
+  - (□) other \[*describe*\]
+- (17) How was the strike or lockout ended? (tick 1 only)
+  - (□) without negotiations or other action
+  - (□) negotiations between employer and employees or their representatives
+  - (□) mediation services provided by the Ministry of Business, Innovation, and Employment
+  - (□) mediation provided by a private provider
+  - (□) a determination or an order of the Employment Relations Authority
+  - (□) a decision of the Employment Court or other third party
+  - (□) other \[*describe*\]
+- (18) Details of person completing this form:
+
+  Name:
+
+  Position:
+
+  Business address:
+
+  Telephone number:
+
+  Fax number:
+
+  Email address:
+
+Date:
+
+Signature:
+
+###### Notes
+
+- (1) A strike or lockout is an industrial action, whether it is lawful or not, that results in a total or partial reduction of labour for a continuous period of time. The meanings of strike, lockout, and partial strike in the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316) are set out at the end of this form.
+- (2) Under the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316), you are obliged to keep a record of all this information whenever there is a strike or lockout.
+
+###### Meanings of strike, lockout, and partial strike in Employment Relations Act 2000
+
+- (81) **Meaning of strike**
+- (1) In this Act, **strike** means an act that—
+  - (a) is the act of a number of employees who are or have been in the employment of the same employer or of different employers—
+    - (i) in discontinuing that employment, whether wholly or partially, or in reducing the normal performance of it; or
+    - (ii) in refusing or failing after any such discontinuance to resume or return to their employment; or
+    - (iii) in breaking their employment agreements; or
+    - (iv) in refusing or failing to accept engagement for work in which they are usually employed; or
+    - (v) in reducing their normal output or their normal rate of work; and
+  - (b) is due to a combination, agreement, common understanding, or concerted action, whether express or, as the case requires, implied, made, or entered into by the employees.
+- (2) In this Act, **strike** does not include an employees’ meeting authorised—
+  - (a) by an employer; or
+  - (b) by an employment agreement; or
+  - (c) by this Act.
+- (3) In this Act, **to strike** means to become a party to a strike.
+- (82) **Meaning of lockout**
+- (1) In this Act, **lockout** means an act that—
+  - (a) is the act of an employer—
+    - (i) in closing the employer’s place of business, or suspending or discontinuing the employer’s business or any branch of that business; or
+    - (ii) in discontinuing the employment of any employees; or
+    - (iii) in breaking some or all of the employer’s employment agreements; or
+    - (iv) in refusing or failing to engage employees for any work for which the employer usually employs employees; and
+  - (b) is done with a view to compelling employees, or to aid another employer in compelling employees, to—
+    - (i) accept terms of employment; or
+    - (ii) comply with demands made by the employer.
+- (2) In this Act, **to lock out** means to become a party to a lockout.
+- (95A) **Meaning of partial strike …**
+- In this Act,—
+
+  **partial strike**—
+
+  - (a) means an act of the employees who are a party to the strike in continuing to perform some work for their employer or employers during the strike instead of wholly discontinuing their employment during the strike, and includes without limitation—
+    - (i) a partial discontinuance of work through a refusal or failure to accept engagement for work that forms part of the employees' normal duties:
+    - (ii) a reduction in the employees' normal performance of work, normal output, or normal rate of work:
+  - (b) means an act of the employees who are a party to the strike in breaking their employment agreement, whether or not the act involves any reduction in the employees' normal duties, normal performance of work, normal output, or normal rate of work
+
+  …
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 3: replaced, on 12 March 2015, by [regulation 4](../2015/14-employment-relations-prescribed-matters-amendment-regulations-2015.md#DLM6377308) of the Employment Relations (Prescribed Matters) Amendment Regulations 2015 (LI 2015/14).
+
+</details>
 
 <a id="DLM7972"></a>
 
@@ -208,53 +344,26 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_
 
 Martin Bell,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 21 September 2000.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Employment Relations (Prescribed Matters) Regulations 2000. The reprint incorporates all the amendments to the regulations as at 1 April 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Employment Relations (Prescribed Matters) Regulations 2000 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Employment Relations (Prescribed Matters) Amendment Regulations 2015](../2015/14-employment-relations-prescribed-matters-amendment-regulations-2015.md#DLM6377300) (LI 2015/14)
 
 Holidays Act 2003 (2003 No 129): [section 91(2)](../../../act/public/2003/129-holidays-act-2003.md#DLM237502)
