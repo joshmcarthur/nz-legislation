@@ -10,9 +10,9 @@ gazetted: "2001-05-31"
 
 # Hazardous Substances (Exempt Laboratories) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/115-hazardous-substances-exempt-laboratories-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/115-hazardous-substances-exempt-laboratories-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/115-hazardous-substances-exempt-laboratories-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/115/en/2001-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/115-hazardous-substances-exempt-laboratories-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/115-hazardous-substances-exempt-laboratories-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/115-hazardous-substances-exempt-laboratories-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/115/en/2015-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2001
+**Version as at:** 12 March 2015
 
 Silvia Cartwright, Governor-General
 
@@ -20,11 +20,11 @@ Silvia Cartwright, Governor-General
 
 At Wellington this 28th day of May 2001
 
-Present: <br>Her Excellency the Governor-General in Council
+Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry for the Environment.
 
@@ -66,7 +66,18 @@ In these regulations, unless the context otherwise requires,—
 **small container**—
 
 - (a) means a container in which a hazardous substance is being held before or during use in a laboratory in quantities typically used for that purpose; and
-- (b) includes any laboratory equipment in which any hazardous substance remains after that use.
+- (b) includes any laboratory equipment in which any hazardous substance remains after that use
+
+**sodium fluoroacetate**—
+
+- (a) means any quantity of sodium fluoroacetate (Chemical Abstracts Service (CAS) registry number 62-74-8); but
+- (b) excludes any formulated substances containing sodium fluoroacetate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **sodium fluoroacetate**: inserted, on 12 March 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/45-hazardous-substances-exempt-laboratories-amendment-regulations-2015.md) of the Hazardous Substances (Exempt Laboratories) Amendment Regulations 2015 (LI 2015/45).
+
+</details>
 
 <a id="DLM35369"></a>
 
@@ -259,70 +270,109 @@ A laboratory manager must ensure that every person handling a hazardous substanc
 
 (2) The emergency response plan may be part of any other planning for an emergency, whether required by the Act or any other Act, or be undertaken for any other reason.
 
+### Additional requirements relating to sodium fluoroacetate held in laboratory
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 March 2015, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/45-hazardous-substances-exempt-laboratories-amendment-regulations-2015.md) of the Hazardous Substances (Exempt Laboratories) Amendment Regulations 2015 (LI 2015/45).
+
+</details>
+
+<a id="DLM6408105"></a>
+
+#### 17 Additional recording and notification requirements
+
+(1) A laboratory manager must provide the Authority with the following information if, on the day on which this regulation comes into force, sodium fluoroacetate is held at the laboratory:
+
+- (a) the name and address of the laboratory; and
+- (b) the laboratory manager’s name; and
+- (c) the quantity of sodium fluoroacetate held at the laboratory; and
+- (d) for any quantity not manufactured at the laboratory, the supplier’s name.
+
+(2) The information must be provided in writing no later than 20 working days after the day on which this regulation comes into force.
+
+(3) If, at any time in a calendar year, a laboratory holds, obtains, or manufactures sodium fluoroacetate, the laboratory manager must provide the Authority with the following information in respect of that year:
+
+- (a) the name and address of the laboratory; and
+- (b) the laboratory manager’s name; and
+- (c) the quantity or quantities of sodium fluoroacetate held, obtained, or manufactured; and
+- (d) for any quantity not manufactured at the laboratory, the supplier’s name; and
+- (e) the purpose or purposes for which it was held, obtained, or manufactured; and
+- (f) if any quantity was transferred to another place,—
+  - (i) how much was transferred; and
+  - (ii) the address of the place; and
+  - (iii) the identity of and position held by the person assuming responsibility for it at that place; and
+  - (iv) the date on which the transfer occurred; and
+- (g) if any quantity was disposed of,—
+  - (i) the quantity disposed of; and
+  - (ii) how and where it was disposed of; and
+  - (iii) the date on which it was disposed of.
+
+(4) The information must be provided in writing no later than 31 March of the following calendar year.
+
+(5) The first year in which the requirement in subclause (3) must be satisfied is the 2015 calendar year. However, the information is required only in relation to the period starting on the day on which this regulation comes into force and ending on 31 December.
+
+(6) To avoid doubt, subclause (3) applies even if the sodium fluoroacetate held by the laboratory was obtained or manufactured in a previous calendar year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17: inserted, on 12 March 2015, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/45-hazardous-substances-exempt-laboratories-amendment-regulations-2015.md) of the Hazardous Substances (Exempt Laboratories) Amendment Regulations 2015 (LI 2015/45).
+
+</details>
+
+<a id="DLM6408106"></a>
+
+#### 18 Additional storage requirements
+
+A laboratory manager must ensure that any sodium fluoroacetate held in the laboratory is secured so that a person, when not dealing with the substance, can access it only by using a tool or key or any other device used to operate a lock.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18: inserted, on 12 March 2015, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/45-hazardous-substances-exempt-laboratories-amendment-regulations-2015.md) of the Hazardous Substances (Exempt Laboratories) Amendment Regulations 2015 (LI 2015/45).
+
+</details>
+
+<a id="DLM6408107"></a>
+
+#### 19 Additional importation requirements
+
+(1) This regulation applies if a laboratory imports sodium fluoroacetate into New Zealand.
+
+(2) Before the sodium fluoroacetate is collected, the laboratory manager must—
+
+- (a) give the Authority written notice of—
+  - (i) the supplier’s name; and
+  - (ii) the quantity to be collected; and
+  - (iii) the name of the person collecting it; and
+- (b) obtain a signed certificate from the Authority confirming that the laboratory manager has complied with paragraph (a); and
+- (c) give the certificate to the New Zealand Customs Service together with written notice of the date on which and place from where the sodium fluoroacetate will be collected (or, alternatively, provide the documents electronically).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19: inserted, on 12 March 2015, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/45-hazardous-substances-exempt-laboratories-amendment-regulations-2015.md) of the Hazardous Substances (Exempt Laboratories) Amendment Regulations 2015 (LI 2015/45).
+
+</details>
+
 Martin Bell,<br>for Clerk of the Executive Council.
 
-<a id="DLM35393"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 2 July 2001, prescribe the requirements to be met by a laboratory in order to utilise the exemption for small-scale uses of hazardous substances in research and development or teaching that is provided for in [section 33](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383514) of the Hazardous Substances and New Organisms Act 1996. If approved hazardous substances are used or are available for use in a laboratory, the controls imposed by the Act do not apply to those substances because, under section 33, nothing in the Act applies to small-scale uses of those substances in research and development or teaching.
-
-The regulations prescribe requirements relating to—
-
-- the design of a laboratory, including signage at entrances to the laboratory:
-- recording the quantities of hazardous substances kept in a laboratory:
-- handling a hazardous substance, including the information that must be provided on a container holding the substance:
-- the designation of a laboratory manager, and the knowledge and skills that person must have:
-- the knowledge that a person handling a hazardous substance in a laboratory must have:
-- emergency response plans.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 31 May 2001.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Hazardous Substances (Exempt Laboratories) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 June 2001, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Hazardous Substances (Exempt Laboratories) Regulations 2001 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Hazardous Substances (Exempt Laboratories) Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/45-hazardous-substances-exempt-laboratories-amendment-regulations-2015.md) (LI 2015/45)
