@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2015-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2014
+**Version as at:** 17 March 2015
 
 **Assent:** 17 December 1986
 
@@ -118,7 +118,7 @@ Title
 - (d) any book, map, plan, graph, or drawing:
 - (e) any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
 
-**extended warranty agreement** has the meaning given in section 36T
+**extended warranty agreement** has the meaning given in [section 36T](#DLM6156650)
 
 **goods**—
 
@@ -130,9 +130,9 @@ Title
   - (iv) gas and electricity:
   - (v) to avoid doubt, water and computer software
 
-**infringement fee**, **infringement notice**, and **infringement offence** have the meanings given in section 40B
+**infringement fee**, **infringement notice**, and **infringement offence** have the meanings given in [section 40B](#DLM6156675)
 
-**layby sale agreement** has the meaning given in section 36B
+**layby sale agreement** has the meaning given in [section 36B](#DLM6156621)
 
 **local authority** includes every local authority and every public body or other authority created by or pursuant to any public Act or local Act
 
@@ -166,7 +166,7 @@ Title
 
 but does not include rights or benefits in the form of the supply of goods or the performance of work under a contract of service
 
-**standard form consumer contract** means a consumer contract that a court, in the course of proceedings for a declaration under section 46I, and in accordance with section 46J, determines is a standard form contract
+**standard form consumer contract** means a consumer contract that a court, in the course of proceedings for a declaration under [section 46I](#DLM6410738), and in accordance with [section 46J](#DLM6410739), determines is a standard form contract
 
 **supply**—
 
@@ -184,7 +184,7 @@ and **supply** as a noun, **supplied**, and **supplier** have corresponding mean
 - (c) is presented clearly; and
 - (d) is readily available to any party affected by the term
 
-**unfair contract term** means a term in a consumer contract that a court has declared, under section 46I, is an unfair contract term
+**unfair contract term** means a term in a consumer contract that a court has declared, under [section 46I](#DLM6410738), is an unfair contract term
 
 **uninvited direct sale agreement** has the meaning given in [section 36K](#DLM6156638)
 
@@ -328,7 +328,7 @@ Nothing in this Act applies to conduct in relation to any transaction or event r
 (1) Despite [section 5C(1) and (2)](#DLM6156601), if the requirements of subsection (3) are satisfied, parties to an agreement may include a provision in their agreement that will, or may (whether directly or indirectly), allow those parties to engage in conduct, or to make representations, that would otherwise contravene [section 9](#DLM96903), [12A](#DLM6156605), [13](#DLM96908), or [14(1)](#DLM96911); and in that case,—
 
 - (a) the provision is enforceable; and
-- (b) no proceedings may be brought by any party to the agreement for an order under section 43 in relation to such a contravention of [section 9](#DLM96903), [12A](#DLM6156605), [13](#DLM96908), or [14(1)](#DLM96911).
+- (b) no proceedings may be brought by any party to the agreement for an order under [section 43](#DLM97304) in relation to such a contravention of [section 9](#DLM96903), [12A](#DLM6156605), [13](#DLM96908), or [14(1)](#DLM96911).
 
 (2) A provision of the kind referred to in subsection (1) includes, for example,—
 
@@ -593,7 +593,7 @@ Trade Practices Act 1974 s 53A (Aust)
 
 (1) This section applies where property (being goods, services, or an interest in land) is offered for sale—
 
-- (a) by auction (as defined in section 36X); or
+- (a) by auction (as defined in [section 36X](#DLM6156659)); or
 - (b) by any other bidding process in which all bids are disclosed.
 
 (2) The vendor of the property makes a false or misleading representation with respect to the price of the property if the vendor, or any agent acting on behalf of the vendor, makes a vendor bid for the property.
@@ -946,6 +946,37 @@ No provision of this Part limits or affects any other provision of this Part.
 
 - Section 26: substituted, on 1 January 1995, by [section 3(1)](../1994/124-fair-trading-amendment-act-1994.md#DLM344676) of the Fair Trading Amendment Act 1994 (1994 No 124).
 - Section 26(2): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+
+</details>
+
+### Unfair contract terms
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 March 2015, by [section 14](../2013/143-fair-trading-amendment-act-2013.md#DLM4777823) of the Fair Trading Amendment Act 2013 (2013 No 143).
+
+</details>
+
+<a id="DLM6410735"></a>
+
+#### 26A Unfair contract terms in standard form consumer contracts
+
+(1) If a court has declared, under [section 46I](#DLM6410738), that a term in a standard form consumer contract is an unfair contract term, a person must not—
+
+- (a) include the unfair contract term in a standard form contract (unless the term is included in a way that complies with the terms (if any) of the decision of the court); or
+- (b) apply, enforce, or rely on the unfair contract term in a standard form contract.
+
+(2) The prohibitions in subsection (1) do not apply to any contract entered into before this section comes into force; but if the contract is varied or renewed on or after this section comes into force, the contract must be treated as a new contract for the purposes of subsection (1).
+
+(3) However, in the case only of a contract of insurance (as defined in [section 7](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478259) of the Insurance (Prudential Supervision) Act 2010) entered into before this section comes into force, the prohibitions in subsection (1) do not apply to—
+
+- (a) the contract; or
+- (b) any variation of the contract; or
+- (c) any new contract that has the effect of operating as a renewal of the contract, and any subsequent renewal.
+
+<details><summary>Amendment history</summary>
+
+- Section 26A: inserted, on 17 March 2015, by [section 14](../2013/143-fair-trading-amendment-act-2013.md#DLM4777823) of the Fair Trading Amendment Act 2013 (2013 No 143).
 
 </details>
 
@@ -1748,7 +1779,7 @@ A supplier may cancel a layby sale agreement only if—
 - (b) owing to circumstances beyond the control of the supplier,—
   - (i) the goods to which the agreement relates are no longer available; and
   - (ii) no satisfactory substitute goods can be reasonably obtained; or
-- (c) the supplier has ceased trading (other than in the circumstances described in section 36I(1)).
+- (c) the supplier has ceased trading (other than in the circumstances described in [section 36I(1)](#DLM6156630)).
 
 <details><summary>Amendment history</summary>
 
@@ -2304,7 +2335,7 @@ If property is offered for sale by auction in lots,—
 - (a) the auctioneer accepts a subsequent offer from a person who attended the auction; and
 - (b) that offer is accepted before the end of the first working day following the day of the auction.
 
-1908 No 168 s 59; 2007 No 91 [s 42](../2007/91-property-law-act-2007.md#DLM969166)
+1908 No 168 [s 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md); 2007 No 91 [s 42](../2007/91-property-law-act-2007.md#DLM969166)
 
 <details><summary>Amendment history</summary>
 
@@ -2435,10 +2466,10 @@ In accordance with this Part, the High Court shall hear and determine the follow
 - (ab) appeals from proceedings in a District Court for orders under [section 40A](#DLM96996):
 - (b) applications for injunctions under [section 41](#DLM97300):
 - (c) applications for orders under [sections 42](#DLM97302) and [43](#DLM97304):
-- (d) applications for orders under section 46B to enforce an undertaking involving a sum that, in total, exceeds $200,000 or, if greater, the amount specified in [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947:
-- (e) appeals from any order of a District Court under section 46B:
-- (f) appeals from any order or decision of a District Court under section 46C or 46G:
-- (g) applications by the Commission for a declaration under section 46I.
+- (d) applications for orders under [section 46B](#DLM5838503) to enforce an undertaking involving a sum that, in total, exceeds $200,000 or, if greater, the amount specified in [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947:
+- (e) appeals from any order of a District Court under [section 46B](#DLM5838503):
+- (f) appeals from any order or decision of a District Court under [section 46C](#DLM5838505) or [46G](#DLM5838509):
+- (g) applications by the Commission for a declaration under [section 46I](#DLM6410738).
 
 <details><summary>Amendment history</summary>
 
@@ -2459,11 +2490,11 @@ In accordance with this Part, the High Court shall hear and determine the follow
 
 - (a) proceedings for offences against [sections 40](#DLM96990) and [47J](#DLM97343):
 - (b) applications for orders under [sections 40A](#DLM96996), [42](#DLM97302), and [43](#DLM97304):
-- (c) applications for orders under section 46B to enforce an undertaking involving a sum that, in total, does not exceed $200,000 or, if greater, the amount specified in [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947:
-- (d) applications under sections 46C and 46G:
-- (e) applications by the Commission for a declaration under section 46I.
+- (c) applications for orders under [section 46B](#DLM5838503) to enforce an undertaking involving a sum that, in total, does not exceed $200,000 or, if greater, the amount specified in [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947:
+- (d) applications under [sections 46C](#DLM5838505) and [46G](#DLM5838509):
+- (e) applications by the Commission for a declaration under [section 46I](#DLM6410738).
 
-(2) This section is subject to section 43B.
+(2) This section is subject to [section 43B](#DLM5837788).
 
 <details><summary>Amendment history</summary>
 
@@ -2482,7 +2513,7 @@ In accordance with this Part, the High Court shall hear and determine the follow
 
 (1) In accordance with this Part, a Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunals Act 1988 shall have jurisdiction to hear and determine applications for orders under [section 43](#DLM97304).
 
-(2) This section is subject to section 43B.
+(2) This section is subject to [section 43B](#DLM5837788).
 
 <details><summary>Amendment history</summary>
 
@@ -3066,6 +3097,159 @@ A person who breaches a management banning order made against him or her commits
 
 </details>
 
+### Declaration of unfair contract terms
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 March 2015, by [section 36](../2013/143-fair-trading-amendment-act-2013.md#DLM4777843) of the Fair Trading Amendment Act 2013 (2013 No 143).
+
+</details>
+
+<a id="DLM6410737"></a>
+
+#### 46H Application by Commission for declaration of unfair contract term
+
+(1) The Commission may apply to the High Court or a District Court (at the choice of the Commission) for a declaration under [section 46I](#DLM6410738) that a term in a standard form consumer contract is an unfair contract term.
+
+(2) Any person may ask the Commission to apply to a court for a declaration under [section 46I](#DLM6410738) in relation to a contract to which the person is a party.
+
+<details><summary>Amendment history</summary>
+
+- Section 46H: inserted, on 17 March 2015, by [section 36](../2013/143-fair-trading-amendment-act-2013.md#DLM4777843) of the Fair Trading Amendment Act 2013 (2013 No 143).
+
+</details>
+
+<a id="DLM6410738"></a>
+
+#### 46I Declaration of unfair contract terms
+
+(1) The High Court or a District Court may, on application by the Commission, declare that a term in a standard form consumer contract is an unfair contract term.
+
+(2) The court may make the declaration only if it is satisfied that—
+
+- (a) the term is in a contract that is a consumer contract; and
+- (b) the consumer contract is a standard form contract (as determined in accordance with [section 46J](#DLM6410739)); and
+- (c) the declaration is not prohibited by [section 46K(1)](#DLM6410740); and
+- (d) the term is unfair in the sense described in [section 46L](#DLM6410742).
+
+(3) A declaration under this section—
+
+- (a) must identify the contract to which it applies by reference to at least 1 of the parties to the contract; and
+- (b) may describe the context or conditions in which the term's inclusion in a standard form contract means that the term is an unfair contract term.
+
+<details><summary>Amendment history</summary>
+
+- Section 46I: inserted, on 17 March 2015, by [section 36](../2013/143-fair-trading-amendment-act-2013.md#DLM4777843) of the Fair Trading Amendment Act 2013 (2013 No 143).
+
+</details>
+
+<a id="DLM6410739"></a>
+
+#### 46J Standard form contracts
+
+(1) A court may determine that any contract in which the terms (other than terms referred to in [section 46K](#DLM6410740)) have not been subject to effective negotiation between the parties is a standard form contract.
+
+(2) In determining whether a contract is a standard form contract, the court must (without limitation) take into account the following:
+
+- (a) whether one of the parties has all or most of the bargaining power relating to the transaction:
+- (b) whether the contract was prepared by one or more parties before any discussion relating to the transaction occurred with the other party or parties:
+- (c) whether 1 or more of the parties was, in effect, required either to accept or reject the terms of the contract (other than terms referred to in [section 46K](#DLM6410740)) in the form in which they were presented:
+- (d) the extent to which the parties had an effective opportunity to negotiate the terms (other than terms referred to in [section 46K](#DLM6410740)) of the contract:
+- (e) the extent to which the terms of the contract take into account the specific characteristics of any party to the contract.
+
+(3) If a party to a proceeding alleges that a contract is a standard form contract, the contract is presumed to be a standard form contract unless any other party to the proceedings proves otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 46J: inserted, on 17 March 2015, by [section 36](../2013/143-fair-trading-amendment-act-2013.md#DLM4777843) of the Fair Trading Amendment Act 2013 (2013 No 143).
+
+</details>
+
+<a id="DLM6410740"></a>
+
+#### 46K Terms that may not be declared to be unfair contract terms
+
+(1) A court may not declare a term in a standard form consumer contract to be an unfair contract term to the extent that the term—
+
+- (a) defines the main subject matter of the contract; or
+- (b) sets the upfront price payable under the contract; or
+- (c) is a term required or expressly permitted by any enactment.
+
+(2) In this section, **upfront price** means the consideration (including any consideration that is contingent upon the occurrence or non-occurrence of a particular event) payable under the contract, but only to the extent that the consideration is set out in a term that is transparent.
+
+<details><summary>Amendment history</summary>
+
+- Section 46K: inserted, on 17 March 2015, by [section 36](../2013/143-fair-trading-amendment-act-2013.md#DLM4777843) of the Fair Trading Amendment Act 2013 (2013 No 143).
+
+</details>
+
+<a id="DLM6410742"></a>
+
+#### 46L When term in consumer contract is unfair
+
+(1) A term in a consumer contract is unfair if the court is satisfied that the term—
+
+- (a) would cause a significant imbalance in the parties' rights and obligations arising under the contract; and
+- (b) is not reasonably necessary in order to protect the legitimate interests of the party who would be advantaged by the term; and
+- (c) would cause detriment (whether financial or otherwise) to a party if it were applied, enforced, or relied on.
+
+(2) In determining whether a term of a consumer contract is unfair, the court may take into account any matters it thinks relevant, but must take into account—
+
+- (a) the extent to which the term is transparent; and
+- (b) the contract as a whole.
+
+(3) For the purpose of subsection (1)(b), a term in a consumer contract must be presumed not to be reasonably necessary in order to protect the legitimate interests of the party who would be advantaged by the term, unless that party proves otherwise.
+
+(4) For the purpose of subsection (1)(b), and despite anything in [section 46M](#DLM6410749), in relation to contracts of insurance only, the following terms must be taken to be terms that are reasonably necessary in order to protect the legitimate interests of the insurer:
+
+- (a) a term that identifies the uncertain event or that otherwise specifies the subject matter insured or the risk insured against:
+- (b) a term that specifies the sum or sums insured or assured:
+- (c) a term that excludes or limits the liability of the insurer to indemnify the insured on the happening of certain events or on the existence of certain circumstances:
+- (d) a term that describes the basis on which claims may be settled or that specifies any contributory sum due from, or amount to be borne by, an insured in the event of a claim under the contract of insurance:
+- (e) a term that provides for the payment of the premium:
+- (f) a term relating to the duty of utmost good faith that applies to parties to a contract of insurance:
+- (g) a term specifying requirements for disclosure, or relating to the effect of non-disclosure or misrepresentation, by the insured.
+
+(5) In subsection (4),—
+
+**contract of insurance** has the meaning given in [section 7](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478259) of the Insurance (Prudential Supervision) Act 2010
+
+**premium** has the meaning given in [section 6](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010
+
+**uncertain event** has the meaning given in [section 7](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478259) of the Insurance (Prudential Supervision) Act 2010.
+
+<details><summary>Amendment history</summary>
+
+- Section 46L: inserted, on 17 March 2015, by [section 36](../2013/143-fair-trading-amendment-act-2013.md#DLM4777843) of the Fair Trading Amendment Act 2013 (2013 No 143).
+
+</details>
+
+<a id="DLM6410749"></a>
+
+#### 46M Examples of unfair contract terms
+
+Without limiting [section 46I](#DLM6410738), the following are examples of the kind of terms that, if in a consumer contract, may be unfair contract terms:
+
+- (a) a term that permits, or has the effect of permitting, one party (but not another party) to avoid or limit performance of the contract:
+- (b) a term that permits, or has the effect of permitting, one party (but not another party) to terminate the contract:
+- (c) a term that penalises, or has the effect of penalising, one party (but not another party) for a breach or termination of the contract:
+- (d) a term that permits, or has the effect of permitting, one party (but not another party) to vary the terms of the contract:
+- (e) a term that permits, or has the effect of permitting, one party (but not another party) to renew or not renew the contract:
+- (f) a term that permits, or has the effect of permitting, one party to vary the upfront price (as defined in [section 46K(2)](#DLM6410740)) payable under the contract without the right of another party to terminate the contract:
+- (g) a term that permits, or has the effect of permitting, one party unilaterally to vary the characteristics of the goods or services to be supplied, or the interest in land to be sold or granted, under the contract:
+- (h) a term that permits, or has the effect of permitting, one party unilaterally to determine whether a contract has been breached or to interpret its meaning:
+- (i) a term that limits, or has the effect of limiting, one party's vicarious liability for its agents:
+- (j) a term that permits, or has the effect of permitting, one party to assign the contract to the detriment of another party without that other party's consent:
+- (k) a term that limits, or has the effect of limiting, one party's right to sue another party:
+- (l) a term that limits, or has the effect of limiting, the evidence one party can adduce in proceedings relating to the contract:
+- (m) a term that imposes, or has the effect of imposing, the evidential burden on one party in proceedings relating to the contract.
+
+<details><summary>Amendment history</summary>
+
+- Section 46M: inserted, on 17 March 2015, by [section 36](../2013/143-fair-trading-amendment-act-2013.md#DLM4777843) of the Fair Trading Amendment Act 2013 (2013 No 143).
+
+</details>
+
 <a id="DLM97319"></a>
 
 ## Part 6 Miscellaneous provisions
@@ -3307,7 +3491,7 @@ A person who breaches a management banning order made against him or her commits
 - (a) a reference to this section; and
 - (b) the full name of the authorised employee; and
 - (c) a reference to the powers conferred on the authorised employee under [section 47L](#DLM5838542); and
-- (d) a statement of the powers (if any) of the authorised employee under the Search and Surveillance Act 2012.
+- (d) a statement of the powers (if any) of the authorised employee under the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
 
 <details><summary>Amendment history</summary>
 
@@ -3338,7 +3522,7 @@ A person who breaches a management banning order made against him or her commits
   - (i) his or her name and address; and
   - (ii) the name and address of his or her employer (if any); and
   - (iii) the name and address of the owner of the goods, if known:
-- (g) issue an infringement notice, on behalf of the Commission, under section 40D.
+- (g) issue an infringement notice, on behalf of the Commission, under [section 40D](#DLM6156683).
 
 (4) If an authorised employee enters a dwellinghouse with the permission of the occupier or under a warrant issued under subsection (5), the authorised employee may, for the purpose described in subsection (2), exercise the powers listed in subsection (3).
 
@@ -3494,7 +3678,7 @@ The Commission must not provide compulsorily acquired information or investigati
 (2) The Minister may not give approval to a co-operation arrangement under this section unless the Minister—
 
 - (a) has had regard to the matters specified in [section 48E(2)(a) and (b)](#DLM4854618) and has consulted as specified in section 48E(2)(c); and
-- (b) is satisfied of the matter specified in s[ection 48E(3)](#DLM4854618).
+- (b) is satisfied of the matter specified in [section 48E(3)](#DLM5838507).
 
 <details><summary>Amendment history</summary>
 
@@ -3730,7 +3914,7 @@ Nothing in [sections 48B to 48L](#DLM97327) or any co-operation arrangement prev
 
 (1) A person cannot be ordered to pay a pecuniary penalty, or be liable for a fine, under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) and be liable for a fine under this Act for the same conduct.
 
-(2) A person that has, in respect of certain conduct, paid an amount in lieu of a pecuniary penalty under section 46A(1)(b) of the Financial Markets Authority Act 2011 is not liable for a fine under this Act for the same conduct.
+(2) A person that has, in respect of certain conduct, paid an amount in lieu of a pecuniary penalty under [section 46A(1)(b)](../2011/5-financial-markets-authority-act-2011.md#DLM6037724) of the Financial Markets Authority Act 2011 is not liable for a fine under this Act for the same conduct.
 
 <details><summary>Amendment history</summary>
 
@@ -3786,7 +3970,7 @@ Nothing in [sections 48B to 48L](#DLM97327) or any co-operation arrangement prev
 
 (2) Nothing in this Act limits or affects any liability that any person may incur under any rule of law or enactment other than this Act.
 
-(3) However, subsection (1) does not apply in relation to any provision in Part 4A that limits or affects the operation of the [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) or the [Contractual Remedies Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md).
+(3) However, subsection (1) does not apply in relation to any provision in [Part 4A](#DLM6156618) that limits or affects the operation of the [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) or the [Contractual Remedies Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md).
 
 1978 No 103 [s 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); Trade Practices Act 1974 s 75 (Aust)
 
