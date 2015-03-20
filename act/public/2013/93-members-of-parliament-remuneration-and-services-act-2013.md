@@ -9,11 +9,19 @@ assent: "2013-11-18"
 
 # Members of Parliament (Remuneration and Services) Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/93/en/2013-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/93/en/2015-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 March 2015
 
 **Assent:** 18 November 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Parliamentary Service and Department of Internal Affairs.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -52,7 +60,7 @@ This Act is the Members of Parliament (Remuneration and Services) Act 2013.
 
 #### 4 Overview of this Act
 
-(1) [Part 1](#DLM4034228) deals with preliminary matters, including the purposes of the Act, interpretation, and the application of the Act to the Crown.
+(1) Part 1 deals with preliminary matters, including the purposes of the Act, interpretation, and the application of the Act to the Crown.
 
 (2) [Part 2](#DLM4034269) deals with the salaries and allowances of members of Parliament.
 
@@ -208,7 +216,7 @@ This Act binds the Crown.
 
 (4) This section is subject to [section 11](#DLM4034273).
 
-1979 No 33 [s 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md), (2)
+1979 No 33 [s 18(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md)
 
 <a id="DLM4034273"></a>
 
@@ -341,7 +349,7 @@ Despite anything in this Part, if a person receives a salary as head of mission 
   - (v) maintains confidence in the integrity of Parliament; and
   - (vi) maintains the independence of the Remuneration Authority:
 - (b) that entitlements to services should be determined in a way that has regard to the particular requirements of any members of Parliament with physical or sensory impairments:
-- (c) that, if services provided include an element of remuneration or result in any other private benefit, the value of that benefit should be taken into account by the Remuneration Authority in determining relevant salaries and allowances under [Part 2](#DLM4034269):
+- (c) that, if changes to services provided increase or decrease any element of remuneration or other private benefit, the value of that increase or decrease should be taken into account by the Remuneration Authority in determining salaries under [Part 2](#DLM4034269):
 - (d) that entitlements to services should be—
   - (i) clearly defined so that decisions about whether a person or party is eligible for an entitlement can easily be made; and
   - (ii) determined in a way that is consistent with the objectives of efficient and effective delivery of services; and
@@ -352,8 +360,18 @@ Despite anything in this Part, if a person receives a salary as head of mission 
 - (a) the Remuneration Authority, the Speaker, or the Minister Responsible for Ministerial Services, as the case may be, must—
   - (i) consult the Commissioner of Inland Revenue about the taxation consequences of that entitlement; and
   - (ii) assess the value of the benefit; and
-- (b) the value must be taken into account by the Remuneration Authority in determining the salaries and allowances of the relevant members of Parliament or Ministers under [section 8](#DLM4034270); and
-- (c) the Remuneration Authority must include in its determination of the salaries and allowances under [section 8](#DLM4034270) a statement that sets out how it has taken that value into account in determining the relevant salaries and allowances.
+  - (iii) include in the determination or direction a statement of the value assessed under subparagraph (ii); and
+- (b) when fixing salaries for a relevant 12-month period (as that term is defined in [section 18B(2)](../1977/110-higher-salaries-commission-act-1977.md#DLM6417108) of the Remuneration Authority Act 1977), the Remuneration Authority must take into account only the value of any change in personal benefit or potential personal benefit that has arisen because of a change in entitlements compared with entitlements included in the previous determination or direction; and
+- (c) the Remuneration Authority must include in its determination of the salaries and allowances under [section 8](#DLM4034270) a statement that sets out how it has taken values assessed under this subsection into account in determining salaries.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1)(c): replaced, on 20 March 2015, by [section 11(1)](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412228) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+- Section 16(2)(a)(iii): inserted, on 20 March 2015, by [section 11(2)](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412228) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+- Section 16(2)(b): replaced, on 20 March 2015, by [section 11(3)](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412228) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+- Section 16(2)(c): replaced, on 20 March 2015, by [section 11(3)](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412228) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+
+</details>
 
 ### Services determined by Remuneration Authority
 
@@ -597,7 +615,7 @@ The chief executive of the department responsible for Ministerial Services must 
 - (a) to deal with matters arising from changes that occur from year to year in the amounts appropriated in Appropriation Acts for services and party and member support funding; or
 - (b) to ensure the adequacy of the travel, administrative, and support services for members of Parliament, parties, and qualifying electoral candidates, or, as the case may be, travel services for Ministers.
 
-1977 No 110 [s 19(3)](../1977/110-higher-salaries-commission-act-1977.md#DLM16167), (4)
+1977 No 110 [s 19(3), (4)](../1977/110-higher-salaries-commission-act-1977.md#DLM16167)
 
 <a id="DLM4034297"></a>
 
@@ -854,11 +872,11 @@ A statement setting out, in respect of each former member of Parliament and his 
 
 (5) If a person who claims to be entitled to an annuity or payment referred to in this section is dissatisfied with a decision made by an authorised person under subsection (1), he or she may appeal against the decision to the High Court.
 
-(6) The High Court Rules and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 apply, with all necessary modifications, to an appeal under subsection (5) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act against a decision of a District Court.
+(6) The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 apply, with all necessary modifications, to an appeal under subsection (5) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act against a decision of a District Court.
 
 (7) The provisions of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) relating to appeals to the Court of Appeal against a decision of the High Court apply to an order or a decision of the High Court on an appeal under subsection (5).
 
-1979 No 33 s 27
+1979 No 33 [s 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md)
 
 <a id="DLM4034623"></a>
 
@@ -1163,8 +1181,8 @@ The Acts specified in [Schedule 3](#DLM4034662) are amended in the manner set ou
 
 (2) The entitlements of members of Parliament, Ministers, and qualifying electoral candidates to accommodation services, and the entitlements of family members of those persons to travel services set out in the following documents are deemed to have been determined by the Remuneration Authority, in accordance with [section 17](#DLM4034282), to be the entitlements of those persons:
 
-- (a) the document entitled “Directions by the Speaker of the House of Representatives 2011” (the  **2011 directions document**) incorporated by reference in the Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2012:
-- (b) the document entitled “Travel, Accommodation, and Communications Services Available to Members of the Executive” (the **Executive Services document**) incorporated by reference in the Executive Travel, Accommodation, Attendance, and Communications Services Determination (No 2) 2009.
+- (a) the document entitled “Directions by the Speaker of the House of Representatives 2011” (the **2011 directions document**) incorporated by reference in the Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2012:
+- (b) the document entitled “Travel, Accommodation, and Communications Services Available to Members of the Executive” (the **Executive Services document**) incorporated by reference in the [Executive Travel, Accommodation, Attendance, and Communications Services Determination (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/323-executive-travel-accommodation-attendance-and-communications-services.md).
 
 (3) The directions of the Speaker set out in the 2011 directions document relating to travel services, administrative and support services, communications services, and funding referred to in [section 23](#DLM4034290) are deemed to be directions of the Speaker issued in accordance with that section.
 
@@ -1215,15 +1233,15 @@ The persons in the first column, at the times specified in the second column, ar
 
 |  | **Person** | **Time** |
 | --- | --- | --- |
-| 1 | A person who vacates the office of member of Parliament under [section 54(1)(b)](../1993/87-electoral-act-1993.md#DLM308529) or (2)(b) of the Electoral Act 1993 at the close of a polling day and is a candidate in the general election concerned. | Between the close of the polling day and,—<br>- (a) if the person is a candidate for a seat in the House of Representatives representing an electoral district, the day on which a person (whether that person or some other person) is, under [section 179](../1993/87-electoral-act-1993.md#DLM309893) of the Electoral Act 1993, declared elected to represent the district; or<br>- (b) if the person's name is specified in a party list, the day on which, under [section 193(5)](../1993/87-electoral-act-1993.md#DLM310045) of the Electoral Act 1993, the Electoral Commission declares candidates to be elected in the election. |
+| 1 | A person who vacates the office of member of Parliament under [section 54(1)(b) or (2)(b)](../1993/87-electoral-act-1993.md#DLM308529) of the Electoral Act 1993 at the close of a polling day and is a candidate in the general election concerned. | Between the close of the polling day and,—<br>- (a) if the person is a candidate for a seat in the House of Representatives representing an electoral district, the day on which a person (whether that person or some other person) is, under [section 179](../1993/87-electoral-act-1993.md#DLM309893) of the Electoral Act 1993, declared elected to represent the district; or<br>- (b) if the person's name is specified in a party list, the day on which, under [section 193(5)](../1993/87-electoral-act-1993.md#DLM310045) of the Electoral Act 1993, the Electoral Commission declares candidates to be elected in the election. |
 |  |  |  |
 | 2 | A candidate at a by-election who is the former member of Parliament and whose vacation of the seat concerned caused the by-election to be required. | Between the close of the polling day and the day on which a person (whether that person or some other person) is, under [section 179](../1993/87-electoral-act-1993.md#DLM309893) of the Electoral Act 1993, declared elected to represent the district concerned. |
 |  |  |  |
-| 3 | A candidate at a general election for a seat in the House of Representatives representing an electoral district who did not vacate the office of member of Parliament under [section 54(1)(b)](../1993/87-electoral-act-1993.md#DLM308529) or (2)(b) of the Electoral Act 1993 at the close of the polling day for the election, if the preliminary results made available by the Electoral Commission on polling day or the day after indicate that— | Between the close of polling day and the day on which a person (whether that person or some other person) is, under [section 179](../1993/87-electoral-act-1993.md#DLM309893) of the Electoral Act 1993, declared elected to represent the district. |
+| 3 | A candidate at a general election for a seat in the House of Representatives representing an electoral district who did not vacate the office of member of Parliament under [section 54(1)(b) or (2)(b)](../1993/87-electoral-act-1993.md#DLM308529) of the Electoral Act 1993 at the close of the polling day for the election, if the preliminary results made available by the Electoral Commission on polling day or the day after indicate that— | Between the close of polling day and the day on which a person (whether that person or some other person) is, under [section 179](../1993/87-electoral-act-1993.md#DLM309893) of the Electoral Act 1993, declared elected to represent the district. |
 |  | - (a) he or she received more votes than any other candidate for the seat; or |  |
 |  | - (b) he or she is one of 2 or more candidates who received a number of votes that is equal, and greater than the number of votes received by any other candidate for the seat. |  |
 |  |  |  |
-| 4 | A candidate at a general election whose name is specified in a party list and who did not vacate the office of member of Parliament under [section 54(1)(b)](../1993/87-electoral-act-1993.md#DLM308529) or (2)(b) of the Electoral Act 1993 at the close of the polling day for the election, if the preliminary results made available by the Electoral Commission on polling day or the day after indicate that the Electoral Commission would, under [section 193(5)](../1993/87-electoral-act-1993.md#DLM310045) of the Electoral Act 1993, declare him or her to be elected in the election if the results of the official count were the same as those preliminary results. | Between the close of polling day and the day on which, under [section 193(5)](../1993/87-electoral-act-1993.md#DLM310045) of the Electoral Act 1993, the Electoral Commission declares candidates to be elected in the election. |
+| 4 | A candidate at a general election whose name is specified in a party list and who did not vacate the office of member of Parliament under [section 54(1)(b) or (2)(b)](../1993/87-electoral-act-1993.md#DLM308529) of the Electoral Act 1993 at the close of the polling day for the election, if the preliminary results made available by the Electoral Commission on polling day or the day after indicate that the Electoral Commission would, under [section 193(5)](../1993/87-electoral-act-1993.md#DLM310045) of the Electoral Act 1993, declare him or her to be elected in the election if the results of the official count were the same as those preliminary results. | Between the close of polling day and the day on which, under [section 193(5)](../1993/87-electoral-act-1993.md#DLM310045) of the Electoral Act 1993, the Electoral Commission declares candidates to be elected in the election. |
 |  |  |  |
 | 5 | A candidate at a by-election who is neither a member of Parliament nor the former member of Parliament whose vacation of the seat concerned caused the by-election to be required, if the preliminary results made available by the Electoral Commission on polling day or the day after indicate that— | Between the close of polling day and the day on which a person (whether that person or some other person) is, under [section 179](../1993/87-electoral-act-1993.md#DLM309893) of the Electoral Act 1993, declared elected to represent the district. |
 |  | - (a) he or she received more votes than any other candidate for the seat; or<br>- (b) he or she is one of 2 or more candidates who received a number of votes that is equal, and greater than the number of votes received by any other candidate for the seat. |  |
@@ -1232,7 +1250,7 @@ The persons in the first column, at the times specified in the second column, ar
 
 ## Schedule 2 Travel entitlements of former members of Parliament
 
-ss 39–42
+[ss 39–42](#DLM4034609)
 
 ### Former members' air travel entitlements
 
@@ -1295,7 +1313,7 @@ ss 39–42
 
 #### 4 Rebates for travel on rail, road, and ferry services in New Zealand
 
-(1) A former member is entitled to a rebate on the following scheduled travel services within New Zealand in accordance with the same rules and limitations as set out in [clauses 1](#DLM3169701) and [2](#DLM3169704)  in respect of scheduled air services:
+(1) A former member is entitled to a rebate on the following scheduled travel services within New Zealand in accordance with the same rules and limitations as set out in [clauses 1](#DLM3169701) and [2](#DLM3169704) in respect of scheduled air services:
 
 - (a) rail travel; and
 - (b) road travel; and
@@ -1445,20 +1463,20 @@ Definition of **salary** in [clause 3](../../../secondary-legislation/pco-drafte
 
 Item relating to Civil List Act 1950 in [Schedule 1](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM401042): omit.
 
-**Legislative history**
+**Reprints notes**
 
-2011-10-05 Introduction (Bill 329–1)
+### 1 General
 
-2012-03-28 First reading and referral to Government Administration Committee
+This is a reprint of the Members of Parliament (Remuneration and Services) Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-06-20 Report of the Government Administration Committee (Bill 329–2)
+### 2 Legal status
 
-2013-10-22 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2013-11-12 Committee of the whole House
+### 3 Editorial and format changes
 
-2013-11-14 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2013-11-18 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Parliamentary Service and Department of Internal Affairs.
+Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5): [Part 2](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412225)
