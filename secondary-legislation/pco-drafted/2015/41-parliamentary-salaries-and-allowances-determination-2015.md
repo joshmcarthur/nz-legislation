@@ -10,7 +10,13 @@ gazetted: "2015-02-26"
 
 # Parliamentary Salaries and Allowances Determination 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/41/en/2015-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/41/en/2015-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 March 2015
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 Pursuant to [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 and to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
@@ -55,9 +61,11 @@ In this determination,—
 
 #### 5 Salaries
 
-(1) The salaries payable under [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 are set out in [Schedule 1](#DLM6390015).
+<details><summary>Amendment history</summary>
 
-(2) No member of Parliament may be paid more than 1 salary at any one time under any of the provisions of [Schedule 1](#DLM6390015) and, if a member holds 2 or more offices, the salary payable to that member is that payable for the office for which the highest salary is payable.
+- Clause 5: revoked and deemed not to have come into force on 1 July 2014, on 20 March 2015, by [section 3A](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM6417100) of the Remuneration Authority Act 1977 (1977 No 110).
+
+</details>
 
 <a id="DLM6390013"></a>
 
@@ -83,59 +91,11 @@ The [Parliamentary Salaries and Allowances Determination 2013](https://github.co
 
 [cl 5(1)](#DLM6390012)
 
-| **Office** |  |  | **Yearly rate of salary payable on and after 1 July 2014**<br>**($)** |
-| --- | --- | --- | --- |
-| *Members of the Executive* |  |  |  |
-| Prime Minister |  |  | 452,300 |
-| Deputy Prime Minister |  |  | 320,800 |
-| Each member of the Executive Council who is a Minister of the Crown holding 1 or more portfolios and who is a member of Cabinet |  |  | 283,400 |
-| Each member of the Executive Council who is a Minister of the Crown holding 1 or more portfolios, but who is not a member of Cabinet |  |  | 238,800 |
-| Each other member of the Executive Council |  |  | 207,900 |
-| Each Parliamentary Under-Secretary |  |  | 185,300 |
-| *Officers of the House of Representatives* |  |  |  |
-| Speaker of the House of Representatives |  |  | 283,400 |
-| Deputy Speaker |  |  | 199,900 |
-| Each Assistant Speaker |  |  | 171,200 |
-| *Leader of the Opposition* |  |  |  |
-| Leader of the Opposition |  |  | 283,400 |
-| *Other party leaders* |  |  |  |
-| Each member of Parliament who is the leader of a party— |  |  |  |
-|  | Base salary |  | 171,200 |
-|  |  | *plus* |  |
-|  |  | For each additional member of the party in the House of Representatives up to a maximum of 5 | 2,040 |
-|  |  | *plus* |  |
-|  |  | For each additional member of the party in the House of Representatives over 5 up to a maximum of 23 | 1,360 |
-|  |  | *plus* |  |
-|  |  | For each additional member of the party in the House of Representatives over 23 | 680 |
-| *Deputy leaders* |  |  |  |
-| Each member of Parliament who is the deputy leader of a party whose members in the House of Representatives number not less than 25— |  |  |  |
-|  | Base salary |  | 197,200 |
-|  |  | *plus* |  |
-|  |  | For each additional member of the party in the House of Representatives over 25 up to a maximum of 35 | 680 |
-|  |  | *plus* |  |
-|  |  | For each additional member of the party in the House of Representatives over 35 up to a maximum of 45 | 390 |
-| *Whips* |  |  |  |
-| In respect of each party whose members in the House of Representatives number not less than 4— |  |  |  |
-|  | One Whip |  |  |
-|  | Base salary |  | 171,200 |
-|  |  | *plus* |  |
-|  |  | For each member of the party in the House of Representatives over 6 up to a maximum of 24 | 1,360 |
-|  |  | *plus* |  |
-|  |  | For each member of the party in the House of Representatives over 24 up to a maximum of 35 | 680 |
-|  |  | *plus* |  |
-|  |  | For each member of the party in the House of Representatives over 35 up to a maximum of 45 | 390 |
-|  | Senior Government Whip |  |  |
-|  | If a Whip referred to in one of the provisions under the heading Whips is also the Senior Government Whip an additional sum is added |  | 4,870 |
-| In respect of each party whose members in the House of Representatives number not less than 25— |  |  |  |
-|  | One Junior Whip (separate from, and additional to, that party's One Whip) |  | 171,200 |
-| In respect of each party whose members in the House of Representatives number not less than 45— |  |  |  |
-|  | One Additional Junior Whip |  | 171,200 |
-| *Chairpersons of select committees* |  |  |  |
-|  | Each member of Parliament who is the chairperson of a select committee |  | 171,200 |
-| *Deputy chairpersons of select committees* |  |  |  |
-|  | Each member of Parliament who is the deputy chairperson of a select committee |  | 160,800 |
-| *Other members of Parliament* |  |  |  |
-| Each other member of Parliament |  |  | 156,000 |
+<details><summary>Amendment history</summary>
+
+- Schedule 1: revoked and deemed not to have come into force on 1 July 2014, on 20 March 2015, by [section 3A](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM6417100) of the Remuneration Authority Act 1977 (1977 No 110).
+
+</details>
 
 <a id="DLM6390017"></a>
 
@@ -229,3 +189,21 @@ Diane Morcom,<br>Member.
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 26 February 2015.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Parliamentary Salaries and Allowances Determination 2015 that incorporates all the amendments to that determination as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Remuneration Authority Act 1977 (1977 No 110): [section 3A](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM6417100)
