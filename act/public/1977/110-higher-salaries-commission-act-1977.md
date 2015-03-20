@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2015-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 20 March 2015
 
 **Former title:** Higher Salaries Commission Act 1977
 
@@ -94,6 +94,24 @@ In this Act, unless the context otherwise requires,—
 #### 3 Act to bind the Crown
 
 This Act shall bind the Crown.
+
+<a id="DLM6417100"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM6417122) have effect according to their terms.
+
+2015-03-20
+
+[Parliamentary Salaries and Allowances Determination 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md)
+
+Clause 5 and Schedule 1 revoked and deemed not to have come into force — see cl 1(b) of the schedule
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: inserted, on 20 March 2015, by [section 4](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412211) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+
+</details>
 
 <a id="DLM15674"></a>
 
@@ -226,7 +244,7 @@ SR 1974/143 r 19
 
 (2) Every person commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who wilfully acts in contravention of subsection (1).
 
-SR 1976/143 r 20
+SR 1974/143 r 20
 
 <details><summary>Amendment history</summary>
 
@@ -474,7 +492,7 @@ There shall from time to time be appointed by the chief executive of the Departm
 - (b) add to or omit from [Schedule 2](#DLM16443) the name of any university position:
 - (c) *\[Repealed\]*
 - (d) add to or omit from [Schedule 4](#DLM16452) the name of any specified statutory officer:
-- (e) otherwise amend [Schedule 2](#DLM16443), or [Schedule 4](#DLM16452), or revoke any such schedule or any Part of any such schedule, and substitute a new schedule or a new Part, as the case may require.
+- (e) otherwise amend [Schedule 2](#DLM16443) or [Schedule 4](#DLM16452), or revoke any such schedule or any Part of any such schedule, and substitute a new schedule or a new Part, as the case may require.
 
 (2) Every Order in Council made under subsection (1) shall have effect according to its tenor.
 
@@ -629,6 +647,11 @@ Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Author
 - (a) the requirements of the position concerned; and
 - (b) the conditions of service enjoyed by the persons whose remuneration is being determined and those enjoyed by the persons or members of the group of persons whose remuneration and conditions of employment are, in the opinion of the Authority, comparable with those of the persons or members of the group of persons whose remuneration is being determined.
 
+(3) This section—
+
+- (a) applies to the Authority when determining the allowances of members of Parliament under [section 12(1)(a)(i)](#DLM15697); but
+- (b) does not apply to the Authority when determining the salaries of members of Parliament under [section 12(1)(a)(i)](#DLM15697).
+
 <details><summary>Amendment history</summary>
 
 - Section 18: replaced, on 1 April 1988, by section 7 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
@@ -636,6 +659,7 @@ Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Author
 - Section 18(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 18(2): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 18(2)(b): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 18(3): inserted, on 20 March 2015, by [section 5](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412213) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
 
 </details>
 
@@ -654,9 +678,61 @@ Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Author
 
 (4) To avoid doubt, the provisions of any other enactment relating to the setting of remuneration by the Authority must be read together with, and subject to, this section.
 
+(5) This section—
+
+- (a) applies to the Authority when determining the allowances of members of Parliament under [section 12(1)(a)(i)](#DLM15697); but
+- (b) does not apply to the Authority when determining the salaries of members of Parliament under [section 12(1)(a)(i)](#DLM15697).
+
 <details><summary>Amendment history</summary>
 
 - Section 18A: inserted, on 8 December 2009, by [section 4](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337711) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
+- Section 18A(5): inserted, on 20 March 2015, by [section 6](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412214) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+
+</details>
+
+<a id="DLM6417108"></a>
+
+#### 18B Fixing salaries of members of Parliament
+
+(1) For the purpose of any determination under [section 12(1)(a)(i)](#DLM15697), the Authority must fix the salaries of members of Parliament in accordance with this section.
+
+(2) A salary rate for a 12-month period from 1 July to 30 June (the **relevant 12-month period**) must be fixed so that—
+
+S<sub>r</sub> + Su<sub>r</sub> = (S<sub>p</sub> + Su<sub>p</sub>) × (a ÷ b) − P<sub>r</sub>
+
+where—
+
+*S<sub>r</sub>* is the salary rate for the relevant 12-month period
+
+*Su<sub>r</sub>* is the amount of the superannuation subsidy that will be payable (in accordance with the determination made under [section 12(1)(b) and (ba)](#DLM15697)) in the relevant 12-month period
+
+*S<sub>p</sub>* is the salary rate for the 12-month period immediately before the relevant 12-month period (the **previous 12-month period**)
+
+*Su<sub>p</sub>* is the amount of the superannuation subsidy that was payable (in accordance with the determination made under [section 12(1)(b) and (ba)](#DLM15697)) in the previous 12-month period
+
+*a* is the average ordinary time weekly earnings for FTE employees in the public sector as determined by the Quarterly Employment Survey for each of the 4 quarters of the previous 12-month period, added together and divided by 4
+
+*b* is the average ordinary time weekly earnings for FTE employees in the public sector as determined by the Quarterly Employment Survey for each of the 4 quarters of the 12-month period immediately before the 12-month period referred to in item a, added together and divided by 4
+
+*P<sub>r</sub>* is the amount of any change in the personal benefit or potential personal benefit that the Authority is required to take into account under [section 16(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013.
+
+(3) In subsection (2),—
+
+**FTE** means full-time equivalent as used in the Quarterly Employment Survey, being a measure of hours of work per week
+
+**Quarterly Employment Survey** means the Quarterly Employment Survey published by Statistics New Zealand or, if that survey ceases to be published, any measure certified by the Government Statistician as being equivalent to that survey.
+
+(4) For the purposes of applying the formula in subsection (2), the number resulting from dividing variable a by variable b must be rounded up or down to 4 decimal places (with 0.00005 or greater being rounded up).
+
+(5) If the result of the calculation a ÷ b, as those variables are defined in subsection (2), is less than 1, the Authority must fix the rates of salaries for the relevant 12-month period as if the result of the calculation a ÷ b were equal to 1.
+
+(6) Nothing in subsection (5) limits [section 24](#DLM16194).
+
+(7) If the Authority is fixing a salary rate for the first time for a position for which there is no previous determination, the Authority must fix the rate consistently with a comparable position or positions for members of Parliament.
+
+<details><summary>Amendment history</summary>
+
+- Section 18B: inserted, on 20 March 2015, by [section 7](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412215) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
 
 </details>
 
@@ -678,7 +754,11 @@ Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Author
 - (b) to deal with any new matter that was not dealt with at the time of the making of the determination; or
 - (c) if the Authority is satisfied that in all the circumstances there are particular and special reasons that justify a period of less than the term specified in the determination.
 
-(5) Notwithstanding any term included in any determination, the Authority shall review and issue a determination for each position that is subject to its jurisdiction at intervals of not more than 3 years.
+(5) Notwithstanding any term included in any determination, the Authority must review and issue a determination for each position that is subject to its jurisdiction,—
+
+- (a) in the case of the salaries of members of Parliament, at intervals of not more than 12 months in respect of each period of 12 months ending on 30 June; and
+- (b) in the case of the allowances of members of Parliament, at intervals of not more than 3 years; and
+- (c) in any other case, at intervals of not more than 3 years.
 
 <details><summary>Amendment history</summary>
 
@@ -687,7 +767,7 @@ Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Author
 - Section 19(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 19(4): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 19(4)(c): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 19(5): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 19(5): replaced, on 20 March 2015, by [section 8](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412223) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
 
 </details>
 
@@ -931,6 +1011,62 @@ The Civil List Amendment Act (No 2) 1970 is hereby repealed.
 - Section 36(2): amended, on 1 April 2003, pursuant to [section 3(3)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 </details>
+
+<a id="DLM6417122"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 3A](#DLM6417100)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 20 March 2015, by [section 9](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412224) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+
+</details>
+
+<a id="DLM6417123"></a>
+
+## Part 1 Provisions relating to Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015
+
+<a id="DLM6417124"></a>
+
+#### 1 Parliamentary Salaries and Allowances Determination 2015 has no effect in relation to salaries
+
+[Clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) and [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) of the Parliamentary Salaries and Allowances Determination 2015—
+
+- (a) are deemed not to have come into force on the date specified in [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) of that determination; and
+- (b) are revoked.
+
+<a id="DLM6417125"></a>
+
+#### 2 Parliamentary Salaries and Allowances Determination 2013 has effect in relation to salaries
+
+(1) [Clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) and [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) of the Parliamentary Salaries and Allowances Determination 2013 (the **determination**)—
+
+- (a) are deemed to have continued to have effect on and from 1 July 2014; and
+- (b) continue to apply as if the expiry date specified in [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) of the determination were 30 June 2015.
+
+(2) For the purposes of [section 69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013, [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) and [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) of the determination are deemed not to have been superseded by the Parliamentary Salaries and Allowances Determination 2015.
+
+<a id="DLM6417127"></a>
+
+#### 3 No acts or omissions unlawful
+
+(1) No act done in accordance with the [Parliamentary Salaries and Allowances Determination 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) (the **determination**) is unlawful solely because of the revocation of [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) and [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) of the determination.
+
+(2) No omission to act in accordance with any provision of the determination before the date of the revocation of [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) and [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) of the determination is unlawful.
+
+<a id="DLM6417129"></a>
+
+#### 4 Authority to make new determination in relation to salaries
+
+(1) The Authority must make a determination of salary rates for members of Parliament for the period 1 July 2014 to 30 June 2015.
+
+(2) The determination must be made in accordance with this Act and the [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md), as amended by the [Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412200).
+
+(3) For the purposes of [section 18B(2)](#DLM6417108), the salary rates for the previous 12-month period (as defined in that section) are those in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) of the Parliamentary Salaries and Allowances Determination 2013.
+
+(4) To avoid doubt, the determination required by subclause (1) may be made before or after 30 June 2015 and with effect for the period described in subclause (1), despite the expiry date specified in [clause 2(1)(b)](#DLM6417125) and the requirement in [section 19(2)](#DLM16167) that a determination must continue in force at least until the close of its expiry date.
 
 <a id="DLM16430"></a>
 
@@ -1233,6 +1369,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5): [Part 1](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412208)
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [sections 60–63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
 
