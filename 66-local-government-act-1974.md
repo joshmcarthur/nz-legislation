@@ -9,15 +9,15 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 26 March 2015
 
 **Assent:** 8 November 1974
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -121,8 +121,8 @@ An Act to consolidate and amend the law relating to the reorganisation of the di
 
 **generally accepted accounting practice** means—
 
-- (a) approved financial reporting standards (within the meaning of section 2 of the Financial Reporting Act 1993) so far as those standards apply to local authorities or local authority trading enterprises, as the case may be; and
-- (b) in relation to matters for which no provision is made in approved financial reporting standards (within the meaning of section 2 of the Financial Reporting Act 1993) and which are not subject to any applicable rule of law, accounting policies that—
+- (a) approved financial reporting standards (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) so far as those standards apply to local authorities or local authority trading enterprises, as the case may be; and
+- (b) in relation to matters for which no provision is made in approved financial reporting standards (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) and which are not subject to any applicable rule of law, accounting policies that—
   - (i) are appropriate to the local authority or local authority trading enterprise, as the case may be; and
   - (ii) have authoritative support within the accounting profession in New Zealand
 
@@ -146,7 +146,7 @@ An Act to consolidate and amend the law relating to the reorganisation of the di
 
 **navigation bylaws** means bylaws made under [section 684B](#DLM423833)
 
-**navigational aid** has the same meaning as it has in section 2(1) of the Maritime Transport Act 1994
+**navigational aid** has the same meaning as it has in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
 **net capital value**, in relation to any district, means the total of the capital value of all the rateable property in the district and the value of all property in the district in respect of which the local authority receives grants in lieu of rates
 
@@ -154,9 +154,9 @@ An Act to consolidate and amend the law relating to the reorganisation of the di
 
 **owner**, in relation to any property, means the person entitled to receive the rack rent thereof, or who would be so entitled if the property were let to a tenant at a rack rent
 
-**parliamentary elector** means any person lawfully registered as an elector under the Electoral Act 1993
+**parliamentary elector** means any person lawfully registered as an elector under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518)
 
-**pleasure craft** has the same meaning as it has in section 2(1) of the Maritime Transport Act 1994
+**pleasure craft** has the same meaning as it has in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
 **polling day** means the day appointed for holding an election or poll
 
@@ -7395,7 +7395,7 @@ On the making of any alteration to the scale of tax to be levied in any tax area
 
 The functions of a distribution authority shall be—
 
-- (a) of its own motion or at the request of 2 or more component authorities of the tax area, convene such meetings as may be required for the purposes of [section 186](#DLM419275):
+- (a) of its own motion or at the request of 2 or more component authorities of the tax area, to convene such meetings as may be required for the purposes of [section 186](#DLM419275):
 - (b) to collect and distribute the proceeds of the tax within the tax area in accordance with [section 198](#DLM419409):
 - (c) to provide such administrative, secretarial, and accounting services as are necessary for the purpose of this section.
 
@@ -11220,7 +11220,7 @@ provided also that, in exercising the powers conferred by this subsection in rel
 
 - (a) stop any road or part thereof in the district:
 
-  provided that the council (not being a borough council) shall not proceed to stop any road or part thereof in a rural area unless the prior consent of the Minister of Lands has been obtained; or
+  provided that the council shall not proceed to stop any road or part thereof in a rural area unless the prior consent of the Minister of Lands has been obtained; or
 
 - (b) close any road to traffic or any specified type of traffic (including pedestrian traffic) on a temporary basis in accordance with that schedule and impose or permit the imposition of charges as provided for in that schedule.
 
@@ -11231,6 +11231,7 @@ provided also that, in exercising the powers conferred by this subsection in rel
 <details><summary>Amendment history</summary>
 
 - Section 342: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 342(1)(a) proviso: amended, on 26 March 2015, by [section 4](../2015/20-local-government-act-1974-amendment-act-2015.md#DLM6403808) of the Local Government Act 1974 Amendment Act 2015 (2015 No 20).
 - Section 342(1)(b): replaced, on 14 August 1986, by [section 9(1)](../1986/50-local-government-amendment-act-no-3-1986.md#DLM93860) of the Local Government Amendment Act (No 3) 1986 (1986 No 50).
 - Section 342(2): repealed, on 14 August 1986, by [section 9(2)](../1986/50-local-government-amendment-act-no-3-1986.md#DLM93860) of the Local Government Amendment Act (No 3) 1986 (1986 No 50).
 
@@ -14843,7 +14844,7 @@ Subject to [section 517F](#DLM421546), any person who is a scheme user of a land
 
 (1) No transfer petition or transfer proposal filed under [section 517E](#DLM421544) is of any effect if—
 
-- (a) the number of valid signatures to the transfer petition, is not greater than 50% of the number of separately rateable properties served by the land drainage scheme or water race scheme; or
+- (a) the number of valid signatures to the transfer petition is not greater than 50% of the number of separately rateable properties served by the land drainage scheme or water race scheme; or
 - (b) the transfer proposal is the same or substantially similar to any proposal that has been filed with the local authority within the period of 36 months ending with the date on which the transfer petition is filed with the local authority.
 
 (2) Where any transfer petition or transfer proposal is of no effect under subsection (1), the local authority must notify the proposer or the proposer's representative accordingly.
@@ -15185,7 +15186,7 @@ Where the Commission considers any transfer proposal under [section 517T](#DLM42
 (3) Within 7 days after the date specified under subsection (2)(c), the local authority must determine whether—
 
 - (a) after deleting any signature that is the subject of an application under subsection (2)(c); and
-- (b) after, counting, as if it were a signature to the petition, any support for the petition recorded in accordance with an application under subsection (2)(d),—
+- (b) after counting, as if it were a signature to the petition, any support for the petition recorded in accordance with an application under subsection (2)(d),—
 
 the number of valid signatures on the transfer petition is equal to or greater than 75% of the number of separately rateable properties served by the land drainage scheme or water race scheme.
 
@@ -22991,7 +22992,7 @@ On receipt of the Chief Surveyor's notice of approval and plan number the counci
 
 #### 3
 
-A notice of the proposed stoppage shall during the period between the first publication of the notice and the expiration of the last day for lodging objections as aforesaid be kept fixed in a conspicuous place at each end of the road proposed to be stopped:
+A notice of the proposed stoppage shall, during the period between the first publication of the notice and the expiration of the last day for lodging objections as aforesaid, be kept fixed in a conspicuous place at each end of the road proposed to be stopped:
 
 provided that the council shall not be deemed to have failed to comply with the provisions of this clause in any case where any such notice is removed without the authority of the council, but in any such case the council shall, as soon as conveniently may be after being informed of the unauthorised removal of the notice, cause a new notice complying with the provisions of this clause to be affixed in place of the notice so removed and to be kept so affixed for the period aforesaid.
 
@@ -23070,7 +23071,7 @@ The Chief Surveyor shall allocate a new description of the land comprising the s
 
 #### 11
 
-The council may, subject to such conditions as it thinks fit (including the imposition of a reasonable bond), and after consultation with the Police and the Ministry of Transport, close any road or part of a road to all traffic or any specified type of traffic (including pedestrian traffic)—
+The council may, subject to such conditions as it thinks fit (including the imposition of a reasonable bond), and after consultation with the Police and the New Zealand Transport Agency, close any road or part of a road to all traffic or any specified type of traffic (including pedestrian traffic)—
 
 - (a) while the road, or any drain, water race, pipe, or apparatus under, upon, or over the road is being constructed or repaired; or
 - (b) where, in order to resolve problems associated with traffic operations on a road network, experimental diversions of traffic are required; or
@@ -23083,6 +23084,7 @@ provided that no road may be closed for any purpose specified in paragraph (e) i
 <details><summary>Amendment history</summary>
 
 - Schedule 10 clause 11: replaced, on 14 August 1986, by [section 14(1)](../1986/50-local-government-amendment-act-no-3-1986.md#DLM93868) of the Local Government Amendment Act (No 3) 1986 (1986 No 50).
+- Schedule 10 clause 11: amended, on 26 March 2015, by [section 5](../2015/20-local-government-act-1974-amendment-act-2015.md#DLM6403809) of the Local Government Act 1974 Amendment Act 2015 (2015 No 20).
 
 </details>
 
@@ -23546,13 +23548,15 @@ This is a reprint of the Local Government Act 1974 that incorporates all the ame
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Local Government Act 1974 Amendment Act 2015](../2015/20-local-government-act-1974-amendment-act-2015.md#DLM6403802) (2015 No 20)
 
 Maritime Transport Amendment Act 2013 (2013 No 84): [section 85](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966)
 
@@ -23622,13 +23626,13 @@ Public Audit Act 2001 (2001 No 10): [sections 46](../2001/10-public-audit-act-20
 
 New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
 
-Local Government Amendment Act (No 5) 1999 (1999 No 125)
+[Local Government Amendment Act (No 5) 1999](../1999/125-local-government-amendment-act-no-5-1999.md#DLM45508) (1999 No 125)
 
-Local Government Amendment Act (No 4) 1999 (1999 No 108)
+[Local Government Amendment Act (No 4) 1999](../1999/108-local-government-amendment-act-no-4-1999.md#DLM42742) (1999 No 108)
 
 Stamp Duty Abolition Act 1999 (1999 No 61): [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377)
 
-Local Government Amendment Act (No 2) 1999 (1999 No 24)
+[Local Government Amendment Act (No 2) 1999](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23528) (1999 No 24)
 
 Land Transport Act 1998 (1998 No 110): [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)
 
@@ -23640,15 +23644,15 @@ Rating Valuations Act 1998 (1998 No 69): [section 54(1)](../1998/69-rating-valua
 
 Local Government Amendment Act (No 3) 1997 (1997 No 95)
 
-Local Government Amendment Act 1997 (1997 No 49)
+[Local Government Amendment Act 1997](../1997/49-local-government-amendment-act-1997.md#DLM410382) (1997 No 49)
 
 Resource Management Amendment Act 1996 (1996 No 160): [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465)
 
-Local Government Amendment Act (No 3) 1996 (1996 No 83)
+[Local Government Amendment Act (No 3) 1996](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394122) (1996 No 83)
 
-Local Government Amendment Act (No 2) 1995 (1995 No 40)
+[Local Government Amendment Act (No 2) 1995](../1995/40-local-government-amendment-act-no-2-1995.md#DLM367652) (1995 No 40)
 
-Local Government Amendment Act 1994 (1994 No 68)
+[Local Government Amendment Act 1994](../1994/68-local-government-amendment-act-1994.md#DLM332596) (1994 No 68)
 
 Building Amendment Act 1993 (1993 No 99): section 24(2)
 
@@ -23670,13 +23674,13 @@ Building Act 1991 (1991 No 150): section 92(1)
 
 Resource Management Act 1991 (1991 No 69): [section 362](../1991/69-resource-management-act-1991.md#DLM239393)
 
-Local Government Amendment Act 1991 (1991 No 49)
+[Local Government Amendment Act 1991](../1991/49-local-government-amendment-act-1991.md#DLM229840) (1991 No 49)
 
 Local Government Reform (Transitional Provisions) Act 1990 (1990 No 27): section 24(1)
 
 Government Roading Powers Act 1989 (1989 No 75): [section 116(1), (4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926)
 
-Local Government Amendment Act (No 2) 1989 (1989 No 29)
+[Local Government Amendment Act (No 2) 1989](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159202) (1989 No 29)
 
 Local Government Amendment Act (No 3) 1988 (1988 No 109)
 
@@ -23688,13 +23692,13 @@ Local Government Official Information and Meetings Act 1987 (1987 No 174): [sect
 
 Constitution Act 1986 (1986 No 114): [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263)
 
-Local Government Amendment Act (No 3) 1986 (1986 No 50)
+[Local Government Amendment Act (No 3) 1986](../1986/50-local-government-amendment-act-no-3-1986.md#DLM93841) (1986 No 50)
 
-Local Government Amendment Act (No 2) 1986 (1986 No 24)
+[Local Government Amendment Act (No 2) 1986](../1986/24-local-government-amendment-act-no-2-1986.md#DLM92853) (1986 No 24)
 
-Local Government Amendment Act 1986 (1986 No 21)
+[Local Government Amendment Act 1986](../1986/21-local-government-amendment-act-1986.md#DLM92829) (1986 No 21)
 
-Local Government Amendment Act 1985 (1985 No 60)
+[Local Government Amendment Act 1985](../1985/60-local-government-amendment-act-1985.md#DLM75199) (1985 No 60)
 
 Local Government Amendment Act 1984 (1984 No 18)
 
@@ -23706,17 +23710,17 @@ Local Government Amendment Act (No 2) 1981 (1981 No 111)
 
 Public Works Act 1981 (1981 No 35): [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604)
 
-Local Government Amendment Act 1980 (1980 No 82)
+[Local Government Amendment Act 1980](../1980/82-local-government-amendment-act-1980.md#DLM38575) (1980 No 82)
 
 Chatham Islands County Council Empowering Act 1980 (1980 No 6 (L)): section 14(3)
 
 District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
-Local Government Amendment Act 1979 (1979 No 59)
+[Local Government Amendment Act 1979](../1979/59-local-government-amendment-act-1979.md#DLM34653) (1979 No 59)
 
-Local Government Amendment Act 1978 (1978 No 43)
+[Local Government Amendment Act 1978](../1978/43-local-government-amendment-act-1978.md#DLM21245) (1978 No 43)
 
-Local Government Amendment Act (No 3) 1977 (1977 No 122)
+[Local Government Amendment Act (No 3) 1977](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18542) (1977 No 122)
 
 Local Government Amendment Act 1976 (1976 No 55)
 
