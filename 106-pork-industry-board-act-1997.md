@@ -9,9 +9,9 @@ assent: "1997-12-17"
 
 # Pork Industry Board Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/106-pork-industry-board-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/106-pork-industry-board-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/106-pork-industry-board-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/106/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/106-pork-industry-board-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/106-pork-industry-board-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/106-pork-industry-board-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/106/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 26 March 2015
 
 **Assent:** 17 December 1997
 
@@ -971,20 +971,24 @@ any creditor of the licensee concerned (other than the Board).
 
   that is evidence of the commission of that offence,—
 
-may issue to the authorised person a warrant authorising the person to enter and inspect the place.
+may issue to every authorised person a warrant to enter and inspect the place.
 
 (2) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012), who on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act by an authorised person is satisfied that, as a consequence of the inspection under [section 44](#DLM422430) of a place of business, there are reasonable grounds to believe that there is or is likely to be in some other place that is not a place of business—
 
 - (a) any document relating to levy money or the slaughter of pigs; or
 - (b) any pork product from pigs subject to the levy,—
 
-may issue to the authorised person a warrant authorising the person to enter and inspect the other place.
+may issue to every authorised person a warrant to enter and inspect the other place.
 
 (3) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply.
 
 <details><summary>Amendment history</summary>
 
+- Section 45(1): amended, on 26 March 2015, by [section 4(1)](../2015/31-pork-industry-board-amendment-act-2015.md#DLM6413306) of the Pork Industry Board Amendment Act 2015 (2015 No 31).
+- Section 45(1): amended, on 26 March 2015, by [section 4(2)](../2015/31-pork-industry-board-amendment-act-2015.md#DLM6413306) of the Pork Industry Board Amendment Act 2015 (2015 No 31).
 - Section 45(1): amended, on 1 October 2012, by [section 292(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137055) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 45(2): amended, on 26 March 2015, by [section 4(1)](../2015/31-pork-industry-board-amendment-act-2015.md#DLM6413306) of the Pork Industry Board Amendment Act 2015 (2015 No 31).
+- Section 45(2): amended, on 26 March 2015, by [section 4(2)](../2015/31-pork-industry-board-amendment-act-2015.md#DLM6413306) of the Pork Industry Board Amendment Act 2015 (2015 No 31).
 - Section 45(2): amended, on 1 October 2012, by [section 292(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137055) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 45(3): replaced, on 1 October 2012, by [section 292(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137055) of the Search and Surveillance Act 2012 (2012 No 24).
 
@@ -1633,6 +1637,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Pork Industry Board Amendment Act 2015](../2015/31-pork-industry-board-amendment-act-2015.md#DLM6413300) (2015 No 31)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
