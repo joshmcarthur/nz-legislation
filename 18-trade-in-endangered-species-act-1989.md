@@ -9,9 +9,9 @@ assent: "1989-04-28"
 
 # Trade in Endangered Species Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2014-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 September 2014
+**Version as at:** 26 March 2015
 
 **Assent:** 28 April 1989
 
@@ -747,7 +747,7 @@ shall, until the contrary is proved, be sufficient authority for any such office
 
 (1) Subject to subsection (2), any officer who has entered any vehicle, land, or premises (including a dwellinghouse and a marae and a building associated with a marae) under [section 37(1)](#DLM146588) may search that vehicle, land, or premises and open (by force if necessary) any bulk cargo container, packing case, crate, box, or any other form of receptacle on that vehicle, land, or premises.
 
-(2) Any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, is satisfied that there is in any dwellinghouse or any marae or a building associated with a marae—
+(2) Any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on application made by an officer in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, is satisfied that there is in any dwellinghouse or any marae or a building associated with a marae—
 
 - (a) any specimen of an endangered, threatened, or exploited species that there is reasonable ground to believe—
   - (i) has been traded otherwise than in accordance with this Act; or
@@ -755,7 +755,7 @@ shall, until the contrary is proved, be sufficient authority for any such office
 - (b) any thing which there is reasonable ground to believe may be evidence of the commission of any offence against this Act; or
 - (c) any thing which there is reasonable ground to believe is intended to be used for the purpose of committing any such offence—
 
-may issue a search warrant to that officer.
+may issue a search warrant to every officer named in the warrant.
 
 (3) A search warrant is also required pursuant to subsection (2) in the case of entry to any other land or premises for the purpose of the exercise of the power under [section 37(1)(d)](#DLM146588).
 
@@ -763,6 +763,8 @@ may issue a search warrant to that officer.
 
 <details><summary>Amendment history</summary>
 
+- Section 38(2): amended, on 26 March 2015, by [section 4(1)](../2015/38-trade-in-endangered-species-amendment-act-2015.md#DLM6404937) of the Trade in Endangered Species Amendment Act 2015 (2015 No 38).
+- Section 38(2): amended, on 26 March 2015, by [section 4(2)](../2015/38-trade-in-endangered-species-amendment-act-2015.md#DLM6404937) of the Trade in Endangered Species Amendment Act 2015 (2015 No 38).
 - Section 38(2): amended, on 1 October 2012, by [section 303(4)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137084) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 38(2): amended, on 1 October 2012, by [section 303(4)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2137084) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 38(3): added, on 14 May 1998, by [section 10](../1998/17-trade-in-endangered-species-amendment-act-1998.md#DLM425615) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
@@ -774,7 +776,7 @@ may issue a search warrant to that officer.
 
 #### 38A Application of Customs and Excise Act 1996
 
-[Sections 149A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149C(1) to (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [161](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996  shall apply in relation to the importation or exportation of any endangered, threatened, or exploited species as if such endangered, threatened, or exploited species were a prohibited import or prohibited export within the meaning of that Act.
+[Sections 149A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149C(1) to (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [161](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 shall apply in relation to the importation or exportation of any endangered, threatened, or exploited species as if such endangered, threatened, or exploited species were a prohibited import or prohibited export within the meaning of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -1959,8 +1961,6 @@ The entries in the column headed “**Exceptions/limitations**” have the effec
 |  | *Chigua* spp |  |  |
 |  | *Encephalartos* spp | Bread Trees or Bread Palms |  |
 |  | *Microcycas calocoma* |  |  |
-|  |  |  |  |
-|  |  |  |  |
 
 <a id="DLM147056"></a>
 
@@ -2080,7 +2080,6 @@ The entries in the column headed “**Exceptions/limitations**” have the effec
 |  |  |  |  |  |  |  | On a proposal from the Secretariat, the Standing Committee can decide to cause this trade to cease partially or completely in the event of non-compliance by exporting or importing countries, or in the case of proven detrimental impacts of the trade on other elephant populations. All other specimens are deemed to be specimens of species included in [Schedule 1](#DLM147047) and the trade in them is regulated accordingly |  |
 | Rodentia—Rodents |  | Sciuridae—Ground squirrels, tree squirrels |  | *Ratufa* spp |  | Giant Squirrels |  |  |
 | Scandentia—<br>Tree shrews |  |  |  | Scandentia spp |  | Tree Shrews |  |  |
-|  |  |  |  |  |  |  |  |  |
 
 <a id="DLM6269135"></a>
 
@@ -2696,7 +2695,6 @@ The countries listed in the column headed “**Exceptions/limitations and Countr
 |  |  |  |  | *Pteroglossus castanotis* |  | Chestnut-eared Aracari |  | Argentina |
 |  |  |  |  | *Ramphastos dicolorus* |  | Red-breasted Toucan |  | Argentina |
 |  |  |  |  | *Selenidera maculirostris* |  | Spot-billed Toucanet |  | Argentina |
-|  |  |  |  |  |  |  |  |  |
 
 <a id="DLM6269176"></a>
 
@@ -2722,7 +2720,6 @@ The countries listed in the column headed “**Exceptions/limitations and Countr
 |  |  |  |  | *Ocadia glyphistoma* |  | Guanxi Stripe-necked Turtle |  | China |
 |  |  |  |  | *Ocadia philippeni* |  | Philippen's Stripe-necked Turtle |  | China |
 |  |  |  |  | *Sacalia pseudocellata* |  | Chinese False-eyed Turtle |  | China |
-|  |  |  |  |  |  |  |  |  |
 
 <a id="DLM6269178"></a>
 
@@ -2832,6 +2829,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Trade in Endangered Species Amendment Act 2015](../2015/38-trade-in-endangered-species-amendment-act-2015.md#DLM6404931) (2015 No 38)
 
 [Trade in Endangered Species Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/259-trade-in-endangered-species-order-2014.md) (LI 2014/259)
 
