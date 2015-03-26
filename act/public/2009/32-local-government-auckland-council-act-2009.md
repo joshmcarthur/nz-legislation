@@ -9,9 +9,9 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 26 March 2015
 
 **Assent:** 22 September 2009
 
@@ -542,7 +542,7 @@ A local board must be established for each local board area for the purposes of�
 
 (6) For the purposes of adopting a funding policy under subsection (1), [section 102](../2002/84-local-government-act-2002.md#DLM172359) of the Local Government Act 2002 applies with any necessary modifications.
 
-(6A) If the Auckland Council amends its local board's funding policy under [section 93(4)](../2002/84-local-government-act-2002.md#DLM172344) of the Local Government Act 2002, only a significant amendment to the policy is required to be audited in accordance with sections 93D(4) and [94(1)](../2002/84-local-government-act-2002.md#DLM172346) of that Act.
+(6A) If the Auckland Council amends its local board's funding policy under [section 93(4)](../2002/84-local-government-act-2002.md#DLM172344) of the Local Government Act 2002, only a significant amendment to the policy is required to be audited in accordance with [sections 93D(4)](../2002/84-local-government-act-2002.md#DLM6236841) and [94(1)](../2002/84-local-government-act-2002.md#DLM172346) of that Act.
 
 (7) The Auckland Council must adopt its first policy under this section no later than the date that the LTP for the period commencing 1 July 2012 is adopted.
 
@@ -647,7 +647,7 @@ A local board must be established for each local board area for the purposes of�
 (2) A local board agreement must set out how the Auckland Council will, in the year to which the agreement relates, reflect the priorities and preferences in the local board's plan in respect of—
 
 - (a) the local activities to be provided in the local board area:
-- (b) the responsibilities, duties, or powers delegated to the local board by the governing body under clause 36C of Schedule 7 of the Local Government Act 2002:
+- (b) the responsibilities, duties, or powers delegated to the local board by the governing body under [clause 36C](../2002/84-local-government-act-2002.md#DLM6242083) of Schedule 7 of the Local Government Act 2002:
 - (c) the implementation or enforcement of bylaws made by the Council as a result of a proposal from the local board.
 
 (3) A local board agreement is not required to reflect the priorities and preferences in its local board plan in respect of the matters referred to in subsection (2) to the extent that 1 or more of the following apply:
@@ -681,9 +681,9 @@ A local board must be established for each local board area for the purposes of�
 
 #### 22 Local board agreements must be included in LTP and annual plan
 
-(1) For the purposes of consulting on each local board agreement to be included in the LTP, the consultation document adopted under section 93A(1)(a) of the Local Government Act 2002 must include content relating to each agreement.
+(1) For the purposes of consulting on each local board agreement to be included in the LTP, the consultation document adopted under [section 93A(1)(a)](../2002/84-local-government-act-2002.md#DLM6236838) of the Local Government Act 2002 must include content relating to each agreement.
 
-(2) For the purposes of consulting on each local board agreement to be included in an annual plan, the consultation document adopted under section 82A(3) of the Local Government Act 2002 must include content relating to each agreement.
+(2) For the purposes of consulting on each local board agreement to be included in an annual plan, the consultation document adopted under [section 82A(3)](../2002/84-local-government-act-2002.md#DLM6236814) of the Local Government Act 2002 must include content relating to each agreement.
 
 (3) *\[Repealed\]*
 
@@ -797,7 +797,7 @@ A local board must be established for each local board area for the purposes of�
 
 #### 29 Application of Schedule 7 of Local Government Act 2002 to local boards and their members
 
-(1) Part 1A of Schedule 7 of the Local Government Act 2002 applies to a local board and its members.
+(1) [Part 1A](../2002/84-local-government-act-2002.md#DLM6242081) of Schedule 7 of the Local Government Act 2002 applies to a local board and its members.
 
 (2) [Part 1](../2002/84-local-government-act-2002.md#DLM6235507) of Schedule 7 (excluding [clauses 15](../2002/84-local-government-act-2002.md#DLM175668) and [32AA to 36A](../2002/84-local-government-act-2002.md#DLM176004)) of the Local Government Act 2002 applies to a local board and its members, with any necessary modifications, as if the local board were a local authority and its members were members of the local authority.
 
@@ -1205,13 +1205,15 @@ The functions of Auckland Transport are to—
 (1) Auckland Transport has the following functions and powers in relation to the Auckland transport system:
 
 - (a) the functions and powers of a local authority and an enforcement authority under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) for the purposes of prosecuting stationary vehicle offences:
-- (b) the powers of a local authority under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612):
+- (b) *\[Repealed\]*
 - (c) the functions and powers of a council under [Part 21](../1974/66-local-government-act-1974.md#DLM420324) of the Local Government Act 1974, except—
   - (i) the power to name or alter the name of a road under [section 319(j)](../1974/66-local-government-act-1974.md#DLM420377) of that Act; and
   - (ii) the functions and powers under [sections 316(2)](../1974/66-local-government-act-1974.md#DLM420361), [319A](../1974/66-local-government-act-1974.md#DLM420382), [319B](../1974/66-local-government-act-1974.md#DLM420385), and [347 to 352](../1974/66-local-government-act-1974.md#DLM420673) of that Act:
-- (d) the powers of a council under [sections 591](../1974/66-local-government-act-1974.md#DLM422372), [591A](../1974/66-local-government-act-1974.md#DLM422379), and [684](../1974/66-local-government-act-1974.md#DLM423807) of the Local Government Act 1974 (except the power conferred by section 591(1)(a) of that Act):
+- (d) the powers of a council under [section 591](../1974/66-local-government-act-1974.md#DLM422372) of the Local Government Act 1974 (except the power conferred by section 591(1)(a) of that Act):
 - (e) the functions and powers of a local authority, a territorial authority, and a controlling authority under [Part 4](../1989/75-transit-new-zealand-act-1989.md#DLM175231) of the Government Roading Powers Act 1989:
-- (f) the functions and powers of an enforcement authority under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) in relation to prosecuting infringement offences under that Act that relate to the use of special vehicle lanes within Auckland:
+- (f) the functions and powers of an enforcement authority under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) in relation to prosecuting infringement offences under that Act that relate to—
+  - (i) the use of special vehicle lanes within Auckland:
+  - (ii) a failure to pay a public transport service fare:
 - (g) the functions and powers of a road controlling authority and a local authority under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) and any regulations or rules made under that Act:
 - (h) the functions and powers of a local authority to make and enforce bylaws under [subparts 1](../2002/84-local-government-act-2002.md#DLM172974) and [2](../2002/84-local-government-act-2002.md#DLM173420) of Part 8 of the Local Government Act 2002 (except the power conferred by [section 147](../2002/84-local-government-act-2002.md#DLM172980) of that Act):
 - (i) the functions and powers of a public road controlling authority under [Part 2](../2003/118-land-transport-management-act-2003.md#DLM227127) of the Land Transport Management Act 2003 in relation to road tolling schemes:
@@ -1219,7 +1221,7 @@ The functions of Auckland Transport are to—
 
 (2) For the purposes of subsection (1), the enactments referred to in that subsection apply with any necessary modifications.
 
-(3) For the purposes of subsection (1)(f), Auckland Transport may appoint persons to be enforcement officers in Auckland in relation to any offence against a bylaw made by Auckland Transport under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) in relation to a special vehicle lane, and, for that purpose,—
+(3) For the purposes of subsection (1)(f)(i), Auckland Transport may appoint persons to be enforcement officers in Auckland in relation to any offence against a bylaw made by Auckland Transport under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) in relation to a special vehicle lane, and, for that purpose,—
 
 - (a) [section 177](../2002/84-local-government-act-2002.md#DLM173454) of the Local Government Act 2002 applies to an appointment with any necessary modifications; and
 - (b) each person must be treated as an enforcement officer within the meaning of [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of that Act.
@@ -1232,9 +1234,12 @@ The functions of Auckland Transport are to—
 
 - Section 46: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 46(1)(a): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 46(1)(b): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 46(1)(b): repealed, on 26 March 2015, by [section 4(1)](../2015/22-local-government-auckland-council-amendment-act-2015.md#DLM6403708) of the Local Government (Auckland Council) Amendment Act 2015 (2015 No 22).
+- Section 46(1)(d): amended, on 26 March 2015, by [section 4(2)](../2015/22-local-government-auckland-council-amendment-act-2015.md#DLM6403708) of the Local Government (Auckland Council) Amendment Act 2015 (2015 No 22).
+- Section 46(1)(f): replaced, on 26 March 2015, by [section 4(3)](../2015/22-local-government-auckland-council-amendment-act-2015.md#DLM6403708) of the Local Government (Auckland Council) Amendment Act 2015 (2015 No 22).
 - Section 46(1)(i): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 46(1)(j): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 46(3): amended, on 26 March 2015, by [section 4(4)](../2015/22-local-government-auckland-council-amendment-act-2015.md#DLM6403708) of the Local Government (Auckland Council) Amendment Act 2015 (2015 No 22).
 - Section 46(3): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -3229,6 +3234,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Local Government (Auckland Council) Amendment Act 2015](../2015/22-local-government-auckland-council-amendment-act-2015.md#DLM6403702) (2015 No 22)
 
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314)
 
