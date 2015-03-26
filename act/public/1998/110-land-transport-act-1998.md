@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 26 March 2015
 
 **Assent:** 8 December 1998
 
@@ -4652,7 +4652,7 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
   - (iia) in the case of an infringement offence, the date on which the defendant is served with an infringement notice in respect of the infringement offence; or
   - (iii) in any case to which subparagraph (i), (ii), or (iia) does not apply, the date on which the defendant is first charged in court with any such offence; and
 - (b) state the full name and address and the occupation of the person and the date of the alleged offence; and
-- (c) identify the private analyst to whom the part of the blood specimen is to be sent and the address of the private analyst.
+- (c) identify the private analyst to whom the blood specimen is to be sent and the address of the private analyst.
 
 (8) A blood specimen sent to an approved laboratory under subsection (3) or subsection (4) may be destroyed at any time later than 1 year after the date the specimen was so sent.
 
@@ -4673,6 +4673,7 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 - Section 74(7)(a)(ii): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 74(7)(a)(iia): inserted, on 1 December 2014, by [section 12](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735721) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 74(7)(a)(iii): replaced, on 1 December 2014, by [section 12](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735721) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 74(7)(c): amended, on 26 March 2015, by [section 4](../2015/17-land-transport-amendment-act-2015.md#DLM6402930) of the Land Transport Amendment Act 2015 (2015 No 17).
 - Section 74(8): amended, on 5 November 2011, by [section 35(9)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -5423,11 +5424,18 @@ Every person commits an offence, and is liable on conviction to a fine not excee
 
 #### 79V Search warrants in relation to offences against section 79T or 79U
 
-Even though offences under [section 79T](#DLM434881) or [79U](#DLM434882) are not punishable by imprisonment, a court may issue a search warrant under [section 198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the Summary Proceedings Act 1957 in relation to an incident giving rise to an offence under section 79T or 79U if a constable believes on reasonable grounds that a person has committed an offence against section 79T or 79U.
+(1) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may issue a search warrant in relation to a place, vehicle, or other thing if, on application made by a constable in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, he or she is satisfied that there are reasonable grounds—
+
+- (a) to suspect that an offence has been, is being, or will be committed against [section 79T](#DLM434881) or [79U](#DLM434882); and
+- (b) to believe that the search will find evidential material in respect of the offence in the place, vehicle, or other thing.
+
+(2) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply.
+
+(3) Despite subsection (2), [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815) of the Search and Surveillance Act 2012 apply only in respect of a constable.
 
 <details><summary>Amendment history</summary>
 
-- Section 79V: inserted, on 10 May 2011, by [section 46](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231212) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79V: replaced, on 26 March 2015, by [section 5](../2015/17-land-transport-amendment-act-2015.md#DLM6402931) of the Land Transport Amendment Act 2015 (2015 No 17).
 
 </details>
 
@@ -5949,7 +5957,7 @@ In this section and in [sections 91C to 91H](#DLM5706323), unless the context ot
 
 **traffic offence** means—
 
-- (a) any offence against this Act, the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), or against any regulation, rule, or bylaw made under any of those Acts:
+- (a) any offence against this Act, the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), or against any regulation, rule, or bylaw made under any of those Acts:
 - (b) any offence against any regulation, rule, or bylaw made under any other Act if the offence relates to the use of motor vehicles or parking places or transport stations
 
 **warning notice** means a notice served under [section 91D](#DLM5706324).
@@ -5957,6 +5965,7 @@ In this section and in [sections 91C to 91H](#DLM5706323), unless the context ot
 <details><summary>Amendment history</summary>
 
 - Section 91A: inserted, on 1 November 2013, by [section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 91A **traffic offence** paragraph (a): amended, on 26 March 2015, by [section 6](../2015/17-land-transport-amendment-act-2015.md#DLM6402933) of the Land Transport Amendment Act 2015 (2015 No 17).
 
 </details>
 
@@ -8352,13 +8361,16 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 - (a) be in the form prescribed by regulations made under this Act; and
 - (b) include the same particulars, or substantially the same particulars, as the infringement notice; and
-- (c) in the case of an offence to which demerit points apply, include a statement that demerit points apply to the alleged offence.
+- (c) in the case of an offence to which demerit points apply, include a statement that demerit points apply to the alleged offence; and
+- (d) in the case of an alleged infringement offence that is a stationary vehicle offence, include a summary of the provisions of [section 133A](#DLM3820350).
 
 (3) Different forms of infringement notices and reminder notices may be prescribed for different kinds of infringement offences.
 
 <details><summary>Amendment history</summary>
 
 - Section 140: replaced, on 1 August 2012, by [section 16](../2011/31-land-transport-amendment-act-2011.md#DLM3556239) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 140(2)(c): amended, on 26 March 2015, by [section 7(1)](../2015/17-land-transport-amendment-act-2015.md#DLM6402935) of the Land Transport Amendment Act 2015 (2015 No 17).
+- Section 140(2)(d): inserted, on 26 March 2015, by [section 7(2)](../2015/17-land-transport-amendment-act-2015.md#DLM6402935) of the Land Transport Amendment Act 2015 (2015 No 17).
 
 </details>
 
@@ -11686,8 +11698,8 @@ An enforcement authority may, in relation to infringement offences against regul
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, prescribe an additional fee payable in respect of—
 
-- (a) all RUC vehicles (within the meaning of the Road User Charges Act 2012) that are operated on road and that are exempt from paying road user charges under [section 38](../2012/1-road-user-charges-act-2012.md#DLM4075212) or 38A of that Act; or
-- (b) 1 or more classes of RUC vehicles that are operated on road and that are exempt from paying road user charges under [section 38](../2012/1-road-user-charges-act-2012.md#DLM4075212) or 38A of that Act.
+- (a) all RUC vehicles (within the meaning of the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800)) that are operated on road and that are exempt from paying road user charges under [section 38](../2012/1-road-user-charges-act-2012.md#DLM4075212) or [38A](../2012/1-road-user-charges-act-2012.md#DLM6094513) of that Act; or
+- (b) 1 or more classes of RUC vehicles that are operated on road and that are exempt from paying road user charges under [section 38](../2012/1-road-user-charges-act-2012.md#DLM4075212) or [38A](../2012/1-road-user-charges-act-2012.md#DLM6094513) of that Act.
 
 (2) The additional fee—
 
@@ -12250,6 +12262,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport Amendment Act 2015](../2015/17-land-transport-amendment-act-2015.md#DLM6402924) (2015 No 17)
 
 [Land Transport Amendment Act (No 2) 2014](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735703) (2014 No 57)
 
