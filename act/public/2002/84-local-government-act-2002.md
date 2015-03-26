@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 26 March 2015
 
 **Assent:** 24 December 2002
 
@@ -5417,11 +5417,12 @@ A bylaw that is not reviewed as required under [section 158](#DLM173410) or [159
 (3) If, in any proceedings for a breach of alcohol ban, it is proved that subsection (2) applies to the substance in respect of which the breach is alleged to have been committed, the substance must be presumed to be alcohol unless the defendant—
 
 - (a) proves that it was not; or
-- (b) has given notice in writing at least 20 working days before the hearing that he or she disputes that the substance was alcohol.
+- (b) has served on the prosecution notice in writing at least 20 working days before the hearing that he or she disputes that the substance was alcohol.
 
 <details><summary>Amendment history</summary>
 
 - Section 169A: inserted, on 18 December 2013, by [section 5](../2012/121-local-government-alcohol-reform-amendment-act-2012.md#DLM4925719) of the Local Government (Alcohol Reform) Amendment Act 2012 (2012 No 121).
+- Section 169A(3)(b): amended, on 26 March 2015, by [section 4](../2015/21-local-government-act-2002-amendment-act-2015.md#DLM6403508) of the Local Government Act 2002 Amendment Act 2015 (2015 No 21).
 
 </details>
 
@@ -10859,10 +10860,19 @@ This subpart applies to a final proposal that provides for any of the matters sp
 
 (5) The date determined under subclause (1) for the conduct of the poll must,—
 
-- (a) if written notice under subclause (3) is to be given on or after 28 September and before 21 November in any year, be a day not earlier than 10 February and not later than 17 February in the following year; and
-- (b) if written notice under subclause (3) is to be given on or after 21 November and before 16 December in any year, be a day not earlier than 7 March and not later than 14 March in the following year; and
-- (c) if written notice under subclause (3) is to be given on or after 16 December in any year and before 13 January in the following year, be a day not earlier than 4 April and not later than 11 April in that following year; and
-- (d) in any other case, be a day not later than 82 days after the day on which written notice under subclause (3) is given to the electoral officer.
+- (a) if written notice under subclause (3) is to be given on or after 28 September and before 21 November in any year, be a day not earlier than 17 February and not later than 24 February in the following year; and
+- (b) if written notice under subclause (3) is to be given on or after 21 November and before 16 December in any year, be a day not earlier than 14 March and not later than 21 March in the following year; and
+- (c) if written notice under subclause (3) is to be given on or after 16 December in any year and before 13 January in the following year, be a day not earlier than 11 April and not later than 18 April in that following year; and
+- (d) in any other case, be a day not later than 89 days after the day on which written notice under subclause (3) is given to the electoral officer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 26(5)(a): amended, on 26 March 2015, by [section 5(1)](../2015/21-local-government-act-2002-amendment-act-2015.md#DLM6403509) of the Local Government Act 2002 Amendment Act 2015 (2015 No 21).
+- Schedule 3 clause 26(5)(b): amended, on 26 March 2015, by [section 5(2)](../2015/21-local-government-act-2002-amendment-act-2015.md#DLM6403509) of the Local Government Act 2002 Amendment Act 2015 (2015 No 21).
+- Schedule 3 clause 26(5)(c): amended, on 26 March 2015, by [section 5(3)](../2015/21-local-government-act-2002-amendment-act-2015.md#DLM6403509) of the Local Government Act 2002 Amendment Act 2015 (2015 No 21).
+- Schedule 3 clause 26(5)(d): amended, on 26 March 2015, by [section 5(4)](../2015/21-local-government-act-2002-amendment-act-2015.md#DLM6403509) of the Local Government Act 2002 Amendment Act 2015 (2015 No 21).
+
+</details>
 
 <a id="DLM4927123"></a>
 
@@ -19379,6 +19389,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Local Government Act 2002 Amendment Act 2015](../2015/21-local-government-act-2002-amendment-act-2015.md#DLM6403500) (2015 No 21)
 
 [Local Government Act 2002 Amendment Act 2014](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706802) (2014 No 55)
 
