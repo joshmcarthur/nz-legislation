@@ -9,15 +9,15 @@ assent: "1988-11-29"
 
 # Tariff Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 26 March 2015
 
 **Assent:** 29 November 1988
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -45,7 +45,7 @@ An Act to consolidate and amend the law relating to the imposition of tariff dut
 
 **ASEAN** means the Association of South East Asian Nations
 
-**chief executive** means the chief executive of the Ministry of Economic Development
+**chief executive**, in any provision, means the chief executive of the department responsible for the administration of that provision
 
 **Customs** or **the Customs** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
@@ -65,7 +65,7 @@ An Act to consolidate and amend the law relating to the imposition of tariff dut
 
 **manufacturing area** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
-**Minister** means the Minister of Commerce
+**Minister**, in any provision, means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of that provision
 
 **Normal Tariff** means the rates of duty and the exemptions from duty specified in the column headed Normal Tariff in the Tariff; and includes any modification or amendment thereof that may hereafter be made
 
@@ -115,7 +115,7 @@ An Act to consolidate and amend the law relating to the imposition of tariff dut
 - Section 2(1) **2010 Tariff Document**: inserted, on 8 December 2009, by [section 6(2)](../2009/62-tariff-amendment-act-2009.md#DLM2584117) of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 2(1) **AANZFTA**: inserted, on 1 January 2010, by [section 5(4)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) **ASEAN**: inserted, on 1 January 2010, by [section 5(4)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
-- Section 2(1) **chief executive**: inserted, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 2(1) **chief executive**: replaced, on 26 March 2015, by [section 4(1)](../2015/36-tariff-amendment-act-2015.md#DLM6404920) of the Tariff Amendment Act 2015 (2015 No 36).
 - Section 2(1) **Collector**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) **Comptroller**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) **Customs** or **the Customs**: substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
@@ -124,6 +124,7 @@ An Act to consolidate and amend the law relating to the imposition of tariff dut
 - Section 2(1) **least developed country**: amended, on 1 January 2010, by [section 5(1)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) **less developed country**: amended, on 1 January 2010, by [section 5(2)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) **manufacturing area**: substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) **Minister**: replaced, on 26 March 2015, by [section 4(2)](../2015/36-tariff-amendment-act-2015.md#DLM6404920) of the Tariff Amendment Act 2015 (2015 No 36).
 - Section 2(1) **Normal Tariff**: amended, on 1 June 2000, by [section 3(2)(a)](../2000/15-tariff-zero-duty-removal-amendment-act-2000.md#DLM55834) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
 - Section 2(1) **preferential abbreviation**: inserted, on 1 January 2010, by [section 5(4)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) **preferential country**: inserted, on 1 January 2010, by [section 5(4)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
@@ -1087,13 +1088,15 @@ This is a reprint of the Tariff Act 1988 that incorporates all the amendments to
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Tariff Amendment Act 2015](../2015/36-tariff-amendment-act-2015.md#DLM6404914) (2015 No 36)
 
 [Tariff Amendment Act 2013](../2013/135-tariff-amendment-act-2013.md#DLM5627900) (2013 No 135)
 
