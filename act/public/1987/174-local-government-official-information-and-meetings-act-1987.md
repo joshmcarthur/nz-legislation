@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2014
+**Version as at:** 26 March 2015
 
 **Assent:** 17 July 1987
 
@@ -113,7 +113,7 @@ and, in both cases, includes—
 
 (5) *\[Repealed\]*
 
-(6) Where any local authority enters into any contract (other than a contract of employment) with any person in relation to any matter, any information that is held by that person and to which the local authority is, under or by virtue of that contract, entitled to have access, shall be deemed to be held by that local authority.
+(6) Any information held by an independent contractor engaged by any local authority in his or her capacity as an independent contractor is, for the purposes of this Act, deemed to be held by the local authority.
 
 <details><summary>Amendment history</summary>
 
@@ -124,6 +124,7 @@ and, in both cases, includes—
 - Section 2(2): repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 2(4): substituted, on 1 July 1993, by [section 2(3)](../1993/37-local-government-official-information-and-meetings-amendment-act-1993.md#DLM300503) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(5): repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(6): replaced, on 26 March 2015, by [section 4](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403820) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
 
 </details>
 
@@ -139,7 +140,7 @@ This Act binds the Crown.
 
 The purposes of this Act are—
 
-- (a) to provide for the availability to the public of official information held by local authorities, and to promote the open and public transaction of business at meetings of local authorities, in order—
+- (a) to increase progressively the availability to the public of official information held by local authorities, and to promote the open and public transaction of business at meetings of local authorities, in order—
   - (i) to enable more effective participation by the public in the actions and decisions of local authorities; and
   - (ii) to promote the accountability of local authority members and officials,—
 
@@ -149,6 +150,12 @@ The purposes of this Act are—
 - (c) to protect official information and the deliberations of local authorities to the extent consistent with the public interest and the preservation of personal privacy.
 
 1982 No 156 [s 4](../1982/156-official-information-act-1982.md#DLM65364)
+
+<details><summary>Amendment history</summary>
+
+- Section 4(a): amended, on 26 March 2015, by [section 5](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403821) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
+
+</details>
 
 <a id="DLM122284"></a>
 
@@ -243,17 +250,29 @@ but not so as to give any party any information that that party would not, apart
 
 (1) Any person may request any local authority to make available to that person any specified official information.
 
+(1AA) A request under subsection (1)—
+
+- (a) may be made in any form and communicated by any means (including orally); and
+- (b) does not need to refer to this Act.
+
 (1A) Notwithstanding subsection (1), a request made, on or after the date of commencement of this subsection, by or on behalf of a natural person for access to any personal information which is about that person shall be deemed to be a request made pursuant to subclause (1)(b) of [principle 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, and shall be dealt with accordingly, and nothing in this Part or in [Part 5](#DLM123032) shall apply in relation to any such request.
 
 (2) The official information requested shall be specified with due particularity in the request.
 
 (3) If the person making the request asks that that request be treated as urgent, that person shall give that person's reasons for seeking the information urgently.
 
+(4) A local authority to which an oral request is made under subsection (1) may, if written clarification is reasonably necessary, ask the person requesting the information to put the request in writing to clarify the request.
+
+(5) If the person requesting the information declines or is unable to put the oral request in writing, the local authority must record its understanding of the request, and provide a copy of the record to the person.
+
 1982 No 156 [s 12](../1982/156-official-information-act-1982.md#DLM65382); 1987 No 8 [s 6](8-official-information-amendment-act-1987.md#DLM101330)
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1AA): inserted, on 26 March 2015, by [section 6(1)](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403822) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
 - Section 10(1A): inserted, on 1 July 1993, by [section 3](../1993/37-local-government-official-information-and-meetings-amendment-act-1993.md#DLM300504) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
+- Section 10(4): inserted, on 26 March 2015, by [section 6(2)](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403822) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
+- Section 10(5): inserted, on 26 March 2015, by [section 6(2)](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403822) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
 
 </details>
 
@@ -278,17 +297,19 @@ to make a request in a manner that is in accordance with that section or to dire
 Where—
 
 - (a) a request in accordance with [section 10](#DLM122292) is made to any local authority; and
-- (b) the information to which the request relates—
+- (b) the information, or some of the information, to which the request relates—
   - (i) is not held by that local authority but is believed by the person dealing with the request to be held by another local authority or a department or Minister of the Crown or organisation; or
   - (ii) is believed by the person dealing with the request to be more closely connected with the functions of another local authority or a department or Minister of the Crown or organisation,—
 
-the chief executive of the local authority to which the request is made, or an officer or employee authorised by that chief executive, shall promptly, and in no case later than 10 working days after the day on which the request is received, transfer the request to the other local authority, or the appropriate department, Minister of the Crown, or organisation, and inform the person making the request accordingly.
+the chief executive of the local authority to which the request is made, or an officer or employee authorised by that chief executive, shall promptly, and in no case later than 10 working days after the day on which the request is received, transfer the request, or relevant part of the request, to the other local authority, or the appropriate department, Minister of the Crown, or organisation, and inform the person making the request accordingly.
 
 1982 No 156 [s 14](../1982/156-official-information-act-1982.md#DLM65387); 1987 No 8 [s 7(1)](8-official-information-amendment-act-1987.md#DLM101331)
 
 <details><summary>Amendment history</summary>
 
+- Section 12: amended, on 26 March 2015, by [section 7(b)](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403823) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
 - Section 12: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 12(b): amended, on 26 March 2015, by [section 7(a)](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403823) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
 
 </details>
 
@@ -313,6 +334,13 @@ the chief executive of the local authority to which the request is made, or an o
 
 (6) Nothing in subsection (5) prevents the chief executive of a local authority or any officer or employee of a local authority from consulting a local authority or any other person in relation to the decision that the chief executive or officer or employee proposes to make on any request made to the local authority in accordance with [section 10](#DLM122292) or transferred to the local authority in accordance with [section 12](#DLM122295) of this Act or [section 14](../1982/156-official-information-act-1982.md#DLM65387) of the Official Information Act 1982.
 
+(7) If a request (the **original request**) is amended or clarified after the date on which it is received, the local authority that receives the request may treat the amended or clarified request as a new request that, for the purposes of subsection (1), replaces the original request.
+
+(8) However, subsection (7) does not apply if—
+
+- (a) the original request is amended or clarified because the local authority sought an amendment to, or a clarification of, the request; and
+- (b) the local authority did not seek that amendment or clarification within 7 working days after receiving the original request.
+
 1982 No 156 [s 15](../1982/156-official-information-act-1982.md#DLM65390); 1987 No 8 [s 8(1)](8-official-information-amendment-act-1987.md#DLM101333)
 
 <details><summary>Amendment history</summary>
@@ -320,6 +348,8 @@ the chief executive of the local authority to which the request is made, or an o
 - Section 13(1A): inserted, on 1 December 1989, by section 2 of the Local Government Official Information and Meetings Amendment Act (No 2) 1989 (1989 No 123).
 - Section 13(5): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 13(6): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 13(7): inserted, on 26 March 2015, by [section 8](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403824) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
+- Section 13(8): inserted, on 26 March 2015, by [section 8](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403824) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
 
 </details>
 
@@ -364,6 +394,8 @@ the chief executive of the local authority to which the request is made, or an o
 - (e) by giving an excerpt or summary of the contents; or
 - (f) by furnishing oral information about its contents.
 
+(1A) Subject to subsections (2) and (3), information made available in any of the ways listed in subsection (1) may be made available in electronic form or by electronic means.
+
 (2) Subject to [section 16](#DLM123004), the local authority shall make the information available in the way preferred by the person requesting it unless to do so would—
 
 - (a) impair efficient administration; or
@@ -376,6 +408,12 @@ the chief executive of the local authority to which the request is made, or an o
 - (b) if that person so requests, the grounds in support of that reason, unless the giving of those grounds would itself prejudice the interests protected by [section 6](#DLM122286) or [section 7](#DLM122287) and (in the case of the interests protected by section 7) there is no countervailing public interest.
 
 1982 No 156 [s 16](../1982/156-official-information-act-1982.md#DLM65396); 1987 No 8 [s 4(2)](8-official-information-amendment-act-1987.md#DLM101328)
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1A): inserted, on 26 March 2015, by [section 9](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403826) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
+
+</details>
 
 <a id="DLM123004"></a>
 
@@ -405,7 +443,7 @@ A request made in accordance with [section 10](#DLM122292) may be refused only f
 - (da) that the request is made by a defendant or person acting on behalf of a defendant and is—
   - (i) for information that could be sought by the defendant under the [Criminal Disclosure Act 2008](../2008/38-criminal-disclosure-act-2008.md#DLM1378802); or
   - (ii) for information that could be sought by the defendant under that Act and that has been disclosed to, or withheld from, the defendant under that Act:
-- (e) that the document alleged to contain the information requested does not exist or cannot be found:
+- (e) that the document alleged to contain the information requested does not exist or, despite reasonable efforts to locate it, cannot be found:
 - (f) that the information requested cannot be made available without substantial collation or research:
 - (g) that the information requested is not held by the local authority and the person dealing with the request has no grounds for believing that the information is either—
   - (i) held by another local authority or a department or Minister of the Crown or organisation; or
@@ -417,6 +455,7 @@ A request made in accordance with [section 10](#DLM122292) may be refused only f
 <details><summary>Amendment history</summary>
 
 - Section 17(da): inserted, on 29 June 2009, by [section 37](../2008/38-criminal-disclosure-act-2008.md#DLM1378897) of the Criminal Disclosure Act 2008 (2008 No 38).
+- Section 17(e): amended, on 26 March 2015, by [section 10](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403827) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
 
 </details>
 
@@ -675,9 +714,14 @@ Where a request is made under [section 23(1)](#DLM123023), the local authority�
 
 (3A) A complaint made orally must be put in writing as soon as practicable.
 
-(4) If, in relation to any request made in accordance with [section 10](#DLM122292), any local authority fails within the time limit fixed by [section 13(1)](#DLM122297) (or, where that time limit has been extended under this Act, within the time limit as so extended) to comply with paragraph (a) or paragraph (b) of section 13(1), that failure shall be deemed, for the purposes of subsection (1) of this section, to be a refusal to make available the official information to which the request relates.
+(4) For the purposes of subsection (1)(a), a refusal to make official information available includes, without limitation, a failure by the local authority to comply with [section 13(1)](#DLM122297)—
+
+- (a) as soon as is reasonably practicable, or at the latest within 20 working days, after receiving the request; or
+- (b) within an extended time limit notified under [section 14(3)](#DLM123001) to the person who requested the information.
 
 (5) Undue delay in making official information available in response to a request for that information shall be deemed, for the purposes of subsection (1), to be a refusal to make that information available.
+
+(6) If an Ombudsman receives a complaint that a local authority has refused to make official information available for any of the reasons specified in [section 17(1)(e) to (g)](#DLM123005), the Ombudsman may notify the Chief Archivist appointed under the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528).
 
 1982 No 156 [s 28](../1982/156-official-information-act-1982.md#DLM65654); 1987 No 8 [s 16(1)](8-official-information-amendment-act-1987.md#DLM101343)
 
@@ -686,6 +730,8 @@ Where a request is made under [section 23(1)](#DLM123023), the local authority�
 - Section 27(2): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 27(3): substituted, on 22 October 2003, by [section 4](../2003/82-local-government-official-information-and-meetings-amendment-act-2003.md#DLM217656) of the Local Government Official Information and Meetings Amendment Act 2003 (2003 No 82).
 - Section 27(3A): inserted, on 22 October 2003, by [section 4](../2003/82-local-government-official-information-and-meetings-amendment-act-2003.md#DLM217656) of the Local Government Official Information and Meetings Amendment Act 2003 (2003 No 82).
+- Section 27(4): replaced, on 26 March 2015, by [section 11(1)](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403828) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
+- Section 27(6): inserted, on 26 March 2015, by [section 11(2)](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403828) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
 
 </details>
 
@@ -1880,6 +1926,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Local Government Official Information and Meetings Amendment Act 2015](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403814) (2015 No 23)
 
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315)
 
