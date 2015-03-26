@@ -9,11 +9,19 @@ assent: "2013-12-17"
 
 # Royal Succession Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/149-royal-succession-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/149-royal-succession-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/149-royal-succession-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/149/en/2013-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/149-royal-succession-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/149-royal-succession-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/149-royal-succession-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/149/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 March 2015
 
 **Assent:** 17 December 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -34,6 +42,12 @@ This Act is the Royal Succession Act 2013.
 (3) Before the time and day appointed for a provision by an order under subsection (1) (in this Act called the **changeover**), the order may be amended or revoked.
 
 (4) The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): Parts 1 and 2 brought into force, at 1 pm on 26 March 2015, by the [Royal Succession Act Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/54-royal-succession-act-commencement-order-2015.md#DLM6416906) (LI 2015/54).
+
+</details>
 
 <a id="DLM5025811"></a>
 
@@ -172,16 +186,20 @@ OIC LI 2015/54 2015-03-26
 
 Parts 1 & 2 come in force at 1 pm on 26 March 2015
 
-**Legislative history**
+**Reprints notes**
 
-2013-02-18 Introduction (Bill 99–1)
+### 1 General
 
-2013-07-02 First reading and referral to Justice and Electoral Committee
+This is a reprint of the Royal Succession Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-10-31 Reported from Justice and Electoral Committee (Bill 99–2)
+### 2 Legal status
 
-2013-12-10 Second reading, committee of the whole House, third reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2013-12-17 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Ministry of Justice.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Royal Succession Act Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/54-royal-succession-act-commencement-order-2015.md#DLM6416906) (LI 2015/54)
