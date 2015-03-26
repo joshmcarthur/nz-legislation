@@ -9,15 +9,15 @@ assent: "1953-10-31"
 
 # Wildlife Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2013-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2013
+**Version as at:** 26 March 2015
 
 **Assent:** 31 October 1953
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -187,7 +187,7 @@ and **permit holder** has a corresponding meaning
 
 **take**, and all references thereto, include taking, catching, or pursuing by any means or device, and also include the attempt to take
 
-**threatened species** means any marine wildlife that is for the time being declared by a notice under subsection (1)(a) to be a threatened species
+**threatened species** means any marine wildlife that is for the time being declared by a notice under subsection (1A) to be a threatened species
 
 **wildlife** means any animal that is living in a wild state; and includes any such animal or egg or offspring of any such animal held or hatched or born in captivity, whether pursuant to an authority granted under this Act or otherwise; but does not include any animals of any species specified in [Schedule 6](#DLM278592) (being animals that are wild animals subject to the [Wild Animals Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622))
 
@@ -245,6 +245,7 @@ and **permit holder** has a corresponding meaning
 - Section 2(1) **Secretary**: repealed, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **society**: repealed, on 10 April 1990, by [section 65](../1990/31-conservation-law-reform-act-1990.md#DLM209100) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **threatened species**: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+- Section 2(1) **threatened species**: amended, on 26 March 2015, by [section 4](../2015/39-wildlife-amendment-act-2015.md#DLM6404949) of the Wildlife Amendment Act 2015 (2015 No 39).
 - Section 2(1) **wildlife**: replaced, on 19 September 1980, by section 2(2) of the Wildlife Amendment Act 1980 (1980 No 17).
 - Section 2(1) **wildlife management reserve**: inserted, on 19 September 1980, by section 2(3) of the Wildlife Amendment Act 1980 (1980 No 17).
 - Section 2(1) **wildlife refuge**: replaced, on 19 September 1980, by section 2(4) of the Wildlife Amendment Act 1980 (1980 No 17).
@@ -2603,7 +2604,7 @@ A person convicted of an offence under [section 40(1)](#DLM277814) (which relate
 
 - (a) [section 17(8)](#DLM277301) (which relates to failing to comply with a written notice in respect of game):
 - (b) [section 19(5)](#DLM277336) (which relates to failing to produce an appointment endorsed on a game licence):
-- (c) [section 22A](#DLM277358) (which relates to acting as a game hunting guide without a licence):
+- (c) section 22A (which relates to acting as a game hunting guide without a licence):
 - (d) [section 23(2A)](#DLM277359) (which relates to the sale of game and game shooting rights).
 
 (3) A person convicted of an offence under any of the provisions listed in subsection (4) is liable,—
@@ -3652,7 +3653,7 @@ see section 1
 
 (2) Except as provided in subsection (3), this Act shall come into force on the day on which it receives the Royal assent.
 
-(3) Sections 6A and 6L of the Conservation Act 1987 (as inserted by section 5 of this Act), sections 26B and 26P of that Act (as inserted by section 17 of this Act ), and sections 36, 38, 41, 42, 74, 112, and 114 of this Act shall come into force on a date to be appointed by the Governor-General by Order in Council.
+(3) Sections 6A and 6L of the Conservation Act 1987 (as inserted by section 5 of this Act), sections 26B and 26P of that Act (as inserted by section 17 of this Act), and sections 36, 38, 41, 42, 74, 112, and 114 of this Act shall come into force on a date to be appointed by the Governor-General by Order in Council.
 
 <details><summary>Amendment history</summary>
 
@@ -3791,13 +3792,15 @@ This is a reprint of the Wildlife Act 1953 that incorporates all the amendments 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Wildlife Amendment Act 2015](../2015/39-wildlife-amendment-act-2015.md#DLM6404942) (2015 No 39)
 
 Conservation (Natural Heritage Protection) Act 2013 (2013 No 89): [Part 4](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425531)
 
