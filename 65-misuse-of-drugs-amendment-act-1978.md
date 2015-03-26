@@ -9,15 +9,13 @@ assent: "1978-10-16"
 
 # Misuse of Drugs Amendment Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/65/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/65/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 26 March 2015
 
 **Assent:** 16 October 1978
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This Act is administered by the Ministry of Health.
 
@@ -132,7 +130,7 @@ This section inserted [s 34A](../1975/116-misuse-of-drugs-act-1975.md#DLM436534)
 
 **Drug dealing offence** means,
 
-- (a) In sections [30](#DLM23690), [34](#DLM24004), [38 to 41](#DLM24018), [43](#DLM24025), [46](#DLM24042), and [47](#DLM24045), any offence against section [12C(1)(a)](../1975/116-misuse-of-drugs-act-1975.md#DLM436404) of the principal Act:
+- (a) In sections [30](#DLM23690), [34](#DLM24004), [38 to 41](#DLM24018), [43](#DLM24025), and [47](#DLM24045), any offence against section [12C(1)(a)](../1975/116-misuse-of-drugs-act-1975.md#DLM436404) of the principal Act:
 - (b) Any offence against section [6](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) of the principal Act—
 
 in relation to a Class A controlled drug or a Class B controlled drug
@@ -260,6 +258,7 @@ in relation to a Class A controlled drug or a Class B controlled drug
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1) **drug dealing offence** paragraph (a): amended, on 26 March 2015, by [section 4](../2015/25-misuse-of-drugs-amendment-act-1978-amendment-act-2015.md#DLM6403839) of the Misuse of Drugs Amendment Act 1978 Amendment Act 2015 (2015 No 25).
 - Subsection (3) was substituted, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27).
 - Subsection (3) was amended, as from 31 October 2003 by section [3(2)](../2003/107-misuse-of-drugs-amendment-act-no-2-2003.md#DLM219987) Misuse of Drugs Amendment Act (No 2) 2003 (2003 No 107) by substituting the expression “section 12” for the words “Sections 12 and 13”.
 
@@ -1463,19 +1462,19 @@ You will not be entitled to appear in Court while you are in detention. However,
 
 This is only a brief summary of your rights. If there is anything you do not understand, talk to the Court lawyer or your own lawyer.
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Misuse of Drugs Amendment Act 1978. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+This is an eprint of the Misuse of Drugs Amendment Act 1978 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+[Misuse of Drugs Amendment Act 1978 Amendment Act 2015](../2015/25-misuse-of-drugs-amendment-act-1978-amendment-act-2015.md#DLM6403833) (2015 No 25)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 334](../2012/24-search-and-surveillance-act-2012.md#DLM2137137)
 
