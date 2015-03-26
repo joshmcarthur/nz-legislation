@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Reserves Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 26 March 2015
 
 **Assent:** 23 December 1977
 
@@ -533,6 +533,14 @@ provided also that, notwithstanding anything in subsection (2) of [section 23](.
 
 (4) Subject to [sections 78](#DLM444920), [82](#DLM444936), [83](#DLM444939), [84](#DLM444940), [89](#DLM444957), [90](#DLM444958), [95](#DLM444984), [105](#DLM445023), and [110](#DLM445038), the purchase price of any land, or any interest in land, or any right of way or other easement, or equality of exchange, or rent for land leased, or the compensation money payable in respect of any land or interest in land acquired or taken as aforesaid shall be paid out of money appropriated by Parliament.
 
+(5) The Minister may, with the prior written agreement of a local authority, declare by notice in the *Gazette* that a reserve, or any part of a reserve,—
+
+- (a) ceases to be vested in and administered by the local authority and instead vests in the Crown; and
+- (b) has such classification under this Act as may be specified in the *Gazette* notice, or be included in any existing reserve under this Act; and
+- (c) be administered in accordance with that classification.
+
+(6) The notice must be registered in the office of the Registrar-General of Land.
+
 1953 No 69 s 15
 
 <details><summary>Amendment history</summary>
@@ -541,6 +549,8 @@ provided also that, notwithstanding anything in subsection (2) of [section 23](.
 - Section 12(1) proviso: amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
 - Section 12(1)(b): amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
 - Section 12(3): amended, on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
+- Section 12(5): inserted, on 26 March 2015, by [section 4](../2015/32-reserves-amendment-act-2015.md#DLM6404708) of the Reserves Amendment Act 2015 (2015 No 32).
+- Section 12(6): inserted, on 26 March 2015, by [section 4](../2015/32-reserves-amendment-act-2015.md#DLM6404708) of the Reserves Amendment Act 2015 (2015 No 32).
 
 </details>
 
@@ -1771,11 +1781,12 @@ comprising or in connection with and for the purposes of any station for the tra
 
 by the granting and lawful exercise of the rights and powers contained in the licence.
 
-(6) This section applies only to reserves vested in an administering body under [section 26](#DLM444650).
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 48A: replaced, on 1 July 1996, by [section 6(1)](../1996/3-reserves-amendment-act-1996.md#DLM373382) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 48A(6): repealed, on 26 March 2015, by [section 5](../2015/32-reserves-amendment-act-2015.md#DLM6404709) of the Reserves Amendment Act 2015 (2015 No 32).
 
 </details>
 
@@ -3629,7 +3640,7 @@ provided that, notwithstanding anything to the contrary in [section 66](https://
 
 (4) Nothing in the foregoing provisions of this section shall apply with respect to any lease over any government purpose reserve for railway purposes, and the appropriate provisions of the New Zealand Railways Corporation Act 1981 shall apply with respect to variations of such leases.
 
-(5) This section applies only to reserves vested in an administering body under [section 26](#DLM444650).
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -3637,7 +3648,7 @@ provided that, notwithstanding anything to the contrary in [section 66](https://
 - Section 114(1): amended, on 1 July 1996, by [section 17(1)(b)](../1996/3-reserves-amendment-act-1996.md#DLM373393) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 114(2): amended, on 1 July 1996, by [section 17(1)(c)](../1996/3-reserves-amendment-act-1996.md#DLM373393) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 114(4): amended, on 1 April 1982, pursuant to [section 120(1)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58277) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
-- Section 114(5): inserted, on 1 July 1996, by [section 17(2)](../1996/3-reserves-amendment-act-1996.md#DLM373393) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 114(5): repealed, on 26 March 2015, by [section 6](../2015/32-reserves-amendment-act-2015.md#DLM6404710) of the Reserves Amendment Act 2015 (2015 No 32).
 
 </details>
 
@@ -3655,7 +3666,7 @@ provided that, notwithstanding anything to the contrary in [section 66](https://
 
 (5) Nothing in the foregoing provisions of this section shall apply with respect to any lease over any government purpose reserve for railway purposes, and the appropriate provisions of the [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005) shall apply with respect to transfers, subleases, and mortgages of such leases.
 
-(6) This section applies only to reserves vested in an administering body under [section 26](#DLM444650).
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -3664,7 +3675,7 @@ provided that, notwithstanding anything to the contrary in [section 66](https://
 - Section 115(3): amended, on 1 July 1996, by [section 18(1)(c)](../1996/3-reserves-amendment-act-1996.md#DLM373394) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 115(4): repealed, on 1 July 1996, by [section 18(1)(d)](../1996/3-reserves-amendment-act-1996.md#DLM373394) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 115(5): amended, on 1 April 1982, pursuant to [section 120(1)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58277) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
-- Section 115(6): inserted, on 1 July 1996, by [section 18(2)](../1996/3-reserves-amendment-act-1996.md#DLM373394) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 115(6): repealed, on 26 March 2015, by [section 7](../2015/32-reserves-amendment-act-2015.md#DLM6404711) of the Reserves Amendment Act 2015 (2015 No 32).
 
 </details>
 
@@ -4196,6 +4207,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Reserves Amendment Act 2015](../2015/32-reserves-amendment-act-2015.md#DLM6404702) (2015 No 32)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
