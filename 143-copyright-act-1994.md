@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 2014
+**Version as at:** 26 March 2015
 
 **Assent:** 15 December 1994
 
@@ -7483,14 +7483,14 @@ The Tribunal constituted by section 30 of the Copyright Act 1962 and known as th
 
 #### 206 Membership of Tribunal
 
-(1) The Tribunal shall consist of a chairperson and 5 other persons.
+(1) The Tribunal consists of a chairperson and at least 2, but not more than 5, other persons.
 
 (2) The chairperson of the Tribunal—
 
 - (a) shall be appointed as chairperson by the Governor-General on the recommendation of the Minister made after consultation with the Minister of Justice; and
 - (b) shall be a barrister or solicitor of the High Court of not less than 7 years' practice, whether or not the barrister or solicitor holds or has held judicial office.
 
-(3) The 5 other persons shall be appointed as members of the Tribunal by the Governor-General on the recommendation of the Minister.
+(3) The other persons shall be appointed as members of the Tribunal by the Governor-General on the recommendation of the Minister.
 
 (4) No person shall be deemed to be employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) by virtue merely of his or her appointment to the Tribunal.
 
@@ -7498,9 +7498,9 @@ The Tribunal constituted by section 30 of the Copyright Act 1962 and known as th
 
 <details><summary>Amendment history</summary>
 
-- Section 206(1): amended, on 1 September 2011, by [section 8(1)](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764374) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
+- Section 206(1): replaced, on 26 March 2015, by [section 4(1)](../2015/11-copyright-amendment-act-2015.md#DLM6402508) of the Copyright Amendment Act 2015 (2015 No 11).
 - Section 206(2)(a): substituted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 206(3): amended, on 1 September 2011, by [section 8(2)](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764374) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
+- Section 206(3): amended, on 26 March 2015, by [section 4(2)](../2015/11-copyright-amendment-act-2015.md#DLM6402508) of the Copyright Amendment Act 2015 (2015 No 11).
 
 </details>
 
@@ -9253,6 +9253,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Copyright Amendment Act 2015](../2015/11-copyright-amendment-act-2015.md#DLM6402502) (2015 No 11)
 
 Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10): [section 38(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md)
 
