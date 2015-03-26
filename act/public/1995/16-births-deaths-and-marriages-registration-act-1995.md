@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 26 March 2015
 
 **Former title:** Births, Deaths, and Marriages Registration Act 1995
 
@@ -19,7 +19,7 @@ assent: "1995-03-31"
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -732,13 +732,16 @@ In [sections 21A](#DLM1805768) and [21B](#DLM1805769),—
 - (b) an eligible person who is younger than 18 years of age but who is or has been in a marriage, in a civil union, or in a de facto relationship:
 - (c) the guardian of an eligible person to whom neither of paragraph (a) or (b) applies.
 
-(2) An application for registration of a name change is made by paying the prescribed fee (if any) and depositing with the Registrar-General—
+(2) A person applying for registration of a name change must—
 
-- (a) a statutory declaration made, in accordance with subsection (3), by an eligible person or the guardian of an eligible person on a form provided by the Registrar-General for the purpose (accompanied by the eligible person’s written consent if the eligible person is 16 years of age or older and the application was made by the eligible person’s guardian); or
-- (b) a deed poll executed before 1 September 1995, evidencing any change in the eligible person’s names; or
-- (c) a copy of a deed poll executed and filed in an office of the High Court before 1 September 1995 and certified by a Registrar of the court in which it was filed.
+- (a) complete the standard form and provide it to the Registrar-General; and
+- (b) pay the prescribed fee (if any); and
+- (c) deposit 1 of the following with the Registrar-General:
+  - (i) a statutory declaration made, in accordance with subsection (3), by an eligible person or the guardian of an eligible person (accompanied by the eligible person’s written consent if the eligible person is 16 years of age or older and the application was made by the eligible person’s guardian); or
+  - (ii) a deed poll executed before 1 September 1995, evidencing any change in the eligible person’s names; or
+  - (iii) a copy of a deed poll executed and filed in an office of the High Court before 1 September 1995 and certified by a Registrar of the court in which it was filed.
 
-(3) The eligible person or the guardian of the eligible person must declare, in the statutory declaration provided under subsection (2)(a),—
+(3) The eligible person or the guardian of the eligible person must declare, in the statutory declaration provided under subsection (2)(c)(i),—
 
 - (a) an intention to abandon (and to adopt some other names instead of) the names most recently included in—
   - (i) the eligible person’s birth information or name change information; or
@@ -749,13 +752,26 @@ In [sections 21A](#DLM1805768) and [21B](#DLM1805769),—
   - (ii) the registration of the eligible person’s birth in another State; or
   - (iii) a record of a name change deposited with a foreign registration authority.
 
-(4) A birth certificate, or some other certificate or evidence, that satisfies the Registrar-General of the date and place of the eligible person’s birth and the status of any other person making the application as the eligible person’s guardian must also be deposited with the Registrar-General if the eligible person’s birth is not registered.
+(3A) The Registrar-General may require a person before whom the statutory declaration referred to in subsection (2)(c)(i) is made—
 
-(5) The Registrar-General must, at the option of the eligible person or the guardian of the eligible person, return or destroy the certificate or evidence deposited under subsection (4).
+- (a) to verify the identity of the eligible person or the guardian of the eligible person, or both, in a manner specified by the Registrar-General; and
+- (b) to state whether he or she is satisfied of the identity of the eligible person or the guardian of the eligible person, or both.
+
+(4) A birth certificate, or some other certificate or evidence, that satisfies the Registrar-General of the date and place of the eligible person’s birth and the status of any other person making the application as the eligible person’s guardian must also be provided to the Registrar-General if the eligible person’s birth is not registered.
+
+(4A) The Registrar-General may require a person applying for registration of a name change to provide, with the standard form referred to in subsection (2)(a) or separately, any means of identification that is reasonably necessary to confirm the identity of the eligible person or the guardian of the eligible person, or both.
+
+(5) The Registrar-General must, at the option of the eligible person or the guardian of the eligible person, return or destroy the certificate or evidence provided under subsection (4) or (4A).
 
 <details><summary>Amendment history</summary>
 
 - Section 21A: inserted, on 24 January 2009, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 21A(2): replaced, on 26 March 2015, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/9-births-deaths-marriages-and-relationships-registration-amendment-act-2015.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015 (2015 No 9).
+- Section 21A(3): amended, on 26 March 2015, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/9-births-deaths-marriages-and-relationships-registration-amendment-act-2015.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015 (2015 No 9).
+- Section 21A(3A): inserted, on 26 March 2015, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/9-births-deaths-marriages-and-relationships-registration-amendment-act-2015.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015 (2015 No 9).
+- Section 21A(4): amended, on 26 March 2015, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/9-births-deaths-marriages-and-relationships-registration-amendment-act-2015.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015 (2015 No 9).
+- Section 21A(4A): inserted, on 26 March 2015, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/9-births-deaths-marriages-and-relationships-registration-amendment-act-2015.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015 (2015 No 9).
+- Section 21A(5): amended, on 26 March 2015, by [section 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/9-births-deaths-marriages-and-relationships-registration-amendment-act-2015.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015 (2015 No 9).
 
 </details>
 
@@ -3223,7 +3239,7 @@ The enactments specified in [Schedule 2](#DLM365014) are hereby repealed.
 <details><summary>Amendment history</summary>
 
 - Schedule 1A: amended, on 5 December 2013, by [section 5](../2013/127-passports-amendment-act-2013.md#DLM5623912) of the Passports Amendment Act 2013 (2013 No 127).
-- Schedule 1A : amended, on 13 June 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Schedule 1A: amended, on 13 June 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Schedule 1A: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Schedule 1A: amended, on 24 January 2009, pursuant to [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -3395,13 +3411,15 @@ This is a reprint of the Births, Deaths, Marriages, and Relationships Registrati
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/9-births-deaths-marriages-and-relationships-registration-amendment-act-2015.md) (2015 No 9)
 
 Passports Amendment Act 2013 (2013 No 127): [section 5](../2013/127-passports-amendment-act-2013.md#DLM5623912)
 
