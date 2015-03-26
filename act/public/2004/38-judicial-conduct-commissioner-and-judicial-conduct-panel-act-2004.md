@@ -9,17 +9,17 @@ assent: "2004-05-19"
 
 # Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/38/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/38/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 26 March 2015
 
 **Assent:** 19 May 2004
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -113,7 +113,7 @@ In this Act, unless the context otherwise requires,—
 - (b) includes a person who holds office as a temporary Judge, temporary Associate Judge, or acting Judge of any of those courts; but
 - (c) does not include a retired Judge or a former Judge
 
-**Judicial Conduct Commissioner**  or **Commissioner**—
+**Judicial Conduct Commissioner** or **Commissioner**—
 
 - (a) means a Judicial Conduct Commissioner appointed under [section 7](#DLM293587); and
 - (b) in [sections 11 to 20](#DLM293592) and [34](#DLM293717), and clauses 7, 9, and 10 of [Schedule 2](#DLM293721), includes a Deputy Judicial Conduct Commissioner appointed under [section 8A](#DLM2840427) and carrying out his or her function under [section 8B](#DLM2840428)
@@ -231,7 +231,8 @@ Judicial Officers Act 1986 s 14 (NSW)
 - (b) complaints of any kind in 1 or more of the following situations:
   - (i) during the absence from office of the Commissioner:
   - (ii) if the Commissioner is incapacitated in a way that affects the carrying out of his or her functions:
-  - (iii) during a vacancy in the office of Commissioner.
+  - (iii) during a vacancy in the office of Commissioner:
+  - (iv) if the Commissioner decides to refer a complaint to the Deputy Commissioner.
 
 (2) In carrying out his or her function in relation to a complaint, the Deputy Commissioner may decide that he or she has a conflict of interest in relation to the complaint.
 
@@ -253,6 +254,7 @@ Judicial Officers Act 1986 s 14 (NSW)
 <details><summary>Amendment history</summary>
 
 - Section 8B: inserted, on 23 March 2010, by [section 7](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216620) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
+- Section 8B(1)(b)(iv): inserted, on 26 March 2015, by [section 4](../2015/16-judicial-conduct-commissioner-and-judicial-conduct-panel-amendment-act-2015.md#DLM6402919) of the Judicial Conduct Commissioner and Judicial Conduct Panel Amendment Act 2015 (2015 No 16).
 
 </details>
 
@@ -274,7 +276,7 @@ Judicial Officers Act 1986 s 14 (NSW)
 
 #### 10 Other provisions relating to Commissioner and Deputy Commissioner
 
-Part 1 of Schedule 2 applies in relation to the Commissioner and the Deputy Commissioner.
+[Part 1](#DLM1806208) of Schedule 2 applies in relation to the Commissioner and the Deputy Commissioner.
 
 <details><summary>Amendment history</summary>
 
@@ -430,7 +432,7 @@ Judicial Officers Act 1986 s 18 (NSW)
 
 #### 16 Commissioner must dismiss complaints that fail to meet required threshold
 
-(1) The Commissioner must dismiss the complaint if he or she is of the opinion that—
+(1) The Commissioner must dismiss the complaint if the Commissioner is of the opinion that—
 
 - (a) the complaint is not within the Commissioner's jurisdiction; or
 - (b) the complaint has no bearing on judicial functions or judicial duties; or
@@ -440,7 +442,7 @@ Judicial Officers Act 1986 s 18 (NSW)
 - (f) the complaint is about a judicial decision, or other judicial function, that is or was subject to a right of appeal or right to apply for judicial review; or
 - (g) the person who is the subject of the complaint is no longer a Judge; or
 - (h) the subject matter of the complaint was considered before the commencement of this section by the Head of Bench or the Judicial Complaints Lay Observer; or
-- (i) he or she has considered or previously considered the subject matter of the complaint, and that subject matter could not, if substantiated, warrant either referral to the Head of Bench under [section 17](#DLM293598) or consideration of the removal of the Judge from office by way of a recommendation under [section 18](#DLM293700).
+- (i) he or she has previously considered the subject matter of the complaint, and the complaint fails to raise any issue of significance that he or she has not previously considered.
 
 (1A) The Commissioner has previously considered the subject matter of the complaint for the purposes of subsection (1)(i) if he or she has exercised his or her power under [section 15A](#DLM2840456) to take no further action in respect of the complaint.
 
@@ -455,7 +457,8 @@ Judicial Officers Act 1986 s 20 (NSW)
 
 <details><summary>Amendment history</summary>
 
-- Section 16(1)(i): substituted, on 23 March 2010, by [section 12(1)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216629) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
+- Section 16(1): amended, on 26 March 2015, by [section 5(1)](../2015/16-judicial-conduct-commissioner-and-judicial-conduct-panel-amendment-act-2015.md#DLM6404200) of the Judicial Conduct Commissioner and Judicial Conduct Panel Amendment Act 2015 (2015 No 16).
+- Section 16(1)(i): replaced, on 26 March 2015, by [section 5(2)](../2015/16-judicial-conduct-commissioner-and-judicial-conduct-panel-amendment-act-2015.md#DLM6404200) of the Judicial Conduct Commissioner and Judicial Conduct Panel Amendment Act 2015 (2015 No 16).
 - Section 16(1A): inserted, on 23 March 2010, by [section 12(2)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216629) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 - Section 16(1B): inserted, on 23 March 2010, by [section 12(2)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216629) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 
@@ -595,7 +598,7 @@ Judicial Officers Act 1986 ss 14, 31 (NSW)
 
 #### 25 Other provisions relating to administration and meetings of Panels
 
-Part 2 of Schedule 2 applies in relation to Judicial Conduct Panels.
+[Part 2](#DLM1806209) of Schedule 2 applies in relation to Judicial Conduct Panels.
 
 <a id="DLM293709"></a>
 
@@ -1055,50 +1058,23 @@ A Judicial Conduct Panel. must cause full and accurate minutes to be kept of the
 
 The Chairperson may call the first meeting of a Judicial Conduct Panel held in relation to a matter in any manner that the Chairperson thinks fit.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Judicial Conduct Commissioner and Judicial Conduct Panel Amendment Act 2015](../2015/16-judicial-conduct-commissioner-and-judicial-conduct-panel-amendment-act-2015.md#DLM6402913) (2015 No 16)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
