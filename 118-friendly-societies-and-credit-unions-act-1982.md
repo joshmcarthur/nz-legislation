@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 26 March 2015
 
 **Assent:** 1 December 1982
 
@@ -297,11 +297,13 @@ The Registrar may from time to time prepare, cause to be circulated, or publish,
 
 #### 10 Annual report
 
-(1) The Registrar shall, as soon after 30 June in every year as is practicable, report to the Minister on the principal matters transacted under or pursuant to this Act during the preceding year.
+<details><summary>Amendment history</summary>
 
-(2) Every report made to the Minister under subsection (1) shall be laid before Parliament as soon as practicable after having been so made.
+- Section 10: repealed, on 26 March 2015, by [section 4](../2015/13-friendly-societies-and-credit-unions-amendment-act-2015.md#DLM6402708) of the Friendly Societies and Credit Unions Amendment Act 2015 (2015 No 13).
 
-1909 No 12 s 9
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM59827"></a>
 
@@ -1948,7 +1950,7 @@ Friendly Societies Act 1974 s 88 (UK)
 (1) Subject to this section, a registered society or branch may terminate or be dissolved in any of the following ways:
 
 - (a) upon the happening of any event declared by the rules to lead to the termination of the society or branch; or
-- (b) by the consent of not less than 75% of the members of the society or banch testified by their signatures to the instrument of dissolution and also, in the case of a branch of a society, with the consent of the central body of the society and in accordance with the society's rules; or
+- (b) by the consent of not less than 75% of the members of the society or branch testified by their signatures to the instrument of dissolution and also, in the case of a branch of a society, with the consent of the central body of the society and in accordance with the society's rules; or
 - (c) by the award of the Registrar under [section 95](#DLM60277).
 
 (2) A society which has branches shall not be dissolved except with the consent of the central body of the society.
@@ -3797,6 +3799,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Friendly Societies and Credit Unions Amendment Act 2015](../2015/13-friendly-societies-and-credit-unions-amendment-act-2015.md#DLM6402702) (2015 No 13)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 64–85](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399)
 
