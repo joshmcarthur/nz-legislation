@@ -9,9 +9,9 @@ assent: "1990-09-07"
 
 # Commodity Levies Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/127-commodity-levies-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/127-commodity-levies-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/127-commodity-levies-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/127/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/127-commodity-levies-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/127-commodity-levies-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/127-commodity-levies-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/127/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 26 March 2015
 
 **Assent:** 7 September 1990
 
@@ -422,41 +422,17 @@ it shall be deemed to have been revoked with the close of 31 December in the yea
 
 the Minister on whose recommendation it was made shall, by notice published in the *Gazette* at least 6 months before the day with the close of which the order may (under subsection (1) or subsection (2)) be deemed to have been revoked, indicate the Minister's intentions with regard to its continuing in force.
 
-2016-01-01
+2017-01-01
 
-[Commodity Levies (Feijoas) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/261-commodity-levies-feijoas-order-2014.md)
+[Wine (Non-grape Wine Levy) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/260-wine-non-grape-wine-levy-order-2015.md)
 
-This order deemed revoked on close of 31 December 2015, unless confirmed prior to that date.
+This order deemed to be revoked with the close of 31 December 2016, unless it has been confirmed by an Act of Parliament passed on or before that day.
 
-2016-01-01
+2017-01-01
 
-[Commodity Levies (Passionfruit) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/271-commodity-levies-passionfruit-order-2014.md)
+[Commodity Levies (Meat) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/307-commodity-levies-meat-order-2015.md)
 
-This order deemed revoked on close of 31 December 2015, unless confirmed prior to that date.
-
-2016-01-01
-
-[Commodity Levies (Wheat Grain) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/272-commodity-levies-wheat-grain-order-2014.md)
-
-This order deemed revoked on close of 31 December 2015, unless confirmed prior to that date.
-
-2016-01-01
-
-[Commodity Levies (Summerfruit) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/278-commodity-levies-summerfruit-order-2014.md)
-
-This order deemed revoked on close of 31 December 2015, unless confirmed prior to that date.
-
-2016-01-01
-
-[Commodity Levies (Milksolids) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/363-commodity-levies-milksolids-order-2014.md)
-
-This order will be deemed to be revoked on close of 31 December 2015 unless confirmed prior to that date
-
-2016-01-01
-
-[Commodity Levies (Non-proprietary and Uncertified Herbage Seeds) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/389-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2014.md)
-
-This order deemed revoked on close of 31 December 2015 unless confirmed prior to that date. (made on 8/12)
+This order deemed revoked on close of 31 December 2016, unless confirmed prior to that date.
 
 <details><summary>Amendment history</summary>
 
@@ -522,6 +498,18 @@ If confirmed, it will be deemed to be revoked at end of 30 November 2020 unless 
 [Commodity Levies (Non-proprietary and Uncertified Herbage Seeds) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/389-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2014.md)
 
 If confirmed, it will be deemed to be revoked at end of 7 December 2020 unless revoked or extended before then. (made on 8/12)
+
+2021-11-09
+
+[Wine (Non-grape Wine Levy) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/260-wine-non-grape-wine-levy-order-2015.md)
+
+If confirmed, it will be deemed to be revoked on the close of 8 November 2021 unless revoked or extended before then (made on 9 Nov)
+
+2021-12-07
+
+[Commodity Levies (Meat) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/307-commodity-levies-meat-order-2015.md)
+
+If confirmed, it will be deemed to be revoked at the end of 6 December 2021 unless revoked or extended before then. (Made date=7 Dec 2015)
 
 <details><summary>Amendment history</summary>
 
@@ -626,7 +614,7 @@ the Minister may appoint any person to conduct an assessment of, and report to t
 
 #### 19 Power of search
 
-(1) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act by a constable or designated person, is satisfied that there are reasonable grounds to believe that there is in any place any document, article, commodity, or thing that is evidence of the commission of an offence against this Act, may by warrant authorise the constable or person to search the place.
+(1) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act by a constable or designated person, is satisfied that there are reasonable grounds to believe that there is in any place any document, article, commodity, or thing that is evidence of the commission of an offence against this Act, may by warrant authorise every constable and designated person to search the place.
 
 (2) Subject to subsection (2A), the provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply.
 
@@ -641,6 +629,7 @@ the Minister may appoint any person to conduct an assessment of, and report to t
 
 <details><summary>Amendment history</summary>
 
+- Section 19(1): amended, on 26 March 2015, by [section 4](../2015/10-commodity-levies-amendment-act-2015.md#DLM6403608) of the Commodity Levies Amendment Act 2015 (2015 No 10).
 - Section 19(1): amended, on 1 October 2012, by [section 211(2)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2136942) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 19(1): amended, on 1 October 2012, by [section 211(2)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2136942) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 19(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -823,6 +812,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Commodity Levies Amendment Act 2015](../2015/10-commodity-levies-amendment-act-2015.md#DLM6403602) (2015 No 10)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
