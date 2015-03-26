@@ -10,7 +10,9 @@ gazetted: "2014-07-10"
 
 # Canterbury Earthquake (Christchurch Replacement District Plan) Order 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/228/en/2014-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/228/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 March 2015
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 7th day of July 2014
 
 Present:<br>The Right Hon John Key presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry for the Environment.
 
 Pursuant to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011, His Excellency the Governor-General makes the following order, acting—
 
@@ -299,6 +307,27 @@ This order comes into force on the day after the date on which the order is made
 - (c) comply with [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011 as if the panel were making a decision under [Schedule 1](../../../act/public/1991/69-resource-management-act-1991.md#DLM240686) of the RMA.
 
 (5) Subclause (1)(d) does not limit subclause (4)(c).
+
+<a id="DLM6435001"></a>
+
+#### 14A Environmental Protection Authority may provide support to hearings panel
+
+(1) The Environmental Protection Authority may provide administrative and technical support to the hearings panel for as long as may reasonably be required, including (without limitation)—
+
+- (a) managing the hearings process by providing an interim hearings manager:
+- (b) providing technical support associated with hosting the hearings panel’s Internet site:
+- (c) administering the payment of fees, expenses, and other amounts payable to members of the hearings panel:
+- (d) administering the payment of fees, expenses, and other amounts payable to the hearings panel’s legal adviser for his or her services to the panel.
+
+(2) All costs incurred by the Environmental Protection Authority under this clause are recoverable from Christchurch City Council as a debt due to the Authority.
+
+(3) The [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md), to the extent that it relates to this order, is to be treated as an environmental Act for the purposes of [section 5](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366820) of the Environmental Protection Authority Act 2011.
+
+<details><summary>Amendment history</summary>
+
+- Clause 14A: inserted (with effect on 1 September 2014), on 26 March 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/55-canterbury-earthquake-christchurch-replacement-district-plan-amendment-order.md) of the Canterbury Earthquake (Christchurch Replacement District Plan) Amendment Order 2015 (LI 2015/55).
+
+</details>
 
 ### How effect to be given to decisions of hearings panel
 
@@ -1145,76 +1174,24 @@ Contact person: \[*name and designation, if applicable*\]
 
 Martin Bell,<br>for Clerk of the Executive Council.
 
-<a id="DLM6191336"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order comes into force on the day after the date on which the order is made and remains in force until the expiry of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md).
-
-The order modifies the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) (the **RMA**) to provide a streamlined process for the review of the existing Christchurch district plans (the Christchurch City Plan and the Banks Peninsula District Plan) and for the preparation of a comprehensive replacement district plan for the Christchurch district. The council must review the existing district plans and prepare 1 or more proposals for the replacement district plan.
-
-The proposals must be publicly notified, and any person may make a submission on a notified proposal.
-
-A hearings panel, appointed by the Minister for the Environment and the Minister for Canterbury Earthquake Recovery, in consultation with the Christchurch City Council, will conduct a hearing into any submissions and decide whether to make any changes to a proposal.
-
-The hearings panel's decisions can be appealed to the High Court, but only on points of law.
-
-Subject to any appeals, a proposal as amended by the hearings panel must be made operative as a district plan under the RMA.
-
-The modifications to the RMA made by this order do not affect the text of the RMA, but require that Act to be read as if it had been amended in the manner indicated by this order.
-
-*[Clauses 1](#DLM6190849), [2](#DLM6190851), and [3](#DLM6190436)* are the Title, Commencement, and Interpretation clauses respectively. The Interpretation clause contains definitions of key terms, including the terms Christchurch district, the area covered by the order, existing district plans, and replacement district plan.
-
-*[Clause 4](#DLM6189942)* specifies the ways in which the application of the RMA is modified for the purposes of the order; *[clause 5](#DLM6190439)* provides for the application of the RMA to the functions and powers carried out and exercised under this order unless modified by the order.
-
-### Review and replacement of existing district plans
-
-*[Clause 6](#DLM6189912)* requires the council to review the existing district plans and develop proposals for the replacement district plan, identifying the parts of the existing district plans that are to be replaced. In undertaking these functions, the council must have particular regard to the statement of expectations (*[Schedule 4](#DLM6189907)*). The first of the new proposals must be notified within 37 working days of the order coming into force (*[clause 6(4)(a)](#DLM6190477)*). *Clause 6(5)* validates any functions undertaken under *subclause (1)* before the order comes into force, provided *subclause (2)* has been complied with (*see [clause 3(2)](#DLM6189945) of Schedule 1*) and all other proposals required for the replacement plan must be notified in time for their final approval by 9 March 2016. *[Clause 7](#DLM6190441)* provides for the application of *[Schedule 1](#DLM6189940)*.
-
-### Hearings panel
-
-*[Clauses 8 to 11](#DLM6189901)* make provision for the appointment, functions and powers of the hearings panel, including the chairperson, the Honourable Sir John Hansen, and provide for the application of *[Schedule 2](#DLM6189962)*. The panel must complete all its obligations not later than 9 March 2016.
-
-### Jurisdiction of hearings panel
-
-*[Clauses 12 to 14](#DLM6189958)* provide for hearings to be held and for the decision-making process of the hearings panel, including having particular regard to the statement of expectations.
-
-### How effect to be given to decisions of hearings panel
-
-*[Clauses 15 to 17](#DLM6190864)* provide for the approval of decisions of the hearings panel, and how these decisions become operative.
-
-### Objections and appeals
-
-*[Clause 18](#DLM6190807)* provides a right of objection in relation to certain decisions of the hearings panel and *[clause 19](#DLM6189997)* sets out the rights of appeal. These are limited to a right of appeal on questions of law to the High Court for the Ministers, the council, and submitters (in relation to the matter of the submission only).
-
-### Requests for changes to existing district plans or replacement district plan
-
-*[Clauses 20 to 22](#DLM6190413)* relate to requests for changes or withdrawal of a request.
-
-### Administrative matter
-
-*[Clause 23](#DLM6190490)* provides a power for the council to recover costs incurred in carrying out its functions under the order.
-
-### Application of Local Government Official Information and Meetings Act 1987
-
-*[Clause 24](#DLM6190812)* applies the [Local Government Official Information and Meetings Act 1987](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), with the necessary modifications, to the hearings panel as if it were a board of inquiry conducting a hearing under the RMA.
-
-### Schedules
-
-*[Schedule 1](#DLM6189940)* sets out the process to be followed in reviewing the existing district plans and preparing the replacement district plan, including the public notification of a proposal, and the submission and hearing process by the hearings panel.
-
-*[Schedule 2](#DLM6189962)* provides further detail on the appointment of members of the hearings panel, funding of the panel, and a limitation on the liability of its members. The powers of the chairperson include the power to split the hearings panel for the purpose of concurrent hearings, including pre-hearings.
-
-*[Schedule 3](#DLM6189964)* sets out further provisions relating to the functions and powers of the hearings panel.
-
-*[Schedule 4](#DLM6189907)* is the statement of expectations of the Minister for Canterbury Earthquake Recovery and the Minister for the Environment in respect of the replacement district plan. The statement is a mandatory relevant consideration; decision makers under *[clauses 6](#DLM6189912) and [14](#DLM6190449)* of this order must have particular regard to it.
-
-*[Schedule 5](#DLM6190465)* provides the form to be used under *[clause 5](#DLM6189927) of Schedule 1*.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 10 July 2014.
 
-This order is administered by the Ministry for the Environment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Canterbury Earthquake (Christchurch Replacement District Plan) Order 2014 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Canterbury Earthquake (Christchurch Replacement District Plan) Amendment Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/55-canterbury-earthquake-christchurch-replacement-district-plan-amendment-order.md) (LI 2015/55)
