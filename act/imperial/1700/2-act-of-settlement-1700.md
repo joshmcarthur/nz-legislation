@@ -9,17 +9,17 @@ assent: "1754-01-01"
 
 # Act of Settlement 1700
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1700/2-act-of-settlement-1700.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/imperial/1700/2-act-of-settlement-1700.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/imperial/1700/2-act-of-settlement-1700.md) · [Official version](https://www.legislation.govt.nz/act/imperial/1700/2/en/1989-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1700/2-act-of-settlement-1700.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/imperial/1700/2-act-of-settlement-1700.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/imperial/1700/2-act-of-settlement-1700.md) · [Official version](https://www.legislation.govt.nz/act/imperial/1700/2/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 1989
+**Version as at:** 26 March 2015
 
 **Assent:** 12 June 1701
 
 **Commencement:** 12 June 1701
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 An Act for the further limitation of the Crown, and better securing the rights and liberties of the subject
 
@@ -28,6 +28,12 @@ An Act for the further limitation of the Crown, and better securing the rights a
 ## Preamble
 
 Whereas in the first year of the reign of Your Majesty, and of our late Most Gracious Sovereign Lady Queen Mary (of blessed memory), an Act of Parliament was made, intituled “An Act for declaring the Rights and Liberties of the Subject, and for settling the Succession of the Crown”, wherein it was (amongst other things) enacted, established, and declared, that the Crown and regal government of the kingdoms of England, France, and Ireland, and the dominions thereunto belonging, should be and continue to Your Majesty and the said late Queen, during the joint lives of Your Majesty and the said Queen, and to the survivor: And that, after the decease of Your Majesty and of the said Queen, the said Crown and regal government should be and remain to the heirs of the body of the said late Queen; and, for default of such issue, to Her Royal Highness the Princess Anne of Denmark, and the heirs of her body; and, for default of such issue, to the heirs of the body of Your Majesty; And it was thereby further enacted that all and every person and persons that then were or afterwards should be reconciled to, or shall hold communion with, the See or Church of Rome, or should profess the Popish religion, or marry a Papist, should be excluded, and are by that Act made for ever incapable to inherit, possess, or enjoy the Crown and government of this realm and Ireland, and the dominions thereunto belonging, or any part of the same, or to have, use, or exercise any regal power, authority, or jurisdiction within the same: And in all and every such case and cases the people of these realms shall be and are thereby absolved of their allegiance: And that the said Crown and government shall from time to time descend to and be enjoyed by such person or persons, being Protestants, as should have inherited and enjoyed the same in case the said person or persons, so reconciled, holding communion, professing, or marrying as aforesaid, were naturally dead: After the making of which Statute, and the settlement therein contained, Your Majesty's good subjects who were restored to the full and free possession and enjoyment of their religion, rights, and liberties, by the providence of God giving success to Your Majesty's just undertakings and unwearied endeavours for that purpose, had no greater temporal felicity to hope or wish for than to see a royal progeny descending from Your Majesty, to whom (under God) they owe their tranquillity, and whose ancestors have for many years been principal asserters of the Reformed religion and the liberties of Europe, and from our said Most Gracious Sovereign Lady, whose memory will always be precious to the subjects of these realms: And it having since pleased Almighty God to take away our said Sovereign Lady, and also the most hopeful Prince William Duke of Gloucester (the only surviving issue of Her Royal Highness the Princess Anne of Denmark), to the unspeakable grief and sorrow of Your Majesty and your said good subjects, who, under such losses being sensibly put in mind that it stands wholly in the pleasure of Almighty God to prolong the lives of Your Majesty and of Her Royal Highness, and to grant to Your Majesty, or to Her Royal Highness, such issue as may be inheritable to the Crown and regal government aforesaid, by the respective limitations in the said recited Act contained, do constantly implore the Divine mercy for those blessings: And Your Majesty's said subjects having daily experience of your royal care and concern for the present and future welfare of these kingdoms, and particularly recommending from your Throne a further provision to be made for the succession of the Crown in the Protestant line, for the happiness of the nation and the security of our religion; and it being absolutely necessary, for the safety, peace, and quiet of this realm, to obviate all doubts and contentions in the same by reason of any pretended title to the Crown, and to maintain a certainty in the succession thereof, to which your subjects may safely have recourse for their protection, in case the limitations in the said recited Act should determine.
+
+<details><summary>Amendment history</summary>
+
+- Preamble: this Act continues to be part of the laws of New Zealand, but as if it had been amended by deleting from this Preamble “or marry a Papist” and “or marrying”, at 1 pm on 26 March 2015, by [section 11(a)](../../public/2013/149-royal-succession-act-2013.md#DLM5025823) of the Royal Succession Act 2013 (2013 No 149).
+
+</details>
 
 <a id="DLM11137"></a>
 
@@ -43,6 +49,7 @@ Provided always that all and every person and persons, who shall or may take or 
 
 <details><summary>Amendment history</summary>
 
+- Section 2: this Act continues to be part of the laws of New Zealand, but as if it had been amended by deleting from this section “or shall marry a Papist”, at 1 pm on 26 March 2015, by [section 11(b)](../../public/2013/149-royal-succession-act-2013.md#DLM5025823) of the Royal Succession Act 2013 (2013 No 149).
 - Section 2: amended, on 3 August 1910, by [section 1](../1910/29-accession-declaration-act-1910.md#DLM12654) of the Accession Declaration Act 1910 (1910 10 Edw 7 and 1 Geo 5, c 29 (Imp)).
 
 </details>
@@ -73,50 +80,23 @@ Be it enacted by the King's Most Excellent Majesty, by and with the advice and c
 
 *\[Repealed\]*
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Act of Settlement 1700. The reprint incorporates all the amendments to the Act as at 1 January 1989, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Act of Settlement 1700 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Royal Succession Act 2013 (2013 No 149): [section 11](../../public/2013/149-royal-succession-act-2013.md#DLM5025823)
 
 Imperial Laws Application Act 1988 (1988 No 112): [section 4(1)](../../public/1988/112-imperial-laws-application-act-1988.md#DLM135086)
 
