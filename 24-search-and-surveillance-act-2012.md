@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2014
+**Version as at:** 26 March 2015
 
 **Assent:** 5 April 2012
 
@@ -6756,7 +6756,8 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 | [International War Crimes Tribunals Act 1995](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) | [48(1)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365929) | Constable who is of or above the level of inspector may obtain and execute warrant to search for evidence of suspected offence for which person has been arrested under [section 7](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365058) of International War Crimes Tribunals Act 1995 or for any thing in respect of which such offence has been, or is suspected of having been, committed | [Subparts 1 to 5](#DLM2136771) and [7 to 10](#DLM2136877) and also [sections 161](#DLM2136874) and [162](#DLM2136875) |
 |  | [48(2)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365929) | Constable, authorised by Attorney-General, may obtain and execute warrant to search for evidence of suspected offence that war crimes tribunal has jurisdiction to try, and for any thing in respect of which such offence has been, or is suspected of having been, committed | [Subparts 1 to 5](#DLM2136771) and [7 to 10](#DLM2136877) and also [sections 161](#DLM2136874) and [162](#DLM2136875) |
 |  | [55(5) and (6)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365942) | Any thing seized may be retained in certain circumstances, but must otherwise be returned to person from whom it was seized (subject to [sections 154](#DLM2136866) and [155](#DLM2136867) of Search and Surveillance Act 2012) | [Sections 154](#DLM2136866) and [155](#DLM2136867) |
-| [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) | [119(1) and (2)](../1998/110-land-transport-act-1998.md#DLM435114) | Enforcement officer may enter any premises if he or she is in fresh pursuit of driver suspected of committing certain offences against [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or of driver who has failed to provide certain information | All (except [subpart 3](#DLM2136781)) |
+| [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) | [79V](../1998/110-land-transport-act-1998.md#DLM3820309) | Constable may obtain and execute a search warrant to search for evidence of offence against [section 79T](../1998/110-land-transport-act-1998.md#DLM434881)or [79U](../1998/110-land-transport-act-1998.md#DLM434882) of Land Transport Act 1998 | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
+|  | [119(1) and (2)](../1998/110-land-transport-act-1998.md#DLM435114) | Enforcement officer may enter any premises if he or she is in fresh pursuit of driver suspected of committing certain offences against [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or of driver who has failed to provide certain information | All (except [subpart 3](#DLM2136781)) |
 |  | [119(3)](../1998/110-land-transport-act-1998.md#DLM435114) | Enforcement officer may enter premises without warrant, in exigent circumstances, to seize and impound vehicle liable to impoundment under various provisions of [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) | All (except [subpart 3](#DLM2136781)) |
 |  | [119(5)](../1998/110-land-transport-act-1998.md#DLM435114) | Enforcement officer may obtain and execute warrant to enter premises and seize and impound vehicle liable to impoundment under various provisions of [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) | All |
 | [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) | [165](../2002/84-local-government-act-2002.md#DLM173427) | Enforcement officer may obtain and execute warrant to enter private land involved in commission of offence and seize and impound property | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
@@ -6824,6 +6825,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 26 March 2015, by [section 8(2)](../2015/17-land-transport-amendment-act-2015.md#DLM6402936) of the Land Transport Amendment Act 2015 (2015 No 17).
 - Schedule: amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Schedule: amended, on 1 May 2014, by [section 92(2)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Schedule: amended, on 23 April 2014, by [section 16](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040526) of the Road User Charges Amendment Act 2014 (2014 No 23).
@@ -6850,6 +6852,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport Amendment Act 2015 (2015 No 17): [section 8](../2015/17-land-transport-amendment-act-2015.md#DLM6402936)
 
 New Zealand Security Intelligence Service Amendment Act 2014 (2014 No 73): [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/73-new-zealand-security-intelligence-service-amendment-act-2014.md)
 
