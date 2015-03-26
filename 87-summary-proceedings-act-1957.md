@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2014
+**Version as at:** 26 March 2015
 
 **Assent:** 24 October 1957
 
@@ -778,7 +778,7 @@ provided that a District Court Judge or Justice or Community Magistrate or the R
 
 (2) For the purposes of paragraph (b) of subsection (1) the expression **member of his family** means the defendant's father, mother, wife, husband, civil union partner, de facto partner, child, brother, sister, half brother, or half sister.
 
-(3) Where service is effected in accordance with paragraph (c) or paragraph (d) of subsection (1), then, unless the contrary is shown, service shall be deemed to have been effected on the person to whom the letter is addressed at the time when the letter would have been delivered in the ordinary course of post, and in proving service it shall be sufficient to prove that the letter was properly addressed and posted.
+(3) Where service is effected in accordance with paragraph (c) or paragraph (d) of subsection (1), then, unless the contrary is shown, service shall be deemed to have been effected on the person to whom the letter is addressed on the 6th working day after the day on which the letter was posted, and in proving service it shall be sufficient to prove that the letter was properly addressed and posted.
 
 1927 No 37 ss 262, 264
 
@@ -794,6 +794,7 @@ provided that a District Court Judge or Justice or Community Magistrate or the R
 - Section 24(1A): inserted, on 18 October 2002, by [section 30](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157111) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 24(2): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 24(3): replaced, on 1 January 1969, by section 2(2) of the Summary Proceedings Amendment Act 1968 (1968 No 108).
+- Section 24(3): amended, on 26 March 2015, by [section 4](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6404902) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
 - Section 24(3): amended, on 1 April 1985, by section 3(2) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
 
 </details>
@@ -1852,11 +1853,12 @@ Where a document is served on any person who is a Maori within the meaning of Te
 
 (4) The Registrar must be satisfied of the matters referred to in subsection (3) on the basis of documentary evidence of a kind approved by the Registrar.
 
-(5) In this section, **owner liability offence** means an offence referred to in [section 41A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962 or [section 133](../1998/110-land-transport-act-1998.md#DLM435145) of the Land Transport Act 1998.
+(5) In this section, **owner liability offence** means an offence referred to in [section 133](../1998/110-land-transport-act-1998.md#DLM435145) or [133A](../1998/110-land-transport-act-1998.md#DLM3820350) of the Land Transport Act 1998.
 
 <details><summary>Amendment history</summary>
 
 - Section 78C: inserted, on 1 August 2012, by [section 9](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557957) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78C(5): amended, on 26 March 2015, by [section 5](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6404903) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
 
 </details>
 
@@ -1960,7 +1962,7 @@ Where a document is served on any person who is a Maori within the meaning of Te
 
 **traffic offence** means—
 
-- (a) any offence against the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) or against any regulation, rule, or bylaw made under any of those Acts:
+- (a) any offence against the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) or against any regulation, rule, or bylaw made under any of those Acts:
 - (b) any offence against any regulation, rule, or bylaw made under any other Act if the offence relates to the use of motor vehicles or parking places or transport stations
 
 **use**, in relation to a motor vehicle, includes driving, drawing, towing, or propelling by means of another vehicle, and permitting to be on any road
@@ -1987,6 +1989,7 @@ Where a document is served on any person who is a Maori within the meaning of Te
 <details><summary>Amendment history</summary>
 
 - Section 79: replaced, on 13 February 2012, by [section 10](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557960) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 79(1) **traffic offence** paragraph (a): amended, on 26 March 2015, by [section 6](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6404904) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
 
 </details>
 
@@ -3002,9 +3005,9 @@ If a defendant is arrested under a warrant for arrest issued for the purpose of 
 
 <a id="DLM4290130"></a>
 
-#### 88AE Powers of District Court Judge or Community Magistrate after considering report of Registrar under section 88AD
+#### 88AE Powers of District Court Judge or Community Magistrate after considering report of Registrar under section 88(2)(b) or 88AD(2)(c)
 
-(1) After considering the report of the Registrar prepared under [section 88AD](#DLM4290129) and the defendant's financial position (whether determined from a declaration of financial capacity prepared by the defendant or from other sources), a District Court Judge or Community Magistrate may—
+(1) After considering the report of the Registrar prepared under section [88(2)(b)](#DLM312264) or [88AD(2)(c)](#DLM4290129) and the defendant's financial position (whether determined from a declaration of financial capacity prepared by the defendant or from other sources), a District Court Judge or Community Magistrate may—
 
 - (a) refer the matter to the Registrar with a direction that 1 or more of the enforcement actions referred to in [section 87(2)](#DLM312228), as specified in the direction, be invoked; or
 - (b) subject to [section 106E](#DLM312642), direct that a warrant of commitment in the prescribed form be issued; or
@@ -3036,6 +3039,8 @@ If a defendant is arrested under a warrant for arrest issued for the purpose of 
 <details><summary>Amendment history</summary>
 
 - Section 88AE: inserted, on 13 February 2012, by [section 25](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556280) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 88AE heading: amended, on 26 March 2015, by [section 7(1)](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6404906) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
+- Section 88AE(1): amended, on 26 March 2015, by [section 7(2)](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6404906) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
 - Section 88AE(3): amended, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 
 </details>
@@ -3328,11 +3333,12 @@ A warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [section 
   - (i) the query subject has consented to the submission of a fine status query that includes the identifying particulars of the query subject, and to the disclosure of any resulting fine status response to the recognised user and, if the recognised user is a credit reporter, also to any subscriber on whose behalf the fine status response is sought; and
   - (ii) if the fine status query is sent by a credit reporter, the credit reporter is acting on a request by a subscriber.
 
-(2) A recognised user who sends a fine status query must keep, for the period specified by regulations made under [section 92I](#DLM3912964), a record evidencing the consent given by the query subject for the purpose of the fine status query.
+(2) A recognised user who sends a fine status query must keep, for the period specified by regulations made under [section 92I](#DLM3912964), a record evidencing the assurance of the consent given by the query subject for the purpose of the fine status query.
 
 <details><summary>Amendment history</summary>
 
 - Section 92D: inserted, on 13 February 2012, by [section 31](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558636) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 92D(2): amended, on 26 March 2015, by [section 8](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6404907) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
 
 </details>
 
@@ -3440,7 +3446,7 @@ A warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [section 
 - (k) prescribing the period for which fine status responses may be retained or used by recognised users and subscribers, and requiring the destruction of those responses on the expiry of specified periods:
 - (l) providing for the manner and timing of audits conducted under [section 92H](#DLM4294460), and for the delivery of audit reports to the Privacy Commissioner and any other persons specified in the regulations:
 - (m) prescribing, for audit purposes, the kinds of records that recognised users must keep in respect of fine status queries and fine status responses, and the manner in which, and the duration for which, those records must be kept:
-- (n) providing for a person's status as a recognised user to be terminated by the Minister for Courts in specified circumstances, even though that person comes within the definition of that term in [section 92A](#DLM4294431):
+- (n) providing for an agency's status as a recognised user to be terminated by the Minister for Courts in specified circumstances, even though that agency comes within the definition of that term in [section 92A](#DLM4294431):
 - (o) prescribing the fees that are payable in respect of access codes allocated by the chief executive, fine status queries, or fine status responses.
 
 (2) Before the Minister for Courts recommends the making of regulations under subsection (1), the Minister must—
@@ -3455,6 +3461,8 @@ A warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [section 
 <details><summary>Amendment history</summary>
 
 - Section 92I: inserted, on 23 July 2011, by [section 31](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558636) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 92I(1)(n): amended, on 26 March 2015, by [section 9(a)](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6404908) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
+- Section 92I(1)(n): amended, on 26 March 2015, by [section 9(b)](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6404908) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
 
 </details>
 
@@ -3950,7 +3958,7 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 
 - (a) the proceeds of the sale of the property must be applied in payment to the lessor of the amount to which the lessor would, but for the sale, have been entitled under the lease; and
 - (b) the proceeds of the sale of the property must be applied in the manner and order of priority set out in [section 100R](#DLM2603845), except that,—
-  - (i) in the case of a lease for a term of less than 1 year, those proceeds must be applied for the payment to the lessor described in paragraph (a) after they are applied for the payments described in [section 100R(1)(a) and (b)](#DLM2603845), but before they are applied for the remainder of the payments described in section 100R(1)(c) to (j); and
+  - (i) in the case of a lease for a term of 1 year or less, those proceeds must be applied for the payment to the lessor described in paragraph (a) after they are applied for the payments described in [section 100R(1)(a) and (b)](#DLM2603845), but before they are applied for the remainder of the payments described in section 100R(1)(c) to (j); and
   - (ii) in the case of a lease for a term of more than 1 year, those proceeds must be applied for the payment to the lessor described in paragraph (a) as if they were payments described in [section 100R(1)(c)](#DLM2603845), and section 100R(2) applied.
 
 (6) On the release of the proceeds of the sale of the property to the lessor, the lease is cancelled.
@@ -3958,6 +3966,7 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 <details><summary>Amendment history</summary>
 
 - Section 100I: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100I(5)(b)(i): amended, on 26 March 2015, by [section 10](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6404909) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
 
 </details>
 
@@ -7560,6 +7569,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Summary Proceedings Amendment Act 2015](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6403896) (2015 No 35)
 
 Fair Trading Amendment Act 2013 (2013 No 143): [section 30](../2013/143-fair-trading-amendment-act-2013.md#DLM4777839)
 
