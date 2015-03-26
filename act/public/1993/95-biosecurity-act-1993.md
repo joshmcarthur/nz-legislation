@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2015-02-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 July 2014
+**Version as at:** 26 March 2015
 
 **Assent:** 26 August 1993
 
@@ -1602,7 +1602,7 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 (1) A craft risk management standard specifies requirements to be met for the effective management of risks that—
 
-- (a) are associated with the entry of craft into New Zealand territory; and
+- (a) are associated with the entry of craft into New Zealand territory or the arrival of craft in the EEZ; and
 - (b) are not already covered by, or are not suitable to be covered by, an import health standard.
 
 (2) A craft risk management standard—
@@ -1638,6 +1638,7 @@ and every person disembarking from the craft shall, on request by an inspector, 
 <details><summary>Amendment history</summary>
 
 - Section 24E: inserted, on 18 September 2012, by [section 20](../2012/73-biosecurity-law-reform-act-2012.md#DLM3774813) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 24E(1)(a): amended, on 26 March 2015, by [section 4](../2015/8-biosecurity-amendment-act-2015.md#DLM6403208) of the Biosecurity Amendment Act 2015 (2015 No 8).
 
 </details>
 
@@ -6767,7 +6768,7 @@ may search the person, and take possession of any uncleared risk goods or unauth
 
 #### 110 Warrant to inspect dwellinghouse, marae, etc
 
-(1) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may, on an application made in the manner provided by [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act by an inspector or authorised person, issue a warrant authorising the inspector or authorised person to enter and inspect the dwellinghouse, marae, or building associated with a marae specified in the application.
+(1) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may, on an application made in the manner provided by [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act by an inspector or authorised person, issue a warrant authorising every inspector and authorised person to enter and inspect the dwellinghouse, marae, or building associated with a marae specified in the application.
 
 (2) Such a warrant may be issued only if the issuing officer is satisfied that there is reasonable ground for believing that—
 
@@ -6776,7 +6777,7 @@ may search the person, and take possession of any uncleared risk goods or unauth
 
 (3) Such a warrant—
 
-- (a) authorises the inspector or authorised person to enter and inspect the place concerned on 1 occasion within 14 days of the issue of the warrant; and
+- (a) authorises every inspector and authorised person to enter and inspect the place concerned on 1 occasion within 14 days of the issue of the warrant; and
 - (b) may be unconditional or subject to conditions.
 
 (4) The provisions of [subparts 1](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781), [7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877), [9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888), and [10](../2012/24-search-and-surveillance-act-2012.md#DLM2136896) of Part 4 of the Search and Surveillance Act 2012 apply.
@@ -6785,7 +6786,9 @@ may search the person, and take possession of any uncleared risk goods or unauth
 
 - Section 110: replaced, on 8 July 2003, by [section 17](../2003/38-biosecurity-amendment-act-2003.md#DLM199749) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 110(1): replaced, on 1 October 2012, by [section 203(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136929) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 110(1): amended, on 26 March 2015, by [section 5(1)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403209) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 110(2): amended, on 1 October 2012, by [section 203(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136929) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 110(3)(a): amended, on 26 March 2015, by [section 5(2)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403209) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 110(4): inserted, on 1 October 2012, by [section 203(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136929) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
@@ -7257,7 +7260,7 @@ An inspector may by notice in writing direct that any risk goods specified in th
 
 #### 126 Inspection of and intervention in transitional facilities and containment facilities
 
-(1) An inspector authorised in writing by the Director-General may at any reasonable time enter a transitional facility or a containment facility for the purpose of confirming that the facility complies with the standards set in accordance with [section 39](#DLM315329) or [section 11(1)(fc)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383104) of the Hazardous Substances and New Organisms Act 1996 or that the operator is approved as the facility operator for that facility, and the provisions of [section 112](#DLM316304) apply to any such entry.
+(1) An inspector authorised in writing by the Director-General may at any reasonable time enter a transitional facility or a containment facility for the purpose of confirming that the facility complies with the standards set in accordance with [section 39](#DLM315329)or [section 11(1)(fc)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383104) of the Hazardous Substances and New Organisms Act 1996 or that the operator is approved as the facility operator for that facility, and the provisions of [section 112](#DLM316304) apply to any such entry.
 
 (2) An inspector may exercise a power described in subsection (3) if (and only if) the inspector has reasonable grounds to suspect that—
 
@@ -7643,6 +7646,12 @@ it shall be deemed to have been revoked with the close of 30 June in that next y
 
 it shall be deemed to have been revoked with the close of 31 December in the year after the year in which it was made, unless it has been confirmed by an Act of Parliament passed on or before that day.
 
+2016-07-01
+
+[Biosecurity (System Entry Levy) Amendment Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md)
+
+This order deemed revoked on the close of 30 June 2016 unless confirmed prior to that date
+
 <details><summary>Amendment history</summary>
 
 - Section 138(1)(b): amended, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
@@ -7895,7 +7904,7 @@ Every order under [section 137](#DLM316373) shall provide for—
 
 (5) The information in the database may come from any source, such as—
 
-- (a) information in the public domain:
+- (a) information that is publicly available, as defined in [section 142C(7)](#DLM4759405):
 - (b) information provided voluntarily for inclusion in the database by a person to whom the information relates or by the person's agent:
 - (c) information provided or made available to the Director-General or the Ministry under this Act or any other enactment.
 
@@ -7904,6 +7913,7 @@ Every order under [section 137](#DLM316373) shall provide for—
 <details><summary>Amendment history</summary>
 
 - Section 142A: inserted, on 18 September 2012, by [section 59](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388430) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 142A(5)(a): amended, on 26 March 2015, by [section 6](../2015/8-biosecurity-amendment-act-2015.md#DLM6403210) of the Biosecurity Amendment Act 2015 (2015 No 8).
 
 </details>
 
@@ -7937,29 +7947,35 @@ Every order under [section 137](#DLM316373) shall provide for—
 
 #### 142C Access, use, or disclosure
 
-**Public domain**
+**Publicly available information**
 
-(1) For information in the biosecurity database that comes from the public domain, the Director-General may—
+(1) For information in the biosecurity database that is publicly available, the Director-General may—
 
 - (a) access, use, or disclose it for any lawful purpose:
 - (b) authorise other persons to access and use it for any lawful purpose.
 
-**Other sources**
+**Information that is not publicly available**
 
-(2) For information in the biosecurity database that comes from any other source, the only rights that the Director-General has are—
+(2) For information in the biosecurity database that is not publicly available, the only rights that the Director-General has are—
 
 - (a) to access, use, or disclose it for the purposes of this Act:
 - (b) to authorise other persons to access and use it for the purposes of this Act:
 - (c) to access, use, or disclose it as required by any other enactment, except the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784):
 - (d) to authorise other persons to access and use it as required by any other enactment, except the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784):
 - (e) to access, use, or disclose it in accordance with a permission of a kind described in subsection (4) or (5):
-- (f) to authorise other persons to access and use it in accordance with a permission of a kind described in subsection (4) or (5).
+- (f) to authorise other persons to access and use it in accordance with a permission of a kind described in subsection (4) or (5):
+- (g) to access, use, or disclose it for statistical or research purposes, provided that the information accessed, used, or disclosed—
+  - (i) does not identify any person; and
+  - (ii) is not published in any form that could reasonably be expected to identify any person:
+- (h) to authorise other persons to access and use it for statistical or research purposes, provided that the information used—
+  - (i) does not identify any person; and
+  - (ii) is not published in any form that could reasonably be expected to identify any person.
 
 (3) The references to the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) (**OIA**) in subsection (2)(c) and (d) mean that the OIA cannot be used to access information in the biosecurity database, whether or not the OIA can be used to access the same information from another source.
 
-(4) For information in the biosecurity database that comes from any other source, the person to whom the information relates or the person's agent may give written permission for access to it and use and disclosure of it for a purpose specified in the permission.
+(4) For information in the biosecurity database that is not publicly available, the person to whom the information relates or the person's agent may give written permission for access to it and use and disclosure of it for a purpose specified in the permission.
 
-(5) For information in the biosecurity database that comes from any other source, the person to whom the information relates or the person's agent may give an oral permission to which the following apply:
+(5) For information in the biosecurity database that is not publicly available, the person to whom the information relates or the person's agent may give an oral permission to which the following apply:
 
 - (a) it must be for 1 or all of access to the information, use of the information, or disclosure of the information; and
 - (b) it must state the purpose for which the person permits the access, use, or disclosure; and
@@ -7978,9 +7994,26 @@ Every order under [section 137](#DLM316373) shall provide for—
   - (iii) an enactment containing a provision under which the Director-General has made an agreement allowing a person access to, use of, or disclosure of information in the biosecurity database; and
 - (b) ensure that the register is available on an Internet site maintained by or on behalf of the Ministry.
 
+**Meaning of publicly available**
+
+(7) In this section and [section 142A(5)(a)](#DLM4759403), information that is **publicly available** means information that—
+
+- (a) comes directly or indirectly from a source that is, or was at the time of collection, available to the public; or
+- (b) the Director-General believes on reasonable grounds is available to the public.
+
 <details><summary>Amendment history</summary>
 
 - Section 142C: inserted, on 18 September 2012, by [section 59](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388430) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 142C(1) heading: replaced, on 26 March 2015, by [section 7(1)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403211) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(1): amended, on 26 March 2015, by [section 7(2)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403211) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(2) heading: replaced, on 26 March 2015, by [section 7(3)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403211) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(2): amended, on 26 March 2015, by [section 7(4)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403211) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(2)(g): inserted, on 26 March 2015, by [section 7(5)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403211) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(2)(h): inserted, on 26 March 2015, by [section 7(5)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403211) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(4): amended, on 26 March 2015, by [section 7(4)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403211) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(5): amended, on 26 March 2015, by [section 7(4)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403211) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(7) heading: inserted, on 26 March 2015, by [section 7(6)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403211) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(7): inserted, on 26 March 2015, by [section 7(6)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403211) of the Biosecurity Amendment Act 2015 (2015 No 8).
 
 </details>
 
@@ -9723,12 +9756,16 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
   - (i) a chief technical officer appointed under [section 101(2)](#DLM316050); or
   - (ii) a deputy chief technical officer appointed under [section 102](#DLM316055):
 - (d) a certificate purporting to be signed by a chief technical officer appointed under [section 101(1)](#DLM316050) stating that the person specified in the certificate is—
-  - (i) an inspector or authorised person appointed by that chief technical officer under [section 103(1)(a)](#DLM316059); or
-  - (ii) an authorised person appointed by that chief technical officer under [section 103(1)(b)](#DLM316059) in relation to the national pest management plan or national pathway management plan described in, or attached to, the certificate:
+  - (i) an inspector or authorised person appointed under [section 103(1)(a)](#DLM316059); or
+  - (ii) an authorised person appointed under [section 103(1)(b)](#DLM316059) in relation to the national pest management plan or national pathway management plan described in, or attached to, the certificate; or
+  - (iii) a person accredited for a particular function under [section 103(7)](#DLM316059):
 - (e) a certificate purporting to be signed by a chief technical officer appointed under [section 101(2)](#DLM316050) stating that the person specified in the certificate is—
-  - (i) an inspector or authorised person appointed by that chief technical officer under [section 103(2)(a)](#DLM316059); or
-  - (ii) an authorised person appointed by that chief technical officer under [section 103(2)(b)](#DLM316059) in relation to the national pest management plan or national pathway management plan described in, or attached to, the certificate:
-- (f) a certificate purporting to be signed by the principal officer of a regional council stating that a person specified in the certificate is an authorised person appointed by that principal officer under [section 103(3)](#DLM316059) in relation to a regional pest management plan or a regional pathway management plan or small-scale management programme specified or described in, or attached to, the certificate:
+  - (i) an inspector or authorised person appointed under [section 103(2)(a)](#DLM316059); or
+  - (ii) an authorised person appointed under [section 103(2)(b)](#DLM316059) in relation to the national pest management plan or national pathway management plan described in, or attached to, the certificate; or
+  - (iii) a person accredited for a particular function under [section 103(7)](#DLM316059):
+- (f) a certificate purporting to be signed by the principal officer of a regional council stating that a person specified in the certificate is—
+  - (i) an authorised person appointed under [section 103(3)](#DLM316059) in relation to a regional pest management plan or a regional pathway management plan or a small-scale management programme specified or described in, or attached to, the certificate; or
+  - (ii) a person accredited for a particular function under [section 103(7)](#DLM316059):
 - (g) a certificate purporting to be signed by any person authorised by this Act, the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), or the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) to delegate to any person (or people of any kind or description) the exercise or performance of any power or function under this Act stating that—
   - (i) the person has delegated the exercise or performance of the power or function under this Act specified in the certificate to the person specified in the certificate; or
   - (ii) the person has delegated the exercise or performance of the power or function under this Act specified in the certificate to people of a kind or description specified in the certificate, and that a person specified in the certificate is a person of that kind or description:
@@ -9756,9 +9793,17 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 - Section 161: replaced, on 26 November 1997, by [section 105](../1997/89-biosecurity-amendment-act-1997.md#DLM417009) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 161(2)(a)(i): amended, on 18 September 2012, by [section 72(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388487) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 161(2)(a)(ii): amended, on 18 September 2012, by [section 72(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388487) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 161(2)(d)(i): amended, on 26 March 2015, by [section 8(1)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403213) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 161(2)(d)(ii): amended, on 26 March 2015, by [section 8(1)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403213) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 161(2)(d)(ii): amended, on 26 March 2015, by [section 8(2)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403213) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 161(2)(d)(ii): amended, on 18 September 2012, by [section 72(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388487) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 161(2)(d)(iii): inserted, on 26 March 2015, by [section 8(3)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403213) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 161(2)(e)(i): amended, on 26 March 2015, by [section 8(1)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403213) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 161(2)(e)(ii): amended, on 26 March 2015, by [section 8(1)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403213) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 161(2)(e)(ii): amended, on 26 March 2015, by [section 8(4)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403213) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 161(2)(e)(ii): amended, on 18 September 2012, by [section 72(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388487) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 161(2)(f): amended, on 18 September 2012, by [section 72(5)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388487) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 161(2)(e)(iii): inserted, on 26 March 2015, by [section 8(5)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403213) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 161(2)(f): replaced, on 26 March 2015, by [section 8(6)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403213) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 161(2)(g): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 161(2)(j): inserted, on 18 September 2012, by [section 72(6)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388487) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
@@ -11597,6 +11642,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Biosecurity Amendment Act 2015](../2015/8-biosecurity-amendment-act-2015.md#DLM6403202) (2015 No 8)
 
 Te Urewera Act 2014 (2014 No 51): [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949)
 
