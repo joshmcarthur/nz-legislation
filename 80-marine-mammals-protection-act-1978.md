@@ -2,22 +2,22 @@
 title: "Marine Mammals Protection Act 1978"
 work: "act/public/1978/80"
 number: "1978 No 80"
-assent: "1978-10-20"
+assent: "1978-10-19"
 ---
 
 <a id="DLM25110"></a>
 
 # Marine Mammals Protection Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/80-marine-mammals-protection-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/80/en/2013-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/80-marine-mammals-protection-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/80/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2013
+**Version as at:** 26 March 2015
 
 **Assent:** 20 October 1978
 
 **Commencement:** 20 October 1978
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -482,7 +482,7 @@ The Minister, in his discretion, may grant a permit under this Act or refuse to 
 
 #### 11 Marine Mammals Officers
 
-(1) Every warranted officer, and every fisheries officer appointed under [section 196](../1996/88-fisheries-act-1996.md#DLM398601) of the Fisheries Act 1996, and every constable, shall be a Marine Mammals Officer for the purposes of this Act.
+(1) Every warranted officer, and every fishery officer appointed under [section 196](../1996/88-fisheries-act-1996.md#DLM398601) of the Fisheries Act 1996, and every constable, shall be a Marine Mammals Officer for the purposes of this Act.
 
 (2) For the purposes of this Act, the Director-General may from time to time appoint any person to be a Marine Mammals Officer on such terms and conditions as may be approved. If any person appointed as an officer is a full-time officer or employee of the State services he shall not be entitled to any additional remuneration in respect of his appointment under this subsection.
 
@@ -494,7 +494,7 @@ The Minister, in his discretion, may grant a permit under this Act or refuse to 
 
 (6) No person appointed under subsection (2) shall, by virtue of that appointment, be deemed to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
-(7) Every person declared to be an officer under subsection (1) shall have and may exercise, in respect of supervising, administering, and enforcing the provisions of this Act, all the powers that an warranted officer has in relation to supervising, administering, and enforcing the provisions of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
+(7) Every person declared to be an officer under subsection (1) shall have and may exercise, in respect of supervising, administering, and enforcing the provisions of this Act, all the powers that a warranted officer has in relation to supervising, administering, and enforcing the provisions of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
 
 (8) Every officer appointed under subsection (2) shall have such duties and may exercise such powers in relation to marine mammals as the Director-General may direct, being powers of no greater extent than those exercised by a warranted officer.
 
@@ -558,7 +558,7 @@ The Minister, in his discretion, may grant a permit under this Act or refuse to 
 
 #### 14 Officer may obtain warrant
 
-(1) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may, on application by an officer made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, issue a search warrant, to an officer named in the warrant, authorising the entry and search of any dwellinghouse, place, vehicle, aircraft, or hovercraft if the issuing officer is satisfied that there are reasonable grounds to suspect that—
+(1) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may, on application by an officer made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, issue a search warrant, to every officer named in the warrant, authorising the entry and search of any dwellinghouse, place, vehicle, aircraft, or hovercraft if the issuing officer is satisfied that there are reasonable grounds to suspect that—
 
 - (a) any breach of this Act or any regulation made under it has been, is being, or will be committed; or
 - (b) preparation has been made to commit a breach of this kind.
@@ -568,6 +568,7 @@ The Minister, in his discretion, may grant a permit under this Act or refuse to 
 <details><summary>Amendment history</summary>
 
 - Section 14: replaced, on 1 October 2012, by [section 275](../2012/24-search-and-surveillance-act-2012.md#DLM2137023) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 14(1): amended, on 26 March 2015, by [section 4](../2015/24-marine-mammals-protection-amendment-act-2015.md#DLM6413206) of the Marine Mammals Protection Amendment Act 2015 (2015 No 24).
 
 </details>
 
@@ -984,13 +985,15 @@ This is a reprint of the Marine Mammals Protection Act 1978 that incorporates al
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Marine Mammals Protection Amendment Act 2015](../2015/24-marine-mammals-protection-amendment-act-2015.md#DLM6413200) (2015 No 24)
 
 Conservation (Natural Heritage Protection) Act 2013 (2013 No 89): [Part 6](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469533)
 
