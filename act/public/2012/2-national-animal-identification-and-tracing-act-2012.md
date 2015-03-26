@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # National Animal Identification and Tracing Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 26 March 2015
 
 **Assent:** 20 February 2012
 
@@ -333,7 +333,13 @@ This Act binds the Crown.
 (3) The NAIT organisation—
 
 - (a) may contract out the functions, duties, and powers specified in subsection (1)(a)(i) to (v) and (vii) to (x), but remains responsible and accountable for the performance of those functions and duties and the exercise of those powers; and
-- (b) may not contract out the compliance and enforcement functions specified in subsection (1)(a)(vi) apart from any compliance functions that relate to the provision of information and training.
+- (b) may not contract out the compliance and enforcement functions specified in subsection (1)(a)(vi) unless—
+  - (i) the functions are contracted out to the NAIT organisation's subsidiary or holding company; or
+  - (ii) the functions are compliance functions that relate to the provision of information and training.
+
+(3A) When contracting out compliance and enforcement functions under subsection (3)(b), the NAIT organisation remains responsible and accountable for the performance of those functions.
+
+(3B) In subsection (3), **holding company** and **subsidiary** have the meanings given by [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993.
 
 (4) To avoid doubt, any compliance or enforcement function undertaken by the NAIT organisation under subsection (1)(a)(vi) does not displace or limit the compliance or enforcement functions of the Crown under this Act or any other enactment.
 
@@ -353,6 +359,14 @@ This Act binds the Crown.
 - (b) comply with any standards that the Minister issues under [section 12](#DLM3732692).
 
 (8) In the case of an inconsistency between this Act and any enactment under which the entity that became the NAIT organisation was established, this Act prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(3)(b): replaced, on 26 March 2015, by [section 4(1)](../2015/26-national-animal-identification-and-tracing-amendment-act-2015.md#DLM6404108) of the National Animal Identification and Tracing Amendment Act 2015 (2015 No 26).
+- Section 10(3A): inserted, on 26 March 2015, by [section 4(2)](../2015/26-national-animal-identification-and-tracing-amendment-act-2015.md#DLM6404108) of the National Animal Identification and Tracing Amendment Act 2015 (2015 No 26).
+- Section 10(3B): inserted, on 26 March 2015, by [section 4(2)](../2015/26-national-animal-identification-and-tracing-amendment-act-2015.md#DLM6404108) of the National Animal Identification and Tracing Amendment Act 2015 (2015 No 26).
+
+</details>
 
 <a id="DLM3732690"></a>
 
@@ -3565,8 +3579,6 @@ If a body corporate is convicted of an offence against this Act, a director or m
 
 > - (viiia) the National Animal Identification and Tracing Act 2012:
 
-.
-
 <a id="DLM3430577"></a>
 
 #### Ombudsmen Act 1975 (1975 No 9)
@@ -3574,8 +3586,6 @@ If a body corporate is convicted of an offence against this Act, a director or m
 [Part 2 of Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431744): insert the following in its appropriate alphabetical order:
 
 > National Animal Identification and Tracing Organisation
-
-.
 
 <a id="DLM3430578"></a>
 
@@ -3586,8 +3596,6 @@ If a body corporate is convicted of an offence against this Act, a director or m
 [Section 9(2)(d)(i)](../1977/111-wild-animal-control-act-1977.md#DLM16998): repeal and substitute:
 
 > - (i) approved under the National Animal Identification and Tracing Act 2012; or
-
-.
 
 [Section 12(2)](../1977/111-wild-animal-control-act-1977.md#DLM17209): omit “the branding thereof as provided for pursuant to section 3 of the Animal Identification Act 1993” and substitute “the identification of it under the National Animal Identification and Tracing Act 2012”.
 
@@ -3610,6 +3618,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[National Animal Identification and Tracing Amendment Act 2015](../2015/26-national-animal-identification-and-tracing-amendment-act-2015.md#DLM6404102) (2015 No 26)
 
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193)
 
