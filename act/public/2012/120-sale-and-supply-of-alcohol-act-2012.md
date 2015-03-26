@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 26 March 2015
 
 **Assent:** 18 December 2012
 
@@ -1461,9 +1461,9 @@ Two or more territorial authorities may adopt a single local alcohol policy for 
 
 #### 81 Right of appeal to licensing authority
 
-(1) A person or agency that made submissions as part of the special consultative procedure on a draft local alcohol policy may, within 30 days of its public notification, appeal to the licensing authority against any element of the resulting provisional local alcohol policy.
+(1) A person or an agency that made submissions as part of the special consultative procedure on a draft local alcohol policy may, within 30 days of the public notification of the resulting provisional local alcohol policy, appeal to the licensing authority against any element of that provisional local alcohol policy.
 
-(2) The Police or a Medical Officer of Health may, within 30 days of the public notification of a draft local alcohol policy, appeal to the licensing authority against any element of the resulting provisional local alcohol policy.
+(2) The Police or a Medical Officer of Health may, within 30 days of the public notification of the resulting provisional local alcohol policy, appeal to the licensing authority against any element of that provisional local alcohol policy.
 
 (3) Except as provided in subsection (2), a person or agency that did not make submissions as part of the special consultative procedure on a draft local alcohol policy cannot appeal against any element of the resulting provisional local alcohol policy.
 
@@ -1472,6 +1472,13 @@ Two or more territorial authorities may adopt a single local alcohol policy for 
 (5) The appeal must be made in accordance with regulations made under this Act.
 
 (6) The territorial authority concerned is the respondent in an appeal under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 81(1): replaced, on 26 March 2015, by [section 4](../2015/33-sale-and-supply-of-alcohol-amendment-act-2015.md#DLM6404808) of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).
+- Section 81(2): replaced, on 26 March 2015, by [section 4](../2015/33-sale-and-supply-of-alcohol-amendment-act-2015.md#DLM6404808) of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).
+
+</details>
 
 <a id="DLM3951544"></a>
 
@@ -1488,7 +1495,7 @@ The licensing authority must deal with every appeal under [section 81](#DLM33395
 - (a) is not satisfied that the element is unreasonable in the light of the object of this Act; or
 - (b) is satisfied that the appellant did not make submissions as part of the special consultative procedure on the draft local alcohol policy concerned.
 
-(2) The licensing authority must ask the territorial authority concerned to reconsider an element of a draft local alcohol policy appealed against if it is satisfied that—
+(2) The licensing authority must ask the territorial authority concerned to reconsider an element of a provisional local alcohol policy appealed against if it is satisfied that—
 
 - (a) the appellant made submissions as part of the special consultative procedure on the draft local alcohol policy concerned; and
 - (b) the element is unreasonable in the light of the object of this Act.
@@ -1498,6 +1505,12 @@ The licensing authority must deal with every appeal under [section 81](#DLM33395
 (4) The appellant has no right of appeal against the decision of the licensing authority.
 
 (5) Subsection (4) does not limit or affect the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 83(2): amended, on 26 March 2015, by [section 5](../2015/33-sale-and-supply-of-alcohol-amendment-act-2015.md#DLM6404809) of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).
+
+</details>
 
 <a id="DLM3339565"></a>
 
@@ -1717,12 +1730,21 @@ An applicant for a licence must,—
 
 (3) No objection may be made in relation to a matter other than a matter specified in [section 105](#DLM3339585).
 
-(4) An objection may be made only in relation to the suitability of the applicant if—
+(4) This subsection applies to an application—
 
-- (a) the application relates to any premises for which a licence is in force; and
-- (b) the applicant seeks conditions the same as applying to that licence.
+- (a) for a licence for premises that is of the same kind as the licence currently in force for those premises; and
+- (b) in which the conditions sought are the same as apply to that licence.
+
+(4A) In the case of an application to which subsection (4) applies, the ground for an objection may not relate to any matter other than the suitability of the applicant.
 
 (5) The secretary of the licensing committee concerned must give a copy of every objection to the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Section 102(4): replaced, on 26 March 2015, by [section 6](../2015/33-sale-and-supply-of-alcohol-amendment-act-2015.md#DLM6404810) of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).
+- Section 102(4A): inserted, on 26 March 2015, by [section 6](../2015/33-sale-and-supply-of-alcohol-amendment-act-2015.md#DLM6404810) of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).
+
+</details>
 
 <a id="DLM3339582"></a>
 
@@ -2225,7 +2247,13 @@ The licensing committee may decide an application for renewal of a licence on th
 - (a) the conditions presently attaching to it; or
 - (b) any different conditions, relating to any matter, that the authority or committee thinks fit.
 
-(2) If the committee refuses to renew the licence, it must state the day on which the licence expires, and that day must be no later than 3 months after the date of its decision.
+(2) If the licensing authority or the committee refuses to renew the licence, it must state the day on which the licence expires, and that day must be no later than 3 months after the date of its decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 135(2): amended, on 26 March 2015, by [section 7](../2015/33-sale-and-supply-of-alcohol-amendment-act-2015.md#DLM6404811) of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).
+
+</details>
 
 ### Temporary authorities
 
@@ -3711,11 +3739,17 @@ In considering an application for the renewal of a manager's certificate, the li
 
 <a id="DLM4925347"></a>
 
-#### 232 Licensees to keep record of temporary and acting managers
+#### 232 Licensees to keep record of managers, acting managers, and temporary managers
 
 (1) Every licensee required by this Act to appoint a manager or managers for any premises must, in respect of each manager, acting manager, or temporary manager appointed for the premises, record (in a form that is readable or retrievable) the information prescribed by regulations made under this Act for the purposes of this section.
 
 (2) The licensee must keep the information recorded for at least 2 years after it is recorded.
+
+<details><summary>Amendment history</summary>
+
+- Section 232 heading: amended, on 26 March 2015, by [section 8](../2015/33-sale-and-supply-of-alcohol-amendment-act-2015.md#DLM6404812) of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).
+
+</details>
 
 <a id="DLM3339728"></a>
 
@@ -5941,7 +5975,7 @@ The first trustees of a community trust are the members of the licensing trust i
 
 #### 371 Who is qualified to vote in election of trustees of community trust
 
-(1) A person is qualified to vote in the election of the trustees of a community trust if that person is qualified as a residential elector of a territorial authority in whose district the trust is situated and resides in that district.
+(1) A person is qualified to vote in the election of the trustees of a community trust if that person is qualified as a residential elector of a territorial authority in whose district the trust is situated and resides in the trust district.
 
 (2) If the trust district is divided into wards, a person who is qualified as a residential elector of the territorial authority on the basis of a residential address within that ward—
 
@@ -5949,6 +5983,12 @@ The first trustees of a community trust are the members of the licensing trust i
 - (b) is not qualified to vote in the election of any other trustee.
 
 1989 No 63 [s 219S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 371(1): amended, on 26 March 2015, by [section 9](../2015/33-sale-and-supply-of-alcohol-amendment-act-2015.md#DLM6404813) of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).
+
+</details>
 
 <a id="DLM3339925"></a>
 
@@ -6215,7 +6255,7 @@ Two or more community trusts may be amalgamated into 1 new trust in accordance w
 - (a) the proposal; and
 - (b) copies of the latest audited financial statements of each trust.
 
-(2) On the recommendation of the Minister tendered at the request of each of the amalgamating trusts, the Governor-General may, by Order in Council, —
+(2) On the recommendation of the Minister tendered at the request of each of the amalgamating trusts, the Governor-General may, by Order in Council,—
 
 - (a) amalgamate 2 or more community trusts into 1 new community trust; and
 - (b) define the region of the new community trust in conformity with the appropriate meshblocks.
@@ -7249,6 +7289,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Sale and Supply of Alcohol Amendment Act 2015](../2015/33-sale-and-supply-of-alcohol-amendment-act-2015.md#DLM6404802) (2015 No 33)
 
 Auctioneers Act 2013 (2013 No 148): [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558)
 
