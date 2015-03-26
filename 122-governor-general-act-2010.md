@@ -9,15 +9,15 @@ assent: "2010-11-22"
 
 # Governor-General Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/122-governor-general-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/122-governor-general-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/122-governor-general-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/122/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/122-governor-general-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/122-governor-general-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/122-governor-general-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/122/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 26 March 2015
 
 **Assent:** 22 November 2010
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -201,7 +201,7 @@ When a person ceases to hold office as Governor-General (other than by reason of
 
 Expenses may be incurred, without further appropriation than this section, to meet—
 
-- (a) the salary under [section 5](#DLM2999122):
+- (a) the salary under [section 5](#DLM2999122) and compulsory remuneration-related payments:
 - (b) the allowance under [section 6](#DLM2999123):
 - (c) the lump sum under [section 7](#DLM2999124):
 - (d) the annuities under [sections 8](#DLM2999125) and [9](#DLM2999126):
@@ -210,6 +210,12 @@ Expenses may be incurred, without further appropriation than this section, to me
 - (g) specified benefits and privileges under an agreement referred to in [section 28(1)(d)](#DLM2999154).
 
 1979 No 33 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 12(a): amended, on 26 March 2015, by [section 4](../2015/14-governor-general-amendment-act-2015.md#DLM6402908) of the Governor-General Amendment Act 2015 (2015 No 14).
+
+</details>
 
 ### Funding for Governor-General's programme
 
@@ -401,12 +407,14 @@ This is a reprint of the Governor-General Act 2010 that incorporates all the ame
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Governor-General Amendment Act 2015](../2015/14-governor-general-amendment-act-2015.md#DLM6402902) (2015 No 14)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
