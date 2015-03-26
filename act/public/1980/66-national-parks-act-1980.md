@@ -9,9 +9,9 @@ assent: "1980-12-17"
 
 # National Parks Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 July 2014
+**Version as at:** 26 March 2015
 
 **Assent:** 17 December 1980
 
@@ -53,7 +53,7 @@ In this Act, unless the context otherwise requires,—
 
 **certified aerodrome** means an aerodrome licensed under the Civil Aviation Regulations 1953 or certificated under rules made under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
-**Chief Surveyor**, means the Chief Surveyor for each land district in which the park or any part of the park is situated
+**Chief Surveyor** means the Chief Surveyor for each land district in which the park or any part of the park is situated
 
 **companion dog** means a dog certified by the Top Dog Companion Trust as being a companion dog or a dog under training as a companion dog
 
@@ -146,7 +146,7 @@ but does not include any person who has seized or taken custody of the dog under
 
 **permit**—
 
-- (a) means a grant of rights to carry out an activity for a purpose referred to in [section 49](#DLM38217)  that does not require an interest in land; and
+- (a) means a grant of rights to carry out an activity for a purpose referred to in [section 49](#DLM38217) that does not require an interest in land; and
 - (b) includes any authorisation or licence granted before the commencement of this definition that granted similar rights;—
 
 and **permit holder** has a corresponding meaning
@@ -189,7 +189,7 @@ and **permit holder** has a corresponding meaning
 <details><summary>Amendment history</summary>
 
 - Section 2 **activity**: inserted, on 1 July 1996, by [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605) of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 2  **aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2 **aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 2 **Authority**: inserted, on 10 April 1990, by [section 109(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209189) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2 **Board**: inserted, on 10 April 1990, by [section 109(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209189) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2 **certified aerodrome**: inserted, on 1 July 1996, by [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605) of the National Parks Amendment Act 1996 (1996 No 4).
@@ -477,7 +477,7 @@ An Order in Council made under any of [sections 7](#DLM37904), [10](#DLM37911), 
 
 (4) No permit issued under this section shall be inconsistent with the management plan for the park.
 
-(5) Every person commits an offence against this Act who,—
+(5) Every person commits an offence against this Act who—
 
 - (a) enters or remains in any specially protected area, except under the authority of a permit issued under this section; or
 - (b) fails to comply with any condition contained in any such permit.
@@ -616,7 +616,7 @@ In addition to the functions specified elsewhere in this Act or in any other Act
 
 #### 18A Minister to consult Authority in respect of access notice under Crown Minerals Act 1991
 
-The Minister shall consult the Authority in respect of any notice requesting an access arrangement in respect of a national park served on the Minister pursuant to [section 59](../1991/70-crown-minerals-act-1991.md#DLM5227130) of the Crown Minerals Act 1991, as soon as practicable after receiving the notice.
+The Minister shall consult the Authority in respect of any notice requesting an access arrangement in respect of a national park served on the Minister pursuant to [section 59](../1991/70-crown-minerals-act-1991.md#DLM246712) of the Crown Minerals Act 1991, as soon as practicable after receiving the notice.
 
 <details><summary>Amendment history</summary>
 
@@ -1424,7 +1424,7 @@ Except as provided in this Act or in any bylaws made under this Act, no person, 
 
 - (a) any actual or potential risk to protected wildlife vulnerable to dogs that is on or in the vicinity of the national park or the part of the national park in respect of which the permit is sought:
 - (b) the purposes for which national parks are held:
-- (c) the provisions of any relevant statement of general policy, management strategy, or conservation management plan:
+- (c) the provisions of any relevant statement of general policy, management strategy, or management plan:
 - (d) the need to preserve the safety of members of the public who are likely to be in the national park or in the vicinity of the national park:
 - (e) any conflict between—
   - (i) dogs or people with dogs; and
@@ -1437,11 +1437,13 @@ Except as provided in this Act or in any bylaws made under this Act, no person, 
 - (a) that a dog is essential for the proposed activity; and
 - (b) that the proposed activity—
   - (i) is lawful; and
-  - (ii) is not inconsistent with the purposes of this Act or the relevant management strategy or conservation management plan.
+  - (ii) is not inconsistent with the purposes of this Act or the relevant management strategy or management plan.
 
 <details><summary>Amendment history</summary>
 
 - Section 56C: inserted, on 2 May 1996, by section 3 of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 56C(1)(c): amended, on 26 March 2015, by [section 4(1)](../2015/27-national-parks-amendment-act-2015.md#DLM6403851) of the National Parks Amendment Act 2015 (2015 No 27).
+- Section 56C(2)(b)(ii): amended, on 26 March 2015, by [section 4(2)](../2015/27-national-parks-amendment-act-2015.md#DLM6403851) of the National Parks Amendment Act 2015 (2015 No 27).
 
 </details>
 
@@ -1503,7 +1505,7 @@ seize that dog.
 - (c) the holder of the permit is in the immediate vicinity of the dog but the ranger has good cause to suspect that the holder of the permit is unwilling or unable to control the dog; or
 - (d) the dog has caused injury to any person or to any protected wildlife or has killed any protected wildlife.
 
-(3) Where a dog is at large in a national park and, a ranger or any other person has good cause to suspect,—
+(3) Where a dog is at large in a national park and a ranger or any other person has good cause to suspect—
 
 - (a) that any condition of a dog control permit or any provision of any bylaw made under this Act is not being observed in relation to that dog; or
 - (b) that dog is likely to cause annoyance or distress to any person or animal; or
@@ -1787,7 +1789,7 @@ Any local authority may from time to time make contributions out of its general 
 
 (7) Subject to subsection (3), the provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply.
 
-(8) *\[Repealed\]*
+(8) Where proceedings are taken against the person from whom the item was seized within 6 months of the seizure of the item, the item must, when the proceedings are completed, be returned to that person, unless the court, if it enters a conviction, directs that the item must be forfeited to the Crown.
 
 (9) Every item that is forfeited to the Crown under this section shall be returned to the park or sold or otherwise disposed of in such manner as the Minister directs.
 
@@ -1812,7 +1814,7 @@ Any local authority may from time to time make contributions out of its general 
 - Section 61(4)(b)(ii): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 61(6): amended, on 1 October 2012, by [section 285(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137043) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 61(7): replaced, on 1 October 2012, by [section 285(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137043) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 61(8): repealed, on 1 October 2012, by [section 285(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137043) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 61(8): replaced, on 26 March 2015, by [section 5](../2015/27-national-parks-amendment-act-2015.md#DLM6403852) of the National Parks Amendment Act 2015 (2015 No 27).
 
 </details>
 
@@ -1824,7 +1826,7 @@ Any local authority may from time to time make contributions out of its general 
 
 (2) Where any such animal is unbranded or unregistered and has no reputed owner, it shall be forfeited to the Crown, and the Minister may cause it to be destroyed, sold, or otherwise disposed of as he thinks fit.
 
-(3) Where any such animal is branded or registered or has a reputed owner, the Minister may,—
+(3) Where any such animal is branded or registered or has a reputed owner, the Minister may—
 
 - (a) give written notice to the reputed owner, or his agent, or any person who ought to have charge of the animal; or
 - (b) issue, once a week for 2 consecutive weeks in some newspaper circulating in the locality, a notice,—
@@ -2126,7 +2128,7 @@ the Minister may, at any time after the expiry of the notice, sell the vehicle t
 - (c) all contracts, engagements, and liabilities, and all rights and authorities of any nature whatever of the former Authority or any former board shall become contracts, engagements, liabilities, rights, and authorities of the Crown:
 - (d) all proceedings pending by or against the former Authority or any former board may be carried on, completed, and enforced by or against the Crown.
 
-(2) All money vested in the Crown by subsection (1) shall be paid into  a Crown Bank Account and shall be applied in accordance with [section 57](#DLM38275) as money received under this Act.
+(2) All money vested in the Crown by subsection (1) shall be paid into a Crown Bank Account and shall be applied in accordance with [section 57](#DLM38275) as money received under this Act.
 
 (3) Subject to subsection (5), the  Registrar, on receiving a written request from the Director-General incorporating a reference to this section, shall, without fee, make such entries in his registers and on any outstanding documents of title and generally do all such things as may be necessary to give effect to the provisions of subsection (1) in respect of land and interests in land specified in the request.
 
@@ -2425,13 +2427,13 @@ Nothing in this Act shall affect the [Manapouri - Te Anau Development Act 1963](
 
 1996-03-13
 
-see section 1(2), (3)
+see section 1
 
 An Act to amend the National Parks Act 1980
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the National Parks Amendment Act 1996, and shall be read together with and deemed part of the National Parks Act 1980 (hereinafter referred to as the **principal Act**).
+(1) This Act may be cited as the [National Parks Amendment Act 1996](../1996/4-national-parks-amendment-act-1996.md#DLM373399), and shall be read together with and deemed part of the National Parks Act 1980 (hereinafter referred to as the **principal Act**).
 
 (2) Sections 2, 4, 5, 6, 7, 8, 9, 10, and 12 shall come into force on 1 July 1996.
 
@@ -2462,6 +2464,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[National Parks Amendment Act 2015](../2015/27-national-parks-amendment-act-2015.md#DLM6403845) (2015 No 27)
 
 Te Urewera Act 2014 (2014 No 51): [section 14](../2014/51-te-urewera-act-2014.md#DLM6183710)
 
