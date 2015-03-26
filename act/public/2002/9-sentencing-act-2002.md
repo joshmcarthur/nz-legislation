@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2014-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 December 2014
+**Version as at:** 26 March 2015
 
 **Assent:** 5 May 2002
 
@@ -6563,7 +6563,7 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 
 - (a) the proceeds of the sale of the motor vehicle must be applied in payment to the lessor of the amount to which the lessor would, but for the sale, have been entitled to under the lease; and
 - (b) the proceeds of the sale of the motor vehicle must be applied in the manner and order of priority set out in [section 137](#DLM136866), except that,—
-  - (i) in the case of a lease for a term of less than 1 year, those proceeds must be applied for the payment to the lessor described in paragraph (a) after they are applied for the payments described in [section 137(3)(a) and (b)](#DLM136866), but before they are applied for the remainder of the payments described in section 137(3)(c) to (g); and
+  - (i) in the case of a lease for a term of 1 year or less, those proceeds must be applied for the payment to the lessor described in paragraph (a) after they are applied for the payments described in [section 137(3)(a) and (b)](#DLM136866), but before they are applied for the remainder of the payments described in section 137(3)(c) to (g); and
   - (ii) in the case of a lease for a term of more than 1 year, those proceeds must be applied for the payment to the lessor described in paragraph (a) as if they were payments described in [section 137(3)(c)](#DLM136866), and section 137(3)(c) and (3A) applied.
 
 (6) On the release of the proceeds of the sale of the motor vehicle to the lessor, the lease is cancelled.
@@ -6571,6 +6571,7 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 <details><summary>Amendment history</summary>
 
 - Section 140A: inserted, on 1 August 2012, by [section 34](../2011/47-sentencing-amendment-act-2011.md#DLM3558543) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 140A(5)(b)(i): amended, on 26 March 2015, by [section 4](../2015/34-sentencing-amendment-act-2015.md#DLM6403891) of the Sentencing Amendment Act 2015 (2015 No 34).
 
 </details>
 
@@ -7408,7 +7409,7 @@ Every non-association order, disqualification from driving order, or order for t
 
 #### 164 Repeal of home invasion provisions in Crimes Act 1961
 
-*Amendment(s) incorporated in the [Act(s)](../1961/43-crimes-act-1961.md#DLM328070).*
+*Amendment(s) incorporated in the [Act(s)](../1961/43-crimes-act-1961.md#DLM327381).*
 
 <a id="DLM137220"></a>
 
@@ -8092,6 +8093,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Sentencing Amendment Act 2015](../2015/34-sentencing-amendment-act-2015.md#DLM6403885) (2015 No 34)
 
 [Sentencing Amendment Act 2014](../2014/38-sentencing-amendment-act-2014.md#DLM6054300) (2014 No 38)
 
