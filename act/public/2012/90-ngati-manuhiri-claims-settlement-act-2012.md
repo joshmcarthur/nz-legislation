@@ -9,9 +9,9 @@ assent: "2012-11-19"
 
 # Ngāti Manuhiri Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/90-ngati-manuhiri-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/90-ngati-manuhiri-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/90-ngati-manuhiri-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/90/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/90-ngati-manuhiri-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/90-ngati-manuhiri-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/90-ngati-manuhiri-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/90/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 26 March 2015
 
 **Assent:** 19 November 2012
 
@@ -2085,7 +2085,7 @@ In this subpart and [Schedule 4](#DLM4327007), unless the context requires anoth
 
 - (a) means land within the area shown on the RFR plan in the attachments to the deed of settlement if, on the settlement date, the land—
   - (i) is vested in the Crown; or
-  - (ii) is held in fee simple by the Crown or a Crown body; or
+  - (ii) is held in fee simple by the Crown; or
   - (iii) is a reserve vested in an administering body that derived title to the reserve from the Crown; and
 - (b) includes land obtained in exchange for a disposal of RFR land under [section 126(1)(c)](#DLM4326982) or [127](#DLM4326983); but
 - (c) does not include a commercial redress property.
@@ -2100,6 +2100,12 @@ In this subpart and [Schedule 4](#DLM4327007), unless the context requires anoth
   - (ii) anything referred to in [section 130(1)](#DLM4326986); or
 - (c) the land's RFR period ends; or
 - (d) for a specified RFR property, notice is given for the property under [section 113](#DLM4326964).
+
+<details><summary>Amendment history</summary>
+
+- Section 112(1)(a)(ii): amended, on 26 March 2015, by [section 4](../2015/28-ngati-manuhiri-claims-settlement-amendment-act-2015.md#DLM6404308) of the Ngāti Manuhiri Claims Settlement Amendment Act 2015 (2015 No 28).
+
+</details>
 
 <a id="DLM4326964"></a>
 
@@ -2588,6 +2594,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Ngāti Manuhiri Claims Settlement Amendment Act 2015](../2015/28-ngati-manuhiri-claims-settlement-amendment-act-2015.md#DLM6404300) (2015 No 28)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
