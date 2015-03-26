@@ -9,9 +9,9 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2014
+**Version as at:** 26 March 2015
 
 **Assent:** 29 May 2001
 
@@ -1545,7 +1545,7 @@ In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)
 - (a) the elector's name; and
 - (b) the address for which the person is qualified as an elector of the territorial authority or regional council.
 
-(4) If a valid demand is received after 28 February in the year before the next triennial general election, the poll required by the demand—
+(4) If a valid demand is received after 21 February in the year before the next triennial general election, the poll required by the demand—
 
 - (a) must be held after 21 May in that year; and
 - (b) has effect in accordance with [section 19ZG(4)](#DLM93936) (which provides that the poll has effect for the purposes of the next but one triennial general election and the subsequent triennial general election).
@@ -1558,6 +1558,7 @@ In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)
 
 - Section 19ZC: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 19ZC(2)(c)(i): amended, on 1 July 2012, by [section 58(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 19ZC(4): amended, on 26 March 2015, by [section 4](../2015/19-local-electoral-amendment-act-2015.md#DLM6403308) of the Local Electoral Amendment Act 2015 (2015 No 19).
 
 </details>
 
@@ -1610,7 +1611,7 @@ In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)
 
 (2) Despite subsection (1), if an electoral officer for a territorial authority or regional council receives 1 or more notices under both [section 19ZC(5)](#DLM93928) and [section 19ZD(4)](#DLM93930), or more than 1 notice under either section, in any period between 2 triennial general elections, the polls required to be taken under each notice may, to the extent that those polls would, if combined, take effect at the same general election, and if it is practicable to combine those polls, be combined.
 
-(3) A poll held under this section must be held not later than 82 days after the date on which—
+(3) A poll held under this section must be held not later than 89 days after the date on which—
 
 - (a) the notice referred to in subsection (1) is received; or
 - (b) the last notice referred to in subsection (2) is received.
@@ -1632,6 +1633,7 @@ In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)
 <details><summary>Amendment history</summary>
 
 - Section 19ZF: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19ZF(3): amended, on 26 March 2015, by [section 5](../2015/19-local-electoral-amendment-act-2015.md#DLM6403309) of the Local Electoral Amendment Act 2015 (2015 No 19).
 
 </details>
 
@@ -1828,14 +1830,14 @@ is, at that triennial general election, an elector of that Māori ward.
 
 is, at that general election, an elector of that Māori ward.
 
-(3) In the case of an election to fill an extraordinary vacancy or an election called under section 258I or 258M of the Local Government Act 2002, every residential elector of a district who, on the day before polling day for the election,—
+(3) In the case of an election to fill an extraordinary vacancy or an election called under [section 258I](../2002/84-local-government-act-2002.md#DLM4925979) or [258M](../2002/84-local-government-act-2002.md#DLM4925985) of the Local Government Act 2002, every residential elector of a district who, on the day before polling day for the election,—
 
 - (a) is registered as a parliamentary elector at an address within a Māori ward; and
 - (b) is registered as an elector of a Māori electoral district,—
 
 is, at that election, an elector of that Māori ward.
 
-(4) In the case of an election to fill an extraordinary vacancy or an election called under section 258I or 258M of the Local Government Act 2002, every person who, on the day before polling day for the election, is a ratepayer elector of a district—
+(4) In the case of an election to fill an extraordinary vacancy or an election called under [section 258I](../2002/84-local-government-act-2002.md#DLM4925979) or [258M](../2002/84-local-government-act-2002.md#DLM4925985) of the Local Government Act 2002, every person who, on the day before polling day for the election, is a ratepayer elector of a district—
 
 - (a) whose entitlement as an elector arises in respect of property in a Māori ward; and
 - (b) who is registered as a elector of a Māori electoral district,—
@@ -1910,14 +1912,14 @@ is, at that triennial general election, an elector of that Māori constituency.
 
 is, at that triennial general election, an elector of that Māori constituency.
 
-(3) In the case of an election to fill an extraordinary vacancy or an election called under section 258I or 258M of the Local Government Act 2002, every residential elector of a region who, on the day before polling day for the election,—
+(3) In the case of an election to fill an extraordinary vacancy or an election called under [section 258I](../2002/84-local-government-act-2002.md#DLM4925979) or [258M](../2002/84-local-government-act-2002.md#DLM4925985) of the Local Government Act 2002, every residential elector of a region who, on the day before polling day for the election,—
 
 - (a) is registered as a parliamentary elector at an address within a Māori constituency; and
 - (b) is registered as an elector of a Māori electoral district,—
 
 is, at that election, an elector of that Māori constituency.
 
-(4) In the case of an election to fill an extraordinary vacancy or an election called under section 258I or 258M of the Local Government Act 2002, every person who, on the day before polling day for the election, is a ratepayer elector of the region—
+(4) In the case of an election to fill an extraordinary vacancy or an election called under [section 258I](../2002/84-local-government-act-2002.md#DLM4925979) or [258M](../2002/84-local-government-act-2002.md#DLM4925985) of the Local Government Act 2002, every person who, on the day before polling day for the election, is a ratepayer elector of the region—
 
 - (a) whose entitlement as an elector arises in respect of property in a Māori constituency; and
 - (b) who is registered as an elector of a Māori electoral district,—
@@ -2013,7 +2015,7 @@ Two or more electors of a local government area or, in the case of an election i
 - (a) any election to fill an extraordinary vacancy in the membership of the body concerned that is held—
   - (i) between those elections; or
   - (ii) after the second of those elections but before the subsequent triennial general election:
-- (b) an election of the members of the body concerned called under section 258I or 258M of the Local Government Act 2002 that is held—
+- (b) an election of the members of the body concerned called under [section 258I](../2002/84-local-government-act-2002.md#DLM4925979) or [258M](../2002/84-local-government-act-2002.md#DLM4925985) of the Local Government Act 2002 that is held—
   - (i) between those elections; or
   - (ii) after the second of those elections but before the subsequent triennial general election.
 
@@ -2102,7 +2104,7 @@ Two or more electors of a local government area or, in the case of an election i
 - (a) the elector's name; and
 - (b) the address for which the person is qualified as an elector of the local authority.
 
-(3A) If a valid demand is received after 28 February in the year before the next triennial general election, the poll required by the demand—
+(3A) If a valid demand is received after 21 February in the year before the next triennial general election, the poll required by the demand—
 
 - (a) must be held after 21 May in that year; and
 - (b) has effect in accordance with [section 34(2)](#DLM94300) (which provides that the poll has effect for the purposes of the next but one triennial general election of the local authority and the subsequent triennial general election).
@@ -2116,6 +2118,7 @@ Two or more electors of a local government area or, in the case of an election i
 - Section 30(1)(b): substituted, on 25 December 2002, by [section 12(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181477) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 30(2)(b)(i): amended, on 1 July 2012, by [section 58(5)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 30(3A): inserted, on 25 December 2002, by [section 12(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181477) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 30(3A): amended, on 26 March 2015, by [section 6](../2015/19-local-electoral-amendment-act-2015.md#DLM6403310) of the Local Electoral Amendment Act 2015 (2015 No 19).
 - Section 30(4): amended, on 25 December 2002, by [section 12(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181477) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
@@ -2124,7 +2127,7 @@ Two or more electors of a local government area or, in the case of an election i
 
 #### 31 Local authority may resolve to hold poll
 
-(1) A local authority may, no later than 28 February in the year immediately before the year in which the next triennial general election is to be held, resolve that a poll be held on a proposal that a specified electoral system be used for the elections of the local authority and its local boards or community boards (if any).
+(1) A local authority may, no later than 21 February in the year immediately before the year in which the next triennial general election is to be held, resolve that a poll be held on a proposal that a specified electoral system be used for the elections of the local authority and its local boards or community boards (if any).
 
 (2) A resolution may, but need not, specify a date on which the poll is to be held.
 
@@ -2140,6 +2143,7 @@ Two or more electors of a local government area or, in the case of an election i
 <details><summary>Amendment history</summary>
 
 - Section 31(1): substituted, on 25 December 2002, by [section 13(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181478) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 31(1): amended, on 26 March 2015, by [section 7](../2015/19-local-electoral-amendment-act-2015.md#DLM6403311) of the Local Electoral Amendment Act 2015 (2015 No 19).
 - Section 31(1): amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 31(2): substituted, on 25 December 2002, by [section 13(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181478) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 31(2A): inserted, on 25 December 2002, by [section 13(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181478) of the Local Electoral Amendment Act 2002 (2002 No 85).
@@ -2170,7 +2174,7 @@ Two or more electors of a local government area or, in the case of an election i
 
 (2) Despite subsection (1), if an electoral officer for a local authority receives 1 or more notices under both [sections 30(4)](#DLM93985) and [31(3)](#DLM93989), or more than 1 notice under either section, in any period between 2 triennial general elections, the polls required to be taken under each notice may, to the extent that the result of those polls would take effect at the same election, and if it is practicable to combine those polls, be combined.
 
-(3) A poll held under this section must be held not later than 82 days after the date on which—
+(3) A poll held under this section must be held not later than 89 days after the date on which—
 
 - (a) the notice referred to in subsection (1) is received; or
 - (b) the last notice referred to in subsection (2) is received.
@@ -2196,6 +2200,7 @@ Two or more electors of a local government area or, in the case of an election i
 <details><summary>Amendment history</summary>
 
 - Section 33(2): substituted, on 25 December 2002, by [section 15(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 33(3): amended, on 26 March 2015, by [section 8](../2015/19-local-electoral-amendment-act-2015.md#DLM6403312) of the Local Electoral Amendment Act 2015 (2015 No 19).
 - Section 33(3A): inserted, on 25 December 2002, by [section 15(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 33(3B): inserted, on 25 December 2002, by [section 15(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 33(4): substituted, on 25 December 2002, by [section 15(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) of the Local Electoral Amendment Act 2002 (2002 No 85).
@@ -3788,8 +3793,8 @@ The District Court Judge must determine whether,—
 
 (2) The new election or poll must be held or taken,—
 
-- (a) in a case where the election or poll is declared void in the period beginning on 25 December in any year and ending on 8 November in the following year, as soon as is practicable, but not later than 82 days after the date on which the electoral officer is notified of the declaration:
-- (b) in a case where the election or poll is declared void in the period after 8 November and before 25 December in any year, on a day not more than 82 days after 27 December.
+- (a) in a case where the election or poll is declared void in the period beginning on 25 December in any year and ending on 8 November in the following year, as soon as is practicable, but not later than 89 days after the date on which the electoral officer is notified of the declaration:
+- (b) in a case where the election or poll is declared void in the period after 8 November and before 25 December in any year, on a day not more than 89 days after 27 December.
 
 (3) The only persons eligible to vote at the new election or poll are the persons who were eligible to vote at the void election or poll.
 
@@ -3804,6 +3809,13 @@ The District Court Judge must determine whether,—
 (6) The only persons eligible to be nominated as candidates at the new election are the persons who were qualified to be nominated as candidates at the void election.
 
 1976 No 144 s 107
+
+<details><summary>Amendment history</summary>
+
+- Section 102(2)(a): amended, on 26 March 2015, by [section 9](../2015/19-local-electoral-amendment-act-2015.md#DLM6403313) of the Local Electoral Amendment Act 2015 (2015 No 19).
+- Section 102(2)(b): amended, on 26 March 2015, by [section 9](../2015/19-local-electoral-amendment-act-2015.md#DLM6403313) of the Local Electoral Amendment Act 2015 (2015 No 19).
+
+</details>
 
 <a id="DLM94741"></a>
 
@@ -3879,7 +3891,7 @@ In this subpart and [subpart 3](#DLM5324008), unless the context otherwise requi
 
 **transmitter** means a person to whom a donor gives or sends a donation for transmittal to a candidate.
 
-1993 No 87 [s 207](../1993/87-electoral-act-1993.md#DLM1867485)
+1993 No 87 [s 207](../1993/87-electoral-act-1993.md#DLM310099)
 
 <details><summary>Amendment history</summary>
 
@@ -4162,7 +4174,7 @@ In this subpart and subpart 3,—
 
 (2) Any sum paid by the candidate to satisfy the judgment or order of the court in any action referred to in subsection (1) is to be treated as paid within the time allowed by this Act.
 
-1993 No 87 [s 207](../1993/87-electoral-act-1993.md#DLM1867485)
+1993 No 87 [s 207](../1993/87-electoral-act-1993.md#DLM310099)
 
 <a id="DLM94757"></a>
 
@@ -4172,7 +4184,7 @@ In this subpart and subpart 3,—
 
 (2) Any sum specified in the order granting that leave may be paid by the candidate and, when paid, is to be treated as paid within the time allowed by this Act.
 
-1993 No 87 [s 208](../1993/87-electoral-act-1993.md#DLM1868323)
+1993 No 87 [s 208](../1993/87-electoral-act-1993.md#DLM310301)
 
 <a id="DLM94758"></a>
 
@@ -4183,7 +4195,7 @@ Every payment made in respect of any electoral expenses must, except when it is 
 - (a) a bill stating the particulars; and
 - (b) a receipt.
 
-1993 No 87 [s 209](../1993/87-electoral-act-1993.md#DLM1868338)
+1993 No 87 [s 209](../1993/87-electoral-act-1993.md#DLM310302)
 
 <a id="DLM94759"></a>
 
@@ -4234,7 +4246,7 @@ Every payment made in respect of any electoral expenses must, except when it is 
 
 (2) Despite subsection (1), if a candidate is a candidate for more than 1 election held at the same time, the total electoral expenses (inclusive of goods and services tax) of that candidate must not exceed the highest amount permitted under subsection (1) in respect of any one of the elections for which the person is a candidate.
 
-1993 No 87 [s 213(2)](../1993/87-electoral-act-1993.md#DLM6013341)
+1993 No 87 [s 213(2)](../1993/87-electoral-act-1993.md#DLM310318)
 
 <details><summary>Amendment history</summary>
 
@@ -4255,7 +4267,7 @@ Every payment made in respect of any electoral expenses must, except when it is 
 
 (2) If any election activity relates exclusively to campaigns for the election of 2 or more candidates, any electoral expenses in respect of that electoral activity must be apportioned equitably in relation to each of those candidates.
 
-1993 No 87 [ss 213(4)](../1993/87-electoral-act-1993.md#DLM6013341), [214(1)](../1993/87-electoral-act-1993.md#DLM6013342)
+1993 No 87 [ss 213(4)](../1993/87-electoral-act-1993.md#DLM310318), [214(1)](../1993/87-electoral-act-1993.md#DLM310331)
 
 <details><summary>Amendment history</summary>
 
@@ -4330,7 +4342,7 @@ Every payment made in respect of any electoral expenses must, except when it is 
 
 (9) In this section, **file** in relation to a return, means to send the return to the electoral officer responsible for the conduct of the election.
 
-1993 No 87 [s 209](../1993/87-electoral-act-1993.md#DLM1868338)
+1993 No 87 [s 209](../1993/87-electoral-act-1993.md#DLM310302)
 
 <details><summary>Amendment history</summary>
 
@@ -4468,7 +4480,7 @@ A candidate who files a return under [section 112A](#DLM5324009) that is false i
 
 [Sections 111](#DLM94762) and [112](#DLM94763) do not validate any use of public money that would otherwise be unlawful.
 
-1993 No 87 [s 213(5)](../1993/87-electoral-act-1993.md#DLM6013341)
+1993 No 87 [s 213(5)](../1993/87-electoral-act-1993.md#DLM310318)
 
 <a id="DLM94767"></a>
 
@@ -4603,7 +4615,7 @@ If, under [section 117(3)(b)](#DLM94773), a local authority or local board or co
 (1) If an extraordinary vacancy is to be filled by an election,—
 
 - (a) the chief executive of the local authority concerned must give notice of the vacancy to the electoral officer; and
-- (b) the election must be held not later than 82 days after the date on which the electoral officer receives notice of the vacancy, and the provisions of this Act and any regulations made under this Act apply accordingly and with any necessary modifications.
+- (b) the election must be held not later than 89 days after the date on which the electoral officer receives notice of the vacancy, and the provisions of this Act and any regulations made under this Act apply accordingly and with any necessary modifications.
 
 (2) If an election is to be held under subsection (1), an election must be held at the same time to fill every extraordinary vacancy on the local authority or local board or community board—
 
@@ -4622,6 +4634,7 @@ If, under [section 117(3)(b)](#DLM94773), a local authority or local board or co
 <details><summary>Amendment history</summary>
 
 - Section 120(1)(a): amended, on 25 December 2002, by [section 41](../2002/85-local-electoral-amendment-act-2002.md#DLM181919) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 120(1)(b): amended, on 26 March 2015, by [section 10](../2015/19-local-electoral-amendment-act-2015.md#DLM6403314) of the Local Electoral Amendment Act 2015 (2015 No 19).
 - Section 120(2): amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
@@ -5032,9 +5045,9 @@ In any proceedings for an offence in relation to any voting documents or other o
 
 (1) Despite [section 19ZF(3)](#DLM93934), [section 33(3)](#DLM93995), and [section 120(1)](#DLM94782),—
 
-- (a) if an electoral officer receives a notice under [section 19ZC(5)](#DLM93928), [section 19ZD(4)](#DLM93930), [section 30(4)](#DLM93985), [section 31(3)](#DLM93989), or [section 120(1)(a)](#DLM94782) in the period that begins on 28 September in any year and ends with the close of 20 November in that year, the polling day for the poll under section 19ZF or section 33, or for the election under section 120(1), must be a day not earlier than 10 February in the following year; and
-- (b) if an electoral officer receives a notice under [section 19ZC(5)](#DLM93928), [section 19ZD(4)](#DLM93930), [section 30(4)](#DLM93985), [section 31(3)](#DLM93989), or [section 120(1)(a)](#DLM94782) in the period that begins on 21 November in any year and ends with the close of 15 December in that year, the polling day for the poll under [section 19ZF](#DLM93934) or [section 33](#DLM93995), or for the election under section 120(1), must be a day not earlier than 7 March in the following year; and
-- (c) if an electoral officer receives a notice under [section 19ZC(5)](#DLM93928), [section 19ZD(4)](#DLM93930), [section 30(4)](#DLM93985), [section 31(3)](#DLM93989), or [section 120(1)(a)](#DLM94782) in the period that begins on 16 December in any year and ends with the close of 12 January in the following year, the polling day for the poll under [section 19ZF](#DLM93934) or [section 33](#DLM93995), or for the election under section 120(1), must be a day not earlier than 4 April in that following year.
+- (a) if an electoral officer receives a notice under [section 19ZC(5)](#DLM93928), [section 19ZD(4)](#DLM93930), [section 30(4)](#DLM93985), [section 31(3)](#DLM93989), or [section 120(1)(a)](#DLM94782) in the period that begins on 28 September in any year and ends with the close of 20 November in that year, the polling day for the poll under [section 19ZF](#DLM93934) or [section 33](#DLM93995), or for the election under section 120(1), must be a day not earlier than 17 February in the following year; and
+- (b) if an electoral officer receives a notice under [section 19ZC(5)](#DLM93928), [section 19ZD(4)](#DLM93930), [section 30(4)](#DLM93985), [section 31(3)](#DLM93989), or [section 120(1)(a)](#DLM94782) in the period that begins on 21 November in any year and ends with the close of 15 December in that year, the polling day for the poll under [section 19ZF](#DLM93934) or [section 33](#DLM93995), or for the election under section 120(1), must be a day not earlier than 14 March in the following year; and
+- (c) if an electoral officer receives a notice under [section 19ZC(5)](#DLM93928), [section 19ZD(4)](#DLM93930), [section 30(4)](#DLM93985), [section 31(3)](#DLM93989), or [section 120(1)(a)](#DLM94782) in the period that begins on 16 December in any year and ends with the close of 12 January in the following year, the polling day for the poll under [section 19ZF](#DLM93934) or [section 33](#DLM93995), or for the election under section 120(1), must be a day not earlier than 11 April in that following year.
 
 (2) In any case to which paragraph (a) or paragraph (b) or paragraph (c) of subsection (1) applies, the requirements of this Act apply as if the notice referred to in the paragraph had been received by the electoral officer on the last day of the period specified in that paragraph.
 
@@ -5043,6 +5056,9 @@ In any proceedings for an offence in relation to any voting documents or other o
 <details><summary>Amendment history</summary>
 
 - Section 138A: inserted, on 25 December 2002, by [section 44](../2002/85-local-electoral-amendment-act-2002.md#DLM181923) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 138A(1)(a): amended, on 26 March 2015, by [section 11(1)](../2015/19-local-electoral-amendment-act-2015.md#DLM6403315) of the Local Electoral Amendment Act 2015 (2015 No 19).
+- Section 138A(1)(b): amended, on 26 March 2015, by [section 11(2)](../2015/19-local-electoral-amendment-act-2015.md#DLM6403315) of the Local Electoral Amendment Act 2015 (2015 No 19).
+- Section 138A(1)(c): amended, on 26 March 2015, by [section 11(3)](../2015/19-local-electoral-amendment-act-2015.md#DLM6403315) of the Local Electoral Amendment Act 2015 (2015 No 19).
 
 </details>
 
@@ -5402,7 +5418,7 @@ For the purposes of the triennial general election and any poll to be held on 13
 
 (1) The number of members to be elected by the electors of 1 or more Māori wards of the district of a territorial authority (**Māori ward members**) is to be determined in accordance with the following formula:
 
-![Image](35-local-electoral-act-2001/act_nzl_pub.2002_085_bdy_s.55_gph.9_v1.jpg)
+![formula](35-local-electoral-act-2001/act_nzl_pub.2002_085_bdy_s.55_gph.9_v1.jpg)
 
 where—
 
@@ -5453,7 +5469,7 @@ where—
 
 (1) The number of members to be elected by the electors of 1 or more Māori constituencies of a regional council (**Māori constituency members**) is to be determined in accordance with the following formula:
 
-![Image](35-local-electoral-act-2001/act_nzl_pub.2002_085_bdy_s.55_gph.10_v1.jpg)
+![formula](35-local-electoral-act-2001/act_nzl_pub.2002_085_bdy_s.55_gph.10_v1.jpg)
 
 where—
 
@@ -5864,6 +5880,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Local Electoral Amendment Act 2015](../2015/19-local-electoral-amendment-act-2015.md#DLM6403302) (2015 No 19)
 
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313)
 
