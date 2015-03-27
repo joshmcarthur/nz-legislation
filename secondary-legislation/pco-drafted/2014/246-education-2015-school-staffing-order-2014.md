@@ -10,7 +10,9 @@ gazetted: "2014-07-31"
 
 # Education (2015 School Staffing) Order 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/246-education-2015-school-staffing-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/246-education-2015-school-staffing-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/246-education-2015-school-staffing-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/246/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/246-education-2015-school-staffing-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/246-education-2015-school-staffing-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/246-education-2015-school-staffing-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/246/en/2015-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 March 2015
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 28th day of July 2014
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Education.
 
 Pursuant to [section 91H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -101,6 +109,10 @@ This order applies only to State schools, and only to the 2015 school year.
 
 **board**, in relation to a State school, means the school's board
 
+**community of schools** or **community** means a group of schools that has been approved as a community of schools by the Minister
+
+**community of schools role** means the role of Community of Schools Leadership, or the role of Community of Schools Teacher (Across Community), or the role of Community of Schools Teacher (Within School)
+
 **entitlement transfer agreement** has the meaning set out in [clause 48](#DLM6189731)
 
 **Form 1 to 7 school** means a composite school that offers primary education (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964) to the extent only of the 2 years immediately before secondary education (as defined in section 2 of the Education Act 1964)
@@ -153,6 +165,13 @@ This order applies only to State schools, and only to the 2015 school year.
 **teacher** includes a principal or deputy or assistant principal (however described).
 
 (2) In this order, unless the context otherwise requires, any term or expression that is defined in [section 91A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act and used, but not defined, in this order has the same meaning as in that section.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(1) **community of schools** or **community**: inserted, on 27 March 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/36-education-2015-school-staffing-amendment-order-2015.md) of the Education (2015 School Staffing) Amendment Order 2015 (LI 2015/36).
+- Clause 6(1) **community of schools role**: inserted, on 27 March 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/36-education-2015-school-staffing-amendment-order-2015.md) of the Education (2015 School Staffing) Amendment Order 2015 (LI 2015/36).
+
+</details>
 
 <a id="DLM6190985"></a>
 
@@ -428,6 +447,36 @@ A board must not employ regular teachers to whom salary units have been allocate
 - (a) resource teachers: learning and behaviour; or
 - (b) resource teacher managers: learning and behaviour.
 
+<a id="DLM6425508"></a>
+
+#### 19A Employment of teachers in community of schools roles
+
+(1) This clause applies to a school that is a member of a community of schools.
+
+(2) The board of such a school must not employ a teacher who has a community of schools role if the number of teachers working in the relevant community of schools in that role will exceed any of the limits provided for or calculated under subclauses (3), (4), and (5).
+
+(3) Unless the Secretary otherwise agrees, a community of schools may have 1 person only in the role of Community of Schools Leadership for that community and the role must be filled by a principal who is employed by a school in that community.
+
+(4) A community of schools may have not more than the number of teachers in the role of Community of Schools Teacher (Across Community) for that community calculated by—
+
+- (a) adding the total entitlement staffing (determined under [clause 29(1) or (3)](#DLM6189719)) for each school that is a member of the community; and
+- (b) dividing the sum by the total entitlement staffing (determined under [clause 29(1) or (3)](#DLM6189719)) for all State schools and State integrated schools; and
+- (c) multiplying the resulting quotient by 1 000; and
+- (d) if the resulting product is not a whole number, rounding it down to the nearest whole number.
+
+(5) A community of schools may have not more than the number of teachers in the role of Community of Schools Teacher (Within School) for that community calculated by—
+
+- (a) adding the total entitlement staffing (determined under [clause 29(1) or (3)](#DLM6189719)) for each school that is a member of the community; and
+- (b) dividing the sum by the total entitlement staffing (determined under [clause 29(1) or (3)](#DLM6189719)) for all State schools and State integrated schools; and
+- (c) multiplying the resulting quotient by 5 000; and
+- (d) if the resulting product is not a whole number, rounding it down to the nearest whole number.
+
+<details><summary>Amendment history</summary>
+
+- Clause 19A: inserted, on 27 March 2015, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/36-education-2015-school-staffing-amendment-order-2015.md) of the Education (2015 School Staffing) Amendment Order 2015 (LI 2015/36).
+
+</details>
+
 <a id="DLM6191131"></a>
 
 #### 20 Employment of part-time teachers at high schools and area schools
@@ -580,8 +629,17 @@ A school’s total regular staffing allowance (in FTTEs) is the number obtained 
   - (xvi) any instrumental and vocal music tuition allowance:
   - (xvii) any itinerant music teacher allowance:
   - (xviii) any attached unit allowance:
+  - (xviiia) any community of schools release time allowance:
+  - (xviiib) any community of schools inquiry time allowance:
   - (xix) the sum of any additional entitlements arising from an entitlement transfer agreement; and
 - (b) subtracting from the resulting sum any entitlements that must be deducted as a result of an entitlement transfer agreement.
+
+<details><summary>Amendment history</summary>
+
+- Clause 28(a)(xviiia): inserted, on 27 March 2015, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/36-education-2015-school-staffing-amendment-order-2015.md) of the Education (2015 School Staffing) Amendment Order 2015 (LI 2015/36).
+- Clause 28(a)(xviiib): inserted, on 27 March 2015, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/36-education-2015-school-staffing-amendment-order-2015.md) of the Education (2015 School Staffing) Amendment Order 2015 (LI 2015/36).
+
+</details>
 
 <a id="DLM6189719"></a>
 
@@ -812,6 +870,37 @@ A high school to which a full-time permanently appointed itinerant teacher of a 
 #### 47 Attached unit allowance for special schools
 
 A special school’s attached unit allowance, if any, is the number of FTTEs and salary units specified in the third and fourth columns of [Schedule 4](#DLM6190122) opposite its name and the name of its attached unit in the appropriate columns of that schedule.
+
+<a id="DLM6425512"></a>
+
+#### 47A Community of schools release time allowance
+
+(1) A school’s community of schools release time allowance is 0.4 of an FTTE for each teacher employed by the school in the role of Community of Schools Leadership or Community of Schools Teacher (Across Community).
+
+(2) A school’s community of schools release time allowance is 0.08 of an FTTE for each teacher employed by the school in the role of Community of Schools Teacher (Within School).
+
+<details><summary>Amendment history</summary>
+
+- Clause 47A: inserted, on 27 March 2015, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/36-education-2015-school-staffing-amendment-order-2015.md) of the Education (2015 School Staffing) Amendment Order 2015 (LI 2015/36).
+
+</details>
+
+<a id="DLM6425513"></a>
+
+#### 47B Community of schools inquiry time allowance
+
+A school that is a member of a community of schools and—
+
+- (a) that has a formula-generated staffing allowance (determined by [clause 50](#DLM6189723) and based on provisional roles) of less than 10 FTTEs has a community of schools inquiry time allowance of 0.05 FTTE:
+- (b) that has a formula-generated staffing allowance (determined by [clause 50](#DLM6189723) and based on provisional roles) of 10 or more FTTEs has a community of schools inquiry time allowance (in FTTEs) calculated by—
+  - (i) dividing its formula-generated staffing allowance by 10; and
+  - (ii) multiplying the resulting quotient by 0.06.
+
+<details><summary>Amendment history</summary>
+
+- Clause 47B: inserted, on 27 March 2015, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/36-education-2015-school-staffing-amendment-order-2015.md) of the Education (2015 School Staffing) Amendment Order 2015 (LI 2015/36).
+
+</details>
 
 ### Adjustments to schools' total regular staffing entitlements through transfer of staffing entitlements between schools
 
@@ -1274,7 +1363,13 @@ The Secretary may exempt a board, in respect of a high school it administers, fr
 
 #### 84 Blind and vision-impaired students
 
-The Secretary may exempt the board of BLENNZ from the limitations imposed by this order if the students at the school have particular educational needs that can and should be met by the employment of not more than 50 resource teachers: vision.
+The Secretary may exempt the board of BLENNZ from the limitations imposed by this order if the students at the school have particular educational needs that can and should be met by the employment of not more than 52 resource teachers: vision.
+
+<details><summary>Amendment history</summary>
+
+- Clause 84: amended, on 27 March 2015, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/36-education-2015-school-staffing-amendment-order-2015.md) of the Education (2015 School Staffing) Amendment Order 2015 (LI 2015/36).
+
+</details>
 
 <a id="DLM6189715"></a>
 
@@ -1420,32 +1515,38 @@ The [Education (2013 School Staffing) Order 2012](https://github.com/joshmcarthu
 
 [cl 67](#DLM6190198)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 8: replaced, on 27 March 2015, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/36-education-2015-school-staffing-amendment-order-2015.md) of the Education (2015 School Staffing) Amendment Order 2015 (LI 2015/36).
+
+</details>
+
 | **School** | **Entitlement staffing in FTTEs** | **Principal's grade** | **Salary units** |
 | --- | --- | --- | --- |
-| Central Regional Health School | 21.20 | U6 | 24 |
-| Northern Health School | 59.80 | U8 | 74 |
-| Southern Regional Health School | 21.60 | U5 | 25 |
+| Central Regional Health School | 22.20 | U6 | 25 |
+| Northern Health School | 66.90 | U8 | 83 |
+| Southern Regional Health School | 24.40 | U5 | 28 |
 
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="DLM6191195"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 13 September 2014, sets limits on the numbers of teachers who may be employed at payrolled schools during the 2015 school year.
-
-The changes, other than minor drafting changes, from the [Education (2014 School Staffing) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) (the **2013 order**) are as follows:
-
-- in *[clause 6(1)](#DLM6190903)*, the word “provisionally” has been omitted from the definition of beginning teacher:
-- in *[clause 34](#DLM6190905)*, a *new paragraph (e)* for resource teacher: hearing has been added to the list of resource teachers for whom a resource teacher support allowance is payable:
-- in *[Schedule 2](#DLM6189784)*, Aotea College and Rongotai College have been removed from the list of activity centres for which an activity centre allowance is payable, and St Catherine’s College (Kilbirnie) and Tawa College have been added to the list:
-- in *[Schedule 4](#DLM6190122)*, a second unit for Central Regional Health School, the Epuni Education Programme, has been added to the list of units attached to special schools for which an attached unit allowance is payable:
-- in *[Schedule 8](#DLM6190168)*, figures have been changed to recognise increases to entitlement staffing in FTTEs for all 3 schools listed in the schedule, and changes to the principal’s grade and salary units for each of the Northern Health School and the Southern Regional Health School.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md).
 
 Date of notification in *Gazette*: 31 July 2014.
 
-This order is administered by the Ministry of Education.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Education (2015 School Staffing) Order 2014 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Education (2015 School Staffing) Amendment Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/36-education-2015-school-staffing-amendment-order-2015.md) (LI 2015/36)
