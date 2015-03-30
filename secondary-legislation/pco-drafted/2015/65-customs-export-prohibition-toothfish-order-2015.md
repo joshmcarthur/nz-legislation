@@ -1,0 +1,112 @@
+---
+title: "Customs Export Prohibition (Toothfish) Order 2015"
+work: "secondary-legislation/pco-drafted/2015/65"
+number: "LI 2015/65"
+made: "2015-03-30"
+gazetted: "2015-04-02"
+---
+
+<a id="DLM6414900"></a>
+
+# Customs Export Prohibition (Toothfish) Order 2015
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/65-customs-export-prohibition-toothfish-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/65-customs-export-prohibition-toothfish-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/65-customs-export-prohibition-toothfish-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/65/en/2015-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 30th day of March 2015
+
+Present:<br>The Hon Bill English presiding in Council
+
+Pursuant to [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, His Excellency the Governor-General makes the following order,—
+
+- (a) acting on the advice and with the consent of the Executive Council; and
+- (b) considering that the prohibition effected by this order is necessary in the public interest.
+
+**Order**
+
+<a id="DLM6414904"></a>
+
+#### 1 Title
+
+This order is the Customs Export Prohibition (Toothfish) Order 2015.
+
+<a id="DLM6414905"></a>
+
+#### 2 Commencement
+
+This order comes into force on 11 May 2015.
+
+<a id="DLM6414906"></a>
+
+#### 3 Interpretation
+
+In this order,—
+
+**catch document** means a *Dissostichus* catch document issued in accordance with the Conservation Measure
+
+**Commission** means the Commission for the Conservation of Antarctic Marine Living Resources, established under Article VII of the Convention
+
+**Conservation Measure** means the Conservation Measure 170/XVIII—
+
+- (a) as adopted by the Commission in November 1999; but
+- (b) as in force from time to time as readopted, with any amendments or modifications, by the Commission
+
+**Convention** means the Convention on the Conservation of Antarctic Marine Living Resources that was opened for signature at Canberra on 1 August 1980
+
+**export document** means a *Dissostichus* export document issued in accordance with the Conservation Measure
+
+**re-export document** means a *Dissostichus* re-export document issued in accordance with the Conservation Measure
+
+**toothfish** means any living or dead fish, and any flesh or other part (whether raw, or in any way processed or preserved) of any fish, of the following species:
+
+- (a) Antarctic toothfish (*Dissostichus mawsoni*):
+- (b) Patagonian toothfish (*Dissostichus eleginoides*).
+
+<a id="DLM6414921"></a>
+
+#### 4 Certain toothfish exports prohibited
+
+The exportation of toothfish is prohibited unless—
+
+- (a) the toothfish is covered by an appropriately completed catch document; and
+- (b) if the toothfish has, at any time before the exportation, been landed (within the meaning of the Conservation Measure), the toothfish is covered by an appropriately completed export document or, if appropriate, re-export document.
+
+<a id="DLM6414922"></a>
+
+#### 5 Revocation
+
+The [Customs Export Prohibition (Toothfish) Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/64-customs-export-prohibition-toothfish-order-2009.md) (SR 2009/64) is revoked.
+
+2015-05-11
+
+[Customs Export Prohibition (Toothfish) Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/64-customs-export-prohibition-toothfish-order-2009.md)
+
+Michael Webster,<br>Clerk of the Executive Council.
+
+<a id="DLM6414924"></a>
+
+## Explanatory note
+
+*This note is not part of the order, but is intended to indicate its general effect.*
+
+This order, which comes into force on 11 May 2015, is made under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md). It prohibits the exportation of 2 species of toothfish unless—
+
+- the toothfish is covered by an appropriately completed catch document; and
+- if the toothfish has, at any time before the exportation, been landed (within the meaning of the Conservation Measure as defined in this order), the toothfish is covered by an appropriately completed export document or, if appropriate, re-export document.
+
+Those documents are required by the catch documentation scheme for toothfish under Conservation Measure 170/XVIII. That Conservation Measure was adopted by the Commission for the Conservation of Antarctic Marine Living Resources in 1999, under Article IX of the Convention on the Conservation of Antarctic Marine Living Resources (sometimes called CCAMLR). It is from time to time carried forward, with amendments or modifications adopted, by the Commission (as, for example, in Conservation Measure 10-05 (2014)).
+
+The Fisheries (Toothfish Catch Documentation Scheme) Regulations 2000 also give effect to the Conservation Measure.
+
+This order continues the prohibition in the [Customs Export Prohibition (Toothfish) Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/64-customs-export-prohibition-toothfish-order-2009.md) (including as it was, in 2012, extended for a further period of 3 years), and revokes that order.
+
+Under [section 56(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, this order expires on the close of 31 December 2015 except so far as it is expressly confirmed by Act of Parliament passed during 2015. Even if confirmed completely in that way, under [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 this order expires on the close of 10 May 2018 unless it is sooner revoked or extended for a further period of up to 3 years.
+
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+
+Date of notification in *Gazette*: 2 April 2015.
+
+This order is administered by the New Zealand Customs Service.
