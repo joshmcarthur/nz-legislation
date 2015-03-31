@@ -10,9 +10,9 @@ gazetted: "2014-03-20"
 
 # Fisheries (Total Allowable Catch and Total Allowable Commercial Catch) Notice 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/80-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-notice-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/80-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-notice-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/80-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-notice-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/80/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/80-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-notice-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/80-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-notice-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/80-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-notice-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/80/en/2015-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2014
+**Version as at:** 31 March 2015
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -110,13 +110,13 @@ The notices set out in [Schedule 2](#DLM6002308) are revoked, or are amended as 
 |  | CHC9 | 4 | 4 |
 |  | CHC10 | 0 | 0 |
 |  |  |  |  |
-| Rock lobster—spiny red | CRA1 |  | 130.496 |
+| Rock lobster—spiny red | CRA1 | 273.062 | 131.062 |
 |  | CRA2 | 416.500 | 200.000 |
 |  | CRA3 | 389.950 | 260.950 |
 |  | CRA4 | 662.000 | 467.000 |
 |  | CRA5 | 467.000 | 350.000 |
 |  | CRA6 | 370.000 | 360.000 |
-|  | CRA7 | 86.000 | 66.000 |
+|  | CRA7 | 117.720 | 97.720 |
 |  | CRA8 | 1 053.000 | 962.000 |
 |  | CRA9 | 115.800 | 60.800 |
 |  | CRA10 |  | 0.086 |
@@ -208,7 +208,7 @@ The notices set out in [Schedule 2](#DLM6002308) are revoked, or are amended as 
 |  |  |  |  |
 | Southern blue whiting | SBW1 | 8 | 8 |
 |  | SBW6A | 1 640 | 1 640 |
-|  | SBW6B | 7 000 | 6 860 |
+|  | SBW6B | 3 000 | 2 940 |
 |  | SBW6I | 40 000 | 39 200 |
 |  | SBW6R | 5 500 | 5 500 |
 |  |  |  |  |
@@ -244,6 +244,7 @@ The notices set out in [Schedule 2](#DLM6002308) are revoked, or are amended as 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 31 March 2015 (applying on and from the first day of the fishing year starting on 1 April 2015), by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/52-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-amendment.md) of the Fisheries (Total Allowable Catch and Total Allowable Commercial Catch) Amendment Notice 2015 (LI 2015/52).
 - Schedule 1: amended, on 31 March 2014 (applying on and from the first day of the fishing year starting on 1 April 2014), by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/81-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-amendment.md) of the Fisheries (Total Allowable Catch and Total Allowable Commercial Catch) Amendment Notice 2014 (LI 2014/81).
 
 </details>
@@ -359,5 +360,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Total Allowable Catch and Total Allowable Commercial Catch) Amendment Notice 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/52-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-amendment.md) (LI 2015/52)
 
 [Fisheries (Total Allowable Catch and Total Allowable Commercial Catch) Amendment Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/81-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-amendment.md) (LI 2014/81)
