@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2015-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 31 March 2015
 
 **Assent:** 6 September 2006
 
@@ -270,14 +270,14 @@ This Act is the KiwiSaver Act 2006.
 **salary or wages**, in relation to any person, means salary or wages as defined in [section RD 5(1)(a) to (c)](../2007/97-income-tax-act-2007.md#DLM1519947) of the Income Tax Act 2007 (whether the salary or wages are primary or secondary employment earnings) except that, in this Act,—
 
 - (a) it excludes—
-  - (i) salary or wages described in [section RD 5(4), (6)(b) to (bd), (6)(c), and (8)](../2007/97-income-tax-act-2007.md#DLM1519947) and [RD 68](../2007/97-income-tax-act-2007.md#DLM1520170) of the Income Tax Act 2007; and
+  - (i) salary or wages described in [section RD 5(4), (6)(b) to (bc), (6)(c), and (8)](../2007/97-income-tax-act-2007.md#DLM1519947) and [RD 68](../2007/97-income-tax-act-2007.md#DLM1520170) of the Income Tax Act 2007; and
   - (ia) a payment under a Voluntary Bonding Scheme that is funded by the Ministry for Primary Industries, the Ministry of Health, or the Ministry of Education; and
   - (ib) *\[Repealed\]*
   - (ii) payments that are income under [section CF (1)(b) to (e), (g), or (h)](../2007/97-income-tax-act-2007.md#DLM1512819) of that Act; and
   - (iii) expenditure on account of an employee and allowances calculated by reference to reasonable actual costs, if the expenditure or allowances are for accommodation overseas or other costs of living overseas; and
   - (iv) for the purposes of contributions to complying superannuation funds, bonuses, commissions, and other amounts not included in an employee’s gross base salary or wages by the relevant complying superannuation fund; and
   - (v) for the purposes of [subpart 3A](#DLM1233468) of Part 3 of this Act,—
-    - (A) salary or wages described in [section RD 5(1)(b)(iii) and (7)](../2007/97-income-tax-act-2007.md#DLM1519947) of the Income Tax Act 2007; and
+    - (A) salary or wages described in [section RD 5(1)(b)(iii), (6)(bd) to (bg), and (7)](../2007/97-income-tax-act-2007.md#DLM1519947) of the Income Tax Act 2007; and
     - (B) payments of weekly compensation, as defined in the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), made by an employer, unless the employer chooses to not exclude the payments from this definition of salary or wages:
 - (b) it includes extra pay (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007), unless—
   - (i) otherwise excluded under paragraph (a) of this definition; or
@@ -366,10 +366,12 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **retirement scheme**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **salary or wages**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **salary or wages** paragraph (a): substituted, on 1 April 2008, by [section 27(13)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) **salary or wages** paragraph (a)(i): amended (with effect on 5 January 2010), on 17 July 2013, by [section 147(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166149) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 4(1) **salary or wages** paragraph (a)(i): amended (with effect on 7 December 2014), on 31 March 2015, by [section 4(a)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320710) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section 4(1) **salary or wages** paragraph (a)(i): amended (with effect on 1 April 2008), on 29 August 2011, by [section 210(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819777) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 4(1) **salary or wages** paragraph (a)(ia): inserted, on 17 July 2013, by [section 147(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166149) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 4(1) **salary or wages** paragraph (a)(ib): repealed (with effect on 1 April 2008), on 29 August 2011, by [section 210(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819777) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 4(1) **salary or wages** paragraph (a)(v)(A): amended, on 31 March 2015, by [section 4(c)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320710) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section 4(1) **salary or wages** paragraph (a)(v)(A): amended (with effect on 7 December 2014), on 31 March 2015, by [section 4(b)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320710) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section 4(1) **salary or wages** paragraph (a)(v)(B): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 4(1) **salary or wages** paragraph (b): substituted, on 1 April 2008, by [section 27(13)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **salary or wages** paragraph (b)(ii): amended (with effect on 1 April 2013), on 17 July 2013, by [section 147(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166149) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -595,6 +597,7 @@ The automatic enrolment rules apply to every employee who is not a secondee and�
   - (i) [section RD 5(1)(b)(iii)](../2007/97-income-tax-act-2007.md#DLM1519947) (which relates to certain ACC payments):
   - (ii) [section RD 5(3)](../2007/97-income-tax-act-2007.md#DLM1519947) (which relates to payments to working partners):
   - (iib) [section RD 5(3B)](../2007/97-income-tax-act-2007.md#DLM1519947) (which relates to payments to working owners):
+  - (iic) [section RD 5(6)(be) to (bg)](../2007/97-income-tax-act-2007.md#DLM1519947) (which relate to payments made under the [Veterans’ Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772)):
   - (iii) [section RD 5(7)](../2007/97-income-tax-act-2007.md#DLM1519947) (which relates to parental leave payments paid under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987):
 - (b) if the new employment is as an election day worker or a private domestic worker as those terms are defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007:
 - (c) if the employee is not required to have tax deductions made from his or her salary or wages under the PAYE rules:
@@ -606,6 +609,7 @@ The automatic enrolment rules apply to every employee who is not a secondee and�
 
 - Section 14(1)(a): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 14(1)(a)(iib): inserted, on 1 April 2011, by [section 172](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425836) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 14(1)(a)(iic): inserted, on 31 March 2015, by [section 5](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320712) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section 14(1)(b): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 14(1)(c): amended, on 21 May 2007, by [section 60](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408516) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 14(1)(d): added, on 21 May 2007, by [section 60](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408516) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
@@ -1935,7 +1939,7 @@ Any amount that is held by the Commissioner under [section 70(2)](#DLM379044) is
 
 (3) Subject to [sections 75 to 77](#DLM379053), as soon as practicable after entering an amount in the holding account under this section, the Commissioner must pay the amount to the provider of the relevant KiwiSaver scheme.
 
-(4) Money entered in the holding account under this section is trust money for the purposes of [sections 66 to 68](../1989/44-public-finance-act-1989.md#DLM162982) of the Public Finance Act 1989 .
+(4) Money entered in the holding account under this section is trust money for the purposes of [sections 66 to 68](../1989/44-public-finance-act-1989.md#DLM162982) of the Public Finance Act 1989.
 
 <a id="DLM379053"></a>
 
@@ -6547,6 +6551,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40): [sections 4–9](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320710)
 
 [KiwiSaver (Vulnerable Children) Amendment Act 2014](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110593) (2014 No 42)
 
