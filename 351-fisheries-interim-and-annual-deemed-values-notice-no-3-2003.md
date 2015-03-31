@@ -10,9 +10,9 @@ gazetted: "2003-12-04"
 
 # Fisheries (Interim and Annual Deemed Values) Notice (No 3) 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/351-fisheries-interim-and-annual-deemed-values-notice-no-3-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/351-fisheries-interim-and-annual-deemed-values-notice-no-3-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/351-fisheries-interim-and-annual-deemed-values-notice-no-3-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/351/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/351-fisheries-interim-and-annual-deemed-values-notice-no-3-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/351-fisheries-interim-and-annual-deemed-values-notice-no-3-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/351-fisheries-interim-and-annual-deemed-values-notice-no-3-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/351/en/2015-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2014
+**Version as at:** 31 March 2015
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -169,12 +169,12 @@ This notice applies to fish taken on or after 1 April 2004.
 | DSU7 | 0.21 | 0.42 |
 | DSU8 | 0.21 | 0.42 |
 | DSU9 | 0.21 | 0.42 |
-| GSC1 | 1.62 | 1.80 |
-| GSC3 | 1.62 | 1.80 |
-| GSC5 | 1.62 | 1.80 |
-| GSC6A | 1.62 | 1.80 |
-| GSC6B | 1.62 | 1.80 |
-| GSC10 | 1.62 | 1.80 |
+| GSC1 | 0.09 | 0.10 |
+| GSC3 | 0.09 | 0.10 |
+| GSC5 | 0.09 | 0.10 |
+| GSC6A | 0.09 | 0.10 |
+| GSC6B | 0.09 | 0.10 |
+| GSC10 | 0.09 | 0.10 |
 | HOR1 | 0.06 | 0.12 |
 | HOR2 | 0.06 | 0.12 |
 | HOR3 | 0.06 | 0.12 |
@@ -245,6 +245,7 @@ This notice applies to fish taken on or after 1 April 2004.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 31 March 2015 (applying on and from the first day of the fishing year starting on 1 April 2015), by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/53-fisheries-interim-and-annual-deemed-values-notice-no-3-2003-amendment-notice.md) of the Fisheries (Interim and Annual Deemed Values) Notice (No 3) 2003 Amendment Notice 2015 (LI 2015/53).
 - Schedule 1: amended, on 31 March 2014 (applying on and from the fishing year starting on 1 April 2014), by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/82-fisheries-interim-and-annual-deemed-values-notice-no-3-2003-amendment-notice.md) of the Fisheries (Interim and Annual Deemed Values) Notice (No 3) 2003 Amendment Notice 2014 (LI 2014/82).
 
 </details>
@@ -322,6 +323,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Interim and Annual Deemed Values) Notice (No 3) 2003 Amendment Notice 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/53-fisheries-interim-and-annual-deemed-values-notice-no-3-2003-amendment-notice.md) (LI 2015/53)
 
 [Fisheries (Interim and Annual Deemed Values) Notice (No 3) 2003 Amendment Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/82-fisheries-interim-and-annual-deemed-values-notice-no-3-2003-amendment-notice.md) (LI 2014/82)
 
