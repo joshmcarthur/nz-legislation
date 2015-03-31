@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2015-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2015-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2015
+**Version as at:** 31 March 2015
 
 **Assent:** 1 November 2007
 
@@ -4736,7 +4736,11 @@ amount , corresponding income year , income , income year , personal service reh
 - (e) a New Zealand superannuation payment:
 - (f) a parental leave payment paid under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103):
 - (g) a pension:
-- (h) a veteran’s pension.
+- (h) a veteran’s pension:
+- (i) a retirement lump sum paid under Part 5, [subpart 7](../2014/56-veterans-support-act-2014.md#DLM6209607) of the Veterans’ Support Act 2014:
+- (j) weekly income compensation paid under Part 3, [subpart 4](../2014/56-veterans-support-act-2014.md#DLM5537962) of that Act:
+- (k) weekly compensation paid under Part 4, [subpart 5](../2014/56-veterans-support-act-2014.md#DLM5602254) of that Act:
+- (l) weekly compensation or aggregated payments, as applicable, paid under schedule 2, part 4, [clause 54](../2014/56-veterans-support-act-2014.md#DLM5602412), [55](../2014/56-veterans-support-act-2014.md#DLM5602413), [58](../2014/56-veterans-support-act-2014.md#DLM5602416), or [59](../2014/56-veterans-support-act-2014.md#DLM5602417) of that Act.
 
 **Some definitions**
 
@@ -4756,8 +4760,8 @@ amount , corresponding income year , income , income year , personal service reh
 - (e) a payment under a policy of personal accident or sickness insurance under section 188(1)(a) of the Accident Insurance Act 1998, as it was immediately before its repeal by section 7 of the Accident Insurance Amendment Act 2000, of compensation for loss of earnings or loss of potential earning capacity as it relates to work-related personal injury:
 - (f) a payment under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) paid by the Corporation as defined in that Act, of weekly compensation that is not recovered or recoverable under [section 248](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103114) of that Act:
 - (g) a payment under [section 81(1)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101426) of the Accident Compensation Act 2001 paid by the Corporation as defined in that Act, for attendant care as defined in schedule 1, [clause 12](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104562) of that Act:
-- (h) a personal service rehabilitation payment for a person under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
-- (i) a payment of weekly compensation made under [subpart 5](../2014/56-veterans-support-act-2014.md#DLM5602254) of Part 4 of the Veterans' Support Act 2014
+- (h) a personal service rehabilitation payment for a person under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)
+- (i) *\[Repealed\]*
 
 **education grant** means a basic grant or an independent circumstances grant under regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
@@ -4773,6 +4777,11 @@ accident compensation payment , amount , chief executive of the administering de
 <details><summary>Amendment history</summary>
 
 - Section CF 1(1)(d): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section CF 1(1)(h): replaced (with effect on 7 December 2014), on 31 March 2015, by [section 11(1)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320716) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section CF 1(1)(i): replaced, on 31 March 2015, by [section 11(2)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320716) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section CF 1(1)(j): inserted, on 31 March 2015, by [section 11(2)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320716) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section CF 1(1)(k): inserted, on 31 March 2015, by [section 11(2)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320716) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section CF 1(1)(l): inserted, on 31 March 2015, by [section 11(2)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320716) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section CF 1(2) **accident compensation payment** paragraph (a): amended (with effect on 1 April 2008), on 7 December 2009, by [section 7](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226516) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section CF 1(2) **accident compensation payment** paragraph (b): amended (with effect on 1 April 2008), on 7 December 2009, by [section 7](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226516) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section CF 1(2) **accident compensation payment** paragraph (f): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 26](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178419) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -4781,7 +4790,7 @@ accident compensation payment , amount , chief executive of the administering de
 - Section CF 1(2) **accident compensation payment** paragraph (g): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CF 1(2) **accident compensation payment** paragraph (h): added (with effect on 1 April 2008), on 6 October 2009, by [section 26](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178419) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CF 1(2) **accident compensation payment** paragraph (h): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section CF 1(2) **accident compensation payment** paragraph (i): inserted, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
+- Section CF 1(2) **accident compensation payment** paragraph (i): repealed, on 31 March 2015, by [section 11(3)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320716) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section CF 1 list of defined terms **living alone payment**: repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section CF 1 list of defined terms **personal service rehabilitation payment**: inserted, on 1 July 2008, by [section 320(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172380) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -6484,7 +6493,7 @@ consideration , income , petroleum miner
 
 - (a) it is directly attributable to drilling or acquiring the exploratory well; and
 - (b) the petroleum miner or a holder of a previous interest in the well is or has been allowed a deduction for it as petroleum exploration expenditure; and
-- (c) it is incurred in relation to the permit held currently by the petroleum miner, or a previous permit surrendered in exchange for the permit currently held under [section 32(3)](../1991/70-crown-minerals-act-1991.md#DLM5226938) of the Crown Minerals Act 1991.
+- (c) it is incurred in relation to the permit held currently by the petroleum miner, or a previous permit surrendered in exchange for the permit currently held under [section 32(3)](../1991/70-crown-minerals-act-1991.md#DLM246341) of the Crown Minerals Act 1991.
 
 **Timing of income**
 
@@ -8596,7 +8605,12 @@ employment income , exempt income , foreign-sourced amount , income , transition
 
 (1) The following are exempt income:
 
-- (a) a pension or allowance under the [Veterans' Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) (including a lump sum paid pursuant to an election under [section 53(1)(b)](../2014/56-veterans-support-act-2014.md#DLM5537956) of that Act), other than weekly compensation paid under [subpart 5](../2014/56-veterans-support-act-2014.md#DLM5602254) of Part 4 of that Act or a veteran’s pension:
+- (a) a pension or allowance under the Veterans’ Support Act 2014, including a lump sum paid pursuant to an election under [section 53(1)(b)](../2014/56-veterans-support-act-2014.md#DLM5537956) of that Act, but excluding—
+  - (i) a veteran’s pension:
+  - (ii) a retirement lump sum paid under Part 5, [subpart 7](../2014/56-veterans-support-act-2014.md#DLM6209607) of that Act:
+  - (iii) weekly income compensation paid under Part 3, [subpart 4](../2014/56-veterans-support-act-2014.md#DLM5537962) of that Act:
+  - (iv) weekly compensation paid under Part 4, [subpart 5](../2014/56-veterans-support-act-2014.md#DLM5602254) of that Act:
+  - (v) weekly compensation or aggregated payments, as applicable, paid under schedule 2, part 4, [clause 54](../2014/56-veterans-support-act-2014.md#DLM5602412), [55](../2014/56-veterans-support-act-2014.md#DLM5602413), [58](../2014/56-veterans-support-act-2014.md#DLM5602416), or [59](../2014/56-veterans-support-act-2014.md#DLM5602417) of that Act:
 - (b) a pension or allowance of any other kind granted in New Zealand or overseas by any government relating to any war or to disability attributable to or aggravated by service in the armed forces or the police:
 - (c) a payment of portable New Zealand superannuation:
 - (d) a payment of portable veteran’s pension:
@@ -8617,7 +8631,10 @@ amount , exempt income , New Zealand superannuation , overseas pension , pay , p
 
 <details><summary>Amendment history</summary>
 
-- Section CW 28(1)(a): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
+- Section CW 28(1)(a): replaced (with effect on 7 December 2014), on 31 March 2015, by [section 12(1)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320717) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section CW 28(1)(a)(iii): inserted, on 31 March 2015, by [section 12(2)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320717) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section CW 28(1)(a)(iv): inserted, on 31 March 2015, by [section 12(2)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320717) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section CW 28(1)(a)(v): inserted, on 31 March 2015, by [section 12(2)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320717) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section CW 28(2)(a)(i): amended, on 17 July 2013, by [section 15(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165821) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CW 28(2)(a)(ii): amended, on 5 December 2013, by [section 12(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section CW 28(2)(b): amended, on 17 July 2013, by [section 15(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165821) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -19689,7 +19706,7 @@ Expenditure that a person incurs in buying a petroleum mining asset is treated a
 
 - (a) petroleum is produced in commercial quantities on a continuing basis under a petroleum permit that is the one being bought; or
 - (b) petroleum is produced in commercial quantities on a continuing basis under a petroleum permit that applies to the permit area in which an asset of the kind described in [section CT 7(1)(b) or (c)](#DLM1512971) (Meaning of petroleum mining asset) is to be used; or
-- (c) an application for a petroleum mining permit for the permit area has been made by a person entitled under [section 32(3)](../1991/70-crown-minerals-act-1991.md#DLM5226938) of the Crown Minerals Act 1991.
+- (c) an application for a petroleum mining permit for the permit area has been made by a person entitled under [section 32(3)](../1991/70-crown-minerals-act-1991.md#DLM246341) of the Crown Minerals Act 1991.
 
 permit area , petroleum , petroleum development expenditure , petroleum mining asset , petroleum permit
 
@@ -70025,7 +70042,13 @@ tax credit
 
 **Incapacity**
 
-(3) The incapacity referred to in subsection (2)(b) and (d) is an incapacity due to personal injury by accident for which an accident compensation earnings-related payment, weekly income compensation under [subpart 4](../2014/56-veterans-support-act-2014.md#DLM5537962) of Part 3 of the Veterans' Support Act 2014 or weekly compensation under [subpart 5](../2014/56-veterans-support-act-2014.md#DLM5602254) of Part 4 of that Act, or both, has been, is being, or will be paid.
+(3) The incapacity referred to in subsection (2)(b) and (d) is an incapacity due to—
+
+- (a) personal injury by accident for which an accident compensation earnings-related payment has been, is being, or will be paid:
+- (b) a service-related (as defined in [section 7](../2014/56-veterans-support-act-2014.md#DLM5537730) of the Veterans’ Support Act 2014) injury, illness, condition, or whole-person impairment for which a payment has been, is being, or will be paid, under the [Veterans’ Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772), and the payment is––
+  - (i) weekly income compensation paid under Part 3, [subpart 4](../2014/56-veterans-support-act-2014.md#DLM5537962) of that Act:
+  - (ii) weekly compensation paid under Part 4, [subpart 5](../2014/56-veterans-support-act-2014.md#DLM5602254) of that Act:
+  - (iii) weekly compensation or aggregated payments, as applicable, paid under schedule 2, part 4, [clause 54](../2014/56-veterans-support-act-2014.md#DLM5602412) or [55](../2014/56-veterans-support-act-2014.md#DLM5602413) of that Act.
 
 accident compensation earnings-related payment , civil union partner , de facto partner , employment , pay , pay period , spouse
 
@@ -70038,8 +70061,7 @@ accident compensation earnings-related payment , civil union partner , de facto 
 - Section MA 7(2)(c): amended (with effect on 1 April 2008), on 2 November 2012, by [section 120(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985891) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MA 7(2)(d): inserted (with effect on 1 April 2008), on 2 November 2012, by [section 120(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985891) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MA 7(2)(d): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
-- Section MA 7(3): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
-- Section MA 7(3): amended (with effect on 1 April 2008), on 2 November 2012, by [section 120(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985891) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MA 7(3): replaced, on 31 March 2015, by [section 13](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419309) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section MA 7 list of defined terms **employment**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 349(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178652) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -85793,7 +85815,7 @@ amount , amount of tax , Commissioner , employee , employer , employer monthly s
   - (i) a bonus, commission, gratuity, overtime pay, or other pay of any kind; and
   - (ii) a payment described in subsections (2) to (8); and
   - (iii) an accident compensation earnings-related payment; and
-  - (iv) weekly income compensation under [subpart 4](../2014/56-veterans-support-act-2014.md#DLM5537962) of Part 3 of the Veterans' Support Act 2014 or weekly compensation under [subpart 5](../2014/56-veterans-support-act-2014.md#DLM5602254) of Part 4 of that Act; and
+  - (iv) *\[Repealed\]*
 - (c) does not include—
   - (i) an amount of exempt income:
   - (ii) an extra pay:
@@ -85839,7 +85861,10 @@ amount , amount of tax , Commissioner , employee , employer , employer monthly s
 - (b) an income-tested benefit:
 - (bb) a veteran's pension, other than a veteran's pension paid under [section 182](../2014/56-veterans-support-act-2014.md#DLM5650812) of the Veterans' Support Act 2014:
 - (bc) New Zealand superannuation, other than New Zealand superannuation paid under [section 26(2)(b)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114259) of the New Zealand Superannuation and Retirement Income Act 2001:
-- (bd) *\[Repealed\]*
+- (bd) a retirement lump sum paid under Part 5, [subpart 7](../2014/56-veterans-support-act-2014.md#DLM6209607) of the Veterans’ Support Act 2014:
+- (be) weekly income compensation paid under Part 3, [subpart 4](../2014/56-veterans-support-act-2014.md#DLM5537962) of the Veterans’ Support Act 2014:
+- (bf) weekly compensation paid under Part 4, [subpart 5](../2014/56-veterans-support-act-2014.md#DLM5602254) of the Veterans’ Support Act 2014:
+- (bg) weekly compensation or aggregated payments, as applicable, paid under schedule 2, part 4, [clause 54](../2014/56-veterans-support-act-2014.md#DLM5602412), [55](../2014/56-veterans-support-act-2014.md#DLM5602413), [58](../2014/56-veterans-support-act-2014.md#DLM5602416), or [59](../2014/56-veterans-support-act-2014.md#DLM5602417) of the Veterans’ Support Act 2014:
 - (c) a basic grant and independent circumstances grant made under regulations made under [section 193](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964, [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, or an enactment substituted for those sections.
 
 **Parental leave payments**
@@ -85861,7 +85886,7 @@ accident compensation earnings-related payment , accommodation , amount , de fac
 <details><summary>Amendment history</summary>
 
 - Section RD 5(1)(b)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 504(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 5(1)(b)(iv): inserted, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
+- Section RD 5(1)(b)(iv): repealed (with effect on 7 December 2014), on 31 March 2015, by [section 14(1)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320719) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section RD 5(1)(c)(v): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 126(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123539) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RD 5(1)(c)(v): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 504(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(1)(c)(vi): amended, on 1 April 2012, by [section 8(1)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741014) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
@@ -85878,7 +85903,10 @@ accident compensation earnings-related payment , accommodation , amount , de fac
 - Section RD 5(6)(bb): inserted, on 5 January 2010, by [section 102](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586209) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 5(6)(bb): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Section RD 5(6)(bc): inserted, on 5 January 2010, by [section 102](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586209) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 5(6)(bd): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section RD 5(6)(bd): replaced (with effect on 7 December 2014), on 31 March 2015, by [section 14(2)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320719) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section RD 5(6)(be): inserted, on 31 March 2015, by [section 14(3)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320719) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section RD 5(6)(bf): inserted, on 31 March 2015, by [section 14(3)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320719) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section RD 5(6)(bg): inserted, on 31 March 2015, by [section 14(3)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320719) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section RD 5(6)(c): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 122(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819725) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RD 5(8) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 504(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(8): added (with effect on 1 April 2008), on 6 October 2009, by [section 504(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -122188,6 +122216,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40): [sections 11–14](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320716)
 
 Veterans' Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
