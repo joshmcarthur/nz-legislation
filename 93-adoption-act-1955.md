@@ -9,9 +9,9 @@ assent: "1955-10-27"
 
 # Adoption Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2014
+**Version as at:** 1 April 2015
 
 **Assent:** 27 October 1955
 
@@ -544,7 +544,7 @@ provided that,—
 
 (5) The first proviso to subsection (2)(a) applies subject to [section 6(2)](../1991/142-child-support-act-1991.md#DLM253517) of the Child Support Act 1991.
 
-(6) The first proviso to subsection (2)(i) applies subject to [section 25(1)(b)(iii)](../1991/142-child-support-act-1991.md#DLM253561) of the Child Support Act 1991.
+(6) The first proviso to subsection (2)(i) applies subject to [section 25(2)(b)](../1991/142-child-support-act-1991.md#DLM253561) of the Child Support Act 1991.
 
 1950 No 18 s 2
 
@@ -562,6 +562,7 @@ provided that,—
 - Section 16(4): inserted, on 1 July 1992, by [section 243](../1991/142-child-support-act-1991.md#DLM257701) of the Child Support Act 1991 (1991 No 142).
 - Section 16(5): inserted, on 1 July 1992, by [section 243](../1991/142-child-support-act-1991.md#DLM257701) of the Child Support Act 1991 (1991 No 142).
 - Section 16(6): inserted, on 1 July 1992, by [section 243](../1991/142-child-support-act-1991.md#DLM257701) of the Child Support Act 1991 (1991 No 142).
+- Section 16(6): amended, on 1 April 2015, by [section 35](../2013/12-child-support-amendment-act-2013.md#DLM4071851) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -1127,6 +1128,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
+
+Child Support Amendment Act 2013 (2013 No 12): [section 35](../2013/12-child-support-amendment-act-2013.md#DLM4071851)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
