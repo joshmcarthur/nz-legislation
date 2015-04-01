@@ -10,9 +10,9 @@ gazetted: "2011-03-31"
 
 # Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2015-01-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 January 2015
+**Version as at:** 1 April 2015
 
 Anand Satyanand, Governor-General
 
@@ -1104,6 +1104,20 @@ The Registrar may require a person operating a motor vehicle that has affixed to
 
 </details>
 
+<a id="DLM6440745"></a>
+
+#### 64A Additional fee for certain RUC vehicles
+
+(1) The additional fee payable under [section 269A](../../../act/public/1998/110-land-transport-act-1998.md#DLM6087601) of the Act in respect of certain classes of RUC vehicles is specified in [Part 2AB](#DLM6440749) of Schedule 5.
+
+(2) The additional fee is payable at the same time as the fee payable in respect of an application for a licence for a motor vehicle or for the issue of trade plates (as the case may be).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 64A: inserted, on 1 April 2015, by [regulation 5](../2014/378-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6323104) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2014 (LI 2014/378).
+
+</details>
+
 <a id="DLM2938414"></a>
 
 #### 65 Fees for replacement certificates and licences, and duplicate and replacement plates
@@ -1606,7 +1620,7 @@ The regulations set out in [Schedule 8](#DLM2938494) are amended in the manner s
 | --- |
 | *Diagram 1* |
 
-![Image](79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011/landsch1diagram1v2.jpg)
+![Diagram of a Form of licence](79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011/landsch1diagram1v2.jpg)
 
 <a id="DLM3274500"></a>
 
@@ -1713,7 +1727,7 @@ The regulations set out in [Schedule 8](#DLM2938494) are amended in the manner s
 | --- |
 | *Diagram 2* |
 
-![Image](79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011/landsch3diagram3v1.jpg)
+![Diagram of a trade plate](79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011/landsch3diagram3v1.jpg)
 
 <a id="DLM2938469"></a>
 
@@ -1819,6 +1833,20 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 <details><summary>Amendment history</summary>
 
 - Schedule 5 Part 2A: inserted, on 1 October 2012, by [regulation 19(3)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
+
+<a id="DLM6440749"></a>
+
+### Part 2AB Additional fee payable in respect of certain classes of RUC vehicles
+
+|  | **Vehicle type** | **Fee ($)** |
+| --- | --- | --- |
+| 1 | Additional fee payable in respect of a tractor operated at a speed that exceeds 40 km per hour | 367.00 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 2AB item 1: inserted, on 1 April 2015, by [regulation 9](../2014/378-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6323113) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2014 (LI 2014/378).
 
 </details>
 
@@ -2112,7 +2140,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2014](../2014/378-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6323158) (LI 2014/378):
+[Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2014](../2014/378-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6323158) (LI 2014/378)
 
 [Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2013](../2013/405-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM5637709) (SR 2013/405)
 
