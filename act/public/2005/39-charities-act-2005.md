@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Charities Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 April 2015
 
 **Assent:** 20 April 2005
 
@@ -200,6 +200,18 @@ The purpose of this Act is—
 
 (3) Subsections (1) and (2) do not limit [sections 31 to 36](#DLM345049), and [40](#DLM345062).
 
+<a id="DLM6439437"></a>
+
+#### 6A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM6440703) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 6A: inserted, on 1 April 2015, by [section 4](../2014/63-charities-amendment-act-2014.md#DLM6187708) of the Charities Amendment Act 2014 (2014 No 63).
+
+</details>
+
 <a id="DLM345009"></a>
 
 #### 7 Act binds the Crown
@@ -236,7 +248,7 @@ This Act binds the Crown.
 
 (6) The chief executive must supply all secretarial and administrative services required to enable the Board to perform or exercise its functions, duties, and powers.
 
-(7) The [Schedule](#DLM345522) applies to the Board and to the members and chairperson of the Board.
+(7) [Schedule 2](#DLM4572443) applies to the Board and to the members and chairperson of the Board.
 
 <details><summary>Amendment history</summary>
 
@@ -395,7 +407,7 @@ The functions of the chief executive are—
 
 - (a) in accordance with a ruling made under [Part 5A](../1994/166-tax-administration-act-1994.md#DLM353678) of the Tax Administration Act 1994,—
   - (i) an amount of income derived by the trustees in trust is treated as having been derived by the trustees in trust for charitable purposes for the purposes of [section CW 41](../2007/97-income-tax-act-2007.md#DLM1513269) of the Income Tax Act 2007; or
-  - (ii) income is treated as having been derived directly or indirectly from a business carried on by, or for, or for the benefit of the trustees in trust for charitable purposes for the purposes of [section CW 42](../2007/97-income-tax-act-2007.md#DLM1513271) of the Income Tax Act 2007; or
+  - (ii) income is treated as having been derived directly or indirectly from a business carried on by, or for, or for the benefit of, the trustees in trust for charitable purposes for the purposes of [section CW 42](../2007/97-income-tax-act-2007.md#DLM1513271) of the Income Tax Act 2007; or
 - (b) the income derived by the trustees is deemed to be income derived by trustees in trust for charitable purposes under [section 24B](../1955/37-maori-trust-boards-act-1955.md#DLM289520) of the Maori Trust Boards Act 1955.
 
 (3) A society or an institution must be treated as complying with subsection (1)(b) if, in accordance with a ruling made under [Part 5A](../1994/166-tax-administration-act-1994.md#DLM353678) of the Tax Administration Act 1994, that society or institution is treated as being a society or institution that is established and maintained exclusively for charitable purposes and not carried on for the private pecuniary profit of any individual for the purposes of [section CW 41](../2007/97-income-tax-act-2007.md#DLM1513269) or [CW 42](../2007/97-income-tax-act-2007.md#DLM1513271) of the Income Tax Act 2007.
@@ -1067,7 +1079,10 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 - (b) dated and signed on behalf of the entity; and
 - (c) sent or delivered to the chief executive.
 
-(2) The annual returns of charitable entities must be in the form, contain the particulars, and comply with the directions as to the preparation of those returns that are prescribed by the chief executive under [section 42](#DLM345065).
+(2) The annual return of a charitable entity must—
+
+- (a) be in the form, contain the particulars, and comply with the directions as to the preparation of those returns that are prescribed by the chief executive under [section 42](#DLM345065); and
+- (b) be accompanied by a copy of the financial statements of the charitable entity (or, in the case of [section 46(1A)(b)](#DLM345073), of each entity that forms part of the single entity) for the most recently completed accounting period.
 
 (3) For the purposes of this Act,—
 
@@ -1092,8 +1107,7 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 <details><summary>Amendment history</summary>
 
 - Section 41(1)(c): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
-- Section 41(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
-- Section 41(2): amended, on 25 February 2012, by [section 10](../2012/4-charities-amendment-act-2012.md#DLM4013615) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 41(2): replaced, on 1 April 2015, by [section 19](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739948) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 41(5)(a): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 41(5)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 41(6): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
@@ -1123,6 +1137,122 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 - Section 42(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 42(2): amended, on 25 February 2012, by [section 11(3)](../2012/4-charities-amendment-act-2012.md#DLM4013616) of the Charities Amendment Act 2012 (2012 No 4).
 - Section 42(3): inserted, on 25 February 2012, by [section 11(4)](../2012/4-charities-amendment-act-2012.md#DLM4013616) of the Charities Amendment Act 2012 (2012 No 4).
+
+</details>
+
+<a id="DLM6438411"></a>
+
+#### 42A Content of financial statements
+
+(1) The financial statements referred to in [section 41(2)(b)](#DLM345064) must be prepared in accordance with,—
+
+- (a) in the case of financial statements of a specified not-for-profit entity, generally accepted accounting practice; or
+- (b) in any other case, either generally accepted accounting practice or a non-GAAP standard that applies for the purposes of this section.
+
+(2) In this section and [sections 41](#DLM345064) and [42B](#DLM6438418),—
+
+- (a) **specified not-for-profit entity** has the meaning set out in [section 46](../2013/101-financial-reporting-act-2013.md#DLM4632962) of the Financial Reporting Act 2013:
+- (b) **accounting period**, **applicable financial reporting standard**, **financial statements**, **generally accepted accounting practice**, and **non-GAAP standard** have the same meanings as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013.
+
+(3) If a charitable entity is subject to another Act that imposes duties relating to the preparation, audit, registration, or lodgement of financial statements, the entity must, in addition to complying with this Act, comply with the requirements of that other Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 42A: inserted, on 1 April 2015, by [section 20](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739949) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6438418"></a>
+
+#### 42B Offence to knowingly fail to comply with standards
+
+(1) A charitable entity and every officer of the charitable entity commit an offence and are liable on conviction to a fine not exceeding $50,000 if—
+
+- (a) the financial statements of the charitable entity referred to in [section 41(2)(b)](#DLM345064) fail to comply with an applicable financial reporting standard or a non-GAAP standard (as the case may be); and
+- (b) the charitable entity or officer (as the case may be) knows, at the time that the financial statements accompany the annual return when it is sent or delivered under [section 41](#DLM345064), that the financial statements fail to so comply.
+
+(2) If financial statements are prepared on a consolidated basis in respect of a single entity under [section 46(1A)(a)](#DLM345073), subsection (1) applies as if the reference to financial statements were a reference to the financial statements for the single entity and the other references to a charitable entity were references to the parent entity.
+
+<details><summary>Amendment history</summary>
+
+- Section 42B: inserted, on 1 April 2015, by [section 20](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739949) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6439439"></a>
+
+#### 42C When financial statements must be audited or reviewed
+
+(1) This section applies to—
+
+- (a) every charitable entity that is large; and
+- (b) every charitable entity that is of medium size.
+
+(2) Every charitable entity to which this section applies (**A**) must ensure that the financial statements of A that accompany an annual return under [section 41](#DLM345064) are—
+
+- (a) audited by a qualified auditor if A is large in respect of the accounting period to which the financial statements relate:
+- (b) audited or reviewed by a qualified auditor if A is of medium size in respect of the accounting period to which the financial statements relate.
+
+(3) If financial statements are prepared on a consolidated basis in respect of a single entity under [section 46(1A)(a)](#DLM345073),—
+
+- (a) the parent entity must ensure that the financial statements of the single entity that accompany an annual return under [section 41](#DLM345064) are—
+  - (i) audited by a qualified auditor if the single entity is large in respect of the accounting period to which the financial statements relate:
+  - (ii) audited or reviewed by a qualified auditor if the single entity is of medium size in respect of the accounting period to which the financial statements relate; and
+- (b) for the purposes of paragraph (a), the references to a charitable entity in subsection (1) and in [sections 42D(1)](#DLM6439444) and [42F](#DLM6439456) must be treated as references to the single entity.
+
+<details><summary>Amendment history</summary>
+
+- Section 42C: inserted, on 1 April 2015, by [section 5](../2014/63-charities-amendment-act-2014.md#DLM6187710) of the Charities Amendment Act 2014 (2014 No 63).
+
+</details>
+
+<a id="DLM6439444"></a>
+
+#### 42D Meaning of large and medium size
+
+(1) In [section 42C](#DLM6439439),—
+
+- (a) a charitable entity is **large** in respect of an accounting period if, in each of the 2 preceding accounting periods of the entity, the total operating expenditure of the entity and all entities it controls (if any) is $1 million or more:
+- (b) a charitable entity is of **medium size** in respect of an accounting period if—
+  - (i) it is not large under paragraph (a); and
+  - (ii) in each of the 2 preceding accounting periods of the entity, the total operating expenditure of the entity and all entities it controls (if any) is $500,000 or more:
+- (c) **qualified auditor** has the same meaning as in [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013.
+
+(2) A financial reporting standard (within the meaning of the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802)), or a part of such a standard, that is expressed as applying for the purposes of subsection (1)(a) or (b) must be applied in determining whether that provision applies (for example, the standard may define operating expenditure or control).
+
+<details><summary>Amendment history</summary>
+
+- Section 42D: inserted, on 1 April 2015, by [section 5](../2014/63-charities-amendment-act-2014.md#DLM6187710) of the Charities Amendment Act 2014 (2014 No 63).
+
+</details>
+
+<a id="DLM6439453"></a>
+
+#### 42E Offence relating to audit or review
+
+If a charitable entity fails to comply with [section 42C](#DLM6439439), the charitable entity commits an offence and is liable on conviction to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 42E: inserted, on 1 April 2015, by [section 5](../2014/63-charities-amendment-act-2014.md#DLM6187710) of the Charities Amendment Act 2014 (2014 No 63).
+
+</details>
+
+<a id="DLM6439456"></a>
+
+#### 42F Audit or review must be carried out in accordance with auditing and assurance standards
+
+(1) An auditor must, in carrying out an audit or a review of the financial statements of a charitable entity, comply with all applicable auditing and assurance standards.
+
+(2) The auditor's report must comply with the requirements of all applicable auditing and assurance standards.
+
+(3) This section does not apply in respect of a charitable entity that is a public entity (within the meaning of the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540)).
+
+(4) In this section, **applicable auditing and assurance standards** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 42F: inserted, on 1 April 2015, by [section 5](../2014/63-charities-amendment-act-2014.md#DLM6187710) of the Charities Amendment Act 2014 (2014 No 63).
 
 </details>
 
@@ -1228,6 +1358,18 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 - (f) the information and documents that must be included in the register in relation to the single entity and the entities that form part of that single entity; and
 - (g) the manner in which rights or powers conferred under this Act on a charitable entity may be exercised by the single entity.
 
+(1A) If the duty under [section 41](#DLM345064) (duty to prepare annual return) is to be complied with by the parent entity in relation to the single entity, the terms and conditions under subsection (1) may provide that the financial statements that must accompany an annual return that is sent or delivered by the parent entity are prepared—
+
+- (a) on a consolidated basis in respect of the single entity; or
+- (b) separately in respect of each entity that forms part of the single entity.
+
+(1B) The Board or the chief executive must, in deciding whether subsection (1A)(a) or (b) applies, take into account—
+
+- (a) the needs of users of the financial statements; and
+- (b) the purpose of this Act set out in [section 3](#DLM344375).
+
+(1C) If terms and conditions referred to in subsection (1A) relate to the financial statements of an entity, those terms and conditions must be treated as including a requirement for the financial statements to disclose, in the statement of accounting policies section, a brief description of the terms and conditions that apply under subsection (1A).
+
 (2) The Board or the chief executive must give written notice of those terms and conditions to the parent entity.
 
 (3) The Board or the chief executive may vary those terms and conditions by written notice to the parent entity.
@@ -1235,7 +1377,7 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 (4) If those terms and conditions provide that the duty under—
 
 - (a) [section 40](#DLM345062) must be complied with by the parent entity in relation to the single entity on behalf of the single entity and all of the entities that form part of the single entity, the entities that form part of the single entity are not required to separately comply with that section:
-- (b) [section 41](#DLM345064) must be complied with by the parent entity in relation to the single entity on behalf of the single entity and all of the entities that form part of the single entity, the entities that form part of the single entity are not required to separately comply with that section.
+- (b) [section 41](#DLM345064) must be complied with by the parent entity in relation to the single entity on behalf of the single entity and all of the entities that form part of the single entity, the entities that form part of the single entity are not required to separately comply with that section (but *see* subsection (1A)).
 
 (5) For the purposes of this Act, the single entity must be treated as—
 
@@ -1248,8 +1390,12 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 
 - Section 46 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 46(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 46(1A): inserted, on 1 April 2015, by [section 21(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739958) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 46(1B): inserted, on 1 April 2015, by [section 21(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739958) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 46(1C): inserted, on 1 April 2015, by [section 6](../2014/63-charities-amendment-act-2014.md#DLM6187720) of the Charities Amendment Act 2014 (2014 No 63).
 - Section 46(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 46(3): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 46(4)(b): amended, on 1 April 2015, by [section 21(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739958) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -1762,7 +1908,7 @@ OIC Income 2008-07-01
 
 #### 68 Definitions
 
-*Amendment(s) incorporated in the Act(s)*.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)*.
 
 OIC Income 2008-07-01
 
@@ -1935,6 +2081,38 @@ This Act does not impose on the Board or the chief executive or any other person
 #### 76 Amendments to other Acts
 
 The enactments in the [Schedule](#DLM345522) are amended in the manner indicated in that schedule.
+
+<a id="DLM6440703"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 6A](#DLM6439437)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 April 2015, by [section 7](../2014/63-charities-amendment-act-2014.md#DLM6187721) of the Charities Amendment Act 2014 (2014 No 63).
+
+</details>
+
+### Provisions relating to Charities Amendment Act 2014
+
+<a id="DLM6440705"></a>
+
+#### 1 Interpretation
+
+In [clause 2](#DLM6440710),—
+
+**2014 Amendment Act** means the [Charities Amendment Act 2014](../2014/63-charities-amendment-act-2014.md#DLM6187700)
+
+**principal Act** means the Charities Act 2005.
+
+<a id="DLM6440710"></a>
+
+#### 2 Provisions relating to audit or review apply to accounting periods that commence on or after commencement
+
+(1) The principal Act, as amended by the 2014 Amendment Act, applies to a charitable entity in relation to accounting periods that commence on or after the commencement of this clause.
+
+(2) The principal Act, as in force before the commencement of this clause, continues to apply to a charitable entity in relation to accounting periods that commenced before the commencement of this clause as if the 2014 Amendment Act had not been enacted.
 
 <a id="DLM345522"></a>
 
@@ -2449,6 +2627,57 @@ On the commencement of this section,—
 
 The Governor-General may, by Order in Council, provide for savings and transitional matters connected with the disestablishment of the Charities Commission, including the transfer of functions formerly carried out by the Commission.
 
+**Financial Reporting (Amendments to Other Enactments) Act 2013**
+
+2013-12-03
+
+see section 2
+
+<a id="DLM6439409"></a>
+
+#### 1 Title
+
+This Act is the [Financial Reporting (Amendments to Other Enactments) Act 2013](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739901).
+
+<a id="DLM6439410"></a>
+
+#### 2 Commencement
+
+(1) This Act comes into force on a date appointed by the Governor-General by Order in Council; and 1 or more orders may be made appointing different dates for different provisions and for different purposes.
+
+(2) To the extent that it is not previously brought into force under subsection (1), the rest of this Act comes into force on 1 April 2017.
+
+(3) In this section, **provision** includes any item, or any part of an item, in any of the schedules.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): sections 18–22 brought in force, on 1 April 2015, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927506) of the Financial Reporting Legislation Commencement Order 2014 (LI 2014/52).
+- Section 2(1): this Act (other than sections 18–22) brought into force, on 1 April 2014, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927506) of the Financial Reporting Legislation Commencement Order 2014 (LI 2014/52).
+
+</details>
+
+<a id="DLM6439416"></a>
+
+#### 3 Overview
+
+This Act makes amendments to other enactments in connection with the Financial Reporting Act 2013.
+
+### Amendments to Charities Act 2005
+
+<a id="DLM6439419"></a>
+
+#### 18 Principal Act
+
+Sections 19 to 21 amend the Charities Act 2005 (the **principal Act**).
+
+<a id="DLM6439424"></a>
+
+#### 22 Transitional provision
+
+(1) The Charities Act 2005, as amended by sections 19 to 21, applies to a charitable entity in relation to accounting periods that commence on or after the commencement of this section.
+
+(2) The Charities Act 2005, as in force before the commencement of this section, continues to apply to a charitable entity in relation to accounting periods that commenced before the commencement of this section as if this Act and the Financial Reporting Act 2013 had not been enacted.
+
 **Reprints notes**
 
 ### 1 General
@@ -2464,6 +2693,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Charities Amendment Act 2014](../2014/63-charities-amendment-act-2014.md#DLM6187700) (2014 No 63)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 19–21](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739948)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
