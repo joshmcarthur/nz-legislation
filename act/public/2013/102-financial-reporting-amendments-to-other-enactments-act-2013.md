@@ -9,9 +9,9 @@ assent: "2013-12-03"
 
 # Financial Reporting (Amendments to Other Enactments) Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/102/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/102/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 April 2015
 
 **Assent:** 3 December 2013
 
@@ -43,7 +43,8 @@ This Act is the Financial Reporting (Amendments to Other Enactments) Act 2013.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): this Act (other than sections 18–22) brought into force, on 1 April 2014, by the [Financial Reporting Legislation Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927500) (LI 2014/52).
+- Section 2(1): sections 18–22 brought into force, on 1 April 2015, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927506) of the Financial Reporting Legislation Commencement Order 2014 (LI 2014/52).
+- Section 2(1): this Act (other than sections 18–22) brought into force, on 1 April 2014, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927506) of the Financial Reporting Legislation Commencement Order 2014 (LI 2014/52).
 
 </details>
 
@@ -3153,7 +3154,7 @@ If not brought into force earlier by OIC re section 2(1), then the rest of this 
 
 ## Schedule 1 Amendments to other Acts
 
-s 125
+[s 125](#DLM5740664)
 
 <a id="DLM5740670"></a>
 
@@ -5062,7 +5063,7 @@ Heading to [section 10](../2011/21-auditor-regulation-act-2011.md#DLM3616754)
 
 [Section 10(1) and (2)](../2011/21-auditor-regulation-act-2011.md#DLM3616754)
 
-Section 10A
+[Section 10A](../2011/21-auditor-regulation-act-2011.md#DLM6040603)
 
 [Section 20(1)(c)(i)](../2011/21-auditor-regulation-act-2011.md#DLM3231458)
 
