@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 April 2015
 
 **Assent:** 3 December 1985
 
@@ -308,7 +308,7 @@ provided that, notwithstanding anything in those sections,—
 
 **tax fraction** means the fraction calculated in accordance with the following formula:
 
-![Image](141-goods-and-services-tax-act-1985/act_nzl_pub.1985_141_bdy_pt.i_s.2_ss.1_dfp.94_eqn.95_gph.96_v1.jpg)
+![Equation](141-goods-and-services-tax-act-1985/act_nzl_pub.1985_141_bdy_pt.i_s.2_ss.1_dfp.94_eqn.95_gph.96_v1.jpg)
 
 where—
 
@@ -763,9 +763,9 @@ but does not include the services referred to in paragraphs (a) to (d) where tho
 - (a) any goods that are part of the assets of the taxable activity carried on by the person that are present in New Zealand at the time the person ceases to be registered are treated as supplied by the person in the course of the taxable activity at a time immediately before the person ceases to be registered:
 - (b) any services that would be performed in New Zealand as part of the taxable activity carried on by the person at the time the person ceases to be registered are treated as performed by the person in the course of the taxable activity at a time immediately before the person ceases to be registered.
 
-(4) For the purposes of this Act, a credit agreement to which subpart 2 of Part 4A of the Fair Trading Act 1986 applies shall not constitute a supply of goods and services unless the purchaser has failed to exercise the right under [section 36M](../1986/121-fair-trading-act-1986.md#DLM6156641) of that Act to cancel the agreement within the period made available to the purchaser by that section.
+(4) For the purposes of this Act, a credit agreement to which [subpart 2](../1986/121-fair-trading-act-1986.md#DLM6156637) of Part 4A of the Fair Trading Act 1986 applies shall not constitute a supply of goods and services unless the purchaser has failed to exercise the right under [section 36M](../1986/121-fair-trading-act-1986.md#DLM6156641) of that Act to cancel the agreement within the period made available to the purchaser by that section.
 
-(5) For the purposes of this Act, any contract that is a layby sale to which subpart 1 of Part 4A of the Fair Trading Act 1986 applies shall not constitute a supply of goods and services unless the goods which are the subject of the contract are delivered to the buyer and the property therein is transferred to the buyer:
+(5) For the purposes of this Act, any contract that is a layby sale to which [subpart 1](../1986/121-fair-trading-act-1986.md#DLM6156620) of Part 4A of the Fair Trading Act 1986 applies shall not constitute a supply of goods and services unless the goods which are the subject of the contract are delivered to the buyer and the property therein is transferred to the buyer:
 
 provided that a supply of services shall, in respect of any such contract, be deemed to have taken place where—
 
@@ -780,8 +780,8 @@ provided that a supply of services shall, in respect of any such contract, be de
 
 (6AA) For the purposes of this Act, a levy that is paid under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) is treated as if it were consideration for a supply of services in furtherance of a taxable activity carried on by—
 
-- (a) the New Zealand Transport Agency, if the levy is paid under section 228 of that Act; or
-- (b) the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011, if the levy is recovered under section 230 of that Act.
+- (a) the New Zealand Transport Agency, if the levy is paid under [section 228](../2002/40-climate-change-response-act-2002.md#DLM4973779) of that Act; or
+- (b) the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011, if the levy is recovered under [section 230](../2002/40-climate-change-response-act-2002.md#DLM4973781) of that Act.
 
 (6A) For the purposes of this Act, any registration fee paid pursuant to [section 243(1)(b)(i)](../1998/110-land-transport-act-1998.md#DLM3705369) of the Land Transport Act 1998 and any licence fees paid pursuant to [section 244(2)](../1998/110-land-transport-act-1998.md#DLM3701424) of that Act are deemed to be consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
 
@@ -2875,7 +2875,7 @@ shall be deemed to be goods and services acquired by the registered person for m
 
 Subject to this section, a registered person who has made an election under [section 20F](#DLM83894) and who in respect of a taxable period supplies financial services to another supplier of financial services (called in this section a **direct supplier**) may make for each direct supplier a deduction under [section 20(3)(h)](#DLM83479) of an amount given by the following formula:
 
-![Image](141-goods-and-services-tax-act-1985/act_nzl_pub.2003_122_bdy_pt.3_sg.1_s.155_gph.13_v1.jpg)
+![Equation](141-goods-and-services-tax-act-1985/act_nzl_pub.2003_122_bdy_pt.3_sg.1_s.155_gph.13_v1.jpg)
 
 where—
 
@@ -3374,6 +3374,16 @@ tax fraction × consideration × (1 − previous use)
 
 (5) Subsection (4) does not apply if the total value of the person's supplies of accommodation in dwellings affected by the amendments exceeds the threshold set out in [section 51(1)(a)](#DLM84824).
 
+(6) Subsection (7) applies to a person who—
+
+- (a) is required to treat a dwelling as a commercial dwelling because of the amendments to the definitions of **commercial dwelling** and **dwelling** made by [section 4(3) and (4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123418) of the Taxation (GST and Remedial Matters) Act 2010; and
+- (b) on or after 1 April 2011, has treated the supply of accommodation in a dwelling, being a residential unit in a retirement village or rest home, as a taxable supply.
+
+(7) The person may irrevocably choose in a tax return for a period starting before 1 April 2015, to—
+
+- (a) continue to treat the supply as a taxable supply for that period and for subsequent periods; or
+- (b) treat the supply as an exempt supply for that period and for subsequent periods, and for this purpose, the election to treat the supply as an exempt supply does not constitute a change of use for the purposes of [section 21FB(4)](#DLM6183228).
+
 <details><summary>Amendment history</summary>
 
 - Section 21HB: inserted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 241(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819797) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -3382,6 +3392,8 @@ tax fraction × consideration × (1 − previous use)
 - Section 21HB(1): amended, on 30 June 2014 (applying to a tax position taken by a person after 22 November 2013), by [section 192(2)(b)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736308) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 21HB(4): inserted (with effect on 1 April 2011 and applying to supplies of accommodation in dwellings affected by the amendments that were acquired before 1 April 2011), on 30 June 2014, by [section 192(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736308) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 21HB(5): inserted (with effect on 1 April 2011 and applying to supplies of accommodation in dwellings affected by the amendments that were acquired before 1 April 2011), on 30 June 2014, by [section 192(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736308) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 21HB(6): inserted, on 1 April 2015 (applying to supplies of accommodation in dwellings affected by the amendments that are acquired before that date), by [section 192(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736308) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 21HB(7): inserted, on 1 April 2015 (applying to supplies of accommodation in dwellings affected by the amendments that are acquired before that date), by [section 192(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736308) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -3732,7 +3744,7 @@ the Commissioner may determine in respect of any recipient, or class or classes 
 
 (4) Where any recipient, being a registered person, has been issued with a credit note pursuant to subsection (3)(a), or has written or other notice or otherwise knows that any tax invoice which that registered person holds is incorrect as a result of any 1 or more of the events specified in any of paragraphs (a), (aa), (ab), (b), and (c) of subsection (1), and has made a deduction of any amount of input tax in any taxable period in respect of that supply of goods and services to which the credit note or that notice or other knowledge, as the case may be, relates, the amount of the excess referred to in subsection (3)(a) shall be deemed to be tax charged in relation to a taxable supply made by the recipient attributable to the taxable period in which the credit note was issued, or that notice or, as the case may be, other knowledge was received, to the extent that the input tax deducted exceeds the output tax properly charged.
 
-(5) Where any recipient, being a registered person, has been issued with a debit note pursuant to subsection (3)(b), and has made a deduction of any amount of input tax in any taxable period in respect of that supply of goods and services to which that debit note relates, the recipient shall make a deduction under [section 20(3)](#DLM83479) of the amount of the excess referred to in subsection (3)(b) in the taxable period in which the debit note is issued, to the extent that the output tax properly charged exceeds the input tax deducted.
+(5) Where any recipient, being a registered person, has been issued with a debit note pursuant to subsection (3)(b), and has made a deduction of any amount of input tax in any taxable period in respect of that supply of goods and services to which that debit note relates, the recipient shall make a deduction under[section 20(3)](#DLM83479) of the amount of the excess referred to in subsection (3)(b) in the taxable period in which the debit note is issued, to the extent that the output tax properly charged exceeds the input tax deducted.
 
 (6) Where any amount of tax charged is required to be shown on any credit note or debit note, and that amount consists of any number of dollars and cents together with any fraction or part of a cent, that fraction or part of that cent,—
 
@@ -4728,7 +4740,7 @@ the Commissioner shall, by notice in writing given to that member or that repres
 (7) Subject to subsection (7B), where any companies are a group of companies for the purposes of this section,—
 
 - (a) any taxable activity carried on by a member of the group shall be deemed to be carried on by the representative member and not to be carried on by any other member of the group; and
-- (b) all members of the group shall have the same taxable period pursuant to [sections 15 to 15E](#DLM83096) and the same accounting basis pursuant to [section 19](#DLM83446) or [section 19A](#DLM83449); and
+- (b) all members of the group shall have the same taxable period pursuant to [sections 15 to 15E](#DLM83096) and the same accounting basis pursuant to [section 19](#DLM83446)or [section 19A](#DLM83449); and
 - (c) subject to paragraphs (db) and (dc), any taxable supply of goods and services by a member of the group to another member of the group may be disregarded; and
 - (d) any other taxable supply of goods and services by a member of the group shall be deemed to be a taxable supply by the representative member; and
 - (da) any supply of goods and services, other than a taxable supply, made by a member of the group, shall be deemed to be made by the representative member; and
@@ -5291,7 +5303,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 - (a) a record of all goods and services supplied by or to that registered person showing the goods and services, and the suppliers or their agents, in sufficient detail to enable the goods and services, the suppliers, or the agents to be readily identified by the Commissioner, and all invoices, tax invoices, credit notes, and debit notes relating thereto; and
 - (b) the charts and codes of account, the accounting instruction manuals, and the system and programme documentation which describes the accounting system used in each taxable period in the supply of goods and services; and
-- (c) any list required to be prepared in accordance with [section 19B(3)](#DLM83458) or [section 78B(7)](#DLM85512).
+- (c) any list required to be prepared in accordance with [section 19B(3)](#DLM83458)or [section 78B(7)](#DLM85512).
 
 (3) Subject to subsections (4) to (7), every registered person must keep, for a period of at least 7 years after the end of the taxable period to which they relate, the records listed in subsection (2) and records that are sufficient to enable ready ascertainment by the Commissioner or an officer authorised by the Commissioner of the registered person's liability to tax.
 
@@ -5510,7 +5522,7 @@ provided further that this subsection shall not apply to any fee, charge, or oth
 
 (5) Each successive supply under the agreement that is deemed to take place on or after the rate change day is charged with tax at the original rate.
 
-(6) Despite [section 5(5)](#DLM81877), subsection (7) applies to a supply of goods under an agreement that is a layby sale to which subpart 1 of Part 4A of the Fair Trading Act 1986 applies if—
+(6) Despite [section 5(5)](#DLM81877), subsection (7) applies to a supply of goods under an agreement that is a layby sale to which [subpart 1](../1986/121-fair-trading-act-1986.md#DLM6156620) of Part 4A of the Fair Trading Act 1986 applies if—
 
 - (a) the agreement is made before the day on which the increase in the rate of tax is announced; and
 - (b) after the rate change day, the goods are delivered to the buyer and the property in the goods is transferred to the buyer; and
@@ -5690,14 +5702,14 @@ to the extent that—
 
 (6A) Where—
 
-- (a) at any time after the new rate of tax comes into force, a registered person has been directed by the Commissioner pursuant to [section 19](#DLM83446) or [section 19A](#DLM83449) to change from an invoice basis or a hybrid basis to a payments basis of accounting; and
+- (a) at any time after the new rate of tax comes into force, a registered person has been directed by the Commissioner pursuant to [section 19](#DLM83446)or [section 19A](#DLM83449) to change from an invoice basis or a hybrid basis to a payments basis of accounting; and
 - (b) that registered person subsequently writes off as a bad debt any amount that would have been consideration for a qualifying supply if that registered person had in fact been on the payments basis of accounting as at the date on which the new rate of tax came into force,—
 
 that registered person shall, for the purposes of subsection (6), be deemed, in respect of such amounts written off as a bad debt, to have made an adjustment pursuant to subsection (1).
 
 (6B) Where—
 
-- (a) at any time after the new rate of tax comes into force, any registered person has been directed by the Commissioner pursuant to [section 19](#DLM83446) or [section 19A](#DLM83449) to change from a payments basis to an invoice basis or a hybrid basis of accounting; and
+- (a) at any time after the new rate of tax comes into force, any registered person has been directed by the Commissioner pursuant to [section 19](#DLM83446)or [section 19A](#DLM83449) to change from a payments basis to an invoice basis or a hybrid basis of accounting; and
 - (b) that registered person subsequently writes off as a bad debt any amount that was consideration for a qualifying supply,—
 
 that registered person shall, for the purposes of subsection (6), be deemed, in respect of such amounts written off as a bad debt, to have not made an adjustment pursuant to subsection (1).
@@ -5799,7 +5811,7 @@ that registered person shall, in the taxable period in which the debit note or c
 
 the provisions of [sections 19 to 19C](#DLM83446) (except [section 19B(2)](#DLM83458)) shall have effect in respect of that registered person as if each of the periods for which a Part 1 return or a Part 2 return is required to be made were a separate taxable period, and the Commissioner's direction shall have effect from the commencement of the period for which a Part 2 return is required to be furnished.
 
-(2) Where the Commissioner directs a change in accounting basis for any registered person pursuant to [section 19](#DLM83446) or [section 19A](#DLM83449) at any time after a new rate of tax comes into force,—
+(2) Where the Commissioner directs a change in accounting basis for any registered person pursuant to [section 19](#DLM83446)or [section 19A](#DLM83449) at any time after a new rate of tax comes into force,—
 
 - (a) for the purpose of determining under [section 19C](#DLM83461) the amount of any input tax deducted and output tax accounted for, and any input tax that would have been deducted and output tax that would have been accounted for if the person had been accounting for tax payable on a different basis,—
   - (i) the amount of any such input tax in respect of any taxable supply, or any supply of secondhand goods to which [section 3A(1)(c)](#DLM81865) of the input tax definition applies, shall be deemed to be an amount equal to the new tax fraction (being the tax fraction as calculated in accordance with [section 2](#DLM81045) immediately after the coming into force of the new rate of tax) of the consideration in money for the supply or for the secondhand goods; and
