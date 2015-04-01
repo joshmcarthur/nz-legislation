@@ -10,9 +10,9 @@ gazetted: "2012-10-25"
 
 # Income Tax (Minimum Family Tax Credit) Order 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/325-income-tax-minimum-family-tax-credit-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/325-income-tax-minimum-family-tax-credit-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/325-income-tax-minimum-family-tax-credit-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/325/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/325-income-tax-minimum-family-tax-credit-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/325-income-tax-minimum-family-tax-credit-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/325-income-tax-minimum-family-tax-credit-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/325/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 April 2015
 
 Jerry Mateparae, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Income Tax (Minimum Family Tax Credit) Order 2012: revoked, on 1 April 2015, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/350-income-tax-minimum-family-tax-credit-order-2014.md) of the Income Tax (Minimum Family Tax Credit) Order 2014 (LI 2014/350).
+
+</details>
 
 Pursuant to [section MF 7(1)(d)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518597) of the Income Tax Act 2007, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -105,5 +111,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Income Tax (Minimum Family Tax Credit) Order 2014 (LI 2014/350): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/350-income-tax-minimum-family-tax-credit-order-2014.md)
 
 Income Tax (Minimum Family Tax Credit) Order 2013 (SR 2013/438): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/438-income-tax-minimum-family-tax-credit-order-2013.md)
