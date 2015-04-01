@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2014
+**Version as at:** 1 April 2015
 
 **Assent:** 4 December 1964
 
@@ -5304,7 +5304,7 @@ If a person, other than a child, dies and the deceased person is survived by—
 - (b) a child or children whom he or she is liable in law to maintain; or
 - (c) any other dependent child or dependent children (whether dependent on the deceased or any other person) aged 16 years or 17 years of whom the deceased person was the parent—
 
-the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $1,998.57 to meet the deceased person's reasonable funeral expenses if—
+the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $2,008.76 to meet the deceased person's reasonable funeral expenses if—
 
 - (d) those funeral expenses cannot be paid from the aggregate of—
   - (i) the deceased's assessable estate before the payment of any other debts; and
@@ -5315,7 +5315,7 @@ the chief executive may, in the chief executive's discretion, pay a funeral gran
 
 - Section 61DB: replaced, on 1 August 1991, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 61DB heading: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61DB: amended, on 1 April 2014 (applying in respect of persons who die on or after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Section 61DB: amended, on 1 April 2015 (applying in respect of persons who die on or after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Section 61DB: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61DB(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61DB(d)(ii): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
@@ -5329,13 +5329,13 @@ the chief executive may, in the chief executive's discretion, pay a funeral gran
 
 #### 61DC Payment of funeral grants where there is no surviving spouse or partner or children
 
-If a person, other than a child, dies and [section 61DB](#DLM362709) does not apply, the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $1,998.57 to meet the deceased person's reasonable funeral expenses if those funeral expenses cannot be paid from the deceased's assessable estate before the payment of any other debts.
+If a person, other than a child, dies and [section 61DB](#DLM362709) does not apply, the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $2,008.76 to meet the deceased person's reasonable funeral expenses if those funeral expenses cannot be paid from the deceased's assessable estate before the payment of any other debts.
 
 <details><summary>Amendment history</summary>
 
 - Section 61DC: replaced, on 1 August 1991, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 61DC heading: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61DC: amended, on 1 April 2014 (applying in respect of persons who die on or after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Section 61DC: amended, on 1 April 2015 (applying in respect of persons who die on or after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Section 61DC: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
@@ -5344,7 +5344,7 @@ If a person, other than a child, dies and [section 61DB](#DLM362709) does not ap
 
 #### 61DD Children's funeral grants
 
-If a child dies the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $1,998.57 to meet the deceased child's reasonable funeral expenses if—
+If a child dies the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $2,008.76 to meet the deceased child's reasonable funeral expenses if—
 
 - (a) those funeral expenses cannot be paid from the aggregate of—
   - (i) the deceased child's assessable estate before the payment of any other debts; and
@@ -5354,7 +5354,7 @@ If a child dies the chief executive may, in the chief executive's discretion, pa
 <details><summary>Amendment history</summary>
 
 - Section 61DD: replaced, on 1 August 1991, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
-- Section 61DD: amended, on 1 April 2014 (applying in respect of persons who die on or after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Section 61DD: amended, on 1 April 2015 (applying in respect of persons who die on or after that date), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Section 61DD: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61DD(a)(ii): amended, on 1 April 2005, by [section 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61DD(b): amended, on 1 April 2005, by [section 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
@@ -5985,7 +5985,7 @@ Where any applicant for a benefit dies before the completion of the investigatio
 
 #### 63 Conjugal status for benefit purposes
 
-For the purposes of determining any application for any benefit, or of reviewing any benefit already granted, or of determining the rate of any benefit, or of the granting of any payment of a funeral grant under [section 61DB](#DLM362709) or of any welfare programme approved by the Minister under [section 124(1)(d)](#DLM365476), or of assessing the financial means of any person under [section 69FA](#DLM363393) or [Part 4](#DLM366044) (and with every determination under this section also applying for every debt-recovery or offence provision in or under this Act), but subject to [section 151](#DLM366344), the chief executive may in the chief executive's discretion—
+For the purposes of determining any application for any benefit, or of reviewing any benefit already granted, or of determining the rate of any benefit, or of the granting of any payment of a funeral grant under [section 61DB](#DLM362709) or of any welfare programme approved by the Minister under [section 124(1)(d)](#DLM365476), or of assessing the financial means of any person under [section 69FA](#DLM363393)or [Part 4](#DLM366044) (and with every determination under this section also applying for every debt-recovery or offence provision in or under this Act), but subject to [section 151](#DLM366344), the chief executive may in the chief executive's discretion—
 
 - (a) regard as single any applicant or beneficiary who is married or in a civil union but is living apart from his or her spouse or partner:
 - (b) regard as married any 2 people who, not being legally married or in a civil union, have entered into a relationship in the nature of marriage—
@@ -10287,7 +10287,7 @@ The chief executive must take reasonable and appropriate steps to make every wor
 
 #### 111 Assistance provided by department
 
-(1) If, following a requirement under [section 102(2)(f)](#DLM365290) (before its repeal and substitution by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010), a beneficiary has included 1 or more job seeker development activities from the list in his or her job seeker agreement, then the chief executive must take reasonable steps to arrange for the beneficiary to undertake those activities.
+(1) If, following a requirement under [section 102(2)(f)](#DLM365290) (before its repeal and substitution by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md)of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010), a beneficiary has included 1 or more job seeker development activities from the list in his or her job seeker agreement, then the chief executive must take reasonable steps to arrange for the beneficiary to undertake those activities.
 
 (2) If a beneficiary's job seeker agreement includes any other job seeker development activity, then the chief executive may take reasonable steps to arrange for the beneficiary to undertake that activity, but only if the chief executive considers the activity—
 
@@ -13790,15 +13790,15 @@ The chief executive may assign a contracted service provider to a young person,�
 
 |  |  |  |
 | --- | --- | --- |
-| 1 | To a beneficiary with 1 or more dependent children | $299.45 a week, subject to Income Test 1 |
-| 2 | To a beneficiary without any dependent children | $217.75 a week, subject to Income Test 1 |
+| 1 | To a beneficiary with 1 or more dependent children | $300.98 a week, subject to Income Test 1 |
+| 2 | To a beneficiary without any dependent children | $218.86 a week, subject to Income Test 1 |
 | 3 | For the purposes of clause 1, the chief executive may, in his or her discretion, disregard up to $20 a week of the beneficiary's personal earnings used to meet the cost of child care for any of the beneficiary's dependent children. |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 1: replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 3 clause 1: amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 3 clause 2: amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 3 clause 1: amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 3 clause 2: amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 
 </details>
 
@@ -13818,11 +13818,11 @@ The chief executive may assign a contracted service provider to a young person,�
 
 #### 1
 
-To a beneficiary with 1 or more dependent children: $299.45 a week, subject to Income Test 1.
+To a beneficiary with 1 or more dependent children: $300.98 a week, subject to Income Test 1.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3A clause 1: amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 3A clause 1: amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 
 </details>
 
@@ -13859,18 +13859,18 @@ For the purposes of [clause 1](#DLM5494606), the chief executive may, in his or 
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 1 | (a) | In respect of a child aged 14 years or over | $203.42 a week |
-|  | (b) | In respect of a child aged over 10 years and under 14 years | $186.06 a week |
-|  | (c) | In respect of a child aged over 5 years and under 10 years | $168.62 a week |
-|  | (d) | In respect of a child aged under 5 years | $145.30 a week |
+| 1 | (a) | In respect of a child aged 14 years or over | $204.46 a week |
+|  | (b) | In respect of a child aged over 10 years and under 14 years | $187.01 a week |
+|  | (c) | In respect of a child aged over 5 years and under 10 years | $169.48 a week |
+|  | (d) | In respect of a child aged under 5 years | $146.04 a week |
 | 2 |  | The amount specified in clause 1 of this schedule shall be diminished by $1 for every complete $1 of the annual income of the child (other than personal earnings of the child) in excess of 50% of the appropriate amount specified under that clause. |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 1(a): amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 4 clause 1(b): amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 4 clause 1(c): amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 4 clause 1(d): amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 4 clause 1(a): amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 4 clause 1(b): amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 4 clause 1(c): amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 4 clause 1(d): amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 
 </details>
 
@@ -13902,48 +13902,48 @@ For the purposes of [clause 1](#DLM5494606), the chief executive may, in his or 
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 1 | (a) | To a single beneficiary under the age of 18 years without dependent children | $211.46 a week, subject to Income Test 1 |
-|  | (b) | To any other single beneficiary without dependent children | $261.31 a week, subject to Income Test 1 |
-|  | (c) | To a single beneficiary with 1 or more dependent children | $343.27 a week, subject to Income Test 1 |
+| 1 | (a) | To a single beneficiary under the age of 18 years without dependent children | $212.54 a week, subject to Income Test 1 |
+|  | (b) | To any other single beneficiary without dependent children | $262.64 a week, subject to Income Test 1 |
+|  | (c) | To a single beneficiary with 1 or more dependent children | $345.02 a week, subject to Income Test 1 |
 |  | (d) | *\[Repealed\]* |  |
-|  | (e) | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) | $217.75 a week, subject to Income Test 2 |
-|  | (f) | To a beneficiary (with or without dependent children) receiving a supported living payment under [section 40B](#DLM361695) on the ground of sickness, injury, disability, or total blindness who is married or in a civil union or in a de facto relationship, whose spouse or partner is not granted a benefit in his or her own right | $217.75 a week, increased by $217.75 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 1 |
-|  | (g) | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a veteran's pension | $217.75 a week, subject to Income Test 1 |
-|  | (h) | To a beneficiary (with or without dependent children) receiving a supported living payment under [section 40D](#DLM5469766) on the ground of caring for a patient requiring care, if the beneficiary is married or in a civil union, or in a de facto relationship, and the beneficiary's spouse or partner is not granted a benefit in his or her own right | $217.75 a week, subject to Income Test 1 |
+|  | (e) | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) | $218.86 a week, subject to Income Test 2 |
+|  | (f) | To a beneficiary (with or without dependent children) receiving a supported living payment under [section 40B](#DLM361695) on the ground of sickness, injury, disability, or total blindness who is married or in a civil union or in a de facto relationship, whose spouse or partner is not granted a benefit in his or her own right | $218.86 a week, increased by $218.86 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 1 |
+|  | (g) | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a veteran's pension | $218.86 a week, subject to Income Test 1 |
+|  | (h) | To a beneficiary (with or without dependent children) receiving a supported living payment under [section 40D](#DLM5469766) on the ground of caring for a patient requiring care, if the beneficiary is married or in a civil union, or in a de facto relationship, and the beneficiary's spouse or partner is not granted a benefit in his or her own right | $218.86 a week, subject to Income Test 1 |
 | provided that, in computing the income of any beneficiary for the purpose of this schedule, the chief executive shall— |  |  |  |
 |  | (a) | disregard that part of the beneficiary's income (not exceeding $20 a week) earned by the beneficiary's own efforts; and |  |
 |  | (b) | disregard all of the income of a totally blind beneficiary earned by the beneficiary's own efforts. |  |
-| 2 |  | Maximum amount from all sources where subsidy paid on earnings of blind beneficiary, in every case | $347.75 a week, increased by $43.56 a week if the beneficiary is a single person |
-| 3 |  | Despite paragraphs (e), (g), and (h) of clause 1, the rate of a supported living payment on the ground of caring for a patient requiring care under any of those paragraphs must not be less than the rates that would be payable if the beneficiary and the spouse or partner of the beneficiary were both entitled to receive the benefit on those grounds; but the rate of benefit payable by virtue of this clause must not exceed $217.75 a week. |  |
+| 2 |  | Maximum amount from all sources where subsidy paid on earnings of blind beneficiary, in every case | $348.86 a week, increased by $43.78 a week if the beneficiary is a single person |
+| 3 |  | Despite paragraphs (e), (g), and (h) of clause 1, the rate of a supported living payment on the ground of caring for a patient requiring care under any of those paragraphs must not be less than the rates that would be payable if the beneficiary and the spouse or partner of the beneficiary were both entitled to receive the benefit on those grounds; but the rate of benefit payable by virtue of this clause must not exceed $218.86 a week. |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 clause 1(a): amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 6 clause 1(a): amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 6 clause 1(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 6 clause 1(b): amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 6 clause 1(b): amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 6 clause 1(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 6 clause 1(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2005 No 51).
-- Schedule 6 clause 1(c): amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 6 clause 1(c): amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 6 clause 1(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 6 clause 1(d): repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2005 No 51).
-- Schedule 6 clause 1(e): amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 6 clause 1(e): amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 6 clause 1(e): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 6 clause 1(e): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 6 clause 1(f): amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 6 clause 1(f): amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 6 clause 1(f): amended, on 15 July 2013, by [section 94(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 6 clause 1(f): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 6 clause 1(f): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 6 clause 1(g): amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 6 clause 1(g): amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 6 clause 1(g): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 6 clause 1(g): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 6 clause 1(h): inserted, on 15 July 2013, by [section 94(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Schedule 6 clause 1(h): amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 6 clause 1(h): amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 6 clause 1 proviso: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Schedule 6 clause 2: amended, on 1 April 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 6 clause 2: amended, on 1 April 2015, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 6 clause 2: amended, on 15 July 2013, by [section 94(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 6 clause 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 6 clause 3: inserted, on 15 July 2013, by [section 94(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Schedule 6 clause 3: amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 6 clause 3: amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 
 </details>
 
@@ -13989,27 +13989,27 @@ For the purposes of [clause 1](#DLM5494606), the chief executive may, in his or 
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
-| 1 | (aa) | To a single beneficiary under the age of 20 years who is— |  | $139.37 a week, subject to Income Test 3 |
+| 1 | (aa) | To a single beneficiary under the age of 20 years who is— |  | $140.08 a week, subject to Income Test 3 |
 |  |  | (i) | living with a parent (as that term is defined in [section 3(1)](#DLM359124)); and |  |
 |  |  | (ii) | whose benefit commenced on or after 1 July 1998 |  |
-|  | (a) | To any other single beneficiary under the age of 25 years without dependent children |  | $174.21 a week, subject to Income Test 3 |
-|  | (ab) | To any other single beneficiary without dependent children and who was on 15 July 2013 transferred to jobseeker support— |  | $217.75 a week, subject to Income Test 1 |
+|  | (a) | To any other single beneficiary under the age of 25 years without dependent children |  | $175.10 a week, subject to Income Test 3 |
+|  | (ab) | To any other single beneficiary without dependent children and who was on 15 July 2013 transferred to jobseeker support— |  | $218.86 a week, subject to Income Test 1 |
 |  |  | (i) | by [clause 2(9) and (11)](#DLM5502382) of Schedule 32; or |  |
 |  |  | (ii) | by [clause 10(6) and (8)](#DLM5502393) of Schedule 32 |  |
-|  | (b) | To any other single beneficiary without dependent children |  | $209.06 a week, subject to Income Test 3 |
-|  | (ba) | To any single beneficiary whose youngest dependent child is aged at least 14 years (including, without limitation, any such beneficiary who is a beneficiary of a kind specified in clause 5A(a), (b), or (c), and *see also* the chief executive's discretion (to disregard specified income used to meet the cost of childcare) under clause 5B) |  | $299.45 a week, subject to Income Test 1 |
-|  | (c) | To any other single beneficiary with 1 or more dependent children |  | $299.45 a week, subject to Income Test 1 |
-|  | (d) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) |  | $174.21 a week, subject to Income Test 4 |
-|  | (e) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is not granted a benefit in his or her own right |  | $174.21 a week, increased by $174.21 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 3 |
-|  | (f) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is granted, in his or her own right, a veteran's pension |  | $174.21 a week, subject to Income Test 3 |
+|  | (b) | To any other single beneficiary without dependent children |  | $210.13 a week, subject to Income Test 3 |
+|  | (ba) | To any single beneficiary whose youngest dependent child is aged at least 14 years (including, without limitation, any such beneficiary who is a beneficiary of a kind specified in clause 5A(a), (b), or (c), and *see also* the chief executive's discretion (to disregard specified income used to meet the cost of childcare) under clause 5B) |  | $300.98 a week, subject to Income Test 1 |
+|  | (c) | To any other single beneficiary with 1 or more dependent children |  | $300.98 a week, subject to Income Test 1 |
+|  | (d) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) |  | $175.10 a week, subject to Income Test 4 |
+|  | (e) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is not granted a benefit in his or her own right |  | $175.10 a week, increased by $175.10 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 3 |
+|  | (f) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is granted, in his or her own right, a veteran's pension |  | $175.10 a week, subject to Income Test 3 |
 |  | (g) | *\[Repealed\]* |  |  |
 |  | (h) | *\[Repealed\]* |  |  |
 |  | (i) | *\[Repealed\]* |  |  |
 |  | (j) | *\[Repealed\]* |  |  |
-| 2 | Maximum increase in respect of a housekeeper |  |  | $174.21 a week |
+| 2 | Maximum increase in respect of a housekeeper |  |  | $175.10 a week |
 | 3 | *\[Repealed\]* |  |  |  |
 | 4 | *\[Repealed\]* |  |  |  |
-| 5 | Special rate of benefit for persons to whom [section 88M(4)](#DLM5478541) applies |  |  | $174.21 a week, subject to Income Test 4 |
+| 5 | Special rate of benefit for persons to whom [section 88M(4)](#DLM5478541) applies |  |  | $175.10 a week, subject to Income Test 4 |
 | 5A | A single beneficiary whose youngest dependent child is aged at least 14 years, referred to in clause 1(ba), includes, without limitation, any such beneficiary who is— |  |  |  |
 |  | (a) | a beneficiary who (as a person with a dependent child aged under 14 years) was on 15 July 2013 transferred by [clause 2(6) and (8)](#DLM5502382) of Schedule 32 to sole parent support that after 14 July 2013 and under [section 20H(1) and (2)](#DLM5468362) expired, and was replaced with jobseeker support that commenced, on the date that the beneficiary's youngest dependent child turned 14 years old; or |  |  |
 |  | (b) | a beneficiary who (as a person without a dependent child aged under 14 years) was on 15 July 2013 transferred to jobseeker support by [clause 2(9) and (11)](#DLM5502382) of Schedule 32; or |  |  |
@@ -14020,44 +14020,44 @@ For the purposes of [clause 1](#DLM5494606), the chief executive may, in his or 
 <details><summary>Amendment history</summary>
 
 - Schedule 9 clause 1(aa): inserted, on 1 July 1998, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Schedule 9 clause 1(aa): amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 9 clause 1(aa): amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 9 clause 1(aa): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 9 clause 1(aa): amended, on 1 July 2001, by [section 44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Schedule 9 clause 1(a): amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 9 clause 1(a): amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 9 clause 1(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 9 clause 1(a): amended, on 1 July 2001, by [section 44(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Schedule 9 clause 1(a): amended, on 1 July 1998, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Schedule 9 clause 1(ab): inserted, on 15 July 2013, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Schedule 9 clause 1(ab): amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 9 clause 1(b): amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 9 clause 1(ab): amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 9 clause 1(b): amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 9 clause 1(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 9 clause 1(ba): inserted, on 15 July 2013, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Schedule 9 clause 1(ba): amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 9 clause 1(ba): amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 9 clause 1(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2005 No 51).
-- Schedule 9 clause 1(c): amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 9 clause 1(c): amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 9 clause 1(c): amended, on 15 July 2013, by [section 60(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 9 clause 1(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 9 clause 1(d): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 9 clause 1(d): amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 9 clause 1(d): amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 9 clause 1(d): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 9 clause 1(d): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 9 clause 1(e): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 9 clause 1(e): amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 9 clause 1(e): amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 9 clause 1(e): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 9 clause 1(e): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 9 clause 1(f): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 9 clause 1(f): amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 9 clause 1(f): amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 9 clause 1(f): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 9 clause 1(f): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 9 clause 1(g): repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Schedule 9 clause 1(h): repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Schedule 9 clause 1(i): repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Schedule 9 clause 1(j): repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 9 clause 2: amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 9 clause 2: amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 9 clause 3: repealed, on 1 July 1996, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/49-social-security-amendment-act-no-3-1996.md) of the Social Security Amendment Act (No 3) 1996 (1996 No 49).
 - Schedule 9 clause 4: repealed, on 1 January 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
 - Schedule 9 clause 5: replaced, on 1 October 1998, by [section 56(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Schedule 9 clause 5: amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 9 clause 5: amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 9 clause 5: amended, on 15 July 2013, by [section 127(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 9 clause 5: amended, on 1 July 2001, by [section 44(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Schedule 9 clause 5A: inserted, on 15 July 2013, by [section 60(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -14293,15 +14293,15 @@ For the purposes of [clause 1](#DLM5494606), the chief executive may, in his or 
 
 |  |  |  |
 | --- | --- | --- |
-| 1 | To a beneficiary with 1 or more dependent children | $299.45 a week, subject to Income Test 1 |
-| 2 | To a beneficiary without any dependent children | $217.75 a week, subject to Income Test 1 |
+| 1 | To a beneficiary with 1 or more dependent children | $300.98 a week, subject to Income Test 1 |
+| 2 | To a beneficiary without any dependent children | $218.86 a week, subject to Income Test 1 |
 | 3 | For the purposes of clause 1, the chief executive may, in his or her discretion, disregard up to $20 a week of the beneficiary's personal earnings used to meet the cost of child care for any of the beneficiary's dependent children. |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 16 clause 1: replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 16 clause 1: amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 16 clause 2: amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 16 clause 1: amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 16 clause 2: amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 
 </details>
 
@@ -14684,16 +14684,16 @@ In determining the base rate in relation to a person in respect of any period th
 
 |  |  |  |
 | --- | --- | --- |
-| 1 | Rate of child disability allowance | $46.25 a week |
-| 2 | Maximum rate of disability allowance under [section 69C(1)](#DLM363196) | $61.38 a week |
-| 3 | Rate of special disability allowance under [section 69C(5)](#DLM363196) | $38.28 a week |
+| 1 | Rate of child disability allowance | $46.49 a week |
+| 2 | Maximum rate of disability allowance under [section 69C(1)](#DLM363196) | $61.69 a week |
+| 3 | Rate of special disability allowance under [section 69C(5)](#DLM363196) | $38.48 a week |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 19 clause 1: amended, on 1 April 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 19 clause 1: amended, on 1 April 2015, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 19 clause 1: amended, on 1 September 1998, by [section 12(4)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Schedule 19 clause 2: amended, on 1 April 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 19 clause 3: amended, on 1 April 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 19 clause 2: amended, on 1 April 2015, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 19 clause 3: amended, on 1 April 2015, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 
 </details>
 
@@ -14735,12 +14735,12 @@ In determining the base rate in relation to a person in respect of any period th
 
 |  |  |  |
 | --- | --- | --- |
-| 1 | To a person without dependent children who is married or in a civil union or in a de facto relationship, or a single person, who is in receipt of a main benefit under this Act | $43.23 a week |
+| 1 | To a person without dependent children who is married or in a civil union or in a de facto relationship, or a single person, who is in receipt of a main benefit under this Act | $43.45 a week |
 | 2 | *\[Repealed\]* |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 22 clause 1: amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 22 clause 1: amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 22 clause 1: amended, on 15 July 2013, by [section 61(26)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 22 clause 1: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 22 clause 1: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
@@ -14802,11 +14802,11 @@ In determining the base rate in relation to a person in respect of any period th
 
 |  | **$** |
 | --- | --- |
-| - (1) For a single young person without dependent children. | 174.21 a week subject to clause 10 |
-| - (2) For a single young person who—<br>- is aged 16 to 17 years; and<br>- is living with or being financially supported by a parent or guardian; and<br>- has a dependent child or children. | 139.37 a week subject to clause 10 |
-| - (3) For any other single young person with a dependent child or children. | 299.45 a week subject to clause 10 |
-| - (4) For a young person who is married, in a civil union, or in a de facto relationship and is without dependent children. | 174.21 a week subject to clause 11 |
-| - (5) For a young person who is married, in a civil union, or in a de facto relationship and has a dependent child or children. | 174.21 a week subject to clause 11 |
+| - (1) For a single young person without dependent children. | 175.10 a week subject to clause 10 |
+| - (2) For a single young person who—<br>- is aged 16 to 17 years; and<br>- is living with or being financially supported by a parent or guardian; and<br>- has a dependent child or children. | 140.08 a week subject to clause 10 |
+| - (3) For any other single young person with a dependent child or children. | 300.98 a week subject to clause 10 |
+| - (4) For a young person who is married, in a civil union, or in a de facto relationship and is without dependent children. | 175.10 a week subject to clause 11 |
+| - (5) For a young person who is married, in a civil union, or in a de facto relationship and has a dependent child or children. | 175.10 a week subject to clause 11 |
 
 <a id="DLM4686749"></a>
 
@@ -14832,19 +14832,19 @@ In determining the base rate in relation to a person in respect of any period th
 
 |  |
 | --- |
-| - (10) The applicable rate of youth payment or young parent payment in clause 1, 2, or 3 must be reduced by $1 for every $1 of the young person’s weekly income that exceeds $210.88, but no amount of youth payment or young parent payment or incentive payment is payable if the young person’s weekly income exceeds $260.88. |
-| - (11) The applicable rate of youth payment or young parent payment in clause 4 or 5 must be reduced by 50 cents for every $1 of the combined weekly income of the young person and his or her spouse or partner that exceeds $210.88, but no amount of youth payment or young parent payment or incentive payment is payable if that combined income exceeds $310.88. |
+| - (10) The applicable rate of youth payment or young parent payment in clause 1, 2, or 3 must be reduced by $1 for every $1 of the young person’s weekly income that exceeds $211.96, but no amount of youth payment or young parent payment or incentive payment is payable if the young person’s weekly income exceeds $261.96. |
+| - (11) The applicable rate of youth payment or young parent payment in clause 4 or 5 must be reduced by 50 cents for every $1 of the combined weekly income of the young person and his or her spouse or partner that exceeds $211.96, but no amount of youth payment or young parent payment or incentive payment is payable if that combined income exceeds $311.96. |
 | - (12) For the purposes of clause 10 or 11 and a rate of young parent payment, the chief executive may, in his or her discretion, disregard up to $20 a week of the personal earnings of the young person used to meet the costs of child care for any of the person’s dependent children. |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 26 clause 1: amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 26 clause 2: amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 26 clause 3: amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 26 clause 4: amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 26 clause 5: amended, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 26 clause 10: amended, on 1 April 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 26 clause 11: amended, on 1 April 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 26 clause 1: amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 26 clause 2: amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 26 clause 3: amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 26 clause 4: amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 26 clause 5: amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 26 clause 10: amended, on 1 April 2015, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 26 clause 11: amended, on 1 April 2015, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 
 </details>
 
@@ -15226,19 +15226,19 @@ The chief executive must convert an assessment made under [clauses 3 to 5](#DLM4
 
 |  |  |  |
 | --- | --- | --- |
-| 1 | For a single person without dependent children | $1,045.59 |
-| 2 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $1,742.24 |
-| 3 | For a sole parent with 1 dependent child | $1,372.90 |
-| 4 | For any other sole parent | $1,474.78 |
+| 1 | For a single person without dependent children | $1,050.92 |
+| 2 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $1,751.13 |
+| 3 | For a sole parent with 1 dependent child | $1,379.90 |
+| 4 | For any other sole parent | $1,482.30 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 31 Part 1 clause 1: amended, on 1 April 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 31 Part 1 clause 2: amended, on 1 April 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 31 clause 1: amended, on 1 April 2015, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 31 clause 2: amended, on 1 April 2015, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 31 Part 1 clause 2: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 31 Part 1 clause 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 31 Part 1 clause 3: amended, on 1 April 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 31 Part 1 clause 4: amended, on 1 April 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 31 clause 3: amended, on 1 April 2015, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 31 clause 4: amended, on 1 April 2015, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 
 </details>
 
@@ -15248,21 +15248,21 @@ The chief executive must convert an assessment made under [clauses 3 to 5](#DLM4
 
 |  |  | **Per week** |
 | --- | --- | --- |
-| 5 | For a single person aged 16 or 17 years without dependent children | $477.59 |
-| 6 | For any other single person without dependent children | $548.90 |
-| 7 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $797.24 |
-| 8 | For a sole parent with 1 dependent child | $666.06 |
-| 9 | For any other sole parent | $701.73 |
+| 5 | For a single person aged 16 or 17 years without dependent children | $480.03 |
+| 6 | For any other single person without dependent children | $551.70 |
+| 7 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $801.31 |
+| 8 | For a sole parent with 1 dependent child | $669.46 |
+| 9 | For any other sole parent | $705.31 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 31 Part 2 clause 5: amended, on 1 April 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 31 Part 2 clause 6: amended, on 1 April 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 31 Part 2 clause 7: amended, on 1 April 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 31 clause 5: amended, on 1 April 2015, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 31 clause 6: amended, on 1 April 2015, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 31 clause 7: amended, on 1 April 2015, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 31 Part 2 clause 7: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 31 Part 2 clause 7: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 31 Part 2 clause 8: amended, on 1 April 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 31 Part 2 clause 9: amended, on 1 April 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 31 clause 8: amended, on 1 April 2015, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 31 clause 9: amended, on 1 April 2015, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 
 </details>
 
@@ -15272,21 +15272,21 @@ The chief executive must convert an assessment made under [clauses 3 to 5](#DLM4
 
 |  |  | **Per week** |
 | --- | --- | --- |
-| 10 | For a single person aged 16 or 17 years without dependent children | $516.13 |
-| 11 | For any other single person without dependent children | $607.36 |
-| 12 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $900.57 |
-| 13 | For a sole parent with 1 dependent child | $719.82 |
-| 14 | For any other sole parent | $758.39 |
+| 10 | For a single person aged 16 or 17 years without dependent children | $518.76 |
+| 11 | For any other single person without dependent children | $616.71 |
+| 12 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $914.71 |
+| 13 | For a sole parent with 1 dependent child | $723.49 |
+| 14 | For any other sole parent | $762.26 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 31 Part 3 clause 10: amended, on 1 April 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 31 Part 3 clause 11: amended, on 1 April 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 31 Part 3 clause 12: amended, on 1 April 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 31 clause 10: amended, on 1 April 2015, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 31 clause 11: amended, on 1 April 2015, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 31 clause 12: amended, on 1 April 2015, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 31 Part 3 clause 12: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 31 Part 3 clause 12: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 31 Part 3 clause 13: amended, on 1 April 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 31 Part 3 clause 14: amended, on 1 April 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 31 clause 13: amended, on 1 April 2015, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 31 clause 14: amended, on 1 April 2015, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 
 </details>
 
@@ -16950,13 +16950,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33): [clauses 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md), [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md)
+
 Veterans' Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
 [Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/154-social-security-long-term-residential-care-amendment-regulations-no-2-2014.md) (LI 2014/154)
 
 [Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) (2014 No 21)
-
-Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39): [clauses 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md), [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md)
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [sections 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md), [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md), [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
 
