@@ -9,9 +9,9 @@ assent: "1987-07-10"
 
 # Parental Leave and Employment Protection Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 April 2015
 
 **Assent:** 10 July 1987
 
@@ -47,11 +47,12 @@ The purpose of this Act is to—
 
 - (a) set minimum entitlements with respect to parental leave for male and female employees; and
 - (b) protect the rights of employees during pregnancy and parental leave; and
-- (c) entitle certain employees and self-employed persons to up to 14 weeks of paid parental leave.
+- (c) entitle certain employees and self-employed persons to up to 16 weeks of paid parental leave.
 
 <details><summary>Amendment history</summary>
 
 - Section 1A: inserted, on 1 July 2006, by [section 7](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373233) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 1A(c): amended, on 1 April 2015, by [section 6](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107722) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 
 </details>
 
@@ -466,25 +467,27 @@ shall be entitled to maternity leave in accordance with this Act.
 
 #### 9 Duration of maternity leave
 
-(1) Maternity leave must be taken in 1 continuous period not exceeding 14 weeks, subject to subsection (2).
+(1) Maternity leave must be taken in 1 continuous period not exceeding 16 weeks, subject to subsection (2).
 
 (2) If a female employee begins her maternity leave—
 
 - (a) on a date specified, pursuant to [section 13(1)](#DLM120478), in a certificate; or
 - (b) on a date appointed, pursuant to [section 14](#DLM120481), by her employer,—
 
-the female employee shall be entitled to take at least 8 weeks of her maternity leave after the expected date of delivery and, if necessary for that purpose, to extend the duration of her maternity leave.
+the female employee shall be entitled to take at least 10 weeks of her maternity leave after the expected date of delivery and, if necessary for that purpose, to extend the duration of her maternity leave.
 
-(3) A period of maternity leave in excess of 14 weeks taken by a female employee under subsection (2) is to be treated as maternity leave for the purposes of this Act, but must not be taken into account in assessing under [section 26](#DLM120649) any period of extended leave to which the female employee or her spouse or partner may be entitled under this Act.
+(3) A period of maternity leave in excess of 16 weeks taken by a female employee under subsection (2) is to be treated as maternity leave for the purposes of this Act, but must not be taken into account in assessing under [section 26](#DLM120649) any period of extended leave to which the female employee or her spouse or partner may be entitled under this Act.
 
 1980 No 162 s 8
 
 <details><summary>Amendment history</summary>
 
 - Section 9(1): substituted, on 1 December 2005, by [section 28(1)](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317210) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 9(1): amended, on 1 April 2015, by [section 7(1)](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107723) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
+- Section 9(2): amended, on 1 April 2015, by [section 7(2)](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107723) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 - Section 9(2)(a): amended, on 1 July 2002, by [section 10](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134931) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 9(3): substituted, on 1 December 2004, by [section 11(2)](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316684) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
-- Section 9(3): amended, on 1 December 2005, by [section 28(2)](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317210) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 9(3): amended, on 1 April 2015, by [section 7(1)](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107723) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 - Section 9(3): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 
 </details>
@@ -673,7 +676,7 @@ Partner's/paternity leave must be taken in 1 continuous period not exceeding—
 
 (2) Employee B's entitlement to partner's/paternity leave is extended so that it is the same as the period of parental leave payments transferred to him or her.
 
-(3) However, if [section 7(b)(ii)](#DLM120458) or [section 8(1)(b)(ii)](#DLM120461) or [section 18(1)(b)(ii)](#DLM120494) applies to employee A, the total period formed by adding together maternity leave or partner's/paternity leave taken by employee A and extended partner's/paternity leave taken by employee B may not exceed 14 weeks.
+(3) However, if [section 7(b)(ii)](#DLM120458) or [section 8(1)(b)(ii)](#DLM120461) or [section 18(1)(b)(ii)](#DLM120494) applies to employee A, the total period formed by adding together maternity leave or partner's/paternity leave taken by employee A and extended partner's/paternity leave taken by employee B may not exceed 16 weeks.
 
 (4) The taking by employee B of partner's/paternity leave under [section 19](#DLM120608) does not reduce the leave entitlements of either employee under subsection (3).
 
@@ -682,7 +685,7 @@ Partner's/paternity leave must be taken in 1 continuous period not exceeding—
 - Section 19A: inserted, on 1 December 2004, by [section 14](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316687) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
 - Section 19A heading: amended, on 1 July 2006, by [section 46](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373515) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 19A(1)(b): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 19A(3): amended, on 1 December 2005, by [section 29](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317211) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 19A(3): amended, on 1 April 2015, by [section 8](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107724) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 
 </details>
 
@@ -715,13 +718,13 @@ Partner's/paternity leave must be taken in 1 continuous period not exceeding—
 
 (2) The employee's entitlement to partner's/paternity leave is the shorter of the following:
 
-- (a) 14 weeks (including any period of partner's/paternity leave to which the employee is entitled under [section 19](#DLM120608)):
+- (a) 16 weeks (including any period of partner's/paternity leave to which the employee is entitled under [section 19](#DLM120608)):
 - (b) if subsection (1)(b) applies, the period during which the employee receives the parental leave payment.
 
 <details><summary>Amendment history</summary>
 
 - Section 19B: inserted, on 1 December 2004, by [section 14](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316687) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
-- Section 19B(2)(a): amended, on 1 December 2005, by [section 30](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317212) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 19B(2)(a): amended, on 1 April 2015, by [section 9](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107725) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 
 </details>
 
@@ -843,7 +846,7 @@ shall be entitled to extended leave in accordance with this Act.
 
 (1) Subject to subsections (2) and (4) and to [sections 27 to 30](#DLM120655), extended leave may be taken by the employee and the employee's spouse or partner in no more than 1 continuous period each, the combined total of which does not exceed 52 weeks.
 
-(2) Where, on any occasion, a female employee takes maternity leave, the period of extended leave to which she or her spouse or partner is entitled in respect of the child shall be the period specified in subsection (1) reduced by the total period of the maternity leave taken excluding any period of maternity leave in excess of 14 weeks taken pursuant to [section 9(2)](#DLM120467).
+(2) Where, on any occasion, a female employee takes maternity leave, the period of extended leave to which she or her spouse or partner is entitled in respect of the child shall be the period specified in subsection (1) reduced by the total period of the maternity leave taken excluding any period of maternity leave in excess of 16 weeks taken pursuant to [section 9(2)](#DLM120467).
 
 (3) The taking by a female employee of any special leave pursuant to [section 15](#DLM120482) shall not reduce the period of extended leave to which that female employee or her spouse or partner is entitled in accordance with this Act.
 
@@ -856,6 +859,7 @@ shall be entitled to extended leave in accordance with this Act.
 
 - Section 26(1): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 26(1): amended, on 1 December 2004, by [section 15(1)](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316693) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 26(2): amended, on 1 April 2015, by [section 10](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107726) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 - Section 26(2): amended, on 1 July 2006, by [section 15](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373249) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 26(2): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 26(3): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
@@ -870,11 +874,11 @@ shall be entitled to extended leave in accordance with this Act.
 
 (1) Subject to the provisions of this Act, where an employee and that employee's spouse or partner are both entitled to extended leave pursuant to [section 23](#DLM120639) or [section 24](#DLM120642), the combined entitlements of that employee and that employee's spouse or partner to extended leave under this Act shall be a total period or periods not exceeding 52 weeks which shall be shared between them in accordance with subsection (2).
 
-(2) Subject to the provisions of this Act, the period or periods of extended leave provided by [section 26(1)](#DLM120649) shall be shared between an employee and that employee's spouse or partner in one of the following ways:
+(2) Subject to the provisions of this Act, the period or periods of extended leave provided by [section 26(1)](#DLM120649)shall be shared between an employee and that employee's spouse or partner in one of the following ways:
 
 - (a) by either the employee or the employee's spouse or partner taking the full period of extended leave, or any lesser period, in a continuous period not exceeding 52 weeks, and by the other of them not taking any period of maternity or extended leave under this Act:
 - (b) by both the employee and the employee's spouse or partner each taking 1 period of extended leave in such a manner that the total period formed by adding together the 2 periods of extended leave does not exceed 52 weeks, and by neither the employee nor the employee's spouse or partner taking any period of maternity leave under this Act:
-- (c) by either the employee or the employee's spouse or partner taking a period of maternity leave and by either or both of the employee and the employee's spouse or partner each taking 1 period of extended leave in such a manner that the total period formed by adding together the period or periods of extended leave and the period of maternity leave (excluding any period of maternity leave in excess of 14 weeks taken under [section 9(2)](#DLM120467)) does not exceed 52 weeks:
+- (c) by either the employee or the employee's spouse or partner taking a period of maternity leave and by either or both of the employee and the employee's spouse or partner each taking 1 period of extended leave in such a manner that the total period formed by adding together the period or periods of extended leave and the period of maternity leave (excluding any period of maternity leave in excess of 16 weeks taken under [section 9(2)](#DLM120467)) does not exceed 52 weeks:
 - (d) in such a manner as may be agreed on by the employee and the employee's spouse or partner and their respective employers.
 
 <details><summary>Amendment history</summary>
@@ -883,6 +887,7 @@ shall be entitled to extended leave in accordance with this Act.
 - Section 27(2): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 27(2)(a): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 27(2)(b): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 27(2)(c): amended, on 1 April 2015, by [section 11](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107727) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 - Section 27(2)(c): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 27(2)(d): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 
@@ -998,7 +1003,7 @@ Where any notice is given in accordance with [section 31](#DLM120669) by an empl
   under this Act or under any provision contained in any Act other than this Act or in any employment agreement:
 
 - (d) contain an assurance by the employee that the aggregate periods of—
-  - (i) all maternity leave (other than maternity leave in excess of 14 weeks taken under [section 9(2)](#DLM120467)) and extended leave under this Act; and
+  - (i) all maternity leave (other than maternity leave in excess of 16 weeks taken under [section 9(2)](#DLM120467)) and extended leave under this Act; and
   - (ii) all leave (other than partner's/paternity leave) to which the employee or the employee's spouse or partner is entitled by or under any Act other than this Act or under any employment agreement,—
 
   that are proposed to be taken in respect of the child by the employee and the employee's spouse or partner will not exceed 52 weeks.
@@ -1010,6 +1015,7 @@ Where any notice is given in accordance with [section 31](#DLM120669) by an empl
 - Section 32(c): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 32(c): amended, on 15 May 1991, by section 3 of the Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
 - Section 32(c)(ii): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 32(d)(i): amended, on 1 April 2015, by [section 12](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107728) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 - Section 32(d)(ii): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 32(d)(ii): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 32(d)(ii): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
@@ -1231,7 +1237,7 @@ Where an employee resumes service with the same employer at the end of a period 
 
 #### 44 Contributions to superannuation schemes
 
-Nothing in [section 43(b)(ii)](#DLM121003) shall—
+Nothing in [section 43(b)(ii)](#DLM121003)shall—
 
 - (a) entitle an employee to have any period counted as service for the purposes of a superannuation scheme if the employee is required to pay contributions in respect of that period and has not done so; or
 - (b) relieve an employee from any obligation under a superannuation scheme to pay contributions in respect of any period during which the employee is on parental leave or during which the employee is entitled, following parental leave, to preference in obtaining employment with the employee's employer.
@@ -1261,12 +1267,12 @@ choose—
 
 (4) Without limiting any right of an employee to take a period of leave otherwise than by virtue of this Act, and subject to [section 9(2)](#DLM120467), nothing in subsection (3) of this section shall entitle an employee to extend any period of parental leave with the result that,—
 
-- (a) in the case of a period of maternity leave, the period of maternity leave exceeds 14 weeks:
+- (a) in the case of a period of maternity leave, the period of maternity leave exceeds 16 weeks:
 - (b) in the case of a period of partner's/paternity leave, the duration of partner's/paternity leave exceeds—
   - (i) 2 weeks if [section 17(c)(i)](#DLM120487) or [section 18(1)(b)(i)](#DLM120494) applies to the employee; or
   - (ii) 1 week if [section 17(c)(ii)](#DLM120487) or [section 18(1)(b)(ii)](#DLM120494) applies to the employee:
 - (c) in the case of a period of extended leave, the period of extended leave, when aggregated with—
-  - (i) all maternity leave (other than maternity leave in excess of 14 weeks taken under [section 9(2)](#DLM120467)) and extended leave taken or proposed to be taken by the employee or the employee's spouse or partner under this Act; and
+  - (i) all maternity leave (other than maternity leave in excess of 16 weeks taken under [section 9(2)](#DLM120467)) and extended leave taken or proposed to be taken by the employee or the employee's spouse or partner under this Act; and
   - (ii) all leave (excluding partner's/paternity leave) taken or proposed to be taken by the employee or the employee's spouse or partner under any other Act or under any employment agreement,—
 
   exceeds 52 weeks.
@@ -1278,7 +1284,9 @@ choose—
 - Section 45(1)(a): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 45(1)(c): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 45(2): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 45(4)(a): amended, on 1 April 2015, by [section 13](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107729) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 - Section 45(4)(b): substituted, on 1 December 2004, by [section 16](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316694) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 45(4)(c)(i): amended, on 1 April 2015, by [section 13](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107729) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 - Section 45(4)(c)(i): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 45(4)(c)(ii): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 45(4)(c)(ii): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
@@ -1899,11 +1907,12 @@ Nothing in this Act shall limit the procedures by which State employees may enfo
 
 #### 71A Purpose
 
-The purpose of this Part is to entitle certain employees and self-employed persons to up to 14 weeks of parental leave payments out of public money when they take parental leave.
+The purpose of this Part is to entitle certain employees and self-employed persons to up to 16 weeks of parental leave payments out of public money when they take parental leave.
 
 <details><summary>Amendment history</summary>
 
 - Section 71A: substituted, on 1 July 2006, by [section 21](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373257) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71A: amended, on 1 April 2015, by [section 14](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107730) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 
 </details>
 
@@ -2328,15 +2337,15 @@ To the extent that an employee or a self-employed person transfers all or part o
 
 A parental leave payment is payable—
 
-- (a) for 1 continuous period not exceeding 14 weeks; or
-- (b) if part of the entitlement is transferred under [section 71E](#DLM121559), for 1 continuous period per employee or self-employed person, so long as the 2 continuous periods do not together exceed 14 weeks.
+- (a) for 1 continuous period not exceeding 16 weeks; or
+- (b) if part of the entitlement is transferred under [section 71E](#DLM121559), for 1 continuous period per employee or self-employed person, so long as the 2 continuous periods do not together exceed 16 weeks.
 
 <details><summary>Amendment history</summary>
 
 - Section 71J: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 71J(a): amended, on 1 December 2005, by [section 32(1)](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317214) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 71J(a): amended, on 1 April 2015, by [section 15](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107731) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
+- Section 71J(b): amended, on 1 April 2015, by [section 15](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107731) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 - Section 71J(b): amended, on 1 July 2006, by [section 32](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373295) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71J(b): amended, on 1 December 2005, by [section 32(2)](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317214) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
 
 </details>
 
@@ -2365,7 +2374,7 @@ A parental leave payment is payable—
 
 (1) A parental leave payment is payable to an employee for a period that ends on the earlier of—
 
-- (a) 14 weeks after the date of commencement of his or her parental leave; or
+- (a) 16 weeks after the date of commencement of his or her parental leave; or
 - (b) the date on which he or she returns to work or resigns from his or her employment.
 
 (2) Subsection (1) applies despite the fact that the employee's parental leave may end before that date if—
@@ -2379,13 +2388,13 @@ A parental leave payment is payable—
 - (a) if the employee takes parental leave only from fixed term employment (within the meaning of [section 66](../2000/24-employment-relations-act-2000.md#DLM59161) of the Employment Relations Act 2000), in which case the payment stops on the date on which fixed term employment ends; or
 - (b) if the employee's spouse or partner succeeds to the parental leave payment entitlement under [section 72B](#DLM121778), in which case the payment to the employee stops on the date of succession.
 
-(4) This section is subject to [section 71EA](#DLM121565) (effect of transfer of entitlement to spouse or partner).
+(4) This section is subject to [section 71EA](#DLM121565)(effect of transfer of entitlement to spouse or partner).
 
 <details><summary>Amendment history</summary>
 
 - Section 71L: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71L heading: amended, on 1 July 2006, by [section 34(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373297) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71L(1)(a): amended, on 1 December 2005, by [section 33](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317215) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 71L(1)(a): amended, on 1 April 2015, by [section 16](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107732) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 - Section 71L(3)(b): amended, on 1 July 2006, by [section 34(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373297) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71L(3)(b): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 71L(4): amended, on 1 July 2006, by [section 34(3)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373297) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
@@ -2398,7 +2407,7 @@ A parental leave payment is payable—
 
 (1) A parental leave payment is payable to a self-employed person for a period that ends on the earliest of—
 
-- (a) 14 weeks after the date of commencement of his or her parental leave; or
+- (a) 16 weeks after the date of commencement of his or her parental leave; or
 - (b) the date on which the self-employed person returns to work; or
 - (c) the date on which the self-employed person ceases self-employment.
 
@@ -2415,6 +2424,7 @@ A parental leave payment is payable—
 <details><summary>Amendment history</summary>
 
 - Section 71LA: inserted, on 1 July 2006, by [section 35](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373298) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71LA(1)(a): amended, on 1 April 2015, by [section 17](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107733) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 
 </details>
 
@@ -2467,7 +2477,7 @@ A parental leave payment is payable—
 
 #### 71N Annual adjustment of maximum rates of parental leave payment
 
-(1) The rate of parental leave payment that applies under [section 71M(1)(a)](#DLM121714) and section 71M(1A)(a) must be adjusted, by Order in Council, as at 1 July each year by any percentage movement upwards in average ordinary time weekly earnings.
+(1) The rate of parental leave payment that applies under [section 71M(1)(a)](#DLM121714)and section 71M(1A)(a) must be adjusted, by Order in Council, as at 1 July each year by any percentage movement upwards in average ordinary time weekly earnings.
 
 (2) In this section, **average ordinary time weekly earnings** means average ordinary time weekly earnings (employees) as determined by the Quarterly Employment Survey published by Statistics New Zealand.
 
