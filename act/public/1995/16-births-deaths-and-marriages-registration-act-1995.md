@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 1 April 2015
 
 **Former title:** Births, Deaths, and Marriages Registration Act 1995
 
@@ -3223,7 +3223,7 @@ The enactments specified in [Schedule 2](#DLM365014) are hereby repealed.
 |  | Marriage information and civil union information | To verify the marriage or civil union of a person to a New Zealand citizen |
 |  | Death information | To identify deceased holders of temporary entry class visas |
 | Government Superannuation Fund Authority | Birth information, marriage information, civil union information, name change information, and death information | To verify the identity of a member or beneficiary of the Government Superannuation Fund, and the eligibility or continuing eligibility of a member or beneficiary for payments under the Fund |
-| Inland Revenue Department | Birth information, marriage information, civil union information, and name change information | To verify the identity of a person to establish—<br>- (a) the tax file number of the person:<br>- (b) the details of an applicant for child support |
+| Inland Revenue Department | Birth information, marriage information, civil union information, and name change information | To verify the identity of a person to establish—<br>- (a) the tax file number of the person:<br>- (b) the details of an applicant for child support:<br>- (c) for child support purposes, details of the parentage, birth, and death of qualifying children or dependent children |
 |  | Death information | To identify deceased taxpayers and verify their details |
 | Ministry of Education | Birth information, name change information, and death information | To verify and update information on the National Student Index |
 | Ministry of Health | Birth information, name change information, and death information | To verify and update health information on the National Health Index |
@@ -3238,6 +3238,7 @@ The enactments specified in [Schedule 2](#DLM365014) are hereby repealed.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1A: amended, on 1 April 2015, by [section 36(2)](../2013/12-child-support-amendment-act-2013.md#DLM4837656) of the Child Support Amendment Act 2013 (2013 No 12).
 - Schedule 1A: amended, on 5 December 2013, by [section 5](../2013/127-passports-amendment-act-2013.md#DLM5623912) of the Passports Amendment Act 2013 (2013 No 127).
 - Schedule 1A: amended, on 13 June 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Schedule 1A: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
@@ -3428,6 +3429,8 @@ Passports Amendment Act 2013 (2013 No 127): [section 5](../2013/127-passports-am
 Education Amendment Act 2013 (2013 No 34): [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md)
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
+
+Child Support Amendment Act 2013 (2013 No 12): [section 36(2)](../2013/12-child-support-amendment-act-2013.md#DLM4837656)
 
 [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/3-births-deaths-marriages-and-relationships-registration-amendment-act-2013.md) (2013 No 3)
 
