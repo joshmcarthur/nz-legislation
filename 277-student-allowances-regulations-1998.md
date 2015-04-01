@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2014
+**Version as at:** 1 April 2015
 
 Michael Hardie Boys, Governor-General
 
@@ -1552,59 +1552,59 @@ SR 1991/295 r 52
 
 <a id="DLM260859"></a>
 
-#### 1 Combined income not more than $421.76 for week
+#### 1 Combined income not more than $423.92 for week
 
-(1) The table sets out the value of a basic grant payable for a week to a married or partnered student whose combined income for the week is not more than $421.76.
+(1) The table sets out the value of a basic grant payable for a week to a married or partnered student whose combined income for the week is not more than $423.92.
 
 | **Item** | **Circumstances** | **Value ($)** |
 | --- | --- | --- |
-| 1 | The student's spouse or partner is not enrolled in more than half of a full-time course | 399.48 |
-| 2 | The student's spouse or partner is enrolled in more than half of a full-time course but does not receive, and is not eligible for, a grant; and the student has 1 or more supported children | 340.13 |
-| 3 | The student's spouse or partner is enrolled in more than half of a full-time course but does not receive, and is not eligible for, a grant; and the student is childless | 233.59 |
-| 4 | The student's spouse or partner is enrolled in more than half of a full-time course and receives, or is eligible for, a grant | 194.65 |
+| 1 | The student's spouse or partner is not enrolled in more than half of a full-time course | 401.64 |
+| 2 | The student's spouse or partner is enrolled in more than half of a full-time course but does not receive, and is not eligible for, a grant; and the student has 1 or more supported children | 341.98 |
+| 3 | The student's spouse or partner is enrolled in more than half of a full-time course but does not receive, and is not eligible for, a grant; and the student is childless | 234.78 |
+| 4 | The student's spouse or partner is enrolled in more than half of a full-time course and receives, or is eligible for, a grant | 195.64 |
 
-(2) However, if the student's personal income exceeds $210.88 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
+(2) However, if the student's personal income exceeds $211.96 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
 
 (2A) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 1 heading: amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/41-student-allowances-amendment-regulations-2014.md) of the Student Allowances Amendment Regulations 2014 (LI 2014/41).
-- Schedule 2 clause 1(1): amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/41-student-allowances-amendment-regulations-2014.md) of the Student Allowances Amendment Regulations 2014 (LI 2014/41).
+- Schedule 2 clause 1 heading: amended, on 1 April 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/35-student-allowances-amendment-regulations-2015.md) of the Student Allowances Amendment Regulations 2015 (LI 2015/35).
+- Schedule 2 clause 1(1): amended, on 1 April 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/35-student-allowances-amendment-regulations-2015.md) of the Student Allowances Amendment Regulations 2015 (LI 2015/35).
 - Schedule 2 clause 1(1) table: substituted, on 1 October 2010, by [regulation 15](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184420) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
-- Schedule 2 clause 1(1) table: amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/41-student-allowances-amendment-regulations-2014.md) of the Student Allowances Amendment Regulations 2014 (LI 2014/41).
-- Schedule 2 clause 1(2): amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/41-student-allowances-amendment-regulations-2014.md) of the Student Allowances Amendment Regulations 2014 (LI 2014/41).
+- Schedule 2 clause 1(1) table: amended, on 1 April 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/35-student-allowances-amendment-regulations-2015.md) of the Student Allowances Amendment Regulations 2015 (LI 2015/35).
+- Schedule 2 clause 1(2): amended, on 1 April 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/35-student-allowances-amendment-regulations-2015.md) of the Student Allowances Amendment Regulations 2015 (LI 2015/35).
 - Schedule 2 clause 1(2A): revoked, on 1 April 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) of the Student Allowances Amendment Regulations 2009 (SR 2009/22).
 
 </details>
 
 <a id="DLM260863"></a>
 
-#### 2 Combined income between $421.76 and $878.49 for week
+#### 2 Combined income between $423.92 and $882.98 for week
 
-(1) The table sets out the value of a basic grant payable for a week to a married or partnered student whose combined income for the week is more than $421.76.
+(1) The table sets out the value of a basic grant payable for a week to a married or partnered student whose combined income for the week is more than $423.92.
 
 | **Item** | **Circumstances** | **Value ($)** |
 | --- | --- | --- |
-| 1 | The student is not living with his or her spouse or partner | 125.71 |
-| 2 | The student is living with his or her spouse or partner | 84.39 |
+| 1 | The student is not living with his or her spouse or partner | 126.35 |
+| 2 | The student is living with his or her spouse or partner | 84.83 |
 
-(2) However, if the student's personal income exceeds $210.88 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
+(2) However, if the student's personal income exceeds $211.96 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
 
 (2A) *\[Revoked\]*
 
-(3) Despite subclause (1), the basic grant is not payable for the week if the student's combined income for the week is $878.49 or more.
+(3) Despite subclause (1), the basic grant is not payable for the week if the student's combined income for the week is $882.98 or more.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 2 heading: substituted, on 1 April 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/29-student-allowances-amendment-regulations-2010.md) of the Student Allowances Amendment Regulations 2010 (SR 2010/29).
-- Schedule 2 clause 2 heading: amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/41-student-allowances-amendment-regulations-2014.md) of the Student Allowances Amendment Regulations 2014 (LI 2014/41).
-- Schedule 2 clause 2(1): amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/41-student-allowances-amendment-regulations-2014.md) of the Student Allowances Amendment Regulations 2014 (LI 2014/41).
+- Schedule 2 clause 2 heading: amended, on 1 April 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/35-student-allowances-amendment-regulations-2015.md) of the Student Allowances Amendment Regulations 2015 (LI 2015/35).
+- Schedule 2 clause 2(1): amended, on 1 April 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/35-student-allowances-amendment-regulations-2015.md) of the Student Allowances Amendment Regulations 2015 (LI 2015/35).
 - Schedule 2 clause 2(1) table: substituted, on 1 October 2010, by [regulation 15](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184420) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
-- Schedule 2 clause 2(1) table: amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/41-student-allowances-amendment-regulations-2014.md) of the Student Allowances Amendment Regulations 2014 (LI 2014/41).
-- Schedule 2 clause 2(2): amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/41-student-allowances-amendment-regulations-2014.md) of the Student Allowances Amendment Regulations 2014 (LI 2014/41).
+- Schedule 2 clause 2(1) table: amended, on 1 April 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/35-student-allowances-amendment-regulations-2015.md) of the Student Allowances Amendment Regulations 2015 (LI 2015/35).
+- Schedule 2 clause 2(2): amended, on 1 April 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/35-student-allowances-amendment-regulations-2015.md) of the Student Allowances Amendment Regulations 2015 (LI 2015/35).
 - Schedule 2 clause 2(2A): revoked, on 1 April 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) of the Student Allowances Amendment Regulations 2009 (SR 2009/22).
-- Schedule 2 clause 2(3): amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/41-student-allowances-amendment-regulations-2014.md) of the Student Allowances Amendment Regulations 2014 (LI 2014/41).
+- Schedule 2 clause 2(3): amended, on 1 April 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/35-student-allowances-amendment-regulations-2015.md) of the Student Allowances Amendment Regulations 2015 (LI 2015/35).
 
 </details>
 
@@ -1626,13 +1626,13 @@ SR 1991/295 r 52
 
 | **Item** | **Circumstances** | **Value ($)** |
 | --- | --- | --- |
-| 1 | The student has 1 or more supported children | 340.13 |
-| 2 | The student is 24 or older, childless, and not living in a parental home | 233.59 |
-| 3 | The student is 24 or older, childless, and living in a parental home | 186.86 |
-| 4 | The student is under 24, childless, and not living in a parental home | 194.65 |
-| 5 | The student is under 24, childless, and living in a parental home | 155.72 |
+| 1 | The student has 1 or more supported children | 341.98 |
+| 2 | The student is 24 or older, childless, and not living in a parental home | 234.78 |
+| 3 | The student is 24 or older, childless, and living in a parental home | 187.81 |
+| 4 | The student is under 24, childless, and not living in a parental home | 195.64 |
+| 5 | The student is under 24, childless, and living in a parental home | 156.51 |
 
-(2) However, if the student's personal income exceeds $210.88 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
+(2) However, if the student's personal income exceeds $211.96 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
 
 (2A) *\[Revoked\]*
 
@@ -1647,8 +1647,8 @@ SR 1991/295 r 52
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 3(1) table: substituted, on 1 October 2010, by [regulation 15](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184420) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
-- Schedule 2 clause 3(1) table: amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/41-student-allowances-amendment-regulations-2014.md) of the Student Allowances Amendment Regulations 2014 (LI 2014/41).
-- Schedule 2 clause 3(2): amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/41-student-allowances-amendment-regulations-2014.md) of the Student Allowances Amendment Regulations 2014 (LI 2014/41).
+- Schedule 2 clause 3(1) table: amended, on 1 April 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/35-student-allowances-amendment-regulations-2015.md) of the Student Allowances Amendment Regulations 2015 (LI 2015/35).
+- Schedule 2 clause 3(2): amended, on 1 April 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/35-student-allowances-amendment-regulations-2015.md) of the Student Allowances Amendment Regulations 2015 (LI 2015/35).
 - Schedule 2 clause 3(2A): revoked, on 1 April 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) of the Student Allowances Amendment Regulations 2009 (SR 2009/22).
 - Schedule 2 clause 3(3): amended, on 1 April 2011, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/18-student-allowances-amendment-regulations-2011.md) of the Student Allowances Amendment Regulations 2011 (SR 2011/18).
 - Schedule 2 clause 3(3): amended, on 1 October 2008, by [regulation 9](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486415) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
@@ -1673,17 +1673,17 @@ SR 1991/295 r 52
 
 #### 4 Independent circumstances grant for week
 
-(1) The value of an independent circumstances grant payable for a week to a student is $194.65.
+(1) The value of an independent circumstances grant payable for a week to a student is $195.64.
 
-(2) However, if the student's personal income exceeds $210.88 for the week, the value of the independent circumstances grant for the week is reduced by an amount equalling the excess.
+(2) However, if the student's personal income exceeds $211.96 for the week, the value of the independent circumstances grant for the week is reduced by an amount equalling the excess.
 
 (2A) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 4(1): substituted, on 1 October 2010, by [regulation 15](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184420) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
-- Schedule 2 clause 4(1): amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/41-student-allowances-amendment-regulations-2014.md) of the Student Allowances Amendment Regulations 2014 (LI 2014/41).
-- Schedule 2 clause 4(2): amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/41-student-allowances-amendment-regulations-2014.md) of the Student Allowances Amendment Regulations 2014 (LI 2014/41).
+- Schedule 2 clause 4(1): amended, on 1 April 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/35-student-allowances-amendment-regulations-2015.md) of the Student Allowances Amendment Regulations 2015 (LI 2015/35).
+- Schedule 2 clause 4(2): amended, on 1 April 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/35-student-allowances-amendment-regulations-2015.md) of the Student Allowances Amendment Regulations 2015 (LI 2015/35).
 - Schedule 2 clause 4(2A): revoked, on 1 April 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) of the Student Allowances Amendment Regulations 2009 (SR 2009/22).
 
 </details>
@@ -1812,7 +1812,7 @@ Pursuant to [section 303](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 #### 1 Title
 
-These regulations are the Student Allowances Amendment Regulations (No 2) 2008.
+These regulations are the [Student Allowances Amendment Regulations (No 2) 2008](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486400).
 
 #### 2 Commencement
 
@@ -1899,11 +1899,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Student Allowances Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/35-student-allowances-amendment-regulations-2015.md) (LI 2015/35)
+
 Veterans' Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587)
 
 [Student Allowances Amendment Regulations (No 2) 2014](../2014/117-student-allowances-amendment-regulations-no-2-2014.md#DLM5994100) (LI 2014/117)
-
-[Student Allowances Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/41-student-allowances-amendment-regulations-2014.md) (LI 2014/41)
 
 [Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499200) (SR 2013/324)
 
