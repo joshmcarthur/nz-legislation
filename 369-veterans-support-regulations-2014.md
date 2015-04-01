@@ -10,7 +10,9 @@ gazetted: "2014-12-04"
 
 # Veterans' Support Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2015
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 1st day of December 2014
 
 Present:<br>The Right Hon John Key presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the New Zealand Defence Force.
 
 Pursuant to [sections 7](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537730), [20](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5959333), [21](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5639029), [22](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537944), [31](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5639034), [47](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537950), [56](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537958), [66](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537976), [72](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537979), [76](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537980), [81](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537983), [145](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5643936), [148](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618935), [151](../../../act/public/2014/56-veterans-support-act-2014.md#DLM6209611), [153](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618938), [154](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618939), [169](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538031), [174](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538032), [229](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5559128), [247](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538070), [254](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538080), [265](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5551225), [266](../../../act/public/2014/56-veterans-support-act-2014.md#DLM6209617), and [269](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5600005) of the Veterans’ Support Act 2014, His Excellency the Governor-General makes the following regulations, acting—
 
@@ -585,15 +593,25 @@ For the purposes of [section 153(5)](../../../act/public/2014/56-veterans-suppor
 
 (1) This regulation specifies the rates of veteran’s pension payable under [Part 6](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537987) of the Act (subject to any abatement under [section 171](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537722) of the Act).
 
-(2) The single living alone rate is $421.76 per week.
+(2) The single living alone rate is $431.10 per week.
 
-(3) The single sharing accommodation rate is $387.58 per week.
+(3) The single sharing accommodation rate is $396.17 per week.
 
-(4) The relationship rate is $319.23 per week.
+(4) The relationship rate is $326.30 per week.
 
-(5) The relationship (partner not receiving superannuation or pension) rate is $604.54 per week.
+(5) The relationship (partner not receiving superannuation or pension) rate is $618.08 per week.
 
-(6) The relationship (partner not receiving superannuation or pension) legacy rate is $638.46 per week.
+(6) The relationship (partner not receiving superannuation or pension) legacy rate is $652.60 per week.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42(2): amended, on 1 April 2015, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/50-veterans-support-amendment-regulations-2015.md) of the Veterans' Support Amendment Regulations 2015 (LI 2015/50).
+- Regulation 42(3): amended, on 1 April 2015, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/50-veterans-support-amendment-regulations-2015.md) of the Veterans' Support Amendment Regulations 2015 (LI 2015/50).
+- Regulation 42(4): amended, on 1 April 2015, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/50-veterans-support-amendment-regulations-2015.md) of the Veterans' Support Amendment Regulations 2015 (LI 2015/50).
+- Regulation 42(5): amended, on 1 April 2015, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/50-veterans-support-amendment-regulations-2015.md) of the Veterans' Support Amendment Regulations 2015 (LI 2015/50).
+- Regulation 42(6): amended, on 1 April 2015, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/50-veterans-support-amendment-regulations-2015.md) of the Veterans' Support Amendment Regulations 2015 (LI 2015/50).
+
+</details>
 
 ### Lump sum payment on death
 
@@ -996,7 +1014,43 @@ VANZ may require a veteran to return a treatment card if—
 
 <a id="DLM6316732"></a>
 
-## Part 8 Revocations
+## Part 8 Miscellaneous provisions
+
+<details><summary>Amendment history</summary>
+
+- Part 8 heading: replaced, on 1 April 2015, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/50-veterans-support-amendment-regulations-2015.md) of the Veterans' Support Amendment Regulations 2015 (LI 2015/50).
+
+</details>
+
+### Allowances and annuity payable under Part 1 of Schedule 1 of Act
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2015, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/50-veterans-support-amendment-regulations-2015.md) of the Veterans' Support Amendment Regulations 2015 (LI 2015/50).
+
+</details>
+
+<a id="DLM6445402"></a>
+
+#### 70A Allowances and annuity payable under Part 1 of Schedule 1 of Act
+
+(1) This regulation applies to the allowances and the annuity that are described in the first column of [Schedule 3](#DLM6445404) and that are payable in accordance with [Part 1](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618940) of Schedule 1 of the Act.
+
+(2) For the purposes of [Schedule 1](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546582) of the Veterans’ Support Act 2014, the amount or maximum rate of an allowance or annuity to which this regulation applies is the amount or maximum rate specified in the second column alongside the description of the allowance or annuity.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 70A: inserted, on 1 April 2015, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/50-veterans-support-amendment-regulations-2015.md) of the Veterans' Support Amendment Regulations 2015 (LI 2015/50).
+
+</details>
+
+### Revocations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2015, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/50-veterans-support-amendment-regulations-2015.md) of the Veterans' Support Amendment Regulations 2015 (LI 2015/50).
+
+</details>
 
 <a id="DLM6316733"></a>
 
@@ -1383,50 +1437,44 @@ VANZ may require a veteran to return a treatment card if—
 | 84 | 357.97 |
 | 85–100 | 381.83 |
 
+<a id="DLM6445404"></a>
+
+## Schedule 3 Allowances and annuity payable under Part 1 of Schedule 1 of Act
+
+r 70A
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: inserted, on 1 April 2015, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/50-veterans-support-amendment-regulations-2015.md) of the Veterans' Support Amendment Regulations 2015 (LI 2015/50).
+
+</details>
+
+| **Allowance or annuity** | **Amount** |
+| --- | --- |
+| Maximum rate of allowance payable under [regulation 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) of the War Pensions Regulations 1956 | $25.13 a week |
+| Allowance payable under [section 29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 and [regulation 39A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) of the War Pensions Regulations 1956 | $31.30 a week |
+| Annuity payable under [section 29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 and [regulation 39C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) of the War Pensions Regulations 1956 | $2,189.38 |
+
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="DLM6316739"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 7 December 2014, prescribe various matters as part of the implementation of the [Veterans’ Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772) (the **Act**). Most of the provisions of the Act come into force on 7 December 2014. Certain provisions of the Act, including provisions that relate to Scheme Two and to the veterans’ independence programme, are scheduled to come into force on 7 December 2015. It is anticipated that these regulations will be amended during 2015 to prescribe matters relating to Scheme Two and the veterans’ independence programme.
-
-In summary, these regulations prescribe matters relating to—
-
-- the definition of treatment provider. Acupuncturists, audiologists, counsellors, and speech therapists who meet certain criteria are added for the purposes of the definition of treatment provider in [section 7](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537730) of the Act (*[regulations 4 to 8](#DLM6316610)*):
-- presumptions and instruments that assist in determining whether a veteran’s injury, illness, or condition is service-related, including—
-  - a list of paired organs, for the purposes of the presumption relating to paired organs contained in [section 20](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5959333) of the Act (*[regulation 9](#DLM6316616)*):
-  - the conditions that must be treated as service-related if a veteran has been exposed to specified events during qualifying operational service at specified times, during specified periods, or on specified deployments. Certain conditions and illnesses are specified for veterans who were prisoners of war during World War II, for veterans who may have been exposed to nuclear radiation on certain deployments, for veterans who served in Vietnam, and for veterans who served in the Gulf War (*[regulations 10 to 14](#DLM6316618)*):
-  - the statements of principles determined by the Australian Repatriation Medical Authority under the Veterans’ Entitlements Act 1986 (Aust) that apply in New Zealand for the purposes of the Act. Every statement of principles that is in effect in Australia at the commencement of these regulations will apply in New Zealand (*[regulation 15](#DLM6316624)*):
-- entitlements of veterans and other claimants, and related matters, including—
-  - the annual indexation of certain entitlements to reflect increases in the Consumers Price Index (All Groups) published by Statistics New Zealand (*[regulation 16](#DLM6316626)*):
-  - the rates of the disablement pension, surviving spouse or partner pension, and children’s pension (*[regulations 17 to 19](#DLM6316632)*):
-  - the maximum rate of the dependant’s pension and the assessment of a dependant’s economic position for the purposes of determining the rate payable to the dependant (*[regulations 20 to 25](#DLM6316638)*):
-  - the rates of children’s bursaries (*[regulation 26](#DLM6316650)*):
-  - entitlement to, and rates of, weekly battery allowance for batteries used in hearing aids (*[regulations 27](#DLM6316653) and [28](#DLM6316654)*):
-  - the maximum amount of motor vehicle grants, limits on the frequency of motor vehicle grants, and the criteria for determining whether to make a motor vehicle grant (*[regulations 29 to 33](#DLM6316656)*):
-  - the retirement lump sum payment, including the amount of the payment and provisions relating to the asset threshold and the asset assessment under [section 150](../../../act/public/2014/56-veterans-support-act-2014.md#DLM6209610) of the Act (*[regulations 34 to 39](#DLM6316667)*):
-  - the payment of funeral expenses, including the maximum amounts payable for the expenses of a funeral and burial or cremation of a veteran and for the transport of a veteran’s body (*[regulations 40 and 41](#DLM6316676)*):
-  - the rates of the veteran’s pension (*[regulation 42](#DLM6316680)*):
-  - the amount of lump sum payments payable on the death of certain recipients of the veteran’s pension (*[regulations 43](#DLM6316682) and [44](#DLM6316683)*):
-- the procedure for appeals against review decisions (*[regulations 45 to 53](#DLM6316685)*):
-- the procedure of the Veterans’ Advisory Board and of the Veterans’ Health Advisory Panel, including provisions relating to meetings, the form of resolutions, and conflicts of interest (*[regulations 54 to 63](#DLM6316700)*):
-- treatment cards for veterans with service-related injuries, illnesses, or conditions for which Veterans’ Affairs New Zealand will pay or contribute towards the cost of treatment (*[regulations 64 to 70](#DLM6316725)*):
-- the revocation of certain legislative instruments made under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) and superseded by these regulations (*[regulation 71](#DLM6316733)*).
-
-**Regulatory impact statement**
-
-The New Zealand Defence Force produced a regulatory impact statement on 8 August 2014 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.veteransaffairs.mil.nz/for-veterans/veterans-support-act-2014/regulatory-impact-statement/
-- http://www.treasury.govt.nz/publications/informationreleases/ris
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 4 December 2014.
 
-These regulations are administered by the New Zealand Defence Force.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Veterans' Support Regulations 2014 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Veterans' Support Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/50-veterans-support-amendment-regulations-2015.md) (LI 2015/50)
