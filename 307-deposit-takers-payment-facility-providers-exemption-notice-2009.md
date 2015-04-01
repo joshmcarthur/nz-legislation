@@ -10,15 +10,21 @@ gazetted: "2009-10-15"
 
 # Deposit Takers (Payment Facility Providers) Exemption Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/307-deposit-takers-payment-facility-providers-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/307-deposit-takers-payment-facility-providers-exemption-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/307-deposit-takers-payment-facility-providers-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/307/en/2014-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/307-deposit-takers-payment-facility-providers-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/307-deposit-takers-payment-facility-providers-exemption-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/307-deposit-takers-payment-facility-providers-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/307/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2014
+**Version as at:** 1 April 2015
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This notice is administered by the Reserve Bank of New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Deposit Takers (Payment Facility Providers) Exemption Notice 2009: expired, on 1 April 2015, by [clause 3](#DLM2439129).
+
+</details>
 
 Pursuant to [section 157G](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607351) of the Reserve Bank of New Zealand Act 1989, the Reserve Bank of New Zealand gives the following notice (to which is appended a statement of reasons of the Bank).
 
@@ -297,6 +303,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Deposit Takers (Payment Facility Providers) Exemption Notice 2009 (SR 2009/307): [clause 3](#DLM2439129)
 
 Deposit Takers (Extension of Terms) Exemption Notice 2014 (LI 2014/353): [clause 3](../2014/353-deposit-takers-extension-of-terms-exemption-notice-2014.md#DLM6312706)
 
