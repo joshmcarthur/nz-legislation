@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2015-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2015
+**Version as at:** 1 April 2015
 
 **Assent:** 6 September 2006
 
@@ -261,7 +261,7 @@ This Act is the KiwiSaver Act 2006.
 
 **register of managed investment schemes** means the register of managed investment schemes kept under [Schedule 2](../2013/69-financial-markets-conduct-act-2013.md#DLM4092497) of the Financial Markets Conduct Act 2013
 
-**remittance certificate** means a PAYE payment form as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+**remittance certificate**means a PAYE payment form as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **restricted scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
@@ -1627,7 +1627,7 @@ This subpart applies when, because of a mistake,—
 (5) When the Commissioner has paid the refund amount, the amount of member’s accumulation for the person previously paid to the Commissioner (the **accumulation money**), and the contributions held by the Commissioner in respect of the person in the holding account described in [section 72](#DLM379049) including interest under [section 84](#DLM379063) (the **holding account money**) are treated in the following ways:
 
 - (a) the accumulation money and the holding account money are public money, and are not trust money for the purposes of [sections 66 to 68](../1989/44-public-finance-act-1989.md#DLM162982) of the Public Finance Act 1989:
-- (b) [subpart 2](#DLM379047) of Part 3 does not apply to the accumulation money and holding account money, and the Commissioner must pay the money into the Crown Bank account.
+- (b) [subpart 2](#DLM379047)of Part 3 does not apply to the accumulation money and holding account money, and the Commissioner must pay the money into the Crown Bank account.
 
 <details><summary>Amendment history</summary>
 
@@ -2717,6 +2717,8 @@ For a payment of gross salary or wages to an employee, an employer does not have
 - Section 101K: repealed, on 1 December 2014, by [section 90](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561387) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379102"></a>
 
@@ -5521,7 +5523,7 @@ A Crown contribution paid in respect of a member of a KiwiSaver scheme under [se
 - (i) providing for fees or charges that must be treated as fees for the purposes of this Act:
 - (j) prescribing matters that are relevant to a determination or consideration as to whether a fee is unreasonable for the purposes of clause 2 of the KiwiSaver scheme rules or [section 118](#DLM379129):
 - (k) prescribing circumstances in which the purchase of an estate in land enables a withdrawal under clause 8 of the KiwiSaver scheme rules:
-- (l) prescribing circumstances for the purposes of clause 8(3)(a) of the KiwiSaver scheme rules or prescribing who is a qualifying person for the purpose of clause 8(3)(c)(ii) of the KiwiSaver scheme rules:
+- (l) prescribing circumstances for the purposes of clause 8(3)(a) and (3B)(a) of the KiwiSaver scheme rules or prescribing who is a qualifying person for the purpose of clause 8(3)(c)(ii) and (3B)(c)(ii) of the KiwiSaver scheme rules:
 - (m) prescribing matters that may be regarded as matters from which significant financial difficulties have arisen for the purposes of clause 11 of the KiwiSaver scheme rules:
 - (n) recognising specific foreign superannuation schemes or classes of specific foreign superannuation schemes that are based in named countries as schemes to which funds can be transferred on permanent emigration under the provision implied by clause 14 of the KiwiSaver scheme rules:
 - (o) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
@@ -5542,6 +5544,7 @@ A Crown contribution paid in respect of a member of a KiwiSaver scheme under [se
 <details><summary>Amendment history</summary>
 
 - Section 228: replaced, on 1 December 2014, by [section 100](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561468) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 228(1)(l): replaced, on 1 April 2015, by [section 6](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419300) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 
 </details>
 
@@ -5747,6 +5750,25 @@ If an effect of the enactment of [sections 166](../2012/88-taxation-annual-rates
 <details><summary>Amendment history</summary>
 
 - Section 238: inserted, on 2 November 2012, by [section 237](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986040) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
+
+<a id="DLM6444202"></a>
+
+#### 239 Protection from non-compliance: Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015
+
+Non-compliance with an enactment related to securities is ignored if the non-compliance—
+
+- (a) results from the enactment of [sections 8](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) and [9](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419308) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015, or from changes made by the Government to the subsidy previously known as the “KiwiSaver first home deposit subsidy” that take effect on and after 1 April 2015; and
+- (b) relates to—
+  - (i) a prospectus that is registered under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) before 1 June 2015:
+  - (ii) an investment statement under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) that is dated before 1 June 2015:
+  - (iii) a product disclosure statement under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) that is lodged on or before 1 June 2015; and
+- (c) if the non-compliance relates to a product disclosure statement referred to in paragraph (b)(iii), the period of the non-compliance ends before 1 April 2016.
+
+<details><summary>Amendment history</summary>
+
+- Section 239: inserted, on 1 April 2015, by [section 7](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6407901) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 
 </details>
 
@@ -6044,11 +6066,12 @@ A manager may reasonably require a member who applies to make a permitted withdr
 (1) This clause applies to a member if the member has not made a withdrawal under this clause before (whether or not from the member's current KiwiSaver scheme or from a KiwiSaver scheme to which the person previously belonged) and,––
 
 - (a) at least 3 years have expired after the Commissioner received the first contribution in respect of the person (whether or not a contribution in relation to the scheme of which the member is currently a member); or
+- (ab) the person has been a member of a complying superannuation fund for a period of 3 years or more; or
 - (b) the person has been a member of 1 or more KiwiSaver schemes for a period of 3 years or more.
 
 (2) Every amount of contribution that is deducted from salary or wages under this Act is treated, for the purpose of subclause (1)(a), as received by the Commissioner on the 15th day of the month in which the deduction is made.
 
-(3) A member to whom this clause applies may make a withdrawal from the KiwiSaver scheme of which the member is currently a member for the purchase of an estate in land (whether alone or as a joint tenant or tenant in common) if—
+(3) A member to whom this clause applies may make a withdrawal from the KiwiSaver scheme of which the member is currently a member for the purchase of an estate in land located in New Zealand (whether alone or as a joint tenant or tenant in common) if—
 
 - (a) the purchase is made in the prescribed circumstances; or
 - (b) both of the following apply:
@@ -6058,43 +6081,66 @@ A manager may reasonably require a member who applies to make a permitted withdr
   - (i) the land is, or is intended to be, the principal place of residence for the member or for the member and members of the member’s family; and
   - (ii) the member is a qualifying person under the regulations.
 
+(3B) A member to whom this clause applies may make a withdrawal from the KiwiSaver scheme of which the member is currently a member for the purchase of an interest in a dwellinghouse on Maori land if—
+
+- (a) the purchase is made in the prescribed circumstances; or
+- (b) both of the following apply:
+  - (i) the dwellinghouse is, or is intended to be, the principal place of residence for the member or for the member and the member’s family; and
+  - (ii) the member has not, at any time before applying to make a withdrawal under this clause (whether before or after becoming a member of the KiwiSaver scheme), held an estate in land (whether alone or as a joint tenant or tenant in common); or
+- (c) both of the following apply:
+  - (i) the dwellinghouse is, or is intended to be, the principal place of residence for the member or for the member and the member’s family; and
+  - (ii) the member is a qualifying person under the regulations.
+
 (4) A member may not make a withdrawal under this clause of more than an amount equal to the member's accumulation, at the time of the withdrawal, less the total of the following 2 amounts:
 
-- (a) the amount of the Crown contribution (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution):
+- (a) the amount of the contribution made by the Crown under [section 226](#DLM379476) (disregarding any positive or negative returns for the purpose of calculating the amount of that contribution):
 - (b) the amount that was transferred from an Australian complying superannuation scheme (disregarding any positive or negative returns for the purpose of calculating that amount).
 
-(5) If a person holds an estate in land in any of the following circumstances, that estate must be disregarded for the purposes of subclause (3)(b)(ii):
+(5) If a person holds an estate in land in any of the following circumstances, that estate must be disregarded for the purposes of subclauses (3)(b)(ii) and (3B)(b)(ii):
 
 - (a) the person holds the estate in land as a bare trustee:
 - (ab) the estate in land is a leasehold estate:
+- (ac) the estate in land is an interest in Maori land:
 - (b) the person holds the estate in land as a trustee who—
   - (i) is a discretionary, contingent, or vested beneficiary under the relevant trust; but
   - (ii) has no reasonable expectation of being entitled to occupy the land as the principal place of residence for the person or the person’s family until the death of the person who currently occupies the land (the **occupier**) or the death of the occupier’s survivor.
 
-(6) In this clause, **estate** means a fee simple estate, a leasehold estate or a stratum estate.
+(6) In this clause,––
 
-(7) It is a condition of subclause (3) that—
+**dwellinghouse** means a building that is intended to have as its principal use occupation as a private residence
 
-- (a) any withdrawal made under that provision must be paid to a practitioner (within the meaning of [section 6](1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006) acting on behalf of the member; and
-- (b) the manager may require from that practitioner, before payment of the withdrawal,—
-  - (i) a copy of an agreement for the sale and purchase of the estate in land showing the member as purchaser; and
-  - (ii) an undertaking that the agreement is unconditional at the time the manager makes the request; and
-  - (iii) an undertaking that the funds will be paid to the vendor as part of the purchase price or, if the settlement is not completed by the due date or any extended date, repaid to the manager on account of the member.
+**estate** means a fee simple estate, a leasehold estate, or a stratum estate
+
+**Maori land** has the same meaning as in the [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881).
+
+(7) It is a condition of subclauses (3) and (3B) that—
+
+- (a) any withdrawal made under the relevant provision must be paid—
+  - (i) first, from the member’s accumulation excluding the Crown contribution (disregarding any positive or negative returns for the purpose of calculating the amount of that contribution) paid in respect of the member; and
+  - (ii) second, from the Crown contribution excluding the amount described in subclause (4)(a); and
+- (b) any withdrawal made under the relevant provision must be paid to a practitioner (within the meaning of [section 6](1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006) acting on behalf of the member; and
+- (c) the manager may require from that practitioner, before payment of the withdrawal,—
+  - (i) a copy of an agreement for the sale and purchase (the **agreement**) of the estate in land or of the interest in a dwellinghouse on Maori land, showing the member as purchaser; and
+  - (ii) for an interest in a dwellinghouse on Maori land, evidence of the member’s right to occupy the Maori land; and
+  - (iii) an undertaking that the agreement is unconditional at the time the manager makes the request; and
+  - (iv) an undertaking that the funds will be paid to the vendors as part of the purchase price or will be repaid to the manager on account of the member if settlement of the agreement is not completed by the due date or any extended date.
 
 (8) This clause is subject to the terms of any participation agreement that restricts or prevents the withdrawal of employer vested contributions that are not compulsory employer contributions in relation to the member.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 8(1): substituted, on 6 October 2009, by [section 733(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178980) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 1 clause 8(1)(ab): inserted, on 1 April 2015, by [section 8(1)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Schedule 1 clause 8(3): amended, on 1 April 2015, by [section 8(2)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Schedule 1 clause 8(3B): inserted, on 1 April 2015, by [section 8(3)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Schedule 1 clause 8(4): replaced, on 1 July 2013, by [section 189(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546443) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Schedule 1 clause 8(4)(a): replaced, on 1 April 2015, by [section 8(4)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Schedule 1 clause 8(5): amended, on 1 April 2015, by [section 8(5)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Schedule 1 clause 8(5): amended (with effect on 1 July 2010), on 21 December 2010, by [section 180(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353331) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Schedule 1 clause 8(5)(ab): inserted (with effect on 1 July 2010), on 21 December 2010, by [section 180(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353331) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Schedule 1 clause 8(6): amended (with effect on 1 July 2010), on 21 December 2010, by [section 180(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353331) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Schedule 1 clause 8(7)(a): amended, on 14 September 2013, by [section 107(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561494) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Schedule 1 clause 8(7)(b): amended, on 14 September 2013, by [section 107(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561494) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Schedule 1 clause 8(7)(b): amended, on 1 December 2014, by [section 108(8)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Schedule 1 clause 8(7)(b)(ii): amended, on 1 December 2014, by [section 108(9)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Schedule 1 clause 8(7)(b)(iii): amended, on 1 December 2014, by [section 108(10)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 8(5)(ac): inserted, on 1 April 2015, by [section 8(6)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Schedule 1 clause 8(6): replaced, on 1 April 2015, by [section 8(7)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Schedule 1 clause 8(7): replaced, on 1 April 2015, by [section 8(7)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Schedule 1 clause 8(8): amended, on 1 April 2008, by [section 102(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -6201,12 +6247,12 @@ If a member dies, the manager must,––
 
 #### 14 Withdrawal or transfer to foreign scheme in cases of permanent emigration
 
-(1) Subject to [clause 14B](#DLM5345337), a member may, on application to the manager, and no earlier than 1 year after the member's permanent emigration from New Zealand, withdraw an amount equal to the member's accumulation, at the time of the withdrawal, less the total of the following 2 amounts:
+(1) Unless [clause 14B](#DLM5345337) applies, a member may, on application to the manager, and no earlier than 1 year after the member's permanent emigration from New Zealand, withdraw an amount equal to the member's accumulation, at the time of the withdrawal, less the total of the following 2 amounts:
 
 - (a) the amount of the Crown contribution arising from a tax credit under [section MK 1](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007 (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution):
 - (b) the amount that was transferred from an Australian complying superannuation scheme (disregarding any positive or negative returns for the purpose of calculating that amount).
 
-(2) Subject to [clause 14B](#DLM5345337), a member may, on application to the manager, at any time after the member's permanent emigration from New Zealand, have the manager transfer to a foreign superannuation scheme authorised for that purpose under regulations made under [section 228](#DLM379479) the member's accumulation, less the total of the following 2 amounts:
+(2) Unless [clause 14B](#DLM5345337) applies, a member may, on application to the manager, at any time after the member's permanent emigration from New Zealand, have the manager transfer to a foreign superannuation scheme authorised for that purpose under regulations made under [section 228](#DLM379479) the member's accumulation, less the total of the following 2 amounts:
 
 - (a) the amount of the Crown contribution arising from a tax credit under [section MK 1](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007 (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution):
 - (b) the amount that was transferred from an Australian complying superannuation scheme (disregarding any positive or negative returns for the purpose of calculating that amount).
@@ -6223,8 +6269,10 @@ If a member dies, the manager must,––
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 14(1): replaced, on 1 July 2013, by [section 189(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546443) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Schedule 1 clause 14(1): amended, on 1 April 2015, by [section 8(8)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Schedule 1 clause 14(1): amended, on 1 December 2014, by [section 108(20)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 clause 14(2): replaced, on 1 July 2013, by [section 189(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546443) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Schedule 1 clause 14(2): amended, on 1 April 2015, by [section 8(9)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Schedule 1 clause 14(2): amended, on 1 December 2014, by [section 108(21)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 clause 14(2): amended, on 1 December 2014, by [section 108(22)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 clause 14(3): amended, on 1 December 2014, by [section 108(23)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -6237,7 +6285,7 @@ If a member dies, the manager must,––
 
 #### 14B Exceptions to clause 14 for Australian permanent emigration
 
-(1) For a KiwiSaver scheme (but not for a complying superannuation fund) a member may not withdraw any amount, or have the manager transfer any amount, after the member's permanent emigration to Australia, except as provided by this clause.
+(1) This clause applies for a KiwiSaver scheme (but not for a complying superannuation fund) after a member’s permanent emigration to Australia.
 
 (2) At any time after the member's permanent emigration to Australia, a member may, on application to the manager, have the manager transfer the member's accumulation to an Australian complying superannuation scheme.
 
@@ -6255,7 +6303,7 @@ If a member dies, the manager must,––
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 14B: inserted, on 1 July 2013, by [section 189(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546443) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Schedule 1 clause 14B(1): amended, on 1 December 2014, by [section 108(26)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 14B(1): replaced, on 1 April 2015, by [section 8(10)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Schedule 1 clause 14B(2): amended, on 1 December 2014, by [section 108(27)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 clause 14B(3): amended, on 1 December 2014, by [section 108(28)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 clause 14B(4): amended, on 1 December 2014, by [section 108(29)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
