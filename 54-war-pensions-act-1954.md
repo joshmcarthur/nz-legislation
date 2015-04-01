@@ -9,9 +9,9 @@ assent: "1954-09-30"
 
 # War Pensions Act 1954
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/54-war-pensions-act-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1954/54-war-pensions-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/54/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/54-war-pensions-act-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1954/54-war-pensions-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/54/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2014
+**Version as at:** 1 April 2015
 
 **Assent:** 30 September 1954
 
@@ -67,7 +67,7 @@ Except as provided in subsection (5) of [section 19](#DLM285030) or [Part 6](#DL
 
 **claims panel** means a war pensions claims panel maintained by the Secretary under [section 15(1)](#DLM284719)
 
-**Department** means, subject to any enactment, the New Zealand Defence Force (as defined in section 2(1) of the Defence Act 1990)
+**Department** means, subject to any enactment, the New Zealand Defence Force (as defined in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990)
 
 **dependant**, in relation to a member of the defence force, means—
 
@@ -3124,7 +3124,7 @@ A person is not entitled to be paid a veteran's pension under [section 74J](#DLM
 
 </details>
 
-<a id="DLM285804"></a>
+<a id="LMS418301"></a>
 
 #### 74Q Commencement and termination of payments
 
@@ -3143,7 +3143,7 @@ A person is not entitled to be paid a veteran's pension under [section 74J](#DLM
 
 </details>
 
-<a id="DLM285806"></a>
+<a id="LMS418302"></a>
 
 #### 74R Effect on other benefits
 
@@ -3179,7 +3179,7 @@ A person being paid a benefit under [section 74O](#DLM285596) is not entitled to
 
 </details>
 
-<a id="DLM285811"></a>
+<a id="LMS418300"></a>
 
 #### 74T Certain former economic pensioners may be paid up to the full rate of veteran’s pension overseas
 
@@ -3867,7 +3867,7 @@ The Governor-General may, by Order in Council, upon or subject to such condition
 
 (1) The enactments specified in [Schedule 10](#DLM286346) are hereby repealed.
 
-(2) Without limiting the provisions of the Acts Interpretation Act 1924, it is hereby declared that the repeal of any provision by this Act shall not affect any document made or any thing whatsoever done under the provision so repealed or under any corresponding former provision, and every such document or thing, so far as it is subsisting or in force at the time of the repeal and could have been made or done under this Act, shall continue and have effect as if it had been made or done under the corresponding provision of this Act and as if that provision had been in force when the document was made or the thing was done.
+(2) Without limiting the provisions of the [Acts Interpretation Act 1924](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1924/11-acts-interpretation-act-1924.md), it is hereby declared that the repeal of any provision by this Act shall not affect any document made or any thing whatsoever done under the provision so repealed or under any corresponding former provision, and every such document or thing, so far as it is subsisting or in force at the time of the repeal and could have been made or done under this Act, shall continue and have effect as if it had been made or done under the corresponding provision of this Act and as if that provision had been in force when the document was made or the thing was done.
 
 (3) Notwithstanding anything to the contrary in this Act, where, at the date of the passing of this Act, any person is, by virtue of the provisions of subsections (2) and (3) of section 19 of the War Pensions Amendment Act 1951, in receipt of a pension or allowance to which he would not otherwise be entitled or at a greater rate than that to which he would otherwise be entitled, the Secretary may continue that pension or allowance as if the said section 19 had not been repealed by this section.
 
@@ -3913,11 +3913,11 @@ The Governor-General may, by Order in Council, upon or subject to such condition
 |  | in certain cases of severe disablement (additional pension) | $130.17 a week. |
 | 3 | Under [section 28](#DLM285057)— |  |
 |  | clothing allowance (additional pension) as follows— |  |
-|  | - (a) loss of 2 limbs or parts | $23.04 a week. |
-|  | - (b) loss of leg or part | $22.23 a week. |
-|  | - (c) loss of arm or part | $16.11 a week. |
-|  | - (d) use of mechanical appliance, etc | $16.11 a week. |
-|  | - (e) soiling of clothing | $16.11 a week. |
+|  | - (a) loss of 2 limbs or parts | $23.16 a week. |
+|  | - (b) loss of leg or part | $22.34 a week. |
+|  | - (c) loss of arm or part | $16.19 a week. |
+|  | - (d) use of mechanical appliance, etc | $16.19 a week. |
+|  | - (e) soiling of clothing | $16.19 a week. |
 |  | *Part 2—Members of mercantile marine* |  |
 | 4 | Under [section 62](#DLM285210)— |  |
 |  | the same rates as those specified in Part 1. |  |
@@ -3929,11 +3929,11 @@ The Governor-General may, by Order in Council, upon or subject to such condition
 
 - Schedule 1 item 1: amended, on 1 April 2014, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/60-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2014.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
 - Schedule 1 item 2: amended, on 1 April 2014, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/60-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2014.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
-- Schedule 1 item 3(a): amended, on 1 April 2014, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/60-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2014.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
-- Schedule 1 item 3(b): amended, on 1 April 2014, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/60-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2014.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
-- Schedule 1 item 3(c): amended, on 1 April 2014, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/60-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2014.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
-- Schedule 1 item 3(d): amended, on 1 April 2014, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/60-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2014.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
-- Schedule 1 item 3(e): amended, on 1 April 2014, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/60-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2014.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
+- Schedule 1 item 3(a): amended, on 1 April 2015, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/51-veterans-support-rates-of-war-pensions-act-1954-allowances-order-2015.md) of the Veterans' Support (Rates of War Pensions Act 1954 Allowances) Order 2015 (LI 2015/51).
+- Schedule 1 item 3(b): amended, on 1 April 2015, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/51-veterans-support-rates-of-war-pensions-act-1954-allowances-order-2015.md) of the Veterans' Support (Rates of War Pensions Act 1954 Allowances) Order 2015 (LI 2015/51).
+- Schedule 1 item 3(c): amended, on 1 April 2015, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/51-veterans-support-rates-of-war-pensions-act-1954-allowances-order-2015.md) of the Veterans' Support (Rates of War Pensions Act 1954 Allowances) Order 2015 (LI 2015/51).
+- Schedule 1 item 3(d): amended, on 1 April 2015, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/51-veterans-support-rates-of-war-pensions-act-1954-allowances-order-2015.md) of the Veterans' Support (Rates of War Pensions Act 1954 Allowances) Order 2015 (LI 2015/51).
+- Schedule 1 item 3(e): amended, on 1 April 2015, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/51-veterans-support-rates-of-war-pensions-act-1954-allowances-order-2015.md) of the Veterans' Support (Rates of War Pensions Act 1954 Allowances) Order 2015 (LI 2015/51).
 
 </details>
 
@@ -3953,7 +3953,7 @@ The Governor-General may, by Order in Council, upon or subject to such condition
 | --- | --- | --- |
 |  | *Part 1—Members of forces* |  |
 | 1 | Under [section 29](#DLM285059)— |  |
-|  | in every case | $382.68 a week. |
+|  | in every case | $384.63 a week. |
 |  | *Part 2—Members of mercantile marine* |  |
 | 2 | Under [section 62](#DLM285210)— |  |
 |  | the same rate as that specified in Part 1. |  |
@@ -3963,7 +3963,7 @@ The Governor-General may, by Order in Council, upon or subject to such condition
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 item 1: amended, on 1 April 2014, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/60-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2014.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
+- Schedule 2 item 1: amended, on 1 April 2015, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/51-veterans-support-rates-of-war-pensions-act-1954-allowances-order-2015.md) of the Veterans' Support (Rates of War Pensions Act 1954 Allowances) Order 2015 (LI 2015/51).
 
 </details>
 
@@ -4369,17 +4369,23 @@ Wallis and Futuna
 
 see section 2
 
+<a id="LMS163481"></a>
+
 #### 1 Title
 
 (1) This Act is the [War Pensions Amendment Act 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md).
 
 (2) In this Act, the War Pensions Act 1954 is called “the principal Act”.
 
+<a id="LMS163482"></a>
+
 #### 2 Commencement
 
 (1) Except as provided in subsection (2), this Act comes into force on 26 April 2005.
 
 (2) Section 5 comes into force on 1 April 2007.
+
+<a id="LMS163483"></a>
 
 #### 4 Transitional provision regarding relationships
 
@@ -4391,15 +4397,21 @@ For the purposes of the principal Act (except Part 6), any person who was, immed
 
 see section 2
 
+<a id="LMS163484"></a>
+
 #### 1 Title
 
 This Act is the [War Pensions Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/32-war-pensions-amendment-act-2006.md).
+
+<a id="LMS163485"></a>
 
 #### 2 Commencement
 
 (1) Except as provided in subsection (2), this Act comes into force on 1 July 2006.
 
 (2) Section 8 comes into force on the day after the date on which this Act receives the Royal assent.
+
+<a id="LMS163486"></a>
 
 #### 11 Savings provision
 
@@ -4416,9 +4428,13 @@ This Act is the [War Pensions Amendment Act 2006](https://github.com/joshmcarthu
 
 see section 2
 
+<a id="LMS163487"></a>
+
 #### 1 Title
 
 This Act is the [War Pensions Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/41-war-pensions-amendment-act-2009.md).
+
+<a id="LMS163488"></a>
 
 #### 2 Commencement
 
@@ -4429,6 +4445,8 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 - Section 2: this Act brought into force, on 5 January 2010, by the [War Pensions Amendment Act 2009 Commencement Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/357-war-pensions-amendment-act-2009-commencement-order-2009.md) (SR 2009/357).
 
 </details>
+
+<a id="LMS163489"></a>
 
 #### 9 Saving
 
@@ -4462,6 +4480,8 @@ This Act comes into force on the earlier of—
 
 - (a) a date appointed by the Governor-General by Order in Council:
 - (b) 2 September 2013.
+
+<a id="LMS163490"></a>
 
 ## Part 2 Amendments to War Pensions Act 1954
 
@@ -4531,6 +4551,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Veterans' Support (Rates of War Pensions Act 1954 Allowances) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/51-veterans-support-rates-of-war-pensions-act-1954-allowances-order-2015.md) (LI 2015/51)
+
 Veterans’ Support Act 2014 (2014 No 56): [section 276](../2014/56-veterans-support-act-2014.md#DLM5538109)
 
 [War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/60-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2014.md) (LI 2014/60)
@@ -4557,11 +4579,11 @@ Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-20
 
 Social Security Amendment Act 2007 (2007 No 20): [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md)
 
-War Pensions Amendment Act 2006 (2006 No 32)
+[War Pensions Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/32-war-pensions-amendment-act-2006.md) (2006 No 32)
 
 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494)
 
-War Pensions Amendment Act 2005 (2005 No 24)
+[War Pensions Amendment Act 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) (2005 No 24)
 
 Social Security (Working for Families) Amendment Act 2004 (2004 No 51): [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md)
 
@@ -4571,9 +4593,9 @@ Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
 
-War Pensions Amendment Act 2003 (2003 No 18)
+[War Pensions Amendment Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) (2003 No 18)
 
-War Pensions Amendment Act 2001 (2001 No 97)
+[War Pensions Amendment Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/97-war-pensions-amendment-act-2001.md) (2001 No 97)
 
 Veterans’ Affairs Act 1999 (1999 No 76): [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/76-veterans-affairs-act-1999.md)
 
@@ -4601,9 +4623,9 @@ War Pensions Amendment Act (No 3) 1986 (1986 No 70)
 
 War Pensions Amendment Act 1986 (1986 No 20)
 
-War Pensions Amendment Act 1983 (1983 No 58)
+[War Pensions Amendment Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/58-war-pensions-amendment-act-1983.md) (1983 No 58)
 
-War Pensions Amendment Act 1981 (1981 No 32)
+[War Pensions Amendment Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/32-war-pensions-amendment-act-1981.md) (1981 No 32)
 
 District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
@@ -4611,7 +4633,7 @@ Judicature Amendment Act 1979 (1979 No 124): section 12
 
 War Pensions Amendment Act 1978 (1978 No 59)
 
-War Pensions Amendment Act 1976 (1976 No 41)
+[War Pensions Amendment Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/41-war-pensions-amendment-act-1976.md) (1976 No 41)
 
 War Pensions Amendment Act 1975 (1975 No 124)
 
@@ -4625,7 +4647,7 @@ Status of Children Act 1969 (1969 No 18): [section 12(2)](../1969/18-status-of-c
 
 War Pensions Amendment Act 1968 (1968 No 56)
 
-War Pensions Amendment Act 1966 (1966 No 41)
+[War Pensions Amendment Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/41-war-pensions-amendment-act-1966.md) (1966 No 41)
 
 War Pensions Amendment Act 1965 (1965 No 27)
 
