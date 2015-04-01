@@ -10,9 +10,9 @@ gazetted: "2002-04-18"
 
 # Parental Leave and Employment Protection Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/98/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/98/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 1 April 2015
 
 Sian Elias, Administrator of the Government
 
@@ -22,11 +22,11 @@ At Wellington this 15th day of April 2002
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the Department of Labour.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 73](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121784) of the Parental Leave and Employment Protection Act 1987 and to [section 237](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61481) of the Employment Relations Act 2000, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Labour (made after consultation with the persons or organisations that the Minister considered appropriate), makes the following regulations.
 
@@ -131,12 +131,12 @@ A notice under [section 38](../../../act/public/1987/129-parental-leave-and-empl
 - (d) the following information relating to entitlement to the parental tax credit (within the meaning of the [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512300)):
   - (i) whether she is expecting 3 or more children; and
   - (ii) whether her income is below any amount specified on the application form; and
-  - (iii) whether she is intending to take a period of parental leave of less than 14 weeks.
+  - (iii) whether she is intending to take a period of parental leave of less than 16 weeks.
 
 (1A) A mother who applies for a parental leave payment as a self-employed person must also specify, on the application for a parental leave payment,—
 
 - (a) her current or estimated tax code; and
-- (b) the parental leave commencement date and, in the case of a mother who is intending to take a period of parental leave of less than 14 weeks, the date on which she intends to return to work; and
+- (b) the parental leave commencement date and, in the case of a mother who is intending to take a period of parental leave of less than 16 weeks, the date on which she intends to return to work; and
 - (c) that she has worked as a self-employed person for at least an average of 10 hours a week over the immediately preceding 6 months or the immediately preceding 12 months before the expected date of delivery of the child (or, in the case of adoption, the date on which she, with a view to adoption, first assumes care of the child); and
 - (d) if the mother is engaged in multiple self-employment, which of the following categories she falls within:
   - (i) she is engaged in more than 1 type of work concurrently during either a 6-month or 12-month period:
@@ -150,8 +150,9 @@ A notice under [section 38](../../../act/public/1987/129-parental-leave-and-empl
 <details><summary>Amendment history</summary>
 
 - Regulation 8(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Regulation 8(1)(d)(iii): amended, on 1 December 2005, by [section 34](../../../act/public/2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317216) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Regulation 8(1)(d)(iii): amended, on 1 April 2015, by [section 18](../../../act/public/2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107734) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 - Regulation 8(1A): inserted, on 1 July 2006, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) of the Parental Leave and Employment Protection Amendment Regulations 2006 (SR 2006/131).
+- Regulation 8(1A)(b): amended, on 1 April 2015, by [section 18](../../../act/public/2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107734) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 - Regulation 8(2): amended, on 1 July 2006, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) of the Parental Leave and Employment Protection Amendment Regulations 2006 (SR 2006/131).
 - Regulation 8(3): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
@@ -190,7 +191,7 @@ A notice under [section 38](../../../act/public/1987/129-parental-leave-and-empl
 (2) The employer must specify, on the application for a parental leave payment,—
 
 - (a) the employer’s name, IRD number, and postal address; and
-- (b) the mother’s parental leave commencement date and, in the case of a mother who is intending to take a period of parental leave of less than 14 weeks, the date on which the mother intends to return to work; and
+- (b) the mother’s parental leave commencement date and, in the case of a mother who is intending to take a period of parental leave of less than 16 weeks, the date on which the mother intends to return to work; and
 - (c) in the case of a mother on a fixed term agreement, the date on which the fixed term agreement ends (if it is known); and
 - (d) the greater of—
   - (i) the mother’s ordinary weekly pay before the commencement of the parental leave; and
@@ -210,8 +211,8 @@ A notice under [section 38](../../../act/public/1987/129-parental-leave-and-empl
 
 <details><summary>Amendment history</summary>
 
-- Regulation 9(2)(b): amended, on 1 December 2005, by [section 34](../../../act/public/2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317216) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
-- Regulation 9(2)(d): substituted, on 1 December 2004, by [section 24](../../../act/public/2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317204) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Regulation 9(2)(b): amended, on 1 April 2015, by [section 18](../../../act/public/2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107734) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
+- Regulation 9(2)(d): substituted, on 1 December 2004, by [section 24](../../../act/public/2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317204) of the Parental Leave and Employment Protection Amendment Act 2004 ().
 - Regulation 9(2)(d)(i): amended, on 1 July 2006, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) of the Parental Leave and Employment Protection Amendment Regulations 2006 (SR 2006/131).
 
 </details>
@@ -252,7 +253,7 @@ A notice under [section 38](../../../act/public/1987/129-parental-leave-and-empl
 (3) If the mother’s spouse or partner to whom all or part of the entitlement to a parental leave payment is to be transferred is a self-employed person, the mother must specify on the transfer application that the self-employed person is her spouse or partner and the spouse or partner must specify—
 
 - (a) his or her current or estimated tax code; and
-- (b) the date that the spouse or partner will commence parental leave and, in the case of a spouse or partner who intends to take a period of parental leave of less than 14 weeks, the date on which he or she intends to return to work; and
+- (b) the date that the spouse or partner will commence parental leave and, in the case of a spouse or partner who intends to take a period of parental leave of less than 16 weeks, the date on which he or she intends to return to work; and
 - (c) that he or she has worked as a self-employed person for at least an average of 10 hours a week over the immediately preceding 6 months or the immediately preceding 12 months before the expected date of delivery of the child (or, in the case of adoption, the date on which he or she, with a view to adoption, first assumes care of the child); and
 - (d) if the spouse or partner is engaged in multiple self-employment, which of the following categories he or she falls within:
   - (i) he or she is engaged in more than 1 type of work concurrently during either a 6-month or 12-month period:
@@ -267,6 +268,7 @@ A notice under [section 38](../../../act/public/1987/129-parental-leave-and-empl
 - Regulation 11 heading: amended, on 1 July 2006, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) of the Parental Leave and Employment Protection Amendment Regulations 2006 (SR 2006/131).
 - Regulation 11(2): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 11(3): substituted, on 1 July 2006, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) of the Parental Leave and Employment Protection Amendment Regulations 2006 (SR 2006/131).
+- Regulation 11(3)(b): amended, on 1 April 2015, by [section 18](../../../act/public/2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107734) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 - Regulation 11(4): added, on 1 July 2006, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) of the Parental Leave and Employment Protection Amendment Regulations 2006 (SR 2006/131).
 
 </details>
@@ -296,7 +298,7 @@ If the mother’s spouse or partner to whom all or part of the entitlement to a 
 (2) The employer of the spouse or partner must specify, on the transfer application,—
 
 - (a) the employer’s name, IRD number, and postal address; and
-- (b) the parental leave commencement date for the spouse or partner and, in the case of a spouse or partner who is intending to take a period of parental leave of less than 14 weeks, the date on which the spouse or partner intends to return to work; and
+- (b) the parental leave commencement date for the spouse or partner and, in the case of a spouse or partner who is intending to take a period of parental leave of less than 16 weeks, the date on which the spouse or partner intends to return to work; and
 - (c) in the case of a spouse or partner on a fixed term agreement, the date on which the fixed term agreement ends (if it is known); and
 - (d) the greater of—
   - (i) the ordinary pay of the spouse or partner before the commencement of the parental leave; and
@@ -320,7 +322,7 @@ If the mother’s spouse or partner to whom all or part of the entitlement to a 
 - Regulation 12(1): substituted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 12(1): amended, on 1 July 2006, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) of the Parental Leave and Employment Protection Amendment Regulations 2006 (SR 2006/131).
 - Regulation 12(2): substituted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Regulation 12(2)(b): amended, on 1 December 2005, by [section 34](../../../act/public/2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317216) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Regulation 12(2)(b): amended, on 1 April 2015, by [section 18](../../../act/public/2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107734) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 - Regulation 12(2)(d)(i): amended, on 1 July 2006, by [regulation 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) of the Parental Leave and Employment Protection Amendment Regulations 2006 (SR 2006/131).
 - Regulation 12(3)(a): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 12(3)(b)(i): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -457,7 +459,7 @@ To \[*name and postal address of employee*\]
 Employees are eligible for—
 
 - (a) up to 52 weeks’ parental leave from their employment with an employer if they will have worked for the same employer for at least 12 months for at least an average of 10 hours a week on the relevant date; or
-- (b) up to 14 weeks’ parental leave from their employment with an employer if they have worked for the same employer for the immediately preceding 6 months for at least an average of 10 hours a week on the relevant date.
+- (b) up to 16 weeks’ parental leave from their employment with an employer if they have worked for the same employer for the immediately preceding 6 months for at least an average of 10 hours a week on the relevant date.
 
 The relevant date is the expected date of delivery of the child or, in the case of adoption, the date on which the employee first assumes the care of the child with a view to adoption.
 
@@ -470,15 +472,15 @@ Maternity leave, partner’s/paternity leave, and extended leave is available to
 - (a) a mother may start her maternity leave early if directed to do so by her lead maternity carer or by her employer:
 - (b) partner’s/paternity leave of up to 2 weeks is available.
 
-Maternity leave must be taken in 1 continuous period not exceeding 14 weeks.
+Maternity leave must be taken in 1 continuous period not exceeding 16 weeks.
 
 ###### Entitlements for employees on the basis of 6 months’ service
 
-Maternity leave and partner’s/paternity leave is available to employees who have worked for the same employer for at least an average of 10 hours a week over the immediately preceding 6 months. Maternity leave of 14 weeks, if available, may be exceeded if the mother is directed to start her maternity leave early by her lead maternity carer or by her employer. 1 week’s partner’s/paternity leave is also available.
+Maternity leave and partner’s/paternity leave is available to employees who have worked for the same employer for at least an average of 10 hours a week over the immediately preceding 6 months. Maternity leave of 16 weeks, if available, may be exceeded if the mother is directed to start her maternity leave early by her lead maternity carer or by her employer. 1 week’s partner’s/paternity leave is also available.
 
-Maternity leave must be taken in 1 continuous period not exceeding 14 weeks.
+Maternity leave must be taken in 1 continuous period not exceeding 16 weeks.
 
-However, if an employee who qualifies for parental leave on the basis of 6 months’ service transfers the entitlement to parental leave payments to her spouse or partner, and her spouse or partner also qualifies on the basis of 6 months’ service, the total amount of leave that may be taken by both spouses or partners is 14 weeks (excluding any period of partner’s/paternity leave).
+However, if an employee who qualifies for parental leave on the basis of 6 months’ service transfers the entitlement to parental leave payments to her spouse or partner, and her spouse or partner also qualifies on the basis of 6 months’ service, the total amount of leave that may be taken by both spouses or partners is 16 weeks (excluding any period of partner’s/paternity leave).
 
 ###### Commencement of maternity leave
 
@@ -506,14 +508,14 @@ Partner’s/paternity leave can be taken by the spouse or partner for 1 continuo
 - (a) 2 weeks if he or she has worked for the same employer for the immediately preceding 12 months for at least an average of 10 hours per week; or
 - (b) 1 week if he or she has worked for the same employer for the immediately preceding 6 months for at least an average of 10 hours per week.
 
-If a mother transfers parental leave payments to an eligible spouse or partner who qualifies for parental leave on the basis of 6 months’ service with the same employer, the spouse’s partner’s/paternity leave is increased by the number of weeks’ payment that is transferred to him or her by the mother (but it may not exceed 14 weeks, excluding any period of partner’s/paternity leave taken).
+If a mother transfers parental leave payments to an eligible spouse or partner who qualifies for parental leave on the basis of 6 months’ service with the same employer, the spouse’s partner’s/paternity leave is increased by the number of weeks’ payment that is transferred to him or her by the mother (but it may not exceed 16 weeks, excluding any period of partner’s/paternity leave taken).
 
 An employee who qualifies for parental leave on the basis of 6 months’ service and who is entitled to partner’s/paternity leave may have his or her leave extended if he or she—
 
 - (a) assumes alone, with a view to adoption, the care of a child; or
 - (b) is nominated as primarily entitled to a parental leave payment.
 
-The period of partner’s/paternity leave is then the shorter of 14 weeks or the period during which the employee receives the parental leave payments. Partner’s/paternity leave may begin on any date in the period beginning 21 days before the expected date of delivery and ending 21 days after the actual date of delivery or, if the child is discharged from a hospital or a similar establishment more than 21 days after the actual date of delivery, ending on the day on which the child is discharged from that hospital or establishment. Partner’s/paternity leave may begin, in the case of adoption, on any date in the period beginning 21 days before the date on which the employee first assumes, with a view to adoption, the care of the child, and ending 21 days after that date. Alternatively, partner’s/paternity leave may begin on any date that is agreed between the employee and his employer.
+The period of partner’s/paternity leave is then the shorter of 16 weeks or the period during which the employee receives the parental leave payments. Partner’s/paternity leave may begin on any date in the period beginning 21 days before the expected date of delivery and ending 21 days after the actual date of delivery or, if the child is discharged from a hospital or a similar establishment more than 21 days after the actual date of delivery, ending on the day on which the child is discharged from that hospital or establishment. Partner’s/paternity leave may begin, in the case of adoption, on any date in the period beginning 21 days before the date on which the employee first assumes, with a view to adoption, the care of the child, and ending 21 days after that date. Alternatively, partner’s/paternity leave may begin on any date that is agreed between the employee and his employer.
 
 ###### Extended leave
 
@@ -521,9 +523,9 @@ Extended leave is available only to employees who have worked for the same emplo
 
 Extended leave may be taken by the mother and the mother’s spouse or partner. They may take no more than 1 continuous period each. The combined total of the 2 periods may not exceed 52 weeks.
 
-If the mother takes a period of maternity leave of 14 weeks or less, the period of 52 weeks’ extended leave will be reduced by that period of maternity leave.
+If the mother takes a period of maternity leave of 16 weeks or less, the period of 52 weeks’ extended leave will be reduced by that period of maternity leave.
 
-If the mother begins her maternity leave early at the direction of a lead maternity carer or her employer, the period of 52 weeks’ extended leave will not be reduced by any period of maternity leave in excess of 14 weeks.
+If the mother begins her maternity leave early at the direction of a lead maternity carer or her employer, the period of 52 weeks’ extended leave will not be reduced by any period of maternity leave in excess of 16 weeks.
 
 The period of 52 weeks will not be reduced by any period of partner’s/paternity leave taken by the spouse or partner.
 
@@ -562,6 +564,7 @@ An employee who is on parental leave may extend the parental leave to a specifie
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 1: amended, on 1 April 2015, by [section 18](../../../act/public/2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107734) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 - Schedule form 1: amended, on 1 December 2005, by [section 34](../../../act/public/2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317216) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
 - Schedule form 1: amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Schedule form 1: amended, on 1 December 2004, by [section 24](../../../act/public/2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317204) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
@@ -827,7 +830,7 @@ Declared at \[*place*\] \[*date*\].
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 18 April 2002.
 
@@ -871,50 +874,23 @@ Diane Morcom,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 25 May 2006.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Parental Leave and Employment Protection Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Parental Leave and Employment Protection Regulations 2002 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27): [section 18](../../../act/public/2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107734)
 
 [Parental Leave and Employment Protection Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/98-parental-leave-and-employment-protection-amendment-regulations-2010.md) (SR 2010/98)
 
