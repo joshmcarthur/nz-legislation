@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2014
+**Version as at:** 1 April 2015
 
 **Assent:** 18 December 1991
 
@@ -23,17 +23,19 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This Act is administered by the Inland Revenue Department.
 
-An Act—
+Title
 
-- (a) to assess the minimum level of financial support payable by certain parents in respect of their children; and
-- (b) to provide for the collection and payment of child support and spousal maintenance payments; and
-- (c) to make transitional arrangements relating to maintenance liabilities under the Social Security Act 1964 and the Family Proceedings Act 1980
+<details><summary>Amendment history</summary>
+
+- Title: repealed, on 1 April 2015, by [section 4](../2013/12-child-support-amendment-act-2013.md#DLM4071718) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
 
 <a id="DLM253155"></a>
 
-#### 1 Short Title and commencement
+#### 1 Title and commencement
 
-(1) This Act may be cited as the Child Support Act 1991.
+(1) This Act is the Child Support Act 1991.
 
 (2) This Act is hereby declared to be one of the Inland Revenue Acts within the meaning of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
@@ -43,6 +45,8 @@ An Act—
 
 <details><summary>Amendment history</summary>
 
+- Section 1 heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 1(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 1(2): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
 </details>
@@ -53,17 +57,39 @@ An Act—
 
 (1) In this Act, unless the context otherwise requires,—
 
+**adjusted taxable income** has the meaning in [section 35](#DLM253965)
+
+**annual amount of child support** means the amount payable in a child support year by a liable parent in respect of a qualifying child
+
+**annual rate of child support** means the total amount payable in a child support year by a liable parent in respect of all of his or her qualifying children
+
 **approved form**, in relation to any application or other matter, means a form made available by the Commissioner for the purposes of that application or matter
 
 **assessment** means an assessment of child support or domestic maintenance in accordance with this Act
 
 **bank** has the meaning given to it by [section 155](#DLM256563)
 
+**care cost percentage** means the percentage of costs associated with providing a proportion of ongoing daily care to a child; and, in relation to a particular parent or carer of a child, is the percentage set out in column 2 of the table in [Schedule 2](#DLM6439599) that reflects the proportion of ongoing daily care that the Commissioner establishes (under [section 14](#DLM253542)) that the person provides to the child
+
+**care order or agreement** means any of the following that are in force:
+
+- (a) a parenting order made under [section 48(1)](../2004/90-care-of-children-act-2004.md#DLM317610) of the Care of Children Act 2004:
+- (b) an overseas parenting order as defined in [section 8](../2004/90-care-of-children-act-2004.md#DLM317244) of the Care of Children Act 2004:
+- (c) any agreement (not being an order referred to in paragraph (a) or (b))—
+  - (i) that the parents and carers of a child agree to treat as binding on them; and
+  - (ii) that identifies the proportion of care that each parent and carer of the child will provide to the child
+
+**carer** means, in relation to a child, a person (whether or not a parent) who provides ongoing daily care to the child, other than on a commercial basis
+
+**child expenditure amount** has the meaning set out in [section 30(2)](#DLM253914)
+
+**child expenditure table** means, in relation to a child support year, the child expenditure table approved by the Commissioner under [section 36D](#DLM6438950) applying to that year
+
 **child support** means any payment required to be made under this Act by any person towards the support of a qualifying child, whether under a formula assessment or a voluntary agreement or an order of the court
 
-**child support income amount** has the meaning given to it by [section 29](#DLM253571)
+**child support group**, in relation to a parent who, at a particular time, has more than 1 qualifying child, means the qualifying children of that parent who all share the same other parent and in relation to whom child support for that time has been assessed or is being assessed
 
-**child support percentage** has the meaning given to it by [section 29](#DLM253571)
+**child support income amount** has the meaning given to it by [section 34](#DLM253961)
 
 **child support year** means—
 
@@ -74,12 +100,6 @@ An Act—
 **Commissioner** means the Commissioner of Inland Revenue as defined in the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
 **domestic maintenance** means any payment required to be made under this Act by any person towards the support of another person under [section 58(2)](#DLM254094) or [section 68(2)](#DLM254321)
-
-**election period**, in relation to a child support year and to an election made by a person under [section 40](#DLM254018) that complies with that section, means the period in that child support year in which that election applies in accordance with [section 41](#DLM254025)
-
-**eligible applicant**, in relation to a qualifying child, means a person who is entitled to apply for a formula assessment of child support under [section 8](#DLM253527) or [section 10](#DLM253534)
-
-**eligible custodian** has the same meaning as in [section 8](#DLM253527)
 
 **employee** has the same meaning as in paragraph (a) of the definition of employee in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
@@ -100,7 +120,7 @@ An Act—
 - (c) in receipt of payments under a government-assisted scheme which the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) considers to be analogous to a benefit payable under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
 - (d) in receipt of a benefit (as defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964) payable under that Act
 
-**formula assessment** means an assessment made by the Commissioner in accordance with [Part 2](#DLM253567)
+**formula assessment** means an assessment made by the Commissioner in accordance with [Parts 1](#DLM253513) and [2](#DLM253567)
 
 **full employment**, in relation to any person, means—
 
@@ -108,24 +128,33 @@ An Act—
 - (b) self-employment of the person in any business, profession, trade, manufacture, or undertaking carried on for pecuniary profit for not less than an average of 30 hours per week; or
 - (c) employment of the person for any number of hours which is regarded as full-time employment for the purposes of any award, agreement, or contract relating to that employment
 
-**income amount order**, in relation to a liable parent, means a determination under [Part 5A](#DLM254712), [6A](#DLM255138), or [6B](#DLM255179) or an order under [Part 7](#DLM255315), being a determination or an order varying the child support income amount of the liable parent or making provision with respect to the calculation of that amount
+**income amount order** means a determination under [Part 5A](#DLM254712), [6A](#DLM255138), or [6B](#DLM255179), or an order under [Part 7](#DLM255315), that, in relation to a person who is subject to a formula assessment, substitutes a new—
+
+- (a) child support income amount; or
+- (b) amount of taxable income or adjusted taxable income; or
+- (c) annual amount of child support
 
 **income from employment** has the same meaning as in paragraph (a) of the definition of that term in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 in respect of the activities of a specified office
 
-**inflation percentage** has the meaning given to it by [section 29](#DLM253571)
+**income percentage** means, in relation to a parent of a qualifying child, that parent's percentage of the combined child support income amounts of all the child's parents, as determined under [section 33](#DLM253958)
+
+**inflation percentage** means, in relation to a child support year, the movement in the all groups index number of the New Zealand Consumers Price Index during the 12-month period that ends with 31 December before the start of the child-support year
 
 **last relevant tax year** means,—
 
-- (a) in a case where a liable parent's taxable income for the most recent tax year was derived solely from withholding income, the most recent tax year:
-- (b) in the case of any other liable parent, the tax year immediately preceding the most recent tax year
+- (a) in a case where a parent's taxable income for the most recent tax year was derived solely from withholding income, and has no adjustments of the sort referred to in [section 35(1)](#DLM253965), the calendar year ending in that tax year:
+- (b) in any other case, the tax year immediately preceding the most recent tax year
 
-**liable parent** means a parent who is liable to pay child support in respect of any qualifying child under [section 18](#DLM253550) or [section 58(1)](#DLM254094) or [section 68(1)](#DLM254321)
+**liable parent** means,—
+
+- (a) in relation to a parent subject to a formula assessment, a parent of a qualifying child who the Commissioner determines under [section 17](#DLM253548) is a liable parent of the child; and
+- (b) in relation to any other parent, a parent who is liable to pay child support under [section 58(1)](#DLM254094) or [68(1)](#DLM254321)
 
 **liable person** means a person who is liable to pay financial support under this Act
 
 **liable spouse or partner** means a person who is liable to pay domestic maintenance under [section 58(2)](#DLM254094) or [section 68(2)](#DLM254321)
 
-**living allowance** has the meaning given to it by [section 30](#DLM253914)
+**living allowance** has the meaning given to it by [section 35A](#DLM6438917)
 
 **most recent tax year**, in relation to a child support year, means the tax year that ended on 31 March immediately preceding the start of that child support year
 
@@ -142,34 +171,22 @@ An Act—
 
 **payee** means,—
 
-- (a) in relation to any child support required to be paid in respect of any qualifying child, the person who is the qualifying custodian of that child in relation to the child support so payable:
+- (a) in relation to any child support required to be paid in respect of any qualifying child, a person who is a receiving carer of that child in relation to the child support so payable:
 - (b) in relation to any domestic maintenance, the person who is entitled to receive that domestic maintenance under [section 58(2)](#DLM254094) or [section 68(2)](#DLM254321)
 
 **person** includes a company, a local or public authority, and an unincorporated body of persons
 
-**principal provider of ongoing daily care**, in respect of a child, has the meaning given to it by [sections 11](#DLM253537) and [12](#DLM253538)
-
 **proceeding** means a proceeding before a court or before the Commissioner under [Part 5A](#DLM254712), [6A](#DLM255138), or [6B](#DLM255179)
 
-**properly made**,—
-
-- (a) in relation to an application for formula assessment of child support, means made in accordance with [section 14](#DLM253542); and
-- (b) in relation to an application for acceptance of a voluntary agreement, means made in accordance with [section 55](#DLM254087)
+**properly made**, in relation to an application for acceptance of a voluntary agreement, means made in accordance with [section 55](#DLM254087)
 
 **property** includes real and personal property, and any estate or interest in any real or personal property, and any debt, and any thing in action, and any other right or interest
 
 **qualifying child** means a child to whom [section 5](#DLM253515) applies
 
-**qualifying custodian**, in relation to any qualifying child, means a person who is a custodian entitled to child support in relation to the child in terms of [section 18](#DLM253550) or [section 58(1)](#DLM254094) or [section 68(1)](#DLM254321)
-
 **qualifying voluntary agreement** means a voluntary agreement that, under [section 48](#DLM254078), qualifies for acceptance by the Commissioner
 
-**relevant average weekly earnings amount** has the meaning given to it by [section 29](#DLM253571)
-
-**shared custody child**—
-
-- (a) means a child whose ongoing daily care is shared substantially equally between 2 persons; but
-- (b) does not include a child in respect of whom payments are being made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Children, Young Persons, and Their Families Act 1989
+**receiving carer** means a carer of a qualifying child who the Commissioner determines under [section 17](#DLM253548) is a receiving carer of the child
 
 **social security benefit** means—
 
@@ -189,9 +206,9 @@ and **social security beneficiary** means a person who is in receipt of one of t
 
 **step-parent**, in relation to any child, means, in applying any provision of this Act relating to the liability of a person to pay child support, any person who has been declared to be a step-parent of the child by a Family Court under [section 99](#DLM255325)
 
-**substantially equal sharing of ongoing daily care**, in respect of a child, has the meaning given to it by [section 13](#DLM253540)
+**tax year** has the meaning in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**taxable income** has the meaning given to it by [section 29](#DLM253571)
+**taxable income** has the meaning in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **unincorporated body of persons** includes—
 
@@ -217,10 +234,24 @@ and **social security beneficiary** means a person who is in receipt of one of t
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **adjusted taxable income**: inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **annual amount of child support**: inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **annual rate of child support**: inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **assessment**: amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 2(1) **care cost percentage**: inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **care order or agreement**: inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **carer**: inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **child expenditure amount**: inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **child expenditure table**: inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **child support group**: inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **child support income amount**: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **child support percentage**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **Commissioner**: amended, on 23 September 1997, by [section 2(1)](../1997/76-child-support-amendment-act-no-3-1997.md#DLM413131) of the Child Support Amendment Act (No 3) 1997 (1997 No 76).
 - Section 2(1) **Commissioner**: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) **domestic maintenance**: inserted, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 2(1) **election period**: repealed, on 1 April 2015, by [section 206](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736327) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 2(1) **eligible applicant**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **eligible custodian**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **employee**: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **employee**: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) **employer**: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -231,22 +262,34 @@ and **social security beneficiary** means a person who is in receipt of one of t
 - Section 2(1) **financially independent** paragraph (c): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 2(1) **financially independent** paragraph (c): amended, on 1 October 1998, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 2(1) **financially independent** paragraph (d): amended, on 1 October 1998, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 2(1) **income amount order**: amended, on 26 September 2006, by [section 4(1)(a)](../2006/42-child-support-amendment-act-2006.md#DLM380676) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 2(1) **formula assessment**: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **income amount order**: replaced, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **income from employment**: inserted (with effect on 1 April 2001), on 7 November 2001, by [section 3(1)(b)](../2001/90-child-support-amendment-act-2001.md#DLM119907) of the Child Support Amendment Act 2001 (2001 No 90).
 - Section 2(1) **income from employment**: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) **income percentage**: inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **income year**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) **inflation percentage**: replaced, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **last relevant income year**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) **last relevant tax year**: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) **last relevant tax year**: replaced, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **liable parent**: replaced, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **liable spouse**: repealed, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) **liable spouse or partner**: inserted, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 2(1) **living allowance**: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **married person**: repealed, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) **most recent income year**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) **most recent tax year**: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) **officer of the Department**: inserted, on 23 September 1997, by [section 2(2)](../1997/76-child-support-amendment-act-no-3-1997.md#DLM413131) of the Child Support Amendment Act (No 3) 1997 (1997 No 76).
 - Section 2(1) **overseas jurisdiction**: inserted, on 26 September 2006, by [section 4(2)](../2006/42-child-support-amendment-act-2006.md#DLM380676) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 2(1) **payee** paragraph (a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **payee** paragraph (b): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 2(1) **principal provider of ongoing daily care**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **proceeding**: amended, on 26 September 2006, by [section 4(1)(b)](../2006/42-child-support-amendment-act-2006.md#DLM380676) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 2(1) **proceeding**: amended (with effect on 1 July 1994), on 15 July 1994, by [section 6(1)](../1994/74-child-support-amendment-act-1994.md#DLM332915) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 2(1) **properly made**: replaced, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **qualifying custodian**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **receiving carer**: inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **relevant average weekly earnings amount**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **shared custody child**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **social security benefit** paragraph (a): amended, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 2(1) **social security benefit** paragraph (c)(i): repealed, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 2(1) **social security benefit** paragraph (c)(ii): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -256,6 +299,9 @@ and **social security beneficiary** means a person who is in receipt of one of t
 - Section 2(1) **social security benefit** paragraph (c)(v): replaced, on 20 August 2012, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 2(1) **source deduction payment**: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **spousal maintenance**: repealed, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 2(1) **substantially equal sharing of ongoing daily care**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **tax year**: inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **taxable income**: replaced, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **withholding income**: added (with effect on 1 April 2001), on 7 November 2001, by [section 3(1)(b)](../2001/90-child-support-amendment-act-2001.md#DLM119907) of the Child Support Amendment Act 2001 (2001 No 90).
 - Section 2(1) **withholding income** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **withholding income** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -283,8 +329,8 @@ Subject to [section 186](#DLM257035), this Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 3A: amended (with effect on 17 April 2013), on 27 February 2014, by [section 147](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933108) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 3A: inserted, on 17 April 2013, by [section 6](../2013/12-child-support-amendment-act-2013.md#DLM4837603) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 3A: amended (with effect on 17 April 2013), on 27 February 2014, by [section 147](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933108) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
 
@@ -296,19 +342,47 @@ The objects of this Act are—
 
 - (a) to affirm the right of children to be maintained by their parents:
 - (b) to affirm the obligation of parents to maintain their children:
-- (c) to affirm the right of caregivers of children to receive financial support in respect of those children from non-custodial parents of the children:
-- (d) to provide that the level of financial support to be provided by parents for their children is to be determined according to their capacity to provide financial support:
+- (c) *\[Repealed\]*
+- (d) to provide that the level of financial support to be provided by parents for their children is to be determined according to their relative capacity to provide financial support and their relative levels of provision of care:
 - (e) to ensure that parents with a like capacity to provide financial support for their children should provide like amounts of financial support:
 - (f) to provide legislatively fixed standards in accordance with which the level of financial support to be provided by parents for their children should be determined:
-- (g) to enable caregivers of children to receive support in respect of those children from parents without the need to resort to court proceedings:
-- (h) to ensure that equity exists between custodial and non-custodial parents, in respect of the costs of supporting children:
+- (fa) to affirm the right of carers who provide significant care to children to receive financial support in respect of those children from a parent or parents of the children:
+- (g) to enable carers of children to receive support in respect of those children from parents without the need to resort to court proceedings:
+- (h) to ensure that equity exists between parents and, where applicable, carers, in respect of the costs of supporting children:
 - (i) to ensure that obligations to birth and adopted children are not extinguished by obligations to stepchildren:
-- (j) to ensure that the costs to the State of providing an adequate level of financial support for children and their custodians is offset by the collection of a fair contribution from non-custodial parents:
+- (j) to ensure that the costs to the State of providing an adequate level of financial support for children and their carers is offset by the collection of a fair contribution from liable parents:
 - (k) to provide a system whereby child support and domestic maintenance payments can be collected by the Crown, and paid by the Crown to those entitled to the money.
 
 <details><summary>Amendment history</summary>
 
+- Section 4(c): repealed, on 1 April 2015, by [section 7(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071753) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 4(d): amended, on 1 April 2015, by [section 7(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071753) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 4(fa): inserted, on 1 April 2015, by [section 7(3)](../2013/12-child-support-amendment-act-2013.md#DLM4071753) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 4(g): amended, on 1 April 2015, by [section 7(4)](../2013/12-child-support-amendment-act-2013.md#DLM4071753) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 4(h): amended, on 1 April 2015, by [section 7(5)](../2013/12-child-support-amendment-act-2013.md#DLM4071753) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 4(j): amended, on 1 April 2015, by [section 7(6)(a)](../2013/12-child-support-amendment-act-2013.md#DLM4071753) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 4(j): amended, on 1 April 2015, by [section 7(6)(b)](../2013/12-child-support-amendment-act-2013.md#DLM4071753) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 4(k): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+
+</details>
+
+<a id="DLM6437800"></a>
+
+#### 4A Overview of child support payable under formula assessment
+
+(1) A parent or non-parent carer of a qualifying child may apply to the Commissioner for a formula assessment of child support payable for that child by a liable parent.
+
+(2) The Commissioner will then determine the proportion of care that each carer of the child provides, and the income of each parent of the child, and, using that information, will identify the parent or parents who are liable to pay child support, and the carer or carers who are entitled to receive child support, in respect of the child.
+
+(3) A person will be a liable parent in respect of a child if his or her income percentage (which is a percentage of the combined child support income amounts of both the child's parents) is greater than the person's care cost percentage (which is a cost percentage directly related to the proportion of care that the parent provides to the child).
+
+(4) If annual child support is payable by a liable parent for a qualifying child, the amount is determined under [Part 2](#DLM253567). It is worked out by deducting the liable parent's care cost percentage from their income percentage, and then multiplying the result by the appropriate amount set out in the relevant child expenditure table (which identifies, amongst other things, the average annual expenditure on children in New Zealand, by reference to average weekly earnings).
+
+(5) This section is by way of explanation only. If it is inconsistent with any other provision of this Act, the other provision prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 1 April 2015, by [section 8](../2013/12-child-support-amendment-act-2013.md#DLM4071754) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -322,16 +396,29 @@ The objects of this Act are—
 
 #### 5 Children who qualify for child support
 
-A child qualifies for child support if he or she—
+(1) A child qualifies for child support if he or she—
 
-- (a) is under 19 years of age; and
+- (a) is under the age of 18, or is aged 18 and enrolled at and attending a school; and
 - (b) is not living with another person in a marriage, civil union or de facto relationship; and
 - (c) is not financially independent; and
 - (d) is a New Zealand citizen or is ordinarily resident in New Zealand.
 
+(2) In subsection (1)(a), **school** means—
+
+- (a) a registered school (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989); or
+- (b) an overseas school.
+
+(3) A child who is enrolled at a registered school and attends it until the end of the school's academic year is deemed to be enrolled at and attending the school until 31 December in that year.
+
+(4) In relation to the child support year commencing on 1 April 2015, subsection (1) must be read as if the whole of paragraph (a) were replaced by a reference to a child under 19 years of age.
+
 <details><summary>Amendment history</summary>
 
-- Section 5(b): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 5(1)(a): replaced, on 1 April 2015, by [section 9(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071758) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 5(1)(b): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 5(2): inserted, on 1 April 2015, by [section 9(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071758) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 5(3): inserted, on 1 April 2015, by [section 9(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071758) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 5(4): inserted, on 1 April 2015, by [section 9(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071758) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -416,238 +503,320 @@ that person shall not be a parent of the child for the purposes of this Act.
 
 </details>
 
-### Persons who may apply for formula assessment of child support
+<a id="DLM6437817"></a>
+
+#### 7B Assumptions about parents of child
+
+(1) The Commissioner is entitled to assume, for the purposes of a formula assessment, that a qualifying child has 2 parents, and that those parents are living apart.
+
+(2) However, if the Commissioner believes on reasonable grounds that either of those assumptions is incorrect, the Commissioner must apply the provisions of this Act, with any necessary modifications, to reflect the true position as determined by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 7B: inserted, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+### Application for formula assessment
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
 
 <a id="DLM253527"></a>
 
-#### 8 Custodian may apply for formula assessment
+#### 8 Who may apply for formula assessment
 
-(1) A person—
+(1) Any parent or carer of a qualifying child may apply to the Commissioner for a formula assessment of child support payable by a liable parent in respect of the child, if the applicant is not living with that parent in a marriage, civil union, or de facto relationship.
 
-- (a) who seeks payment of child support from a parent of a qualifying child; and
-- (b) who is an eligible custodian in respect of that child,—
-
-may apply for a formula assessment of child support.
-
-(2) A person is an eligible custodian of a child if that person—
-
-- (a) is the sole or principal provider of ongoing daily care for the child or shares ongoing daily care of the child substantially equally with another person; and
-- (b) is not living with the person from whom payment of child support is sought in a marriage, civil union or de facto relationship.
-
-(3) Notwithstanding subsection (2), where a child is a child in respect of whom payments are being made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Children, Young Persons, and Their Families Act 1989, the only eligible custodian in relation to that child shall be the person with the duty under that Act to make those payments, being one of the following:
+(2) However, if a qualifying child is a child in respect of whom payments are being made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Children, Young Persons, and Their Families Act 1989, then, despite subsection (1), the only person who may apply for a formula assessment in relation to the child is either of the following:
 
 - (a) the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
 - (b) a body or organisation approved under [section 396](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154552) of that Act.
 
-(4) Where, pursuant to subsection (2), 2 or more people who live together are both eligible custodians in relation to a child, then, notwithstanding that subsection,—
-
-- (a) only 1 of those people shall be the eligible custodian in relation to that child; and
-- (b) where 1 of those people is a parent of the child, that parent shall be the eligible custodian.
-
-Child Support (Assessment) Act 1989 s 25(1) (Aust)
-
 <details><summary>Amendment history</summary>
 
-- Section 8(2)(b): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 8(3)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 8(3)(b): substituted, on 8 January 1995, by [section 49](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344644) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 8: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 <a id="DLM253531"></a>
 
-#### 9 Custodian in receipt of social security benefit must apply for formula assessment
+#### 9 Social security beneficiaries must apply for formula assessment
 
-(1) Any person—
+(1) This section applies to a person who is a carer of a qualifying child (other than a child to whom [section 8(2)](#DLM253527) applies) and—
 
-- (a) who is an eligible custodian in relation to a qualifying child; and
-- (b) who is in receipt of a social security benefit,—
+- (a) is a social security beneficiary; and
+- (b) provides, or considers that he or she provides, at least 35% of ongoing daily care to the child; and
+- (c) is not already a receiving carer in respect of the child (but *see* subsection (4)).
 
-must apply for a formula assessment of child support in relation to any person who is a liable parent of the child.
+(2) A person to whom this section applies must apply for a formula assessment of child support in relation to every parent of the child.
 
-(1A) Where a person is in receipt of an unsupported child's benefit in respect of a child, but is not in receipt of any other social security benefit, subsection (1) shall require the person to apply for a formula assessment of child support only in relation to the child or children in respect of whom the unsupported child's benefit is paid.
+(3) An application for a formula assessment must be made at the same time as an application for social security benefit is made, and at any other time when the Commissioner notifies the beneficiary that an application for a formula assessment is required in relation to a qualifying child.
 
-(2) Where 2 or more parents are liable to pay child support in respect of the child, and subsection (1) applies to the custodian in relation to each parent, the custodian must apply for formula assessment of child support in relation to each liable parent of the child.
+(4) If a person who is or becomes a social security beneficiary receives child support pursuant to an order under [Part 4](#DLM254319) that relates to an overseas order (as referred to in [section 67(b)](#DLM254320)),—
 
-(3) Every application required by this section shall be made at the same time as an application for the social security benefit is made and at any other time when the Commissioner notifies the eligible custodian of the qualifying child that an application under this section is required in relation to the qualifying child.
+- (a) the person is deemed not to be a receiving carer for the purpose of this section; and
+- (b) the person is deemed to have made, on the date on which he or she becomes a social security beneficiary, an election under [section 70](#DLM254328) that the order be one to which [Part 4](#DLM254319) does not apply; and
+- (c) if the person ceases to be a social security beneficiary, or ceases to provide at least 35% of ongoing daily care to the child,—
+  - (i) any formula assessment applying at that time ceases to apply; and
+  - (ii) the election under [section 70](#DLM254328) is deemed to be revoked (despite section 70(4)) on the following day.
 
-(4) [Section 70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 applies to any person who fails to comply with this section.
+(5) If the person is in receipt of an unsupported child's benefit in respect of 1 or more children, but is not in receipt of any other social security benefit, subsection (2) applies only in relation to the child or children in respect of whom the unsupported child's benefit is paid.
+
+(6) Any social security beneficiary who fails to comply with their obligations under this section is liable under [section 70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 to have their rate of benefit reduced.
+
+(7) In order to ensure the enforcement of [section 70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, the Commissioner may notify the chief executive of the department responsible for the administration of that Act if any social security beneficiary fails to comply with his or her obligations under this section, or if his or her application for a formula assessment is not properly completed.
 
 <details><summary>Amendment history</summary>
 
-- Section 9(1A): inserted, on 15 July 1994, by [section 2](../1994/74-child-support-amendment-act-1994.md#DLM332911) of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 9(3): substituted (with effect on 18 December 1991), on 1 April 1993, by [section 2](../1993/15-child-support-amendment-act-1993.md#DLM293099) of the Child Support Amendment Act 1993 (1993 No 15).
+- Section 9: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 9(1)(c): amended, on 1 April 2015, by [section 207](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736328) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
 <a id="DLM253534"></a>
 
-#### 10 Non-custodial parent of child may apply for formula assessment
+#### 10 Form of application
 
-A parent who wishes to pay child support under a formula assessment may apply for a formula assessment if that person is not living with the custodian of the child in a marriage, civil union or de facto relationship.
+(1) An application for formula assessment must be in an approved form and be accompanied by the documents (if any) specified in the form.
+
+(2) Every application must—
+
+- (a) identify at least 1 qualifying child to whom the application relates; and
+- (b) identify, in relation to each qualifying child, at least 1 person who provides at least 35% of ongoing daily care to the child; and
+- (c) identify at least 1 person as a liable, or potentially liable, parent of each qualifying child identified; and
+- (d) include the tax file number (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) of each qualifying child (except to the extent that the application form permits otherwise).
+
+(3) The application, and every document accompanying it, must be verified as specified in the application form.
+
+(4) An application for a formula assessment is properly completed if—
+
+- (a) it contains all the information required by the application form to be supplied; and
+- (b) it is accompanied by all the documents required by the application form to accompany the application; and
+- (c) the application and documents are verified as required by the application form.
 
 <details><summary>Amendment history</summary>
 
-- Section 10: amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 10: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 ### Persons who are principal providers of care or who share care substantially equally
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
 <a id="DLM253537"></a>
 
-#### 11 Person who is principal provider of care for child
+#### 11 Multiple applications in single form
 
-For the purposes of this Act, the person who has the greatest responsibility for a child shall be the person who is the principal provider of ongoing daily care for the child.
+(1) If an application for a formula assessment is made on a single form in respect of 2 or more children, the form may be treated as if it contained separate applications for formula assessment of child support for each child.
 
-<a id="DLM253538"></a>
+(2) Subsection (3) applies if—
 
-#### 12 Position where no agreement as to who is principal provider of care
+- (a) an application is made on a single form for child support in respect of 1 child or 2 or more children; and
+- (b) payment of child support is sought from both parents of the child or any of the children.
 
-Where there is disagreement as to who is the principal provider of ongoing daily care for a child, the following guidelines shall apply:
-
-- (a) where the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) determines that a person has primary responsibility for the child under [section 70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, that person shall be regarded as having the greatest responsibility for the child:
-- (b) where paragraph (a) does not apply, the Commissioner shall have regard primarily to the periods the child is in the care of each person, and then to the following factors:
-  - (i) how the responsibility for decisions about the daily activities of the child is shared; and
-  - (ii) who is responsible for taking the child to and from school and supervising that child's leisure activities; and
-  - (iii) how decisions about the education or health care of the child are made; and
-  - (iv) the financial arrangements for the child's material support; and
-  - (v) which parent pays for which expenses of the child.
-
-1964 No 136 [s 70B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); 1991 No 78 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md)
+(3) When this subsection applies, the form may be treated as if it contained separate applications for a formula assessment of child support in respect of the child or each of the children from a parent from whom payment of child support is sought.
 
 <details><summary>Amendment history</summary>
 
-- Section 12(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 11: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="DLM253538"></a>
+
+#### 12 Deemed application by beneficiary
+
+(1) This section applies if a social security beneficiary is entitled to child support payments under a voluntary agreement but child support payments then cease to be payable under the agreement because—
+
+- (a) the agreement expires; or
+- (b) the amount payable by the liable parent is less than the amount that would be payable by the liable parent under a formula assessment; or
+- (c) an election under [section 64](#DLM254311) (to terminate liability under the voluntary agreement) takes effect.
+
+(2) If this section applies, on the day after the date on which the child support payments cease to be payable under the agreement, the Commissioner is deemed to have received from the beneficiary a properly completed application for a formula assessment for child support, as required by [section 9](#DLM253531), in relation to the same child or children, the same liable parent, and the same carer, as the voluntary agreement related to.
+
+<details><summary>Amendment history</summary>
+
+- Section 12: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 <a id="DLM253540"></a>
 
-#### 13 Substantially equal sharing of care of child
+#### 13 Notification by Commissioner of application
 
-(1) For the purposes of this Act, if—
+(1) On receiving a properly completed application for a formula assessment in respect of 1 or more qualifying children, the Commissioner must notify the applicant, and every parent and carer identified in the application, that the Commissioner has received an application for a formula assessment and will therefore ascertain—
 
-- (a) a person is the principal provider of ongoing daily care for a child; and
-- (b) another person has care of the child for at least 40% of the nights of the child support year concerned,—
+- (a) who the liable parent or parents, and who the receiving carer or carers, of the qualifying child are; and
+- (b) the annual amount of child support payable by any liable parent in respect of each qualifying child identified in the application; and
+- (c) the annual rate of child support payable by any liable parent in respect of all the liable parent's qualifying children; and
+- (d) the amount payable in respect of each receiving carer; and
+- (e) the date on which the liability of a liable parent to pay child support began or begins.
 
-the other person is to be taken to share ongoing daily care of the child substantially equally with the first-mentioned person.
+(2) If, in order to ascertain the matters listed in subsection (1), the Commissioner needs further information from the applicant (such as the name of the other parent), the Commissioner may require the applicant to provide that information and need not take further action with respect to the application until the information is provided.
 
-(2) Subsection (1) is not to be taken to limit by implication the circumstances in which a person shares ongoing daily care of a child substantially equally with another person.
-
-Child Support (Assessment) Act 1989 s 8 (Aust)
-
-### Procedure on application for formula assessment
-
-<a id="DLM253542"></a>
-
-#### 14 Application requirements
-
-(1) An application for formula assessment of child support is properly made if—
-
-- (a) it is made in respect of a qualifying child; and
-- (b) it is made by an eligible applicant; and
-- (c) it requires the payment of child support by a person to whom [section 6](#DLM253517) applies in respect of that child; and
-- (d) it is made to the Commissioner in the appropriate approved form; and
-- (e) it contains such proof as the Commissioner may require that the person from whom child support is sought is a parent of the qualifying child; and
-- (ea) the tax file number (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) of the qualifying child is provided; and
-- (f) *\[Repealed\]*
-- (g) it is verified as required by the form of application; and
-- (h) it is accompanied by such documents (if any) as are required by the form of application to accompany the application.
-
-(2) Any document that accompanies the application must also be verified as required by the form of application.
-
-Child Support (Assessment) Act 1989 s 27 (Aust)
+(3) If the Commissioner has already ascertained some or all of the matters listed in subsection (1), the notice under this section may include that information.
 
 <details><summary>Amendment history</summary>
 
-- Section 14(1)(ea): inserted, on 7 October 1998, by [section 3(1)](../1998/103-child-support-amendment-act-1998.md#DLM433086) of the Child Support Amendment Act 1998 (1998 No 103).
-- Section 14(1)(ea): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 14(1)(f): repealed, on 24 July 1999, by [section 3](../1999/81-child-support-amendment-act-1999.md#DLM31225) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 13: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+### Determining care cost percentages
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="DLM253542"></a>
+
+#### 14 Commissioner to establish proportions of care
+
+(1) The Commissioner must establish, for each qualifying child to whom a properly completed application relates, the proportion of ongoing daily care that each parent and non-parent carer identified in the application, or in other information provided following a request under [section 13(2)](#DLM253540), provides to the child.
+
+(2) If 2 or more people who live together each provide ongoing daily care to a child,—
+
+- (a) only 1 of those people may be treated as a carer, and the care provided by the other persons must be treated as part of the care provided by the first person; and
+- (b) if 1 of the people is a parent of the child, that person must be treated as the carer.
+
+(3) The parents of a qualifying child in respect of whom payments are being made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Children, Young Persons, and Their Families Act 1989 are deemed to provide no ongoing daily care to the child.
+
+<details><summary>Amendment history</summary>
+
+- Section 14: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 <a id="DLM253546"></a>
 
-#### 15 Dual applications
+#### 15 How Commissioner establishes proportions of care
 
-(1) If application is made under this Part on the same form for child support in respect of 2 or more children, the form may be treated as if it contained separate applications for formula assessment of child support for each of the children.
+(1) For the purpose of [section 14](#DLM253542), the Commissioner must (subject to subsection (3)) rely on the content of any care order or agreement relating to a qualifying child when establishing the proportion of ongoing daily care that a carer provides to the child.
 
-(2) If—
+(2) If a care order or agreement specifies the proportion of nights that a child is to spend with a carer, that proportion of nights is taken to be the proportion of ongoing daily care provided to the child by that carer.
 
-- (a) application is made under this Part on the same form for child support in respect of a child or 2 or more children; and
-- (b) payment of child support is sought from 2 or more persons for the child or any of the children,—
+(3) A parent or carer of a qualifying child may challenge the application of subsection (1) or (2) by providing evidence of—
 
-the form may be treated as if it contained separate applications for formula assessment of child support, in respect of the child or each of the children, from each of the persons from whom payment of child support is sought.
+- (a) why a care order or agreement should not be relied on; or
+- (b) why the proportion of nights that a child spends with a carer should not be taken to be the proportion of ongoing daily care provided to that child by that carer.
 
-Child Support (Assessment) Act 1989 s 28 (Aust)
+(4) If there is no care order or agreement relating to the child, or if the Commissioner is satisfied, on the basis of evidence provided, that a care order or agreement does not accurately reflect the proportion of ongoing daily care provided by a carer to a child, the Commissioner must establish the proportion of care provided by a carer primarily on the basis of the number of nights that the child spends with the carer.
 
-<a id="DLM253547"></a>
+(5) If the Commissioner is satisfied, on the basis of evidence provided, that the number of nights spent with a carer is not a true reflection of the proportion of care actually provided by a carer to the child, the Commissioner must establish the proportion of care provided on the basis of the amount of time that the carer is the person responsible for the daily care of the child.
 
-#### 16 Deemed application by beneficiary where child support ceases to be payable under voluntary agreement
+(6) When establishing proportions of care, the Commissioner—
 
-(1) If—
-
-- (a) a voluntary agreement entitles a person who is in receipt of a social security benefit to receive child support; and
-- (b) child support then ceases to be payable under the agreement because—
-  - (i) the agreement expires; or
-  - (ii) [section 50](#DLM254080) commences to apply to the agreement; or
-  - (iii) a notice of election under [section 64](#DLM254311) takes effect,—
-
-the person is deemed to have made a properly made application for formula assessment of child support to the Commissioner that complies with [section 14](#DLM253542).
-
-(2) Every such application shall be deemed—
-
-- (a) to seek payment of child support from the parent liable to pay child support under the agreement; and
-- (b) to be in respect of the same qualifying child or qualifying children as the child or children towards whose support child support was payable under the agreement; and
-- (c) to have been received by the Commissioner on the day on which child support ceased to be payable under the agreement.
-
-<a id="DLM253548"></a>
-
-#### 17 Decision on application
-
-(1) The Commissioner shall accept an application for formula assessment if satisfied that the application is properly made.
-
-(2) The Commissioner may refuse to accept the application if not satisfied that it is properly made.
-
-(3) In determining whether an application is properly made, the Commissioner—
-
-- (a) may act on the basis of the application and the documents accompanying the application and any other information in the Commissioner's possession; and
-- (b) is not required to conduct any enquiries or investigations into the matter.
-
-Child Support (Assessment) Act 1989 s 30 (Aust)
-
-### Commencement of liability to pay child support
-
-<a id="DLM253550"></a>
-
-#### 18 Liability arises on acceptance of application
-
-If the Commissioner accepts an application for formula assessment of child support in respect of a child,—
-
-- (a) child support is payable under a formula assessment in respect of the child; and
-- (b) a parent named in the application as a parent from whom the payment of child support is sought is a person who is liable to make payments of child support in accordance with the assessment; and
-- (c) a person named in the application as an eligible custodian of the child is a person who is entitled to receive payment of child support in relation to the child in accordance with the assessment; and
-- (d) child support commences to be payable from whichever is the later of—
-  - (i) the day on which the application is received by the Commissioner; or
-  - (ii) if the application is refused under [section 17(2)](#DLM253548), the day on which the application is properly made.
-
-Child Support (Assessment) Act 1989 s 31 (Aust)
-
-<a id="DLM253551"></a>
-
-#### 19 Commencement of liability of person declared to be parent after application made
-
-Notwithstanding [section 18](#DLM253550), where the Commissioner is unable to accept an application for formula assessment of child support in respect of a child because at the time the application was made the Commissioner was not satisfied that the person from whom payment of child support is sought is a parent of the child, and subsequently—
-
-- (a) a court declares the person to be a parent of the child; or
-- (b) the person is declared to be a parent of the child by an order made by a court or a public authority in an overseas jurisdiction,—
-
-child support is payable by the person in respect of the child from the day on which the application was received by the Commissioner.
+- (a) must use only whole percentage figures and, for that purpose, must round figures over 50% upwards to the next whole percentage figure, and figures under 50% downwards to the next whole percentage figure; and
+- (b) must assume that every year has 365 days.
 
 <details><summary>Amendment history</summary>
 
-- Section 19(b): amended, on 26 September 2006, by [section 7](../2006/42-child-support-amendment-act-2006.md#DLM380682) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 15: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="DLM253547"></a>
+
+#### 16 Determining care cost percentages
+
+(1) The Commissioner must determine the care cost percentage of each parent and carer of a qualifying child on the basis of the proportion of care that the Commissioner has established, under [section 14](#DLM253542), that each carer provides to the child.
+
+(2) The care cost percentage that applies is the relevant percentage set out in, or determined in accordance with, column 2 of the table in [Schedule 2](#DLM6439599).
+
+<details><summary>Amendment history</summary>
+
+- Section 16: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+### Liable parents and receiving carers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="DLM253548"></a>
+
+#### 17 Determining who are liable parents and receiving carers
+
+(1) The Commissioner must determine the liable parents and receiving carers of each qualifying child, in accordance with this section.
+
+(2) A parent of a qualifying child is a liable parent of that child if the parent's income percentage (as determined under [section 33](#DLM253958)) is greater than or equal to their care cost percentage for that child (as determined under [section 16](#DLM253547)).
+
+(3) A parent of a qualifying child is a receiving carer of the child if the parent's income percentage is less than their care cost percentage for the child.
+
+(3A) Despite subsections (2) and (3), a parent whose income percentage is 100% and whose care cost percentage is also 100% is a receiving carer.
+
+(4) A non-parent carer of a qualifying child is a receiving carer of the child if the carer provides at least 35% of ongoing daily care to the child.
+
+<details><summary>Amendment history</summary>
+
+- Section 17: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+### Commencement of liability to pay child support
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="DLM253550"></a>
+
+#### 18 Effect of being liable parent or receiving carer
+
+(1) A person who the Commissioner determines is a liable parent of a child is liable to make payments of child support in respect of that child, unless the parent's liability is assessed as nil in accordance with [section 31(1)](#DLM253955).
+
+(2) A person who the Commissioner determines is a receiving carer of a child is a person in relation to whom child support payments in respect of the child are payable, unless no child support is payable in accordance with [section 36A(3)](#DLM6438942) or [36C(4)](#DLM6438947).
+
+<details><summary>Amendment history</summary>
+
+- Section 18: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+### Beginning of liability to pay child support under formula assessment
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="DLM253551"></a>
+
+#### 19 When liability to pay child support starts
+
+(1) The liability of a liable parent to pay child support under a formula assessment starts—
+
+- (a) from the day on which the properly completed application for that formula assessment is received by the Commissioner; or
+- (b) if a reassessment results in a person being identified as a liable parent, from the date specified in the reassessment as the effective date.
+
+(2) If a parent becomes liable to pay child support to a person in relation to a child under a formula assessment, any existing liability of that parent to pay child support to the person in relation to that child under any voluntary agreement is suspended between the commencement of liability to pay under the formula assessment and the end of that liability.
+
+(3) If the Commissioner receives an application for a formula assessment that names a person as a parent of a qualifying child (**person P**), but person P is not at that time a parent of the child within the meaning of [section 7](#DLM253518), then, if the application is otherwise properly completed, liability by person P to pay child support in respect of the child starts from the day on which the application was received if—
+
+- (a) a court later declares person P to be the parent of the child, or person P is later declared to be a parent of the child by an order made by a court or a public authority in an overseas jurisdiction; and
+- (b) the Commissioner determines under this Part that person P is a liable parent of the child.
+
+<details><summary>Amendment history</summary>
+
+- Section 19: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -655,132 +824,136 @@ child support is payable by the person in respect of the child from the day on w
 
 #### 20 Suspension of voluntary agreements
 
-Where—
+<details><summary>Amendment history</summary>
 
-- (a) a custodian of a child and a liable parent have entered into an agreement providing for the payment of money towards the support of the child; and
-- (b) the liable parent becomes liable to pay child support under a formula assessment to the custodian in respect of the child,—
+- Section 20: repealed, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
 
-the liability of the liable parent to pay money towards the support of the child under the agreement shall be suspended for such time as child support is payable under the formula assessment.
+</details>
+
+*\[Repealed\]*
 
 ### Procedure after acceptance or refusal of application for formula assessment
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
 
 <a id="DLM253555"></a>
 
 #### 21 Duty to give notice of decision to unsuccessful applicant
 
-(1) If the Commissioner refuses to accept an application for formula assessment of child support, the Commissioner shall immediately—
-
-- (a) notify the applicant in writing of that decision; and
-- (b) if the applicant is a social security beneficiary, give a copy of that notification to the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
-
-(2) The notice must include, or be accompanied by, a statement that specifically draws the attention of the applicant to the right to object under [section 90](#DLM255121) to the decision of the Commissioner if he or she is aggrieved by the decision not to accept the application.
-
-(3) A contravention of subsection (2) in relation to a decision does not affect the validity of the decision.
-
-Child Support (Assessment) Act 1989 s 33 (Aust)
-
 <details><summary>Amendment history</summary>
 
-- Section 21(1)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 21: repealed, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM253557"></a>
 
 #### 22 Duty to give notice of decision to custodian
 
-(1) If the Commissioner accepts an application for formula assessment of child support, the Commissioner shall immediately notify the eligible custodian, in writing, of that decision.
+<details><summary>Amendment history</summary>
 
-(2) A contravention of subsection (1) in relation to a decision does not affect the validity of the decision.
+- Section 22: repealed, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM253558"></a>
 
 #### 23 Duty to give notice to person from whom child support sought
 
-(1) If the Commissioner accepts an application for formula assessment of child support, the Commissioner shall immediately notify the person from whom the application sought payment of child support, in writing, of that decision.
+<details><summary>Amendment history</summary>
 
-(2) The notice must—
+- Section 23: repealed, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
 
-- (a) specify the following matters:
-  - (i) the name and date of birth of each child in respect of whom the application sought payment of child support; and
-  - (ii) the name of the eligible custodian of that child or, as the case may be, those children; and
-- (b) include, or be accompanied by, a statement that specifically draws the attention of that person to the right to object under [section 90](#DLM255121) to the decision of the Commissioner if he or she is aggrieved by the decision to accept the application.
+</details>
 
-(3) A contravention of subsection (2) in relation to a decision does not affect the validity of the decision.
+*\[Repealed\]*
 
 <a id="DLM253559"></a>
 
 #### 24 Duty to make assessment
 
-(1) The Commissioner shall—
+<details><summary>Amendment history</summary>
 
-- (a) as soon as practicable after the acceptance of a properly made application,—
-  - (i) assess the annual rate of child support payable by the liable parent in relation to that child support year; and
-  - (ii) where the application was made in the previous child support year, make such an assessment in relation to the previous child support year; and
-- (b) before, or as soon as practicable after, the start of each later child support year in which child support continues to be payable in respect of that application, assess the annual rate of child support payable by the liable parent in relation to that child support year.
+- Section 24: repealed, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
 
-(2) Every assessment shall be made in accordance with [Parts 2](#DLM253567) and [5](#DLM254330).
+</details>
+
+*\[Repealed\]*
 
 ### Termination of liability to pay child support under formula assessment
 
 <a id="DLM253561"></a>
 
-#### 25 When child support ceases to be payable
+#### 25 When liability to pay child support ceases
 
-(1) A parent shall cease to be liable to pay child support in respect of a child under a formula assessment from whichever is the earliest of the following days:
+(1) A liable parent ceases to be liable to pay child support in respect of a qualifying child under a formula assessment on the day before the date on which the child—
 
-- (a) the day before the day on which the child—
-  - (i) turns 19 years; or
-  - (ii) is adopted; or
-  - (iii) enters a marriage, civil union or de facto relationship; or
-  - (iv) becomes financially independent; or
-  - (v) becomes a person who is neither a New Zealand citizen nor a person who is ordinarily resident in New Zealand; or
-  - (vi) dies:
-- (b) the day before the day on which the liable parent—
-  - (i) becomes the sole provider of ongoing daily care for the child; or
-  - (ii) becomes a person who is none of the following:
-    - (A) a New Zealand citizen:
-    - (B) a person who is ordinarily resident in New Zealand:
-    - (C) a person who is ordinarily resident in a country with which New Zealand has entered into a reciprocal agreement for the enforcement of child support; or
-  - (iii) becomes a person from whom child support may not be sought in respect of the child by reason of [section 6(2)](#DLM253517); or
-  - (iv) dies:
-- (c) in a case where the eligible custodian dies,—
-  - (i) if no new application for formula assessment of child support in respect of the child is properly made within 28 days after the date of death, the 28th day after the date of death:
-  - (ii) if such a new application is properly made, the day before the day from which the formula assessment in relation to the new application commences to apply:
-- (d) the day before the day on which the eligible custodian—
-  - (i) ceases to be the sole or principal provider of ongoing daily care for the child or ceases to share ongoing daily care of the child substantially equally with another person; or
-  - (ii) starts to live, or resumes living, with the person from whom payment of child support is required in a marriage, civil union or de facto relationship:
-- (e) in any case to which [section 8(3)](#DLM253527) of this Act applies, the day before the day that the eligible custodian ceases to be under a duty to make payment under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Children, Young Persons, and Their Families Act 1989 in respect of the child:
-- (f) the day specified in a notice of election to end the liability of the liable parent that is given by the eligible custodian under [section 27](#DLM253566):
-- (g) in a case where a voluntary agreement made in relation to the child between the liable parent and the eligible custodian has been accepted by the Commissioner, the day before the day on which that voluntary agreement first applies in accordance with [section 59](#DLM254096).
+- (a) ceases to be a qualifying child; or
+- (b) is adopted; or
+- (c) dies.
 
-(2) Nothing in paragraph (f) of subsection (1) shall apply in respect of any liability to pay child support to an eligible custodian who is in receipt of a social security benefit.
+(2) A liable parent ceases to be liable to pay child support under a formula assessment on the day the parent ceases to be a liable parent under [section 17](#DLM253548), or on the day before the date on which the parent—
+
+- (a) becomes a person who is none of the following:
+  - (i) a New Zealand citizen:
+  - (ii) a person who is ordinarily resident in New Zealand:
+  - (iii) a person who is ordinarily resident in a country with which New Zealand has entered into a reciprocal agreement for the enforcement of child support; or
+- (b) becomes a person from whom child support may not be sought in respect of the child by reason of [section 6(2)](#DLM253517); or
+- (c) dies.
+
+(3) A liable parent ceases to be liable to pay child support in respect of a particular receiving carer of a qualifying child under a formula assessment on the earliest of the following:
+
+- (a) if the receiving carer dies, on the earlier of the following:
+  - (i) the 28th day after the date of death:
+  - (ii) the day before the date on which a properly completed application for formula assessment is received by the Commissioner from a carer in place of the carer who has died:
+- (b) the day before the date on which the receiving carer ceases to provide at least 35% of ongoing daily care to the child:
+- (c) the day before the date on which the receiving carer starts to live, or resumes living, with the liable parent of the child in a marriage, civil union, or de facto relationship:
+- (d) in any case to which [section 8(2)](#DLM253527) applies, the day before the date on which the carer ceases to be under a duty to make payments under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Children, Young Persons, and Their Families Act 1989 in respect of the child:
+- (e) the day specified in a notice of election, given under [section 27](#DLM253566), to end the liability of the liable parent to the carer (except that this paragraph does not apply in respect of any carer who is in receipt of a social security benefit):
+- (f) in a case where a voluntary agreement made in relation to the child between the liable parent and the carer is accepted by the Commissioner, the day before the date on which that voluntary agreement first applies, in accordance with [section 59](#DLM254096).
 
 <details><summary>Amendment history</summary>
 
-- Section 25(1)(a)(iii): substituted, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 25(1)(d)(ii): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 25: replaced, on 1 April 2015, by [section 11](../2013/12-child-support-amendment-act-2013.md#DLM4071778) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 <a id="DLM253564"></a>
 
-#### 26 Miscellaneous provisions relating to death of custodian
+#### 26 Miscellaneous provisions relating to death of carer
 
-(1) Where child support continues to be payable in terms of [section 25(1)(c)(i)](#DLM253561) until the 28th day after the date of death of the eligible custodian, child support payments held by the Commissioner relating to the period commencing on the day following the date of death and ending with the day on which the child support payments cease shall be refunded to the liable parent.
+(1) Where child support continues to be payable in terms of [section 25(3)(a)(i)](#DLM253561) until the 28th day after the date of death of the receiving carer, child support payments held by the Commissioner relating to the period commencing on the day following the date of death and ending with the day on which the child support payments cease shall be refunded to the liable parent.
 
-(2) Where child support continues to be payable in terms of [section 25(1)(c)(ii)](#DLM253561) until the day on which a formula assessment in relation to a new application commences to apply, this Act shall apply as if—
+(2) Where child support continues to be payable in terms of [section 25(3)(a)(ii)](#DLM253561) until the day on which a formula assessment in relation to a new application commences to apply, this Act shall apply as if—
 
-- (a) the eligible custodian in relation to the new application was the eligible custodian from the day following the date of death of the previous eligible custodian; and
-- (b) the new application was received on the day following the date of death of the previous eligible custodian.
+- (a) the receiving carer in relation to the new application was the receiving carer from the day following the date of death of the previous receiving carer; and
+- (b) the new application was received on the day following the date of death of the previous receiving carer.
+
+<details><summary>Amendment history</summary>
+
+- Section 26 heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 26(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 26(2): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 26(2)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 26(2)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
 
 ### Election to end formula assessment
 
 <a id="DLM253566"></a>
 
-#### 27 Election by eligible custodian to end formula assessment
+#### 27 Election by receiving carer to end formula assessment
 
-(1) An eligible custodian who is not in receipt of a social security benefit may, by written notice given to the Commissioner, elect that the liability of a liable parent to pay child support in respect of a child under a formula assessment is to end from a specified future date.
+(1) A receiving carer who is not in receipt of a social security benefit may, by notice to the Commissioner (in any form acceptable to the Commissioner), elect that the liability of every liable parent to pay child support to the receiving carer in respect of a child under a formula assessment is to end from a specified future date.
 
 (2) The notice must be—
 
@@ -791,6 +964,13 @@ Child Support (Assessment) Act 1989 s 33 (Aust)
 (3) A document that accompanies the notice must also be verified as required by the form of notice.
 
 Child Support (Assessment) Act 1989 s 151 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 27 heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 27(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
 
 <a id="DLM253567"></a>
 
@@ -806,300 +986,393 @@ Child Support (Assessment) Act 1989 s 151 (Aust)
 
 (3) If no application for formula assessment of child support is made, or required to be made, or deemed to be made, under this Act, this Part shall not apply.
 
-(4) If a custodian of a child and a liable parent wish child support to be paid at a different rate, they may, subject to this Act, enter into a voluntary agreement.
+(4) If a carer of a child and a liable parent wish child support to be paid at a different rate, they may, subject to this Act, enter into a voluntary agreement.
 
 <details><summary>Amendment history</summary>
 
 - Section 28(2): substituted (with effect on 1 July 1994), on 15 July 1994, by [section 6(1)](../1994/74-child-support-amendment-act-1994.md#DLM332915) of the Child Support Amendment Act 1994 (1994 No 74).
 - Section 28(2): amended, on 26 September 2006, by [section 8](../2006/42-child-support-amendment-act-2006.md#DLM380683) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 28(4): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 <a id="DLM253571"></a>
 
-#### 29 Basic amount of child support payable
+#### 29 Commissioner to assess child support payable under formula assessment
 
-(1) The annual rate of child support payable in relation to a child support year by a liable parent in respect of the child or all of the children for whom child support is payable under a formula assessment by the liable parent shall be the greater of the following amounts:
+(1) As soon as practicable after identifying a liable parent under Part 1, the Commissioner must—
 
-- (a) the minimum annual rate under [section 72(1)(a)](#DLM254334); or
-- (b) the amount calculated in accordance with the following formula:
+- (a) assess the annual amount of child support payable by the liable parent in that child support year in respect of each of his or her qualifying children; and
+- (b) assess the annual rate of child support payable by the liable parent in that child support year in respect of all of his or her qualifying children; and
+- (c) where the application for a formula assessment was made in the previous child support year, make such assessments in relation to the previous child support year.
 
-  (a − b) × c
+(2) Before, or as soon as practicable after, the start of each later child support year in which child support continues, or appears likely to continue, to be payable in respect of any qualifying child of the parent, the Commissioner must make the assessments referred to in subsection (1)(a) and (b) in relation to that later child support year.
 
-  where—
-
-  - (a) is the liable parent's child support income amount for the child support year
-  - (b) is the amount of the living allowance to which the liable parent is entitled for the child support year
-  - (c) is the child support percentage for the liable parent
-
-  and where—
-
-  **child support income amount** means,—
-
-  - (a) in a case where the liable parent's taxable income for the most recent tax year was derived solely from withholding income, the taxable income derived by the liable parent in the most recent tax year; or
-  - (b) in the case of any other liable parent, the taxable income derived by the liable parent in the tax year immediately preceding the most recent tax year, inflated by the inflation percentage for the child support year,—
-
-  or, if less, an amount equal to 2.5 times the yearly equivalent of the relevant average weekly earnings amount for the most recent tax year
-
-  **child support percentage** means a percentage, differing with the number of children in respect of whom the person is a liable parent, and in respect of whom child support under a formula assessment is sought, as follows:
-
-  |  |  |
-  | --- | --- |
-  | - (i) 1 child | 18% |
-  | - (ii) 2 children | 24% |
-  | - (iii) 3 children | 27% |
-  | - (iv) 4 or more children | 30% |
-
-  **inflation percentage**, in relation to a child support year, means the movement in the all groups index number of the New Zealand Consumer Price Index during the 12-month period that ends with 31 December before the start of that child support year
-
-  **living allowance** has the meaning set out in [section 30](#DLM253914)
-
-  **relevant average weekly earnings amount**, in relation to the most recent tax year, means the ordinary time average weekly earnings (for males and females combined), as at mid-February in the tax year immediately preceding the most recent tax year, as published by Statistics New Zealand
-
-  **tax year** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
-
-  **taxable income** has the meaning provided in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 and—
-
-  - (a) if a liable parent's taxable income for a tax year has not been assessed and no income statement has been issued, the taxable income for the income year may be determined on the basis of the income and any other particulars known to the Commissioner; and
-  - (b) the taxable income of a liable parent who receives an income statement in respect of a tax year for which taxable income has not been assessed is the amount of taxable income shown on the income statement
-
-  **yearly equivalent of the relevant average weekly earnings amount**, in relation to a child support year, means 52 times the relevant average weekly earnings amount in relation to the child support year.
-
-(2) This section shall apply except to the extent otherwise provided in [section 32](#DLM253957) or [section 33](#DLM253958) or [section 34](#DLM253961) or [section 35](#DLM253965) or [section 36](#DLM253973).
+(3) Every assessment must be done in accordance with this Part and Part 5.
 
 <details><summary>Amendment history</summary>
 
-- Section 29(1)(a): substituted, on 7 November 2001, by [section 5(2)](../2001/90-child-support-amendment-act-2001.md#DLM119913) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 29(1)(b) **child support income amount**: substituted, on 24 July 1999, by [section 4(1)](../1999/81-child-support-amendment-act-1999.md#DLM31226) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 29(1)(b) **child support income amount**: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 29(1)(b) **child support income amount**: amended, on 7 November 2001, by [section 4(1)](../2001/90-child-support-amendment-act-2001.md#DLM119912) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 29(1)(b) **child support income amount** paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 29(1)(b) **child support income amount** paragraph (a): amended (with effect on 1 April 2001), on 7 November 2001, by [section 3(2)](../2001/90-child-support-amendment-act-2001.md#DLM119907) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 29(1)(b) **child support income amount** paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 29(1)(b) **income year**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 29(1)(b) **inflation percentage**: substituted, on 24 July 1999, by [section 4(2)](../1999/81-child-support-amendment-act-1999.md#DLM31226) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 29(1)(b) **inflation percentage**: amended, on 7 November 2001, by [section 4(2)](../2001/90-child-support-amendment-act-2001.md#DLM119912) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 29(1)(b) **last relevant income year**: repealed, on 24 July 1999, by [section 4(3)](../1999/81-child-support-amendment-act-1999.md#DLM31226) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 29(1)(b) **relevant average weekly earnings amount**: substituted, on 24 July 1999, by [section 4(4)](../1999/81-child-support-amendment-act-1999.md#DLM31226) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 29(1)(b) **relevant average weekly earnings amount**: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 29(1)(b) **relevant average weekly earnings amount**: amended, on 15 December 1994, pursuant to [section 2(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) of the Statistics Amendment Act 1994 (1994 No 159).
-- Section 29(1)(b) **tax year**: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 29(1)(b) **tax year**: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 29(1)(b) **taxable income**: substituted, on 7 October 1998, by [section 2(1)](../1998/103-child-support-amendment-act-1998.md#DLM433085) of the Child Support Amendment Act 1998 (1998 No 103).
-- Section 29(1)(b) **taxable income**: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 29(1)(b) **taxable income** paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 29(1)(b) **taxable income** paragraph (a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 258(1)(a)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116874) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 29(1)(b) **taxable income** paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 29(1)(b) **taxable income** paragraph (b): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 258(1)(b)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116874) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 29: replaced, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 <a id="DLM253914"></a>
 
-#### 30 Meaning of term living allowance
+#### 30 Formula for assessing annual amount of child support
 
-(1) For the purposes of this Act, the term **living allowance** shall have the meaning provided in subsections (2) to (4).
+(1) The formula for assessing the annual amount of child support payable under a formula assessment by a liable parent in a child support year in respect of a qualifying child is the parent's income percentage minus the parent's care cost percentage, multiplied by the child expenditure amount for the child. This formula can be expressed as—
 
-(2) A liable parent who—
+(i% − c%) × p
 
-- (a) is not living with another person in a marriage, civil union or de facto relationship; and
-- (b) has no dependent children—
+where—
 
-shall be entitled to a living allowance for the child support year of an amount equal to the gross single rate of supported living payment in force on 1 January in the immediately preceding child support year.
+*i%* is the liable parent's income percentage determined under [section 33](#DLM253958)
 
-(3) A liable parent who—
+*c%* is the liable parent's care cost percentage determined under [section 16](#DLM253547)
 
-- (a) is living with another person in a marriage, civil union or de facto relationship; and
-- (b) has no dependent children—
+*p* is the child expenditure amount for a qualifying child.
 
-shall be entitled to a living allowance for the child support year of an amount equal to the gross couple rate of jobseeker support in force on 1 January in the immediately preceding child support year.
+(2) The **child expenditure amount** for a qualifying child in a child support year is—
 
-(4) A liable parent who has 1 or more dependent children is entitled to a living allowance for the child support year of an amount equal to the aggregate of—
+e ÷ n
 
-- (a) an amount equal to the gross couple rate of supported living payment in force on 1 January in the immediately preceding child support year; and
-- (b) in relation to not more than the eldest 4 such children, the sum of the amounts provided in subsection (4A) or in subsection (4B) (as the case may be).
+where—
 
-(4A) For the child support year commencing on 1 April 2005, the living allowance allowed under subsection (4) is $2,444 in respect of each dependent child.
+*e* is the amount, determined in accordance with the child expenditure table applying to that child support year, that applies to the parent in respect of the child on the basis of—<br>- (a) the combined child support income amounts of both parents of the child; and<br>- (b) the number of children in the child's child support group; and<br>- (c) the age group of those children
 
-(4B) For the child support years commencing on and after 1 April 2007, the living allowance allowed under subsection (4) in respect of each dependent child is the living allowance allowed in respect of each dependent child for the immediately preceding child support year, inflated by the inflation percentage (as defined in [section 29(1)](#DLM253571)) for the child support year in relation to which the living allowance is being calculated.
-
-(5) For the purposes of this Part, unless the context otherwise requires,—
-
-**dependent child**, in relation to any person, means a child—
-
-- (a) who is maintained as a member of that person's family; and
-- (b) in respect of whom the person either is the sole or principal provider of ongoing daily care for the child or shares ongoing daily care of the child substantially equally with another person; and
-- (c) *\[Repealed\]*
-- (d) who is not financially independent; and
-- (e) who is under 19 years of age; and
-- (f) who is not living with another person in a marriage, civil union or de facto relationship
-
-**gross couple rate of jobseeker support**, in relation to any child support year, means the rate specified in clause (1)(e) of Schedule 9 of the Social Security Act 1964 and before any diminution based on income, in force on 1 January in the immediately preceding child support year, increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net, rate (as determined in accordance with [section RD 11(3)](../2007/97-income-tax-act-2007.md#DLM1519963) of the Income Tax Act 2007)
-
-**gross couple rate of supported living payment**, in relation to any child support year, means the rate (as specified in clause 1(f) of [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 and before any diminution based on income) of supported living payment in force on 1 January in the immediately preceding child support year, increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net, rate (as determined in accordance with [section RD 11(3)](../2007/97-income-tax-act-2007.md#DLM1519963) of the Income Tax Act 2007)
-
-**gross single rate of supported living payment**, in relation to any child support year, means the rate (as specified in clause 1(b) of Schedule 6 of the Social Security Act 1964 and before any diminution based on income) of supported living payment in force on 1 January in the immediately preceding child support year, increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net rate (as determined in accordance with [section RD 11(3)](../2007/97-income-tax-act-2007.md#DLM1519963) of the Income Tax Act 2007).
+*n* is the number of children in the same child support group as the child.
 
 <details><summary>Amendment history</summary>
 
-- Section 30(2): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 30(2)(a): substituted, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 30(3): amended, on 15 July 2013, by [section 65(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 30(3): amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 30(3)(a): substituted, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 30(4): substituted, on 4 June 2004 (applying in respect of 2005–06 and subsequent child support years), by [section 22(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299805) of the Taxation (Working for Families) Act 2004 (2004 No 52).
-- Section 30(4)(a): amended, on 15 July 2013, by [section 65(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 30(4)(a): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 30(4)(b): amended, on 1 April 2006, by [section 3(1)](../2005/93-child-support-amendment-act-no-2-2005.md#DLM361135) of the Child Support Amendment Act (No 2) 2005 (2005 No 93).
-- Section 30(4A): inserted, on 4 June 2004 (applying in respect of 2005–06 and subsequent child support years), by [section 22(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299805) of the Taxation (Working for Families) Act 2004 (2004 No 52).
-- Section 30(4B): substituted, on 26 September 2006, by [section 9(1)](../2006/42-child-support-amendment-act-2006.md#DLM380684) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 30(5) **dependent child** paragraph (c): repealed, on 13 March 1992, by section 2(1) of the Child Support Amendment Act 1992 (1992 No 7).
-- Section 30(5) **dependent child** paragraph (f): substituted, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 30(5) **gross couple rate of jobseeker support**: amended, on 15 July 2013, by [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 30(5) **gross couple rate of jobseeker support**: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 30(5) **gross couple rate of jobseeker support**: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 30(5) **gross couple rate of jobseeker support**: amended, on 1 April 2006, by [section 3(6)](../2005/93-child-support-amendment-act-no-2-2005.md#DLM361135) of the Child Support Amendment Act (No 2) 2005 (2005 No 93).
-- Section 30(5) **gross couple rate of supported living payment**: amended, on 15 July 2013, by [section 65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 30(5) **gross couple rate of supported living payment**: amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 30(5) **gross couple rate of supported living payment**: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 30(5) **gross single rate of supported living payment**: amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 30(5) **gross single rate of supported living payment**: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 30: replaced, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 <a id="DLM253955"></a>
 
-#### 31 Changes of circumstances that determine amount of living allowance
+#### 31 Annual amount of child support payable by liable parent
 
-(1) Where, at any time during any child support year,—
+(1) The annual amount of child support payable under a formula assessment by a liable parent in respect of a qualifying child is nil, and [section 32](#DLM253957) does not apply, if—
 
-- (a) a change of circumstances occurs that gives rise to an increase in the amount of the living allowance of any liable parent; and
-- (b) the liable parent fails to notify the Commissioner of that change within 28 days immediately succeeding the change of circumstances,—
+- (a) the liable parent provides more than 65% of ongoing daily care to the child; or
+- (b) the liable parent provides at least 28% of ongoing daily care to the child and the liable parent's income percentage is equal to their care cost percentage; or
+- (c) no receiving carer provides at least 35% of ongoing daily care to the child.
 
-the change shall be deemed not to have occurred until the day on which the person notifies the Commissioner thereof.
+(2) Where subsection (1) does not apply, the annual amount of child support payable under a formula assessment by a liable parent in a child support year in respect of a qualifying child is as follows:
 
-(2) For the purposes of subsection (1), a liable parent is to be regarded as having notified the Commissioner of a change of circumstances on the day on which the following information is received by the Commissioner from the liable parent:
+- (a) the amount determined in accordance with the formula set out in [section 30(1)](#DLM253914), unless paragraph (b) or (c) applies:
+- (b) for a liable parent to whom [section 36](#DLM253973) applies but [section 36A](#DLM6438942) does not,—
+  - (i) the amount determined in accordance with the formula set out in [section 30(1)](#DLM253914); or
+  - (ii) the amount determined under the multi-group cap (referred to in subsection (3)) applying to the child, but only if it is less than the amount referred to in subparagraph (i):
+- (c) for a parent to whom [section 36A](#DLM6438942) applies (whether or not [section 36](#DLM253973) also applies),—
+  - (i) the amount determined in accordance with the formula set out in [section 30(1)](#DLM253914); or
+  - (ii) if the multi-group cap applies, the amount determined under the multi-group cap applying to the child, but only if it is less than the amount referred to in subparagraph (i); or
+  - (iii) the amount payable in respect of a receiving carer under [section 36A](#DLM6438942), but only if it is less than each of the amounts referred to in subparagraph (i) or (ii).
 
-- (a) written notification of the change; and
-- (b) a copy of such documentation as is required by the Commissioner to support the notification.
+(3) The **multi-group cap** for a child is the amount determined as follows:
 
-### Modifications to basic formula in certain circumstances
-
-<a id="DLM253957"></a>
-
-#### 32 Position where parent liable to 2 custodians in respect of 1 child
-
-Where—
-
-- (a) a parent has 1 qualifying child; and
-- (b) 2 eligible custodians share ongoing daily care of the child substantially equally with each other; and
-- (c) the parent is liable to pay child support to both custodians,—
-
-the annual rate of child support payable to each qualifying custodian shall be 50% of the amount calculated in accordance with [section 29](#DLM253571).
-
-<a id="DLM253958"></a>
-
-#### 33 Position where parent liable to 2 or more custodians in respect of 2 or more children
-
-Where—
-
-- (a) a parent has 2 or more qualifying children; and
-- (b) 2 or more eligible custodians have the ongoing daily care of any 1 or more of the children; and
-- (c) the parent is liable to pay child support to both or all of the custodians under a formula assessment,—
-
-the annual rate of child support payable by the liable parent in relation to any one of those eligible custodians under a formula assessment shall be the amount calculated in accordance with [section 29](#DLM253571) multiplied by the factor calculated using the following formula:
-
-![Image](142-child-support-act-1991/childs33.jpg)
+(100% − c%) × m
 
 where—
 
-- (n) is the number of children for whom child support is payable by the liable parent under a formula assessment in relation to that eligible custodian (with the number attributable to each shared custody child of the liable parent and the eligible custodian taken to be 0.5); and
-- (t) is the number of children for whom child support is payable by the liable parent under a formula assessment in relation to all of the eligible custodians (with the number attributed to each shared custody child of the liable parent and any of those eligible custodians taken to be 0.5).
+*c%* is the parent's care cost percentage in relation to the child
 
-<a id="DLM253961"></a>
+*m* is the multi-group cost of the child, as determined under [section 36(4)](#DLM253973).
 
-#### 34 Position where custody of 2 or more children is split between 2 liable parents
-
-(1) This section applies if—
-
-- (a) a parent (the **relevant liable parent**) is liable to pay child support to another parent under a formula assessment; and
-- (b) the relevant liable parent has 2 or more qualifying children; and
-- (c) the relevant liable parent has the ongoing daily care of any 1 or more of the children; and
-- (d) another parent has the ongoing daily care of the other child or children; and
-- (e) the relevant liable parent is not in receipt of a social security benefit.
-
-(2) If this section applies, the annual rate of child support payable by the relevant liable parent to the other parent must be reduced (but not below zero) by the annual rate of child support that would (apart from this section) be payable by the other parent.
+(4) The purpose of the multi-group cap is to avoid liable parents paying more in child support than they would pay if all the children for whom they are liable to pay child support were living together.
 
 <details><summary>Amendment history</summary>
 
-- Section 34: substituted, on 1 November 2006, by [section 10](../2006/42-child-support-amendment-act-2006.md#DLM380685) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 31: replaced, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+### Modifications to basic formula in certain circumstances
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="DLM253957"></a>
+
+#### 32 Minimum annual rate of child support
+
+If, after assessing the annual amount of child support payable by a liable parent in respect of each of his or her qualifying children, the Commissioner determines that the total amount payable by the parent is less than the minimum annual rate referred to in [section 72(1)(a)](#DLM254334), the Commissioner must, despite [sections 30](#DLM253914) and [31(2)](#DLM253955),—
+
+- (a) assess the parent's annual rate of child support as the minimum annual rate referred to in [section 72(1)(a)](#DLM254334); and
+- (b) determine the proportion of that minimum annual rate of child support that is payable in respect of each receiving carer, on the basis of the number of qualifying children of the liable parent that each carer provides care for.
+
+<details><summary>Amendment history</summary>
+
+- Section 32: replaced, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+### Determining income percentages
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="DLM253958"></a>
+
+#### 33 Income percentage
+
+A parent's **income percentage**, in relation to a qualifying child, is the percentage figure derived by dividing the person's child support income amount (as determined under [section 34](#DLM253961)) by the sum of the child support income amounts, in relation to that child, of all the parents of the child.
+
+<details><summary>Amendment history</summary>
+
+- Section 33: replaced, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="DLM253961"></a>
+
+#### 34 Child support income amount
+
+(1) A parent's **child support income amount** for a child support year in relation to a child is the person's adjusted taxable income (determined under [section 35](#DLM253965)) for the relevant tax year minus each of the following:
+
+- (a) the person's living allowance (as determined under [section 35A](#DLM6438917)) for the child support year:
+- (b) the sum of any dependent child allowances to which the person is entitled under [section 35B](#DLM6438927) for the child support year:
+- (c) any multi-group allowance that relates to the child and to which the person is entitled under [section 36](#DLM253973) for the child support year.
+
+(2) If the result of the calculation in subsection (1) is zero or less, the parent's child support income amount must be treated as being nil.
+
+(3) If the adjusted taxable income of a parent of a qualifying child cannot reasonably be ascertained, or cannot be applied by the Commissioner, the parent's child support income amount is to be treated as being,—
+
+- (a) if there is 1 parent whose adjusted taxable income is known, the same as that parent's child support income amount; and
+- (b) if there is more than 1 parent whose adjusted taxable income is known, the average of those parents' child support income amounts.
+
+<details><summary>Amendment history</summary>
+
+- Section 34: replaced, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 <a id="DLM253965"></a>
 
-#### 35 Position where liable parent shares custody of child
+#### 35 Adjusted taxable income
 
-(1) This section applies if—
+(1) A person's **adjusted taxable income** for a child support year is the person's taxable income for the relevant tax year adjusted by the adjustments (if any) that would be made to the person's taxable income to determine the person's family scheme income under [subpart MB](../2007/97-income-tax-act-2007.md#DLM1518453) of the Income Tax Act 2007, except that the following are not to be treated as being part of the person's family scheme income for this purpose:
 
-- (a) a parent (the **relevant liable parent**) is liable to pay child support to another person under a formula assessment; and
-- (b) the relevant liable parent has 1 or more qualifying children; and
-- (c) the relevant liable parent shares the ongoing daily care of 1 or more of the children substantially equally with the other person.
+- (a) income that is exempt income under [section CW 32](../2007/97-income-tax-act-2007.md#DLM1513238) of the Income Tax Act 2007 (child support and spousal maintenance):
+- (b) income referred to in [section MB 11](../2007/97-income-tax-act-2007.md#DLM3661995) of the Income Tax Act 2007 (income derived by dependent children):
+- (c) income referred to in [section MB 12](../2007/97-income-tax-act-2007.md#DLM3661997) of the Income Tax Act 2007 (non-residents' foreign-sourced income of the person's spouse or partner).
 
-(2) In every case where this section applies, the annual rate of child support payable by the relevant liable parent shall be calculated under [section 29](#DLM253571) as if in determining the child support percentage for the parent, every child to whom paragraph (c) of subsection (1) applies were treated as 0.5 children, and the percentage differed with the number of children in respect of whom the person is a relevant liable parent as follows:
+(2) However, for the purposes of an assessment of child support for the child support year commencing 1 April 2015 only, the adjustments referred to in subsection (1) must not be applied to a person's taxable income.
 
-|  |  |
-| --- | --- |
-| - (a) 0.5 child | 12%: |
-| - (b) 1 child | 18%: |
-| - (c) 1.5 children | 21%: |
-| - (d) 2 children | 24%: |
-| - (e) 2.5 children | 25.5%: |
-| - (f) 3 children | 27%: |
-| - (g) 3.5 children | 28.5%: |
-| - (h) 4 or more children | 30%. |
+(3) A person's taxable income must be taken to be their income from employment for the calendar year immediately preceding the start of the child support year if, in the most recent tax year,—
 
-(3) In a case in which the relevant liable parent is not in receipt of a social security benefit and the other person is also a liable parent of the child or children, the annual rate of child support must be reduced (but not below zero) by the annual rate of child support that would (apart from this subsection) be payable by the other.
+- (a) the person's taxable income was derived solely from withholding income; and
+- (b) no adjustments of the sort referred to in subsection (1) are made.
 
-(4) The annual rate of child support payable by a person to whom both this section and [section 34](#DLM253961) apply must be calculated in accordance with this section.
+(4) If subsection (3) does not apply, a person's taxable income for a child support year must be taken to be their taxable income in the tax year immediately preceding the most recent tax year, inflated by the inflation percentage for the child support year.
 
-(5) *\[Repealed\]*
+(5) The adjustments under subsection (1) that must be applied are those that applied in the tax year immediately preceding the most recent tax year.
+
+(6) If a person's taxable income for a tax year has not been assessed, the Commissioner must determine the person's taxable income,—
+
+- (a) if an income statement has been issued, on that basis; and
+- (b) in any other case, on the basis of the income and any other particulars known to the Commissioner.
+
+(7) Subsections (3) to (6) are subject to [sections 38 to 39A](#DLM253981).
 
 <details><summary>Amendment history</summary>
 
-- Section 35: substituted, on 15 July 1994, by [section 3](../1994/74-child-support-amendment-act-1994.md#DLM332912) of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 35(1): substituted, on 1 November 2006, by [section 11(1)](../2006/42-child-support-amendment-act-2006.md#DLM380688) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 35(2): amended, on 1 November 2006, by [section 11(2)](../2006/42-child-support-amendment-act-2006.md#DLM380688) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 35(2): amended, on 1 November 2006, by [section 11(3)](../2006/42-child-support-amendment-act-2006.md#DLM380688) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 35(3): substituted, on 1 November 2006, by [section 11(4)](../2006/42-child-support-amendment-act-2006.md#DLM380688) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 35(4): substituted, on 1 November 2006, by [section 11(4)](../2006/42-child-support-amendment-act-2006.md#DLM380688) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 35(5): repealed, on 1 November 2006, by [section 11(4)](../2006/42-child-support-amendment-act-2006.md#DLM380688) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 35: replaced, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="DLM6438917"></a>
+
+#### 35A Living allowance
+
+(1) A parent's **living allowance** in a child support year is the appropriate amount referred to in subsection (2)—
+
+- (a) increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net, rate (as determined in accordance with [section RD 11(3)](../2007/97-income-tax-act-2007.md#DLM1519963) of the Income Tax Act 2007); and
+- (b) annualised.
+
+(2) The amount of living allowance is as follows:
+
+- (a) for every person other than a person identified in paragraph (b) or (c), the amount specified in [Schedule 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 as the amount of domestic purposes benefit payable to a beneficiary with 1 or more dependent children:
+- (b) for a person who has been granted a domestic purposes benefit at the rate payable to a single beneficiary with 1 or more dependent children, under [section 27G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (domestic purposes benefit for care at home of the sick or infirm), the amount specified in [Schedule 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act for that benefit type:
+- (c) for a person who has been granted an invalid's benefit at the rate payable to a single beneficiary with 1 or more dependent children, under section 40 of the Social Security Act 1964, the amount specified in [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act for that benefit type.
+
+(3) The version of the appropriate schedule of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) that applies in a child support year is the version in force on 1 January in the immediately preceding child support year.
+
+(4) The Commissioner must ensure that notice of the applicable living allowances under this section that apply to the current and (if applicable) the previous child support year is available at all reasonable times on an Internet site maintained by or on behalf of the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Section 35A: inserted, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="DLM6438927"></a>
+
+#### 35B Dependent child allowance
+
+(1) For the purpose of calculating a parent's child support income amount under [section 34](#DLM253961) in a child support year, a parent is entitled to a dependent child allowance in respect of each of his or her dependent children.
+
+(2) The amount of a parent's dependent child allowance, in relation to each dependent child, is—
+
+c% × e ÷ n
+
+where—
+
+*c%* is the care cost percentage of the parent in relation to the dependent child (being the percentage that would be determined under [section 16](#DLM253547) if the child were a qualifying child)
+
+*e* is the amount, determined in accordance with the child expenditure table applying to that child support year, that applies to the parent in respect of the dependent child on the basis of—<br>- (a) the child support income amount of the parent alone, with that amount being treated as the adjusted taxable income of the parent, minus the parent's living allowance; and<br>- (b) the total number of the parent's dependent children; and<br>- (c) the age group of those children
+
+*n* is the total number of the parent's dependent children.
+
+(3) In this section, a person's **dependent child** means a child of whom the person is a parent (within the meaning in [section 7](#DLM253518)) and who—
+
+- (a) is maintained as a member of the parent's family and for whom the parent provides at least 28% of the ongoing daily care; and
+- (b) is not a child in relation to whom any person is a liable parent or receiving carer, or for whom, under the law of another country, any person is required to make payments that are of the same nature as child support; and
+- (c) meets the requirements of [section 5(1)(a) to (c)](#DLM253515) (which describe which children qualify for child support).
+
+<details><summary>Amendment history</summary>
+
+- Section 35B: inserted, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 <a id="DLM253973"></a>
 
-#### 36 Position where parent is liable under both formula assessment and voluntary agreement in respect of different children
+#### 36 Multi-group allowance
 
-Where—
+(1) This section applies to a parent who has more than 1 child support group.
 
-- (a) a parent is liable to pay child support in respect of 1 or more children under a formula assessment; and
-- (b) the parent is also liable to pay child support in respect of another child or other children under a voluntary agreement,—
+(2) For the purpose of calculating a parent's child support income amount in relation to a particular child (**child C**) in a child support year, a parent to whom this section applies is entitled to a multi-group allowance in relation to child C.
 
-the annual rate of child support payable by the liable parent under a formula assessment shall be calculated as if—
+(3) The multi-group allowance in relation to child C is the sum of the multi-group costs of each child (**child D**) of the parent who is not in the same child support group as child C.
 
-- (c) the formula set out in [section 29](#DLM253571) were replaced by the following formula:
+(4) The multi-group cost of child D is—
 
-  ![Image](142-child-support-act-1991/childs36.jpg)
+e ÷ n
 
-  where—
+where—
 
-  - (a) is the liable parent's child support income amount for the child support year
-  - (b) is the amount of the living allowance to which the liable parent is entitled for the child support year
-  - (c) is the child support percentage for the liable parent
-  - (d) is the number of children for whom child support is payable under a formula assessment (with the number attributed to each shared custody child of the liable parent and any eligible custodian in relation to whom child support is payable under a formula assessment taken to be 0.5)
-  - (e) is the number of children for whom child support is payable under this Act under a formula assessment or a qualifying voluntary agreement (with the number attributed to each shared custody child of the liable parent and any eligible custodian taken to be 0.5); and
-- (d) the child support percentage for the parent differed with the number of children for whom child support is payable under this Act under a formula assessment or a qualifying voluntary agreement (with the number of children attributed to each shared custody child of the liable parent and any eligible custodian taken to be 0.5).
+*e* is the amount, determined in accordance with the child expenditure table applying to the relevant child support year, that applies to the parent in respect of child D—<br>- (a) on the basis of the child support income amount of that parent alone, with that amount being treated as the adjusted taxable income of the parent, minus the parent's living allowance and the sum of any dependent child allowances to which the parent is entitled; and<br>- (b) as if—<br>- (i) child D were one of n children; and<br>- (ii) all those children were the same age as child D
+
+*n* is the total number of children of the parent in all the parent's child support groups.
+
+<details><summary>Amendment history</summary>
+
+- Section 36: replaced, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+### Amounts payable in respect of receiving carers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="DLM6438942"></a>
+
+#### 36A Where parent is sole receiving carer
+
+(1) This section applies where, in respect of a qualifying child, there is only 1 receiving carer, and that carer (**person P**) is a parent of the child.
+
+(2) When this section applies, the amount of child support payable in respect of person P is—
+
+- (a) the amount of annual child support that person P would pay if the difference between person P's income percentage and care cost percentage (which, under the formula in [section 30](#DLM253914), is a negative percentage) were a positive percentage; or
+- (b) if the multi-group cap applies, the amount payable under the multi-group cap, but only if it is less than the amount payable under paragraph (a).
+
+(3) However, no child support is payable under subsection (2) in respect of a receiving carer of a qualifying child if the receiving carer provides less than 35% of ongoing daily care to the child.
+
+<details><summary>Amendment history</summary>
+
+- Section 36A: inserted, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="DLM6438944"></a>
+
+#### 36B Where no receiving carers are parents
+
+(1) This section applies if, in respect of a qualifying child, there are 1 or 2 receiving carers, and neither of them is a parent of the child.
+
+(2) If the liable parent is liable to pay child support in respect of just 1 non-parent receiving carer, the amount of child support payable in respect of that carer is the annual amount of child support payable by the liable parent for the child.
+
+(3) If the liable parent is liable to pay child support in respect of 2 non-parent receiving carers, the amount of child support payable in respect of each carer is—
+
+f × c% ÷ g%
+
+where—
+
+*f* is the annual amount of child support payable by the liable parent for the child
+
+*c%* is the care cost percentage of the receiving carer in relation to the child
+
+*g%* is the combined care cost percentages of both the receiving carers of the child, in relation to the child.
+
+<details><summary>Amendment history</summary>
+
+- Section 36B: inserted, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="DLM6438947"></a>
+
+#### 36C Where 1 receiving carer is parent and other is non-parent
+
+(1) This section applies if, in respect of a qualifying child, there are 2 receiving carers, where 1 of them is a parent of the child and the other is a non-parent carer of the child.
+
+(2) The amount of child support payable in respect of the receiving parent (**person P**) is—
+
+- (a) the amount of annual child support that person P would pay if the difference between person P's income percentage and care cost percentage (which, under the formula in [section 30](#DLM253914), is a negative percentage) were a positive percentage; or
+- (b) if the multi-group cap applies, the amount determined by multiplying—
+  - (i) the amount payable in respect of the qualifying child, as determined by the liable parent's multi-group cap; by
+  - (ii) the difference between person P's income percentage and care cost percentage, as if it were a positive percentage.
+
+(3) The amount of child support payable in respect of the non-parent receiving carer is the annual amount of child support payable by the liable parent for the child, minus the amount payable under subsection (2) to person P.
+
+(4) However, no child support is payable under subsection (2) in respect of a receiving carer who is a parent of a qualifying child if the parent provides less than 35% of ongoing daily care to the child.
+
+<details><summary>Amendment history</summary>
+
+- Section 36C: inserted, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+### Expenditure on children
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="DLM6438950"></a>
+
+#### 36D Child expenditure tables
+
+(1) Before the start of a child support year, the Commissioner must approve a child expenditure table for that child support year, based on the expenditure on children table in [Schedule 3](#DLM6440101), that identifies, for the relevant child support year,—
+
+- (a) the amount of the average weekly earnings that applies; and
+- (b) the amount of child support income that is taken to be expended on children, with that amount corresponding to the percentages set out in the expenditure on children table within each income band in the table.
+
+(2) The Commissioner must ensure that the child expenditure table for the current and (if applicable) the previous child support year is available—
+
+- (a) on request to the Inland Revenue Department, in hard copy; and
+- (b) at all reasonable times, on an Internet site maintained by or on behalf of the Inland Revenue Department.
+
+(3) Whenever an income amount is used in relation to the child expenditure table, the income amount must be truncated to whole dollars.
+
+<details><summary>Amendment history</summary>
+
+- Section 36D: inserted, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
 
 ### Provisions relating to taxable income
 
@@ -1134,8 +1407,8 @@ and, where such an amendment is made, the person's taxable income under the rele
 
 (5) Where—
 
-- (a) the Commissioner, applying subsection (1), assesses the annual rate of child support payable by a liable parent; and
-- (b) after the making of the formula assessment, an amendment is made under the Income Tax Act 1976 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) to the relevant assessment of the taxable income of the liable parent for the last relevant income year; and
+- (a) the Commissioner, applying subsection (1), assesses the annual amount of child support payable by a person; and
+- (b) after the making of the formula assessment, an amendment is made under the Income Tax Act 1976 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) to the relevant assessment of the taxable income of any parent for the last relevant income year; and
 - (c) neither subsection (3) nor subsection (4) applies in relation to the amendment,—
 
 then, in subsequently amending the formula assessment other than for the purpose of giving effect to the provisions of [section 39(3)](#DLM254004) of this Act, the amendment made under the Income Tax Act 1976 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) is to be disregarded.
@@ -1161,6 +1434,8 @@ Child Support (Assessment) Act 1989 s 56 (Aust)
 - Section 38(3)(b): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 261(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116877) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 38(4): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 - Section 38(5): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
+- Section 38(5)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 38(5)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 38(5)(b): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 - Section 38(5)(c): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 - Section 38(6)(a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 261(3)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116877) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
@@ -1174,38 +1449,13 @@ Child Support (Assessment) Act 1989 s 56 (Aust)
 
 #### 38A Position where taxable income from withholding income not available for full tax year
 
-(1) This section applies where the Commissioner assesses the annual rate of child support payable under a formula assessment by a liable parent whose taxable income for the first 10 months of the most recent tax year was derived solely from withholding income.
-
-(2) If, at the time of making the assessment, the Commissioner is unable to determine the amount of the liable parent's taxable income for the most recent tax year, then the Commissioner may make a formula assessment on the basis that the liable parent's child support income amount is the lesser of—
-
-- (a) the sum of—
-  - (i) the taxable income derived by the liable parent in the first 10 months of the most recent tax year; and
-  - (ii) an amount that is equal to one-fifth of that taxable income; or
-- (b) an amount equal to 2.5 times the yearly equivalent of the relevant average weekly earnings amount for the most recent tax year.
-
-(3) The Commissioner must, as soon as practicable, amend a formula assessment if—
-
-- (a) the Commissioner applies subsection (2) in making the formula assessment; and
-- (b) the Commissioner subsequently ascertains the liable parent's taxable income for the most recent tax year (whether or not an assessment has been made under the Income Tax Act 1976 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) in respect of that year); and
-- (c) the subsequently ascertained income is more than $500 in excess of, or less than, the figure calculated for the purposes of subsection (2)(a).
-
-(4) An assessment amended under subsection (3) must be amended on the basis that the liable parent's taxable income for the most recent tax year is, and always has been, the subsequently ascertained income.
-
 <details><summary>Amendment history</summary>
 
-- Section 38A: inserted, on 24 July 1999, by [section 6(1)](../1999/81-child-support-amendment-act-1999.md#DLM31234) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 38A heading: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 38A heading: amended (with effect on 1 April 2001), on 7 November 2001, by [section 3(3)](../2001/90-child-support-amendment-act-2001.md#DLM119907) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 38A(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 38A(1): amended (with effect on 1 April 2001), on 7 November 2001, by [section 3(4)](../2001/90-child-support-amendment-act-2001.md#DLM119907) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 38A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 38A(2)(a)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 38A(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 38A(2)(b): amended, on 7 November 2001, by [section 4(3)](../2001/90-child-support-amendment-act-2001.md#DLM119912) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 38A(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 38A(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 38A: repealed, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM254004"></a>
 
@@ -1226,7 +1476,7 @@ Child Support (Assessment) Act 1989 s 56 (Aust)
 
 the Commissioner may, in making a formula assessment, estimate the taxable income derived by that person in the last relevant tax year.
 
-(2) No such estimate shall exceed the amount of 2.5 times the yearly equivalent of the relevant average weekly earnings amount for the most recent tax year.
+(2) *\[Repealed\]*
 
 (3) If—
 
@@ -1244,9 +1494,7 @@ Child Support (Assessment) Act 1989 s 58 (Aust)
 - Section 39(1)(b): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 - Section 39(1)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 39(1)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 39(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 39(2): amended, on 7 November 2001, by [section 4(4)](../2001/90-child-support-amendment-act-2001.md#DLM119912) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 39(2): amended, on 24 July 1999, by [section 7(1)](../1999/81-child-support-amendment-act-1999.md#DLM31236) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 39(2): repealed, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 39(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 39(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 39(3)(b): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
@@ -1255,69 +1503,121 @@ Child Support (Assessment) Act 1989 s 58 (Aust)
 
 <a id="DLM254010"></a>
 
-#### 39A Commissioner may take overseas taxable income into account
+#### 39A Commissioner may take overseas income into account
 
-(1) The Commissioner may, in making a formula assessment, take into account any income derived by a liable parent resident in a country outside New Zealand, being income that is taxable in that country, if the Commissioner is of the opinion that the income can be ascertained on the basis of information in the Commissioner's possession.
+(1) The Commissioner may, in making a formula assessment, take into account any income derived by a parent resident in a country outside New Zealand if the Commissioner is of the opinion that the income can be ascertained on the basis of information in the Commissioner's possession.
 
 (2) For that purpose, the Commissioner may apply the provisions of this Act with such modifications as may be necessary.
 
 (3) Without limiting the generality of subsection (2), those modifications include modifications so that—
 
-- (a) references to “taxable income” include references to taxable income derived outside New Zealand:
+- (a) *\[Repealed\]*
 - (b) references to “tax year” and “relevant tax year” are references to income periods of the relevant country that most appropriately correspond to the equivalent New Zealand periods:
 - (c) *\[Repealed\]*
 - (d) [section 38](#DLM253981) applies in respect of assessments and amended assessments of taxable income that are made by the government of the relevant country as if made by the Commissioner, if the Commissioner has information as to the assessment or amended assessment:
-- (e) [section 40](#DLM254018) allows for elections to estimate taxable income by a liable parent outside New Zealand:
-- (f) [section 44](#DLM254043) allows for reconciliations of estimated and actual taxable income derived by a liable parent outside New Zealand:
-- (g) [section 81](#DLM254387) enables the Commissioner to require the liable parent to supply a return or estimate of the parent's overseas taxable income.
+- (e) [section 40](#DLM254018) allows for elections to estimate taxable income by a parent outside New Zealand:
+- (f) [section 44](#DLM254043) allows for reconciliations of estimated and actual taxable income derived by a parent outside New Zealand:
+- (g) [section 81](#DLM254387) enables the Commissioner to require the parent to supply a return or estimate of the parent's overseas taxable income.
 
 <details><summary>Amendment history</summary>
 
 - Section 39A: inserted, on 24 July 1999, by [section 8](../1999/81-child-support-amendment-act-1999.md#DLM31237) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 39A heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 39A(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 39A(3)(a): repealed, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 39A(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 39A(3)(c): repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by [section 262(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116878) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 39A(3)(e): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 39A(3)(f): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 39A(3)(g): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+### Estimate of taxable income
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="DLM6438961"></a>
+
+#### 40AA Interpretation for purposes of sections 40 to 45
+
+In [sections 40 to 45](#DLM254018), unless the context otherwise requires,—
+
+**annualised estimated taxable income** means the amount that a person estimates will be their taxable income in an election period, annualised (if the estimate does not cover a full child support year) in accordance with the following formula:
+
+(a ÷ b) × 365
+
+where—
+
+*a* is the person’s estimated taxable income for the election period
+
+*b* is the number of days in the election period
+
+**election** means an election, made by a person under [section 40](#DLM254018), to have the person’s estimated taxable income, instead of their original taxable income, applied for the purpose of calculating the person’s adjusted taxable income for an election period
+
+**election period**, in relation to a child support year to which an election relates, means,—
+
+- (a) if notice of the election is given under [section 40](#DLM254018) before the start of the child support year, the child support year; and
+- (b) if notice of the election is given during the child support year, the period in the child support year that starts on the first day of the month in which the notice is given under [section 40](#DLM254018) and ends on the last day of the child support year
+
+**estimated taxable income** means the amount specified in a notice of election given by a person under [section 40](#DLM254018) as the amount of taxable income that the person estimates that he or she will earn in the election period
+
+**original adjusted taxable income** means the adjusted taxable income that would have been used to assess a person's child support liability during an election period if the person had not made an election
+
+**original taxable income**, in relation to a person and a child support year, means the person's taxable income, plus any relevant inflation percentage, that would have applied to the person if the person had not made an election
+
+**year-to-date income** means a person's taxable income specified in a notice of election given under [section 40](#DLM254018) for the period beginning with the start of a child support year and ending with the end of the month immediately preceding the month in which the notice of an election is given.
+
+<details><summary>Amendment history</summary>
+
+- Section 40AA: inserted, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 ### Election that child support income be based on estimated taxable income for current year
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
 <a id="DLM254018"></a>
 
-#### 40 Election where taxable income for child support purposes is estimated to have fallen at least 15%
+#### 40 Estimated taxable income
 
-(1) Subject to subsection (3), a person may, by written notice given to the Commissioner, elect that the annual rate of child support payable under a formula assessment for the remaining months in a child support year is to be calculated subject to the modifications contained in [sections 41 to 44A](#DLM254025) if—
+(1) Any person may, by notice to the Commissioner given before or during a child support year, elect that the taxable income to be used to assess their adjusted taxable income for an election period relating to that child support year must be the estimated taxable income specified in the notice of election.
 
-- (a) before or during the child support year the person estimates that his or her taxable income for the tax year corresponding with that child support year will be a particular amount; and
-- (b) the amount of the estimate is not more than 85% of the person's taxable income for the last relevant tax year (as inflated by the inflation percentage for the child support year if the last relevant tax year in relation to that person is not the most recent tax year).
+(2) The Commissioner, subject to subsections (4) and (6), must accept an election if the sum of the person's year-to-date income (if any) and the person's estimated taxable income is 85% or less than the person's original taxable income.
 
-(2) The notice must—
+(3) A notice of election must,—
 
-- (a) be given to the Commissioner before or during the child support year; and
-- (b) specify the person's estimate of his or her taxable income for the tax year corresponding with the child support year; and
-- (c) be accompanied by information and evidence that, in the opinion of the Commissioner, is sufficient to support the making of the estimate.
+- (a) if notice of the election is given before the start of the child support year to which it relates, state the person's estimated taxable income for the full child support year; or
+- (b) if notice of the election is given during the child support year to which it relates, state—
+  - (i) the person's year-to-date income; and
+  - (ii) the person's estimated taxable income for the election period.
 
-(3) The person may not make the election if—
+(4) The Commissioner may not accept an election if—
 
-- (a) the person has made an election under this section in relation to the child support year within the period of 3 months immediately preceding the date on which the current election is made and the amount of the person's estimate of his or her taxable income as specified in the current election is different from the amount of that person's estimate of his or her taxable income as specified in the previous election by $500 or less; or
-- (b) an income amount order is in force in relation to the person and to any months in the child support year in respect of which the election is to apply; or
-- (ba) the person—
-  - (i) made an election under [section 40](#DLM254018) in respect of an earlier child support year; and
-  - (ii) was required to furnish a return of income under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) in respect of the tax year that corresponds with that earlier child support year; and
-  - (iii) at the time the notice is given under subsection (2), is in breach of the requirement to furnish a return of income in respect of that tax year; or
-- (c) the person is subject to an order of the court under [section 187](#DLM257040).
+- (a) an income amount order is in force in relation to the person, and to any months in the child support year in respect of which the election is to apply; or
+- (b) the person is subject to an order of the court under [section 187](#DLM257040); or
+- (c) the person has made an election within the previous 3 months, and the proposed new election would change the person’s annualised estimated taxable income by $500 or less; or
+- (d) the person made an election in relation to an earlier child support year and was required to provide a return of income under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) in relation to that year, but, at the time the notice is given under this section, the person is in breach of the requirement to furnish a return of income in respect of that year; or
+- (e) the person's annualised estimated taxable income is more than their original taxable income.
 
-Child Support (Assessment) Act 1989 s 60 (Aust)
+(5) A notice under this section may be given in any form acceptable to the Commissioner, and is to be treated by the Commissioner as having been given in the month in which it was sent or provided by the person making the election, even if it is received by the Commissioner in the following month.
+
+(6) The Commissioner may decline to accept an election if the person making the election does not, on request by the Commissioner, provide the information and evidence that the Commissioner requires in order to support the making of the estimate.
 
 <details><summary>Amendment history</summary>
 
-- Section 40(1): substituted, on 1 April 2001, by [section 10(1)](../1999/81-child-support-amendment-act-1999.md#DLM31239) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 40(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 40(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 40(2): substituted, on 24 July 1999, by [section 9(1)](../1999/81-child-support-amendment-act-1999.md#DLM31238) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 40(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 40(3)(ba): inserted, on 24 July 1999, by [section 9(2)](../1999/81-child-support-amendment-act-1999.md#DLM31238) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 40(3)(ba)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 40(3)(ba)(iii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 40: replaced, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 40(1): amended, on 1 April 2015, by [section 208(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736329) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 40(1): amended, on 1 April 2015, by [section 208(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736329) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -1325,162 +1625,112 @@ Child Support (Assessment) Act 1989 s 60 (Aust)
 
 #### 41 Effect of election
 
-(1) Subject to [sections 44](#DLM254043) and [44A](#DLM254052), if an election is made by a person in accordance with [section 40](#DLM254018) in relation to a child support year, the annual rate of child support payable by the person under a formula assessment (in this section referred to as the **specified formula assessment**) in relation to any day in the election period shall be the amount determined in accordance with the following formula:
+(1) If the Commissioner accepts an election made by a person, the Commissioner must determine the person's adjusted taxable income by—
 
-![Image](142-child-support-act-1991/childs41.jpg)
+- (a) calculating the person’s annualised estimated taxable income; and
+- (b) adjusting the annualised estimated taxable income by the adjustments referred to in [section 35](#DLM253965), based on the adjustments applying to the tax year immediately preceding the most recent tax year, and applying those adjustments at a uniform daily rate throughout the election period.
 
-where—
+(2) The Commissioner must then adjust any formula assessment applying to the person during the election period and take whatever steps are necessary to ensure that the amount of child support payable per day during the election period reflects the adjusted assessment.
 
-- (a) is the greater of the minimum annual rate under [section 72(1)(a)](#DLM254334) or the amount of child support that, but for the provisions of this subsection, would be payable by the person in respect of the days in the child support year in respect of which child support is payable by that person under 1 or more formula assessments if the person's child support income amount in relation to that child support year were the amount of the person's estimate of his or her taxable income for the child support year as specified in the election
-- (b) is the amount, if any, of child support payable by the person under 1 or more formula assessments in respect of the days in the child support year preceding the commencement of the day in the election period on which the specified formula assessment commences to apply
-- (c) is the number of days in the child support year
-- (d) is the number of days in the election period that fall on or after the day on which the specified formula assessment commences to apply.
-
-(2) The election period, for the purposes of subsection (1), means the period in the child support year that—
-
-- (a) commences,—
-  - (i) where the election was made prior to the commencement of the child support year, on the first day of the child support year:
-  - (ii) where the election was made on or after the first day in the child support year, on the first day of the month in which the election was made; and
-- (b) ends with the earlier of—
-  - (i) the last day of the month immediately preceding the month in which the election is revoked under [section 42](#DLM254034) or is replaced by a later election:
-  - (ii) the last day of the child support year.
-
-(3) Subsection (1) has effect subject to any applicable income amount order.
-
-(4) The Commissioner shall, as soon as practicable after receiving an election that complies with [section 40](#DLM254018), take such action as is necessary to give effect to subsection (1) of this section in relation to any formula assessment that has been made in relation to the person and the child support year (whether by amending the assessment or otherwise).
-
-(5) Any election made by any person in respect of any child support year under subsection (1) shall, unless revoked or replaced by a later election, apply in respect of all subsequent formula assessments made in relation to the election period in the child support year in which that election applies.
-
-(6) Nothing in this section is to be taken to prevent the Commissioner making a determination under [Part 5A](#DLM254712), [6A](#DLM255138), or [6B](#DLM255179) or the court making an order under [Part 7](#DLM255315).
-
-Child Support (Assessment) Act 1989 s 61 (Aust)
+(3) The making of an election does not prevent the Commissioner making a determination under [Part 5A](#DLM254712), [6A](#DLM255138), or [6B](#DLM255179), or the court making an order under [Part 7](#DLM255315).
 
 <details><summary>Amendment history</summary>
 
-- Section 41(1): amended, on 24 July 1999, by [section 11(1)(a)](../1999/81-child-support-amendment-act-1999.md#DLM31240) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 41(1): amended, on 24 July 1999, by [section 15(3)](../1999/81-child-support-amendment-act-1999.md#DLM31244) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 41(1) formula item a: amended, on 7 November 2001, by [section 5(2)](../2001/90-child-support-amendment-act-2001.md#DLM119913) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 41(1) formula item a: amended, on 24 July 1999, by [section 11(1)(b)](../1999/81-child-support-amendment-act-1999.md#DLM31240) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 41(6): substituted (with effect on 1 July 1994), on 15 July 1994, by [section 6(1)](../1994/74-child-support-amendment-act-1994.md#DLM332915) of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 41(6): amended, on 26 September 2006, by [section 13](../2006/42-child-support-amendment-act-2006.md#DLM380690) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 41: replaced, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 <a id="DLM254034"></a>
 
-#### 42 Revocation of election
+#### 42 Revocation of election and subsequent elections
 
-(1) Subject to subsection (3) of this section, a person who has made an election under [section 40](#DLM254018) in relation to a child support year may, by written notice given to the Commissioner, revoke the election.
+(1) A person who has made an election in relation to a child support year may revoke the election, before or during the child support year, by giving notice to the Commissioner; and the revocation takes effect from the start of the election period to which any election applied.
 
-(2) The notice must be—
+(2) If an election is in effect but the person then makes a later election,—
 
-- (a) in the appropriate approved form; and
-- (b) given to the Commissioner before or during the child support year.
+- (a) if the Commissioner accepts the later election,—
+  - (i) the later election takes effect from the start of the month in which the notice of election is given, and [section 41](#DLM254025) applies accordingly; and
+  - (ii) the earlier election ceases to have effect on the last day of the previous month:
+- (b) if the Commissioner does not accept the later election because the amount of year-to-date taxable income plus the new estimated taxable income is more than 85% of the person's original taxable income, then the earlier estimate is deemed to be revoked:
+- (c) if the Commissioner does not accept the election for any other reason, the earlier estimate remains in effect.
 
-(2A) An election made by a person under [section 40](#DLM254018) in relation to a child support year is deemed to be revoked if—
-
-- (a) the person makes a later election under that section in relation to the child support year; and
-- (b) the amount of the estimate is more than 85% of the person's taxable income for the last relevant tax year (as inflated by the inflation percentage for the child support year, if required by [section 40(1)(b)](#DLM254018)).
-
-(3) An election is irrevocable, despite subsections (1) and (2A), if an income amount order made after the election comes into force in relation to the person and to the child support year.
-
-Child Support (Assessment) Act 1989 s 62 (Aust)
+(3) A revocation is of no effect to the extent that it is inconsistent with an income amount order.
 
 <details><summary>Amendment history</summary>
 
-- Section 42(2A): inserted, on 24 July 1999, by [section 12(1)](../1999/81-child-support-amendment-act-1999.md#DLM31241) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 42(2A)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 42(3): substituted, on 24 July 1999, by [section 12(2)](../1999/81-child-support-amendment-act-1999.md#DLM31241) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 42: replaced, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 <a id="DLM254038"></a>
 
-#### 43 Effect of revocation
+#### 43 Effect of revocation of election
 
-(1) If an election made by a person under [section 40](#DLM254018) in relation to a child support year is revoked under [section 42](#DLM254034), the person's child support income amount in relation to the child support year (including any days in the child support year preceding the revocation of the election) is to be taken to be, and always to have been, the amount that would have been the person's child support income amount for the year if that election had not been made.
+(1) When an election is revoked, or deemed to be revoked, the Commissioner must—
 
-(2) Subsection (1) has effect subject to any applicable income amount order.
+- (a) adjust any formula assessment applying to the person on the basis of the person's original adjusted taxable income; and
+- (b) take whatever steps are necessary to ensure that the amount of child support payable per day, during the election period to which the revoked election relates, reflects that adjusted assessment.
 
-(3) The Commissioner shall, as soon as practicable after the revocation of a notice under [section 42](#DLM254034), take such action as is necessary to give effect to subsection (1) in relation to any formula assessment that has been made in relation to the person and any part of the child support year (whether by amending the assessment or not).
-
-(4) Nothing in this section is to be taken to prevent—
-
-- (aa) the Commissioner making a determination under [Part 5A](#DLM254712), [6A](#DLM255138), or [6B](#DLM255179); or
-- (a) a court making an order under [Part 7](#DLM255315); or
-- (b) a person making a further election under [section 40](#DLM254018).
-
-Child Support (Assessment) Act 1989 s 63 (Aust)
+(2) The revocation of an election does not prevent the Commissioner making a determination under [Part 5A](#DLM254712), [6A](#DLM255138), or [6B](#DLM255179), or the court making an order under [Part 7](#DLM255315), or a person making a further election.
 
 <details><summary>Amendment history</summary>
 
-- Section 43(1): substituted, on 24 July 1999, by [section 13(1)](../1999/81-child-support-amendment-act-1999.md#DLM31242) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 43(3): amended, on 24 July 1999, by [section 13(2)](../1999/81-child-support-amendment-act-1999.md#DLM31242) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 43(4)(aa): inserted (with effect on 1 July 1994), on 15 July 1994, by [section 6(1)](../1994/74-child-support-amendment-act-1994.md#DLM332915) of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 43(4)(aa): amended, on 26 September 2006, by [section 14](../2006/42-child-support-amendment-act-2006.md#DLM380691) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 43: replaced, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 <a id="DLM254043"></a>
 
-#### 44 Reconciliation of estimated and actual taxable income after end of child support year
+#### 44 End-of-year reconciliation
 
-(1) This section applies where, under any provision of the Income Tax Act 1976 (other than section 21) or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (other than [section 106](../1994/166-tax-administration-act-1994.md#DLM354673)), an assessment of taxable income of a person for a tax year (being a tax year that corresponds with a child support year in which at least 1 election made by that person under [section 40](#DLM254018) has applied) has been made.
+(1) For the purpose of determining whether a person has, or has been, underpaid or overpaid child support in an election period, after the end of the child support year to which an election relates, the Commissioner must complete an assessment for the person based on the income amount determined under subsection (2).
 
-(1A) The person's child support income amount that is to be used in a formula assessment for that child support year is to be taken to be, and always to have been, the lesser of—
+(2) The income amount to be used for the assessment is,—
 
-- (a) the amount of the taxable income derived by that person in that child support year; or
-- (b) the child support income amount that would have been used for the purposes of a formula assessment for that child support year if the person had not made any election under [section 40](#DLM254018).
+- (a) if the actual taxable income earned by the person during the year is equal to or less than the year-to-date income specified in the notice of election, the value of any adjustments made under [section 41(1)(b)](#DLM254025); or
+- (b) if the actual taxable income earned by the person during the year is more than the year-to-date income specified in the notice of election, the lesser of the following:
+  - (i) the person's actual taxable income earned in the election period (which is the actual taxable income earned in the full year less the year-to-date income specified in a notice of election), annualised in accordance with the formula in subsection (3) (which gives the **annualised actual taxable income in the election period**), and adjusted in accordance with [section 41(1)(b)](#DLM254025):
+  - (ii) the person's original adjusted taxable income.
 
-(2) Subsections (1) and (1A) have effect subject to any applicable income amount order.
+(3) The formula for annualising a person's actual taxable income in an election period is—
 
-(3) The Commissioner shall take such action as is necessary to give effect to this section in relation to the person (whether by amending any formula assessment that has been made in relation to the child support year or otherwise).
+(a ÷ b) × 365
 
-Child Support (Assessment) Act 1989 s 64 (Aust)
+where—
+
+*a* is the actual taxable income earned during the election period
+
+*b* is the number of days in the election period.
+
+(4) After comparing the result of the assessment done under subsection (1) with the results obtained under [section 41](#DLM254025), the Commissioner must take whatever steps are necessary to ensure that the correct amount of child support is assessed for the child support year.
+
+(5) A reconciliation under this section is subject to any income amount order that applies during all or any part of an election period.
 
 <details><summary>Amendment history</summary>
 
-- Section 44(1): substituted, on 24 July 1999, by [section 14(1)](../1999/81-child-support-amendment-act-1999.md#DLM31243) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 44(1): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 44(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 44(1): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 263(1)(a)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116879) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 44(1): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 263(1)(b)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116879) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 44(1A): inserted, on 24 July 1999, by [section 14(1)](../1999/81-child-support-amendment-act-1999.md#DLM31243) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 44(2): amended, on 24 July 1999, by [section 14(2)](../1999/81-child-support-amendment-act-1999.md#DLM31243) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 44: replaced, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 44(2): replaced, on 1 April 2015, by [section 209](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736330) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
 <a id="DLM254052"></a>
 
-#### 44A Reconciliation of estimated income where no tax return filed
+#### 44A Determining income amount if no tax return filed
 
-(1) This section applies if a person—
+(1) This section applies if the Commissioner cannot determine the person's actual taxable income during a child support year because the person, having been required to provide a return of income in respect of the tax year that corresponds to the child support year, has failed to provide it within 28 days of the requirement to provide it.
 
-- (a) makes an election under [section 40](#DLM254018) in respect of a child support year; and
-- (b) is or was required to furnish a return of income under the Income Tax Act 1976 or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) in respect of the tax year that corresponds with that child support year; and
-- (c) does not furnish a return of income within 28 days of the date the return was required to be furnished under those Acts.
+(2) Where this section applies, the Commissioner must determine that the amount to be used for the purpose of the assessment under [section 44(2)](#DLM254043) is the same as the person’s original adjusted taxable income, unless the Commissioner is satisfied that there is reasonable cause for the failure to provide the return of income.
 
-(2) Despite [section 41](#DLM254025), the person's child support income amount that is to be used in a formula assessment for that child support year is to be taken to be, and always to have been, the child support income amount that would have been used for the purposes of a formula assessment for that child support year if that person had not made any election under [section 40](#DLM254018).
-
-(3) Subsection (2) has effect subject to any applicable income amount order.
-
-(4) The Commissioner must take such action as is necessary to give effect to subsection (2) in relation to the person (whether by amending any formula assessment that has been made in relation to the child support year or otherwise) unless the Commissioner is satisfied that there is a reasonable cause for the failure to furnish the return of income.
-
-(5) Any action taken by the Commissioner to give effect to subsection (2) is final unless, within 28 days of the person receiving notification from the Commissioner of the action taken, the person—
+(3) A determination under subsection (2) is final unless, within 28 days after the person receives notification from the Commissioner of the determination, the person—
 
 - (a) makes an objection under [section 90](#DLM255121); or
-- (b) furnishes the return of income for the relevant tax year to the Commissioner.
+- (b) provides a return of income in respect of the relevant tax year to the Commissioner.
 
-(6) For the purposes of this section, **reasonable cause** means a circumstance that, on application being made by the person under [section 37(3)](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994, results in the Commissioner extending the time for furnishing the return.
-
-(7) This section applies to a person regardless of whether a return of income was required to be furnished before or after this section comes into force.
+(4) In subsection (2), **reasonable cause** means a circumstance that, on application being made by the person under [section 37(3)](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994, results in the Commissioner extending the time for providing the return.
 
 <details><summary>Amendment history</summary>
 
-- Section 44A: inserted, on 24 July 1999, by [section 15(1)](../1999/81-child-support-amendment-act-1999.md#DLM31244) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 44A(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 44A(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 44A(5)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 44A: replaced, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -1488,53 +1738,31 @@ Child Support (Assessment) Act 1989 s 64 (Aust)
 
 <a id="DLM254058"></a>
 
-#### 45 Penalty where income underestimated
+#### 45 Penalty if estimated income less than 80% of actual income
 
-(1) If—
+(1) A person is liable to a penalty under this section if their year-to-date income (if any) specified in the notice of election plus the estimated taxable income for the election period is less than 80% of—
 
-- (a) 1 or more elections made by a person under [section 40](#DLM254018) has or have applied in any child support year; and
-- (b) the provisions of [section 44](#DLM254043) or [section 44A](#DLM254052) apply to that person in relation to that child support year; and
-- (c) the sum of the amounts of child support that would, but for the provisions of [section 44](#DLM254043) or [section 44A](#DLM254052), be payable by the person for that child support year under 1 or more formula assessments made under this Act is less than 80% of the sum of the amounts that are payable by the person for the child support year under 1 or more formula assessments made in accordance with the provisions of section 44 or section 44A,—
+- (a) their actual taxable income for the child support year; or
+- (b) the amount determined under [section 44A(2)](#DLM254052).
 
-the person shall, subject to subsection (3), be liable to pay to the Commissioner, by way of penalty, an amount calculated in accordance with subsection (2).
+(2) The penalty is 10% of the difference between—
 
-(2) The amount of penalty payable under this section, in relation to any child support year, shall be an amount calculated in accordance with the following formula:
+- (a) the annual amount of child support that was assessed under [section 41](#DLM254025) as payable in the election period; and
+- (b) the reconciled annual amount of child support payable in the election period, as determined under [section 44](#DLM254043).
 
-(a − b) × 10%
+(3) However, no penalty is payable by a receiving parent if the amount that the liable parent pays has been determined under the multi-group cap referred to in [section 31(3)](#DLM253955).
 
-where—
+(4) The Commissioner must write off a penalty to which a person is liable under this section, or any part of the penalty, if the Commissioner is satisfied that the person, in relation to an election period in a child support year, has become liable to pay a penalty under this section as the result of the taxable income derived by the person in the child support year being higher than it would otherwise have been by reason of—
 
-- (a) is the sum of the amounts of child support that are payable by the person for the child support year under 1 or more formula assessments made in accordance with the provisions of [section 44](#DLM254043) or [section 44A](#DLM254052)
-- (b) is the sum of the amounts of child support that would, but for the provisions of [section 44](#DLM254043) or [section 44A](#DLM254052), have been payable by the person for that child support year under 1 or more formula assessments made under this Act.
+- (a) the enactment of any Act amending the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), or the making of any regulation or Order in Council relating to income tax, during the period commencing on the first day of the last month in that child support year and ending with the due date for payments in respect of that month; or
+- (b) the Commissioner making public, during that period, any ruling in relation to any provision of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), and that ruling is different from a ruling previously made public by the Commissioner in relation to that provision; or
+- (c) the adoption by the person of an incorrect interpretation of any provision of this Act or of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), being an interpretation which, although incorrect, is reasonable having regard to the circumstances of the case.
 
-(3) Where the Commissioner is satisfied that the person, in relation to an election period in a child support year, has become liable to pay a penalty under this section as the result of the taxable income derived by the person in the child support year being higher than it would otherwise have been by reason of—
-
-- (a) the enactment of any Act amending the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) or the making of any regulation or Order in Council relating to income tax, during the period commencing on the first day of the last month in that child support year and ending with the due date for payments in respect of that month; or
-- (b) the Commissioner making public, during the period commencing on the first day of the last month in that child support year and ending with the due date for payments in respect of that month, any ruling in relation to any provision of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) and that ruling is different from a ruling previously made public by the Commissioner in relation to that provision; or
-- (c) the adoption by the person of an incorrect interpretation of any provision of this Act or of the Income Tax Act 1976 or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), being an interpretation which, although incorrect, is reasonable having regard to the circumstances of the case,—
-
-the Commissioner shall, to the extent that the penalty is higher than it would otherwise have been, write off the penalty or any part thereof.
-
-(4) *\[Repealed\]*
-
-(5) Subject to the other provisions of this Part, the other Parts shall apply with respect to any penalty payable under this section as if it were a penalty payable under [section 134](#DLM256023).
-
-1976 No 65 s 384; 1988 No 123 s 17(1)
+(5) Subject to the other provisions of this Part, the other Parts of this Act apply with respect to any penalty payable under this section as if it were a penalty payable under [section 134](#DLM256023), except that late payment penalties do not apply to penalties imposed under this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 45(1)(b): amended, on 24 July 1999, by [section 15(4)](../1999/81-child-support-amendment-act-1999.md#DLM31244) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 45(1)(c): amended, on 24 July 1999, by [section 15(4)](../1999/81-child-support-amendment-act-1999.md#DLM31244) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 45(2) formula item a: amended, on 24 July 1999, by [section 15(4)](../1999/81-child-support-amendment-act-1999.md#DLM31244) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 45(2) formula item b: amended, on 24 July 1999, by [section 15(4)](../1999/81-child-support-amendment-act-1999.md#DLM31244) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 45(3)(a): substituted, on 24 July 1999, by [section 16(1)](../1999/81-child-support-amendment-act-1999.md#DLM31245) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 45(3)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 45(3)(b): substituted, on 24 July 1999, by [section 16(1)](../1999/81-child-support-amendment-act-1999.md#DLM31245) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 45(3)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 45(3)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 45(3)(c): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
-- Section 45(4): repealed, on 24 July 1999, by [section 17(2)](../1999/81-child-support-amendment-act-1999.md#DLM31246) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 45(5): amended, on 24 July 1999, by [section 17(3)](../1999/81-child-support-amendment-act-1999.md#DLM31246) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 45: replaced, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -1568,7 +1796,7 @@ want the Commissioner to administer the agreement in accordance with this Act.
 (2) The parties to a voluntary agreement for child support may be—
 
 - (a) the parents of the child; or
-- (b) a parent, or the parents, of the child and an eligible custodian of the child who is not the child's parent.
+- (b) a parent, or the parents, of the child and a carer of the child who is not the child's parent.
 
 (3) The parties to a voluntary agreement for domestic maintenance may be—
 
@@ -1585,6 +1813,7 @@ Child Support (Assessment) Act 1989 s 80 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 47(1)(b): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 47(2)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 47(3): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 47(3)(a): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 47(3)(a): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
@@ -1602,7 +1831,7 @@ Child Support (Assessment) Act 1989 s 80 (Aust)
 (1) A voluntary agreement qualifies for acceptance by the Commissioner under this Act only if—
 
 - (a) it is made either—
-  - (i) by any of the parties referred to in [section 47(2)](#DLM254071) and requires the payment by one party of a periodical sum of money to the eligible custodian towards the maintenance of the qualifying child; or
+  - (i) by any of the parties referred to in [section 47(2)](#DLM254071) and requires the payment by one party of a periodical sum of money to a carer towards the maintenance of the qualifying child; or
   - (ii) by any of the parties referred to in [section 47(3)](#DLM254071) and requires the payment by one party of a periodical sum of money to the other party towards the maintenance of the other party; and
 - (b) those periodic payments are in weekly, fortnightly, or monthly instalments and at a readily determined annual rate; and
 - (c) each weekly instalment is not less than the minimum amount required by [section 49](#DLM254079); and
@@ -1614,6 +1843,12 @@ Child Support (Assessment) Act 1989 s 80 (Aust)
 (3) If the agreement also includes provisions of a kind not falling within subsection (1), those provisions do not have effect for the purposes of the application of this Act to the voluntary agreement.
 
 (4) An agreement entered into by a person who is a minor shall, for the purposes of this Act, have effect as if it were entered into by a person of full age.
+
+<details><summary>Amendment history</summary>
+
+- Section 48(1)(a)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
 
 <a id="DLM254079"></a>
 
@@ -1845,7 +2080,7 @@ Child Support (Assessment) Act 1989 s 96 (Aust)
 
 (1) A party to a voluntary agreement that has been accepted by the Commissioner under this Act shall cease to be liable under this Act to make payments under the agreement from whichever is the earliest of the following days:
 
-- (a) in relation to an agreement for the payment of child support in respect of a qualifying child to a qualifying custodian,—
+- (a) in relation to an agreement for the payment of child support in respect of a qualifying child to a carer of the child,—
   - (i) the day that the agreement expires:
   - (ii) the day before the day on which the liable parent would cease to be liable to pay child support in respect of that child under [section 25](#DLM253561):
   - (iii) the day before the day on which the agreement ceases to qualify for acceptance by the Commissioner in terms of [section 48](#DLM254078):
@@ -1860,6 +2095,7 @@ Child Support (Assessment) Act 1989 s 96 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 62(1)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 62(1)(b): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 
 </details>
@@ -1918,17 +2154,19 @@ Child Support (Assessment) Act 1989 s 97 (Aust)
 
 #### 65 Child support voluntary agreement no bar to application for formula assessment
 
-(1) The existence of a voluntary agreement shall not prevent a person who is a qualifying custodian or a liable parent in relation to that agreement from applying to the Commissioner for formula assessment of child support under [Part 1](#DLM253513).
+(1) The existence of a voluntary agreement shall not prevent any party in relation to that agreement from applying to the Commissioner for formula assessment of child support under [Part 1](#DLM253513).
 
-(2) Where, in relation to a voluntary agreement made in relation to a child and to the persons who are respectively the qualifying custodian and the liable parent in relation to that child in terms of that agreement,—
+(2) If a properly completed application for a formula assessment of child support in respect of the child to whom the agreement relates is completed, any person who, under the agreement, was a person to whom child support was payable is deemed—
 
-- (a) the qualifying custodian or the liable parent makes a properly made application for formula assessment of child support in relation to that child; and
-- (b) in terms of that application those same persons are respectively the qualifying custodian and the liable parent in relation to that child,—
+- (a) to have elected under [section 64](#DLM254311) that the liability of the other party to the agreement to pay child support in respect of the child under the agreement is to end with the day before the day on which the formula assessment is to first apply; and
+- (b) to have met the requirements of [section 64(2) and (3)](#DLM254311).
 
-the qualifying custodian is deemed—
+<details><summary>Amendment history</summary>
 
-- (c) to have elected under [section 64](#DLM254311) that the liability of the liable parent to pay child support in respect of the child under that agreement is to end with the day before the day on which that formula assessment is to first apply; and
-- (d) to have met the requirements of subsections (2) and (3) of that section.
+- Section 65(1): amended, on 1 April 2015, by [section 210(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736332) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 65(2): replaced, on 1 April 2015, by [section 210(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736332) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM254314"></a>
 
@@ -2090,11 +2328,10 @@ and ending with the earlier of the following days:
 
 (1) The minimum annual rate at which the Commissioner shall assess—
 
-- (a) child support under a formula assessment is, in respect of all of the children for whom the parent is liable to pay child support under a formula assessment,—
-  - (i) for the child support year commencing 1 April 2002, $663:
-  - (ii) for the child support year commencing 1 April 2003, $663 adjusted by the movement in the all groups index number of the New Zealand Consumer Price Index during the 9-month period that ends with 31 December 2002:
-  - (iii) for each subsequent child support year, the minimum annual child support rate under this paragraph for the immediately preceding child support year, adjusted by the applicable inflation percentage:
-- (b) child support payable by a liable parent to a qualifying custodian under 1 or more voluntary agreements providing for payments to be made in respect of 1 or more children shall be, in the aggregate, $520 in respect of those children:
+- (a) child support payable under a formula assessment by a liable parent in respect of all of his or her children is,—
+  - (i) for the child support year commencing on 1 April 2013, $871:
+  - (ii) for each later child support year, the minimum annual rate of child support under this paragraph for the immediately preceding child support year, adjusted by the applicable inflation percentage:
+- (b) child support payable by a liable parent to a receiving carer under 1 or more voluntary agreements providing for payments to be made in respect of 1 or more children shall be, in the aggregate, $520 in respect of those children:
 - (c) domestic maintenance shall be $520.
 
 (2) Subsection (1) applies notwithstanding anything to the contrary in any order of the court or in any voluntary agreement.
@@ -2102,7 +2339,8 @@ and ending with the earlier of the following days:
 <details><summary>Amendment history</summary>
 
 - Section 72 heading: amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 72(1)(a): substituted, on 7 November 2001, by [section 5(1)](../2001/90-child-support-amendment-act-2001.md#DLM119913) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 72(1)(a): replaced, on 1 April 2015, by [section 14(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071826) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 72(1)(b): amended, on 1 April 2015, by [section 14(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071826) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 72(1)(c): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 
 </details>
@@ -2169,14 +2407,14 @@ and ending with the earlier of the following days:
 
 #### 77 Assessment on basis of information supplied to Commissioner
 
-In making an assessment of child support or domestic maintenance payable under this Act, the Commissioner may act on the basis of the documents and information in his or her possession, and is not required to conduct any enquiries or investigations into the matter or to require (under this Act or the Income Tax Act 2007 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or otherwise) the supply of any information or the production of any document.
+For the purpose of determining liability under a formula assessment, or making an assessment of child support or domestic maintenance payable under this Act, the Commissioner may act on the basis of the documents and information in his or her possession, and is not required to conduct any enquiries or investigations into the matter or to require (under this Act or the Income Tax Act 2007 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or otherwise) the supply of any information or the production of any document.
 
 Child Support (Assessment) Act 1989 s 65 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 77: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 77: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 77: amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 77: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
 </details>
@@ -2185,15 +2423,13 @@ Child Support (Assessment) Act 1989 s 65 (Aust)
 
 #### 78 Assessment to relate to all children for whom child support payable
 
-(1) If child support is payable by a liable parent for 2 or more children, any assessment of the child support is to relate to all of the children and not to any of the children separately.
+<details><summary>Amendment history</summary>
 
-(2) Subsection (1) applies whether or not the child support is payable because of—
+- Section 78: repealed, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
-- (a) the acceptance by the Commissioner of 2 or more separate applications for formula assessment made otherwise than in the same form; or
-- (b) the existence of 2 or more voluntary agreements made otherwise than in the same document; or
-- (c) the acceptance by the Commissioner of an application for formula assessment, and the existence of a voluntary agreement.
+</details>
 
-Child Support (Assessment) Act 1989 s 67 (Aust)
+*\[Repealed\]*
 
 <a id="DLM254383"></a>
 
@@ -2225,9 +2461,9 @@ Child Support (Assessment) Act 1989 s 71 (Aust)
 
 <a id="DLM254387"></a>
 
-#### 81 Notification requirements of liable parent
+#### 81 Notification requirements of parent
 
-(1) The Commissioner may, for the purposes of assessing the amount of child support payable under a formula assessment, by written notice given to a person who is a liable parent, require that person—
+(1) The Commissioner may, for the purposes of assessing the amount of child support payable under a formula assessment, by written notice given to a person who is a parent of a qualifying child, require that person—
 
 - (a) to notify the Commissioner, in writing, of information relating to that person's living circumstances; and
 - (b) where that person is a taxpayer to whom [section 33A](../1994/166-tax-administration-act-1994.md#DLM351039) of the Tax Administration Act 1994 applies in respect of the last relevant tax year, to either—
@@ -2235,24 +2471,55 @@ Child Support (Assessment) Act 1989 s 71 (Aust)
   - (ii) supply an estimate of the income derived in the last relevant tax year; or
   - (iii) supply an estimate of the income expected to be derived in the child support year.
 
-(2) Where the liable parent supplies an estimate under subsection (1)(b)(iii), that liable parent will be deemed to have made an election in terms of [section 40](#DLM254018).
+(2) Where the person supplies an estimate under subsection (1)(b)(iii), that person will be deemed to have made an election in terms of [section 40](#DLM254018).
 
-(3) Where a person has refused or failed to comply with any requirement under subsection (1)(a) in respect of a child support year, the Commissioner may, in making an assessment of the child support payable by the person in relation to that child support year, act on the basis that the liable parent is entitled to a deduction in respect of a living allowance at the lowest amount capable of being calculated under [Part 2](#DLM253567).
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 81 heading: amended, on 1 April 2015, by [section 211](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736333) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 81(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 81(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 81(1)(b): amended (with effect on 1 April 1995, applying with respect to tax on income derived in 1995–96 and subsequent income years), on 10 May 1996, by section 55(1) of the Income Tax Act 1994 Amendment Act 1996 (1996 No 17).
 - Section 81(1)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 81(1)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 81(2): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 81(3): repealed, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 <a id="DLM254391"></a>
 
-#### 82 Liable parent to advise Commissioner of certain changes in living circumstances
+#### 82 Parents and receiving carers to advise Commissioner of changes
 
-Any person who is a liable parent shall, as soon as practicable, advise the Commissioner, for the purposes of calculating the child support payable in any child support year under a formula assessment, of any changes in living circumstances occurring during that child support year which affect the calculation of the deduction allowed in respect of the living allowance for that child support year.
+(1) For the purpose of enabling the Commissioner to make or amend a calculation of child support payable in respect of a child in any child support year under a formula assessment, every parent and every receiving carer of the child must advise the Commissioner of any change in the parent's or carer's living circumstances occurring during the child support year that affects, or may affect, any of the following:
+
+- (a) in relation to parents and non-parent carers, the determination of the person's care cost percentage:
+- (b) in relation only to parents, the following:
+  - (i) the person's appropriate living allowance:
+  - (ii) the application or calculation of any dependent child allowance (if any):
+  - (iii) the application or calculation of any person's multi-group allowance (if any):
+  - (iv) the application or calculation of any person's multi-group cap (if applicable).
+
+(2) If the Commissioner is satisfied that a relevant change of living circumstances has occurred, the change is to be treated as having occurred—
+
+- (a) on the date on which the change occurred, in any of the following cases:
+  - (i) in relation to a liable parent, where the change has the effect of increasing the amount of the parent's child support liability:
+  - (ii) in relation to a receiving carer, where the change has the effect of decreasing the amount of child support payable in respect of that carer:
+  - (iii) where notice of the change is received by the Commissioner within 28 days after the date on which the change occurred; or
+- (b) on the date on which the Commissioner receives notice of the change, in either of the following cases (unless paragraph (a)(iii) applies):
+  - (i) in relation to a liable parent, where the change has the effect of decreasing the amount of the parent's child support liability:
+  - (ii) in relation to a receiving carer, where the change has the effect of increasing the amount of child support payable in respect of that carer.
+
+(3) Every notification of a change must be accompanied by such documentation as the Commissioner requires.
+
+(4) The Commissioner may disregard subsection (2), and may determine the date on which a particular change in living circumstances is to be treated as having occurred, in any case where 2 or more people give notice under this section relating to the same change, and the application of subsection (2) would result in the same change having to be treated as having occurred on different days in relation to different people.
+
+<details><summary>Amendment history</summary>
+
+- Section 82: replaced, on 1 April 2015, by [section 15](../2013/12-child-support-amendment-act-2013.md#DLM4071827) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
 
 <a id="DLM254392"></a>
 
@@ -2299,8 +2566,8 @@ Child Support (Assessment) Act 1989 s 73 (Aust)
 
 (1) Where child support is payable in respect of a qualifying child and the Commissioner is notified, or otherwise becomes aware,—
 
-- (a) that the liability of a liable parent to pay child support to a qualifying custodian in respect of a child has ceased in accordance with [section 25](#DLM253561) or [section 62](#DLM254306); or
-- (b) that an event or change of circumstances has occurred that affects the annual rate at which child support is payable under this Act,—
+- (a) that the liability of a liable parent to pay child support to a carer in respect of the child has ceased in accordance with [section 25](#DLM253561) or [62](#DLM254306); or
+- (b) that an event or change of circumstances has occurred that alters the respective liability or entitlement of any parent or carer of the qualifying child,—
 
 the Commissioner shall, as soon as practicable, take such action as is necessary to take account of the event or change in circumstances (whether by amending any assessment or otherwise).
 
@@ -2319,6 +2586,8 @@ Child Support (Assessment) Act 1989 s 74 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 86(1)(a): replaced, on 1 April 2015, by [section 16](../2013/12-child-support-amendment-act-2013.md#DLM4837638) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 86(1)(b): replaced, on 1 April 2015, by [section 16](../2013/12-child-support-amendment-act-2013.md#DLM4837638) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 86(2): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 86(2)(b)(ii): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 
@@ -2341,7 +2610,7 @@ Child Support (Assessment) Act 1989 s 74 (Aust)
 - (a) correcting any error or mistake (whether or not made by the Commissioner); or
 - (b) correcting the effect of any false or misleading statement made to the Commissioner; or
 - (c) giving effect to the happening of an event or change of circumstances to which the provisions of [section 86](#DLM254398) apply; or
-- (d) giving effect to the acceptance of an application for formula assessment of child support by the Commissioner; or
+- (d) giving effect to a formula assessment of child support by the Commissioner; or
 - (da) giving effect to [Part 5A](#DLM254712); or
 - (e) giving effect to the acceptance of a voluntary agreement by the Commissioner; or
 - (ea) giving effect to a determination of the Commissioner under [Part 6A](#DLM255138) or [6B](#DLM255179); or
@@ -2368,6 +2637,7 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 87(2)(a): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 87(3)(d): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 87(3)(da): inserted, on 26 September 2006, by [section 16(1)](../2006/42-child-support-amendment-act-2006.md#DLM380693) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 87(3)(ea): inserted (with effect on 1 July 1994), on 15 July 1994, by [section 6(1)](../1994/74-child-support-amendment-act-1994.md#DLM332915) of the Child Support Amendment Act 1994 (1994 No 74).
 - Section 87(3)(ea): amended, on 26 September 2006, by [section 16(2)](../2006/42-child-support-amendment-act-2006.md#DLM380693) of the Child Support Amendment Act 2006 (2006 No 42).
@@ -2378,39 +2648,116 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 
 <a id="DLM254708"></a>
 
-#### 88 Notice of assessment to be given to liable person
+#### 88 Notice of assessment of formula assessment of child support
 
-(1) The Commissioner must give written notice of an assessment to a person who is required to make payments under the assessment as soon as practicable—
+(1) The Commissioner must give written notice (a **notice of assessment**) to each parent and receiving carer of a qualifying child—
 
-- (a) after making the first assessment of financial support payable by the person in respect of a child support year; and
-- (b) after making an assessment that changes the amount of financial support payable by the person.
+- (a) as soon as practicable after making an assessment under [section 29](#DLM253571); and
+- (b) after making any assessment that changes—
+  - (i) the amount of child support payable by a liable parent in respect of the child; or
+  - (ii) the respective amounts payable in respect of different receiving carers; and
+- (c) at the beginning of each later child support year.
 
-(2) A notice of assessment must contain sufficient information regarding the assessment to enable the liable person to exercise his or her right to object to the assessment under [section 91](#DLM255129).
+(2) The notice of assessment must set out, as a minimum, the relevant matters identified in [section 88A](#DLM6439542), but in no case may a notice of assessment reveal any more detail about another person who is a parent or carer than the person's name (subject to subsection (5)) and, in relation to a qualifying child, the person's proportion of care and care cost percentage.
 
-(3) The notice must also include, or be accompanied by, statements of the following kinds:
+(3) Without limiting subsection (2), the notice of assessment must contain sufficient information to enable the recipient to exercise his or her rights to object under [section 90](#DLM255121) or [91](#DLM255129).
 
-- (a) a statement that specifically draws the attention of the person required to make payments under the assessment to the right to object to the assessment under [section 91](#DLM255129) if he or she is aggrieved by any of the particulars of the assessment; and
-- (b) in relation to a notice of assessment of child support assessed under a formula assessment, a statement that specifically draws the attention of the liable parent to the right to apply—
-  - (i) to the Commissioner under [Part 6A](#DLM255138); and
-  - (ii) to a Family Court under [Part 7](#DLM255315).
+(4) The notice must also include, or be accompanied by, statements that specifically draw to the attention of the recipient the recipient's right to—
+
+- (a) object under [section 90](#DLM255121) or [91](#DLM255129) if he or she is aggrieved by any of the particulars of the assessment; and
+- (b) apply to the Commissioner under [Part 6A](#DLM255138); and
+- (c) apply to a Family Court under [Part 7](#DLM255315).
+
+(5) Despite anything in this section, the Commissioner may omit from a notice of assessment or any related communication the name of any parent or carer if—
+
+- (a) he or she is satisfied that revealing the name to the recipient of the notice would be prejudicial to the safety of any parent, carer, or child; or
+- (b) the parent is deceased, or is a parent in respect of whom an assessment has not been made.
 
 <details><summary>Amendment history</summary>
 
-- Section 88: substituted, on 24 July 1999, by [section 22](../1999/81-child-support-amendment-act-1999.md#DLM31251) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 88: replaced, on 1 April 2015, by [section 17](../2013/12-child-support-amendment-act-2013.md#DLM4071829) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="DLM6439542"></a>
+
+#### 88A Details in notices of assessments
+
+(1) A notice of assessment given to a liable parent must set out all of the following that are applicable in relation to each qualifying child to whom the notice relates:
+
+- (a) the child's first names and date of birth:
+- (b) the names of the child's other parent (subject to [section 88(5)](#DLM254708)):
+- (c) the names of any non-parent receiving carers of the child (subject to [section 88(5)](#DLM254708)):
+- (d) the proportion of ongoing daily care that the Commissioner has established (under [section 14](#DLM253542)) that the liable parent provides to the child:
+- (e) the care cost percentage of the liable parent in relation to the child, as determined under [section 16](#DLM253547):
+- (f) the liable parent's adjusted taxable income:
+- (g) the first names and date of birth of every dependent child (as defined in [section 35B(3)](#DLM6438927)) of the liable parent and the amount of the dependent child allowance for each dependent child:
+- (h) the amount of any multi-group allowance to which the liable parent is entitled:
+- (i) the liable parent's child support income amount in relation to the child:
+- (j) the combined child support income amounts of the liable parent and the child's other parent, in relation to the child:
+- (k) the liable parent's income percentage in relation to the child.
+
+(2) A notice of assessment given to a parent of a child who is a receiving carer must set out all of the following that are applicable in relation to each qualifying child to whom the notice relates:
+
+- (a) the child's first names and date of birth:
+- (b) the names of the child's liable parent or parents, and of any other parents (subject to [section 88(5)](#DLM254708)):
+- (c) the names of any non-parent receiving carers of the child (subject to [section 88(5)](#DLM254708):
+- (d) the proportion of ongoing daily care that the Commissioner has established (under [section 14](#DLM253542)) that the parent provides to the child:
+- (e) the care cost percentage of the parent in relation to the child, as determined under [section 16](#DLM253547):
+- (f) the parent's adjusted taxable income:
+- (g) the first names and date of birth of every dependent child (as defined in [section 35B(3)](#DLM6438927)) of the parent and the amount of the dependent child allowance for each dependent child:
+- (h) the amount of any multi-group allowance to which the parent is entitled:
+- (i) the parent's child support income amount in relation to the child:
+- (j) the combined child support income amounts of the parent and all the child's other parents in relation to the child:
+- (k) the parent's income percentage in relation to the child.
+
+(3) A notice of assessment given under this section to a non-parent receiving carer of a child must set out all of the following that are applicable in relation to each qualifying child to whom the notice relates:
+
+- (a) the child's first names and date of birth:
+- (b) the names of the child's liable parent or parents, and any other parent (subject to [section 88(5)](#DLM254708)):
+- (c) the names of any other non-parent receiving carers of the child (subject to [section 88(5)](#DLM254708)):
+- (d) the proportion of ongoing daily care that the Commissioner has established (under [section 14](#DLM253542)) that the carer provides to the child:
+- (e) the care cost percentage of the carer in relation to the child, as determined under [section 16](#DLM253547):
+- (f) the expenditure on each child for whom the carer provides care, as determined by the relevant child expenditure table:
+- (g) the amount of child support payable by the child's liable parents in respect of the carer.
+
+<details><summary>Amendment history</summary>
+
+- Section 88A: inserted, on 1 April 2015, by [section 17](../2013/12-child-support-amendment-act-2013.md#DLM4071829) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 <a id="DLM254710"></a>
 
-#### 89 Notice to be given to payee
+#### 89 Notification by Commissioner to other payers and payees
 
-(1) The Commissioner shall, as soon as practicable after making an assessment, give to the person in relation to whom the amounts are payable, written notice of the amount of child support or, as the case may be, domestic maintenance so assessed in relation to that person.
+(1) The Commissioner must give written notice under this section to every person who is required under this Act to make payments, and every person entitled under this Act to receive payments, of—
 
-(2) A payee shall not be entitled to receive from the Commissioner any information in relation to the assessment other than that which is required to be given under subsection (1).
+- (a) domestic maintenance; or
+- (b) child support under a voluntary agreement; or
+- (c) child support under a court order.
+
+(2) The notice must set out—
+
+- (a) the amount of domestic maintenance or child support payable; and
+- (b) the name of the payer and the payee; and
+- (c) in the case only of a notice relating to child support, the name of each child in respect of whom payment is to be made.
+
+(3) The notice must be given—
+
+- (a) as soon as practicable after determining the amount payable in respect of a child support year; and
+- (b) after making any assessment that changes the amount payable.
+
+(4) The notice must contain sufficient information to enable the recipient to exercise his or her rights to object under [section 90](#DLM255121) or [91](#DLM255129).
+
+(5) The notice must also include, or be accompanied by, statements that specifically draw to the attention of the recipient his or her right to—
+
+- (a) object under [section 90](#DLM255121) or [91](#DLM255129) if he or she is aggrieved by any of the particulars of the assessment; and
+- (b) apply to a Family Court under [Part 7](#DLM255315).
 
 <details><summary>Amendment history</summary>
 
-- Section 89(1): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 89: replaced, on 1 April 2015, by [section 17](../2013/12-child-support-amendment-act-2013.md#DLM4071829) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -2838,9 +3185,9 @@ In this Part, unless the context otherwise requires,—
 
 - (a) the Commissioner has made, or intends to make, a determination under [section 89M](#DLM254773); and
 - (b) the Commissioner is satisfied that—
-  - (i) the application in relation to the qualifying custodian, the child, or both of the provisions of this Act relating to formula assessment of child support would result in an unjust and inequitable determination of the level of financial support to be provided by the liable parent for the child because of the income, earning capacity, property, and financial resources of the liable parent; and
+  - (i) the application in relation to the receiving carer, the child, or both of the provisions of this Act relating to formula assessment of child support would result in an unjust and inequitable determination of the level of financial support to be provided by the liable parent for the child because of the income, earning capacity, property, and financial resources of the liable parent; and
   - (ii) a determination under this section would be—
-    - (A) just and equitable as regards the child, the qualifying custodian, and the liable parent; and
+    - (A) just and equitable as regards the child, the receiving carer, and the liable parent; and
     - (B) otherwise proper.
 
 (2) [Section 105(4) to (6)](#DLM255350) applies to the Commissioner in the exercise of his or her powers under this section as if—
@@ -2858,6 +3205,8 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 89N: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89N(1)(b)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 89N(1)(b)(ii)(A): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -2865,13 +3214,14 @@ In this Part, unless the context otherwise requires,—
 
 #### 89O Reasons for determination
 
-(1) The Commissioner must give both parties, in writing, the reasons for making a determination under this subpart.
+(1) The Commissioner must give all parties, in writing, the reasons for making a determination under this subpart.
 
 (2) A contravention of subsection (1) in relation to a determination does not affect the validity of the determination.
 
 <details><summary>Amendment history</summary>
 
 - Section 89O: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89O(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -3111,7 +3461,7 @@ The Commissioner may, under this subpart, make a determination expressed to be r
 
 (2) If the Commissioner grants an exemption under subsection (1), the period of exemption commences on the day on which the Commissioner received the application for the exemption.
 
-(3) However, the period of exemption commences on the day on which the Commissioner accepts an application for formula assessment of child support under [section 17(1)](#DLM253548) in relation to the child if—
+(3) However, the period of exemption commences on the day on which the Commissioner receives a properly completed application for formula assessment under [Part 1](#DLM253513) in relation to the child if—
 
 - (a) that application for formula assessment was made on or after the day on which the person referred to in subsection (1)(c) was convicted of the sex offence or was proved to have committed the sex offence before a Youth Court; and
 - (b) the liable parent made the application for the exemption under this subpart within 28 days after the date on which notice of the decision under [section 17(1)](#DLM253548) was given by the Commissioner to the liable parent.
@@ -3121,6 +3471,7 @@ The Commissioner may, under this subpart, make a determination expressed to be r
 <details><summary>Amendment history</summary>
 
 - Section 89Z: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89Z(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -3245,15 +3596,17 @@ A person to whom an exemption has been granted in respect of a part or parts of 
 
 (1) For the purposes of this Part, the term **appealable decision** means—
 
-- (a) a decision under [section 17(1)](#DLM253548) to accept an application for formula assessment of child support:
-- (b) a decision under [section 17(2)](#DLM253548) to refuse to accept an application for formula assessment of child support:
+- (a) a decision to make, or refuse to make, a formula assessment of child support:
+- (b) a decision under [section 14](#DLM253542) establishing the proportion of ongoing daily care that a carer provides to a qualifying child:
+- (ba) a decision as to whether a particular child is or is not a dependent child of a person:
 - (c) a decision not to accept an election made under [section 40](#DLM254018):
 - (ca) a decision under [section 44A](#DLM254052) to reconcile estimated income where no return of income is furnished under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) and the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
-- (d) a decision under [section 45](#DLM254058) or [section 134](#DLM256023) of this Act in relation to the charging of a penalty:
+- (d) a decision that a penalty has been imposed by operation of [section 45](#DLM254058) or [134](#DLM256023):
 - (e) *\[Repealed\]*
 - (f) a decision under [section 57(1)](#DLM254093) to accept an application for acceptance of an agreement:
 - (g) a decision under [section 57(2)](#DLM254093) to refuse to accept an application for acceptance of an agreement:
 - (h) a decision under [section 63](#DLM254309) to accept, or to refuse to accept, an application for acceptance of a variation of an agreement:
+- (ha) a decision made under [section 82(4)](#DLM254391) determining the date on which a change in living circumstances occurred:
 - (i) a decision under [section 89I](#DLM254761) or [89Z](#DLM255106) not to grant an exemption from the payment of financial support:
 - (j) a decision under [section 86](#DLM254398) or a refusal to make any such decision:
 - (ja) a decision under [section 96N](#DLM255172) to make, or to refuse to make, a suspension order:
@@ -3263,10 +3616,14 @@ A person to whom an exemption has been granted in respect of a part or parts of 
 
 <details><summary>Amendment history</summary>
 
+- Section 90(1)(a): replaced, on 1 April 2015, by [section 20(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071835) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 90(1)(b): replaced, on 1 April 2015, by [section 20(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071835) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 90(1)(ba): inserted, on 1 April 2015, by [section 20(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071835) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 90(1)(ca): inserted, on 24 July 1999, by [section 23](../1999/81-child-support-amendment-act-1999.md#DLM31252) of the Child Support Amendment Act 1999 (1999 No 81).
 - Section 90(1)(ca): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 90(1)(d): amended, on 26 July 1996, by section 2 of the Child Support Amendment Act 1996 (1996 No 65).
+- Section 90(1)(d): replaced, on 1 April 2015, by [section 20(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071835) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 90(1)(e): repealed, on 24 July 1999, by [section 17(2)](../1999/81-child-support-amendment-act-1999.md#DLM31246) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 90(1)(ha): inserted, on 1 April 2015, by [section 20(3)](../2013/12-child-support-amendment-act-2013.md#DLM4071835) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 90(1)(i): amended, on 26 September 2006, by [section 18](../2006/42-child-support-amendment-act-2006.md#DLM380968) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 90(1)(ja): inserted (with effect on 1 July 1994), on 15 July 1994, by [section 6(1)](../1994/74-child-support-amendment-act-1994.md#DLM332915) of the Child Support Amendment Act 1994 (1994 No 74).
 
@@ -3278,12 +3635,12 @@ A person to whom an exemption has been granted in respect of a part or parts of 
 
 (1) An objection to an assessment may be made on any or all of the following grounds, but on no other ground:
 
-- (a) that the amount taken by the Commissioner, for the purpose of assessing the amount of child support payable in any child support year, to be the liable parent's income amount is incorrect; or
+- (a) *\[Repealed\]*
 - (b) that the annual or monthly rate of financial support specified in the assessment has not been correctly calculated in accordance with this Act; or
 - (c) that the assessment has incorrectly determined the days in relation to which the financial support is payable; or
 - (d) that an annual rate of financial support specified in the assessment is not correctly assessed because the Commissioner has failed to give effect to any provision of this Act in relation to the assessment.
 
-(2) An objection under this section may be made by any person who has been assessed for child support or domestic maintenance.
+(2) An objection under this section may be made by any person who is affected by the assessment.
 
 (3) Where the assessment objected to under this section is an amended assessment, the person so assessed shall have no further right of objection than that person would have had if the amendment had not been made, except to the extent to which by reason of the amendment a fresh liability in respect of any particular is imposed on that person or an existing liability in respect of any particular is increased.
 
@@ -3291,7 +3648,8 @@ A person to whom an exemption has been granted in respect of a part or parts of 
 
 <details><summary>Amendment history</summary>
 
-- Section 91(2): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 91(1)(a): repealed, on 1 April 2015, by [section 21(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071836) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 91(2): replaced, on 1 April 2015, by [section 21(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071836) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -3305,9 +3663,17 @@ A person to whom an exemption has been granted in respect of a part or parts of 
 
 (3) Every notice of objection shall state fully and in detail the grounds of the person's objection.
 
+(3A) *\[Repealed\]*
+
 (4) The Commissioner shall consider every objection that is properly made under this Act, and may alter the decision or the assessment, as the case may be, pursuant thereto.
 
 Child Support Act 1988 s 82(2) (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 92(3A): repealed, on 1 April 2015, by [section 212](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736334) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM255132"></a>
 
@@ -3335,7 +3701,7 @@ The determination of an objection under this Part shall relate solely to the dec
 
 (2) Subsection (1) does not apply in relation to a person if—
 
-- (a) the person has made an appeal under [section 100](#DLM255328) in relation to a child; and
+- (a) the person has made an appeal under [section 102](#DLM255330) in relation to a child; and
 - (b) a ground of the appeal is that the person was not a parent of the child; and
 - (c) there is not a final decision of a court determining that ground of the appeal.
 
@@ -3347,7 +3713,8 @@ The determination of an objection under this Part shall relate solely to the dec
 
 - Section 95 heading: amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 95(1): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 94(4): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 95(2)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 95(4): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 
 </details>
 
@@ -3361,11 +3728,12 @@ This Part shall not confer any right of objection with respect to any matter (ot
 
 <a id="DLM255138"></a>
 
-## Part 6A Departure from formula assessment of child support initiated by liable parent or qualifying custodian
+## Part 6A Departure from formula assessment of child support initiated by liable parent or receiving carer
 
 <details><summary>Amendment history</summary>
 
 - Part 6A: inserted (with effect on 1 July 1994), on 15 July 1994, by [section 5(1)](../1994/74-child-support-amendment-act-1994.md#DLM332914) of the Child Support Amendment Act 1994 (1994 No 74).
+- Part 6A heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Part 6A heading: amended, on 26 September 2006, by [section 19](../2006/42-child-support-amendment-act-2006.md#DLM380969) of the Child Support Amendment Act 2006 (2006 No 42).
 
 </details>
@@ -3388,21 +3756,27 @@ Child Support (Assessment) Act 1989 s 98A (Aust); Child Support Legislation Amen
 
 #### 96B Application for determination
 
-(1) A qualifying custodian or a liable parent may, by written application, ask the Commissioner to make a determination under this Part.
+(1) Any liable parent or receiving carer of a qualifying child may, by written application, ask the Commissioner to make a determination under this Part.
 
 (2) An application may be made—
 
-- (a) only if a formula assessment is in force in relation to the child, the qualifying custodian, and the liable parent concerned; and
+- (a) only if a formula assessment is in force in relation to the child; and
 - (b) only in relation to child support payable in the child support year commencing on 1 April 1994 or any later child support year; and
 - (c) subject to [section 96L](#DLM255167).
 
-(3) The parties to the application are the liable parent and the qualifying custodian.
+(3) The parties to the application are—
+
+- (a) the applicant; and
+- (b) every other liable parent or receiving carer of the qualifying child.
 
 Child Support (Assessment) Act 1989 s 98B (Aust); Child Support Legislation Amendment Act 1992 s 5 (Aust)
 
 <details><summary>Amendment history</summary>
 
 - Section 96B: inserted (with effect on 1 July 1994), on 15 July 1994, by [section 5(1)](../1994/74-child-support-amendment-act-1994.md#DLM332914) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 96B(1): amended, on 1 April 2015, by [section 22A(1)](../2013/12-child-support-amendment-act-2013.md#DLM5479930) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96B(2)(a): amended, on 1 April 2015, by [section 22A(2)](../2013/12-child-support-amendment-act-2013.md#DLM5479930) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96B(3): replaced, on 1 April 2015, by [section 22A(3)](../2013/12-child-support-amendment-act-2013.md#DLM5479930) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -3416,7 +3790,7 @@ Child Support (Assessment) Act 1989 s 98B (Aust); Child Support Legislation Amen
 - (b) the Commissioner is satisfied that—
   - (i) 1 or more of the grounds for departure referred to in subsection (2) exists or exist; and
   - (ii) it would be—
-    - (A) just and equitable as regards the child, the qualifying custodian, and the liable parent; and
+    - (A) just and equitable as regards the child and all parties to the application; and
     - (B) otherwise proper,—
 
     to make a particular determination under this Part,—
@@ -3438,6 +3812,7 @@ Child Support (Assessment) Act 1989 s 98C (Aust); Child Support Legislation Amen
 <details><summary>Amendment history</summary>
 
 - Section 96C: inserted (with effect on 1 July 1994), on 15 July 1994, by [section 5(1)](../1994/74-child-support-amendment-act-1994.md#DLM332914) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 96C(1)(b)(ii)(A): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -3452,7 +3827,7 @@ Child Support (Assessment) Act 1989 s 98C (Aust); Child Support Legislation Amen
 - (c) [section 107](#DLM255357) (which relates to implementation of orders):
 - (d) [section 119(1)(a)](#DLM255385) (which relates to the cessation of orders).
 
-(2) The Commissioner shall give both parties, in writing, the reasons for making the determination (including the reasons for which the Commissioner is satisfied as required by [section 105(1)](#DLM255350)).
+(2) The Commissioner shall give each party, in writing, the reasons for making the determination (including the reasons for which the Commissioner is satisfied as required by [section 105(1)](#DLM255350)).
 
 (3) A contravention of subsection (2) in relation to a determination does not affect the validity of the determination.
 
@@ -3462,6 +3837,7 @@ Child Support (Assessment) Act 1989 s 98D (Aust); Child Support Legislation Amen
 
 - Section 96D: inserted (with effect on 1 July 1994), on 15 July 1994, by [section 5(1)](../1994/74-child-support-amendment-act-1994.md#DLM332914) of the Child Support Amendment Act 1994 (1994 No 74).
 - Section 96D(1)(d): added, on 26 September 2006, by [section 20](../2006/42-child-support-amendment-act-2006.md#DLM380970) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96D(2): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -3521,9 +3897,9 @@ Child Support (Assessment) Act 1989 s 98F (Aust); Child Support Legislation Amen
 
 <a id="DLM255156"></a>
 
-#### 96H Other party to be notified
+#### 96H Other parties to be notified
 
-(1) The Commissioner shall notify the other party to the application—
+(1) The Commissioner shall notify each other party to the application—
 
 - (a) that an application has been made, and a summary of the grounds on which the application has been made; and
 - (b) that he or she may request a copy of the application and any accompanying documentation from the Commissioner; and
@@ -3533,10 +3909,10 @@ Child Support (Assessment) Act 1989 s 98F (Aust); Child Support Legislation Amen
 
 - (a) be in writing; and
 - (b) be filed with the Commissioner—
-  - (i) within 14 days after the date on which the copy of the application and accompanying documentation is sent to the other party; or
+  - (i) within 14 days after the date on which the copy of the application and accompanying documentation is sent to the party; or
   - (ii) if no request is made for a copy of the application, within 14 days after the date on which the notification is sent.
 
-(3) The Commissioner shall send a copy of the reply and any accompanying documentation to the applicant.
+(3) The Commissioner must send a copy of any reply and accompanying documentation to the applicant, and may send a copy of any reply and accompanying documentation to the other parties.
 
 (4) Nothing in this section applies where the Commissioner refuses to make a determination under [section 96F](#DLM255152) or [section 96G](#DLM255154) or [section 96L(5)](#DLM255167).
 
@@ -3545,6 +3921,10 @@ Child Support (Assessment) Act 1989 s 98G (Aust); Child Support Legislation Amen
 <details><summary>Amendment history</summary>
 
 - Section 96H: inserted (with effect on 1 July 1994), on 15 July 1994, by [section 5(1)](../1994/74-child-support-amendment-act-1994.md#DLM332914) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 96H heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96H(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96H(2)(b)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96H(3): replaced, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 96H(4): amended, on 26 September 2006, by [section 21](../2006/42-child-support-amendment-act-2006.md#DLM380971) of the Child Support Amendment Act 2006 (2006 No 42).
 
 </details>
@@ -3555,17 +3935,17 @@ Child Support (Assessment) Act 1989 s 98G (Aust); Child Support Legislation Amen
 
 (1) In making a decision under this Part in relation to an application, the Commissioner—
 
-- (a) may act on the basis of the application and the reply (if any) and any other information in the Commissioner's possession; and
+- (a) may act on the basis of the application and any reply received and any other information in the Commissioner's possession; and
 - (b) may, but (subject to subsection (2)) is not required to, conduct any enquiries or investigations into the matter.
 
-(2) The Commissioner shall give an opportunity to the applicant and the other party to the application to appear before the Commissioner, and be heard by him or her, if they so wish.
+(2) The Commissioner shall give an opportunity to the applicant and each other party to the application to appear before the Commissioner, and be heard by him or her, if they so wish.
 
 (3) Nothing in subsection (2)—
 
-- (a) empowers the Commissioner to compel a party to an application to appear before the Commissioner in the presence of the other party; or
+- (a) empowers the Commissioner to compel a party to an application to appear before the Commissioner in the presence of any other party; or
 - (b) applies where the Commissioner refuses to make a determination under [section 96F](#DLM255152) or [section 96G](#DLM255154) or [section 96L(5)](#DLM255167).
 
-(4) Notwithstanding subsection (2), where the other party to the application fails to file a reply or does not file a reply within the prescribed time, the Commissioner may refuse to hear that party.
+(4) Notwithstanding subsection (2), where any other party to the application fails to file a reply or does not file a reply within the prescribed time, the Commissioner may refuse to hear that party.
 
 (5) Any hearing before the Commissioner, and any enquiry or investigation carried out by the Commissioner, is to be carried out as the Commissioner thinks fit and the Commissioner is not bound by any rules of evidence.
 
@@ -3576,7 +3956,11 @@ Child Support (Assessment) Act 1989 s 98H (Aust); Child Support Legislation Amen
 <details><summary>Amendment history</summary>
 
 - Section 96I: inserted (with effect on 1 July 1994), on 15 July 1994, by [section 5(1)](../1994/74-child-support-amendment-act-1994.md#DLM332914) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 96I(1)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96I(2): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96I(3)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 96I(3)(b): amended, on 26 September 2006, by [section 22](../2006/42-child-support-amendment-act-2006.md#DLM380972) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96I(4): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -3760,12 +4144,14 @@ The Commissioner may, under this Part, make a determination expressed to be retr
 
 (2) The parties to proceedings under this Part are—
 
-- (a) the liable parent; and
-- (b) the qualifying custodian if he or she elects to become a party under [section 96Y](#DLM255197).
+- (a) the parent (who may, but need not, be a liable parent) who is the subject of a review under this Part (the **subject parent**); and
+- (b) any receiving carer, whether a parent or non-parent, of the child who elects, under [section 96Y](#DLM255197), to become a party; and
+- (c) a liable parent who is not the subject parent, but who elects, under [section 96Y](#DLM255197), to become a party.
 
 <details><summary>Amendment history</summary>
 
 - Section 96Q: inserted, on 26 September 2006, by [section 24](../2006/42-child-support-amendment-act-2006.md#DLM380975) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96Q(2): replaced, on 1 April 2015, by [section 23](../2013/12-child-support-amendment-act-2013.md#DLM4071839) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -3777,7 +4163,7 @@ The Commissioner may, under this Part, make a determination expressed to be retr
 
 - (a) by virtue of special circumstances, application in relation to the child of the provisions of this Act relating to formula assessment of child support would result in an unjust and inequitable determination of the level of child support to be provided by the liable parent for the child because of the income, earning capacity, property, and financial resources of either parent or the child; and
 - (b) a determination under this Part would be—
-  - (i) just and equitable as regards the child, the qualifying custodian, and the liable parent; and
+  - (i) just and equitable as regards the child, the receiving carer, and the liable parent; and
   - (ii) otherwise proper.
 
 (2) [Section 105(4) to (6)](#DLM255350) applies to the Commissioner in the exercise of his or her powers under this section as if—
@@ -3788,6 +4174,7 @@ The Commissioner may, under this Part, make a determination expressed to be retr
 <details><summary>Amendment history</summary>
 
 - Section 96R: inserted, on 26 September 2006, by [section 24](../2006/42-child-support-amendment-act-2006.md#DLM380975) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96R(1)(b)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -3810,34 +4197,41 @@ The Commissioner may, under this Part, make a determination expressed to be retr
 
 <a id="DLM255187"></a>
 
-#### 96T Notice to liable parent giving chance to respond
+#### 96T Notice to subject parent giving chance to respond
 
 If the Commissioner is satisfied that there are reasonable grounds to believe that a determination under this Part may be appropriate, the Commissioner must—
 
-- (a) notify the liable parent; and
-- (b) send to the liable parent a statement of reasons as to why the Commissioner is satisfied that a determination under this Part may be appropriate; and
-- (c) notify the liable parent that he or she may make a written response.
+- (a) notify the subject parent; and
+- (b) send to the subject parent a statement of reasons as to why the Commissioner is satisfied that a determination under this Part may be appropriate; and
+- (c) notify the subject parent that he or she may make a written response.
 
 <details><summary>Amendment history</summary>
 
 - Section 96T: inserted, on 26 September 2006, by [section 24](../2006/42-child-support-amendment-act-2006.md#DLM380975) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96T heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96T(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96T(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96T(c): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 <a id="DLM255189"></a>
 
-#### 96U Written response by liable parent
+#### 96U Written response by subject parent
 
-(1) A liable parent may respond in writing to a notification by the Commissioner under [section 96T](#DLM255187).
+(1) A subject parent may respond in writing to a notification by the Commissioner under [section 96T](#DLM255187).
 
 (2) A written response under this section must be—
 
 - (a) made to the Commissioner in a manner specified by the Commissioner; and
-- (b) filed with the Commissioner within 28 days after the date the liable parent is sent notification under [section 96T](#DLM255187).
+- (b) filed with the Commissioner within 28 days after the date the subject parent is sent notification under [section 96T](#DLM255187).
 
 <details><summary>Amendment history</summary>
 
 - Section 96U: inserted, on 26 September 2006, by [section 24](../2006/42-child-support-amendment-act-2006.md#DLM380975) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96U heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96U(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96U(2)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -3847,98 +4241,123 @@ If the Commissioner is satisfied that there are reasonable grounds to believe th
 
 As soon as practicable after the expiry of the period referred to in [section 96U(2)(b)](#DLM255189), the Commissioner must—
 
-- (a) consider any written response filed by the liable parent; and
+- (a) consider any written response filed by the subject parent; and
 - (b) decide whether to start proceedings under this Part.
 
 <details><summary>Amendment history</summary>
 
 - Section 96V: inserted, on 26 September 2006, by [section 24](../2006/42-child-support-amendment-act-2006.md#DLM380975) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96V(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 <a id="DLM255193"></a>
 
-#### 96W Commissioner to notify liable parent
+#### 96W Commissioner to notify subject parent
 
-(1) The Commissioner must notify the liable parent, in writing, as to whether the Commissioner has decided to start proceedings under this Part.
+(1) The Commissioner must notify the subject parent, in writing, as to whether the Commissioner has decided to start proceedings under this Part.
 
 (2) If the Commissioner decides to start proceedings under this Part, the Commissioner must also—
 
-- (a) notify the liable parent of the rights of the liable parent and of the qualifying custodian (if the qualifying custodian elects to become a party under [section 96Y](#DLM255197)) to make written representations and receive information in accordance with [section 96Z](#DLM255199); and
-- (b) provide the liable parent with a summary of the information on which the Commissioner has based his or her decision.
+- (a) notify the subject parent with the rights of the subject parent and of any receiving carer or liable parent who elects to become a party under [section 96Y](#DLM255197) to make written representations and receive information in accordance with [section 96Z](#DLM255199); and
+- (b) provide the subject parent with a summary of the information on which the Commissioner has based his or her decision.
 
 <details><summary>Amendment history</summary>
 
 - Section 96W: inserted, on 26 September 2006, by [section 24](../2006/42-child-support-amendment-act-2006.md#DLM380975) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96W heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96W(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96W(2)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96W(2)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 <a id="DLM255195"></a>
 
-#### 96X Commissioner to notify qualifying custodian
+#### 96X Commissioner to notify receiving carers and liable parent who is not subject parent
 
-If the Commissioner decides to start proceedings under this Part, the Commissioner must notify the qualifying custodian, in writing, of—
+If the Commissioner decides to start proceedings under this Part, the Commissioner must notify the receiving carers and any liable parent who is not the subject parent, in writing, of—
 
 - (a) the Commissioner's decision; and
-- (b) the qualifying custodian's rights of election under [section 96Y](#DLM255197); and
-- (c) the rights of the liable parent and of the qualifying custodian (if the qualifying custodian elects to become a party under [section 96Y](#DLM255197)) to make written representations and receive information in accordance with [section 96Z](#DLM255199).
+- (b) the receiving carer's or liable parent's rights of election under [section 96Y](#DLM255197); and
+- (c) the rights of the subject parent and of any receiving carer or liable parent who elects to become a party under [section 96Y](#DLM255197) to make written representations and receive information in accordance with [section 96Z](#DLM255199).
 
 <details><summary>Amendment history</summary>
 
 - Section 96X: inserted, on 26 September 2006, by [section 24](../2006/42-child-support-amendment-act-2006.md#DLM380975) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96X heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96X: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96X(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96X(c): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 <a id="DLM255197"></a>
 
-#### 96Y Election by qualifying custodian to become party or discontinue proceedings
+#### 96Y Election by receiving carer or by liable parent who is not subject parent to become party or discontinue proceedings
 
-(1) The qualifying custodian may elect to become a party to proceedings before the Commissioner under this Part.
+(1) Any receiving carer, or any liable parent who is not the subject parent, may elect to become a party to proceedings before the Commissioner under this Part.
 
-(2) The qualifying custodian may,—
+(2) A receiving carer, or a liable parent who is not a subject parent, may elect to discontinue proceedings in relation to a formula assessment of child support that was or will become payable, except that—
 
-- (a) if he or she is not in receipt of a social security benefit, elect that the Commissioner discontinue proceedings under this Part in relation to formula assessment of child support that will become payable; and
-- (b) if he or she was not in receipt of a social security benefit when child support was payable in relation to a particular period under a formula assessment, elect that the Commissioner discontinue proceedings under this Part in relation to formula assessment of child support payable in relation to that period.
+- (a) a receiving carer who was a social security beneficiary during a particular period may not elect to discontinue proceedings in respect of child support that was payable during that period; and
+- (b) a receiving carer who is a social security beneficiary may not elect to discontinue proceedings in respect of child support that will become payable.
 
-(3) If a qualifying custodian makes an election under subsection (1) or (2), the election must be—
+(3) If a receiving carer or liable parent makes an election under subsection (1) or (2), the election must be—
 
 - (a) in writing; and
-- (b) filed with the Commissioner within 14 days after the date on which the Commissioner sends notification to the qualifying custodian under [section 96X](#DLM255195).
+- (b) filed with the Commissioner within 14 days after the date on which the Commissioner sends notification to the receiving carer or liable parent under [section 96X](#DLM255195).
 
-(4) The Commissioner must inform the liable parent of any election made by the qualifying custodian under this section as soon as practicable after it is filed with the Commissioner.
+(4) The Commissioner must inform the subject parent of any election made by a receiving carer or by a liable parent who is not the subject parent under this section as soon as practicable after it is filed with the Commissioner.
 
-(5) A qualifying custodian may become a party to proceedings under this Part only in accordance with this section.
+(5) A receiving carer or liable parent who is not the subject parent may become a party to proceedings under this Part only in accordance with this section.
 
-(6) If a qualifying custodian makes an election under subsection (2) to discontinue proceedings in relation to formula assessment of child support that was or will become payable, the Commissioner must discontinue the proceedings that relate to formula assessment of that child support in accordance with the election.
+(6) If a receiving carer or liable parent who is not the subject parent makes an election under subsection (2) to discontinue proceedings in relation to formula assessment of child support that was or will become payable, the Commissioner must discontinue the proceedings that relate to formula assessment of that child support in accordance with the election.
 
 <details><summary>Amendment history</summary>
 
 - Section 96Y: inserted, on 26 September 2006, by [section 24](../2006/42-child-support-amendment-act-2006.md#DLM380975) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96Y heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96Y(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96Y(2): replaced, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96Y(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96Y(3)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96Y(4): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96Y(5): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96Y(6): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 <a id="DLM255199"></a>
 
-#### 96Z Written representations by liable parent or qualifying custodian
+#### 96Z Written representations by parties
 
-(1) A liable parent, and a qualifying custodian who elects to become a party under [section 96Y](#DLM255197), may each make written representations as to whether the grounds for a determination under this Part exist.
+(1) Any party may make written representations as to whether the grounds for a determination under this Part exist.
 
-(2) Any written representations made by a liable parent or qualifying custodian in proceedings under this Part must be—
+(2) Any written representations made by a party in proceedings under this Part must be—
 
 - (a) made to the Commissioner in a manner specified by the Commissioner; and
 - (b) filed with the Commissioner,—
-  - (i) in the case of a liable parent, within 14 days after the date on which the liable parent is sent notification under [section 96W](#DLM255193); and
-  - (ii) in the case of a qualifying custodian, within 14 days after the date on which the qualifying custodian is sent notification under [section 96X](#DLM255195).
+  - (i) in the case of a subject parent, within 14 days after the date on which the subject parent is sent notification under [section 96W](#DLM255193); and
+  - (ii) in the case of a receiving carer or a liable parent who is not the subject parent, within 14 days after the date on which the receiving carer or a liable parent who is not the subject parent is sent notification under [section 96X](#DLM255195).
 
-(3) A liable parent is entitled to receive a copy of any written representations (and any accompanying documentation) that the qualifying custodian provides to the Commissioner under this section.
+(3) A subject parent is entitled to receive a copy of any written representations (and any accompanying documentation) that the receiving carer or liable parent who is not the subject parent provides to the Commissioner under this section.
 
-(4) A qualifying custodian who elects to become a party in accordance with [section 96Y](#DLM255197) is entitled to receive a copy of any written representations (and any accompanying documentation) that the liable parent provides to the Commissioner under this section if those representations are provided to the Commissioner after the liable parent is sent notification under [section 96W](#DLM255193).
+(4) A receiving carer or liable parent who is not the subject parent who elects to become a party in accordance with [section 96Y](#DLM255197) is entitled to receive a copy of any written representations (and any accompanying documentation) that the subject parent provides to the Commissioner under this section if those representations are provided to the Commissioner after the subject parent is sent notification under [section 96W](#DLM255193).
 
-(5) For the purposes of this Part, a qualifying custodian is not entitled to any information relating to the liable parent that is in the Commissioner's possession other than information that came into the Commissioner's possession in the course of proceedings under this Part after those proceedings are started under [section 96V](#DLM255191).
+(5) For the purposes of this Part, a receiving carer or liable parent who is not the subject parent is not entitled to any information relating to the subject parent that is in the Commissioner's possession other than information that came into the Commissioner's possession in the course of proceedings under this Part after those proceedings are started under [section 96V](#DLM255191).
 
 <details><summary>Amendment history</summary>
 
 - Section 96Z: inserted, on 26 September 2006, by [section 24](../2006/42-child-support-amendment-act-2006.md#DLM380975) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96Z heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96Z(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96Z(2): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96Z(2)(b)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96Z(2)(b)(ii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96Z(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96Z(4): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96Z(5): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -3951,14 +4370,14 @@ If the Commissioner decides to start proceedings under this Part, the Commission
 - (a) may act on the basis of any information in the Commissioner's possession; and
 - (b) may, but (subject to subsection (2)) is not required to, conduct any enquiries or investigations into the matter.
 
-(2) The Commissioner must give an opportunity to the liable parent and to the qualifying custodian (if that person is a party to the proceedings) to appear before the Commissioner and be heard by him or her, if they so wish.
+(2) The Commissioner must give an opportunity to each party to appear before the Commissioner and be heard by him or her, if they so wish.
 
 (3) Nothing in subsection (2)—
 
 - (a) empowers the Commissioner to compel a party to appear before the Commissioner in the presence of the other party; or
 - (b) applies if the Commissioner refuses to make a determination under [section 96ZC](#DLM255305).
 
-(4) Despite subsection (2), if a qualifying custodian who elects to become a party in accordance with [section 96Y](#DLM255197) fails to file any written representations within the prescribed time, the Commissioner may refuse to hear that person.
+(4) Despite subsection (2), if a receiving carer or liable parent who is not the subject parent who elects to become a party in accordance with [section 96Y](#DLM255197) fails to file any written representations within the prescribed time, the Commissioner may refuse to hear that person.
 
 (5) Any hearing before the Commissioner, and any enquiry or investigation carried out by the Commissioner, must be carried out as the Commissioner thinks fit and the Commissioner is not bound by any rules of evidence.
 
@@ -3967,6 +4386,8 @@ If the Commissioner decides to start proceedings under this Part, the Commission
 <details><summary>Amendment history</summary>
 
 - Section 96ZA: inserted, on 26 September 2006, by [section 24](../2006/42-child-support-amendment-act-2006.md#DLM380975) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96ZA(2): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96ZA(4): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -3981,16 +4402,19 @@ If the Commissioner decides to start proceedings under this Part, the Commission
 - (c) [section 107](#DLM255357) (which relates to implementation of orders):
 - (d) [section 119(1)(a)](#DLM255385) (which relates to cessation of orders).
 
-(2) The Commissioner must, in writing, give reasons for making the determination (including the reasons why the Commissioner is satisfied, in accordance with [section 96R](#DLM255183), that a determination should be made) to—
+(2) The Commissioner must, in writing, give reasons for making the determination (including the reasons why the Commissioner is satisfied, in accordance with [section 96R](#DLM255183), that a determination should be made) to each party to the proceedings.
 
-- (a) the liable parent; and
-- (b) the qualifying custodian if the qualifying custodian has elected to become a party in accordance with [section 96Y](#DLM255197).
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
 
 (3) A contravention of subsection (2) in relation to a determination does not affect the validity of the determination.
 
 <details><summary>Amendment history</summary>
 
 - Section 96ZB: inserted, on 26 September 2006, by [section 24](../2006/42-child-support-amendment-act-2006.md#DLM380975) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96ZB(2): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96ZB(2)(a): repealed, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96ZB(2)(b): repealed, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -4000,13 +4424,15 @@ If the Commissioner decides to start proceedings under this Part, the Commission
 
 (1) If the Commissioner is satisfied, at any time after starting proceedings under this Part, that the matters in issue are too complex to be dealt with under this Part, the Commissioner may refuse to make the determination without taking any further action under this Part.
 
-(2) The Commissioner must give the qualifying custodian and the liable parent the reasons, in writing, for refusing to make the determination.
+(2) The Commissioner must give each parent and receiving carer affected by the proceedings the reasons, in writing, for refusing to make the determination.
 
-(3) The Commissioner may recommend that the qualifying custodian make an application to the court for an order under [section 104](#DLM255345).
+(3) The Commissioner may recommend that the receiving carer or the liable parent make an application to the court for an order under [section 104](#DLM255345).
 
 <details><summary>Amendment history</summary>
 
 - Section 96ZC: inserted, on 26 September 2006, by [section 24](../2006/42-child-support-amendment-act-2006.md#DLM380975) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96ZC(2): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96ZC(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -4121,21 +4547,14 @@ The Supreme Court, the Court of Appeal, the High Court, District Courts, and Fam
 - (a) for an appeal on, or other order relating to, a formula assessment or an order under [section 109](#DLM255362), the minimum annual rate for that year under [section 72(1)(a)](#DLM254334); and
 - (b) for all other orders, $520.
 
-(2) Where—
+(2) Subsection (2A) applies when—
 
 - (a) an order would, but for this section, operate in a child support year so as to reduce the annual rate of child support payable under a formula assessment below the minimum annual rate for that year under [section 72(1)(a)](#DLM254334); and
-- (b) the child support payable under the formula assessment is payable in relation to more than 1 eligible custodian,—
+- (b) the child support payable is payable under the formula assessment in respect of more than 1 receiving carer.
 
-the annual rate of child support payable in the child support year for each custodian is the minimum annual rate for that year under [section 72(1)(a)](#DLM254334) multiplied by a factor calculated using the following formula:
+(2A) When this subsection applies, the annual rate of child support payable in the child support year to each receiving carer is the minimum annual rate under [section 72(1)(a)](#DLM254334) divided between the receiving carers on the basis of the number of qualifying children of the liable parent that each receiving carer provides care for.
 
-![Image](142-child-support-act-1991/childs98.jpg)
-
-where—
-
-- (a) is the annual rate of child support that would, but for subsection (1), be payable in relation to the eligible custodian by the liable parent; and
-- (b) is the annual rate of child support that would, but for subsection (1), be payable in relation to all of the eligible custodians under the formula assessment by the liable parent.
-
-(3) Subsection (2) applies notwithstanding—
+(3) Subsection (2A) applies notwithstanding—
 
 - (a) that the annual rate of child support payable in respect of a child to whom the order relates is greater than the rate provided for by the order:
 - (b) that the annual rate of child support payable in respect of a child to whom the order does not relate is greater than the rate which would have been payable if the order had not been made.
@@ -4143,8 +4562,9 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 98(1): substituted, on 7 November 2001, by [section 5(2)](../2001/90-child-support-amendment-act-2001.md#DLM119913) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 98(2): amended, on 7 November 2001, by [section 5(2)](../2001/90-child-support-amendment-act-2001.md#DLM119913) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 98(2)(a): substituted, on 7 November 2001, by [section 5(2)](../2001/90-child-support-amendment-act-2001.md#DLM119913) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 98(2): replaced, on 1 April 2015, by [section 213(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736335) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 98(2A): inserted, on 1 April 2015, by [section 213(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736335) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 98(3): amended, on 1 April 2015, by [section 213(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736335) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -4152,11 +4572,11 @@ where—
 
 #### 99 Declarations in respect of step-parents
 
-(1) Any person who is an eligible custodian of a child may apply to a Family Court for a declaration that a specified person is a step-parent of the child.
+(1) A parent or receiving carer of a child may apply to a Family Court for a declaration that a specified person is a step-parent of the child.
 
 (2) Any person who wishes to be declared to be a step-parent of a child for the purposes of this Act may apply to a Family Court for a declaration to that effect.
 
-(3) Subject to [section 125](#DLM256006), the parties to the proceeding are the custodian of the child in respect of whom the declaration is sought and the person whom the application seeks to be declared to be a step-parent of the child.
+(3) Subject to [section 125](#DLM256006), the parties to the proceeding are the applicant for the declaration under this section and the person whom the application seeks to be declared to be a step-parent of the child.
 
 (4) In determining whether to grant a declaration that a person is a step-parent of a child, the court shall have regard to the following circumstances:
 
@@ -4172,6 +4592,8 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Section 99(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 99(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 99(4)(d): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 
 </details>
@@ -4182,61 +4604,31 @@ where—
 
 #### 100 Appeal by person from whom formula assessment of child support sought
 
-(1) Where—
+<details><summary>Amendment history</summary>
 
-- (a) any person objects to the Commissioner's decision under [section 17(1)](#DLM253548) to accept an application for formula assessment of child support; and
-- (b) the Commissioner disallows the objection,—
+- Section 100: repealed, on 1 April 2015, by [section 24](../2013/12-child-support-amendment-act-2013.md#DLM4071842) of the Child Support Amendment Act 2013 (2013 No 12).
 
-the objector may appeal to a Family Court against that decision.
+</details>
 
-(2) The appeal must be lodged within 2 months after the date upon which notice of disallowance of the objection is given to the objector by or on behalf of the Commissioner.
-
-(3) Subject to [section 125](#DLM256006), the parties to the appeal are the objector and the Commissioner.
-
-(4) If the court hearing such an appeal is satisfied that, at the time the application was received,—
-
-- (a) the application was not made in respect of a qualifying child; or
-- (b) the application was not made by an eligible applicant; or
-- (c) the application required the payment of child support by a person who was not liable to pay child support under this Act in respect of that child,—
-
-the court shall uphold the appeal.
-
-(5) If the court upholds the appeal, the Commissioner is deemed not to have accepted the application for formula assessment of child support in respect of the child and shall, as soon as is practicable, take such action as is necessary to give effect to the decision.
-
-Child Support (Assessment) Act 1989 s 107 (Aust)
+*\[Repealed\]*
 
 <a id="DLM255329"></a>
 
 #### 101 Appeal by unsuccessful applicant for formula assessment
 
-(1) Where—
+<details><summary>Amendment history</summary>
 
-- (a) any person objects to the Commissioner's decision under [section 17(2)](#DLM253548) to refuse to accept an application for formula assessment of child support; and
-- (b) the Commissioner disallows the objection,—
+- Section 101: repealed, on 1 April 2015, by [section 24](../2013/12-child-support-amendment-act-2013.md#DLM4071842) of the Child Support Amendment Act 2013 (2013 No 12).
 
-the objector may appeal to a Family Court against that decision.
+</details>
 
-(2) The appeal must be lodged within 2 months after the date upon which notice of disallowance of the objection is given to the objector by or on behalf of the Commissioner.
-
-(3) Subject to [section 125](#DLM256006), the parties to the appeal are the objector and the Commissioner.
-
-(4) If the court hearing such an appeal is satisfied that, at the time that the application was made,—
-
-- (a) the application was made in respect of a qualifying child; and
-- (b) the application was made by an eligible applicant; and
-- (c) the application required the payment of child support by a person who was liable to pay child support under this Act in respect of that child,—
-
-the court shall uphold the appeal.
-
-(5) If the court upholds the appeal, the Commissioner is deemed to have accepted the application for formula assessment of child support in respect of the child and shall, as soon as is practicable, take such action as is necessary to give effect to the decision.
-
-Child Support (Assessment) Act 1989 s 106 (Aust)
+*\[Repealed\]*
 
 <a id="DLM255330"></a>
 
-#### 102 Appeals against other administrative decisions of Commissioner
+#### 102 Appeals against decisions of Commissioner
 
-(1) Where the Commissioner disallows an objection made under [section 90](#DLM255121) (other than an objection to which [section 100](#DLM255328) or [section 101](#DLM255329) applies), the objector may appeal to a Family Court against that decision.
+(1) Where the Commissioner disallows an objection made under [section 90](#DLM255121), the objector may appeal to a Family Court against that decision.
 
 (2) The appeal must be lodged within 2 months after the date upon which notice of disallowance of the objection is given to the objector by or on behalf of the Commissioner.
 
@@ -4248,23 +4640,38 @@ Child Support (Assessment) Act 1989 s 106 (Aust)
 
 Child Support (Assessment) Act 1989 s 132 (Aust)
 
+<details><summary>Amendment history</summary>
+
+- Section 102 heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 102(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
 <a id="DLM255331"></a>
 
 #### 103 Appeals against assessments
 
-(1) Where the Commissioner disallows in whole or in part an objection made under [section 91](#DLM255129) to an assessment, any person who is a liable person in respect of that assessment may appeal to a Family Court against the assessment.
+(1) Where the Commissioner disallows in whole or in part an objection made under [section 91](#DLM255129) to an assessment, any person affected by the assessment may appeal to a Family Court against the assessment.
 
 (2) The appeal must be lodged within 2 months after the date upon which notice of disallowance of the objection is given to the objector by or on behalf of the Commissioner.
 
-(3) The parties to the appeal are the liable person in relation to whom the assessment was made and the Commissioner.
+(3) The parties to the appeal are the person or persons affected by the assessment and the Commissioner.
 
 (4) A Family Court hearing an appeal under this section shall make such order correcting the assessment to which the appeal relates as the circumstances require.
 
 (5) When a Family Court makes an order under this section, the Commissioner shall, as soon as practicable, take such action as is necessary to give effect to the decision (whether by amending the assessment or otherwise).
 
-(6) In subsequently making any assessment in relation to the liable person concerned, the Commissioner shall act on the basis of the decision of the court to the extent to which it is applicable.
+(6) In subsequently making any assessment in relation to the persons concerned, the Commissioner shall act on the basis of the decision of the court to the extent to which it is applicable.
 
 Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 103(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 103(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 103(6): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
 
 ### Appeals in relation to determinations
 
@@ -4306,7 +4713,7 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 
 #### 103B Appeal by respondent from determination under Part 6A
 
-(1) A qualifying custodian may appeal to a Family Court against a determination made by the Commissioner under [Part 6A](#DLM255138) if the qualifying custodian is not the person who made the application for the determination under [section 96B](#DLM255143).
+(1) A receiving carer may appeal to a Family Court against a determination made by the Commissioner under [Part 6A](#DLM255138) if the receiving carer is not the person who made the application for the determination under [section 96B](#DLM255143).
 
 (2) A liable parent may appeal to a Family Court against a determination made by the Commissioner under [Part 6A](#DLM255138) if the liable parent is not the person who made the application for the determination under [section 96B](#DLM255143).
 
@@ -4318,13 +4725,15 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 (4) The parties to an appeal are, subject to [section 125](#DLM256006),—
 
 - (a) the appellant; and
-- (b) the other party to the proceedings under [Part 6A](#DLM255138).
+- (b) any other party to the proceedings under [Part 6A](#DLM255138).
 
 (5) An appeal under this section is by way of rehearing.
 
 <details><summary>Amendment history</summary>
 
 - Section 103B: inserted, on 26 September 2006, by [section 25](../2006/42-child-support-amendment-act-2006.md#DLM380994) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 103B(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 103B(4)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -4332,7 +4741,7 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 
 #### 103C Appeal from determination under Part 6B
 
-(1) A qualifying custodian or a liable parent may appeal to a Family Court against a determination made by the Commissioner under [Part 6B](#DLM255179).
+(1) Any party referred to in [section 96Q(2)](#DLM255181) may appeal to a Family Court against a determination made by the Commissioner under [Part 6B](#DLM255179).
 
 (2) An appeal under this section must be lodged within—
 
@@ -4342,7 +4751,7 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 (3) The parties to an appeal are—
 
 - (a) the appellant; and
-- (b) the other party (if any) to the proceedings before the Commissioner resulting in the determination; and
+- (b) any other party to the proceedings before the Commissioner resulting in the determination; and
 - (c) the Commissioner.
 
 (4) An appeal under this section is by way of rehearing.
@@ -4350,6 +4759,8 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 103C: inserted, on 26 September 2006, by [section 25](../2006/42-child-support-amendment-act-2006.md#DLM380994) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 103C(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 103C(3)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -4386,19 +4797,22 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 
 (1) When a decision of a Family Court making an order in determination of an appeal under [section 103D](#DLM255340) becomes final, the Commissioner must, as soon as practicable, take the action necessary to give effect to the decision in relation to any—
 
-- (a) formula assessment that has been made in relation to the child, the qualifying custodian, and the liable parent concerned (whether by amending the assessment or otherwise); or
+- (a) formula assessment that has been made in relation to the child, the receiving carer, and the liable parent concerned (whether by amending the assessment or otherwise); or
 - (b) exemption granted under this Act in relation to the payee and the liable person concerned (whether by amending an assessment or otherwise).
 
 (2) Subject to subsection (3), in subsequently making an assessment in relation to the child, the payee, and the liable person concerned while the order is in force, the Commissioner must act on the basis of the provisions of this Act as modified by the order.
 
 (3) Despite subsection (2), if the Commissioner becomes aware of a change in circumstances which, had that change occurred before the making of that order, could reasonably be expected to have resulted in the order being different from that which was made, the Commissioner may—
 
-- (a) amend an existing formula assessment in relation to the child, the qualifying custodian, and the liable parent concerned to reflect that change in any manner that the Commissioner considers appropriate; or
-- (b) in subsequently making a formula assessment in relation to the child, the qualifying custodian, and the liable parent concerned while the order is in force, act on the basis of the provisions of this Act as modified to reflect the tenor of the order and the change in circumstances that has occurred since the order was made.
+- (a) amend an existing formula assessment in relation to the child, the receiving carer, and the liable parent concerned to reflect that change in any manner that the Commissioner considers appropriate; or
+- (b) in subsequently making a formula assessment in relation to the child, the receiving carer, and the liable parent concerned while the order is in force, act on the basis of the provisions of this Act as modified to reflect the tenor of the order and the change in circumstances that has occurred since the order was made.
 
 <details><summary>Amendment history</summary>
 
 - Section 103E: inserted, on 26 September 2006, by [section 25](../2006/42-child-support-amendment-act-2006.md#DLM380994) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 103E(1)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 103E(3)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 103E(3)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -4408,19 +4822,19 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 
 #### 104 Application for departure from formula assessment in special circumstances
 
-(1) A qualifying custodian or a liable parent may apply to a Family Court for an order that all or some of the provisions of this Act relating to the formula assessment of child support be departed from in relation to a child.
+(1) A receiving carer or a liable parent may apply to a Family Court for an order that all or some of the provisions of this Act relating to the formula assessment of child support be departed from in relation to a child.
 
 (2) An application may be made only if—
 
-- (a) a formula assessment is in force in relation to the child, the qualifying custodian, and the liable parent concerned; and
+- (a) a formula assessment is in force in relation to the child, the receiving carer, and the liable parent concerned; and
 - (b) either—
   - (i) the Commissioner has made a determination under [Part 6A](#DLM255138) in relation to the matter and the person who applies under this section is the person who applied for that determination; or
   - (ii) the Commissioner has refused to make a determination under [Part 6A](#DLM255138) in relation to the matter; or
   - (iia) the Commissioner has refused to make a determination under [Part 6B](#DLM255179) in relation to the matter after having commenced proceedings under that Part; or
-  - (iii) the qualifying custodian or the liable parent are parties to another application pending in a Family Court and the court is satisfied that it would be appropriate for the court to consider an application made under this section at the same time as it hears the other application; or
+  - (iii) the receiving carer or the liable parent are parties to another application pending in a Family Court and the court is satisfied that it would be appropriate for the court to consider an application made under this section at the same time as it hears the other application; or
   - (iv) the application relates, wholly or in part, to child support payable in the child support year ending on 31 March 1994 or any earlier child support year.
 
-(3) Subject to [section 125](#DLM256006), the parties to the application are the liable parent and the qualifying custodian.
+(3) Subject to [section 125](#DLM256006), the parties to the application are the liable parent and the receiving carer.
 
 (4) Subject to [section 117](#DLM255382), the fact that an application is made by any person under this section does not suspend, interfere with, or affect—
 
@@ -4430,10 +4844,14 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 104(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 104(2): substituted (with effect on 1 July 1994), on 15 July 1994, by [section 6(1)](../1994/74-child-support-amendment-act-1994.md#DLM332915) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 104(2)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 104(2)(b)(i): amended, on 26 September 2006, by [section 26(1)](../2006/42-child-support-amendment-act-2006.md#DLM381301) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 104(2)(b)(ii): amended, on 26 September 2006, by [section 26(2)](../2006/42-child-support-amendment-act-2006.md#DLM381301) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 104(2)(b)(iia): inserted, on 26 September 2006, by [section 26(3)](../2006/42-child-support-amendment-act-2006.md#DLM381301) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 104(2)(b)(iii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 104(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -4445,7 +4863,7 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 
 - (a) 1 or more of the grounds for departure mentioned in subsection (2) exists or exist; and
 - (b) it would be—
-  - (i) just and equitable as regards the child, the qualifying custodian, and the liable parent; and
+  - (i) just and equitable as regards the child, the receiving carer, and the liable parent; and
   - (ii) otherwise proper,—
 
   to make a particular order of the type specified in [section 106](#DLM255352),—
@@ -4461,17 +4879,17 @@ the court may make the order.
     - (A) himself or herself; or
     - (B) any other child or another person whom the parent has a duty to maintain; or
 - (b) that, in the special circumstances of the case, the costs of maintaining the child are significantly affected because—
-  - (i) of high costs incurred by a liable parent or a qualifying custodian in enabling that liable parent access to the child; or
+  - (i) of high costs incurred by a parent or a receiving carer in enabling a parent or receiving carer to have contact with the child; or
   - (ii) of special needs of the child; or
   - (iii) the child is being cared for, educated, or trained in the manner that was expected by either of his or her parents; or
 - (c) that, by virtue of special circumstances, application in relation to the child of the provisions of this Act relating to formula assessment of child support would result in an unjust and inequitable determination of the level of financial support to be provided by the liable parent for the child because of—
   - (i) the income, earning capacity, property, and financial resources of either parent or the child; or
-  - (ii) any payments, and any transfer or settlement of property, previously made (whether under this Act, the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944) or otherwise) by the liable parent to the child, to the qualifying custodian, or to any other person for the benefit of the child; or
-  - (iii) an entitlement of the custodian to the continued occupancy of a property in which the liable parent has a financial interest.
+  - (ii) any payments, and any transfer or settlement of property, previously made (whether under this Act, the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944) or otherwise) by the liable parent or a receiving carer to the child, to a liable parent or a receiving carer, or to any other person for the benefit of the child; or
+  - (iii) an entitlement of the liable parent or receiving carer to the continued occupancy of a property in which the liable parent or receiving carer has a financial interest.
 
-(3) For the purposes of subsection (2)(b)(i), costs incurred in enabling a liable parent access to the child are not to be taken to be high unless the total of those costs during a child support year is more than 5% of the child support income amount for the year in relation to the person concerned.
+(3) For the purposes of subsection (2)(b)(i), costs incurred in enabling a parent or receiving carer to have contact with the child are not to be taken to be high unless the total of those costs during a child support year is more than 5% of the adjusted taxable income for the year of the person incurring the costs.
 
-(4) In determining whether it would be just and equitable as regards the child, the qualifying custodian, and the liable parent to make a particular order of the type specified in [section 106](#DLM255352), the court shall have regard to—
+(4) In determining whether it would be just and equitable as regards the child, a receiving carer, and the liable parent to make a particular order of the type specified in [section 106](#DLM255352), the court shall have regard to—
 
 - (a) the objects of this Act, and, in particular, the nature of the duty of a parent to maintain a child and the fact that it is the parents of a child themselves who have the primary duty to maintain the child; and
 - (b) the proper needs of the child, having regard to—
@@ -4482,9 +4900,9 @@ the court may make the order.
 - (e) the commitments of each parent who is a party to the proceeding that are necessary to enable the parent to support—
   - (i) himself or herself; or
   - (ii) any other child or another person that the parent has a duty to maintain; and
-- (f) the direct and indirect costs incurred by the qualifying custodian in providing care for the child, including the income and earning capacity foregone by the qualifying custodian in providing that care; and
+- (f) the direct and indirect costs incurred by the receiving carer in providing care for the child, including the income and earning capacity foregone by the receiving carer in providing that care; and
 - (g) any hardship that would be caused to—
-  - (i) the child or the qualifying custodian by the making of, or the refusal to make, the order; or
+  - (i) the child or the receiving carer by the making of, or the refusal to make, the order; or
   - (ii) the liable parent, or any other child or another person that the liable parent has a duty to support, by the making of, or the refusal to make, the order.
 
 (5) In having regard to the income, earning capacity, property, and financial resources of the child or a parent of the child, the court must—
@@ -4498,7 +4916,15 @@ Child Support (Assessment) Act 1989 s 117 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 105(1)(b)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 105(2)(b)(i): replaced, on 1 April 2015, by [section 25(1)](../2013/12-child-support-amendment-act-2013.md#DLM4837642) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 105(2)(c)(ii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 105(2)(c)(ii): amended, on 1 February 2002, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 105(2)(c)(iii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 105(3): replaced, on 1 April 2015, by [section 25(2)](../2013/12-child-support-amendment-act-2013.md#DLM4837642) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 105(4): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 105(4)(f): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 105(4)(g)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -4506,11 +4932,18 @@ Child Support (Assessment) Act 1989 s 117 (Aust)
 
 #### 106 Orders that may be made
 
-(1) In determining an application made under [section 104](#DLM255345), a court may make either one, or both, of the following orders:
+(1) In determining an application made under [section 104](#DLM255345), a court may make any of the following orders:
 
-- (a) an order varying the child support percentage, child support income amount, or living allowance of the liable parent; or
-- (b) an order directing that the child support income amount of a liable parent in respect of any relevant child support year shall, notwithstanding paragraph (b) of the definition of child support income amount, be defined as being equal to the taxable income of the liable parent for the year that, in relation to that child support year and to that liable parent, is the last relevant tax year; or
-- (c) an order that the provisions of this Act relating to formula assessment of child support should not be departed from in relation to the child.
+- (a) an order departing from some or all of the provisions of this Act by substituting a different amount for any of the following amounts as they relate to a formula assessment, or prescribing an amount or a percentage by which any of those amounts must be varied:
+  - (i) a person's adjusted taxable income:
+  - (ii) a person's living allowance:
+  - (iii) a person's dependent child allowance:
+  - (iv) a person's child support income amount:
+  - (v) the child expenditure amount applying in respect of a qualifying child:
+- (b) an order departing from some or all of the provisions of this Act relating to the formula assessment of child support in relation to the child and, as a result,—
+  - (i) substituting a different annual amount of child support payable by a liable parent in place of the amount determined under a formula assessment; or
+  - (ii) prescribing an amount or a percentage by which the annual amount of child support payable by a liable parent must vary from the amount determined under a formula assessment:
+- (c) an order that the provisions of this Act relating to a formula assessment of child support must not be departed from in relation to a particular child.
 
 (2) An order under this section may make different provision in relation to different child support years and in relation to different parts of a child support year.
 
@@ -4522,10 +4955,7 @@ Child Support (Assessment) Act 1989 s 118 (Aust)
 
 <details><summary>Amendment history</summary>
 
-- Section 106(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 106(1)(b): amended, on 24 July 1999, by [section 24(1)](../1999/81-child-support-amendment-act-1999.md#DLM31253) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 106(1)(b): amended (with effect on 1 July 1994), on 15 July 1994, by [section 6(1)](../1994/74-child-support-amendment-act-1994.md#DLM332915) of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 106(1)(c): added (with effect on 1 July 1994), on 15 July 1994, by [section 6(1)](../1994/74-child-support-amendment-act-1994.md#DLM332915) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 106(1): replaced, on 1 April 2015, by [section 26](../2013/12-child-support-amendment-act-2013.md#DLM4071843) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -4533,16 +4963,25 @@ Child Support (Assessment) Act 1989 s 118 (Aust)
 
 #### 107 Implementation of orders
 
-(1) When a decision of a court making an order in determination of an application under [section 104](#DLM255345) becomes final, the Commissioner shall, as soon as practicable, take such action as is necessary to give effect to the decision in relation to any formula assessment that has been made in relation to the child, the qualifying custodian, and the liable parent concerned (whether by amending the assessment or otherwise).
+(1) When a decision of a court making an order in determination of an application under [section 104](#DLM255345) becomes final, the Commissioner shall, as soon as practicable, take such action as is necessary to give effect to the decision in relation to any formula assessment that has been made in relation to the child, the receiving carer, and the liable parent concerned (whether by amending the assessment or otherwise).
 
-(2) Subject to subsection (3), in subsequently making a formula assessment in relation to the child, the qualifying custodian, and the liable parent concerned while the order is in force, the Commissioner shall act on the basis of the provisions of this Act as modified by the order.
+(2) Subject to subsection (3), in subsequently making a formula assessment in relation to the child, the receiving carer, and the liable parent concerned while the order is in force, the Commissioner shall act on the basis of the provisions of this Act as modified by the order.
 
 (3) Notwithstanding subsection (2), where the Commissioner becomes aware of a change in circumstances which, had that change occurred prior to the making of that order, could reasonably be expected to have resulted in the order being different from that which was made, the Commissioner may—
 
-- (a) amend an existing formula assessment in relation to the child, the qualifying custodian, and the liable parent concerned to reflect that change in such manner as the Commissioner considers appropriate; or
-- (b) in subsequently making a formula assessment in relation to the child, the qualifying custodian, and the liable parent concerned while the order is in force, act on the basis of the provisions of this Act as modified to reflect the tenor of the order and the change in circumstances that has occurred since the order was made.
+- (a) amend an existing formula assessment in relation to the child, the receiving carer, and the liable parent concerned to reflect that change in such manner as the Commissioner considers appropriate; or
+- (b) in subsequently making a formula assessment in relation to the child, the receiving carer, and the liable parent concerned while the order is in force, act on the basis of the provisions of this Act as modified to reflect the tenor of the order and the change in circumstances that has occurred since the order was made.
 
 Child Support (Assessment) Act 1989 s 119 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 107(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 107(2): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 107(3)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 107(3)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
 
 ### Orders for provision of child support in form of lump sum
 
@@ -4550,12 +4989,12 @@ Child Support (Assessment) Act 1989 s 119 (Aust)
 
 #### 108 Application for order for provision of child support in form of lump sum
 
-(1) Where a qualifying custodian wants a liable parent to provide, or a liable parent wants to provide, child support for a child otherwise than in the form of periodic amounts paid to the qualifying custodian, the qualifying custodian or the liable parent may apply to a Family Court for an order that the liable parent provide child support for the child otherwise than in the form of periodic amounts paid to the qualifying custodian.
+(1) Where a receiving carer wants a liable parent to provide, or a liable parent wants to provide, child support for a child otherwise than in the form of periodic amounts paid to the receiving carer, the receiving carer or the liable parent may apply to a Family Court for an order that the liable parent provide child support for the child otherwise than in the form of periodic amounts paid to the receiving carer.
 
 (2) An application—
 
-- (a) may be made only if a formula assessment is in force in relation to the child, the qualifying custodian, and the liable parent; and
-- (b) may be made by the qualifying custodian or the liable parent.
+- (a) may be made only if a formula assessment is in force in relation to the child, the receiving carer, and the liable parent; and
+- (b) may be made by the receiving carer or the liable parent.
 
 (3) A Family Court may not hear the application until the following applications, proceedings, or appeals that are still pending have been heard and determined:
 
@@ -4565,13 +5004,17 @@ Child Support (Assessment) Act 1989 s 119 (Aust)
 - (d) an application to the court under [section 104](#DLM255345):
 - (e) an appeal under any of [sections 103A to 103C](#DLM255334).
 
-(4) Subject to [section 125](#DLM256006), the parties to the application are the qualifying custodian and the liable parent.
+(4) Subject to [section 125](#DLM256006), the parties to the application are the receiving carer and the liable parent.
 
 Child Support (Assessment) Act 1989 ss 122, 123 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 108(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 108(2)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 108(2)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 108(3): substituted, on 26 September 2006, by [section 27](../2006/42-child-support-amendment-act-2006.md#DLM381302) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 108(4): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -4579,9 +5022,9 @@ Child Support (Assessment) Act 1989 ss 122, 123 (Aust)
 
 #### 109 Orders for provision of child support in form of lump sum
 
-(1) Where a qualifying custodian or a liable parent makes an application to a Family Court under [section 108](#DLM255359) and the court is satisfied that it would be—
+(1) Where a receiving carer or a liable parent makes an application to a Family Court under [section 108](#DLM255359) and the court is satisfied that it would be—
 
-- (a) just and equitable as regards the child, the qualifying custodian, and the liable parent; and
+- (a) just and equitable as regards the child, the receiving carer, and the liable parent; and
 - (b) otherwise proper,—
 
 to make an order that the liable parent pay a lump sum towards the support of the child, the court may make the order.
@@ -4593,9 +5036,9 @@ to make an order that the liable parent pay a lump sum towards the support of th
 
 (3) In determining the application, the court must have regard to—
 
-- (a) the formula assessment in force in relation to the child, the qualifying custodian, and the liable parent; and
-- (aa) any determination in force under [Part 5A](#DLM254712), or [6A](#DLM255138), or [6B](#DLM255179) in relation to the child, the qualifying custodian, and the liable parent; and
-- (b) any order in force under [section 106](#DLM255352) in relation to the child, the qualifying custodian, and the liable parent; and
+- (a) the formula assessment in force in relation to the child, the receiving carer, and the liable parent; and
+- (aa) any determination in force under [Part 5A](#DLM254712), or [6A](#DLM255138), or [6B](#DLM255179) in relation to the child, the receiving carer, and the liable parent; and
+- (b) any order in force under [section 106](#DLM255352) in relation to the child, the receiving carer, and the liable parent; and
 - (c) the matters mentioned in [section 105(4) and (5)](#DLM255350); and
 - (d) the relationship between any lump sum order and any liability to pay child support under a formula assessment, as determined in accordance with [section 110](#DLM255365).
 
@@ -4607,8 +5050,13 @@ Child Support (Assessment) Act 1989 s 124 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 109(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 109(1)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 109(3)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 109(3)(aa): inserted (with effect on 1 July 1994), on 15 July 1994, by [section 6(1)](../1994/74-child-support-amendment-act-1994.md#DLM332915) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 109(3)(aa): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 109(3)(aa): amended, on 26 September 2006, by [section 28](../2006/42-child-support-amendment-act-2006.md#DLM381303) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 109(3)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -4618,12 +5066,12 @@ Child Support (Assessment) Act 1989 s 124 (Aust)
 
 (1) Where—
 
-- (a) a liable parent is liable to provide child support to a qualifying custodian in respect of a child under a lump sum order made under [section 109](#DLM255362); and
-- (b) the liable parent is also liable to pay child support to that custodian in respect of that child under a formula assessment,—
+- (a) a liable parent is liable to provide child support to a receiving carer in respect of a child under a lump sum order made under [section 109](#DLM255362); and
+- (b) the liable parent is also liable to pay child support to that receiving carer in respect of that child under a formula assessment,—
 
 the court shall provide that the liable parent's liability to provide child support under the lump sum order shall be credited against his or her liability to pay child support under the formula assessment for any period to which the lump sum order relates unless the court is satisfied that, in the special circumstances of the case, it would be—
 
-- (c) just and equitable as regards the child, the liable parent, and the custodian; and
+- (c) just and equitable as regards the child, the liable parent, and the receiving carer; and
 - (d) otherwise proper,—
 
 that the child support should not be so credited.
@@ -4647,6 +5095,9 @@ Child Support (Assessment) Act 1989 s 125 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 110(1)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 110(1)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 110(1)(c): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 110(3)(a): amended, on 7 November 2001, by [section 5(2)](../2001/90-child-support-amendment-act-2001.md#DLM119913) of the Child Support Amendment Act 2001 (2001 No 90).
 
 </details>
@@ -4659,11 +5110,17 @@ Child Support (Assessment) Act 1989 s 125 (Aust)
 
 (2) In subsequently making a relevant formula assessment, the Commissioner shall—
 
-- (a) calculate what would, apart from the application of the order, be the annual rate of child support payable by the liable parent to the custodian entitled to child support; and
+- (a) calculate what would, apart from the application of the order, be the annual rate of child support payable by the liable parent to the receiving carer entitled to child support; and
 - (b) reduce that annual rate by the amount or percentage specified in the statement included in the order under [section 110(3)](#DLM255365); and
 - (c) make the assessment on the basis of that reduced annual rate.
 
 Child Support (Assessment) Act 1989 s 127 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 111(2)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
 
 ### Discharge, suspension, revival, and variation of orders
 
@@ -4671,7 +5128,7 @@ Child Support (Assessment) Act 1989 s 127 (Aust)
 
 #### 112 Discharge, suspension, revival, and variation of orders
 
-(1) A qualifying custodian or a liable parent or the Commissioner may apply to a Family Court for an order to discharge, suspend, revive, or vary any order made by a Family Court under [section 103D](#DLM255340) or [section 106](#DLM255352) or [section 109](#DLM255362).
+(1) A receiving carer or a liable parent or the Commissioner may apply to a Family Court for an order to discharge, suspend, revive, or vary any order made by a Family Court under [section 103D](#DLM255340) or [section 106](#DLM255352) or [section 109](#DLM255362).
 
 (2) If an order under [section 103D](#DLM255340) or [section 106](#DLM255352) or [section 109](#DLM255362) is in force in relation to a child (whether or not all things ordered to be done by the order have been done), a Family Court may, on receipt of an application made under subsection (1) or where it is satisfied that it ought to do so, by order—
 
@@ -4684,14 +5141,14 @@ Child Support (Assessment) Act 1989 s 127 (Aust)
 
 (3) The court shall not discharge, suspend, revive, or vary an order under subsection (1) unless the court is satisfied, having regard in particular to any statement included in the order under [section 110](#DLM255365), that it would be—
 
-- (a) just and equitable as regards the child, the qualifying custodian, and the liable parent concerned; and
+- (a) just and equitable as regards the child, the receiving carer, and the liable parent concerned; and
 - (b) otherwise proper,—
 
 to make the order.
 
 (4) The court shall not, by any order under this section, vary an order unless it is also satisfied—
 
-- (a) that making the variation is justified because of a change in the circumstances of the child, the qualifying custodian, or a liable parent concerned since the order was made or last varied; or
+- (a) that making the variation is justified because of a change in the circumstances of the child, the receiving carer, or a liable parent concerned since the order was made or last varied; or
 - (b) that making the variation is justified because of a change in the all groups index number of the New Zealand Consumer Price Index since the order was made or last varied; or
 - (c) in a case where the order was made by consent, that the order is not proper or adequate; or
 - (d) that material facts were withheld from the court that made the order or from a court that varied the order, or that material evidence previously given before such a court was false.
@@ -4704,7 +5161,7 @@ to make the order.
 
 (8) The court must not, in considering the variation of an order, have regard to a change in the all groups index number of the New Zealand Consumer Price Index unless at least 12 months have elapsed since the order was made, or was last varied having regard to such a change.
 
-(9) In satisfying itself for the purposes of subsection (4)(c), the court must have regard to any payments, and any transfer or settlement of property, previously made by the liable parent to the child, to the qualifying custodian, or to any other person for the benefit of the child.
+(9) In satisfying itself for the purposes of subsection (4)(c), the court must have regard to any payments, and any transfer or settlement of property, previously made by the liable parent to the child, to the receiving carer, or to any other person for the benefit of the child.
 
 (10) The discharge of an order does not affect the recovery of arrears due under the order, or under this Act, when the discharge takes effect.
 
@@ -4712,9 +5169,13 @@ Child Support (Assessment) Act 1989 s 129 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 112(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 112(1): amended, on 26 September 2006, by [section 29(1)](../2006/42-child-support-amendment-act-2006.md#DLM381304) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 112(2): amended, on 26 September 2006, by [section 29(2)](../2006/42-child-support-amendment-act-2006.md#DLM381304) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 112(2)(d)(ii): substituted, on 7 November 2001, by [section 5(2)](../2001/90-child-support-amendment-act-2001.md#DLM119913) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 112(3)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 112(4)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 112(9): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -4728,9 +5189,9 @@ Child Support (Assessment) Act 1989 s 129 (Aust)
 
 (2) Subject to [section 125](#DLM256006), the parties to a proceeding under subsection (1) of this section are the parties to the agreement.
 
-(3) Where a voluntary agreement is set aside under subsection (1), a Family Court may make such orders as it considers just and equitable for the purpose of preserving or adjusting the rights of the party concerned or, as the case may be, the child concerned or a person who is or was a qualifying custodian, or a liable parent, in relation to the child.
+(3) Where a voluntary agreement is set aside under subsection (1), a Family Court may make such orders as it considers just and equitable for the purpose of preserving or adjusting the rights of the party concerned or, as the case may be, the child concerned or a person who is or was a receiving carer, or a liable parent, in relation to the child.
 
-(4) An order under subsection (3) may be made in the proceedings in which the order is set aside or in other proceedings brought on the application of a person who is or was a qualifying custodian, or a liable parent, in relation to the child concerned.
+(4) An order under subsection (3) may be made in the proceedings in which the order is set aside or in other proceedings brought on the application of a person who is or was a receiving carer, or a liable parent, in relation to the child concerned.
 
 (5) The Commissioner shall, as soon as practicable, take such action as is necessary to give effect to the order.
 
@@ -4738,7 +5199,9 @@ Child Support (Assessment) Act 1989 ss 136, 137 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 113(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 113(3): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 113(4): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -4756,7 +5219,7 @@ Child Support (Assessment) Act 1989 s 138 (Aust)
 
 #### 115 Pending appeal or application not to affect assessment
 
-(1) Subject to [section 117](#DLM255382), the fact that a proceeding is pending in relation to an appeal made by any person under [section 100](#DLM255328) or [section 101](#DLM255329) or [section 102](#DLM255330) or [section 103](#DLM255331), [103A](#DLM255334), [103B](#DLM255336), or [103C](#DLM255338), or in relation to an application made by any person under [section 104](#DLM255345) or [section 108](#DLM255359) or [section 112](#DLM255369) or section 117, does not suspend, interfere with, or affect—
+(1) Subject to [section 117](#DLM255382), the fact that a proceeding is pending in relation to an appeal made by any person under [section 102](#DLM255330) or [section 103](#DLM255331), [103A](#DLM255334), [103B](#DLM255336), or [103C](#DLM255338), or in relation to an application made by any person under [section 104](#DLM255345) or [section 108](#DLM255359) or [section 112](#DLM255369) or section 117, does not suspend, interfere with, or affect—
 
 - (a) any assessment made in relation to the person; or
 - (b) the obligation to pay financial support; or
@@ -4764,7 +5227,7 @@ Child Support (Assessment) Act 1989 s 138 (Aust)
 
 (2) Subsection (1) does not apply in relation to a person if—
 
-- (a) the person has made an appeal under [section 100](#DLM255328) in relation to a child; and
+- (a) the person has made an appeal under [section 102](#DLM255330) in relation to a child; and
 - (b) a ground of the appeal is that the person was not a parent of the child; and
 - (c) there is not a final decision of a court determining that ground of the appeal.
 
@@ -4772,7 +5235,9 @@ Child Support (Assessment) Act 1989 s 135 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 115(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 115(1): amended, 26 September 2006, by [section 30](../2006/42-child-support-amendment-act-2006.md#DLM381305) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 115(2)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -4787,13 +5252,20 @@ Child Support (Assessment) Act 1989 s 135 (Aust)
 (2) An order under subsection (1) has effect for such period as is specified in the order, other than a period that ends after—
 
 - (a) the final determination under this Act that child support is not payable for the child; or
-- (b) if a determination is made under this Act that child support is payable for the child, the receipt by the eligible custodian of, or on account of, the first payment of such child support.
+- (b) if a determination is made under this Act that child support is payable for the child, the receipt by the carer of, or on account of, the first payment of such child support.
 
-(3) A proceeding under this section may be instituted by an eligible custodian who has applied for formula assessment of child support (other than an eligible custodian who is a social security beneficiary), against the person from whom the application sought payment of child support.
+(3) A proceeding under this section may be instituted by a carer who has applied for formula assessment of child support (other than a carer who is a social security beneficiary), against the person from whom the application sought payment of child support.
 
 (4) The Commissioner shall, as soon as practicable, take such action as is necessary to give effect to any order made under this section.
 
 Child Support (Assessment) Act 1989 s 139 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 116(2)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 116(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
 
 <a id="DLM255382"></a>
 
@@ -4852,10 +5324,10 @@ Child Support (Assessment) Act 1989 s 141 (Aust)
 - (c) in any other case, if—
   - (i) the person on whose application the order was made—
     - (A) dies; or
-    - (B) ceases to be a qualifying custodian of the child; or
+    - (B) ceases to be a receiving carer of the child; or
   - (ii) the person against whom the order was made dies.
 
-(2) An order made under this Act in relation to spousal maintenance shall cease to be in force if—
+(2) An order made under this Act in relation to domestic maintenance shall cease to be in force if—
 
 - (a) the person who is the payee dies; or
 - (b) the person who is the liable person dies.
@@ -4867,6 +5339,8 @@ Child Support (Assessment) Act 1989 s 142 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 119(1)(aa): inserted, on 26 September 2006, by [section 31](../2006/42-child-support-amendment-act-2006.md#DLM381306) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 119(1)(c)(i)(B): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 119(2): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 119(2): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 119(2)(a): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 119(2)(b): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
@@ -4892,7 +5366,7 @@ Child Support (Assessment) Act 1989 s 142 (Aust)
 
 (2A) Subsection (2) overrides subsection (1A).
 
-(3) The Commissioner may appeal to the High Court, against the decision, against an order or declaration of a Family Court made under this Act in relation to any of the matters specified in [sections 100 to 103](#DLM255328).
+(3) The Commissioner may appeal to the High Court, against the decision, against an order or declaration of a Family Court made under this Act in relation to any of the matters specified in [section 102](#DLM255330) or [103](#DLM255331).
 
 (3A) The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [sections 75 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (3) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
 
@@ -4920,6 +5394,7 @@ Child Support (Assessment) Act 1989 s 142 (Aust)
 - Section 120(2): substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 120(2A): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 120(3): substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 120(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 120(3): amended, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 120(3A): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 120(4): substituted, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
@@ -4942,7 +5417,7 @@ Where a court is considering an appeal under this Act against the disallowance b
 
 (1) Notwithstanding any rule of law to the contrary, in any proceeding under this Act a person—
 
-- (a) who is an eligible applicant for child support; and
+- (a) who is a parent or carer of a qualifying child; and
 - (b) who is in receipt of a social security benefit at any time during any period to which the proceeding relates,—
 
 shall be a compellable witness for the Commissioner against the person who, in relation to that eligible applicant, is the liable parent, and for the liable parent against the Commissioner.
@@ -4950,6 +5425,12 @@ shall be a compellable witness for the Commissioner against the person who, in r
 (2) [Section 70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 applies to any person who fails to comply with this section.
 
 1964 No 136 s 27R(6); 1980 No 157 s 7
+
+<details><summary>Amendment history</summary>
+
+- Section 122(1)(a): replaced, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
 
 <a id="DLM256003"></a>
 
@@ -4999,11 +5480,17 @@ shall be a compellable witness for the Commissioner against the person who, in r
 
 (1) The Commissioner may intervene in, and contest and argue any question arising in, a proceeding under this Act to which he or she is not otherwise a party.
 
-(2) The custodian of a child in respect of whom child support is sought, or any person by whom, or from whom, financial support is sought, may intervene in, and contest and argue any question arising in, a proceeding under this Act which relates to that child support or financial support and to which he or she is not otherwise a party.
+(2) Any parent or carer of a child in respect of whom child support is sought, or any person by whom, or from whom, financial support is sought, may intervene in, and contest and argue any question arising in, a proceeding under this Act which relates to that child support or financial support and to which he or she is not otherwise a party.
 
 (3) If a person intervenes in a proceeding under this Act, the person is to be taken to be a party to the proceedings with all the rights, duties, and liabilities of a party.
 
 Child Support (Assessment) Act 1989 s 145 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 125(2): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
 
 <a id="DLM256007"></a>
 
@@ -5236,16 +5723,20 @@ The Commissioner may grant relief to a liable person in the manner prescribed by
 
 <a id="DLM256047"></a>
 
-#### 135F Discretionary relief if debt uplifted
+#### 135F Discretionary relief if debt waived or uplifted
 
 The Commissioner may grant relief to a liable person in the manner prescribed by [section 135A](#DLM256036) if the Commissioner is satisfied that—
 
-- (a) the payee has uplifted the debt to which the penalty relates under [section 180](#DLM257024); and
+- (a) the payee has—
+  - (i) waived under [section 179A](#DLM6439595) the right to the payment to which the penalty relates; or
+  - (ii) uplifted under [section 180](#DLM257024) the debt to which the penalty relates; and
 - (b) it would be fair and reasonable to grant relief.
 
 <details><summary>Amendment history</summary>
 
 - Section 135F: inserted, on 26 September 2006, by [section 32(1)](../2006/42-child-support-amendment-act-2006.md#DLM381307) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 135F heading: amended, on 1 April 2015, by [section 27(1)](../2013/12-child-support-amendment-act-2013.md#DLM5047409) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 135F(a): replaced, on 1 April 2015, by [section 27(2)](../2013/12-child-support-amendment-act-2013.md#DLM5047409) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -5376,7 +5867,7 @@ The Commissioner may grant relief to a liable person in the manner prescribed by
 
 (4) For the purposes of subsection (2), the proportion of incremental penalties that must be written off must be calculated in accordance with the following formula:
 
-![Image](142-child-support-act-1991/childs135j.jpg)
+r = (a × c ÷ b) − d
 
 where—
 
@@ -5443,7 +5934,7 @@ where—
 
 (6) For the purposes of subsections (2) and (4), the proportion of incremental penalties that must be written off must be calculated in accordance with the following formula:
 
-![Image](142-child-support-act-1991/childs135k.jpg)
+r = (a × c ÷ b) − d
 
 where—
 
@@ -5551,14 +6042,16 @@ Any refund made under [sections 135A to 135N](#DLM256036) must be paid out of a 
 
 #### 136 Amounts payable per month and per day
 
-(1) Where child support or domestic maintenance is payable in relation to any month in a child support year, the monthly rate payable is calculated by dividing the annual rate by 12 and rounding the converted rate to the nearest 5 cents.
+(1) Where child support or domestic maintenance is payable in relation to any month in a child support year, the monthly rate payable is calculated by dividing the annual rate by 12.
 
-(2) The amount of child support or domestic maintenance payable in relation to each day in the child support year is the amount of the monthly rate divided by the number of days in that calendar month and rounded to the nearest 5 cents.
+(2) The amount of child support or domestic maintenance payable in relation to each day in the child support year is the amount of the monthly rate divided by the number of days in that calendar month.
 
 <details><summary>Amendment history</summary>
 
 - Section 136: substituted, on 24 July 1999, by [section 26](../1999/81-child-support-amendment-act-1999.md#DLM31255) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 136(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 136(1): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 136(2): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 136(2): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 
 </details>
@@ -5639,105 +6132,129 @@ the Commissioner shall, despite any direction given by or on behalf of the perso
 
 <a id="DLM256507"></a>
 
-#### 141 Payment to custodians who are not social welfare beneficiaries
+#### 141 Payment to receiving carers who are not social welfare beneficiaries
 
-All money received by the Commissioner by way of child support in respect of a qualifying child shall, if the qualifying custodian of that child is not a recipient of a social security benefit, be paid to the qualifying custodian in accordance with this Part.
+All money received by the Commissioner by way of child support in respect of a qualifying child shall, if the receiving carer of that child is not a recipient of a social security benefit, be paid to the receiving carer in accordance with this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 141 heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 141: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
 
 <a id="DLM256508"></a>
 
-#### 142 Payment of formula assessment child support to custodians who are social security beneficiaries
+#### 142 Payment of formula assessment child support to receiving carers who are social security beneficiaries
 
 (1) Where—
 
-- (a) the qualifying custodian of 1 or more children is a recipient of a social security benefit; and
+- (a) the receiving carer of 1 or more children is a recipient of a social security benefit; and
 - (b) the Commissioner receives money by way of child support in respect of that child or those children; and
 - (c) that money is paid by a liable parent or parents under 1 or more formula assessments; and
 - (d) the Commissioner does not receive money in respect of that child or those children from any person under a voluntary agreement,—
 
 the Commissioner shall—
 
-- (ea) pay to the qualifying custodian the amount of child support paid by a liable parent that is payable to the qualifying custodian and is payable by that liable parent for the periods when the qualifying custodian is not a recipient of a social security benefit; and
-- (e) aggregate all remaining payments of child support payable to that custodian; and
+- (ea) pay to the receiving carer the amount of child support paid by a liable parent that is payable to the receiving carer and is payable by that liable parent for the periods when the receiving carer is not a recipient of a social security benefit; and
+- (e) aggregate all remaining payments of child support payable to that receiving carer; and
 - (f) deduct an amount equal to whichever is the lesser of the following amounts:
-  - (i) the net of tax amount of social security benefit receivable by the qualifying custodian; or
-  - (ii) the aggregate of all payments of child support received by the Commissioner that are payable to the custodian (after any deductions have been made in accordance with paragraph (ea)); and
-- (g) pay any remaining child support to the qualifying custodian.
+  - (i) the net of tax amount of social security benefit receivable by the receiving carer; or
+  - (ii) the aggregate of all payments of child support received by the Commissioner that are payable to the receiving carer (after any deductions have been made in accordance with paragraph (ea)); and
+- (g) pay any remaining child support to the receiving carer.
 
-(2) Where a qualifying custodian of more than 1 child receives an unsupported child's benefit in respect of 1 or more children, then subsection (1) shall not apply and the Commissioner shall,—
+(2) Where a receiving carer of more than 1 child receives an unsupported child's benefit in respect of 1 or more children, then subsection (1) shall not apply and the Commissioner shall,—
 
 - (a) in respect of each child for whom an unsupported child's benefit is payable,—
-  - (ia) pay to the qualifying custodian the amount of child support paid by a liable parent that is payable to the qualifying custodian and is payable by that liable parent in respect of the child for periods when the qualifying custodian is not a recipient of an unsupported child's benefit in respect of the child; and
-  - (i) aggregate all remaining payments of child support payable to the custodian in respect of each such child; and
+  - (ia) pay to the receiving carer the amount of child support paid by a liable parent that is payable to the receiving carer and is payable by that liable parent in respect of the child for periods when the receiving carer is not a recipient of an unsupported child's benefit in respect of the child; and
+  - (i) aggregate all remaining payments of child support payable to the receiving carer in respect of each such child; and
   - (ii) deduct an amount equal to whichever is the lesser of the following amounts:
     - (A) the net of tax amount of the unsupported child's benefit; or
-    - (B) the aggregate of all payments of child support received by the Commissioner that are payable to the custodian in respect of that child (after any deductions have been made in accordance with subparagraph (ia)); and
-  - (iii) pay any remaining child support in respect of that child to the qualifying custodian; and
+    - (B) the aggregate of all payments of child support received by the Commissioner that are payable to the receiving carer in respect of that child (after any deductions have been made in accordance with subparagraph (ia)); and
+  - (iii) pay any remaining child support in respect of that child to the receiving carer; and
 - (b) in respect of any other child or children,—
-  - (ia) pay to the qualifying custodian the amount of child support paid by a liable parent that is payable to the qualifying custodian and is payable by that liable parent in respect of that child or those children for the periods when the qualifying custodian is not a recipient of a social security benefit; and
-  - (i) aggregate all remaining payments of child support payable to the custodian in respect of that child or children; and
+  - (ia) pay to the receiving carer the amount of child support paid by a liable parent that is payable to the receiving carer and is payable by that liable parent in respect of that child or those children for the periods when the receiving carer is not a recipient of a social security benefit; and
+  - (i) aggregate all remaining payments of child support payable to the receiving carer in respect of that child or children; and
   - (ii) deduct an amount equal to whichever is the lesser of the following amounts:
-    - (A) the net of tax amount of social security benefit (other than unsupported child's benefit) receivable by the qualifying custodian; or
-    - (B) the aggregate of all payments of child support received by the Commissioner in respect of that child or children that are payable to the custodian (after any deductions have been made in accordance with subparagraph (ia)); and
-  - (iii) pay any remaining child support in respect of that child or children to the qualifying custodian.
+    - (A) the net of tax amount of social security benefit (other than unsupported child's benefit) receivable by the receiving carer; or
+    - (B) the aggregate of all payments of child support received by the Commissioner in respect of that child or children that are payable to the receiving carer (after any deductions have been made in accordance with subparagraph (ia)); and
+  - (iii) pay any remaining child support in respect of that child or children to the receiving carer.
 
 (3) This section does not limit the application of [section 137](#DLM256098) to the liable parent.
 
 <details><summary>Amendment history</summary>
 
+- Section 142 heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 142(1)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 142(1)(ea): inserted, on 1 December 2006, by [section 33(1)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 142(1)(ea): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 142(1)(e): amended, on 1 April 2015, by [section 214](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736336) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 142(1)(e): amended, on 1 December 2006, by [section 33(2)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 142(1)(f): amended, on 15 July 1994, by [section 8(1)](../1994/74-child-support-amendment-act-1994.md#DLM332917) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 142(1)(f)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 142(1)(f)(ii): amended, on 1 April 2015, by [section 214](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736336) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 142(1)(f)(ii): amended, on 1 December 2006, by [section 33(3)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 142(1)(g): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 142(2): added (with effect on 1 July 1992), on 15 July 1994, by [section 8(2)](../1994/74-child-support-amendment-act-1994.md#DLM332917) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 142(2): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 142(2)(a)(ia): inserted, on 1 December 2006, by [section 33(4)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 142(2)(a)(ia): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 142(2)(a)(i): amended, on 1 April 2015, by [section 214](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736336) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 142(2)(a)(i): amended, on 1 December 2006, by [section 33(5)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 142(2)(a)(ii)(B): amended, on 1 April 2015, by [section 214](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736336) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 142(2)(a)(ii)(B): amended, on 1 December 2006, by [section 33(6)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 142(2)(a)(iii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 142(2)(b)(ia): inserted, on 1 December 2006, by [section 33(7)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 142(2)(b)(ia): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 142(2)(b)(i): amended, on 1 April 2015, by [section 214](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736336) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 142(2)(b)(i): amended, on 1 December 2006, by [section 33(8)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 142(2)(b)(ii)(A): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 142(2)(b)(ii)(B): amended, on 1 April 2015, by [section 214](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736336) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 142(2)(b)(ii)(B): amended, on 1 December 2006, by [section 33(9)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 142(2)(b)(iii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 142(3): added, on 1 December 2006, by [section 33(10)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
 
 </details>
 
 <a id="DLM256521"></a>
 
-#### 143 Payment of voluntary agreement child support to custodians who are social security beneficiaries
+#### 143 Payment of voluntary agreement child support to receiving carers who are social security beneficiaries
 
 (1) Where—
 
-- (a) the qualifying custodian of 1 or more children is a recipient of a social security benefit; and
+- (a) the receiving carer of 1 or more children is a recipient of a social security benefit; and
 - (b) the Commissioner receives money by way of child support in respect of that child or those children; and
 - (c) any of that money is paid by a liable parent or parents under 1 or more voluntary agreements,—
 
 the Commissioner shall—
 
-- (da) pay to the qualifying custodian the amount of child support paid by a liable parent that is payable to the qualifying custodian and is payable by that liable parent for the periods when the qualifying custodian is not a recipient of a social security benefit; and
-- (d) in respect of each child for whom money is paid under a voluntary agreement, pay to the qualifying custodian the amount by which that money exceeds the payment that would have been made under a formula assessment of child support (except to the extent that the amount has already been paid under paragraph (da)); and
-- (e) aggregate all remaining payments of child support payable to the custodian; and
+- (da) pay to the receiving carer the amount of child support paid by a liable parent that is payable to the receiving carer and is payable by that liable parent for the periods when the receiving carer is not a recipient of a social security benefit; and
+- (d) in respect of each child for whom money is paid under a voluntary agreement, pay to the receiving carer the amount by which that money exceeds the payment that would have been made under a formula assessment of child support (except to the extent that the amount has already been paid under paragraph (da)); and
+- (e) aggregate all remaining payments of child support payable to the receiving carer; and
 - (f) deduct an amount equal to whichever is the lesser of the following amounts:
-  - (i) the net of tax amount of social security benefit receivable by the qualifying custodian; or
-  - (ii) the aggregate of all payments of child support received by the Commissioner that are payable to the custodian (after any deductions have been made in accordance with paragraphs (da) and (d)); and
-- (g) pay any remaining child support to the qualifying custodian.
+  - (i) the net of tax amount of social security benefit receivable by the receiving carer; or
+  - (ii) the aggregate of all payments of child support received by the Commissioner that are payable to the receiving carer (after any deductions have been made in accordance with paragraphs (da) and (d)); and
+- (g) pay any remaining child support to the receiving carer.
 
-(1A) If a qualifying custodian of more than 1 child receives an unsupported child's benefit in respect of 1 or more children, then subsection (1) does not apply and the Commissioner must,—
+(1A) If a receiving carer of more than 1 child receives an unsupported child's benefit in respect of 1 or more children, then subsection (1) does not apply and the Commissioner must,—
 
-- (a) in respect of each child for whom money is paid under a voluntary agreement, pay to the qualifying custodian—
-  - (i) the amount of child support paid by a liable parent that is payable to the qualifying custodian and is payable by that liable parent in respect of the child for periods when the qualifying custodian is not a recipient of a social security benefit; and
+- (a) in respect of each child for whom money is paid under a voluntary agreement, pay to the receiving carer—
+  - (i) the amount of child support paid by a liable parent that is payable to the receiving carer and is payable by that liable parent in respect of the child for periods when the receiving carer is not a recipient of a social security benefit; and
   - (ii) the amount by which the money paid under the voluntary agreement in respect of the child exceeds the payment that would have been made under a formula assessment of child support (except to the extent that the amount has already been paid under subparagraph (i)); and
 - (b) in respect of each child for whom an unsupported child's benefit is payable,—
-  - (i) pay to the qualifying custodian the amount of child support paid by a liable parent that is payable to the qualifying custodian and is payable by that liable parent in respect of the child for periods when the qualifying custodian is not a recipient of an unsupported child's benefit in respect of the child (except to the extent that the amount has already been paid under paragraph (a)); and
-  - (ii) aggregate all remaining payments of child support payable to the custodian in respect of each such child; and
+  - (i) pay to the receiving carer the amount of child support paid by a liable parent that is payable to the receiving carer and is payable by that liable parent in respect of the child for periods when the receiving carer is not a recipient of an unsupported child's benefit in respect of the child (except to the extent that the amount has already been paid under paragraph (a)); and
+  - (ii) aggregate all remaining payments of child support payable to the receiving carer in respect of each such child; and
   - (iii) deduct an amount equal to whichever is the lesser of the following amounts:
     - (A) the net of tax amount of the unsupported child's benefit; or
-    - (B) the aggregate of all payments of child support received by the Commissioner that are payable to the custodian in respect of that child (after any deductions have been made in accordance with paragraphs (a) and (b)(i)); and
-  - (iv) pay any remaining child support in respect of that child to the qualifying custodian; and
+    - (B) the aggregate of all payments of child support received by the Commissioner that are payable to the receiving carer in respect of that child (after any deductions have been made in accordance with paragraphs (a) and (b)(i)); and
+  - (iv) pay any remaining child support in respect of that child to the receiving carer; and
 - (c) in respect of any other child or children,—
-  - (i) pay to the qualifying custodian the amount of child support paid by a liable parent that is payable to the qualifying custodian and is payable by that liable parent in respect of that child or those children for the periods when the qualifying custodian is not a recipient of a social security benefit (except to the extent that the amount has already been paid under paragraph (a)); and
-  - (ii) aggregate all remaining payments of child support payable to the custodian in respect of that child or children; and
+  - (i) pay to the receiving carer the amount of child support paid by a liable parent that is payable to the receiving carer and is payable by that liable parent in respect of that child or those children for the periods when the receiving carer is not a recipient of a social security benefit (except to the extent that the amount has already been paid under paragraph (a)); and
+  - (ii) aggregate all remaining payments of child support payable to the receiving carer in respect of that child or children; and
   - (iii) deduct an amount equal to whichever is the lesser of the following amounts:
-    - (A) the net of tax amount of social security benefit (other than unsupported child's benefit) receivable by the qualifying custodian; or
-    - (B) the aggregate of all payments of child support received by the Commissioner in respect of that child or children that are payable to the custodian (after any deductions have been made in accordance with paragraphs (a) and (c)(i)); and
-  - (iv) pay any remaining child support in respect of that child or children to the qualifying custodian.
+    - (A) the net of tax amount of social security benefit (other than unsupported child's benefit) receivable by the receiving carer; or
+    - (B) the aggregate of all payments of child support received by the Commissioner in respect of that child or children that are payable to the receiving carer (after any deductions have been made in accordance with paragraphs (a) and (c)(i)); and
+  - (iv) pay any remaining child support in respect of that child or children to the receiving carer.
 
 (2) For the purposes of calculating under subsection (1)(d) or subsection (1A)(a) the payments that would have been made under a formula assessment, the child support income amount of a liable parent who made the payment under a voluntary agreement shall be the amount that would apply if no election under [section 40](#DLM254018) could be made.
 
@@ -5745,11 +6262,31 @@ the Commissioner shall—
 
 <details><summary>Amendment history</summary>
 
+- Section 143 heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 143(1)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 143(1)(da): inserted, on 1 December 2006, by [section 34(1)](../2006/42-child-support-amendment-act-2006.md#DLM381358) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 143(1)(da): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 143(1)(d): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 143(1)(d): amended, on 1 December 2006, by [section 34(2)](../2006/42-child-support-amendment-act-2006.md#DLM381358) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 143(1)(e): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 143(1)(f): amended, on 15 July 1994, by [section 9(1)](../1994/74-child-support-amendment-act-1994.md#DLM332918) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 143(1)(f)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 143(1)(f)(ii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 143(1)(f)(ii): amended, on 1 December 2006, by [section 34(3)](../2006/42-child-support-amendment-act-2006.md#DLM381358) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 143(1)(g): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 143(1A): substituted, on 1 December 2006, by [section 34(4)](../2006/42-child-support-amendment-act-2006.md#DLM381358) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 143(1A): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 143(1A)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 143(1A)(a)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 143(1A)(b)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 143(1A)(b)(ii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 143(1A)(b)(iii)(B): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 143(1A)(b)(iv): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 143(1A)(c)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 143(1A)(c)(ii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 143(1A)(c)(iii)(A): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 143(1A)(c)(iii)(B): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 143(1A)(c)(iv): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 143(2): amended (with effect on 1 July 1992), on 15 July 1994, by [section 9(3)](../1994/74-child-support-amendment-act-1994.md#DLM332918) of the Child Support Amendment Act 1994 (1994 No 74).
 - Section 143(3): added, on 1 December 2006, by [section 34(5)](../2006/42-child-support-amendment-act-2006.md#DLM381358) of the Child Support Amendment Act 2006 (2006 No 42).
 
@@ -5764,9 +6301,15 @@ the Commissioner shall—
 - (a) pursuant to an order of the court made under [section 109](#DLM255362); or
 - (b) pursuant to an order to which [Part 4](#DLM254319) applies that provides for payments towards the support of a child,—
 
-shall be paid to the qualifying custodian in accordance with this Part.
+shall be paid to the receiving carer in accordance with this Part.
 
 (2) Any such money shall not be taken into account under [section 142](#DLM256508) or [section 143](#DLM256521).
+
+<details><summary>Amendment history</summary>
+
+- Section 144(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
 
 <a id="DLM256531"></a>
 
@@ -5918,6 +6461,20 @@ In any case where—
 <details><summary>Amendment history</summary>
 
 - Section 152A: inserted, on 26 September 2006, by [section 35](../2006/42-child-support-amendment-act-2006.md#DLM381359) of the Child Support Amendment Act 2006 (2006 No 42).
+
+</details>
+
+<a id="DLM6439592"></a>
+
+#### 152B Offsetting child support payments
+
+(1) If 2 parents are each to be liable to pay the other an amount of child support, the Commissioner may at any time before both of the amounts of child support concerned become due and payable offset one liability against the other.
+
+(2) However, the Commissioner cannot exercise this power in respect of any liability of a parent in respect of a period if during that period the parent is expected to be a social security beneficiary (as defined in [section 2(1)](#DLM253157)).
+
+<details><summary>Amendment history</summary>
+
+- Section 152B: inserted, on 1 April 2015, by [section 28](../2013/12-child-support-amendment-act-2013.md#DLM4071845) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -6359,6 +6916,33 @@ All unpaid financial support and any unpaid penalty or other charge imposed ther
 #### 179 Payee has no right to take action to recover financial support payments
 
 Subject to [section 180](#DLM257024), no legal action may be taken by a payee in relation to any amount of financial support due and payable by a liable person to the Commissioner.
+
+<a id="DLM6439595"></a>
+
+#### 179A Waiver of right to payment
+
+(1) A payee who is a non-parent receiving carer of a qualifying child (other than a payee who is in receipt of an unsupported child's benefit for that child, or in receipt of any other social security benefit) may, by notice to the Commissioner, waive their right to receive the child support payments yet to be paid by a liable parent.
+
+(2) The notice takes effect as a waiver on the date specified in the notice; but if no date is specified, it takes effect on the date on which the notice is received by the Commissioner.
+
+(3) On and from the date on which a waiver takes effect, no unpaid child support payments constitute a debt payable by the liable parent to the Crown, whether the payments were due before, on, or after the date on which the waiver takes effect.
+
+(4) A waiver under this section is revocable at any time, by notice to the Commissioner, and the revocation takes effect on the later of the following:
+
+- (a) the date specified in the notice:
+- (b) the date on which the notice is received by the Commissioner.
+
+(5) A waiver under this section is deemed to be revoked if, and on the date that, the payee begins to receive an unsupported child's benefit for the child to whom the waiver relates, or begins to receive any other social security benefit.
+
+(6) If a waiver is revoked, the liable parent must pay the child support due in relation to the child from the date the revocation takes effect, and must pay it within 30 days after the date on which the notice of revocation is given to the liable parent.
+
+<details><summary>Amendment history</summary>
+
+- Section 179A: inserted, on 1 April 2015, by [section 29](../2013/12-child-support-amendment-act-2013.md#DLM4837646) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 179A(1): amended, on 1 April 2015, by [section 215(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736337) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 179A(5): amended, on 1 April 2015, by [section 215(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736337) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM257024"></a>
 
@@ -7628,19 +8212,20 @@ Every question of fact arising in any proceeding under this Act (not being crimi
 
 #### 237 Rounding of amounts
 
-(1) If an amount that is calculated for the purposes of this Act is not, apart from this section, a number of whole dollars, the amount is to be rounded to the nearest whole dollar.
+(1) The following amounts must be rounded to whole dollars:
 
-(2) If the amount that is calculated is an amount consisting of a number of whole dollars and fifty cents, the amount is to be rounded down to the nearest whole dollar.
+- (a) late payment penalties:
+- (b) the amounts identified in the child expenditure table approved under [section 36D](#DLM6438950):
+- (c) the living allowances as identified in [section 35A(2)](#DLM6438917):
+- (d) the minimum annual rate of child support referred to in [section 72(1)(a)](#DLM254334).
 
-(3) This section does not apply in relation to—
+(2) Except as provided elsewhere in this Act, the Commissioner may round any other amount referred to in, or arrived at in accordance with, this Act to a whole dollar or to any amount less than a whole dollar.
 
-- (a) the conversion of an annual rate of financial support into a daily, weekly, or monthly rate of financial support; or
-- (b) the allocation of child support to a custodian pursuant to [section 32](#DLM253957) or [section 33](#DLM253958); or
-- (c) *\[Repealed\]*
+(3) If an amount that is rounded to a whole dollar consists of a number of whole dollars and 50 cents, the amount must be rounded down to the nearest whole dollar.
 
 <details><summary>Amendment history</summary>
 
-- Section 237(3)(c): repealed, on 24 July 1999, by [section 17(2)](../1999/81-child-support-amendment-act-1999.md#DLM31246) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 237: replaced, on 1 April 2015, by [section 30](../2013/12-child-support-amendment-act-2013.md#DLM5047410) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -7661,12 +8246,18 @@ Every question of fact arising in any proceeding under this Act (not being crimi
 
 (1) Any person who is a liable person or a payee under this Act shall, as soon as practicable, advise the Commissioner of any change to that person's address.
 
-(2) The Commissioner may, by written notice given to a person who is a liable person or a payee under this Act, require the person to notify the Commissioner, as soon as practicable and in the manner specified in the notice, if—
+(2) The Commissioner may, by written notice given to a person who is a carer of a qualifying child, a liable person, or a payee under this Act, require the person to notify the Commissioner, as soon as practicable and in the manner specified in the notice, if—
 
 - (a) an event or change of circumstances specified in the notice happens; or
 - (b) the person becomes aware that an event or change of circumstances specified in the notice is likely to happen.
 
 (3) An event or change of circumstances must not be specified in a notice under subsection (2) unless the happening of the event or change of circumstances might affect the payment of child support or the annual rate at which it is payable.
+
+<details><summary>Amendment history</summary>
+
+- Section 239(2): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
 
 <a id="DLM257366"></a>
 
@@ -7685,8 +8276,8 @@ Every question of fact arising in any proceeding under this Act (not being crimi
 (2) For the purposes of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), the following communications shall be deemed to be communications of matters made for the purpose of carrying into effect the provisions of this Act:
 
 - (a) the communication of such information as is necessary for the purpose of any prosecution under any Act of the Parliament of New Zealand or under the law of any country or territory outside New Zealand, or such information as the Commissioner considers desirable for the purpose of any investigation into any suspected offence being a prosecution or, as the case may be, an investigation in relation to—
-  - (i) any threat made by a liable parent against the welfare of the custodian of any child of that person or the welfare of that child; or
-  - (ii) any threat made by a liable spouse or partner against the welfare of the person to whom the liable spouse or partner is required to make payments under this Act; or
+  - (i) any threat made by a liable parent against the welfare of any carer of any child of that person or the welfare of that child; or
+  - (ii) any threat made by a liable parent against the welfare of the person to whom the liable parent is required to make payments under this Act; or
   - (iii) any threat made by a liable person against the welfare of an officer of the Inland Revenue Department:
 - (b) the communication, to the person who, in relation to any liable person and to any financial support payable by the liable person under this Act, is the payee, of such information as the Commissioner considers desirable for the purpose of informing that person of the amount of any such financial support that is in arrear and unpaid by the liable person and the enforcement actions that have been taken or are proposed for the purpose of securing payment of that amount:
 - (ba) the communication from time to time, to the person who, in relation to any liable person and to any financial support payable by the liable person under this Act, is the payee, of such information as the Commissioner considers desirable for the purpose of informing that person, in relation to any period, of the amount of any such financial support that has been paid by the liable person for or during that period, and the date or dates on which the payment or payments have been made:
@@ -7730,7 +8321,7 @@ Every question of fact arising in any proceeding under this Act (not being crimi
 - (a) using information obtained under this Act for the purposes of carrying into effect the provisions of any of the Inland Revenue Acts; or
 - (b) using information obtained under any of the Inland Revenue Acts for the purposes of carrying into effect the provisions of this Act.
 
-(9) [Sections 81 to 87](../1994/166-tax-administration-act-1994.md#DLM352409) of the Tax Administration Act 1994 shall not prevent officers of the Inland Revenue Department from advising persons who potentially are liable persons of the amount of child support that is likely to be payable by that person, based on the returns of income supplied by that person.
+(9) [Sections 81 to 87](../1994/166-tax-administration-act-1994.md#DLM352409) of the Tax Administration Act 1994 shall not prevent officers of the Inland Revenue Department from advising persons who potentially are liable persons of the amount of child support that is likely to be payable by that person, based on the income of that person.
 
 (10) No obligation as to secrecy or other restriction upon the disclosure of information imposed by any enactment or otherwise shall prevent the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or any officer of that department authorised in that behalf from disclosing to the Commissioner—
 
@@ -7749,6 +8340,8 @@ Every question of fact arising in any proceeding under this Act (not being crimi
 - Section 240(1) **officer of the Department**: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 - Section 240(2): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 - Section 240(2)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 240(2)(a)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 240(2)(a)(ii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 240(2)(a)(ii): amended, of 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 240(2)(ba): inserted, on 1 February 1999, by [section 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 240(2)(c): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -7771,6 +8364,7 @@ Every question of fact arising in any proceeding under this Act (not being crimi
 - Section 240(6)(b): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 240(6)(bb): inserted, on 26 September 2006, by [section 45(3)](../2006/42-child-support-amendment-act-2006.md#DLM381373) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 240(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 240(9): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 240(9): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 - Section 240(10): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
@@ -8300,8 +8894,8 @@ The transitional and savings provisions set out in [Schedule 1](#DLM5151105), wh
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 heading: amended (with effect on 17 April 2013), on 27 February 2014, by [section 149(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933110) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Schedule 1: inserted, on 17 April 2013, by [section 32](../2013/12-child-support-amendment-act-2013.md#DLM4837655) of the Child Support Amendment Act 2013 (2013 No 12).
+- Schedule 1 heading: amended (with effect on 17 April 2013), on 27 February 2014, by [section 149(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933110) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
 
@@ -8410,21 +9004,57 @@ After the commencement date, if any person applies for a variation of a court or
 
 </details>
 
-**Child Support Amendment Act 1992**
+<a id="DLM6439599"></a>
 
-1992-03-13
+## Schedule 2 Care cost percentage
 
-13 March 1992
+[ss 2(1)](#DLM253157), [16](#DLM253547)
 
-#### 1 Short Title
+<details><summary>Amendment history</summary>
 
-This Act may be cited as the Child Support Amendment Act 1992, and shall be read together with and deemed part of the Child Support Act 1991 (hereinafter referred to as “the principal Act”).
+- Schedule 2: inserted, on 1 April 2015, by [section 33](../2013/12-child-support-amendment-act-2013.md#DLM4071848) of the Child Support Amendment Act 2013 (2013 No 12).
 
-#### 2 Meaning of term living allowance
+</details>
 
-(1) *Amendment(s) incorporated in the [Act(s)](#DLM253914).*
+|  |  |  |
+| --- | --- | --- |
+| **Item** | **Column 1: Proportion of ongoing daily care** | **Column 2: Care cost percentage** |
+| 1 | 0 to 27% | Nil |
+| 2 | 28% to 34% | 24% |
+| 3 | 35% to 47% | 25% plus 2% for each percentage point over 35% |
+| 4 | 48% to 52% | 50% |
+| 5 | 53% to 65% | 51% plus 2% for each percentage point over 53% |
+| 6 | 66% to 72% | 76% |
+| 7 | 73% to 100% | 100% |
 
-(2) This section shall apply with respect to child support payable in relation to the child support year commencing on 1 July 1992 and subsequent years.
+<a id="DLM6440101"></a>
+
+## Schedule 3 Expenditure on children
+
+[s 36D](#DLM6438950)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: inserted, on 1 April 2015, by [section 33](../2013/12-child-support-amendment-act-2013.md#DLM4071848) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+This table sets out percentages of child support income amounts that are expended on children. The percentages represent marginal expenditure, which means how much of each additional dollar of child support income in an AWE\* band is treated as expenditure on children. Where child support income extends over several AWE bands, expenditure therefore accumulates down the columns.
+
+|  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Fraction of AWE** | **Percentages of child support income amounts** |  |  |  |  |  |  |  |
+|  | *Age group: all children aged 0 to 12* |  |  | *Age group: all, or the oldest 3, children aged 13 or over* |  |  | *Age group: at least 1 child aged 0 to 12, and 1 or 2 children aged 13 or over* |  |
+|  | Number of children |  |  | Number of children |  |  | Number of children |  |
+|  | 1 | 2 | 3 or more | 1 | 2 | 3 or more | 2 | 3 or more |
+| Up to and including 0.5 | 17% | 24% | 27% | 23% | 29% | 32% | 26.5% | 29.5% |
+| More than 0.5 but no more than 1 | 15% | 23% | 26% | 22% | 28% | 31% | 25.5% | 28.5% |
+| More than 1 but no more than 1.5 | 12% | 20% | 25% | 12% | 25% | 30% | 22.5% | 27.5% |
+| More than 1.5 but no more than 2 | 10% | 18% | 24% | 10% | 20% | 29% | 19% | 26.5% |
+| More than 2 but no more than 2.5 | 7% | 10% | 18% | 9% | 13% | 20% | 11.5% | 19% |
+| More than 2.5 | † | † | † | † | † | † | † | † |
+| \*Average weekly earnings, as published by Statistics New Zealand (for all industries, males and females combined) for the June quarter in the immediately preceding child support year. The weekly earnings are annualised. |  |  |  |  |  |  |  |  |
+| †For child support income amounts that exceed 2.5 times AWE, the marginal expenditure on children does not increase. The relevant amounts to be inserted in a child expenditure table in this row are therefore the maximum amounts from the row immediately above it. |  |  |  |  |  |  |  |  |
 
 **Child Support Amendment Act 1993**
 
@@ -8804,46 +9434,6 @@ This Act comes into force on the day on which it receives the Royal assent.
 
 (3) Subsections (1) and (2) apply to obligations under the principal Act that arise on and after 1 April 2004.
 
-**Child Support Amendment Act (No 2) 2005**
-
-2005-12-14
-
-see section 2
-
-<a id="DLM2133330"></a>
-
-#### 1 Title
-
-(1) This Act is the [Child Support Amendment Act (No 2) 2005](../2005/93-child-support-amendment-act-no-2-2005.md#DLM361129).
-
-(2) In this Act, the Child Support Act 1991 is called “the principal Act”.
-
-<a id="DLM2133331"></a>
-
-#### 2 Commencement
-
-(1) Section 3(4) and (5) is deemed to have come into force immediately after the commencement of section 22(2) of the Taxation (Working for Families) Act 2004.
-
-(2) Section 3(1) to (3), (6), and (7) comes into force on 1 April 2006.
-
-(3) The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
-
-<a id="DLM2133332"></a>
-
-#### 3 Meaning of term living allowance
-
-(1), (2) *Amendment(s) incorporated in the Act(s).*
-
-(3) Subsections (1) and (2) apply for the 2006–07 and subsequent child support years.
-
-(4) *Amendment(s) incorporated in the Act(s).*
-
-(5) Subsection (4) applies for the 2005–06 child support year.
-
-(6) *Amendment(s) incorporated in the Act(s).*
-
-(7) Subsection (6) applies for the 2006–07 and subsequent child support years.
-
 **Child Support Amendment Act 2006**
 
 2006-09-25
@@ -8992,6 +9582,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Veterans’ Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
+Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39): [sections 206–215](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736327)
+
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [sections 147–149](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933108)
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
@@ -9022,15 +9614,11 @@ Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-20
 
 [Child Support Amendment Act 2006](../2006/42-child-support-amendment-act-2006.md#DLM380668) (2006 No 42)
 
-[Child Support Amendment Act (No 2) 2005](../2005/93-child-support-amendment-act-no-2-2005.md#DLM361129) (2005 No 93)
-
 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494)
 
 [Child Support Amendment Act 2005](../2005/6-child-support-amendment-act-2005.md#DLM334799) (2005 No 6)
 
 Status of Children Amendment Act 2004 (2004 No 91): [section 16](../2004/91-status-of-children-amendment-act-2004.md#DLM319234)
-
-Taxation (Working for Families) Act 2004 (2004 No 52): [section 22(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299805)
 
 Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -9068,8 +9656,6 @@ Legal Services Act 2000 (2000 No 42): [section 126(1)](https://github.com/joshmc
 
 Personal Property Securities Act 1999 (1999 No 126): [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639)
 
-Department of Child, Youth and Family Services Act 1999 (1999 No 82): [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416)
-
 [Child Support Amendment Act 1999](../1999/81-child-support-amendment-act-1999.md#DLM31213) (1999 No 81)
 
 Stamp Duty Abolition Act 1999 (1999 No 61): [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377)
@@ -9102,15 +9688,11 @@ Income Tax Act 1994 (1994 No 164): section YB 1
 
 Statistics Amendment Act 1994 (1994 No 159): [section 2(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md)
 
-Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121): [section 49](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344644)
-
 [Child Support Amendment Act 1994](../1994/74-child-support-amendment-act-1994.md#DLM332905) (1994 No 74)
 
 Inland Revenue Department Amendment Act (No 2) 1993 (1993 No 134): section 2(2)
 
 [Child Support Amendment Act 1993](../1993/15-child-support-amendment-act-1993.md#DLM293093) (1993 No 15)
-
-Child Support Amendment Act 1992 (1992 No 7)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
 
