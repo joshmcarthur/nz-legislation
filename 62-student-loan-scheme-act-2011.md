@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2015-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 2 April 2015
 
 **Assent:** 29 August 2011
 
@@ -1177,10 +1177,7 @@ In [sections 42](#DLM2652601) to 48,—
 
 A borrower's **unused repayment threshold for a pay period** is calculated in accordance with the formula—
 
-|  |  |
-| --- | --- |
-| a = | b − c |
-|  | d |
+a = (b − c) ÷ d
 
 where—
 
@@ -1872,7 +1869,7 @@ where—
 
 (1) The amount of a borrower's terminal payment for the tax year must be calculated in accordance with the formula—
 
-a = (b – c) – (d – c)
+a = (b − c) − (d − c)
 
 where—
 
@@ -2481,10 +2478,7 @@ In this subpart, **repayment holiday** means a period during which a borrower’
 
 (3) The borrower's repayment obligation for any portion of a tax year (being less than a full tax year) during which this section applies to the borrower must be calculated in accordance with the following formula:
 
-|  |  |  |
-| --- | --- | --- |
-| x | × | y |
-| 365 |  |  |
+(x ÷ 365) × y
 
 where—
 
@@ -2988,10 +2982,7 @@ Except as provided in this Part, no interest is payable on a consolidated loan b
 
 (2) Loan interest must be calculated in accordance with the formula (except as provided in subsection (3))—
 
-|  |  |
-| --- | --- |
-| a = | (b × c) |
-| 365 |  |
+a = b × c ÷ 365
 
 where—
 
@@ -4088,10 +4079,7 @@ A challenge under this subpart may be made only by or on behalf of the person to
 
 (2) For the purposes of calculating the borrower's repayment obligations under [subpart 2](#DLM3180161) of Part 2, the annual repayment threshold is calculated in accordance with the formula—
 
-|  |  |
-| --- | --- |
-| a = b × | c |
-| 365 |  |
+a = b × c ÷ 365
 
 where—
 
@@ -4651,26 +4639,19 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 #### 216 Transitional regulations
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations to—
-
-- (a) prescribe matters in respect of the transition of the student loan scheme from the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) to this Act that may be in addition to or in place of the provisions of [Schedules 5](#DLM3180471) and [6](#DLM3180475):
-- (b) make provision for a situation for which no or insufficient provision is made by or under this Act or any other Act referred to in this Act.
-
-(2) The Minister must not recommend the making of regulations unless the Minister is satisfied that the regulations—
-
-- (a) are necessary or desirable for the orderly transition of the student loan scheme from the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) to this Act; and
-- (b) are consistent with the purposes of this Act.
-
-(3) On the close of 1 April 2015,—
-
-- (a) this section expires and is repealed; and
-- (b) any regulations made under this section that are in force expire and are revoked.
-
 2015-04-02
 
 [Student Loan Scheme Act 2011](#DLM3179903)
 
 see 216(3) above
+
+<details><summary>Amendment history</summary>
+
+- Section 216: repealed, on 2 April 2015, by section 216(3)(a).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3180439"></a>
 
@@ -5106,7 +5087,7 @@ A refund under [sections EH 8 to EH 26](../2007/97-income-tax-act-2007.md#DLM151
 
 (2) The borrower's adjusted net income for the income year includes an amount calculated using the following formula, if the amount is greater than zero,—
 
-a × (b – c)
+a × (b − c)
 
 where—
 
@@ -5178,7 +5159,7 @@ where—
 
 (4) The amount referred to in item b of the formula in subclause (3) is to be calculated for each company using the following formula:
 
-x × (y – z)
+x × (y − z)
 
 where—
 
@@ -5828,8 +5809,6 @@ New sections 63B to 63N: insert after [section 63A](https://github.com/joshmcart
 
 > - (bc) specifying further information requirements in accordance with section 63C(1)(f):
 
-.
-
 <a id="DLM3791148"></a>
 
 #### [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) (2003 No 52)
@@ -5837,8 +5816,6 @@ New sections 63B to 63N: insert after [section 63A](https://github.com/joshmcart
 [Section 15(1)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212753): insert after paragraph (c):
 
 > - (ca) a loan contract (as defined in section 2(1) of the Student Loan Scheme Act 1992):
-
-.
 
 <a id="DLM3180500"></a>
 
@@ -5853,8 +5830,6 @@ New sections 63B to 63N: insert after [section 63A](https://github.com/joshmcart
 [Section 123(2)(i)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101801): repeal and substitute:
 
 > - (i) subparts 1 to 3 and 5 of Part 2 or section 193 of the Student Loan Scheme Act 2011; or
-
-.
 
 <a id="DLM3180502"></a>
 
@@ -5913,21 +5888,15 @@ Definition of **student loan** and **student loan scheme** in [section 226A(1)](
 >
 > **student loan scheme** has the same meaning as in section 4(1) of the Student Loan Scheme Act 2011
 
-.
-
 Definition of **student loan** and **student loan scheme** in [section 238B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): repeal and substitute:
 
 > **student loan** has the same meaning as in section 4(1) of the Student Loan Scheme Act 2011
 >
 > **student loan scheme** has the same meaning as in section 4(1) of the Student Loan Scheme Act 2011
 
-.
-
 Definition of **student loan** in [section 302](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): repeal and substitute:
 
 > **student loan** has the same meaning as in section 4(1) of the Student Loan Scheme Act 2011
-
-.
 
 Definition of **student loan information** in [section 302](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): omit “Student Loan Scheme Act 1992” and substitute “Student Loan Scheme Act 2011”.
 
@@ -5963,8 +5932,6 @@ Definition of **student loan balance** in [section 3](../2006/55-insolvency-act-
 
 > **student loan balance** means a consolidated loan balance, as that term is defined in section 4(1) of the Student Loan Scheme Act 2011
 
-.
-
 [Section 274(2)(d)](../2006/55-insolvency-act-2006.md#DLM387286): omit “section 25 of the Student Loan Scheme Act 1992” and substitute “section 70 of the Student Loan Scheme Act 2011”.
 
 <a id="DLM3180523"></a>
@@ -5980,8 +5947,6 @@ Rule 17.35(1)(d) of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/
 [Section 98(3)(c)](../2006/40-kiwisaver-act-2006.md#DLM379095): repeal and substitute:
 
 > - (c) the total salary or wage deductions made under the Student Loan Scheme Act 2011; and
-
-.
 
 <a id="DLM3180525"></a>
 
@@ -6015,13 +5980,9 @@ Paragraph (a)(iii)(D) of the definition of **tax** in [section 3(1)](../1994/166
 
 > - (D) a salary or wage deduction (as defined in section 4(1) of the Student Loan Scheme Act 2011), or an amount recovered in accordance with section 193 of that Act:
 
-.
-
 Paragraph (a)(x) of the definition of **tax** in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353): repeal and substitute:
 
 > - (x) a pre-taxed repayment obligation, an other income repayment obligation, or an overseas-based repayment obligation (as those terms are defined in section 4(1) of the Student Loan Scheme Act 2011):
-
-.
 
 Paragraph (c) of the definition of **tax** in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353): repeal and substitute:
 
@@ -6030,27 +5991,19 @@ Paragraph (c) of the definition of **tax** in [section 3(1)](../1994/166-tax-adm
 >   - (ii) loan interest charged on a loan balance (as those terms are defined in section 4(1) of the Student Loan Scheme Act 2011); and
 >   - (iii) contributions administered by the Commissioner under the KiwiSaver Act 2006:
 
-.
-
 Paragraph (ca)(ii) of the definition of **tax** in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353): omit “section 2 of the Student Loan Scheme Act 1992” and substitute “section 4(1) of the Student Loan Scheme Act 2011”.
 
 Paragraph (d)(iii)(D) of the definition of **tax** in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353): repeal and substitute:
 
 > - (D) a salary or wage deduction (as defined in section 4(1) of the Student Loan Scheme Act 2011) or an amount recovered in accordance with section 193 of that Act:
 
-.
-
 Paragraph (d)(ix) of the definition of **tax** in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353): repeal and substitute:
 
 > - (ix) a pre-taxed repayment obligation, an other income repayment obligation, or an overseas-based repayment obligation (as those terms are defined in section 4(1) of the Student Loan Scheme Act 2011)
 
-.
-
 [Section 4A(3)(c)](../1994/166-tax-administration-act-1994.md#DLM350116): repeal and substitute:
 
 > - (c) salary or wage deductions under the Student Loan Scheme Act 2011,—
-
-.
 
 [Section 33A(1)(b)(ii)](../1994/166-tax-administration-act-1994.md#DLM351039): repeal.
 
@@ -6066,8 +6019,6 @@ Paragraph (d)(ix) of the definition of **tax** in [section 3(1)](../1994/166-tax
 > - (gb) communicating to the chief executive of the New Zealand Customs Service under section 208 of the Student Loan Scheme Act 2011 any information specified in subsection (2) of that section for the purpose set out in subsection (1) of that section:
 > - (gba) communicating to a contact person (within the meaning of section 193A of the Student Loan Scheme Act 2011), for the purposes of a request under that section, any information required to be communicated by that section:
 
-.
-
 [Section 81(7)](../1994/166-tax-administration-act-1994.md#DLM352409): omit “Student Loan Scheme Act 1992” and substitute “Student Loan Scheme Act 2011”.
 
 [Section 120B(c)](../1994/166-tax-administration-act-1994.md#DLM354993): omit “Student Loan Scheme Act 1992” and substitute “Student Loan Scheme Act 2011”.
@@ -6077,8 +6028,6 @@ Paragraph (d)(ix) of the definition of **tax** in [section 3(1)](../1994/166-tax
 [Section 143A(5)](../1994/166-tax-administration-act-1994.md#DLM356691): insert after paragraph (d):
 
 > - (e) a salary or wage deduction made under the Student Loan Scheme Act 2011:
-
-.
 
 [Section 143B](../1994/166-tax-administration-act-1994.md#DLM356698): insert after subsection (2):
 
@@ -6095,8 +6044,6 @@ Paragraph (d)(ix) of the definition of **tax** in [section 3(1)](../1994/166-tax
 [Section 157A(1)(a)(iv)](../1994/166-tax-administration-act-1994.md#DLM357421): repeal and substitute:
 
 > - (iv) section 193 of the Student Loan Scheme Act 2011; or
-
-.
 
 [Section 184A(5)(f)](../1994/166-tax-administration-act-1994.md#DLM358789): repeal and substitute:
 
@@ -6186,4 +6133,4 @@ Student Loan Scheme (Repayment Percentage) Regulations 2012 (SR 2012/192): [regu
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](81-criminal-procedure-act-2011.md#DLM3360714)
 
-Student Loan Scheme Act 2011 (2011 No 62): [section 218(2)](#DLM3180441)
+Student Loan Scheme Act 2011 (2011 No 62): [sections 216(3)(a)](#DLM3180438), [218(2)](#DLM3180441)
