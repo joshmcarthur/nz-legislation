@@ -10,9 +10,9 @@ gazetted: "2010-07-08"
 
 # Climate Change (Eligible Industrial Activities) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2015-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2015-04-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2015
+**Version as at:** 3 April 2015
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -139,12 +139,13 @@ The allocation factor for electricity used to determine—
 - (b) 2.726, which is the allocative baseline for any 2011 final allocation:
 - (c) 2.062, which is the allocative baseline for any 2012 final allocation:
 - (d) 10.441, which is the allocative baseline for any 2013 final allocation:
-- (e) 5.985, which is the allocative baseline for any 2014 provisional allocation:
-- (f) 5.980, which is the allocative baseline for any 2015 provisional allocation.
+- (e) 5.136, which is the allocative baseline for any 2014 final allocation:
+- (f) 5.132, which is the allocative baseline for any 2015 provisional allocation:
+- (g) 5.130, which is the allocative baseline for any 2016 provisional allocation.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7(4): replaced, on 18 April 2014, by [regulation 4](../2014/124-climate-change-eligible-industrial-activities-amendment-regulations-2014.md#DLM6025207) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2014 (LI 2014/124).
+- Regulation 7(4): replaced, on 3 April 2015, by [regulation 4](../2015/61-climate-change-eligible-industrial-activities-amendment-regulations-2015.md#DLM6415612) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2015 (LI 2015/61).
 
 </details>
 
@@ -822,9 +823,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2014](../2014/368-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2014.md#DLM6313400) (LI 2014/368)
+[Climate Change (Eligible Industrial Activities) Amendment Regulations 2015](../2015/61-climate-change-eligible-industrial-activities-amendment-regulations-2015.md#DLM6415605) (LI 2015/61)
 
-[Climate Change (Eligible Industrial Activities) Amendment Regulations 2014](../2014/124-climate-change-eligible-industrial-activities-amendment-regulations-2014.md#DLM6025200) (LI 2014/124)
+[Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2014](../2014/368-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2014.md#DLM6313400) (LI 2014/368)
 
 [Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2013](../2013/466-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2013.md#DLM5736616) (SR 2013/466)
 
