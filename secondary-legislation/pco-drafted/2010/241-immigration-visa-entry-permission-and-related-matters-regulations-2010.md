@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2015-01-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2015-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 January 2015
+**Version as at:** 6 April 2015
 
 Anand Satyanand, Governor-General
 
@@ -599,13 +599,13 @@ The following people are not required to apply for or obtain a transit visa befo
   - (vi) permanent residents of Taiwan travelling on Taiwanese passports:
   - (vii) people who are travelling on a United Nations laissez passer that was issued by the Secretariat of the United Nations pursuant to either the United Nations Convention on the Privileges and Immunities of the United Nations, done at New York on 13 February 1946 or the United Nations Convention on the Privileges and Immunities of the Specialised Agencies of the United Nations, done at New York on 21 November 1947:
   - (viii) citizens of the countries specified in paragraph 8(1) to (54) of [Schedule 2](#DLM3148162):
-- (e) for the period beginning on 26 January 2015 and ending on 6 April 2015, the people described in [Schedule 2A](#DLM6376702).
+- (e) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 16(d): substituted, at 2 am on 29 November 2010, by [regulation 17](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3324704) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 16(d)(va): inserted, on 30 June 2014, by [regulation 4](../2014/176-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6095707) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2014 (LI 2014/176).
-- Regulation 16(e): inserted, on 26 January 2015, by [regulation 6](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233616) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
+- Regulation 16(e): revoked, on 6 April 2015, by [regulation 12(1)](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233623) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
 
 </details>
 
@@ -625,7 +625,7 @@ A person who holds a transit visa may be in New Zealand for a period not exceedi
 
 (1) The requirement to hold a visa permitting travel to New Zealand is waived for the people described in [Schedule 2](#DLM3148162).
 
-(1A) For the period beginning on 26 January 2015 and ending on 6 April 2015, the requirement to hold a visa permitting travel to New Zealand is waived for the people described in [Schedule 2A](#DLM6376702).
+(1A) *\[Revoked\]*
 
 (2) To avoid doubt, in order to enter and stay in New Zealand a person to whom this regulation applies must, on arrival, still apply for—
 
@@ -639,7 +639,7 @@ A person who holds a transit visa may be in New Zealand for a period not exceedi
 
 <details><summary>Amendment history</summary>
 
-- Regulation 18(1A): inserted, on 26 January 2015, by [regulation 7](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233617) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
+- Regulation 18(1A): revoked, on 6 April 2015, by [regulation 12(1)](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233623) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
 
 </details>
 
@@ -1488,83 +1488,9 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2A: inserted, on 26 January 2015, by [regulation 10](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233620) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
+- Schedule 2A: revoked, on 6 April 2015, by [regulation 12(2)](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233623) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
 
 </details>
-
-People who hold an Australian temporary visa of a kind specified in the following table, but only if—
-
-- (a) the visa permits the person concerned to travel to, or stay in, Australia; and
-- (b) the visa is valid at the time of check-in for departure to New Zealand; and
-- (c) the person is a transit passenger or is seeking a New Zealand temporary visa that is current for not more than 3 months; and
-- (d) in the case of a person seeking a New Zealand temporary visa, the purpose of the visit to New Zealand does not include medical consultation or treatment.
-
-| **Australian visa class** | **Sub-class** | **Description** |
-| --- | --- | --- |
-| TP | 159 | Provisional resident return |
-| UR | 160 | Business owner (provisional) |
-| UR | 161 | Senior executive (provisional) |
-| UR | 162 | Investor (provisional) |
-| UR | 163 | State/Territory sponsored business owner (provisional) |
-| UR | 164 | State/Territory sponsored senior executive (provisional) |
-| UR | 165 | State/Territory sponsored investor (provisional) |
-| UT | 173 | Contributory parent (temporary) |
-| EB | 188 | Business innovation and investment (provisional) |
-| TO | 300 | Prospective marriage |
-| UF | 309 | Spouse (provisional) |
-| GA | 400 | Temporary work (short stay activity) |
-| GB | 401 | Temporary work (long stay activity) |
-| GC | 402 | Training and research |
-| GD | 403 | Temporary work (international relations) |
-| UY | 405 | Investment retirement |
-| TH | 406 | Government agreement |
-| TQ | 410 | Retirement |
-| TE | 411 | Exchange |
-| TH | 415 | Foreign government agency |
-| TH | 418 | Educational |
-| TH | 419 | Visiting academic |
-| GE | 420 | Temporary Work (Entertainment) |
-| TE | 421 | Sport |
-| UE | 422 | Medical practitioner |
-| TE | 423 | Media and film staff |
-| TG | 426 | Domestic worker (temporary) diplomatic or consular |
-| TG | 427 | Domestic worker (temporary) executive |
-| TE | 428 | Religious worker |
-| TH | 442 | Occupational trainee |
-| TK | 445 | Dependent child |
-| UC | 456 | Business (short stay) |
-| UC | 457 | Business (long stay) |
-| UL | 459 | Sponsored business visitor (short stay) |
-| UP | 461 | New Zealand citizen family relationship (temporary) |
-| US | 462 | Work and holiday (temporary) |
-| UV | 470 | Professional development |
-| VF | 475 | Skilled – regional sponsored |
-| VF | 476 | Skilled – recognised graduate |
-| VC | 485 | Skilled – graduate |
-| VC | 485 | Temporary graduate |
-| VC | 487 | Skilled – regional sponsored |
-| UW | 488 | Superyacht crew |
-| SP | 489 | Skilled – regional (provisional) |
-| UX | 495 | Skilled – independent regional (provisional) |
-| UZ | 496 | Skilled – designated area-sponsored (provisional) |
-| TU | 560 | Student |
-| UA | 561 | Student |
-| TU | 570 | Independent ELICOS sector |
-| TU | 571 | Schools sector |
-| TU | 572 | Vocational education and training sector |
-| TU | 573 | Higher education sector |
-| TU | 574 | Postgraduate research sector |
-| TU | 575 | Non-award sector |
-| TU | 576 | AusAID or Defence sector |
-| TU | 580 | Student guardian |
-| FA | 600 | Visitor |
-| UD | 601 | Electronic travel authority |
-| TV | 651 | eVisitor |
-| TR | 676 | Tourist |
-| UL | 679 | Sponsored family visitor |
-| UK | 820 | Spouse (extended eligibility) |
-| UU | 884 | Contributory aged parent |
-| TF | 995 | Diplomatic |
 
 <a id="DLM3148171"></a>
 
@@ -1619,7 +1545,6 @@ People who hold an Australian temporary visa of a kind specified in the followin
 |  | Residence class visa application—Pacific Access Category | 770 | 750 |  |
 |  | Residence class visa application—Refugee Family Support Category | 580 | 570 | 800 |
 |  | Residence class visa application—Residence from Work Category | 930 |  |  |
-|  |  |  |  |  |
 |  | Residence class visa application—Parent Retirement Category | 3,200 | 3,200 | 3,200 |
 |  | Residence class visa application—any other residence category | 930 | 930 | 1,600 |
 | [6(1)(a) and (2)(d)(iiia)](#DLM3148124) | Permanent resident visa application by person holding resident visa | 180 | 180 | 180 |
@@ -1663,7 +1588,6 @@ People who hold an Australian temporary visa of a kind specified in the followin
 | [26AA(f)](#DLM3463812) | Call-out fee where office is opened outside normal working hours in order to process immigration matter | 280 | 280 | 280 |
 | [26AA(g)](#DLM3463812) | Registration under Refugee Family Support Category | 85 |  |  |
 | [26AA(h)](#DLM3463812) | Employer accreditation (under talent work immigration instructions)—first year of accreditation | 1,700 |  |  |
-|  |  |  |  |  |
 |  | Employer accreditation (under talent work immigration instructions)—subsequent year accreditation | 480 |  |  |
 | [26AA(i)](#DLM3463812) | Reconsideration of application from employer for talent employer accreditation | 185 |  |  |
 | [26AA(ia)](#DLM3463812) | Entertainment industry accreditation (under specific purpose or events immigration instructions)—first year of accreditation | 1,700 |  |  |
