@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2015-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2015
+**Version as at:** 10 April 2015
 
 **Assent:** 4 December 1964
 
@@ -5563,7 +5563,8 @@ and **owned** has a corresponding meaning
 (4) No person shall be granted an accommodation supplement if that person—
 
 - (a) is receiving a basic grant or an independent circumstances grant under the [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350); or
-- (b) would be eligible to receive a basic grant or an independent circumstances grant under the [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350), but for the level of that person's income or the level of the income of that person's parent or parents; or
+- (ab) would be eligible to receive a basic grant or an independent circumstances grant under the [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350), if he or she were to apply for the grant; or
+- (b) would be eligible to receive a basic grant or an independent circumstances grant under the [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350), but for the level of that person's income or the level of the income of that person's parent or parents or spouse or partner, were the person to apply for the grant; or
 - (c) is a resident assessed as requiring care (as defined in [section 136](#DLM366050)) in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under [section 141](#DLM366308) or [section 142](#DLM366311); or
 - (d) is the spouse or partner of a person who is already receiving an accommodation supplement under this section, except as provided in [section 61EB](#DLM362878); or
 - (e) has a psychiatric, intellectual, physical, or sensory disability, and—
@@ -5584,6 +5585,8 @@ and **owned** has a corresponding meaning
 - Section 61EA(3): amended, on 1 April 2005, by [section 9(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61EA(3): amended, on 1 April 1994, pursuant to [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 - Section 61EA(4)(a): amended, on 1 October 1998, pursuant to [regulation 49](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM260814) of the Student Allowances Regulations 1998 (SR 1998/277).
+- Section 61EA(4)(ab): inserted, on 10 April 2015, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) of the Social Security Amendment Act 2015 (2015 No 41).
+- Section 61EA(4)(b): amended, on 10 April 2015, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) of the Social Security Amendment Act 2015 (2015 No 41).
 - Section 61EA(4)(b): amended, on 1 October 1998, pursuant to [regulation 49](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM260814) of the Student Allowances Regulations 1998 (SR 1998/277).
 - Section 61EA(4)(c): replaced, on 1 July 2005, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 61EA(4)(d): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
@@ -7053,7 +7056,7 @@ only the parent whom the chief executive is satisfied has the greater responsibi
 
 (2) Where this section applies, the rate of the benefit payable to the person must be reduced by the amount of weekly compensation payable to the person.
 
-(3) In this section, **weekly compensation** means weekly compensation for loss of earnings or loss of potential earning capacity payable to the person by the Corporation under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
+(3) In this section, **weekly compensation** means weekly compensation for loss of earnings or loss of potential earning capacity payable to the person under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) (whether payable by or on behalf of the Accident Compensation Corporation or by or on behalf of an accredited employer within the meaning of [section 181](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102427) of that Act).
 
 (4) Subsection (2) does not apply where the person—
 
@@ -7068,8 +7071,7 @@ only the parent whom the chief executive is satisfied has the greater responsibi
 - Section 71A(1): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 71A(1)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 71A(1)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 71A(3): replaced, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
-- Section 71A(3): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 71A(3): replaced, on 10 April 2015, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) of the Social Security Amendment Act 2015 (2015 No 41).
 
 </details>
 
@@ -7589,24 +7591,33 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 <a id="DLM364305"></a>
 
-#### 79 Persons liable for income tax on earnings while employed overseas deemed to be resident in New Zealand
+#### 79 Persons who have had income tax deducted or withheld on earnings from employment overseas to be treated as resident and present in New Zealand
 
-(1) Where any person has been employed outside New Zealand and while so employed was liable for the payment of income tax on earnings from that employment, then, for the purposes of satisfying the residential qualification for any benefit after the return, on or after 23 June 1987, to New Zealand of that person or the spouse or partner or any child of that person,—
+(1) This section applies to any person who was employed outside New Zealand if, with respect to the person's period of employment, the person's employer (or other relevant person) makes—
 
-- (a) that person shall be deemed to have been resident and present in New Zealand during the period of such employment outside New Zealand:
-- (b) if the spouse or partner or any child of that person was with the person during that period or any part of it, the spouse or partner or child shall be deemed to have been resident and present in New Zealand during that period or that part of it, as the case may be:
-- (c) any child of that person born out of New Zealand during that period shall be deemed to have been born in New Zealand.
+- (a) PAYE income payments (as that term is used in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)) from which the person, employer, or other relevant person must withhold an amount of tax under the PAYE rules as defined in that Act:
+- (b) source deduction payments,—
+  - (i) as that term is used in the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), from which the person, employer, or other relevant person must withhold an amount of tax under the PAYE rules as defined in that Act:
+  - (ii) as that term is used in the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md), from which the person, employer, or other relevant person must make a tax deduction under the PAYE rules as defined in that Act:
+  - (iii) as that term is used in the [Income Tax Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/65-income-tax-act-1976.md), from which the person, employer, or other relevant person must make a tax deduction under Part 11 of that Act:
+  - (iv) as that term is used in the Income Tax Assessment Act 1957, from which the person, employer, or other relevant person must make a tax deduction under Part 2 of that Act.
 
-(2) Nothing in subsection (1) shall be construed to derogate from the provisions of [section 77](#DLM363974).
+(2) This section applies in respect of a period of employment, whether or not the person's employer (or other relevant person) failed to pay an amount of tax deducted or withheld to the Commissioner of Inland Revenue if the chief executive is satisfied that—
+
+- (a) the employer (or other relevant person) deducted or withheld tax under subsection (1); and
+- (b) the person did not contribute to the employer's (or other relevant person's) failure to pay that tax to the Commissioner.
+
+(3) For the purposes of satisfying the residential qualification for any benefit after the return to New Zealand, on or after 23 June 1987, of the person to whom this section applies or the spouse or partner or any child of that person,—
+
+- (a) that person must be treated as being resident and present in New Zealand during the period to which this section applies:
+- (b) if the spouse or partner or any child of that person was with the person during that period or any part of it, the spouse or partner or child must be treated as being resident and present in New Zealand during that period or that part of it, as the case may be:
+- (c) any child of that person born outside New Zealand during that period must be treated as having been born in New Zealand.
+
+(4) Nothing in subsection (3) may be construed to derogate from the provisions of [section 77](#DLM363974).
 
 <details><summary>Amendment history</summary>
 
-- Section 79: replaced, on 12 December 1985, by section 18 of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
-- Section 79(1): amended, on 7 July 2010, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
-- Section 79(1): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 79(1)(a): amended, on 7 July 2010, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
-- Section 79(1)(b): amended, on 7 July 2010, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
-- Section 79(1)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 79: replaced, on 10 April 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) of the Social Security Amendment Act 2015 (2015 No 41).
 
 </details>
 
@@ -8165,7 +8176,7 @@ but does not include—
 
 If—
 
-- (a) the Accident Compensation Corporation pays weekly compensation in respect of a claim made under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); and
+- (a) weekly compensation is paid by or on behalf of the Accident Compensation Corporation, or by or on behalf of an accredited employer within the meaning of [section 181](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102427) of the Accident Compensation Act 2001, in respect of a claim made under that Act; and
 - (b) the claimant subsequently fails to establish his or her claim; and
 - (c) the claimant would otherwise have been entitled to a benefit during all or any part of the period in respect of which the compensation would have been paid if the claim had been accepted—
 
@@ -8181,8 +8192,7 @@ whichever is the later date.
 - Section 80D: inserted, on 1 July 1992, by section 172(2) of the Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13).
 - Section 80D heading: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 80D: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 80D(a): replaced, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
-- Section 80D(a): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 80D(a): replaced, on 10 April 2015, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) of the Social Security Amendment Act 2015 (2015 No 41).
 
 </details>
 
@@ -13910,7 +13920,7 @@ For the purposes of [clause 1](#DLM5494606), the chief executive may, in his or 
 |  | (f) | To a beneficiary (with or without dependent children) receiving a supported living payment under [section 40B](#DLM361695) on the ground of sickness, injury, disability, or total blindness who is married or in a civil union or in a de facto relationship, whose spouse or partner is not granted a benefit in his or her own right | $218.86 a week, increased by $218.86 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 1 |
 |  | (g) | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a veteran's pension | $218.86 a week, subject to Income Test 1 |
 |  | (h) | To a beneficiary (with or without dependent children) receiving a supported living payment under [section 40D](#DLM5469766) on the ground of caring for a patient requiring care, if the beneficiary is married or in a civil union, or in a de facto relationship, and the beneficiary's spouse or partner is not granted a benefit in his or her own right | $218.86 a week, subject to Income Test 1 |
-| provided that, in computing the income of any beneficiary for the purpose of this schedule, the chief executive shall— |  |  |  |
+| provided that, in computing the income of any beneficiary receiving a supported living payment under [section 40B](#DLM361695) for the purpose of this schedule, the chief executive shall— |  |  |  |
 |  | (a) | disregard that part of the beneficiary's income (not exceeding $20 a week) earned by the beneficiary's own efforts; and |  |
 |  | (b) | disregard all of the income of a totally blind beneficiary earned by the beneficiary's own efforts. |  |
 | 2 |  | Maximum amount from all sources where subsidy paid on earnings of blind beneficiary, in every case | $348.86 a week, increased by $43.78 a week if the beneficiary is a single person |
@@ -13938,6 +13948,7 @@ For the purposes of [clause 1](#DLM5494606), the chief executive may, in his or 
 - Schedule 6 clause 1(g): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 6 clause 1(h): inserted, on 15 July 2013, by [section 94(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 6 clause 1(h): amended, on 1 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 6 clause 1 proviso: amended, on 10 April 2015, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) of the Social Security Amendment Act 2015 (2015 No 41).
 - Schedule 6 clause 1 proviso: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Schedule 6 clause 2: amended, on 1 April 2015, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Schedule 6 clause 2: amended, on 15 July 2013, by [section 94(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -14531,6 +14542,7 @@ The amount of accommodation supplement assessed under this schedule shall be red
 - (a) *\[Repealed\]*
 - (b) in the case of a non-beneficiary, by 25 cents for every $1 of the combined weekly income of the applicant and any spouse or partner of the applicant in excess of the amount of income that would prevent payment of jobseeker support—
   - (i) in the case of a single applicant without dependent children, at the maximum rate in clause 1(b) of [Schedule 9](#DLM366597); or
+  - (ia) in the case of a sole parent, at the appropriate maximum rate in item 1(ba) or (c) of [Schedule 9](#DLM366597) as if Income Test 3 applied to that rate instead of Income Test 1; or
   - (ii) in the case of any other applicant, at the appropriate maximum rate in [Schedule 9](#DLM366597).
 
 <details><summary>Amendment history</summary>
@@ -14539,6 +14551,7 @@ The amount of accommodation supplement assessed under this schedule shall be red
 - Schedule 18 Part 1 clause 2(b): replaced, on 1 October 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Schedule 18 Part 1 clause 2(b): amended, on 15 July 2013, by [section 128(1)(p)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 18 Part 1 clause 2(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 18 Part 1 clause 2(b)(ia): inserted, on 10 April 2015, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) of the  Social Security Amendment Act 2015 (2015 No 41).
 
 </details>
 
@@ -16934,6 +16947,81 @@ On the commencement of this Part of this Act, the following cease to have effect
 - (d) all notices under former section 60X of the principal Act:
 - (e) all sanctions under section 60Y or 60Z of the principal Act.
 
+**Social Security Amendment Act 2015**
+
+2015-04-09
+
+see section 2
+
+<a id="DLM6454506"></a>
+
+#### 1 Title
+
+This Act is the [Social Security Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md).
+
+<a id="DLM6454507"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="DLM6454508"></a>
+
+#### 3 Principal Act amended
+
+This Act amends the Social Security Act 1964.
+
+<a id="DLM6454511"></a>
+
+## Part 2 Validation, savings, and consequential amendments
+
+<a id="DLM6454512"></a>
+
+#### 10 Validation
+
+(1) For the purpose of calculating the rate of reduction of a benefit payable to a person in accordance with section 71A, the principal Act must be read as if, during the period beginning on 1 July 1999 and ending on the commencement of section 5 of this Act, (the **relevant period**), the definition in section 71A(3) were replaced by the following definitions:
+
+**weekly compensation** means weekly compensation for loss of earnings or loss of potential earning capacity payable to the person in respect of any time or times within the relevant period by or on behalf of any person (including, without limitation, a specified payer) in accordance with any 1 or more of the following Acts as in force at that time or times during the relevant period:
+
+- (a) the Accident Insurance Act 1998 (the **1998 Act**):
+- (b) the Injury Prevention, Rehabilitation, and Compensation Act 2001, renamed the Accident Compensation Act 2001 (the **2001 Act**) on 3 March 2010
+
+**specified payer** means a person who or that is—
+
+- (a) an insurer as defined in section 13(1) of the 1998 Act or section 341(1) of the 2001 Act; or
+- (b) the Accident Compensation Corporation established by section 328 of the 1998 Act and continued by section 259(1) of the 2001 Act; or
+- (c) an accredited employer as defined in section 326A of the 1998 Act or section 181 of the 2001 Act.
+
+(2) For the purpose of determining the residential qualifications of any person for any benefit on and after 23 June 1987, the principal Act must be read as if section 79 (as replaced by section 6 of this Act) had come into force on that date.
+
+(3) For the purposes of determining the validity of the rate of any supported living payment in the period beginning with 15 July 2013 and ending on the commencement of section 8 of this Act, the Social Security Act 1964 must be read as if the proviso to item 1 of Schedule 6 contained the words inserted by section 8 of this Act.
+
+(4) For the purposes of determining the validity of the rate of any accommodation supplement or any decision to refuse to grant an accommodation supplement on account of income in the period beginning with 15 July 2013 and ending on the commencement of section 9 of this Act, the Social Security Act 1964 must be read as if clause 2(b) of Part 1 of Schedule 18 contained subparagraph (ia) (as inserted by section 9 of this Act).
+
+<a id="DLM6454520"></a>
+
+#### 11 Savings
+
+(1) Section 79 of the principal Act (as replaced by section 6 of this Act)—
+
+- (a) does not apply in respect of any application, appeal, or proceedings of a kind specified in subsection (3) that alleged an invalidity in the assessment of whether a person was liable for the payment of income tax on earnings from employment outside New Zealand under section 79(1) of the principal Act and was made or filed, as the case may be, before 6 July 2013; and
+- (b) does not affect the rights of any person who made an application to which paragraph (a) applies, or was a party to an appeal or other proceedings to which paragraph (a) applies, under—
+  - (i) any decision, or any judgment of a court, in relation to that application or appeal or those proceedings, as the case may be; or
+  - (ii) any decision or judgment given on appeal from that decision or judgment.
+
+(2) Section 10 of this Act—
+
+- (a) does not apply in respect of any application, appeal, or proceedings of a kind specified in subsection (3) that alleged an invalidity in a rate of benefit reduced or purported to be reduced under section 71A(2) of the principal Act and was made or filed, as the case may be, before 15 April 2009; and
+- (b) does not affect the rights of any person who made an application to which paragraph (a) applies, or was a party to an appeal or other proceedings to which paragraph (a) applies, under—
+  - (i) any decision, or any judgment of a court, in relation to that application or appeal or those proceedings, as the case may be; or
+  - (ii) any decision or judgment given on appeal from that decision or judgment.
+
+(3) Subsection (1)(a) or (2)(a) applies in respect of each of the following:
+
+- (a) an application for review under section 10A of the principal Act:
+- (b) an appeal under section 12J, 12Q, or 12R of the principal Act:
+- (c) any other proceedings.
+
 **Reprints notes**
 
 ### 1 General
@@ -16949,6 +17037,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) (2015 No 41)
 
 Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33): [clauses 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md), [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md)
 
