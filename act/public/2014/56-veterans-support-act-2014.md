@@ -9,11 +9,19 @@ assent: "2014-08-07"
 
 # Veterans' Support Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2014-08-07B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2015-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 April 2015
 
 **Assent:** 7 August 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the New Zealand Defence Force.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -3087,8 +3095,8 @@ The proportion referred to in section [183](#DLM5650813)(1) is to be calculated 
 - (b) any period of absence from New Zealand—
   - (i) while the person was engaged in missionary work (within the meaning of [section 10(4)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113991) of the New Zealand Superannuation and Retirement Income Act 2001) as a member of, or on behalf of, any religious body; or
   - (ii) while the person's spouse or partner was engaged in missionary work (within the meaning of [section 10(4)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113991) of the New Zealand Superannuation and Retirement Income Act 2001) as a member of, or on behalf of, any religious body, and the person was with his or her spouse or partner; or
-- (c) any period of absence from New Zealand while the person was (by virtue of [section 79(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964) deemed to have been resident in New Zealand; or
-- (d) any period of absence from New Zealand while, as the spouse or partner of a person deemed by [section 79(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 to have been resident in New Zealand, the person was also (by virtue of section 79(1)(b) of the Social Security Act 1964) deemed to have been resident in New Zealand.
+- (c) any period of absence from New Zealand while the person was treated under [section 79(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 as being resident and present in New Zealand; or
+- (d) any period of absence from New Zealand while, as the spouse or partner of a person treated under [section 79(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 as being resident and present in New Zealand, the person was also (by virtue of section 79(3)(b) of the Social Security Act 1964) treated as being resident and present in New Zealand.
 
 (2) Subsection (1) applies to a period of absence only if VANZ is satisfied that during it the person concerned remained ordinarily resident in New Zealand.
 
@@ -3098,6 +3106,13 @@ The proportion referred to in section [183](#DLM5650813)(1) is to be calculated 
 - (b) in the case of a person to whom subsection (1)(b)(ii) applies, was ordinarily resident in New Zealand immediately before leaving New Zealand to accompany or join his or her spouse or partner.
 
 1954 No 54 [s 74JA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 185(1)(c): amended, on 10 April 2015, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) of the Social Security Amendment Act 2015 (2015 No 41).
+- Section 185(1)(d): amended, on 10 April 2015, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) of the Social Security Amendment Act 2015 (2015 No 41).
+
+</details>
 
 <a id="DLM5537753"></a>
 
@@ -4369,7 +4384,7 @@ VANZ must provide the resources and administrative support necessary to enable t
 
 #### 267 Regulations relating to treatment and rehabilitation
 
-(1) For the purposes of Part [4](#DLM5551102) and Schedule [2](#DLM5602265), the Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations—
+(1) For the purposes of [Part 4](#DLM5537985) and Schedule [2](#DLM5602265), the Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations—
 
 - (a) prescribing the costs that VANZ is liable to pay for the entitlement of treatment and rehabilitation:
 - (b) prescribing the circumstances in which, and the method by which, VANZ must make any payment for treatment and rehabilitation:
@@ -6443,8 +6458,6 @@ In [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 
 > - (f) New Zealand superannuation payable at the appropriate rate in clause 2 of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001 or a veteran's pension payable under Part [6](#DLM5537987) of the Veterans' Support Act 2014 if the pension is subject to abatement under section [171](#DLM5537722) of that Act:
 
-.
-
 In [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of **veteran's pension**, replace “Part 6 of the War Pensions Act 1954” with “Part [6](#DLM5537987) of the Veterans' Support Act 2014”.
 
 In [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), replace “Part 6 of the War Pensions Act 1954” with “Part [6](#DLM5537987) of the Veterans' Support Act 2014”.
@@ -6485,8 +6498,6 @@ After [section 12J(1)(ca)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 > - (cb) Part [6](#DLM5537987) of the Veterans' Support Act 2014, subject to section [175](#DLM5538042)(2) of that Act; or
 
-.
-
 In [section 12J(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), replace “section 70 of the War Pensions Act 1954” with “section [164](#DLM5537734) of the Veterans' Support Act 2014”.
 
 <a id="DLM5659542"></a>
@@ -6526,8 +6537,6 @@ In [section 69C(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 In [section 69FA(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of **income**, replace paragraph (a)(ii) with:
 
 > - (ii) the Veterans' Support Act 2014 (other than a disablement pension under Part [3](#DLM5537946) of that Act); and
-
-.
 
 <a id="DLM5602427"></a>
 
@@ -6576,8 +6585,6 @@ In [section 72(b)(ia)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 Replace section 72(b)(ii) with:
 
 > - (ii) a surviving spouse or partner pension under Part [3](#DLM5537946) of the Veterans' Support Act 2014; or
-
-.
 
 In [section 72(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), delete “provided also that, if a mother's allowance is payable to a widow under the War Pensions Act 1954, the rate of benefit shall not exceed the benefit that could be paid to that widow if she had no dependent child or children:”.
 
@@ -6683,8 +6690,6 @@ In [section 84F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 > - (ba) weekly income compensation under subpart 4 of Part 3 of the Veterans' Support Act 2014 or weekly compensation under subpart 5 of Part 4 of that Act:
 
-.
-
 <a id="DLM5551120"></a>
 
 #### [Health Research Council Act 1990](../1990/68-health-research-council-act-1990.md#DLM213016) (1990 No 68)
@@ -6727,13 +6732,9 @@ Replace [section MD 8(c)](../2007/97-income-tax-act-2007.md#DLM1518530), with:
 
 > - (c) a parent's allowance continued by clause 3 of Schedule 1 of the Veterans' Support Act 2014 or a children's pension under section 72 or 75 of that Act.
 
-.
-
 After [section RD 5(1)(b)(iii)](../2007/97-income-tax-act-2007.md#DLM1519947), insert:
 
 > - (iv) weekly income compensation under subpart 4 of Part 3 of the Veterans' Support Act 2014 or weekly compensation under subpart 5 of Part 4 of that Act; and
-
-.
 
 In [section RD 5(6)(bb)](../2007/97-income-tax-act-2007.md#DLM1519947), replace “section 74J(2)(b) of the War Pensions Act 1954” with “section [182](#DLM5650812) of the Veterans' Support Act 2014”.
 
@@ -6741,8 +6742,6 @@ In [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575), definition of *
 
 > - (a) section [182](#DLM5650812)(1)(a) of the Veterans' Support Act 2014, or under section [182](#DLM5650812)(1)(b) where the pensioner is residing in a country to which section [181](#DLM5537700)(a) of that Act applies; or
 > - (b) section [191](#DLM5537707) of the Veterans' Support Act 2014; or
-
-.
 
 In [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575), definition of **veteran's pension**, replace “Part 6 of the War Pensions Act 1954” with “Part [6](#DLM5537987) of the Veterans' Support Act 2014”.
 
@@ -6816,8 +6815,6 @@ After [regulation 8(1)(a)](../../../secondary-legislation/pco-drafted/1993/169-h
 
 > - (ab) a person who is receiving weekly income compensation under subpart 4 of Part 3 of the Veterans' Support Act 2014 or weekly compensation under subpart 5 of Part 4 of that Act:
 
-.
-
 In [regulation 8(1)(d)(v)](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176710), replace “War Pensions Act 1954” with “Veterans' Support Act 2014”.
 
 In [regulation 8(1)(d)(vi)](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176710), replace “section 74(2) of the War Pensions Act 1954” with “section [172](#DLM5640914)(2)(b) or (c) of the Veterans' Support Act 2014”.
@@ -6825,8 +6822,6 @@ In [regulation 8(1)(d)(vi)](../../../secondary-legislation/pco-drafted/1993/169-
 After [regulation 8(1)(d)(vi)](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176710), insert:
 
 > - (vii) does not receive weekly income compensation under subpart 4 of Part 3 of the Veterans' Support Act 2014 or weekly compensation under subpart 5 of Part 4 of that Act:
-
-.
 
 After [regulation 8(3)](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176710), insert:
 
@@ -6893,8 +6888,6 @@ In [regulation 6(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 In Schedule 1, replace clause 3(d) with:
 
 > - (d) any pension or allowance payable under the Veterans' Support Act 2014:
-
-.
 
 In [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md), clause 3(e), replace “War Pensions Act 1954” with “Veterans' Support Act 2014”.
 
@@ -6966,20 +6959,20 @@ In [regulation 10A(3)(b)(ii)](../../../secondary-legislation/pco-drafted/1998/46
 
 In [regulation 2](../../../secondary-legislation/pco-drafted/1967/42-war-pensions-arrangement-with-australia-regulations-1967.md#DLM25718), replace “section 56A of the War Pensions Act 1954 (as inserted by section 3 of the War Pensions Amendment Act 1966)” with “section [280](#DLM5538106) of the Veterans' Support Act 2014”.
 
-**Legislative history**
+**Reprints notes**
 
-2013-10-14 Introduction (Bill 158–1)
+### 1 General
 
-2013-10-22 First reading and referral to Social Services Committee
+This is a reprint of the Veterans' Support Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2014-03-25 Reported from Social Services Committee (Bill 158–2)
+### 2 Legal status
 
-2014-04-10 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2014-07-22 Committee of the whole House
+### 3 Editorial and format changes
 
-2014-07-30 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2014-08-07 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the New Zealand Defence Force.
+Social Security Amendment Act 2015 (2015 No 41): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md)
