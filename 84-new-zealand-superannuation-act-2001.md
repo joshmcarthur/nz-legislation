@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2015-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2015
+**Version as at:** 10 April 2015
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -704,8 +704,8 @@ If a person who is absent from New Zealand would have become entitled to New Zea
 - (b) any period of absence from New Zealand—
   - (i) while the person was engaged in missionary work as a member of, or on behalf of, any religious body; or
   - (ii) while the person's spouse or partner was engaged in missionary work as a member of, or on behalf of, any religious body, and the person was with his or her spouse or partner; or
-- (c) any period of absence from New Zealand while the person was (by virtue of [section 79(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964) deemed to have been resident in New Zealand; or
-- (d) any period of absence from New Zealand while, as the spouse or partner of a person deemed by [section 79(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 to have been resident in New Zealand, the person was also (by virtue of section 79(1)(b) of the Social Security Act 1964) deemed to have been resident in New Zealand.
+- (c) any period of absence from New Zealand while the person was treated under [section 79(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 as being resident and present in New Zealand; or
+- (d) any period of absence from New Zealand while, as the spouse or partner of a person treated under [section 79(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 as being resident and present in New Zealand, the person was also (by virtue of section 79(3)(b) of the Social Security Act 1964) treated as being resident and present in New Zealand.
 
 (3) Subsection (2) applies to a period of absence only if the chief executive is satisfied that during it the person concerned remained ordinarily resident in New Zealand.
 
@@ -717,6 +717,8 @@ If a person who is absent from New Zealand would have become entitled to New Zea
 <details><summary>Amendment history</summary>
 
 - Section 26A: inserted, on 5 January 2010, by [section 6](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609413) of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
+- Section 26A(2)(c): amended, on 10 April 2015, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) of the Social Security Amendment Act 2015 (2015 No 41).
+- Section 26A(2)(d): amended, on 10 April 2015, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) of the Social Security Amendment Act 2015 (2015 No 41).
 
 </details>
 
@@ -2983,6 +2985,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Amendment Act 2015 (2015 No 41): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md)
 
 Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33): [clauses 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md), [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md)
 
