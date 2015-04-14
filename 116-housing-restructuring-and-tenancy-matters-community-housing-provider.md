@@ -10,7 +10,9 @@ gazetted: "2014-04-10"
 
 # Housing Restructuring and Tenancy Matters (Community Housing Provider) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/116/en/2014-04-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/116/en/2015-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 April 2015
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 7th day of April 2014
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 187](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM5772945) and [190](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM5772949) of the Housing Restructuring and Tenancy Matters Act 1992, His Excellency the Governor-General makes the following regulations,—
 
@@ -58,7 +66,7 @@ In these regulations, unless the context otherwise requires,—
 
 **performance standards** means the performance standards set out in the [Schedule](#DLM6013942)
 
-**register** means the register of community housing providers established under section 172 of the Act.
+**register** means the register of community housing providers established under [section 172](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6091297) of the Act.
 
 ### Application for registration
 
@@ -97,7 +105,7 @@ The eligibility criteria for registration in *class 1: social landlord* are as f
 - (a) information on the type of organisation that the applicant is; and
 - (b) the organisation's contact details, including business and postal address, and contact details of the applicant's representative for the purposes of the application; and
 - (c) information on the functions of the organisation; and
-- (d) evidence from the organisation's empowering document that the organisation's objects include social rental housing or affordable rental housing (for example, as set out in the organisation's constitution or trust deed); and
+- (d) evidence that the organisation’s objects include social rental housing or affordable rental housing; and
 - (e) information on any previously submitted declarations to the authority on any related or relevant matter; and
 - (f) information on the organisation's registered charity status (if any).
 
@@ -108,6 +116,12 @@ The eligibility criteria for registration in *class 1: social landlord* are as f
 - (c) a written declaration by the applicant as to whether the applicant or any of its personnel has or is likely to have any material conflict of interest that could affect the applicant's suitability for registration or eligibility for the income-related rent subsidy; and
 - (d) evidence that the applicant has the capacity to meet the performance standards.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1)(d): replaced, on 14 April 2015, by [regulation 4](../2015/42-housing-restructuring-and-tenancy-matters-community-housing-provider-amendment.md#DLM6389908) of the Housing Restructuring and Tenancy Matters (Community Housing Provider) Amendment Regulations 2015 (LI 2015/42).
+
+</details>
+
 ### Performance standards
 
 <a id="DLM6013926"></a>
@@ -116,7 +130,7 @@ The eligibility criteria for registration in *class 1: social landlord* are as f
 
 (1) A community housing provider that has obtained registration in *class 1: social landlord* must, in order to maintain that registration, meet the performance standards.
 
-(2) A community housing provider that is deemed to be registered under section 173 of the Act must, in order to maintain that registration, meet the performance standards.
+(2) A community housing provider that is deemed to be registered under [section 173](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6091298) of the Act must, in order to maintain that registration, meet the performance standards.
 
 (3) The performance standards apply to the operation of a registered community provider as a whole.
 
@@ -126,13 +140,13 @@ The eligibility criteria for registration in *class 1: social landlord* are as f
 
 #### 8 Electronic register required
 
-The authority must establish and maintain an electronic register of all registered community housing providers (whether registered under these regulations or deemed to be registered under section 173 of the Act).
+The authority must establish and maintain an electronic register of all registered community housing providers (whether registered under these regulations or deemed to be registered under [section 173](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6091298) of the Act).
 
 <a id="DLM6013929"></a>
 
 #### 9 Prescribed information
 
-For the purpose of section 172(e) of the Act, the register must include the following information for each registered community housing provider:
+For the purpose of [section 172(e)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6091297) of the Act, the register must include the following information for each registered community housing provider:
 
 - (a) the class of registration that the provider has obtained:
 - (b) a description of the provider and the scope of its activities, including a description of—
@@ -140,8 +154,8 @@ For the purpose of section 172(e) of the Act, the register must include the foll
   - (ii) the name and job title of each member of the provider's senior management:
 - (c) a copy of any notice of the authority's intention to suspend or revoke the provider's registration:
 - (d) information on any previous suspension or revocation of registration:
-- (e) a copy of any binding instructions under section 181 of the Act:
-- (f) details of any appointment made to the governing body under section 180 of the Act:
+- (e) a copy of any binding instructions under [section 181](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6091709) of the Act:
+- (f) details of any appointment made to the governing body under [section 180](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6091708) of the Act:
 - (g) if a person has been appointed as a statutory manager, receiver, liquidator, or voluntary administrator in respect of the provider,—
   - (i) the person's name or the name of the firm with which the person is associated; and
   - (ii) the year in which the person was appointed.
@@ -168,7 +182,7 @@ The register may be searched by reference to any 1 or more of the following crit
 
 #### 12 Information that must be provided with complaint
 
-A complaint under section 177 of the Act must be accompanied by the following written information:
+A complaint under [section 177](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6091703) of the Act must be accompanied by the following written information:
 
 - (a) the name and contact details of the complainant:
 - (b) a brief description of the matter giving rise to the complaint, including relevant dates, places, and times:
@@ -178,7 +192,7 @@ A complaint under section 177 of the Act must be accompanied by the following wr
 
 #### 13 Decision whether to proceed with complaint
 
-(1) The authority must, within 5 working days after receiving a complaint under section 177 of the Act, acknowledge receipt of the complaint in writing to the complainant.
+(1) The authority must, within 5 working days after receiving a complaint under [section 177](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6091703) of the Act, acknowledge receipt of the complaint in writing to the complainant.
 
 (2) If the authority accepts the complaint,—
 
@@ -207,7 +221,7 @@ A complaint under section 177 of the Act must be accompanied by the following wr
 
 The income-related rent subsidy becomes available on and from 14 April 2014 to community housing providers that—
 
-- (a) have obtained registration in *class 1: social landlord* or are deemed to be registered under section 173 of the Act; and
+- (a) have obtained registration in *class 1: social landlord* or are deemed to be registered under [section 173](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6091298) of the Act; and
 - (b) have entered into a contract with the agency to receive the income-related subsidy.
 
 ### Request for revocation of registration
@@ -216,7 +230,7 @@ The income-related rent subsidy becomes available on and from 14 April 2014 to c
 
 #### 16 Request for revocation of registration under section 170(2) of Act
 
-When requesting revocation of its registration under section 170(2) of the Act, a community housing provider must provide the authority with evidence that appropriate arrangements have been made to ensure that the provider's social housing tenants will not as a result of revocation be disadvantaged with respect to—
+When requesting revocation of its registration under [section 170(2)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6091295) of the Act, a community housing provider must provide the authority with evidence that appropriate arrangements have been made to ensure that the provider's social housing tenants will not as a result of revocation be disadvantaged with respect to—
 
 - (a) geographic location:
 - (b) type of housing:
@@ -229,9 +243,9 @@ When requesting revocation of its registration under section 170(2) of the Act, 
 
 #### 17 Appeals to be made to District Court
 
-(1) An appeal by a community housing provider under section 184 of the Act must be made to a District Court.
+(1) An appeal by a community housing provider under [section 184](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6091714) of the Act must be made to a District Court.
 
-(2) The District Courts Act 1947 and the rules of the District Courts apply, with any necessary modification that the court thinks fit, to an appeal under section 184 of the Act.
+(2) The District Courts Act 1947 and the rules of the District Courts apply, with any necessary modification that the court thinks fit, to an appeal under [section 184](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6091714) of the Act.
 
 <a id="DLM6013942"></a>
 
@@ -317,29 +331,24 @@ The provider manages its community housing assets in a manner that ensures prope
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6013949"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 14 April 2014, provide for the registration and regulation of community housing providers under the [Housing Restructuring and Tenancy Matters Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427).
-
-A community housing provider means a housing provider (other than Housing New Zealand Corporation) that has as one of its objects the provision of social rental housing or affordable rental housing. The registration of community housing providers is carried out by the Ministry of Business, Innovation, and Employment (the **regulatory authority**).
-
-Applications may be made to the regulatory authority for registration in *class 1: social landlord* for the purpose of being eligible for income-related rent subsidies. A community housing provider seeking registration must satisfy the eligibility criteria set out in *[regulation 5](#DLM6013922)*, and once registered, the provider must maintain the performance standards set out in the *[Schedule](#DLM6013942)*.
-
-These regulations, among other things,—
-
-- specify how an application for registration is to be made and the information that the applicant must provide:
-- require the regulatory authority to establish and maintain an electronic register of registered community housing providers:
-- prescribe information that must be included in the register and information that must be publicly accessible through the register:
-- provide for matters that must accompany a request by a community housing provider for revocation of its registration:
-- state that the income-related rent subsidy will become available on and from 14 April 2014 to specified types of community housing providers:
-- provide that appeals against certain decisions of the regulatory authority may be made to a District Court.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 10 April 2014.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Housing Restructuring and Tenancy Matters (Community Housing Provider) Regulations 2014 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Housing Restructuring and Tenancy Matters (Community Housing Provider) Amendment Regulations 2015](../2015/42-housing-restructuring-and-tenancy-matters-community-housing-provider-amendment.md#DLM6389900) (LI 2015/42)
