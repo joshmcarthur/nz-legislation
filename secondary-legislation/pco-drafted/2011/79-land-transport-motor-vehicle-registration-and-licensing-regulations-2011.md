@@ -10,9 +10,9 @@ gazetted: "2011-03-31"
 
 # Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2015-04-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2015
+**Version as at:** 17 April 2015
 
 Anand Satyanand, Governor-General
 
@@ -427,6 +427,108 @@ SR 1994/244 [r 3E](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) the date the registered person made the request, in the case of a revocation under subclause (1)(b).
 
 SR 1994/244 [r 3F](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/244-transport-vehicle-registration-and-licensing-regulations-1994.md)
+
+<a id="DLM6455316"></a>
+
+## Part 3A Exemptions in relation to First World War motor vehicles
+
+<details><summary>Amendment history</summary>
+
+- Part 3A: inserted, on 17 April 2015, by [regulation 4](../2015/73-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6415056) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2015 (LI 2015/73).
+
+</details>
+
+<a id="DLM6455300"></a>
+
+#### 23A Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**First World War motor vehicle**—
+
+- (a) means a motor vehicle used in the First World War, whether military or civilian and whether modified or restored; and
+- (b) includes a replica of a motor vehicle used in the First World War
+
+**road controlling authority** has the same meaning as in [section 5(1)](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23A: inserted, on 17 April 2015, by [regulation 4](../2015/73-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6415056) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2015 (LI 2015/73).
+
+</details>
+
+<a id="DLM6455305"></a>
+
+#### 23B Limited exemption from registration and licensing for First World War motor vehicles
+
+(1) The Registrar may, on an application made to him or her, grant a limited exemption from the requirements of [section 242](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701427) of the Act for First World War motor vehicles specified in the exemption.
+
+(2) Before deciding whether to grant a limited exemption under subclause (1), the Registrar—
+
+- (a) may request the supply of further relevant information; and
+- (b) must consult—
+  - (i) the New Zealand Police; and
+  - (ii) the relevant road controlling authority; and
+- (c) must take into account—
+  - (i) public safety; and
+  - (ii) the protection of roading infrastructure.
+
+(3) A limited exemption granted under subclause (1) exempts a motor vehicle specified in the exemption from the requirements of [section 242](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701427) of the Act, but only to the extent that the motor vehicle is operated on a road to travel to and from a designated parade route or other public display for the purpose of commemorating the participation of New Zealand’s Armed Forces in the First World War.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23B: inserted, on 17 April 2015, by [regulation 4](../2015/73-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6415056) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2015 (LI 2015/73).
+
+</details>
+
+<a id="DLM6455306"></a>
+
+#### 23C Limited exemption may be granted subject to conditions
+
+A limited exemption granted under [regulation 23B](#DLM6455305) may be granted subject to any conditions that the Registrar considers necessary or desirable for the purposes of—
+
+- (a) public safety:
+- (b) protecting roading infrastructure:
+- (c) facilitating the administration of the exemption.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23C: inserted, on 17 April 2015, by [regulation 4](../2015/73-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6415056) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2015 (LI 2015/73).
+
+</details>
+
+<a id="DLM6455307"></a>
+
+#### 23D Duration of limited exemption
+
+A limited exemption granted under [regulation 23B](#DLM6455305) expires at the close of—
+
+- (a) 31 December 2019; or
+- (b) any earlier date specified in the exemption as its expiry date.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23D: inserted, on 17 April 2015, by [regulation 4](../2015/73-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6415056) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2015 (LI 2015/73).
+
+</details>
+
+<a id="DLM6455308"></a>
+
+#### 23E Revocation
+
+This Part is revoked at the close of 31 December 2019.
+
+2020-01-01
+
+[Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011](#DLM2938300)
+
+Part 3A revoked
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23E: inserted, on 17 April 2015, by [regulation 4](../2015/73-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6415056) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2015 (LI 2015/73).
+
+</details>
 
 <a id="DLM2938348"></a>
 
@@ -2139,6 +2241,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2015](../2015/73-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6415048) (LI 2015/73)
 
 [Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2014](../2014/378-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6323158) (LI 2014/378)
 
