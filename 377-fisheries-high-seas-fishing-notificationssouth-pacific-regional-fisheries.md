@@ -10,9 +10,9 @@ gazetted: "2013-09-05"
 
 # Fisheries (High Seas Fishing Notifications—South Pacific Regional Fisheries Management Organisation) Notice 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/377-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/377-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/377-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/377/en/2014-05-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/377-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/377-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/377-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/377/en/2015-04-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 May 2014
+**Version as at:** 17 April 2015
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -58,8 +58,14 @@ This notice comes into force on the 28th day after the date of its notification 
 
 Copies of the Convention on the Conservation and Management of High Seas Fishery Resources in the South Pacific Ocean, which established the organisation, and copies of the measures can be obtained from—
 
-- (a) the Internet at http://www.southpacificrfmo.org; or
+- (a) the Internet at http://www.sprfmo.int/conservation-measures/; or
 - (b) the office of the Ministry of Foreign Affairs and Trade in Wellington.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(a): amended, on 17 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/76-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) of the Fisheries (High Seas Fishing Notifications—South Pacific Regional Fisheries Management Organisation) Amendment Notice 2015 (LI 2015/76).
+
+</details>
 
 <a id="DLM5531811"></a>
 
@@ -82,7 +88,7 @@ The following notices are revoked:
 
 <details><summary>Amendment history</summary>
 
-- Schedule: replaced, on 4 May 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/141-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) of the Fisheries (High Seas Fishing Notifications—South Pacific Regional Fisheries Management Organisation) Amendment Notice 2014 (LI 2014/141).
+- Schedule: replaced, on 17 April 2015, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/76-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) of the Fisheries (High Seas Fishing Notifications—South Pacific Regional Fisheries Management Organisation) Amendment Notice 2015 (LI 2015/76).
 
 </details>
 
@@ -90,13 +96,16 @@ The conservation and management measures are—
 
 - (a) CMM 1.02: Conservation and management measure for gillnets in the SPRFMO Convention Area:
 - (b) CMM 1.04: Establishing a list of vessels presumed to have carried out illegal, unreported, and unregulated fishing activities in the SPRFMO Convention Area:
-- (c) CMM 2.01: Conservation and management measure for *Trachurus murphyi*:
-- (d) CMM 2.02: Standards for the collection, reporting, verification, and exchange of data:
-- (e) CMM 2.03: Management of bottom fishing in the SPRFMO Convention Area:
-- (f) CMM 2.04: Minimising bycatch of seabirds in the SPRFMO Convention Area:
-- (g) CMM 2.05: Establishment of the Commission record of vessels authorised to fish in the Convention Area:
-- (h) CMM 2.06: Establishment of the vessel monitoring system in the SPRFMO Convention Area:
-- (i) CMM 2.07: Minimum standards of inspection in port.
+- (c) CMM 2.03: Management of bottom fishing in the SPRFMO Convention Area:
+- (d) CMM 2.04: Minimising bycatch of seabirds in the SPRFMO Convention Area:
+- (e) CMM 2.05: Establishment of the Commission record of vessels authorised to fish in the Convention Area:
+- (f) CMM 2.06: Establishment of the vessel monitoring system in the SPRFMO Convention Area:
+- (g) CMM 2.07: Minimum standards of inspection in port:
+- (h) CMM 3.01: Conservation and management measure for *Trachurus murphyi*:
+- (i) CMM 3.02: Standards for the collection, reporting, verification, and exchange of data:
+- (j) CMM 3.03: Establishment of a compliance and monitoring scheme in the SPRFMO Convention Area:
+- (k) CMM 3.04: Boarding and inspection procedures in the SPRFMO Convention Area:
+- (l) CMM 3.05: Regulation of transhipment and other transfer activities.
 
 Dated at Wellington this 23rd day of August 2013.
 
@@ -122,4 +131,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Fisheries (High Seas Fishing Notifications—South Pacific Regional Fisheries Management Organisation) Amendment Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/141-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) (LI 2014/141)
+[Fisheries (High Seas Fishing Notifications—South Pacific Regional Fisheries Management Organisation) Amendment Notice 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/76-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) (LI 2015/76)
