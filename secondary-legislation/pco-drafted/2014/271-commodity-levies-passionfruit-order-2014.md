@@ -10,7 +10,9 @@ gazetted: "2014-08-14"
 
 # Commodity Levies (Passionfruit) Order 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/271-commodity-levies-passionfruit-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/271-commodity-levies-passionfruit-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/271-commodity-levies-passionfruit-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/271/en/2014-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/271-commodity-levies-passionfruit-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/271-commodity-levies-passionfruit-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/271-commodity-levies-passionfruit-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/271/en/2015-04-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 April 2015
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 11th day of August 2014
 
 Present:<br>The Right Hon John Key presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry for Primary Industries.
 
 Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the Commodity Levies Act 1990, His Excellency the Governor-General makes the following order, acting—
 
@@ -67,7 +75,7 @@ This order comes into force on 29 September 2014.
 **levy year** means,—
 
 - (a) for the first levy year, the period starting on 29 September 2014 and ending on 31 December 2014:
-- (b) for the last levy year, the period starting on 1 January 2020 and ending on 17 August 2020:
+- (b) for the last levy year, the period starting on 1 January 2020 and ending on 10 August 2020:
 - (c) in every other case, a 1-year period starting on 1 January and ending on 31 December
 
 **notional process value** means the amount of money (excluding GST and before the deduction of any costs or charges) that, in the opinion of the NZPGA, a commercial grower would reasonably expect to pay for the passionfruit had the grower wanted to buy it for processing
@@ -92,6 +100,12 @@ This order comes into force on 29 September 2014.
 - (b) the value (as determined by the NZPGA) of any goods or services provided—
   - (i) to the grower by the buyer in relation to the sale of the passionfruit; and
   - (ii) free of charge or below market value.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3(1) **levy year** paragraph (b): amended, on 25 April 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/56-commodity-levies-passionfruit-amendment-order-2015.md) of the Commodity Levies (Passionfruit) Amendment Order 2015 (LI 2015/56).
+
+</details>
 
 <a id="DLM6235130"></a>
 
@@ -459,20 +473,26 @@ Each party must pay its own costs in relation to the mediation.
 
 The NZPGA must remunerate a person appointed as an auditor under [section 15](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227341) of the Commodity Levies Act 1990 at a rate determined by the Minister for Primary Industries after consultation with the NZPGA.
 
-Michael Webster,<br> Clerk of the Executive Council.
-
-<a id="DLM6235165"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 29 September 2014, imposes a levy on all passionfruit grown in New Zealand by commercial growers. The levy is payable to The N.Z. Passionfruit Growers Association Incorporated.
-
-This order will be deemed to be revoked at the end of 31 December 2015 unless it is confirmed by an Act passed on or before that day (*see* [section 12](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227337) of the Commodity Levies Act 1990 (the **Act**)). If the order is confirmed, it will be deemed to be revoked at the end of 17 August 2020 unless it is revoked or extended before then (*see* [section 13](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Act).
+Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 14 August 2014.
 
-This order is administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Commodity Levies (Passionfruit) Order 2014 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Commodity Levies (Passionfruit) Amendment Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/56-commodity-levies-passionfruit-amendment-order-2015.md) (LI 2015/56)
