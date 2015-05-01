@@ -9,9 +9,9 @@ assent: "2014-07-02"
 
 # Companies Amendment Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/46-companies-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/46-companies-amendment-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/46-companies-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/46/en/2014-09-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/46-companies-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/46-companies-amendment-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/46-companies-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/46/en/2015-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 September 2014
+**Version as at:** 1 May 2015
 
 **Assent:** 2 July 2014
 
@@ -48,6 +48,7 @@ This Act is the Companies Amendment Act 2014.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1): Part 2 and the remaining provisions of Part 4 brought into force, on 1 May 2015, by [clause 2(4)](../../../secondary-legislation/pco-drafted/2014/273-companies-amendment-act-2014-commencement-order-2014.md#DLM6209929) of the Companies Amendment Act 2014 Commencement Order 2014 (LI 2014/273).
 - Section 2(2): section 58 and Schedule 2 brought into force, on 1 September 2014 (relating to the insertion of new section 151(2)(eaa) and (ec) and the insertion of new section 280(1)(kaa)), by [clause 2(1)](../../../secondary-legislation/pco-drafted/2014/273-companies-amendment-act-2014-commencement-order-2014.md#DLM6209929) of the Companies Amendment Act 2014 Commencement Order 2014 (LI 2014/273).
 - Section 2(2): section 58 and Schedule 2 brought into force, on 11 September 2014 (relating to the amendment to section 63(10) and the insertion of new section 241(4)(bb) and the amendments to section 373(1) and the insertion of new section 373(2)(ia) and the amendments to section 373(4) and section 374(1) and section 374(2)(5) and (17)), by [clause 2(2)](../../../secondary-legislation/pco-drafted/2014/273-companies-amendment-act-2014-commencement-order-2014.md#DLM6209929) of the Companies Amendment Act 2014 Commencement Order 2014 (LI 2014/273).
 - Section 2(2): section 59 brought into force, on 11 September 2014, by [clause 2(3)](../../../secondary-legislation/pco-drafted/2014/273-companies-amendment-act-2014-commencement-order-2014.md#DLM6209929) of the Companies Amendment Act 2014 Commencement Order 2014 (LI 2014/273).
@@ -149,8 +150,6 @@ The following section is inserted after [section 138](../1993/105-companies-act-
 >
 > **ultimate holding company information** has the meaning set out in section 94A
 
-.
-
 <a id="DLM4094935"></a>
 
 #### 9 Essential requirements
@@ -172,13 +171,9 @@ The following section is inserted after [section 138](../1993/105-companies-act-
 >   - (ii) his or her residential address; and
 >   - (iii) if the residential address is in an enforcement country, whether the director is a director of a company that is registered (except as the equivalent of an overseas company) in that enforcement country and, if so, the prescribed information; and
 
-.
-
 (2) [Section 12(2)](../1993/105-companies-act-1993.md#DLM320111) is amended by inserting the following paragraph after paragraph (c):
 
 > - (ca) the proposed company's ultimate holding company information; and
-
-.
 
 <a id="DLM4928809"></a>
 
@@ -224,8 +219,6 @@ The following heading and sections are inserted after [section 94](../1993/105-c
 
 > - (b) include, in relation to every person who is a director of the company from the date of the notice, the information required by section 12(2)(b)(i) to (iii); and
 
-.
-
 <a id="DLM4928816"></a>
 
 #### 14 Public inspection of company records
@@ -233,8 +226,6 @@ The following heading and sections are inserted after [section 94](../1993/105-c
 [Section 215(1)](../1993/105-companies-act-1993.md#DLM321136) is amended by inserting the following paragraph after paragraph (c):
 
 > - (ca) the company's ultimate holding company information:
-
-.
 
 <a id="DLM4928817"></a>
 
@@ -244,13 +235,9 @@ The following heading and sections are inserted after [section 94](../1993/105-c
 
 > - (c) in relation to every director of the amalgamated company, his or her full name and the information required by section 12(2)(b)(ii) and (iii):
 
-.
-
 (2) [Section 220(1)](../1993/105-companies-act-1993.md#DLM321144) is amended by inserting the following paragraph after paragraph (e):
 
 > - (ea) the ultimate holding company information of each of the amalgamating companies and of the amalgamated company:
-
-.
 
 <a id="DLM6144105"></a>
 
@@ -259,8 +246,6 @@ The following heading and sections are inserted after [section 94](../1993/105-c
 [Section 223](../1993/105-companies-act-1993.md#DLM321151) is amended by inserting the following paragraph after paragraph (b):
 
 > - (ba) the date and place of birth of every director of the amalgamated company; and
-
-.
 
 <a id="DLM4928818"></a>
 
@@ -285,8 +270,6 @@ The following section is inserted after [section 367](../1993/105-companies-act-
 > (3) In this section, **director information** means a director's date and place of birth.
 >
 > 2008 No 1 s 115
-
-.
 
 <a id="DLM4094977"></a>
 
@@ -341,8 +324,6 @@ The following section is inserted after [section 388](../1993/105-companies-act-
 
 > - (ca) a document sent by email is deemed to have been received on the working day following the day on which it was sent:
 
-.
-
 (2) [Section 392(1)](../1993/105-companies-act-1993.md#DLM323277) is amended by adding the following paragraph:
 
 > - (f) in proving service of a document by email, it is sufficient to prove that—
@@ -359,8 +340,6 @@ The following section is inserted after [section 388](../1993/105-companies-act-
 > - (bb) prescribing information required for the purposes of section 12(2)(b)(iii) and paragraph (ga) of Schedule 4:
 > - (bc) prescribing information required for the purposes of section 94A(e):
 
-.
-
 <a id="DLM4928822"></a>
 
 #### 24 Schedule 4 amended
@@ -371,8 +350,6 @@ The following section is inserted after [section 388](../1993/105-companies-act-
 
 > - (ga) if a director is resident in an enforcement country, the prescribed information in respect of the company or companies in that country of which the director is a director:
 > - (gb) the company's ultimate holding company information:
-
-.
 
 ### Transitional provision relating to requirement for 1 or more directors to live in New Zealand, etc
 
@@ -422,8 +399,6 @@ The following section is inserted after [section 388](../1993/105-companies-act-
 [Section 2(1)](../1993/105-companies-act-1993.md#DLM319576) is amended by inserting the following definition in its appropriate alphabetical order:
 
 > **code company** has the meaning set out in section 2(1) of the Takeovers Act 1993
-
-.
 
 <a id="DLM4094991"></a>
 
@@ -505,13 +480,9 @@ The following sections are inserted after [section 236](../1993/105-companies-ac
 > - (e) in relation to any other person, means that person; and
 > - (f) includes a person in accordance with whose directions or instructions a person referred to in paragraphs (a) to (e) may be required or is accustomed to act in respect of the performance or exercise of duties or powers as, or comparable to those of, a director
 
-.
-
 (3) [Section 8(1)](../1993/107-takeovers-act-1993.md#DLM325810) is amended by inserting the following paragraph after paragraph (ea):
 
 > - (eb) to consider applications for an order under section 236(1) of the Companies Act 1993 that affects the voting rights of a code company (within the meaning of that term in section 236A of the Companies Act 1993), and to indicate whether or not it has an objection to such an order:
-
-.
 
 (4) The following section is inserted after [section 23](../1993/107-takeovers-act-1993.md#DLM325864):
 
@@ -535,13 +506,9 @@ The following sections are inserted after [section 236](../1993/105-companies-ac
 
 > - (d) in relation to a body corporate or unincorporate not referred to in paragraphs (a) to (c), means a person occupying a position in the body corporate that is comparable with that of a director of a company; and
 
-.
-
 (4) The definition of **director** in [rule 3(1)](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10113) is amended by repealing paragraph (f) and substituting the following paragraph:
 
 > - (f) includes a person in accordance with whose directions or instructions a person referred to in paragraphs (a) to (e) may be required or is accustomed to act in respect of the performance or exercise of duties or powers as, or comparable to those of, a director
-
-.
 
 2014-07-03
 
@@ -556,8 +523,6 @@ The following sections are inserted after [section 236](../1993/105-companies-ac
 (2) [Regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/160-takeovers-fees-regulations-2001.md) is amended by inserting the following paragraph after paragraph (a):
 
 > - (aa) considering an application for an order under section 236(1) of the Companies Act 1993 that affects the voting rights of a code company (within the meaning of that term in section 236A of the Companies Act 1993), and indicating whether or not the Panel has an objection to such an order:
-
-.
 
 2014-07-03
 
@@ -593,8 +558,6 @@ The Schedule 10 set out in [Schedule 1](#DLM4095101) of this Act is added.
 
 > **control interest** has the meaning set out in sections 365B to 365E
 
-.
-
 <a id="DLM6144115"></a>
 
 #### 37 Meaning of director
@@ -611,8 +574,6 @@ The Schedule 10 set out in [Schedule 1](#DLM4095101) of this Act is added.
 
 > - (aaa) the company does not comply with section 10; or
 
-.
-
 (2) [Section 318(1)](../1993/105-companies-act-1993.md#DLM322827) is amended by repealing paragraph (b) and substituting the following paragraphs:
 
 > - (b) the Registrar has reasonable grounds to believe that—
@@ -624,8 +585,6 @@ The Schedule 10 set out in [Schedule 1](#DLM4095101) of this Act is added.
 > - (bd) the Registrar has reasonable grounds to believe that the company, or 1 or more of its directors or shareholders, has failed in a persistent or serious way to comply with duties relating to the company—
 >   - (i) under this Act; or
 >   - (ii) under the Financial Reporting Act 1993 while in force, except that the Registrar may not rely on this ground after 5 years have elapsed after this subparagraph came into force; or
-
-.
 
 (3) Section 318 is amended by inserting the following subsection after subsection (1):
 
@@ -728,8 +687,6 @@ The heading to [section 320](../1993/105-companies-act-1993.md#DLM322841) is ame
 
 > - (ba) despite the objection, section 318(1)(aaa), (ba), (bb), (bc), or (bd) applies; or
 
-.
-
 <a id="DLM4095011"></a>
 
 #### 43 Registrar may restore company to New Zealand register
@@ -737,8 +694,6 @@ The heading to [section 320](../1993/105-companies-act-1993.md#DLM322841) is ame
 (1) [Section 328(1)](../1993/105-companies-act-1993.md#DLM322855) is amended by repealing paragraph (a) and substituting the following paragraph:
 
 > - (a) the grounds for the removal did not exist at the time the company was removed; or
-
-.
 
 (2) [Section 328](../1993/105-companies-act-1993.md#DLM322855) is amended by inserting the following subsection after subsection (1):
 
@@ -775,8 +730,6 @@ The heading to [section 320](../1993/105-companies-act-1993.md#DLM322841) is ame
 
 > - (ba) is involved in a requirement made under section 365(1)(caaa) or (c), 365F, or 365G; or
 
-.
-
 <a id="DLM4095015"></a>
 
 #### 47 Registrar's powers of inspection
@@ -785,15 +738,11 @@ The heading to [section 320](../1993/105-companies-act-1993.md#DLM322841) is ame
 
 > - (iaa) ascertaining whether information provided to the Registrar is correct; or
 
-.
-
 (2) [Section 365(1)](../1993/105-companies-act-1993.md#DLM323213) is amended by inserting the following paragraph before paragraph (c):
 
 > - (caaa) require a person, in relation to information provided to the Registrar, to—
 >   - (i) confirm that the information is correct; or
 >   - (ii) correct the information; or
-
-.
 
 (3) [Section 365](../1993/105-companies-act-1993.md#DLM323213) is amended by inserting the following subsection after subsection (1):
 
@@ -961,8 +910,6 @@ The following sections and headings are inserted after [section 365](../1993/105
 >
 > ### Other matters relating to Registrar's powers
 
-.
-
 <a id="DLM6144145"></a>
 
 #### 49 Disclosure of information and reports
@@ -1059,8 +1006,6 @@ The following sections are inserted after [section 366](../1993/105-companies-ac
 
 > - (a) a person has been convicted of an offence in connection with the promotion, formation, or management of a company (being an offence that is punishable by a term of imprisonment of not less than 3 months); or
 
-.
-
 <a id="DLM6144153"></a>
 
 #### 54 Court may disqualify directors
@@ -1068,8 +1013,6 @@ The following sections are inserted after [section 366](../1993/105-companies-ac
 [Section 383(1)](../1993/105-companies-act-1993.md#DLM323252) is amended by repealing paragraph (a) and substituting the following paragraph:
 
 > - (a) a person has been convicted of an offence in connection with the promotion, formation, or management of a company (being an offence that is punishable by a term of imprisonment of not less than 3 months), or has been convicted of a crime involving dishonesty as defined in section 2(1) of the Crimes Act 1961; or
-
-.
 
 <a id="DLM4095022"></a>
 
@@ -1219,16 +1162,12 @@ Insert the following paragraph after paragraph (e):
 
 > - (eaa) a person who is prohibited from being a general partner or promoter of, or being concerned or taking part in the management of, a limited partnership under section 103A, 103B, 103D, or 103E of the Limited Partnerships Act 2008:
 
-.
-
 Insert the following paragraph after paragraph (eb):
 
 > - (ec) a person who is prohibited from 1 or more of the following under an order made, or a notice given, under a law of a prescribed country, State, or territory outside New Zealand:
 >   - (i) being a general partner of an overseas limited partnership:
 >   - (ii) being a promoter of an overseas limited partnership:
 >   - (iii) being concerned or taking part in the management of an overseas limited partnership:
-
-.
 
 <a id="DLM4095109"></a>
 
@@ -1252,8 +1191,6 @@ Insert after paragraph (b):
 >   - (i) under this Act; or
 >   - (ii) under the Financial Reporting Act 1993 while in force, except that this subparagraph does not apply after 5 years have elapsed after this subparagraph came into force; or
 
-.
-
 <a id="DLM4095114"></a>
 
 #### [Section 280(1)(k)](../1993/105-companies-act-1993.md#DLM321952)
@@ -1268,8 +1205,6 @@ Insert after paragraph (k):
 
 > - (kaa) a person who is prohibited from being a general partner or promoter of, or being concerned or taking part in the management of, a limited partnership under section 103A, 103B, 103D, or 103E of the Limited Partnerships Act 2008:
 
-.
-
 <a id="DLM4095116"></a>
 
 #### [Section 373(1)](../1993/105-companies-act-1993.md#DLM323231)
@@ -1277,8 +1212,6 @@ Insert after paragraph (k):
 Insert after paragraph (8):
 
 > - (8A) Section 63(10)(a) (which relates to stock exchange acquisitions of a company's own shares subject to prior notice to shareholders):
-
-.
 
 Paragraph (27A): omit “239AEA(3)” and substitute “239AEB(3)”.
 
@@ -1292,13 +1225,9 @@ Insert after paragraph (i):
 
 > - (ia) section 207R(2)(a) (which relates to notification of the resignation of an auditor):
 
-.
-
 Insert after paragraph (s):
 
 > - (sa) section 365F(7) (which relates to the Registrar's powers to require disclosure in relation to control interests):
-
-.
 
 <a id="DLM4095118"></a>
 
@@ -1307,8 +1236,6 @@ Insert after paragraph (s):
 [Section 373(4)](../1993/105-companies-act-1993.md#DLM323231) is amended by inserting the following paragraph before paragraph (a):
 
 > - (aaa) section 138A(1) (which relates to serious breach of director’s duty to act in good faith and in best interests of company):
-
-.
 
 Paragraph (h): omit “383(5)” and substitute “383(6)”.
 
@@ -1328,8 +1255,6 @@ Insert after paragraph (10):
 
 > - (10A) section 94B(3) (which relates to the obligation to give notice of a change in ultimate holding company information):
 
-.
-
 Paragraph (17): insert “(b)” after “207R(2)”.
 
 Paragraph (20): omit “208(2)” and substitute “208(3)”.
@@ -1345,8 +1270,6 @@ Insert after paragraph (31):
 Insert after paragraph (ca):
 
 > - (caa) prescribing countries, States, or territories outside New Zealand for the purposes of section 151(2)(ec):
-
-.
 
 <a id="DLM4095122"></a>
 
