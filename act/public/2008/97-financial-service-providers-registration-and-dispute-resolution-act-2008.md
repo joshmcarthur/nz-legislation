@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2015-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 May 2015
 
 **Assent:** 29 September 2008
 
@@ -258,7 +258,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) a financial adviser service:
 - (ab) a broking service (including a custodial service):
-- (b) acting as a deposit taker as defined in the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
+- (b) being a licensed NBDT, as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902):
 - (c) being a registered bank:
 - (d) keeping, investing, administering, or managing money, securities, or investment portfolios on behalf of other persons:
 - (e) providing credit under a credit contract:
@@ -290,6 +290,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 5(1)(ab): inserted, on 1 July 2010, by [section 8(1)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053639) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 5(1)(ab): amended, on 1 April 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)(b): replaced, on 1 May 2015, by [section 91(2)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919125) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 5(1)(i): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1)(ia): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1)(ib): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -2309,9 +2310,11 @@ This schedule identifies—
 | Financial Markets Authority | Licensed supervisors in respect of debt securities and managed investment schemes | [Financial Markets Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) |
 | Reserve Bank of New Zealand | Licensed insurers | [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100) |
 | Financial Markets Authority | Persons who hold, or are authorised bodies under, a market services licence | [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) |
+| Reserve Bank of New Zealand | Licensed NBDTs | [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 May 2015, by [section 91(4)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919125) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Schedule 2: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 2: amended, on 1 April 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 2: amended, on 7 September 2013, by [section 242](../2010/111-insurance-prudential-supervision-act-2010.md#DLM3005143) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
@@ -2339,7 +2342,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 [Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109801) (2014 No 34)
 
-Non-bank Deposit Takers Act 2013 (2013 No 104): [section 91(3)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919125)
+Non-bank Deposit Takers Act 2013 (2013 No 104): [section 91](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919125)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
