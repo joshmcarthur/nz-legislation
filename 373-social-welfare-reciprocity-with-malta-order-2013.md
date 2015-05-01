@@ -10,7 +10,9 @@ gazetted: "2013-09-05"
 
 # Social Welfare (Reciprocity with Malta) Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/373-social-welfare-reciprocity-with-malta-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/373-social-welfare-reciprocity-with-malta-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/373-social-welfare-reciprocity-with-malta-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/373/en/2013-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/373-social-welfare-reciprocity-with-malta-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/373-social-welfare-reciprocity-with-malta-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/373-social-welfare-reciprocity-with-malta-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/373/en/2015-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 May 2015
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 2nd day of September 2013
 
 Present:<br>The Right Hon John Key presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Social Development.
 
 Pursuant to [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Social Development (made after the Privacy Commissioner had presented to the Minister for Social Development and the Minister of Justice a report on the matters referred to in subsection (2A) of that section), makes the following order.
 
@@ -46,13 +54,27 @@ The provisions contained in the Agreement on Social Security between the Governm
 
 #### 4 Modification of enactments
 
-The provisions of the following enactments have effect subject to such modifications as may be required for the purpose of giving effect to the agreement referred to in clause 3:
+(1) The provisions of the following enactments have effect subject to such modifications as may be required for the purpose of giving effect to the agreement referred to in [clause 3](#DLM5551906):
 
-- (a) the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923):
-- (b) the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md):
+- (a) [Part 1](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001:
+- (b) the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md):
 - (c) the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
-- (d) the War Pensions Act 1954:
+- (d) [Part 6](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014:
 - (e) the regulations and orders in force under the Acts specified in paragraphs (a) to (d).
+
+(2) A reference in either of the following to the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) in relation to New Zealand must on or after 7 December 2014 be read as a reference to [Part 6](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014:
+
+- (a) a provision of the agreement referred to in [clause 3](#DLM5551906):
+- (b) a provision of a document related to any administrative arrangement established under Article 13 of that agreement.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(1)(a): replaced, on 1 May 2015, by [clause 4(1)](../2015/59-social-welfare-reciprocity-with-malta-amendment-order-2015.md#DLM6414020) of the Social Welfare (Reciprocity with Malta) Amendment Order 2015 (LI 2015/59).
+- Clause 4(1)(b): replaced, on 1 May 2015, by [clause 4(2)](../2015/59-social-welfare-reciprocity-with-malta-amendment-order-2015.md#DLM6414020) of the Social Welfare (Reciprocity with Malta) Amendment Order 2015 (LI 2015/59).
+- Clause 4(1)(d): replaced, on 1 May 2015, by [clause 4(3)](../2015/59-social-welfare-reciprocity-with-malta-amendment-order-2015.md#DLM6414020) of the Social Welfare (Reciprocity with Malta) Amendment Order 2015 (LI 2015/59).
+- Clause 4(2): inserted, on 1 May 2015, by [clause 4(4)](../2015/59-social-welfare-reciprocity-with-malta-amendment-order-2015.md#DLM6414020) of the Social Welfare (Reciprocity with Malta) Amendment Order 2015 (LI 2015/59).
+
+</details>
 
 <a id="DLM5551901"></a>
 
@@ -429,21 +451,24 @@ For the Government of Malta
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM5551993"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 3 October 2013, gives effect to the Agreement between the Government of New Zealand and the Government of Malta concerning reciprocity in respect of—
-
-- for New Zealand, New Zealand superannuation and veterans' pensions; and
-- for Malta, pensions in respect of retirement and widowhood.
-
-The Agreement will come into force on the first day of the second month after both parties have notified each other of the completion of the necessary domestic procedures (which, for New Zealand, means bringing this order into force).
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 5 September 2013.
 
-This order is administered by the Ministry of Social Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Social Welfare (Reciprocity with Malta) Order 2013 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Social Welfare (Reciprocity with Malta) Amendment Order 2015](../2015/59-social-welfare-reciprocity-with-malta-amendment-order-2015.md#DLM6414012) (LI 2015/59)
