@@ -10,9 +10,9 @@ gazetted: "1994-06-16"
 
 # Companies Act 1993 Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/118/en/2014-09-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/118/en/2015-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 September 2014
+**Version as at:** 1 May 2015
 
 Catherine A Tizard, Governor-General
 
@@ -71,7 +71,6 @@ The office of each District Registrar shall be open to the public for the transa
 |  |  |
 | Name of company\*/ proposed company\* | Company No\*/name reservation No\* |
 |  |  |
-|  |  |
 | \*Delete if inapplicable. |  |
 
 (3) Subclause (2) does not apply to [forms 22](#DLM6079903) and [23](#DLM6079904).
@@ -113,7 +112,7 @@ The office of each District Registrar shall be open to the public for the transa
 
 #### 5 Fees
 
-(1) Subject to subclause (2), the fees set out in Part 1 of Schedule 2 shall be payable to the Registrar in respect of the matters to which they relate.
+(1) Subject to subclause (2), the fees set out in [Part 1](#DLM2299600) of Schedule 2 shall be payable to the Registrar in respect of the matters to which they relate.
 
 (2) The fee set out in [Schedule 2](#DLM190880) for inspection under [section 363(1)](../../../act/public/1993/105-companies-act-1993.md#DLM323211) of the Act of any document that constitutes part of the New Zealand register or the overseas register shall be payable on and after 1 January 1995.
 
@@ -123,7 +122,7 @@ The office of each District Registrar shall be open to the public for the transa
 
 #### 6 Penalties for failure to deliver documents to Registrar within prescribed time
 
-(1) Subject to subclause (2), the amounts specified in Part 2 of Schedule 2 shall be payable by way of penalty for failure to deliver a document to the Registrar within the time prescribed by the Act.
+(1) Subject to subclause (2), the amounts specified in [Part 2](#DLM2299601) of Schedule 2 shall be payable by way of penalty for failure to deliver a document to the Registrar within the time prescribed by the Act.
 
 (2) If any document is delivered to the Registrar after the time specified in the Act in respect of the document, and the Registrar is satisfied that the omission to deliver the document within the time limit was accidental or due to inadvertence, or that it is just and equitable to do so, he or she may remit wholly or partly the fee payable in respect of the late delivery of the document.
 
@@ -228,6 +227,18 @@ Every concise annual report for a company must, for the purposes of [sections 20
 
 </details>
 
+<a id="DLM6462000"></a>
+
+#### 12 Enforcement countries
+
+The Commonwealth of Australia is an enforcement country for the purposes of [section 10(d)](../../../act/public/1993/105-companies-act-1993.md#DLM320108) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12: inserted, on 1 May 2015, by [regulation 4](../2014/274-companies-act-1993-amendment-regulations-no-2-2014.md#DLM6226750) of the Companies Act 1993 Amendment Regulations (No 2) 2014 (LI 2014/274).
+
+</details>
+
 <a id="DLM190808"></a>
 
 ## Schedule 1 Forms
@@ -246,80 +257,157 @@ Every concise annual report for a company must, for the purposes of [sections 20
 
 [Section 12(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320111), Companies Act 1993
 
-|  |  |  |
-| --- | --- | --- |
-| \[*If there is insufficient space on the form to supply the information required, attach a separate sheet containing the information set out in the prescribed format.*\] |  |  |
-|  |  |  |
-| Name of proposed company |  | Name reservation No |
-|  |  |  |
-|  | Proposed company No |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-| Address of registered office |  | \[*This must be a physical address in New Zealand and must not be a PO Box or Private Bag address.*\] |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-| Address for service |  | \[*This must be a physical address in New Zealand and must not be a PO Box or Private Bag address.*\] |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-| Postal address to which communications from the Registrar may be sent |  |  |
-|  |  |  |
-| Email \[*optional*\] |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+*If there is insufficient space on the form to supply the information required, attach a separate sheet containing the information set out in the prescribed format.*
 
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-| Completed by |  | Email\* |
-|  |  |  |
-|  | Telephone |  |
-| Address |  |  |
-|  | Facsimile |  |
-|  | \*Optional. |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+###### Details of proposed company
 
-|  |  |  |
-| --- | --- | --- |
-| **Directors** |  |  |
-| The following persons are the directors of the proposed company: |  |  |
-|  |  |  |
-| **Full legal name\*** | **Residential address** | **Email address**<br>\[*optional*\] |
-|  |  |  |
-| \*Please give first name(s) followed by surname in BLOCK letters. |  |  |
-|  |  |  |
-| **Share parcels** |  |  |
-| The following persons are the shareholders of the proposed company: |  |  |
-|  |  |  |
-| **Full legal name\*** | **Address†** | **Number of shares** \[*please indicate if shares are held jointly*.\] |
-|  |  |  |
-| \*In the case of a natural person, please give first name(s) followed by surname in BLOCK letters. |  |  |
-| †In the case of a natural person, please give residential address. In the case of a body corporate, please give the address of its registered office or, if it does not have a registered office, of its principal place of business. |  |  |
-|  |  |  |
-| Total number of shares: |  |  |
-|  |  |  |
-| The following documents accompany this form: |  |  |
-| - 1 The notice of name reservation.<br>- 2 If the company has a constitution, a document certified by at least 1 applicant as the company's constitution.<br>- 3 The consent and certificate of every director. \[*Please use form 2 for this purpose*.\]<br>- 4 The consent of every shareholder. \[*Please use form 3 for this purpose*.\]<br>- 5 The written authority of the agent that signed the form of consent referred to in paragraph 4 above. \[*Delete if inapplicable*.\] |  |  |
-| Signature of applicant: |  |  |
-| Date: |  |  |
-| Full legal name of applicant: |  |  |
-| Address of applicant: |  |  |
-| \[*If there is more than 1 applicant, each must sign and provide full legal name and address in the prescribed format*.\] |  |  |
+Name of proposed company:
+
+Name reservation No:
+
+Proposed company No:
+
+Address of registered office:\*
+
+Address for service:\*
+
+Postal address to which communications from the Registrar may be sent:
+
+Email address:
+
+|  |
+| --- |
+| \*This must be a physical address in New Zealand and must not be a post office box or private bag address. |
+
+###### Directors’ details
+
+The following persons are the directors of the proposed company:
+
+*Provide the following information in the prescribed format for every director of the proposed company.*
+
+First name(s):\*
+
+Surname:\*
+
+Date of birth:
+
+Place of birth:
+
+Full residential address:
+
+Email address:
+
+Telephone No:
+
+Fax No (if any):
+
+|  |
+| --- |
+| \*Provide full legal name. |
+
+###### If the director resides in an enforcement country, also provide the following information.
+
+Is the director the director of any company\* in the country in which he or she resides: Yes/No†
+
+|  |
+| --- |
+| \*Except the equivalent in that country of an overseas company. |
+| †Select one. |
+
+###### If yes, provide the following information about the company.
+
+Company’s registered name:
+
+Registered number or identifier (if any):
+
+Address of registered office:\*
+
+Address for service:†
+
+|  |
+| --- |
+| \*The address of the registered office must be provided if the company is required by its country of registration to have a registered office. |
+| †The address for service is not required if the address of the registered office has been provided. |
+
+###### Share parcels
+
+The following persons are the shareholders of the proposed company:
+
+*Provide the following information in the prescribed format for every shareholder of the proposed company.*
+
+Full legal name:\*
+
+Address:†
+
+Total number of shares:
+
+|  |
+| --- |
+| \*In the case of a natural person, please provide the first name(s) followed by the surname in block letters.<br>†In the case of a natural person, please provide a residential address. In the case of a body corporate, please provide the address of its registered office or, if it does not have a registered office, of its principal place of business. |
+
+###### Company’s ultimate holding company
+
+*If the company has an ultimate holding company, provide the following information.*
+
+Registered name:
+
+Country of registration:
+
+Registered number or identifier:
+
+Address of registered office:\*
+
+Address for service:†
+
+|  |
+| --- |
+| \*The address of the registered office must be provided if the company is required by its country of registration to have a registered office. |
+| †The address for service is not required if the address of the registered office has been provided. |
+
+###### Accompanying documents
+
+The following documents must accompany this form:
+
+- (a) the notice of name reservation:
+- (b) if the company has a constitution, a document certified by at least 1 applicant as the company's constitution:
+- (c) the consent and certificate of every director. Set out in [form 2](#DLM190816) of Schedule 1 of the Companies Act 1993 Regulations 1994:
+- (d) the consent of every shareholder. Set out in [form 3](#DLM190820) of Schedule 1 of the Companies Act 1993 Regulations 1994:
+
+**Omit this paragraph if it does not apply.**
+
+- (e) the written authority of the agent who signed the form of consent referred to in paragraph (d).
+
+###### Authorised person
+
+Date:
+
+Full legal name of applicant:\*
+
+Address of applicant:
+
+Signature of applicant:
+
+|  |
+| --- |
+| \*If there is more than 1 applicant, each must sign and provide full legal name and address in the prescribed format. |
+
+###### Details of person completing this form
+
+Name:
+
+Title:
+
+Address:
+
+Email address:
+
+Telephone No:
+
+Fax No (if any):
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 1: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+- Schedule 1 form 1: replaced, on 1 May 2015, by [regulation 5(1)](../2014/274-companies-act-1993-amendment-regulations-no-2-2014.md#DLM6226730) of the Companies Act 1993 Amendment Regulations (No 2) 2014 (LI 2014/274).
 
 </details>
 
@@ -380,11 +468,12 @@ Name of signatory:
   - people prohibited under [section 103A](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252154), [103B](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252156), [103D](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252159), or [103E](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252161) of the Limited Partnerships Act 2008 from being a general partner or promoter of, or being concerned or taking part in the management of, a limited partnership:
   - people prohibited under the laws of a prescribed country, State, or territory (outside New Zealand) from being a general partner or promoter of, or being concerned or taking part in the management of, an overseas limited partnership.
 
-  For more information, *see* [sections 151](../../../act/public/1993/105-companies-act-1993.md#DLM320690) and [382 to 385](../../../act/public/1993/105-companies-act-1993.md#DLM323249) of the Companies Act 1993.
+  For more information, *see* [sections 151](../../../act/public/1993/105-companies-act-1993.md#DLM320690) and [382 to 385AA](../../../act/public/1993/105-companies-act-1993.md#DLM323249) of the Companies Act 1993.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 2: replaced, on 1 September 2014, by [regulation 6(1)](../2014/274-companies-act-1993-amendment-regulations-no-2-2014.md#DLM6226732) of the Companies Act 1993 Amendment Regulations (No 2) 2014 (LI 2014/274).
+- Schedule 1 form 2: amended, on 1 May 2015, by [regulation 7](../2014/274-companies-act-1993-amendment-regulations-no-2-2014.md#DLM6226753) of the Companies Act 1993 Amendment Regulations (No 2) 2014 (LI 2014/274).
 
 </details>
 
@@ -425,9 +514,12 @@ Name of signatory:
 | - Initials of the person's name are not allowed. Full legal names must be provided.<br>- If the shareholder is a natural person, please give a residential address. If the shareholder is a body corporate, please give the address of its registered office or, if it does not have a registered office, the address of its principal place of business.<br>- A postal address, private bag address, or document exchange address is not permitted for the shareholder's address.<br>- If shares are held jointly by 2 or more persons, the consent of each of those persons must be provided in the prescribed format.<br>- If this consent form has been signed by an agent, it must be accompanied by the instrument authorising the agent to sign it. |  |  |
 |  |  |  |
 |  |  |  |
+|  |  |  |
+|  |  |  |
 
 |  |  |  |
 | --- | --- | --- |
+|  |  |  |
 |  |  |  |
 | Completed by |  | Email\* |
 |  |  |  |
@@ -461,6 +553,7 @@ Name of signatory:
 | --- | --- | --- |
 |  |  |  |
 | Type of company <br>\[*please tick one of the boxes*.\] | New Zealand company | Overseas company |
+|  |  |  |
 |  |  |  |
 | Signature of applicant: |  |  |
 | Date: |  |  |
@@ -599,7 +692,7 @@ Name of signatory:
 
 <a id="DLM190829"></a>
 
-### 7 Notice of issue of shares under section 41(b)/\* section 42/\* section 107(2)\* and of approval for issue of shares under section 44(1)\*
+### 7 Notice of issue of shares under section 41(b)\*/ section 42\*/ section 107(2)\* and of approval for issue of shares under section 44(1)\*
 
 [Section 43(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320157), [section 44(3)](../../../act/public/1993/105-companies-act-1993.md#DLM320159), Companies Act 1993
 
@@ -770,102 +863,141 @@ Name of signatory:
   - people prohibited under [section 103A](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252154), [103B](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252156), [103D](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252159), or [103E](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252161) of the Limited Partnerships Act 2008 from being a general partner or promoter of, or being concerned or taking part in the management of, a limited partnership:
   - people prohibited under the laws of a prescribed country, State, or territory (outside New Zealand) from being a general partner or promoter of, or being concerned or taking part in the management of, an overseas limited partnership.
 
-  For more information, *see* [sections 151](../../../act/public/1993/105-companies-act-1993.md#DLM320690) and [382 to 385](../../../act/public/1993/105-companies-act-1993.md#DLM323249) of the Companies Act 1993.
+  For more information, *see* [sections 151](../../../act/public/1993/105-companies-act-1993.md#DLM320690) and [382 to 385AA](../../../act/public/1993/105-companies-act-1993.md#DLM323249) of the Companies Act 1993.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 9: replaced, on 1 September 2014, by [regulation 6(2)](../2014/274-companies-act-1993-amendment-regulations-no-2-2014.md#DLM6226732) of the Companies Act 1993 Amendment Regulations (No 2) 2014 (LI 2014/274).
+- Schedule 1 form 9: amended, on 1 May 2015, by [regulation 7](../2014/274-companies-act-1993-amendment-regulations-no-2-2014.md#DLM6226753) of the Companies Act 1993 Amendment Regulations (No 2) 2014 (LI 2014/274).
 
 </details>
 
 <a id="DLM190839"></a>
 
-### 10 Notice of change of directors and particulars of directors
+### 10 Notice of change of directors or directors’ particulars
 
 [Section 159(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320802), Companies Act 1993
 
-|  |  |
-| --- | --- |
-| \[*If there is insufficient space on the form to supply the information required, attach a separate sheet containing the information set out in the prescribed format.*\] |  |
-|  |  |
-| Company name | Company No |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+*If there is insufficient space on the form to supply the information required, attach a separate sheet containing the information set out in the prescribed format.*
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| **\*Director(s) ceasing to hold office** |  |  |  |
-| \[*Please provide director's full legal name.*\] |  |  |  |
-|  |  |  |  |
-| **First name(s)** | **Surname** | **Residential address** | **Date on which director ceased to hold office** |
-|  |  |  |  |
-| \*Complete only if applicable. |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+Company name:
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| **\*Appointment of new director(s)** |  |  |  |  |
-| \[*Please provide director's full legal name.*\] |  |  |  |  |
-| **First name(s)** | **Surname** | **Residential address** | **Email** \[*optional*\] | **Date of appointment** |
-|  |  |  |  |  |
-| \[*In the case of the appointment of a new director, the consent and certificate of the new director must be attached to this form. Please use form 9 for this purpose.*\] |  |  |  |  |
-| \*Complete only if applicable. |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+Company No:
 
-|  |  |
-| --- | --- |
-| **\*Change of name or residential address of director** |  |
-| \[*Attach separate sheets for multiple entries.*\] |  |
-|  |  |
-| Director's surname | Former surname \* |
-|  |  |
-| First name(s) | Former first name(s)\* |
-|  |  |
-| Residential address | Former residential address\* |
-|  |  |
+###### Director(s) ceasing to hold office (if applicable)
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-|  |  |  |  |
-| Date of change |  |  |  |
-|  | Day | Month | Year |
-| \*Complete only if applicable. |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+*Provide the following information in the prescribed format for every director who ceases to hold office.*
 
-|  |  |
-| --- | --- |
-| Set out below are the names and residential addresses of every person who is a director of the company from the date of this notice. |  |
-| **Full legal name\*** | **Residential address** |
-|  |  |
-| \*Please give first name(s) followed by surname in BLOCK letters. |  |
-| Signature of director/authorised person: |  |
-| Dated: |  |
-| Full legal name of director/authorised person: |  |
-| \[*This form cannot be signed by a resigned director.*\] |  |
-|  |  |
-|  |  |
+First name(s):\*
 
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-| Completed by |  | Email\* |
-|  |  |  |
-|  | Telephone |  |
-| Address |  |  |
-|  | Facsimile |  |
-|  | \*Optional. |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+Surname:\*
+
+Residential address:
+
+Date on which director ceased to hold office:
+
+|  |
+| --- |
+| \*Please provide director's full legal name. |
+
+###### Appointment of new director(s) (if applicable)
+
+*Provide the following information in the prescribed format for every newly appointed director.*
+
+First name(s):\*
+
+Surname:\*
+
+Date of birth:
+
+Place of birth:
+
+Residential address:
+
+Email address (optional):
+
+Date of appointment:
+
+|  |
+| --- |
+| \*Please provide director's full legal name. |
+
+###### If the director resides in an enforcement country, also provide the following information.
+
+Is the director the director of any company\* in the country in which he or she resides: Yes/No†
+
+|  |
+| --- |
+| \*Except the equivalent in that country of an overseas company. |
+| †Select one. |
+
+###### If yes, provide the following information about the company.
+
+Company’s registered name:
+
+Registered number or identifier (if any):
+
+Address of registered office:\*
+
+Address for service:†
+
+|  |
+| --- |
+| \*The address of the registered office must be provided if the company is required by its country of registration to have a registered office. |
+| †The address for service is not required if the address of the registered office has been provided. |
+
+###### Change of name or residential address of director
+
+*Attach separate sheet for multiple entries.*
+
+Director’s first name(s):\*
+
+Director’s surname:\*
+
+Director’s residential address:
+
+Director’s former surname:†
+
+Director’s former first name(s):†
+
+Director’s former residential address:†
+
+Date of change (dd/mm/yy):
+
+|  |
+| --- |
+| \*Provide full legal name. |
+| †Complete only if applicable. |
+
+###### Authorised person
+
+Date:
+
+Full legal name of authorised person:
+
+Title of authorised person:
+
+Signature of authorised person:
+
+**Note**: An authorised person cannot be a director who has resigned.
+
+###### Details of person completing this form
+
+Name:
+
+Title:
+
+Address:
+
+Email address:
+
+Telephone No:
+
+Fax No (if any):
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 10: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+- Schedule 1 form 10: replaced, on 1 May 2015, by [regulation 5(2)](../2014/274-companies-act-1993-amendment-regulations-no-2-2014.md#DLM6226730) of the Companies Act 1993 Amendment Regulations (No 2) 2014 (LI 2014/274).
 
 </details>
 
@@ -939,7 +1071,6 @@ Name of signatory:
 |  | \*Optional. |  |
 |  |  |  |
 |  |  |  |
-|  |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -953,101 +1084,121 @@ Name of signatory:
 
 [Section 214(1)](../../../act/public/1993/105-companies-act-1993.md#DLM321131), Companies Act 1993
 
-|  |  |
-| --- | --- |
-| \[*If there is insufficient space on the form to supply the information required, attach a separate sheet containing the information set out in the prescribed format.*\] |  |
-|  |  |
-| Company name | Company No |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+*If there is insufficient space on the form to supply the information required, attach a separate sheet containing the information set out in the prescribed format.*
 
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-| **Address for communication** <br>\[*This is the postal address to which communications from the Registrar will usually be sent.*\] | **Current address** | **Updated address** |
-|  |  |  |
-|  |  |  |
-| **Email reminder**<br> \[*To receive a reminder by email instead of by paper, provide your email address here.*\] | Email address |  |
-|  |  |  |
-|  |  |  |
-| **Mobile telephone number**<br> \[*To receive a text message as well as an email reminder, provide your mobile telephone number here.*\] | Mobile telephone number\* |  |
-|  | \* The costs of the message will be charged to your mobile telephone. |  |
-|  |  |  |
-|  |  |  |
-| **Address of registered office**<br> \[*This address must be a physical address and not a PO Box, Private Bag, or document exchange address.*\] | **Current address** | **Updated address** |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-| **Address for service** \[*This address must be a physical address and not a PO Box, Private Bag, or document exchange address.*\] | **Current address** | **Updated address** |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+Company name:
 
-|  |  |
-| --- | --- |
-| **Company directors** |  |
-| **Full legal name** | **Residential address** |
-|  |  |
-|  |  |
+Company No:
 
-|  |  |
-| --- | --- |
-|  |  |
-| **Share parcels** | Total number of shares issued |
-| \[*Please give in the table below the names and addresses of, and the number of shares held by, the persons holding the 10 largest numbers of shares. If the company is not a party to a listing agreement with a registered exchange, please give the names and addresses of, and the number of shares held by, the other shareholders of the company on a separate sheet or sheets set out in the prescribed manner.*\] |  |
-|  |  |
+###### Address for communication
+
+Address of registered office:
+
+Address for service:
+
+Email address (to receive email reminders):
+
+Mobile telephone No\* (to receive text reminders in addition to email reminders):
 
 |  |
 | --- |
+| \*The costs of any message will be charged to your phone. |
+
+###### Company directors
+
+*Provide the following information in the prescribed format for every director*.
+
+First name(s):\*
+
+Surname:\*
+
+Full residential address:
+
 |  |
-| \[*Please tick the box if the company has more than 10 share parcels.*\] |
+| --- |
+| \*Provide full legal name. |
+
+###### Details of ultimate holding company
+
+Registered name:
+
+Country of registration:
+
+Registered number or identifier:
+
+Address of registered office:\*
+
+Address for service:†
+
 |  |
+| --- |
+| \*The address of the registered office must be provided if the company is required by its country of registration to have a registered office. |
+| †The address for service is not required if the address of the registered office has been provided. |
 
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-| **Number of shares in share parcel** | **Full legal name(s) of shareholder(s)** | **Address(es) of shareholder(s)\*** |
-|  |  |  |
-|  |  |  |
-| \*If the shareholder is a natural person, please give a residential address. If the shareholder is a body corporate, please give the address of its registered office or, if it does not have a registered office, the address of its principal place of business. |  |  |
-| **Note:** If the trustees of a trust (for example, a family trust) are not incorporated under the Charitable Trusts Act 1957 or another Act, the names of all the trustees must be shown and the shares recorded as being jointly held by them. |  |  |
-|  |  |  |
-|  |  |  |
+###### Share parcels
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |
-| **Auditor and annual meeting** | Specify the date of the last annual meeting or resolution in lieu of a meeting. |  |  |  |  |
-|  |  | Date |  | Month | Year |
-|  |  |  |  |  |  |
-|  | Did the shareholders pass a unanimous resolution not to appoint an auditor for the current year? | Yes | No |  |  |
-|  |  |  |  |  |  |
-|  | If you answered yes to the question above, specify the date of the resolution. |  |  |  |  |
-|  |  | Date |  | Month | Year |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-| **Date of annual return** | \[*This is the date within the month that your return is due to be filed.*\] |  |  |  |  |
-|  |  | Date |  | Month | Year |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-| **Authorised signature** |  |  |  |  |  |
-| I certify that the particulars contained in this annual return are correct. |  |  |  |  |  |
-| Name of director/authorised person: |  |  |  |  |  |
-| Signature of director/authorised person: |  |  |  |  |  |
-| Details of person filing this return |  |  |  |  |  |
+Total number of shares issued:
 
-|  |  |
-| --- | --- |
-|  |  |
-| **Name and postal address** | **Other details** |
-|  | Telephone<br> \_\_\_\_ <br>Email \[*optional*\]<br> \_\_\_\_ <br>Facsimile |
-|  |  |
+###### Largest shareholders
+
+*Provide the following information in the prescribed format for the persons holding the 10 largest numbers of shares in the company.*
+
+Number of shares in share parcel:
+
+Full legal name of shareholder:\*
+
+Address of shareholder:†
+
+|  |
+| --- |
+| \*In the case of a natural person, please provide the first name(s) followed by the surname in block letters. If the trustees of a trust (for example, a family trust) are not incorporated under the [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM308795) or another Act, the names of all the trustees must be shown and the shares recorded as being jointly held by them. |
+| †If the shareholder is a natural person, please provide a residential address. If the shareholder is a body corporate, please provide the address of its registered office or, if it does not have a registered office, the address of its principal place of business. |
+
+###### Other shareholders
+
+Does the company have more than 10 share parcels? Yes/No\*
+
+|  |
+| --- |
+| \*Select one. |
+
+*If the company is not a party to a listing agreement with a registered exchange, please provide the names and addresses of, and the number of shares held by, the other shareholders of the company on a separate sheet or sheets set out in the prescribed manner.*
+
+Number of shares in share parcel:
+
+Full legal name of shareholder:
+
+Address of shareholder:
+
+###### Authorised person
+
+I certify that the particulars contained in this annual return are correct.
+
+Date:
+
+Full legal name of authorised person:
+
+Title of authorised person:
+
+Signature of authorised person:
+
+###### Details of person completing this return
+
+Name:
+
+Title:
+
+Address:
+
+Email address:
+
+Telephone No:
+
+Fax No (if any):
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 12: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+- Schedule 1 form 12: replaced, on 1 May 2015, by [regulation 5(3)](../2014/274-companies-act-1993-amendment-regulations-no-2-2014.md#DLM6226730) of the Companies Act 1993 Amendment Regulations (No 2) 2014 (LI 2014/274).
 
 </details>
 
@@ -1116,11 +1267,12 @@ Name of signatory:
   - people prohibited under [section 103A](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252154), [103B](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252156), [103D](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252159), or [103E](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6252161) of the Limited Partnerships Act 2008 from being a general partner or promoter of, or being concerned or taking part in the management of, a limited partnership:
   - people prohibited under the laws of a prescribed country, State, or territory (outside New Zealand) from being a general partner or promoter of, or being concerned or taking part in the management of, an overseas limited partnership.
 
-  For more information, *see* [sections 151](../../../act/public/1993/105-companies-act-1993.md#DLM320690) and [382 to 385](../../../act/public/1993/105-companies-act-1993.md#DLM323249) of the Companies Act 1993.
+  For more information, *see* [sections 151](../../../act/public/1993/105-companies-act-1993.md#DLM320690) and [382 to 385AA](../../../act/public/1993/105-companies-act-1993.md#DLM323249) of the Companies Act 1993.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 13: replaced, on 1 September 2014, by [regulation 6(3)](../2014/274-companies-act-1993-amendment-regulations-no-2-2014.md#DLM6226732) of the Companies Act 1993 Amendment Regulations (No 2) 2014 (LI 2014/274).
+- Schedule 1 form 13: amended, on 1 May 2015, by [regulation 7](../2014/274-companies-act-1993-amendment-regulations-no-2-2014.md#DLM6226753) of the Companies Act 1993 Amendment Regulations (No 2) 2014 (LI 2014/274).
 
 </details>
 
@@ -1161,9 +1313,6 @@ Name of signatory:
 | Address |  |  |
 |  | Facsimile |  |
 |  | \*Optional. |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
 |  |  |  |
 
 <details><summary>Amendment history</summary>
@@ -1351,11 +1500,15 @@ Name of signatory:
 
 |  |  |  |  |
 | --- | --- | --- | --- |
+|  |  |  |  |
 | **Change in director's details** |  |  |  |
 | \[*Complete only if applicable.*\] |  |  |  |
 | **Director(s) ceasing to hold office** \[*Please provide director's full legal name.*\] |  |  |  |
 |  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
 | **First name(s)** | **Surname** | **Residential address** | **Date on which director ceased to hold office** |
+|  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
 
@@ -1401,6 +1554,15 @@ Name of signatory:
 |  |  |
 | **Change in persons authorised to accept service in New Zealand of documents on behalf of overseas company** |  |
 | \[*Complete only if applicable.*\] |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 |  |  |
 | **Person ceasing to be authorised to accept service** | **Appointment of person authorised to accept service** |
 | Full name<br> \_\_\_\_ <br> \_\_\_\_ <br>Address\*<br> \_\_\_\_ <br> \_\_\_\_ <br>Date authorisation ceased | Full name<br> \_\_\_\_ <br> \_\_\_\_ <br>Address\*<br> \_\_\_\_ <br> \_\_\_\_ <br>Date appointed<br> \_\_\_\_ <br>Email \[*optional*\] |
@@ -1482,9 +1644,16 @@ Name of signatory:
 | Full legal name of director/authorised person: |  |  |
 |  |  |  |
 |  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 
 |  |  |  |
 | --- | --- | --- |
+|  |  |  |
 |  |  |  |
 | Completed by |  | Email\* |
 |  |  |  |
@@ -1621,6 +1790,12 @@ Name of signatory:
 | Signature of director/authorised person: |  |
 | Date: |  |
 | Full name of director/authorised person: |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 |  |  |
 |  |  |
 
@@ -1886,6 +2061,63 @@ Further details of your rights and obligations are set out in [section 21](../..
 
 </details>
 
+<a id="DLM6462013"></a>
+
+### 24 Notice of change of ultimate holding company
+
+[Section 94B](../../../act/public/1993/105-companies-act-1993.md#DLM6461827), Companies Act 1993
+
+Company name:
+
+Company No:
+
+###### Details of new ultimate holding company
+
+Registered name:
+
+Country of registration:
+
+Registered number or identifier:
+
+Address of registered office:\*
+
+Address for service:†
+
+|  |
+| --- |
+| \*The address of the registered office must be provided if the company is required by its country of registration to have a registered office. |
+| †The address for service is not required if the address of the registered office has been provided. |
+
+Date of change (dd/mm/yy):
+
+###### Details of previous ultimate holding company
+
+Registered name:
+
+Country of registration:
+
+Registered number or identifier:
+
+###### Details of authorised person completing form
+
+Name:
+
+Title:
+
+Address:
+
+Email address:
+
+Telephone No:
+
+Fax No (if any):
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 24: inserted, on 1 May 2015, by [regulation 8](../2014/274-companies-act-1993-amendment-regulations-no-2-2014.md#DLM6226734) of the Companies Act 1993 Amendment Regulations (No 2) 2014 (LI 2014/274).
+
+</details>
+
 <a id="DLM190880"></a>
 
 ## Schedule 2
@@ -1951,7 +2183,7 @@ Date of notification in *Gazette*: 16 June 1994.
 
 ### 1 General
 
-This is a reprint of the Companies Act 1993 Regulations 1994 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Companies Act 1993 Regulations 1994 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
 ### 2 Legal status
 
