@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2015-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 May 2015
 
 **Assent:** 28 September 1993
 
@@ -83,6 +83,8 @@ An Act to reform the law relating to companies, and, in particular,—
 
 **constitution** means a document referred to in [section 29](#DLM320134)
 
+**control interest** has the meaning set out in [sections 365B to 365E](#DLM6462550)
+
 **court** means the High Court of New Zealand
 
 **designated settlement system** has the meaning set out in [section 156M](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Reserve Bank of New Zealand Act 1989
@@ -104,6 +106,8 @@ in relation to shares held by that shareholder, and whether by means of a purcha
 - (b) information recorded or stored by means of a tape recorder, computer, or other device; and material subsequently derived from information so recorded or stored; and
 - (c) a book, graph, or drawing; and
 - (d) a photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of equipment) of being reproduced
+
+**enforcement country** means a country, State, or territory outside New Zealand prescribed for the purposes of [section 10(d)](#DLM320108)
 
 **entitled person**, in relation to a company, means—
 
@@ -136,6 +140,8 @@ in relation to shares held by that shareholder, and whether by means of a purcha
 
 **licensed market** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
+**limited partnership** has the meaning set out in [section 6](../2008/1-limited-partnerships-act-2008.md#DLM1139138) of the Limited Partnerships Act 2008
+
 **listed issuer** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **major transaction** has the meaning set out in [section 129(2)](#DLM320644)
@@ -145,6 +151,8 @@ in relation to shares held by that shareholder, and whether by means of a purcha
 **ordinary resolution** has the meaning set out in [section 105(2)](#DLM320482)
 
 **overseas company** means a body corporate that is incorporated outside New Zealand
+
+**overseas limited partnership** has the meaning set out in [section 4](../2008/1-limited-partnerships-act-2008.md#DLM1139110) of the Limited Partnerships Act 2008
 
 **overseas register** means the register of bodies corporate that are incorporated outside New Zealand kept pursuant to [section 360(1)(b)](#DLM323203)
 
@@ -202,6 +210,13 @@ in relation to shares held by that shareholder, and whether by means of a purcha
 
 **surplus assets** means the assets of a company remaining after the payment of creditors' claims and available for distribution in accordance with [section 313](#DLM322809) prior to its removal from the New Zealand register
 
+**ultimate holding company**, in relation to a company, means a body corporate that—
+
+- (a) is a holding company of the company; and
+- (b) is itself not a subsidiary of any body corporate
+
+**ultimate holding company information** has the meaning set out in [section 94A](#DLM6461825)
+
 **working day** means a day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and Waitangi Day; and
@@ -246,7 +261,9 @@ and **related company** has a corresponding meaning.
 - Section 2(1) **balance date**: replaced, on 1 April 2014, by [section 24(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **code company**: inserted, on 3 July 2014, by [section 27](../2014/46-companies-amendment-act-2014.md#DLM4094988) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 2(1) **concise annual report**: inserted, on 18 June 2007, by [section 4(3)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 2(1) **control interest**: inserted, on 1 May 2015, by [section 36](../2014/46-companies-amendment-act-2014.md#DLM6144112) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 2(1) **designated settlement system**: inserted, on 24 November 2009, by [section 16](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166011) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 2(1) **enforcement country**: inserted, on 1 May 2015, by [section 8](../2014/46-companies-amendment-act-2014.md#DLM4094924) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 2(1) **exempt company**: repealed, on 1 April 2014, by [section 24(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **financial markets participant**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) **financial product**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -257,7 +274,9 @@ and **related company** has a corresponding meaning.
 - Section 2(1) **group of companies**: repealed, on 1 April 2014, by [section 24(5)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **licensed insurer**: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) **licensed market**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) **limited partnership**: inserted, on 1 May 2015, by [section 8](../2014/46-companies-amendment-act-2014.md#DLM4094924) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 2(1) **listed issuer**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) **overseas limited partnership**: inserted, on 1 May 2015, by [section 8](../2014/46-companies-amendment-act-2014.md#DLM4094924) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 2(1) **receiver**: inserted, on 1 November 2007, by [section 4(1)](../2006/56-companies-amendment-act-2006.md#DLM387953) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 2(1) **relative** paragraph (a): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **relative** paragraph (b): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -265,6 +284,8 @@ and **related company** has a corresponding meaning.
 - Section 2(1) **securities**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **spouse**: replaced, on 1 November 2007, by [section 4(2)](../2006/56-companies-amendment-act-2006.md#DLM387953) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 2(1) **stock exchange**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) **ultimate holding company**: inserted, on 1 May 2015, by [section 8](../2014/46-companies-amendment-act-2014.md#DLM4094924) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 2(1) **ultimate holding company information**: inserted, on 1 May 2015, by [section 8](../2014/46-companies-amendment-act-2014.md#DLM4094924) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(3)(b): amended, on 15 April 2004, by [section 3](../2004/24-companies-amendment-act-no-2-2004.md#DLM244126) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 - Section 2(4): repealed, on 5 December 2013, by [section 4](../2013/111-companies-amendment-act-2013.md#DLM5620807) of the Companies Amendment Act 2013 (2013 No 111).
@@ -428,7 +449,15 @@ A company must have—
 - (a) a name; and
 - (b) 1 or more shares; and
 - (c) 1 or more shareholders, having limited or unlimited liability for the obligations of the company; and
-- (d) 1 or more directors.
+- (d) 1 or more directors, of whom at least 1 must—
+  - (i) live in New Zealand; or
+  - (ii) live in an enforcement country and be a director of a company that is registered (except as the equivalent of an overseas company) in that enforcement country.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(d): replaced, on 1 May 2015, by [section 9](../2014/46-companies-amendment-act-2014.md#DLM4094935) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
 
 ### Method of incorporation
 
@@ -456,10 +485,21 @@ Any person may, either alone or together with another person, apply for registra
 (2) Without limiting subsection (1), the application must state—
 
 - (a) the full name and address of each applicant; and
-- (b) the full name and residential address of every director of the proposed company; and
+- (b) in relation to every director of the proposed company,—
+  - (i) his or her full name and date and place of birth; and
+  - (ii) his or her residential address; and
+  - (iii) if the residential address is in an enforcement country, whether the director is a director of a company that is registered (except as the equivalent of an overseas company) in that enforcement country and, if so, the prescribed information; and
 - (c) the full name and residential address of every shareholder of the proposed company, and the number of shares to be issued to every shareholder; and
+- (ca) the proposed company's ultimate holding company information; and
 - (d) the registered office of the proposed company; and
 - (e) the address for service of the proposed company.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(2)(b): replaced, on 1 May 2015, by [section 10(1)](../2014/46-companies-amendment-act-2014.md#DLM4928808) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 12(2)(ca): inserted, on 1 May 2015, by [section 10(2)](../2014/46-companies-amendment-act-2014.md#DLM4928808) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
 
 <a id="DLM320112"></a>
 
@@ -1753,9 +1793,9 @@ For the purposes of [section 71](#DLM320413), a **disclosure document** is a doc
 
 (6) In applying the solvency test for the purposes of this section,—
 
-**assets** excludes amounts of financial assistance given by the company at any time under [section 76](#DLM320421) or [section 107(1)(e)](#DLM320484) in the form of loans; and
+**assets** excludes amounts of financial assistance given by the company at any time under [section 76](#DLM320421)or [section 107(1)(e)](#DLM320484) in the form of loans; and
 
-**liabilities** includes the face value of all outstanding liabilities, whether contingent or otherwise, incurred by the company at any time in connection with the giving of financial assistance under [section 76](#DLM320421) or [107(1)(e)](#DLM320484).
+**liabilities** includes the face value of all outstanding liabilities, whether contingent or otherwise, incurred by the company at any time in connection with the giving of financial assistance under [section 76](#DLM320421)or [107(1)(e)](#DLM320484).
 
 (7) Nothing in subsection (6) limits or affects the application of [section 4(4)](#DLM319998).
 
@@ -2098,6 +2138,52 @@ No notice of a trust, whether express, implied, or constructive, may be entered 
 (1) Notwithstanding [section 92](#DLM320453), the assignee of the property of a bankrupt registered in a share register of a company as the holder of a share in that company is entitled to be registered as the holder of that share as the assignee of the property of the bankrupt.
 
 (2) Notwithstanding [section 92](#DLM320453), the assignee of the property of a bankrupt beneficially entitled to a share in a company, being a share registered in a register of that company, is, with the consent of the company and the registered holder of that share, entitled to be registered as the holder of that share as the assignee of the property of the bankrupt.
+
+### Ultimate holding company
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2015, by [section 11](../2014/46-companies-amendment-act-2014.md#DLM4928809) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
+
+<a id="DLM6461825"></a>
+
+#### 94A Meaning of ultimate holding company information
+
+For the purposes of this Act, **ultimate holding company information** means information about whether a company has an ultimate holding company and, if the company does, the following information:
+
+- (a) the name of the ultimate holding company:
+- (b) the ultimate holding company's country of registration:
+- (c) the ultimate holding company's registration number or code (if any):
+- (d) the registered office of the ultimate holding company:
+- (e) any other prescribed information.
+
+<details><summary>Amendment history</summary>
+
+- Section 94A: inserted, on 1 May 2015, by [section 11](../2014/46-companies-amendment-act-2014.md#DLM4928809) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
+
+<a id="DLM6461827"></a>
+
+#### 94B Notice of ultimate holding company changes
+
+(1) The board of a company must ensure that notice (in the form and manner required by the Registrar) of any changes in the company's ultimate holding company information is delivered to the Registrar for registration.
+
+(2) A notice under subsection (1) must—
+
+- (a) specify the date of the change; and
+- (b) include the new ultimate holding company information; and
+- (c) be delivered to the Registrar within 20 working days of the date of the change.
+
+(3) If a board of a company fails to comply with this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
+
+<details><summary>Amendment history</summary>
+
+- Section 94B: inserted, on 1 May 2015, by [section 11](../2014/46-companies-amendment-act-2014.md#DLM4928809) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
 
 ### Share certificates
 
@@ -2912,11 +2998,11 @@ are,—
 (1) In this Act, **director**, in relation to a company, includes—
 
 - (a) a person occupying the position of director of the company by whatever name called; and
-- (b) for the purposes of [sections 131 to 141](#DLM320657), [145 to 149](#DLM320680), [298](#DLM322314), [299](#DLM322321), [301](#DLM322323), [383](#DLM323252), [385](#DLM323259), [386A to 386F](#DLM323263), and [clause 3(4)(b)](#DLM323554) of Schedule 7,—
+- (b) for the purposes of [sections 131 to 141](#DLM320657), [145 to 149](#DLM320680), [298](#DLM322314), [299](#DLM322321), [301](#DLM322323), [318(1)(bb)](#DLM322827), [383](#DLM323252), [385](#DLM323259), [385AA](#DLM6463614), [386A to 386F](#DLM323263), and [clause 3(4)(b)](#DLM323554) of Schedule 7,—
   - (i) a person in accordance with whose directions or instructions a person referred to in paragraph (a) may be required or is accustomed to act; and
   - (ii) a person in accordance with whose directions or instructions the board of the company may be required or is accustomed to act; and
   - (iii) a person who exercises or who is entitled to exercise or who controls or who is entitled to control the exercise of powers which, apart from the constitution of the company, would fall to be exercised by the board; and
-- (c) for the purposes of [sections 131 to 149](#DLM320657), [298](#DLM322314), [299](#DLM322321), [301](#DLM322323), [383](#DLM323252), [385](#DLM323259), [386A to 386F](#DLM323263), and [clause 3(4)(b)](#DLM323554) of Schedule 7, a person to whom a power or duty of the board has been directly delegated by the board with that person's consent or acquiescence, or who exercises the power or duty with the consent or acquiescence of the board; and
+- (c) for the purposes of [sections 131 to 149](#DLM320657), [298](#DLM322314), [299](#DLM322321), [301](#DLM322323), [318(1)(bb)](#DLM322827), [383](#DLM323252), [385](#DLM323259), [385AA](#DLM6463614), [386A to 386F](#DLM323263), and [clause 3(4)(b)](#DLM323554) of Schedule 7, a person to whom a power or duty of the board has been directly delegated by the board with that person's consent or acquiescence, or who exercises the power or duty with the consent or acquiescence of the board; and
 - (d) for the purposes of [sections 145 to 149](#DLM320680), and [clause 3(4)(b)](#DLM323554) of Schedule 7, a person in accordance with whose directions or instructions a person referred to in paragraphs (a) to (c) may be required or is accustomed to act in respect of his or her duties and powers as a director.
 
 (1A) In this Act, **director**, in relation to a company, does not include a receiver.
@@ -2934,9 +3020,13 @@ as the case may be, is deemed, in relation to making any such decision, to be a 
 
 <details><summary>Amendment history</summary>
 
+- Section 126(1)(b): amended, on 1 May 2015, by [section 37(1)](../2014/46-companies-amendment-act-2014.md#DLM6144115) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 126(1)(b): amended, on 1 May 2015, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 126(1)(b): amended, on 1 November 2007, by [section 36(1)](../2006/56-companies-amendment-act-2006.md#DLM389291) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 126(1)(b): amended, on 29 May 2004, by [section 3(1)](../2004/10-companies-amendment-act-2004.md#DLM240257) of the Companies Amendment Act 2004 (2004 No 10).
 - Section 126(1)(b): amended, on 3 May 2001, by [section 9](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90184) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 126(1)(c): amended, on 1 May 2015, by [section 37(2)](../2014/46-companies-amendment-act-2014.md#DLM6144115) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 126(1)(c): amended, on 1 May 2015, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 126(1)(c): amended, on 1 November 2007, by [section 36(2)](../2006/56-companies-amendment-act-2006.md#DLM389291) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 126(1)(c): amended, on 29 May 2004, by [section 3(2)](../2004/10-companies-amendment-act-2004.md#DLM240257) of the Companies Amendment Act 2004 (2004 No 10).
 - Section 126(1)(c): amended, on 3 May 2001, by [section 9](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90184) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
@@ -3381,7 +3471,13 @@ that director has a relevant interest in the share.
 
 #### 150 Number of directors
 
-A company must have at least 1 director.
+A company must have 1 or more directors (*see* [section 10(d)](#DLM320108)).
+
+<details><summary>Amendment history</summary>
+
+- Section 150: amended, on 1 May 2015, by [section 12](../2014/46-companies-amendment-act-2014.md#DLM4928814) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
 
 <a id="DLM320690"></a>
 
@@ -3396,7 +3492,7 @@ A company must have at least 1 director.
 - (ba) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
-- (e) a person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under [section 382](#DLM323249) or [section 383](#DLM323252) or [section 385](#DLM323259):
+- (e) a person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under [section 382](#DLM323249), [383](#DLM323252), [385](#DLM323259), or [385AA](#DLM6463614):
 - (eaa) a person who is prohibited from being a general partner or promoter of, or being concerned or taking part in the management of, a limited partnership under [section 103A](../2008/1-limited-partnerships-act-2008.md#DLM6252154), [103B](../2008/1-limited-partnerships-act-2008.md#DLM6252156), [103D](../2008/1-limited-partnerships-act-2008.md#DLM6252159), or [103E](../2008/1-limited-partnerships-act-2008.md#DLM6252161) of the Limited Partnerships Act 2008:
 - (ea) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
 - (eb) a person who is prohibited from 1 or more of the following under an order made, or a notice given, under a law of a prescribed country, State, or territory outside New Zealand:
@@ -3419,6 +3515,7 @@ A company must have at least 1 director.
 - Section 151(2)(ba): repealed, on 5 December 2013, by [section 7](../2013/111-companies-amendment-act-2013.md#DLM5620810) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 151(2)(c): repealed, on 5 December 2013, by [section 7](../2013/111-companies-amendment-act-2013.md#DLM5620810) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 151(2)(d): repealed, on 5 December 2013, by [section 7](../2013/111-companies-amendment-act-2013.md#DLM5620810) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 151(2)(e): amended, on 1 May 2015, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 151(2)(eaa): inserted, on 1 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 151(2)(ea): inserted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 151(2)(ea): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -3524,13 +3621,19 @@ is delivered to the Registrar for registration.
 (2) A notice under subsection (1) must—
 
 - (a) specify the date of the change; and
-- (b) include the full name and residential address of every person who is a director of the company from the date of the notice; and
+- (b) include, in relation to every person who is a director of the company from the date of the notice, the information required by [section 12(2)(b)(i) to (iii)](#DLM320111); and
 - (c) in the case of the appointment of a new director, have attached the form of consent and certificate required pursuant to [section 152](#DLM320694); and
 - (d) be delivered to the Registrar within 20 working days of—
   - (i) the change occurring, in the case of the appointment or resignation of a director; or
   - (ii) the company first becoming aware of the change, in the case of the death of a director or a change in the name or residential address of a director.
 
 (3) If the board of a company fails to comply with this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
+
+<details><summary>Amendment history</summary>
+
+- Section 159(2)(b): replaced, on 1 May 2015, by [section 13](../2014/46-companies-amendment-act-2014.md#DLM4928815) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
 
 ### Miscellaneous provisions relating to directors
 
@@ -4006,7 +4109,7 @@ make an order requiring the company to supply the information.
 
 (2) The amount of damages recoverable in an action for breach of a warranty implied by subsection (1) is the same as the amount of damages that would be recoverable in an action against the company for damages for breach by the company of the unperformed obligations under the contract if the contract had been ratified and cancelled.
 
-(3) If, after its incorporation, a company enters into a contract in the same terms as, or in substitution for, a pre-incorporation contract (not being a contract ratified by the company under [section 182](#DLM320850) ), the liability of a person under subsection (1) (including any liability under an order made by the court for the payment of damages) is discharged.
+(3) If, after its incorporation, a company enters into a contract in the same terms as, or in substitution for, a pre-incorporation contract (not being a contract ratified by the company under [section 182](#DLM320850)), the liability of a person under subsection (1) (including any liability under an order made by the court for the payment of damages) is discharged.
 
 1955 No 63 s 42A(4), (5), (8); 1983 No 53 s 15
 
@@ -5495,6 +5598,7 @@ that is different from the address of the registered office, the address for ser
 - (a) the certificate of incorporation or registration of the company:
 - (b) the constitution of the company, if it has one:
 - (c) the share register:
+- (ca) the company's ultimate holding company information:
 - (d) the full names and residential addresses of the directors:
 - (e) the registered office and address for service of the company.
 
@@ -5502,6 +5606,12 @@ that is different from the address of the registered office, the address for ser
 
 - (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231); and
 - (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
+
+<details><summary>Amendment history</summary>
+
+- Section 215(1)(ca): inserted, on 1 May 2015, by [section 14](../2014/46-companies-amendment-act-2014.md#DLM4928816) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
 
 <a id="DLM321137"></a>
 
@@ -5574,11 +5684,12 @@ that is different from the address of the registered office, the address for ser
 
 - (a) the name of the amalgamated company, if it is the same as the name of one of the amalgamating companies:
 - (b) the registered office of the amalgamated company:
-- (c) the full name or names and residential address or addresses of the director or directors of the amalgamated company:
+- (c) in relation to every director of the amalgamated company, his or her full name and the information required by [section 12(2)(b)(ii) and (iii)](#DLM320111):
 - (d) the address for service of the amalgamated company:
 - (e) the share structure of the amalgamated company, specifying—
   - (i) the number of shares of the company:
   - (ii) the rights, privileges, limitations, and conditions attached to each share of the company, if different from those set out in [section 36](#DLM320143):
+- (ea) the ultimate holding company information of each of the amalgamating companies and of the amalgamated company:
 - (f) the manner in which the shares of each amalgamating company are to be converted into shares of the amalgamated company:
 - (g) if shares of an amalgamating company are not to be converted into shares of the amalgamated company, the consideration that the holders of those shares are to receive instead of shares of the amalgamated company:
 - (h) any payment to be made to a shareholder or director of an amalgamating company, other than a payment of the kind described in paragraph (g):
@@ -5590,6 +5701,13 @@ that is different from the address of the registered office, the address for ser
 
 - (a) must provide for the cancellation of those shares without payment or the provision of other consideration when the amalgamation becomes effective:
 - (b) must not provide for the conversion of those shares into shares of the amalgamated company.
+
+<details><summary>Amendment history</summary>
+
+- Section 220(1)(c): replaced, on 1 May 2015, by [section 15(1)](../2014/46-companies-amendment-act-2014.md#DLM4928817) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 220(1)(ea): inserted, on 1 May 2015, by [section 15(2)](../2014/46-companies-amendment-act-2014.md#DLM4928817) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
 
 <a id="DLM321145"></a>
 
@@ -5675,6 +5793,7 @@ For the purpose of effecting an amalgamation the following documents must be del
 
 - (a) the approved amalgamation proposal; and
 - (b) any certificates required under [section 221(2)](#DLM321145) or [section 222(5)](#DLM321146); and
+- (ba) the date and place of birth of every director of the amalgamated company; and
 - (c) a certificate signed by the board of each amalgamating company stating that the amalgamation has been approved in accordance with this Act and the constitution of the company, if it has one; and
 - (d) if the amalgamated company is a new company or the amalgamation proposal provides for a change of the name of the amalgamated company, a copy of the notice reserving the name of the company; and
 - (da) if an amalgamating company is a licensed insurer, a copy of the written approval of the Reserve Bank of New Zealand given under [section 44](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478320) of the Insurance (Prudential Supervision) Act 2010; and
@@ -5683,6 +5802,7 @@ For the purpose of effecting an amalgamation the following documents must be del
 
 <details><summary>Amendment history</summary>
 
+- Section 223(ba): inserted, on 1 May 2015, by [section 16](../2014/46-companies-amendment-act-2014.md#DLM6144105) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 223(da): inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
@@ -9421,6 +9541,7 @@ If a licensed insurer may be put into liquidation under or in accordance with th
 
 - (a) the company is unable to pay its debts; or
 - (b) the company or the board has persistently or seriously failed to comply with this Act; or
+- (ba) the company, or 1 or more of its directors or shareholders, has intentionally provided the Registrar with inaccurate information; or
 - (bb) the company, or 1 or more of its directors or shareholders, has in a persistent or serious way failed to comply with duties relating to the company—
   - (i) under this Act; or
   - (ii) under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) while in force, except that this subparagraph does not apply after 5 years have elapsed after this subparagraph came into force; or
@@ -9437,6 +9558,7 @@ If a licensed insurer may be put into liquidation under or in accordance with th
 - Section 241(2)(c)(vii): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 241(2)(c)(viii): inserted, on 25 February 2012, by [regulation 4(1)](../2012/7-companies-amendment-act-2012.md#DLM4013907) of the Companies Amendment Act 2012 (2012 No 7).
 - Section 241(2A): inserted, on 25 February 2012, by [regulation 4(2)](../2012/7-companies-amendment-act-2012.md#DLM4013907) of the Companies Amendment Act 2012 (2012 No 7).
+- Section 241(4)(ba): inserted, on 1 May 2015, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 241(4)(bb): inserted, on 11 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 241(5): replaced, on 26 April 1999, by [section 3](../1999/19-companies-amendment-act-1999.md#DLM22770) of the Companies Amendment Act 1999 (1999 No 19).
 
@@ -10423,7 +10545,7 @@ The expenses and remuneration of the liquidator are payable out of the assets of
 - (ha) *\[Repealed\]*
 - (i) *\[Repealed\]*
 - (j) *\[Repealed\]*
-- (k) a person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under [section 382](#DLM323249) or [section 383](#DLM323252) or [section 385](#DLM323259):
+- (k) a person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under [section 382](#DLM323249), [383](#DLM323252), [385](#DLM323259), or [385AA](#DLM6463614):
 - (kaa) a person who is prohibited from being a general partner or promoter of, or being concerned or taking part in the management of, a limited partnership under [section 103A](../2008/1-limited-partnerships-act-2008.md#DLM6252154), [103B](../2008/1-limited-partnerships-act-2008.md#DLM6252156), [103D](../2008/1-limited-partnerships-act-2008.md#DLM6252159), or [103E](../2008/1-limited-partnerships-act-2008.md#DLM6252161) of the Limited Partnerships Act 2008:
 - (ka) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
 - (l) a person who is prohibited under [section 299(1)(c)](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006 from acting as a director or taking part directly or indirectly in the management of any company or class of company:
@@ -10444,6 +10566,7 @@ The expenses and remuneration of the liquidator are payable out of the assets of
 - Section 280(1)(ha): repealed, on 5 December 2013, by [section 8](../2013/111-companies-amendment-act-2013.md#DLM5620811) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 280(1)(i): repealed, on 5 December 2013, by [section 8](../2013/111-companies-amendment-act-2013.md#DLM5620811) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 280(1)(j): repealed, on 5 December 2013, by [section 8](../2013/111-companies-amendment-act-2013.md#DLM5620811) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 280(1)(k): amended, on 1 May 2015, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 280(1)(kaa): inserted, on 1 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 280(1)(ka): inserted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 280(1)(ka): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -11814,10 +11937,17 @@ A company is removed from the New Zealand register when a notice signed by the R
 
 (1) Subject to this section, the Registrar must remove a company from the New Zealand register if—
 
+- (aaa) the company does not comply with [section 10](#DLM320108); or
 - (a) the company is an amalgamating company, other than an amalgamated company, on the day on which the Registrar issues a certificate of amalgamation under [section 224](#DLM321152); or
-- (b) the Registrar is satisfied that—
-  - (i) the company has ceased to carry on business; and
-  - (ii) there is no other reason for the company to continue in existence; or
+- (b) the Registrar has reasonable grounds to believe that—
+  - (i) the company is not carrying on business; and
+  - (ii) there is no proper reason for the company to continue in existence; or
+- (ba) the company has failed to respond to a requirement made under [section 365(1)(caaa) or (c)](#DLM323213); or
+- (bb) the Registrar has reasonable grounds to believe that the company, or 1 or more of its directors or shareholders, has failed to respond to a requirement made in relation to that or another company under [section 365F or 365G](#DLM6462562); or
+- (bc) the Registrar has reasonable grounds to believe that the company, or 1 or more of its directors or shareholders, has intentionally provided the Registrar with inaccurate information; or
+- (bd) the Registrar has reasonable grounds to believe that the company, or 1 or more of its directors or shareholders, has failed in a persistent or serious way to comply with duties relating to the company—
+  - (i) under this Act; or
+  - (ii) under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) while in force, except that the Registrar may not rely on this ground after 5 years have elapsed after this subparagraph came into force; or
 - (c) the company has been put into liquidation, and—
   - (i) no liquidator is acting; or
   - (ii) the documents referred to in [section 257(1)(a)](#DLM321914) have not been sent or delivered to the Registrar within 6 months after the liquidation of the company is completed; or
@@ -11831,6 +11961,8 @@ A company is removed from the New Zealand register when a notice signed by the R
   - (i) the documents referred to in [section 257(1)(a)](#DLM321914); and
   - (ii) a copy of the notice referred to in [section 320(4)](#DLM322841); or
 - (f) the company has failed to pay the fee prescribed by regulations for the application for registration of the company under [section 12](#DLM320111).
+
+(1A) The Registrar may choose not to proceed with the removal of a company from the New Zealand register despite subsection (1)(aaa), (bb), (bc), or (bd) applying.
 
 (2) A request that a company be removed from the New Zealand register under subsection (1)(d) may be made on the grounds—
 
@@ -11847,9 +11979,16 @@ A company is removed from the New Zealand register when a notice signed by the R
 (4) The Registrar must remove a company from the New Zealand register under subsection (1)(b) only if—
 
 - (a) the Registrar has complied with [section 319](#DLM322833); and
-- (b) the company has not satisfied the Registrar that it is carrying on business or that reason exists for the company to continue in existence; and
+- (b) the company has not satisfied the Registrar that it is carrying on business or that a proper reason exists for the company to continue in existence; and
 - (c) the Registrar—
   - (i) is satisfied that no person has objected to the removal under [section 321](#DLM322846); or
+  - (ii) if an objection to the removal has been received, has complied with [section 322](#DLM322848).
+
+(4A) The Registrar may remove a company from the New Zealand register under subsection (1)(aaa), (ba), (bb), (bc), or (bd) only if—
+
+- (a) the Registrar has complied with [section 319](#DLM322833); and
+- (b) the Registrar—
+  - (i) is satisfied that no person has objected to the removal under [section 321](#DLM322848); or
   - (ii) if an objection to the removal has been received, has complied with [section 322](#DLM322848).
 
 (5) The Registrar must remove a company from the New Zealand register under paragraphs (c), (d), or (e) of subsection (1) only if—
@@ -11861,55 +12000,87 @@ A company is removed from the New Zealand register when a notice signed by the R
 
 <details><summary>Amendment history</summary>
 
+- Section 318(1)(aaa): inserted, on 1 May 2015, by [section 38(1)](../2014/46-companies-amendment-act-2014.md#DLM4095007) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 318(1)(b): replaced, on 1 May 2015, by [section 38(2)](../2014/46-companies-amendment-act-2014.md#DLM4095007) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 318(1)(ba): inserted, on 1 May 2015, by [section 38(2)](../2014/46-companies-amendment-act-2014.md#DLM4095007) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 318(1)(bb): inserted, on 1 May 2015, by [section 38(2)](../2014/46-companies-amendment-act-2014.md#DLM4095007) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 318(1)(bc): inserted, on 1 May 2015, by [section 38(2)](../2014/46-companies-amendment-act-2014.md#DLM4095007) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 318(1)(bd): inserted, on 1 May 2015, by [section 38(2)](../2014/46-companies-amendment-act-2014.md#DLM4095007) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 318(1)(d)(i): replaced, on 1 July 1994, by section 39 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 318(1)(e): replaced, on 3 June 1998, by [section 18](../1998/31-companies-amendment-act-1998.md#DLM426287) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 318(1)(e)(ii): amended, on 15 April 2004, by [section 15(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244140) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 - Section 318(1)(f): inserted, on 15 April 2004, by [section 15(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244140) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 318(1A): inserted, on 1 May 2015, by [section 38(3)](../2014/46-companies-amendment-act-2014.md#DLM4095007) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 318(3A): inserted, on 15 April 2004, by [section 15(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244140) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 318(4)(b): amended, on 1 May 2015, by [section 38(4)](../2014/46-companies-amendment-act-2014.md#DLM4095007) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 318(4A): inserted, on 1 May 2015, by [section 38(5)](../2014/46-companies-amendment-act-2014.md#DLM4095007) of the Companies Amendment Act 2014 (2014 No 46).
 
 </details>
 
 <a id="DLM322833"></a>
 
-#### 319 Notice of intention to remove where company has ceased to carry on business or application fee not paid
+#### 319 Notice of intention to remove company under paragraph (aaa), (b), (ba), (bb), (bc), (bd), or (f) of section 318(1)
 
-(1) Before a company can be removed from the New Zealand register under [section 318(1)(b) or (f)](#DLM322827), the Registrar must—
+(1) Before a company can be removed from the New Zealand register under [section 318(1)(aaa), (b), (ba), (bb), (bc), (bd), or (f)](#DLM322827), the Registrar must—
 
 - (a) give notice to the company in accordance with subsection (2); and
 - (b) give notice of the matters set out in subsection (3) to any person who is entitled to a security interest in respect of which a financing statement has been registered under the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599); and
 - (c) give public notice of the matters set out in subsection (3).
 
-(2) The notice to be given under subsection (1)(a) must—
+(2) The notice to be given under subsection (1)(a) must state the section under, and the grounds on which, it is intended to remove the company from the New Zealand register and must include the following information in respect of the relevant grounds:
 
-- (a) state the section under, and the grounds on which, it is intended to remove the company from the New Zealand register; and
-- (ab) if [section 318(1)(f)](#DLM322827) applies, state that, unless the fee prescribed by regulations for the application for registration of the company under [section 12](#DLM320111) is paid in full to the Registrar within 20 working days after the date of the notice, the company will be removed from the New Zealand register; and
-- (b) if [section 318(1)(b)](#DLM322827) applies, state that, unless—
-  - (i) by the date specified in the notice, which shall not be less than 20 working days after the date of the notice, the company satisfies the Registrar by notice in writing that it is still carrying on business or there is other reason for it to continue in existence; or
-  - (ii) the Registrar does not, in accordance with [section 322](#DLM322848), proceed to remove the company from the register,—
-
-  the company will be removed from the New Zealand register.
+- (a) if [section 318(1)(aaa)](#DLM322827) applies, that the company will be removed from the New Zealand register unless—
+  - (i) the Registrar does not, in accordance with [section 322](#DLM322848), proceed to remove the company from the register; or
+  - (ii) by the date specified in the notice, which must be at least 20 working days after the date of the notice, the company satisfies the Registrar (by notice in writing) that it complies with [section 10](#DLM320108):
+- (b) if [section 318(1)(b)](#DLM322827) applies, that the company will be removed from the New Zealand register unless—
+  - (i) the Registrar does not, in accordance with [section 322](#DLM322848), proceed to remove the company from the register; or
+  - (ii) by the date specified in the notice, which must be at least 20 working days after the date of the notice, the company satisfies the Registrar (by notice in writing) that it is carrying on business or that there is a proper reason for it to continue in existence:
+- (c) if [section 318(1)(ba)](#DLM322827) applies, that the company will be removed from the New Zealand register unless—
+  - (i) the Registrar does not, in accordance with [section 322](#DLM322848), proceed to remove the company from the register; or
+  - (ii) by the date specified in the notice, which must be at least 20 working days after the date of the notice, the company (by notice in writing)—
+    - (A) responds to the requirement made under [section 365(1)(caaa)](#DLM323213) or (c) to the Registrar's satisfaction; or
+    - (B) satisfies the Registrar that there is a proper reason for it to continue in existence:
+- (d) if [section 318(1)(bb)](#DLM322827) applies, that the company will be removed from the New Zealand register unless—
+  - (i) the Registrar does not, in accordance with [section 322](#DLM322848), proceed to remove the company from the register; or
+  - (ii) by the date specified in the notice, which must be at least 20 working days after the date of the notice, the company satisfies the Registrar (by notice in writing) that—
+    - (A) information has been disclosed as required by the Registrar under [section 365F](#DLM6462562) or [365G](#DLM6462564) (in accordance with any specification under [section 365H](#DLM6462569)); or
+    - (B) there is a proper reason for the company to continue in existence:
+- (e) if [section 318(1)(bc)](#DLM322827) applies, that the company will be removed from the New Zealand register unless—
+  - (i) the Registrar does not, in accordance with [section 322](#DLM322848), proceed to remove the company from the register; or
+  - (ii) by the date specified in the notice, which must be at least 20 working days after the date of the notice, the company satisfies the Registrar (by notice in writing) that—
+    - (A) the information provided is accurate; or
+    - (B) the inaccurate information was provided unintentionally; or
+    - (C) accurate information has since been supplied; or
+    - (D) there is a proper reason for the company to continue in existence:
+- (f) if [section 318(1)(bd)](#DLM322827) applies, that the company will be removed from the New Zealand register unless—
+  - (i) the Registrar does not, in accordance with [section 322](#DLM322848), proceed to remove the company from the register; or
+  - (ii) by the date specified in the notice, which must be at least 20 working days after the date of the notice, the company satisfies the Registrar (by notice in writing) that—
+    - (A) there has been no persistent or serious failure to comply with duties relating to the company under this Act or the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md); or
+    - (B) there is a proper reason for the company to continue in existence:
+- (g) if [section 318(1)(f)](#DLM322827) applies, that the company will be removed from the New Zealand register unless the fee prescribed by regulations for the application for registration of the company under [section 12](#DLM320111) is paid in full to the Registrar within 20 working days after the date of the notice.
 
 (3) The notice to be given under paragraph (b) and paragraph (c) of subsection (1) must specify—
 
 - (a) the name of the company; and
 - (b) the section under, and the grounds on which, it is intended to remove the company from the New Zealand register; and
-- (c) if [section 318(1)(b)](#DLM322827) applies, the date by which an objection to the removal under [section 321](#DLM322846) must be delivered to the Registrar, which shall not be less than 20 working days after the date of the notice.
+- (c) if [section 318(1)(aaa), (b), (ba), (bb), (bc), or (bd)](#DLM322827) applies, the date by which an objection to the removal under [section 321](#DLM322846) must be delivered to the Registrar, which shall not be less than 20 working days after the date of the notice.
 
 <details><summary>Amendment history</summary>
 
-- Section 319 heading: amended, on 15 April 2004, by [section 16(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244141) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 319 heading: amended, on 1 May 2015, by [section 39(1)](../2014/46-companies-amendment-act-2014.md#DLM4095008) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 319(1): amended, on 1 May 2015, by [section 39(2)](../2014/46-companies-amendment-act-2014.md#DLM4095008) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 319(1): amended, on 15 April 2004, by [section 16(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244141) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 - Section 319(1)(b): replaced, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
-- Section 319(2)(ab): inserted, on 15 April 2004, by [section 16(3)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244141) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
-- Section 319(2)(b): amended, on 15 April 2004, by [section 16(4)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244141) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 319(2): replaced, on 1 May 2015, by [section 39(3)](../2014/46-companies-amendment-act-2014.md#DLM4095008) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 319(3)(a): amended, on 30 June 1997, by [section 19](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409557) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 319(3)(c): amended, on 1 May 2015, by [section 39(4)](../2014/46-companies-amendment-act-2014.md#DLM4095008) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 319(3)(c): amended, on 15 April 2004, by [section 16(5)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244141) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
 
 <a id="DLM322841"></a>
 
-#### 320 Notice of intention to remove in other cases
+#### 320 Notice of intention to remove company under paragraph (c), (d), or (e) of section 318(1)
 
 (1) If a company is to be removed from the register under [section 318(1)(c) or (d)](#DLM322827), the Registrar must give public notice of the matters set out in subsection (4).
 
@@ -11928,6 +12099,7 @@ A company is removed from the New Zealand register when a notice signed by the R
 
 <details><summary>Amendment history</summary>
 
+- Section 320 heading: amended, on 1 May 2015, by [section 40](../2014/46-companies-amendment-act-2014.md#DLM4928832) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 320(1): amended, on 15 April 2004, by [section 17(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244142) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 - Section 320(2): replaced, on 15 April 2004, by [section 17(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244142) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 - Section 320(3)(b): replaced, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
@@ -11941,7 +12113,7 @@ A company is removed from the New Zealand register when a notice signed by the R
 
 (1) Where a notice is given of an intention to remove a company from the New Zealand register, any person may deliver to the Registrar, not later than the date specified in the notice, an objection to the removal on any 1 or more of the following grounds:
 
-- (a) that the company is still carrying on business or there is other reason for it to continue in existence; or
+- (a) that the company is carrying on business or there is a proper reason for it to continue in existence; or
 - (b) that the company is a party to legal proceedings; or
 - (c) that the company is in receivership, or liquidation, or both; or
 - (d) that the person is a creditor, or a shareholder, or a person who has an undischarged claim against the company; or
@@ -11961,9 +12133,26 @@ A company is removed from the New Zealand register when a notice signed by the R
 
 (3) An objection to the removal of a company from the New Zealand register cannot be made under this section if the ground for removal is that specified in [section 318(1)(f)](#DLM322827).
 
+(4) Where a notice is given of an intention to remove a company from the New Zealand register, in addition to an objection to the removal on 1 or more of the grounds identified in subsection (1), in relation to any of the grounds for removal specified in the first column of the following table, any person may deliver to the Registrar, not later than the date specified in the notice, an objection to the removal on any of the corresponding grounds specified in the second column of the following table:
+
+|  |  |
+| --- | --- |
+| **Grounds for removal** | **Grounds for objection** |
+| The company does not comply with [section 10](#DLM320108) | The company complies with [section 10](#DLM320108) |
+| The company has failed to respond to a requirement made under [section 365(1)(caaa) or (c)](#DLM323213) | The company has responded to the requirement made under [section 365(1)(caaa) or (c)](#DLM323213) |
+| The Registrar has reasonable grounds to believe that the company, or 1 or more of its directors or shareholders, has failed to respond to a requirement made in relation to that or another company under [section 365F](#DLM6462562) or [365G](#DLM6462564) | Information has been disclosed as required by the Registrar under [section 365F](#DLM6462562) or [365G](#DLM6462564) (in accordance with any specification under [section 365H](#DLM6462569)) |
+| The Registrar has reasonable grounds to believe that the company, or 1 or more of its directors or shareholders, has intentionally provided the Registrar with inaccurate information | The company has provided accurate information or inaccurate information was provided unintentionally |
+| The Registrar has reasonable grounds to believe that the company, or 1 or more of its directors or shareholders, has failed to comply with duties relating to the company under this Act or the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) in a serious or persistent way | There has been no serious or persistent failure to comply with duties relating to the company under this Act or the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) |
+
+(5) An objection on the grounds described in subsection (1) or (4) must, if required by the Registrar, be verified by the production of original documents or certified copies of original documents or by statutory declaration.
+
 <details><summary>Amendment history</summary>
 
+- Section 321(1)(a): amended, on 1 May 2015, by [section 41(1)(a)](../2014/46-companies-amendment-act-2014.md#DLM4095009) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 321(1)(a): amended, on 1 May 2015, by [section 41(1)(b)](../2014/46-companies-amendment-act-2014.md#DLM4095009) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 321(3): inserted, on 15 April 2004, by [section 18](../2004/24-companies-amendment-act-no-2-2004.md#DLM244143) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 321(4): inserted, on 1 May 2015, by [section 41(2)](../2014/46-companies-amendment-act-2014.md#DLM4095009) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 321(5): inserted, on 1 May 2015, by [section 41(3)](../2014/46-companies-amendment-act-2014.md#DLM4095009) of the Companies Amendment Act 2014 (2014 No 46).
 
 </details>
 
@@ -11971,10 +12160,11 @@ A company is removed from the New Zealand register when a notice signed by the R
 
 #### 322 Duties of Registrar if objection received
 
-(1) If an objection to the removal of a company from the New Zealand register is made on a ground specified in [section 321(1)(a), (b), or (c)](#DLM322846), the Registrar must not proceed with the removal unless the Registrar is satisfied that—
+(1) If an objection to the removal of a company from the New Zealand register is made on a ground specified in [section 321(1)(a), (b), or (c), or (4)](#DLM322846), the Registrar must not proceed with the removal unless the Registrar is satisfied that—
 
 - (a) the objection has been withdrawn; or
 - (b) any facts on which the objection is based are not, or are no longer, correct; or
+- (ba) despite the objection, [section 318(1)(aaa), (ba), (bb), (bc), or (bd)](#DLM322827) applies; or
 - (c) the objection is frivolous or vexatious.
 
 (2) If an objection to the removal of a company from the New Zealand register is made on a ground specified in [section 321(1)(d), (e), or (f)](#DLM322846), the Registrar must give notice to the person objecting that, unless notice of an application to the court by that person for an order—
@@ -12001,6 +12191,13 @@ the Registrar must proceed with the removal.
 - (c) if the company is removed from the New Zealand register, notice of the removal—
 
 to a person who sent or delivered to the Registrar a request that the company be removed from the New Zealand register under [section 318(1)(d)](#DLM322827) or, while acting as liquidator, sent or delivered to the Registrar the documents referred to in section 318(1)(e).
+
+<details><summary>Amendment history</summary>
+
+- Section 322(1): amended, on 1 May 2015, by [section 42(1)](../2014/46-companies-amendment-act-2014.md#DLM4095010) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 322(1)(ba): inserted, on 1 May 2015, by [section 42(2)](../2014/46-companies-amendment-act-2014.md#DLM4095010) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
 
 <a id="DLM322849"></a>
 
@@ -12093,9 +12290,11 @@ The removal of a company from the New Zealand register does not affect the liabi
 
 (1) Subject to this section, the Registrar must, on the application of a person referred to in subsection (2), and may, on his or her own motion, restore a company that has been removed from the New Zealand register to the register if he or she is satisfied that, at the time the company was removed from the register,—
 
-- (a) the company was still carrying on business or other reason existed for the company to continue in existence; or
+- (a) the grounds for the removal did not exist at the time the company was removed; or
 - (b) the company was a party to legal proceedings; or
 - (c) the company was in receivership, or liquidation, or both.
+
+(1A) The Registrar may, on the application of a person referred to in subsection (2), or on his or her own motion, restore a company that has been removed from the register to the register if the Registrar is satisfied that the company was carrying on business at the time of its removal and there is a proper reason for the company to continue in existence.
 
 (2) Any person who, at the time the company was removed from the New Zealand register, was—
 
@@ -12107,7 +12306,7 @@ may make an application under subsection (1).
 
 (3) Before the Registrar restores a company to the New Zealand register under this section,—
 
-- (a) in the case of a company that was removed from the New Zealand register under paragraph (b) or paragraph (c) of [section 318(1)](#DLM322827), the Registrar must give public notice setting out—
+- (a) in the case of a company that was removed from the New Zealand register under [section 318(1)(aaa), (b), (ba), (bb), (bc), (bd), or (c)](#DLM322827), the Registrar must give public notice setting out—
   - (i) the name of the company; and
   - (ii) the name and address of the applicant; and
   - (iii) the section under, and the grounds on which, the application is made or the Registrar proposes to act, as the case may be; and
@@ -12128,7 +12327,10 @@ may make an application under subsection (1).
 
 <details><summary>Amendment history</summary>
 
+- Section 328(1)(a): replaced, on 1 May 2015, by [section 43(1)](../2014/46-companies-amendment-act-2014.md#DLM4095011) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 328(1A): inserted, on 1 May 2015, by [section 43(2)](../2014/46-companies-amendment-act-2014.md#DLM4095011) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 328(3): replaced, on 30 June 1997, by [section 21](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409559) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 328(3)(a): amended, on 1 May 2015, by [section 43(3)](../2014/46-companies-amendment-act-2014.md#DLM4095011) of the Companies Amendment Act 2014 (2014 No 46).
 
 </details>
 
@@ -12139,12 +12341,14 @@ may make an application under subsection (1).
 (1) The court may, on the application of a person referred to in subsection (2), order that a company that has been removed from the New Zealand register be restored to the register if it is satisfied that,—
 
 - (a) at the time the company was removed from the register,—
-  - (i) the company was still carrying on business or other reason existed for the company to continue in existence; or
+  - (i) the company was carrying on business or a proper reason existed for the company to continue in existence; or
   - (ii) the company was a party to legal proceedings; or
   - (iii) the company was in receivership, or liquidation, or both; or
   - (iv) the applicant was a creditor, or a shareholder, or a person who had an undischarged claim against the company; or
   - (v) the applicant believed that a right of action existed, or intended to pursue a right of action, on behalf of the company under [Part 9](#DLM320817); or
 - (b) for any other reason it is just and equitable to restore the company to the New Zealand register.
+
+(1A) In considering whether to restore a company to the register on the ground referred to in subsection (1)(a)(i) or (b), the court must have regard to the reasons for the company’s removal and whether those grounds existed at the time of removal or exist at the time of the hearing of the application.
 
 (2) The following persons may make an application under subsection (1):
 
@@ -12160,6 +12364,14 @@ may make an application under subsection (1).
 (3) Before the court makes an order restoring a company to the New Zealand register under this section, it may require any provisions of this Act or any regulations made under this Act, being provisions with which the company had failed to comply before it was removed from the register, to be complied with.
 
 (4) The court may give such directions or make such orders as may be necessary or desirable for the purpose of placing the company and any other persons as nearly as possible in the same position as if the company had not been removed from the New Zealand register.
+
+<details><summary>Amendment history</summary>
+
+- Section 329(1)(a)(i): amended, on 1 May 2015, by [section 44(1)(a)](../2014/46-companies-amendment-act-2014.md#DLM4095012) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 329(1)(a)(i): amended, on 1 May 2015, by [section 44(1)(b)](../2014/46-companies-amendment-act-2014.md#DLM4095012) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 329(1A): inserted, on 1 May 2015, by [section 44(2)](../2014/46-companies-amendment-act-2014.md#DLM4095012) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
 
 <a id="DLM322858"></a>
 
@@ -12726,9 +12938,9 @@ is kept in New Zealand.
 (1) The Registrar may,—
 
 - (a) on the application of any person, rectify the New Zealand register or the overseas register if the Registrar is satisfied that any information has been wrongly entered in, or omitted from, the New Zealand register or the overseas register; or
-- (b) if it appears to the Registrar that any particulars have been incorrectly entered in the New Zealand register or the overseas register due to a clerical error by the Registrar, correct those particulars.
+- (b) if it appears to the Registrar that any particulars have been incorrectly entered in the New Zealand register or the overseas register, correct those particulars.
 
-(2) Before the Registrar rectifies the New Zealand register or the overseas register under subsection (1)(a), the Registrar must—
+(2) Unless the rectification or correction relates solely to the person who provided it, the Registrar, before rectifying the register under subsection (1)(a), must—
 
 - (a) give written notice to the company or overseas company that an application has been made to rectify the New Zealand register or the overseas register in relation to that company or overseas company (including details of that application); and
 - (b) give public notice setting out—
@@ -12744,6 +12956,8 @@ is kept in New Zealand.
 <details><summary>Amendment history</summary>
 
 - Section 360A: inserted, on 15 April 2004, by [section 20](../2004/24-companies-amendment-act-no-2-2004.md#DLM244146) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 360A(1)(b): amended, on 1 May 2015, by [section 45(1)](../2014/46-companies-amendment-act-2014.md#DLM4095013) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 360A(2): amended, on 1 May 2015, by [section 45(2)](../2014/46-companies-amendment-act-2014.md#DLM4095013) of the Companies Amendment Act 2014 (2014 No 46).
 
 </details>
 
@@ -12791,6 +13005,7 @@ is kept in New Zealand.
 
 - (a) is not in the prescribed form, if any; or
 - (b) does not comply with this Act or regulations made under this Act; or
+- (ba) is involved in a requirement made under [section 365(1)(caaa) or (c)](#DLM323213), [365F](#DLM6462562), or [365G](#DLM6462564); or
 - (c) is not printed or typewritten; or
 - (d) where the New Zealand register or the overseas register is kept wholly or partly by means of a device or facility referred to in [section 360(4)](#DLM323203), is not in a form that enables particulars to be entered directly by electronic or other means in the device or facility; or
 - (e) has not been properly completed; or
@@ -12811,6 +13026,7 @@ the Registrar may refuse to register the document, and in that event, must reque
 <details><summary>Amendment history</summary>
 
 - Section 362(1)(b): amended, on 30 June 1997, by [section 22](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409560) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 362(2)(ba): inserted, on 1 May 2015, by [section 46](../2014/46-companies-amendment-act-2014.md#DLM4095014) of the Companies Amendment Act 2014 (2014 No 46).
 
 </details>
 
@@ -12850,7 +13066,15 @@ certified to be a true copy or extract by the Registrar is admissible in evidenc
 
 (5) An extract certified by the Registrar as containing particulars of a registered document that have been entered in any device or facility referred to in [section 360(4)](#DLM323203) is, in the absence of proof to the contrary, conclusive evidence of the entry of those particulars.
 
+(6) This section is subject to [section 367A](#DLM6461841).
+
 1955 No 63 s 9
+
+<details><summary>Amendment history</summary>
+
+- Section 363(6): inserted, on 1 May 2015, by [section 17](../2014/46-companies-amendment-act-2014.md#DLM4928818) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
 
 <a id="DLM323212"></a>
 
@@ -12881,6 +13105,7 @@ is admissible in legal proceedings as a copy of the notice.
 (1) The Registrar or a person authorised by the Registrar may,—
 
 - (a) for the purpose of—
+  - (iaa) ascertaining whether information provided to the Registrar is correct; or
   - (i) ascertaining whether a company or a director of a company is complying, or has complied, with this Act; or
   - (ii) ascertaining whether the Registrar should exercise any of his or her rights or powers under this Act; or
   - (iii) detecting offences against this Act; and
@@ -12888,10 +13113,19 @@ is admissible in legal proceedings as a copy of the notice.
 
 do any of the following:
 
+- (caaa) require a person, in relation to information provided to the Registrar, to—
+  - (i) confirm that the information is correct; or
+  - (ii) correct the information; or
 - (c) require a person, including a person carrying on the business of banking, to produce for inspection relevant documents within that person's possession or control; or
 - (d) inspect and take copies of relevant documents; or
 - (e) take possession of relevant documents and remove them from the place where they are kept, and retain them for a reasonable time, for the purpose of taking copies; or
 - (f) retain relevant documents for a period which is, in all the circumstances reasonable, if there are reasonable grounds for believing that they are evidence of the commission of an offence.
+
+(1A) When exercising the powers described in subsection (1)(caaa) or (c), the Registrar may specify—
+
+- (a) a particular form in which the confirmation or correction must be provided; and
+- (b) a date by which the confirmation or correction must be provided; and
+- (c) whether the confirmation or correction must be verified by the production of original documents or certified copies of original documents or by a statutory declaration.
 
 (2) Nothing in this section limits or affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
 
@@ -12901,7 +13135,7 @@ do any of the following:
 
 (5) Any person who—
 
-- (a) fails to comply with a requirement under subsection (1)(c); or
+- (a) fails to comply with a requirement under subsection (1)(caaa) or (c); or
 - (b) acts in contravention of subsection (4)—
 
 commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
@@ -12919,11 +13153,241 @@ commits an offence and is liable on conviction to the penalty set out in [sectio
 
 <details><summary>Amendment history</summary>
 
+- Section 365(1)(a)(iaa): inserted, on 1 May 2015, by [section 47(1)](../2014/46-companies-amendment-act-2014.md#DLM4095015) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 365(1)(a)(i): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 365(1)(a)(ii): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 365(1)(a)(iii): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 365(1)(caaa): inserted, on 1 May 2015, by [section 47(2)](../2014/46-companies-amendment-act-2014.md#DLM4095015) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 365(1A): inserted, on 1 May 2015, by [section 47(3)](../2014/46-companies-amendment-act-2014.md#DLM4095015) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 365(2): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 365(5)(a): amended, on 1 May 2015, by [section 47(4)](../2014/46-companies-amendment-act-2014.md#DLM4095015) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 365(5)(b): amended, on 1 July 1994, by section 44 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+
+</details>
+
+### Registrar's powers to identify controllers of company
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2015, by [section 48](../2014/46-companies-amendment-act-2014.md#DLM6144117) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
+
+<a id="DLM6462545"></a>
+
+#### 365A Purpose of sections 365B to 365H
+
+(1) The purpose of [sections 365B to 365H](#DLM6462550) is to ensure that the Registrar may, for law enforcement purposes, obtain adequate, accurate, and timely information on the beneficial ownership and control of companies in order to conform with New Zealand's obligations under the FATF Recommendations.
+
+(2) In this section,—
+
+**FATF** means the Financial Action Task Force on Money Laundering established in Paris in 1989
+
+**FATF Recommendations** means the revised Recommendations adopted by FATF at its plenary meeting on 15 to 17 February 2012.
+
+<details><summary>Amendment history</summary>
+
+- Section 365A: inserted, on 1 May 2015, by [section 48](../2014/46-companies-amendment-act-2014.md#DLM6144117) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
+
+<a id="DLM6462550"></a>
+
+#### 365B Control interests in shares (basic rule)
+
+(1) In [sections 365D to 365F](#DLM6462552), a person has a **control interest** in a share if the person—
+
+- (a) is a shareholder; or
+- (b) is a beneficial owner of the share; or
+- (c) has the power to exercise, or to control the exercise of, a right to vote attached to the share; or
+- (d) has the power to acquire or dispose of, or to control the acquisition or disposal of, the share.
+
+(2) Subsection (1) applies regardless of whether the power or control is express or implied, direct or indirect, legally enforceable or not, related to a particular share or not, exercisable presently or in the future, or exercisable alone or jointly with another person or persons (but a power to cast merely 1 of many votes is not, in itself, a joint power of this kind).
+
+(3) Subsection (1) applies regardless of whether or not the power or control is or can be made subject to restraint or restriction or is exercisable only on the fulfilment of a condition.
+
+(4) If 2 or more persons can jointly exercise a power, each of those persons is taken to have that power.
+
+1988 No 234 [s 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 365B: inserted, on 1 May 2015, by [section 48](../2014/46-companies-amendment-act-2014.md#DLM6144117) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
+
+<a id="DLM6462551"></a>
+
+#### 365C Extension of basic rule to powers or controls exercisable through trust, agreement, etc
+
+(1) A person has a power or control referred to in [section 365B](#DLM6462550) if the power or control is, or may at any time be, exercised under, by virtue of, by means of, or as a result of a revocation or breach of, a trust or an agreement (or any combination of them).
+
+(2) Subsection (1) applies regardless of whether or not the trust or agreement is legally enforceable or whether or not the person is a party to it.
+
+1988 No 234 [s 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 365C: inserted, on 1 May 2015, by [section 48](../2014/46-companies-amendment-act-2014.md#DLM6144117) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
+
+<a id="DLM6462552"></a>
+
+#### 365D Extension of basic rule to interests held by other persons under control or acting jointly
+
+(1) A person (**A**) has a control interest in a share that another person (**B**) has if—
+
+- (a) B or B's directors are accustomed or under an obligation (whether legally enforceable or not) to act in accordance with A's directions, instructions, or wishes in relation to a power or control referred to in [section 365B](#DLM6462550); or
+- (b) A has the power to exercise, or control the exercise of, 20% or more of the votes that may be cast at a meeting of shareholders of B; or
+- (c) A has the power to acquire or dispose of, or to control the acquisition or disposal of, shares that have 20% or more of votes that may be cast at a meeting of shareholders of B; or
+- (d) A and B are related bodies corporate; or
+- (e) A and B have an agreement, arrangement, or understanding to act in concert in relation to a power or control referred to in [section 365B](#DLM6462550).
+
+(2) For the purposes of subsection (1),—
+
+**share** includes—
+
+- (a) a share in a company:
+- (b) a share in an industrial and provident society:
+- (c) a share in a building society:
+- (d) a partnership interest in a partnership
+
+**shareholder** means a holder of a share.
+
+(3) For the purposes of subsection (1)(a), **director** means,—
+
+- (a) in relation to a company, any person occupying the position of a director of the company by whatever name called:
+- (b) in relation to a partnership (other than a limited partnership), any partner:
+- (c) in relation to a limited partnership, any general partner:
+- (d) in relation to a body corporate or unincorporate other than a company, partnership, or limited partnership, any person occupying a position in the body that is comparable with that of a director of a company.
+
+(4) For the purposes of subsection (1)(d), a body corporate (**A**) is **related** to another body corporate (**B**) if—
+
+- (a) B is A's holding company or subsidiary; or
+- (b) more than half of A's issued shares (other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital) are held by B and bodies corporate that are related to B (whether directly or indirectly, but other than in a fiduciary capacity), or vice versa; or
+- (c) more than half of the issued shares (other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital) of each of A and B are held by members of the other (whether directly or indirectly, but other than in a fiduciary capacity); or
+- (d) the businesses of A and B have been so carried on that the separate business of each body corporate, or a substantial part of that business, is not readily identifiable; or
+- (e) there is another body corporate to which A and B are both related.
+
+1988 No 234 [s 5B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 365D: inserted, on 1 May 2015, by [section 48](../2014/46-companies-amendment-act-2014.md#DLM6144117) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
+
+<a id="DLM6462561"></a>
+
+#### 365E Situations not giving rise to control interests
+
+A person (**A**) does not have a control interest in a share under [section 365B](#DLM6462550) merely because—
+
+- (a) the ordinary business of A consists of, or includes, the lending of money or the provision of financial services, or both, and A has the control interest only as security given for the purposes of a transaction entered into in the ordinary course of the business of A; or
+- (b) A is authorised to undertake trading activities on a licensed market and A acts for another person to acquire or dispose of the share on behalf of that person in the ordinary course of A's business of carrying out those trading activities; or
+- (c) A has been authorised by resolution of the directors of a company to act as its representative at a particular meeting of shareholders, or of a class of shareholders, of the company, and a copy of the resolution is deposited with the company before the meeting; or
+- (d) A is appointed as a proxy to vote at a particular meeting of shareholders, or of a class of shareholders, of a company and the instrument of A's appointment is deposited with the company before the meeting; or
+- (e) A is a shareholder of a company and the company's constitution gives the shareholder pre-emptive rights on the transfer of the shares, if all shareholders have pre-emptive rights on the same terms.
+
+1988 No 234 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 365E: inserted, on 1 May 2015, by [section 48](../2014/46-companies-amendment-act-2014.md#DLM6144117) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
+
+<a id="DLM6462562"></a>
+
+#### 365F Registrar may require persons to disclose control interests and powers to get control interests
+
+(1) The Registrar (or a person authorised by the Registrar) may, by notice given after having regard to the purpose in [section 365A](#DLM6462545), require a specified person to disclose full details of all (or any class of)—
+
+- (a) control interests that the specified person has in shares of a company and of the circumstances that give rise to those interests; or
+- (b) powers that the specified person has or may at any time have to acquire a control interest in shares of a company and of the circumstances that give rise to that interest; or
+- (c) control interests that any other person (whom the specified person must identify by name and with current contact details) has in shares of a company and of the circumstances that give rise to the other person's interests.
+
+(2) However, a matter referred to in subsection (1)(c) need only be disclosed to the extent to which it is known to the specified person required to make the disclosure.
+
+(3) Subsection (1) applies regardless of whether the shares referred to in subsection (1) have voting rights or not or are issued or yet to be issued.
+
+(4) [Sections 365B to 365E](#DLM6462550) apply in determining whether or not a person has a power referred to in subsection (1)(b) (and for this purpose every reference in those sections to a control interest must be read as including a reference to the power to acquire a control interest).
+
+(5) The person must disclose the information required under subsection (1) in accordance with any specifications under [section 365H](#DLM6462569).
+
+(6) For the purposes of this section, **specified person**, in relation to the company to which the requirement under subsection (1) relates, means—
+
+- (a) a shareholder in the company:
+- (b) a director of the company:
+- (c) a person named in a previous disclosure under subsection (5) as having a control interest in shares of the company.
+
+(7) If a person fails to comply with subsection (5), he or she commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
+
+1988 No 234 [ss 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md); Corporations Act 2001 ss 672A, 672B (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 365F: inserted, on 1 May 2015, by [section 48](../2014/46-companies-amendment-act-2014.md#DLM6144117) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
+
+<a id="DLM6462564"></a>
+
+#### 365G Registrar may require disclosure about controllers or delegates of directors
+
+(1) The Registrar (or a person authorised by the Registrar) may, by notice given after having regard to the purpose in [section 365A](#DLM6462545), require a specified person to disclose control information in relation to a company.
+
+(2) However, the following types of control information need only be disclosed to the extent to which they are known to the specified person:
+
+- (a) directions or instructions given to any other person:
+- (b) directions or instructions—
+  - (i) given to the board that were not provided to the specified person; or
+  - (ii) given to the board when the specified person was not a director.
+
+(3) A specified person must disclose the information required under subsection (1) in accordance with any specifications under [section 365H](#DLM6462569).
+
+(4) If a specified person fails to comply with subsection (3), he or she commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
+
+(5) For the purposes of this section,—
+
+**control information**, in relation to the company to which the requirement under subsection (1) relates, means—
+
+- (a) any directions or instructions relating to the management and administration of the company given to a specified person (**A**) (or to the board or to any other person who is responsible for the management and administration of the company) by another person (**B**); or
+- (b) any delegation of powers relating to the management and administration of the company by a specified person to another person
+
+**specified person**, in relation to the company to which the requirement under subsection (1) relates, means—
+
+- (a) a director of the company:
+- (b) a person named in a previous disclosure under subsection (3) concerning that company.
+
+<details><summary>Amendment history</summary>
+
+- Section 365G: inserted, on 1 May 2015, by [section 48](../2014/46-companies-amendment-act-2014.md#DLM6144117) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
+
+<a id="DLM6462569"></a>
+
+#### 365H Registrar may specify deadlines, form, and verification for information required under section 365F or 365G
+
+When exercising a power described in [section 365F](#DLM6462562) or [365G](#DLM6462564), the Registrar (or a person authorised by the Registrar) may specify—
+
+- (a) a particular form in which the information must be provided; and
+- (b) a date by which the information must be provided; and
+- (c) whether the information must be verified by the production of original documents or certified copies of original documents or by a statutory declaration.
+
+<details><summary>Amendment history</summary>
+
+- Section 365H: inserted, on 1 May 2015, by [section 48](../2014/46-companies-amendment-act-2014.md#DLM6144117) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
+
+### Other matters relating to Registrar's powers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2015, by [section 48](../2014/46-companies-amendment-act-2014.md#DLM6144117) of the Companies Amendment Act 2014 (2014 No 46).
 
 </details>
 
@@ -12931,7 +13395,7 @@ commits an offence and is liable on conviction to the penalty set out in [sectio
 
 #### 366 Disclosure of information and reports
 
-(1) A person authorised by the Registrar for the purpose of [section 365](#DLM323213) who has—
+(1) A person authorised by the Registrar for the purposes of [section 365](#DLM323213), [365F](#DLM6462562), [365G](#DLM6462564), or [365H](#DLM6462569) who has—
 
 - (a) obtained a document or information in the course of making an inspection under that section; or
 - (b) prepared a report in relation to an inspection under that section—
@@ -12942,23 +13406,59 @@ must, if directed to do so by the Registrar, give the document, information, or 
 - (d) the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act; or
 - (e) any person authorised by the Registrar to receive the document, information, or report for the purposes of this Act or in connection with the exercise of powers conferred by this Act; or
 - (f) a liquidator for the purposes of the liquidation of a company; or
-- (g) any person authorised by the Registrar to receive the document, information, or report for the purposes of detecting offences against any Act.
+- (g) except in the case of an authorisation under [section 365F](#DLM6462562), [365G](#DLM6462564), or [365H](#DLM6462569), any person authorised by the Registrar to receive the document, information, or report for the purposes of detecting offences against any Act.
 
-(2) A person authorised by the Registrar for the purposes of [section 365](#DLM323213) who has—
+(1A) The Registrar or any person authorised by the Registrar may give information disclosed to the Registrar under [section 365F](#DLM6462562) or [365G](#DLM6462564) to a government agency for law enforcement purposes if the Registrar is satisfied that the agency has a proper interest in receiving the information.
+
+(1B) For the purposes of subsection (1A),—
+
+**government agency** means—
+
+- (a) the Crown Law Office:
+- (b) the Department of Internal Affairs:
+- (c) the Financial Markets Authority:
+- (d) the Government Communications Security Bureau:
+- (e) the Inland Revenue Department:
+- (f) the Ministry of Business, Innovation and Employment:
+- (g) the Ministry of Justice:
+- (h) the New Zealand Customs Service:
+- (i) the New Zealand Security Intelligence Service:
+- (j) the New Zealand Police:
+- (k) the Reserve Bank of New Zealand:
+- (l) the Serious Fraud Office:
+- (m) any international counterpart of the entities in paragraphs (a) to (l)
+
+**law enforcement purposes** means—
+
+- (a) the administration of this Act and the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700):
+- (b) the detection, investigation, and prosecution of—
+  - (i) any offence under this Act; or
+  - (ii) any offence under the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700); or
+  - (iii) a money laundering offence (within the meaning of [section 5](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009); or
+  - (iv) any offence under [section 143B](../1994/166-tax-administration-act-1994.md#DLM356698) of the Tax Administration Act 1994; or
+  - (v) any serious offence (within the meaning of [section 243(1)](../1961/43-crimes-act-1961.md#DLM330289) of the Crimes Act 1961):
+- (c) the enforcement of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) or the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
+- (d) the enforcement of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100):
+- (e) the enforcement of the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490):
+- (f) the administration of the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056):
+- (g) the investigation of matters relating to security under the [New Zealand Security Intelligence Service Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md):
+- (h) any action referred to in paragraphs (a) to (g) taken in respect of legislation of an overseas jurisdiction that is broadly equivalent to the enactments listed in those paragraphs.
+
+(2) A person authorised by the Registrar for the purposes of [section 365](#DLM323213), [365F](#DLM6462562), [365G](#DLM6462564), or [365H](#DLM6462569) who has—
 
 - (a) obtained a document or information in the course of making an inspection under that section; or
 - (b) prepared a report in relation to an inspection under that section—
 
 must give the document, information, or report to the Registrar, a Deputy Registrar, a District Registrar, or an Assistant Registrar when directed to do so by any person holding any of those offices.
 
-(3) A person authorised by the Registrar for the purposes of [section 365](#DLM323213) who has—
+(3) A person authorised by the Registrar for the purposes of [section 365](#DLM323213), [365F](#DLM6462562), [365G](#DLM6462564), or [365H](#DLM6462569) who has—
 
 - (a) obtained a document or information in the course of making an inspection under that section; or
 - (b) prepared a report in relation to an inspection under that section—
 
 must not disclose that document, information, or report except—
 
-- (c) in accordance with subsection (1) or subsection (2); or
+- (c) in accordance with subsection (1), (1A), (1B), or (2); or
 - (d) subject to the approval of the Registrar, with the consent of the person to whom it relates; or
 - (e) subject to the approval of the Registrar, for the purposes of this Act or in connection with the exercise of powers conferred by this Act; or
 - (f) to the extent that the information, or information contained in the document or report, is available under any Act or in a public document; or
@@ -12970,8 +13470,45 @@ must not disclose that document, information, or report except—
 
 <details><summary>Amendment history</summary>
 
+- Section 366(1): amended, on 1 May 2015, by [section 49(1)(a)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 366(1): amended, on 1 May 2015, by [section 49(1)(b)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 366(1)(c): replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 366(1)(d): replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 366(1)(g): amended, on 1 May 2015, by [section 49(2)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 366(1A): inserted, on 1 May 2015, by [section 49(3)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 366(1B): inserted, on 1 May 2015, by [section 49(3)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 366(2): amended, on 1 May 2015, by [section 49(4)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 366(3): amended, on 1 May 2015, by [section 49(4)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 366(3)(c): amended, on 1 May 2015, by [section 49(5)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
+
+<a id="DLM6462855"></a>
+
+#### 366A Registrar's powers to insert note of warning in register
+
+(1) The Registrar may, if the Registrar thinks it is appropriate, insert a note of warning in the register in relation to a company in any of the following circumstances:
+
+- (a) information or documents relating to the company are subject to a requirement made under [section 365(1)(caaa) or (c)](#DLM323213), [365F](#DLM6462562), [365G](#DLM6462564), or [365H](#DLM6462569):
+- (b) any of the grounds described in [section 318(1)(aaa) or (b) to (f)](#DLM322827) apply to the company.
+
+(2) If the Registrar has inserted a note of warning in relation to a company (**company A**) under subsection (1), the Registrar may, if the Registrar thinks it is appropriate, also insert a note of warning in relation to any other company that shares a director with company A.
+
+<details><summary>Amendment history</summary>
+
+- Section 366A: inserted, on 1 May 2015, by [section 50](../2014/46-companies-amendment-act-2014.md#DLM4095016) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
+
+<a id="DLM6462857"></a>
+
+#### 366B Registrar must remove note of warning
+
+The Registrar must remove a note of warning inserted under [section 366A](#DLM6462855) if the Registrar is satisfied that the reasons for inserting it do not exist.
+
+<details><summary>Amendment history</summary>
+
+- Section 366B: inserted, on 1 May 2015, by [section 50](../2014/46-companies-amendment-act-2014.md#DLM4095016) of the Companies Amendment Act 2014 (2014 No 46).
 
 </details>
 
@@ -13003,6 +13540,24 @@ must not disclose that document, information, or report except—
 
 </details>
 
+<a id="DLM6461841"></a>
+
+#### 367A Confidentiality of director information
+
+(1) The Registrar must treat director information as confidential and must not make it available to a member of the public.
+
+(2) The [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) does not apply to director information.
+
+(3) In this section, **director information** means a director's date and place of birth.
+
+2008 No 1 [s 115](../2008/1-limited-partnerships-act-2008.md#DLM1139288)
+
+<details><summary>Amendment history</summary>
+
+- Section 367A: inserted, on 1 May 2015, by [section 18](../2014/46-companies-amendment-act-2014.md#DLM4928819) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
+
 <a id="DLM323224"></a>
 
 #### 368 Appeals from decisions under section 367
@@ -13017,7 +13572,13 @@ must not disclose that document, information, or report except—
 
 #### 369 Inspector's report admissible in liquidation proceedings
 
-Notwithstanding any other Act or rule of law, a report prepared by a person in relation to an inspection carried out by him or her under [section 365](#DLM323213) is admissible in evidence at the hearing of an application to the court to appoint a liquidator.
+Notwithstanding any other Act or rule of law, a report prepared by a person in relation to an inspection carried out by him or her under [section 365](#DLM323213), or in relation to a disclosure under [section 365F](#DLM6462562), [365G](#DLM6462564), or [365H](#DLM6462569), is admissible in evidence at the hearing of an application to the court to appoint a liquidator.
+
+<details><summary>Amendment history</summary>
+
+- Section 369: amended, on 1 May 2015, by [section 51](../2014/46-companies-amendment-act-2014.md#DLM6144150) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
 
 <a id="DLM323226"></a>
 
@@ -13031,9 +13592,9 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 
 <a id="DLM323227"></a>
 
-#### 371 Exercise of powers under section 365 not affected by appeal
+#### 371 Exercise of powers under section 365, 365F, 365G, or 365H not affected by appeal
 
-(1) Subject to subsection (2), but notwithstanding any other provision of any Act or any rule of law, where a person appeals or applies to the court in relation to an act or decision of the Registrar or a person authorised by the Registrar under [section 365](#DLM323213), until a decision on the appeal or application is given,—
+(1) Subject to subsection (2), but notwithstanding any other provision of any Act or any rule of law, where a person appeals or applies to the court in relation to an act or decision of the Registrar or a person authorised by the Registrar under [section 365](#DLM323213), [365F](#DLM6462562), [365G](#DLM6462564), or [365H](#DLM6462564), until a decision on the appeal or application is given,—
 
 - (a) the Registrar, or that person, may continue to exercise the powers under that section as if no such appeal or application had been made; and
 - (b) no person is excused from fulfilling an obligation under that section by reason of that appeal or application.
@@ -13044,6 +13605,13 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (b) no information acquired under that section in relation to that act or decision is admissible in evidence in any proceedings unless the court hearing the proceedings in which it is sought to adduce the evidence is satisfied it was not obtained unfairly.
 
 1955 No 63 s 9B(4); 1973 No 13 s 5; 1977 No 94 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 371 heading: amended, on 1 May 2015, by [section 52(1)](../2014/46-companies-amendment-act-2014.md#DLM6144151) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 371(1): amended, on 1 May 2015, by [section 52(2)](../2014/46-companies-amendment-act-2014.md#DLM6144151) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
 
 <a id="DLM3725382"></a>
 
@@ -13163,6 +13731,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (q) [section 339(2)(a)](#DLM322872) (which relates to changes in the constitution of an overseas company):
 - (r) [section 340(6)(a)](#DLM322876) (which relates to the filing of annual returns by overseas companies):
 - (s) [section 365(5)](#DLM323213) (which relates to the Registrar's powers of inspection):
+- (sa) [section 365F(7)](#DLM323268) (which relates to the Registrar's powers to require disclosure in relation to control interests):
 - (t) [section 366(4)](#DLM323220) (which relates to the disclosure of information and reports obtained during an investigation):
 - (u) [section 381](#DLM323248) (which relates to improper use of the word “Limited”).
 
@@ -13200,6 +13769,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - Section 373(2)(ia): inserted, on 11 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 373(2)(j): repealed, on 1 April 2014, by [section 39](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740287) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 373(2)(ma): replaced, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 373(2)(sa): inserted, on 1 May 2015, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 373(3)(a): replaced, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 373(3)(b): replaced, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 373(3)(c): inserted, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
@@ -13245,6 +13815,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (8) [section 58(4)](#DLM320179) (which relates to the acquisition by a company of its own shares):
 - (9) [section 87(4)(b)](#DLM320447) (which relates to the obligation to keep a share register):
 - (10) [section 88(5)(b)](#DLM320448) (which relates to the place where the share register must be kept):
+- (10A) [section 94B(3)](#DLM6461827) (which relates to the obligation to give notice of a change in ultimate holding company information):
 - (11) [section 159(3)](#DLM320802) (which relates to the obligation to give notice of a change of directors):
 - (12) [section 176(4)](#DLM320837) (which relates to alterations to the constitution of a company by the court):
 - (13) [section 189(5)(b)](#DLM320862) (which relates to company records):
@@ -13267,7 +13838,8 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (28) [section 333(5)(b)](#DLM322865) (which relates to name reservation by overseas companies):
 - (29) [section 334(6)(b)](#DLM322866) (which relates to the registration of overseas companies):
 - (30) [section 339(2)(b)](#DLM322872) (which relates to changes in the constitution of an overseas company):
-- (31) [section 340(6)(b)](#DLM322876) (which relates to the filing of annual returns by overseas companies).
+- (31) [section 340(6)(b)](#DLM322876) (which relates to the filing of annual returns by overseas companies):
+- (32) [section 365G(4)](#DLM6462564) (which relates to the Registrar's powers to require directors to disclose their controllers).
 
 (3) A director of a company who is convicted of an offence against any of the following sections of this Act is liable to a fine not exceeding $50,000:
 
@@ -13280,6 +13852,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - Section 374(2)(1): repealed, on 1 July 1994, by section 47 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 374(2)(5): amended, on 11 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 374(2)(7): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 374(2)(10A): inserted, on 1 May 2015, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 374(2)(15): replaced, on 1 April 2014, by [section 40(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 374(2)(16): replaced, on 1 April 2014, by [section 40(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 374(2)(16A): repealed, on 1 April 2014, by [section 40(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -13291,6 +13864,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - Section 374(2)(21): replaced, on 18 June 2007, by [section 13](../2006/62-companies-amendment-act-no-2-2006.md#DLM392173) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 374(2)(22): replaced, on 18 June 2007, by [section 13](../2006/62-companies-amendment-act-no-2-2006.md#DLM392173) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 374(2)(22A): inserted, on 18 June 2007, by [section 13](../2006/62-companies-amendment-act-no-2-2006.md#DLM392173) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 374(2)(32): inserted, on 1 May 2015, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 374(3): inserted, on 1 April 2014, by [section 40(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
@@ -13453,7 +14027,7 @@ Any person who, not being incorporated with limited liability, whether alone or 
 
 (1) Where—
 
-- (a) a person has been convicted under any of subparagraphs (g) to (j) of [section 373(4)](#DLM323231) of any offence in connection with the promotion, formation, or management of a company; or
+- (a) a person has been convicted of an offence in connection with the promotion, formation, or management of a company (being an offence that is punishable by a term of imprisonment of not less than 3 months); or
 - (b) a person has been convicted of an offence under any of [sections 377 to 380](#DLM323244) or of any crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961,—
 - (c) *\[Repealed\]*
 
@@ -13469,7 +14043,7 @@ that person shall not, during the period of 5 years after the conviction or the 
 
 <details><summary>Amendment history</summary>
 
-- Section 382(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 382(1)(a): replaced, on 1 May 2015, by [section 53](../2014/46-companies-amendment-act-2014.md#DLM6144152) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 382(1)(c): repealed, on 29 February 2008, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 
 </details>
@@ -13480,7 +14054,7 @@ that person shall not, during the period of 5 years after the conviction or the 
 
 (1) Where—
 
-- (a) a person has been convicted under [section 373(4)](#DLM323231) of an offence in connection with the promotion, formation, or management of a company, or has been convicted of a crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961; or
+- (a) a person has been convicted of an offence in connection with the promotion, formation, or management of a company (being an offence that is punishable by a term of imprisonment of not less than 3 months), or has been convicted of a crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961; or
 - (b) a person has committed an offence for which the person is liable (whether convicted or not) under this Part; or
 - (c) a person has, while a director of a company and whether convicted or not,—
   - (i) persistently failed to comply with this Act, the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508), or the takeovers code in force under that Act or, if the company has failed to so comply, persistently failed to take reasonable steps to obtain compliance with those Acts or the code; or
@@ -13523,7 +14097,7 @@ the court may make an order that the person must not, without the leave of the c
 <details><summary>Amendment history</summary>
 
 - Section 383(1): amended, on 1 April 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 383(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 383(1)(a): replaced, on 1 May 2015, by [section 54](../2014/46-companies-amendment-act-2014.md#DLM6144153) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 383(1)(c)(i): replaced, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 383(1)(c)(i): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 383(1)(ca): inserted, on 22 November 2006, by [section 14](../2006/62-companies-amendment-act-no-2-2006.md#DLM392174) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
@@ -13612,11 +14186,48 @@ Every such notice shall be published in the *Gazette*.
 
 </details>
 
+<a id="DLM6463614"></a>
+
+#### 385AA Additional power for Registrar or FMA to prohibit persons from managing companies
+
+(1) This section applies in relation to a company that has been removed from the New Zealand register on any of the grounds described in [section 318(1)(ba), (bb), (bc), or (bd)](#DLM322827).
+
+(2) The Registrar or the FMA may, by notice in writing given to a person, prohibit that person from being a director or promoter of a company, or being concerned in, or taking part (whether directly or indirectly) in the management of a company, during such period not exceeding 10 years after the date of the notice as is specified in the notice. Every notice must be published in the *Gazette*.
+
+(3) The power conferred by subsection (2) may be exercised in relation to any person who the Registrar or the FMA is satisfied was, within a period of 5 years before a notice was given to that person under subsection (4) (whether that period commenced before or after the commencement of this section), a director of, or concerned in, or a person who took part in, the management of, a company to which this section applies, unless that person satisfies the Registrar or the FMA—
+
+- (a) that the acts or omissions of that person were not wholly or partly responsible for the company being a company to which this section applies; or
+- (b) that it would not be just or equitable for the power to be exercised.
+
+(4) The Registrar or the FMA must not exercise the power conferred by subsection (2) unless—
+
+- (a) not less than 10 working days' notice of the fact that the Registrar or the FMA intends to consider the exercise of it is given to the person; and
+- (b) the Registrar or the FMA considers any representations made by the person.
+
+(5) No person to whom a notice under subsection (2) applies may be a director or promoter of a company, or be concerned or take part (whether directly or indirectly) in the management of a company.
+
+(6) Where a person to whom the Registrar or the FMA has issued a notice under subsection (2) appeals against the issue of the notice under this Act or otherwise seeks judicial review of the notice, the notice remains in full force and effect pending the determination of the appeal or review, as the case may be.
+
+(7) The Registrar or the FMA may, by notice in writing to a person to whom a notice under subsection (2) has been given,—
+
+- (a) revoke that notice; or
+- (b) exempt that person from the notice in relation to a specified company or companies.
+
+(8) The Registrar or the FMA must publish a notice under subsection (7) in the *Gazette*.
+
+(9) Every person to whom a notice under subsection (2) is given who fails to comply with the notice commits an offence and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231).
+
+<details><summary>Amendment history</summary>
+
+- Section 385AA: inserted, on 1 May 2015, by [section 55](../2014/46-companies-amendment-act-2014.md#DLM4095022) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
+
 <a id="DLM3725383"></a>
 
-#### 385A Appeals from FMA's exercise of power under section 385
+#### 385A Appeals from FMA's exercise of power under section 385 or section 385AA
 
-(1) A person who is aggrieved by the FMA's exercise of a power under [section 385](#DLM323259) may appeal to the court within 15 working days after the date that the notice is published in the *Gazette* under section 385(3), or within any further time as the court may allow.
+(1) A person who is aggrieved by the FMA's exercise of a power under [section 385](#DLM323259) or [section 385AA](#DLM6463614) may appeal to the court within 15 working days after the date that the notice is published in the *Gazette* under section 385(3), or within any further time as the court may allow.
 
 (2) On hearing the appeal, the court may approve the FMA's exercise of the power or may give any directions or make any determination in the matter that the court thinks fit.
 
@@ -13625,19 +14236,28 @@ Every such notice shall be published in the *Gazette*.
 <details><summary>Amendment history</summary>
 
 - Section 385A: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 385A heading: amended, on 1 May 2015, by [section 56(1)](../2014/46-companies-amendment-act-2014.md#DLM4095024) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 385A(1): amended, on 1 May 2015, by [section 56(2)](../2014/46-companies-amendment-act-2014.md#DLM4095024) of the Companies Amendment Act 2014 (2014 No 46).
 
 </details>
 
 <a id="DLM323262"></a>
 
-#### 386 Liability for contravening section 385
+#### 386 Liability for contravening section 385 or section 385AA
 
-A person who acts in contravention of a notice under [section 385](#DLM323259) is personally liable to—
+A person who acts in contravention of a notice under [section 385](#DLM323259) or [385AA](#DLM6463614) is personally liable to—
 
 - (a) a liquidator of the company for every unpaid debt incurred by the company; and
 - (b) a creditor of the company for a debt to that creditor incurred by the company—
 
 while that person was so acting.
+
+<details><summary>Amendment history</summary>
+
+- Section 386 heading: amended, on 1 May 2015, by [section 57(1)](../2014/46-companies-amendment-act-2014.md#DLM4095025) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 386: amended, on 1 May 2015, by [section 57(2)](../2014/46-companies-amendment-act-2014.md#DLM4095025) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
 
 <a id="DLM323263"></a>
 
@@ -13812,6 +14432,27 @@ Insolvency Rules 1986 rule 4.230 (UK)
 
 </details>
 
+<a id="DLM6461845"></a>
+
+#### 387A Service of documents on directors in legal proceedings
+
+(1) A document, including a writ, summons, notice, or order, in any legal proceedings involving a director in his or her capacity as director may be served on the director as follows:
+
+- (a) by delivery to the director; or
+- (b) by leaving it at the director's residential address (as that address is shown in the register); or
+- (c) by leaving it at the company's registered office or address for service; or
+- (d) by serving it in accordance with any directions as to service given by the court having jurisdiction in the proceedings; or
+- (e) in accordance with an agreement made with the director; or
+- (f) by serving it at an address for service given in accordance with the rules of the court having jurisdiction in the proceedings or by such means as a solicitor has, in accordance with those rules, stated that the solicitor will accept service.
+
+(2) The methods of service specified in subsection (1) are the only methods by which a document in legal proceedings may be served on a director in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 387A: inserted, on 1 May 2015, by [section 19](../2014/46-companies-amendment-act-2014.md#DLM4094977) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
+
 <a id="DLM323273"></a>
 
 #### 388 Service of other documents on companies
@@ -13820,13 +14461,36 @@ Insolvency Rules 1986 rule 4.230 (UK)
 
 - (a) by any of the methods set out in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (e) of subsection (1) of [section 387](#DLM323270); or
 - (b) by posting it to the company's registered office or address for service or delivering it to a box at a document exchange which the company is using at the time; or
-- (c) by sending it by facsimile machine to a telephone number used for the transmission of documents by facsimile at the company's registered office or address for service or its head office or principal place of business.
+- (c) by sending it by facsimile machine to a telephone number used for the transmission of documents by facsimile at the company's registered office or address for service or its head office or principal place of business; or
+- (d) by sending it by email to an electronic address used by the company.
 
 (2) Subsection (1) is subject to [section 391(3A) to (3C)](#DLM323276).
 
 <details><summary>Amendment history</summary>
 
+- Section 388(1)(c): amended, on 1 May 2015, by [section 20](../2014/46-companies-amendment-act-2014.md#DLM4094980) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 388(1)(d): inserted, on 1 May 2015, by [section 20](../2014/46-companies-amendment-act-2014.md#DLM4094980) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 388(2): inserted, on 31 August 2012, by [section 8](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443912) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
+
+</details>
+
+<a id="DLM6461849"></a>
+
+#### 388A Service of other documents on directors
+
+A document, other than a document in any legal proceedings, may be served on a director as follows:
+
+- (a) by any of the methods set out in paragraphs (a), (b), (c), and (e) of [section 387A](#DLM6461845); or
+- (b) by posting it to the director at the director's residential address (as that address is shown in the register) or delivering it to a box at a document exchange that the director is using at the time; or
+- (c) by posting it to the company's registered office or address for service or delivering it to a box at a document exchange that the company is using at the time; or
+- (d) by sending it by fax machine to a telephone number used for the transmission of documents by fax at the director's residential address (as that address is shown in the register); or
+- (e) by sending it by fax machine to a telephone number used for the transmission of documents by fax at the company's registered office or address for service or its head office or principal place of business; or
+- (f) by sending it by email to an electronic address used by the director; or
+- (g) by sending it by email to an electronic address used by the company.
+
+<details><summary>Amendment history</summary>
+
+- Section 388A: inserted, on 1 May 2015, by [section 21](../2014/46-companies-amendment-act-2014.md#DLM4094981) of the Companies Amendment Act 2014 (2014 No 46).
 
 </details>
 
@@ -13918,13 +14582,24 @@ and the documents are returned unclaimed 3 consecutive times, the liquidator nee
   - (ii) if the person refuses to accept the document, by bringing it to the attention of, and leaving it in a place accessible to, the person:
 - (b) a document posted or delivered to a document exchange is deemed to be received 5 working days, or any shorter period as the court may determine in a particular case, after it is posted or delivered:
 - (c) a document sent by facsimile machine is deemed to have been received on the working day following the day on which it was sent:
+- (ca) a document sent by email is deemed to have been received on the working day following the day on which it was sent:
 - (d) in proving service of a document by post or by delivery to a document exchange, it is sufficient to prove that—
   - (i) the document was properly addressed; and
   - (ii) all postal or delivery charges were paid; and
   - (iii) the document was posted or was delivered to the document exchange:
-- (e) in proving service of a document by facsimile machine, it is sufficient to prove that the document was properly transmitted by facsimile machine to the person concerned.
+- (e) in proving service of a document by facsimile machine, it is sufficient to prove that the document was properly transmitted by facsimile machine to the person concerned:
+- (f) in proving service of a document by email, it is sufficient to prove that—
+  - (i) the document was properly addressed; and
+  - (ii) the document was properly sent to the email address.
 
 (2) A document is not to be deemed to have been served or sent or delivered to a person if the person proves that, through no fault on the person's part, the document was not received within the time specified.
+
+<details><summary>Amendment history</summary>
+
+- Section 392(1)(ca): inserted, on 1 May 2015, by [section 22(1)](../2014/46-companies-amendment-act-2014.md#DLM4094984) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 392(1)(f): inserted, on 1 May 2015, by [section 22(2)](../2014/46-companies-amendment-act-2014.md#DLM4094984) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
 
 <a id="DLM323278"></a>
 
@@ -13979,8 +14654,12 @@ A requirement imposed by any provision of this Act that directors of a company m
   - (i) the inclusion in, or attachment to, forms of specified information or documents:
   - (ii) forms to be signed by specified persons:
 - (b) prescribing requirements, not inconsistent with this Act, with which documents delivered for registration must comply:
+- (ba) prescribing a country, State, or territory outside New Zealand as an enforcement country for the purposes of [section 10(d)](#DLM320108) if the country, State, or territory has an agreement with New Zealand that allows for the recognition and enforcement there of New Zealand judgments imposing regulatory regime criminal fines:
+- (bb) prescribing information required for the purposes of [section 12(2)(b)(iii)](#DLM320111) and paragraph (ga) of [Schedule 4](#DLM323519):
+- (bc) prescribing information required for the purposes of [section 94A(e)](#DLM6461825):
 - (c) regulating, in a manner not inconsistent with this Act, the conduct of liquidations:
 - (ca) prescribing countries, States, or territories outside New Zealand for the purposes of [section 151(2)(eb)](#DLM320690):
+- (caa) prescribing countries, States, or territories outside New Zealand for the purposes of [section 151(2)(ec)](#DLM320690):
 - (cb) prescribing requirements for the preparation of concise annual reports:
 - (cc) prescribing countries, States, or territories outside New Zealand for the purposes of [section 343A](#DLM322881):
 - (cd) prescribing classes of information or documents for the purposes of [section 343A](#DLM322881):
@@ -13990,7 +14669,11 @@ A requirement imposed by any provision of this Act that directors of a company m
 
 <details><summary>Amendment history</summary>
 
+- Section 395(1)(ba): inserted, on 1 May 2015, by [section 23](../2014/46-companies-amendment-act-2014.md#DLM4094985) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 395(1)(bb): inserted, on 1 May 2015, by [section 23](../2014/46-companies-amendment-act-2014.md#DLM4094985) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 395(1)(bc): inserted, on 1 May 2015, by [section 23](../2014/46-companies-amendment-act-2014.md#DLM4094985) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 395(1)(ca): inserted, on 22 November 2006, by [section 15(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 395(1)(caa): inserted, on 1 May 2015, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 395(1)(cb): inserted, on 22 November 2006, by [section 15(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 395(1)(cc): inserted, on 22 November 2006, by [section 15(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 395(1)(cd): inserted, on 22 November 2006, by [section 15(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
@@ -14044,7 +14727,7 @@ A requirement imposed by any provision of this Act that directors of a company m
 
 (6) In this section and section 400, **company** and **register** have the same meanings as those terms had under the Companies Act 1955 immediately before its repeal.
 
-1993 No 126 s 3
+1993 No 126 [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md)
 
 <details><summary>Amendment history</summary>
 
@@ -14468,7 +15151,9 @@ Except as provided in this schedule, the board may regulate its own procedure.
   - (vii) the total number of shares forfeited and not sold or otherwise disposed of:
   - (viii) the total number of shares purchased or otherwise acquired by the company:
   - (ix) the total number of shares redeemed by the company:
-- (g) the full names and residential addresses of the directors of the company:
+- (g) the full names, dates and places of birth, and residential addresses of the directors of the company:
+- (ga) if a director is resident in an enforcement country, the prescribed information in respect of the company or companies in that country of which the director is a director:
+- (gb) the company's ultimate holding company information:
 - (h) in respect of shares of the company that are quoted on a stock exchange, the names and addresses of, and the number of shares held by,—
   - (i) the persons holding the 10 largest numbers of shares; or
   - (ii) if there is more than 1 class of shares, the persons holding the 10 largest numbers of shares in each class:
@@ -14494,10 +15179,10 @@ Except as provided in this schedule, the board may regulate its own procedure.
   the financial statements or group financial statements of the company were required to be registered or lodged under any Act or the company was a code company within the meaning of [section 2A](107-takeovers-act-1993.md#DLM4721602) of the Takeovers Act 1993:
 
 - (ja) a statement as to whether the company at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products under a regulated offer (as defined in [section 41](../2013/69-financial-markets-conduct-act-2013.md#DLM4090971) of the Financial Markets Conduct Act 2013):
-- (jb) a statement as to whether the company at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products for which a disclosure document was required to be provided under [clause 26 of Schedule 1](../2013/69-financial-markets-conduct-act-2013.md#DLM4092435) of the Financial Markets Conduct Act 2013, and, if so, the exclusion under that schedule that the offeror relied on:
+- (jb) a statement as to whether the company at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products for which a disclosure document was required to be provided under [clause 26](../2013/69-financial-markets-conduct-act-2013.md#DLM4092435) of Schedule 1 of the Financial Markets Conduct Act 2013, and, if so, the exclusion under that schedule that the offeror relied on:
 - (jc) a statement as to whether the company at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products and has knowingly relied on an exclusion under [clause 3(2)(b) or (3)](../2013/69-financial-markets-conduct-act-2013.md#DLM4092370), [4(3)](../2013/69-financial-markets-conduct-act-2013.md#DLM4092374), [8](../2013/69-financial-markets-conduct-act-2013.md#DLM4092389), [10](../2013/69-financial-markets-conduct-act-2013.md#DLM4092398), [11](../2013/69-financial-markets-conduct-act-2013.md#DLM4092405), [12](../2013/69-financial-markets-conduct-act-2013.md#DLM4092407), [15](../2013/69-financial-markets-conduct-act-2013.md#DLM4092415), [16](../2013/69-financial-markets-conduct-act-2013.md#DLM4092417), or [19](../2013/69-financial-markets-conduct-act-2013.md#DLM4702326) of Schedule 1 of the Financial Markets Conduct Act 2013, and, if so, which of those exclusions the offeror relied on:
 - (k) in the case of a company that has passed a resolution under [section 207I](#DLM6041583) or [207J](#DLM6041584), the text and date of the resolution:
-- (ka) in the case of a company in respect of which a notice has been given under section 207K, the text and date of the notice:
+- (ka) in the case of a company in respect of which a notice has been given under [section 207K](#DLM6041585), the text and date of the notice:
 - (l) the date of the last annual meeting of the company held under this Act or, if the company avoided the need for an annual meeting by doing everything required to be done at that meeting by passing a resolution under [section 122](#DLM320619), the date on which the resolution was passed.
 - (m) *\[Repealed\]*
 
@@ -14511,6 +15196,9 @@ The information required under paragraph (i) need relate only to persons who hav
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 paragraph (g): amended, on 1 May 2015, by [section 24(1)](../2014/46-companies-amendment-act-2014.md#DLM4928822) of the Companies Amendment Act 2014 (2014 No 46).
+- Schedule 4 paragraph (ga): inserted, on 1 May 2015, by [section 24(2)](../2014/46-companies-amendment-act-2014.md#DLM4928822) of the Companies Amendment Act 2014 (2014 No 46).
+- Schedule 4 paragraph (gb): inserted, on 1 May 2015, by [section 24(2)](../2014/46-companies-amendment-act-2014.md#DLM4928822) of the Companies Amendment Act 2014 (2014 No 46).
 - Schedule 4 paragraph (h): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 4 paragraph (i): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 4 paragraph (i)(ii)(B): replaced, on 5 December 2013, by [section 12(1)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
@@ -15174,9 +15862,51 @@ This Act is the [Companies Amendment Act 2014](../2014/46-companies-amendment-ac
 
 (4) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<details><summary>Amendment history</summary>
+
+- Section 2(1): Part 2 and the remaining provisions of Part 4 brought into force, on 1 May 2015, by [clause 2(4)](../../../secondary-legislation/pco-drafted/2014/273-companies-amendment-act-2014-commencement-order-2014.md#DLM6209929) of the Companies Amendment Act 2014 Commencement Order 2014 (LI 2014/273).
+- Section 2(2): section 58 and Schedule 2 brought into force, on 1 September 2014 (relating to the insertion of new section 151(2)(eaa) and (ec) and the insertion of new section 280(1)(kaa)), by [clause 2(1)](../../../secondary-legislation/pco-drafted/2014/273-companies-amendment-act-2014-commencement-order-2014.md#DLM6209929) of the Companies Amendment Act 2014 Commencement Order 2014 (LI 2014/273).
+- Section 2(2): section 58 and Schedule 2 brought into force, on 11 September 2014 (relating to the amendment to section 63(10) and the insertion of new section 241(4)(bb) and the amendments to section 373(1) and the insertion of new section 373(2)(ia) and the amendments to section 373(4) and section 374(1) and section 374(2)(5) and (17)), by [clause 2(2)](../../../secondary-legislation/pco-drafted/2014/273-companies-amendment-act-2014-commencement-order-2014.md#DLM6209929) of the Companies Amendment Act 2014 Commencement Order 2014 (LI 2014/273).
+- Section 2(2): section 59 brought into force, on 11 September 2014, by [clause 2(3)](../../../secondary-legislation/pco-drafted/2014/273-companies-amendment-act-2014-commencement-order-2014.md#DLM6209929) of the Companies Amendment Act 2014 Commencement Order 2014 (LI 2014/273).
+
+</details>
+
 #### 3 Principal Act amended
 
 This Act amends the Companies Act 1993.
+
+## Part 2 One or more directors to live in New Zealand and other measures
+
+### Transitional provision relating to requirement for 1 or more directors to live in New Zealand, etc
+
+#### 25 Transitional provision relating to requirement for 1 or more directors to live in New Zealand, etc
+
+(1) Before the close of the 180th day after the commencement of this section, section 10(d)(i) and (ii) of the principal Act do not apply to a company incorporated before the commencement of this section.
+
+(2) A company incorporated before the commencement of this section that does not comply with the requirements in section 10(d)(i) or (ii) of the principal Act must, before the close of the 180th day after the commencement of this section, do the following in order to comply with those requirements:
+
+- (a) arrange for a director who complies with the requirements in section 10(d)(i) or (ii) of the principal Act; and
+- (b) in the manner required by the Registrar, notify the Registrar of the following:
+  - (i) that a director complies with the requirements in section 10(d)(i) or (ii) of the principal Act; and
+  - (ii) the information required under section 12(2)(b)(i) to (iii) in relation to that director.
+
+(3) If a company fails to comply with subsection (2), the company does not comply with section 10 of the principal Act (*see* section 318(1)(aaa) of the principal Act).
+
+### Transitional provision relating to directors' date and place of birth information and company's ultimate holding company information
+
+#### 26 Transitional provision relating to directors' date and place of birth information and company's ultimate holding company information
+
+(1) A company incorporated before the commencement of this section must provide the Registrar with the following information (at the time and in the manner required by the Registrar):
+
+- (a) the date and place of birth of each director; and
+- (b) the company's ultimate holding company information.
+
+(2) If a company fails to comply with subsection (1),—
+
+- (a) the company commits an offence and is liable on conviction to the penalty set out in section 373(2) of the principal Act; and
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in section 374(2) of the principal Act.
+
+(3) Sections 373(2), 374(2), and 375 to 380 of the principal Act apply as if this section were a section of the principal Act.
 
 ## Part 3 Arrangements and amalgamations of code companies
 
