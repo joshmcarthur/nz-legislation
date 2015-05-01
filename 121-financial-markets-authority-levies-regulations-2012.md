@@ -10,9 +10,9 @@ gazetted: "2012-06-07"
 
 # Financial Markets Authority (Levies) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/121/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/121/en/2015-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 May 2015
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -89,6 +89,8 @@ In these regulations, unless the context otherwise requires,—
 
 **licensed market operator** has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
+**licensed NBDT** has the same meaning as in [section 4(1)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918922)of the Non-bank Deposit Takers Act 2013
+
 **listed issuer** has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **managed investment product** has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
@@ -97,8 +99,6 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013; and
 - (b) includes a reference to a manager as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
-
-**NBDT** has the same meaning as in [section 4(1)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918922) of the Non-bank Deposit Takers Act 2013
 
 **overseas company** has the same meaning as in [section 5(1)](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
@@ -140,10 +140,11 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **guaranteeing subsidiary**: inserted, on 1 December 2014, by [regulation 4(6)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Regulation 3 **levies table**: amended, on 1 April 2014, by [regulation 4(2)](../2014/49-financial-markets-authority-levies-amendment-regulations-2014.md#DLM5942608) of the Financial Markets Authority (Levies) Amendment Regulations 2014 (LI 2014/49).
 - Regulation 3 **licensed market operator**: inserted, on 1 December 2014, by [regulation 4(6)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
+- Regulation 3 **licensed NBDT**: inserted, on 1 May 2015, by [regulation 13(2)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288755) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Regulation 3 **listed issuer**: inserted, on 1 December 2014, by [regulation 4(6)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Regulation 3 **managed investment product**: inserted, on 1 December 2014, by [regulation 4(6)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Regulation 3 **manager**: replaced, on 1 December 2014, by [regulation 4(2)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Regulation 3 **NBDT**: inserted, on 1 December 2014, by [regulation 4(6)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
+- Regulation 3 **NBDT**: revoked, on 1 May 2015, by [regulation 13(1)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288755) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Regulation 3 **overseas company**: replaced, on 1 April 2014, by [regulation 4(3)](../2014/49-financial-markets-authority-levies-amendment-regulations-2014.md#DLM5942608) of the Financial Markets Authority (Levies) Amendment Regulations 2014 (LI 2014/49).
 - Regulation 3 **registered bank**: inserted, on 1 December 2014, by [regulation 4(6)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Regulation 3 **registered scheme**: inserted, on 1 December 2014, by [regulation 4(6)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
@@ -160,18 +161,18 @@ In these regulations, unless the context otherwise requires,—
 (1) In these regulations, **total assets**,—
 
 - (a) in relation to a registered bank in class 2, means the total assets of the banking group of the bank as reported in the bank's most recent disclosure statement published for the purpose of [section 81](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200387) of the Reserve Bank of New Zealand Act 1989; and
-- (b) in relation to an NBDT in class 2, means the total assets of the NBDT and its guaranteeing subsidiaries (if any) as reported in the most recent audited financial statements (which may be interim financial statements), prepared in accordance with GAAP, for the NBDT and its guaranteeing subsidiaries (if any).
+- (b) in relation to a licensed NBDT in class 2, means the total assets of the licensed NBDT and its guaranteeing subsidiaries (if any) as reported in the most recent audited financial statements (which may be interim financial statements), prepared in accordance with GAAP, for the licensed NBDT and its guaranteeing subsidiaries (if any).
 
-(2) If the NBDT is an overseas company, the financial statements referred to in subclause (1)(b) must be financial statements for the NBDT’s New Zealand business prepared, in accordance with GAAP, as if the NBDT and its guaranteeing subsidiaries (if any) were companies formed and registered in New Zealand.
+(2) If the licensed NBDT is an overseas company, the financial statements referred to in subclause (1)(b) must be financial statements for the licensed NBDT’s New Zealand business prepared, in accordance with GAAP, as if the licensed NBDT and its guaranteeing subsidiaries (if any) were companies formed and registered in New Zealand.
 
 (3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4(1)(b): amended, on 1 December 2014, by [regulation 5(1)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288745) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Regulation 4(1)(b): amended, on 1 December 2014, by [regulation 5(2)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288745) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Regulation 4(2): amended, on 1 December 2014, by [regulation 5(2)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288745) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Regulation 4(2): amended, on 1 December 2014, by [regulation 5(3)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288745) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
+- Regulation 4(1)(b): amended, on 1 May 2015, by [regulation 14(1)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288759) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
+- Regulation 4(1)(b): amended, on 1 May 2015, by [regulation 14(2)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288759) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
+- Regulation 4(2): amended, on 1 May 2015, by [regulation 14(2)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288759) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
+- Regulation 4(2): amended, on 1 May 2015, by [regulation 14(3)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288759) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Regulation 4(3): revoked, on 1 December 2014, by [regulation 5(4)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288745) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 
 </details>
@@ -288,26 +289,13 @@ In these regulations, unless the context otherwise requires,—
 
 #### 10 Certain persons in class 2 exempted from paying levy
 
-A person in class 2 is not required to pay the levy for that class if, at the time of the leviable event, the person is exempted from compliance with 1 or more provisions of the [Non-bank Deposit Takers Act 2013](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) under any of the following:
-
-- (a) [Deposit Takers (Banks’ Regulatory Capital) Exemption Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/70-deposit-takers-banks-regulatory-capital-exemption-notice-2014.md):
-- (b) [Deposit Takers (Charities) Exemption Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/64-deposit-takers-charities-exemption-notice-2014.md):
-- (c) [Deposit Takers (Funding Conduits) Exemption Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md):
-- (d) [Deposit Takers (Payment Facility Providers) Exemption Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/307-deposit-takers-payment-facility-providers-exemption-notice-2009.md):
-- (e) Deposit Takers (Propertyfinance Securities Limited) Exemption Notice 2014:
-- (f) [Deposit Takers (Public Trust) Exemption Notice (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/443-deposit-takers-public-trust-exemption-notice-no-2-2010.md).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 10: amended, on 1 December 2014, by [regulation 9(1)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288749) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Regulation 10(a): replaced, on 1 December 2014, by [regulation 9(2)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288749) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Regulation 10(b): replaced, on 1 December 2014, by [regulation 9(2)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288749) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Regulation 10(c): replaced, on 1 December 2014, by [regulation 9(2)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288749) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Regulation 10(d): replaced, on 1 December 2014, by [regulation 9(2)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288749) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Regulation 10(e): replaced, on 1 December 2014, by [regulation 9(2)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288749) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Regulation 10(f): replaced, on 1 December 2014, by [regulation 9(2)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288749) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
+- Regulation 10: revoked, on 1 May 2015, by [regulation 15](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288760) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM4491359"></a>
 
@@ -447,7 +435,7 @@ In [clause 2](#DLM6077631), **amendment regulations** means the [Financial Marke
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 |  | Persons that, on or after 1 August 2012, apply under [section 15](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109513) of the FSP Act to be a registered FSP |  | Making the application |  | Registrar of Financial Service Providers |  | $350 |
 |  |  |  |  |  |  |  |  |  |
-| 2 |  | Registered FSPs that are registered banks or NBDTs (but *see* [regulation 10](#DLM4491358)) |  | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act |  | Registrar of Financial Service Providers |  | If the person's total assets—<br>- (a) exceed $50 billion, $350,000; or |
+| 2 |  | Registered FSPs that are registered banks or licensed NBDTs |  | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act |  | Registrar of Financial Service Providers |  | If the person's total assets—<br>- (a) exceed $50 billion, $350,000; or |
 |  |  |  |  | - (b) exceed $10 billion but do not exceed $50 billion, $80,000; or |  |  |  |  |
 |  |  |  |  |  |  |  | - (c) exceed $2 billion but do not exceed $10 billion, $25,000; or |  |
 |  |  |  |  |  |  |  |  | - (d) exceed $1 billion but do not exceed $2 billion, $15,000; or |
@@ -463,11 +451,6 @@ In [clause 2](#DLM6077631), **amendment regulations** means the [Financial Marke
 |  |  |  |  | - (b) exceed $1 billion but do not exceed $5 billion, $60,000; or |  |  |  |  |
 |  |  |  |  |  |  | - (c) exceed $100 million but do not exceed $1 billion, $20,000; or |  |  |
 |  |  |  |  |  |  |  | - (d) do not exceed $100 million, $5,000 |  |
-|  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |
 | 5 |  | Registered FSPs that are managers or superannuation trustees in respect of securities (but *see* [regulation 9](#DLM4491357)) |  | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act |  | Registrar of Financial Service Providers |  | If the person's total managed assets—<br>- (a) exceed $2 billion, $100,000; or |
 |  |  |  |  | - (b) exceed $1 billion but do not exceed $2 billion, $80,000; or |  |  |  |  |
@@ -504,6 +487,7 @@ In [clause 2](#DLM6077631), **amendment regulations** means the [Financial Marke
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 item relating to class 2: amended, on 1 May 2015, by [regulation 16](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288761) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Schedule 2 item relating to class 2: amended, on 1 December 2014, by [regulation 12(1)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288753) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Schedule 2 item relating to class 4: amended, on 1 December 2014, by [regulation 12(2)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288753) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Schedule 2 item relating to class 5: amended, on 1 December 2014, by [regulation 12(3)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288753) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
