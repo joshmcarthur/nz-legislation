@@ -9,11 +9,19 @@ assent: "2014-06-30"
 
 # Vulnerable Children Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2015-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 May 2015
 
 **Assent:** 30 June 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Social Development and the Ministry of Education.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -723,11 +731,11 @@ A person whose application for an exemption has been declined, and a person whos
 
 (3) In [section 7(a)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156464), replace “or the Resource Management Act 1991” with “the Resource Management Act 1991, or Part 3 of the Vulnerable Children Act 2014”.
 
-2016-06-30
+OIC LI 2015/107 2015-07-01
 
 [Crown Organisations (Criminal Liability) Act 2002](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156440)
 
-could be brought into force earlier by OIC, see section 2(2) and (3)
+Part 3 brought into force on 1 July 2015. See section 2(2) and (3)
 
 <a id="DLM5501731"></a>
 
@@ -737,11 +745,11 @@ could be brought into force earlier by OIC, see section 2(2) and (3)
 
 (2) In [section 4(4)](../2002/9-sentencing-act-2002.md#DLM135350), replace “or the Resource Management Act 1991,” with “the Resource Management Act 1991, or Part 3 of the Vulnerable Children Act 2014,”.
 
-2016-06-30
+OIC LI 2015/107 2015-07-01
 
 [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341)
 
-could be brought into force earlier by OIC, see section 2(2) and (3)
+Part 3 brought into force on 1 July 2015. See section 2(2) and (3)
 
 <a id="DLM5501732"></a>
 
@@ -751,11 +759,11 @@ could be brought into force earlier by OIC, see section 2(2) and (3)
 
 (2) In [section 6(1)](../2004/36-criminal-records-clean-slate-act-2004.md#DLM280898), after “The clean slate scheme applies”, insert “(except as provided in section 31(3) of the Vulnerable Children Act 2014)”.
 
-2016-06-30
+OIC LI 2015/107 2015-07-01
 
 [Criminal Records (Clean Slate) Act 2004](../2004/36-criminal-records-clean-slate-act-2004.md#DLM280839)
 
-could be brought into force earlier by OIC, see section 2(2) and (3)
+Part 3 brought into force on 1 July 2015. See section 2(2) and (3)
 
 <a id="DLM6006325"></a>
 
@@ -824,6 +832,7 @@ The following are regulated services for the purposes of [Part 3](#DLM6157401):
 - (1) An offence against any of the following sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) is a specified offence for the purpose of [Part 3](#DLM6157401):
   - (1) [section 98](../1961/43-crimes-act-1961.md#DLM328579) (dealing in slaves):
   - (2) [section 98AA](../1961/43-crimes-act-1961.md#DLM328588) (dealing in people under 18 for sexual exploitation):
+  - (2A) [section 124A](../1961/43-crimes-act-1961.md#DLM6469003) (indecent communication with young person under 16):
   - (3) [section 128B](../1961/43-crimes-act-1961.md#DLM329064) (sexual violation):
   - (4) [section 129](../1961/43-crimes-act-1961.md#DLM329070) (attempted sexual violation and assault with intent to commit sexual violation):
   - (5) [section 129A](../1961/43-crimes-act-1961.md#DLM329075) (sexual conduct with consent induced by certain threats):
@@ -861,6 +870,13 @@ The following are regulated services for the purposes of [Part 3](#DLM6157401):
   - (37) [section 208](../1961/43-crimes-act-1961.md#DLM329771) (abduction for purposes of marriage or sexual connection):
   - (38) [section 209](../1961/43-crimes-act-1961.md#DLM329775) (kidnapping):
   - (39) [section 210](../1961/43-crimes-act-1961.md#DLM329781) (abduction of young person under 16).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1(2A): inserted, on 7 May 2015, by [section 4](../2015/46-vulnerable-children-childrens-worker-safety-checkingindecency-offence-amendment.md#DLM6433603) of the Vulnerable Children (Children’s Worker Safety Checking—Indecency Offence) Amendment Act 2015 (2015 No 46).
+
+</details>
+
 - (2) An offence that is equivalent to an offence against any section of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) referred to in clause 1, but that was committed against a provision of the Crimes Act 1961 that has been repealed, is a specified offence.
 - (3) An attempt to commit any offence referred to in clause 1 or 2, where the offence is not itself specified as an attempt and the provision does not itself provide that the offence may be completed on an attempt, is a specified offence.
 - (4) A conspiracy to commit any offence referred to in clause 1 or 2 is a specified offence.
@@ -870,20 +886,20 @@ The following are regulated services for the purposes of [Part 3](#DLM6157401):
   - (c) [section 131A](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314171) (offences relating to possession of objectionable publications, involving knowledge).
 - (6) An offence against [section 209(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 is a specified offence for the purpose of [Part 3](#DLM6157401).
 
-**Legislative history**
+**Reprints notes**
 
-2013-09-02 Introduction (Bill 150–1)
+### 1 General
 
-2013-09-17 First reading and referral to Social Services Committee
+This is a reprint of the Vulnerable Children Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2014-03-25 Reported from Social Services Committee (Bill 150–2)
+### 2 Legal status
 
-2014-04-15 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2014-06-17 Committee of the whole House
+### 3 Editorial and format changes
 
-2014-06-19 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2014-06-30 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Social Development and the Ministry of Education.
+[Vulnerable Children (Children’s Worker Safety Checking—Indecency Offence) Amendment Act 2015](../2015/46-vulnerable-children-childrens-worker-safety-checkingindecency-offence-amendment.md#DLM6433604) (2015 No 46)
