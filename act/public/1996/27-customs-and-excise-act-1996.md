@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2015-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2014
+**Version as at:** 7 May 2015
 
 **Assent:** 4 June 1996
 
@@ -5489,7 +5489,7 @@ may stop the vehicle and search it and may detain the vehicle for such period as
 
 - (a) a person who, as an employee of an airline or shipping company, manages or carries out the receipt, handling, custody, or dispatch of international cargo or domestic cargo by that airline or shipping company:
 - (b) a person employed by the licensee of a Customs controlled area licensed for—
-  - (i) the temporary holding of imported goods for the purposes of the examination of those goods under [section 151](#DLM379218) (including the holding of the goods while they are awaiting examination); or
+  - (i) the temporary holding of imported goods for the purposes of the examination of those goods under [section 151](#DLM379218)(including the holding of the goods while they are awaiting examination); or
   - (ii) the processing of craft arriving in or departing from New Zealand or the loading or unloading of goods onto or from such craft:
 - (c) a person (not being a person described in paragraph (a) or (b)) who is in a Customs controlled area licensed for a purpose described in paragraph (b)(i) or (ii).
 
@@ -7003,7 +7003,7 @@ to authenticate a transmission of information to the JBMS commits an offence.
 
 #### 186 Failure to produce evidence of identity, entitlement to travel, or other matters
 
-(1) Every person commits an offence who fails without reasonable excuse to comply with a demand made under [section 147](#DLM378967) or [section 147A](#DLM378969).
+(1) Every person commits an offence who fails without reasonable excuse to comply with a demand made under [section 147](#DLM378967)or [section 147A](#DLM378969).
 
 (2) Every person who commits an offence against this section is liable on conviction to a fine not exceeding $1,000.
 
@@ -7721,10 +7721,16 @@ For the purposes of this Act,—
 
 (5) Every person who commits an offence against subsection (1A) is liable on conviction,—
 
-- (a) in the case of an individual, to imprisonment for a term not exceeding 5 years; or
+- (a) in the case of an individual, to imprisonment for a term not exceeding 10 years; or
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
 
-(6) [Section 132A](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314174) of the Films, Videos, and Publications Classification Act 1993 (which specifies an aggravating factor to be taken into account in sentencing, etc, for certain publications offences) applies to an offence against subsection (1A) of this section, and an offence of that kind is also a **relevant offence** as defined in [section 145A(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314196) of that Act (which relates to extraterritorial jurisdiction).
+(6) By way of explanation, an offence against subsection (1A) can be affected by, and operate with, related provisions of the [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894), because an offence of that kind—
+
+- (a) is an offence to which [section 132A](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314174) of that Act (which specifies an aggravating factor to be taken into account in sentencing, etc, for certain publications offences) applies; and
+- (b) is a specified publications offence for the purposes of [section 132B](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM6469210) of that Act (which specifies a presumption of imprisonment for repeat offenders) if—
+  - (i) it is committed before or after the commencement of [section 132B](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM6469210) of that Act; and
+  - (ii) the publication that was the subject of the offence is objectionable (within the meaning of that Act) because it does (to any extent) any or all of the things specified in [section 132A(2)(a) to (c)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314174) of that Act; and
+- (c) is a **relevant offence** as defined in [section 145A(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314196) of that Act (which relates to extraterritorial jurisdiction).
 
 1966 No 19 ss 48(7), (8), 70(6)
 
@@ -7743,7 +7749,8 @@ For the purposes of this Act,—
 - Section 209(4A): inserted, on 6 March 2007, by [section 20(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 209(5): added, on 22 February 2005, by [section 42(5)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 209(6): added, on 22 February 2005, by [section 42(5)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 209(5)(a): amended, on 7 May 2015, by [section 4(1)](../../../secondary-legislation/pco-drafted/2015/43-land-transport-management-road-tolling-scheme-for-tauranga-eastern-link-order.md#DLM6393914) of the Customs and Excise (Objectionable Publications) Amendment Act 2015 (2015 No 43).
+- Section 209(6): replaced, on 7 May 2015, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/43-customs-and-excise-objectionable-publications-amendment-act-2015.md) of the Customs and Excise (Objectionable Publications) Amendment Act 2015 (2015 No 43).
 
 </details>
 
@@ -8155,7 +8162,7 @@ This Part shall apply to all forfeitures that arise under this Act.
 - (b) goods dealt with in contravention of [section 41](#DLM378413), [43](#DLM378416), [46](#DLM378421), or [47](#DLM378422):
 - (c) dutiable or prohibited goods found in the possession of any person who, when questioned under [section 145](#DLM378960) or [section 146](#DLM378965), denied or failed to disclose the possession of those goods:
 - (d) dutiable or prohibited goods found in the course of a search under [section 144](#DLM378956) or seized under [section 149C(1)](#DLM379211) or section 149C(1A)(b):
-- (da) dangerous items seized under [section 149C(1A)(a)](#DLM379211) or [section 149C(1)(b)](#DLM379211):
+- (da) dangerous items seized under [section 149C(1A)(a)](#DLM379211)or [section 149C(1)(b)](#DLM379211):
 - (e) goods in respect of which an erroneous statement, declaration, certificate, or claim as to the country of which the goods are the produce or manufacture has been made or produced to any Customs officer:
 - (f) dutiable or prohibited goods found on or in any craft, bulk cargo container, or pallet or a similar device that is unlawfully in any place:
 - (g) dutiable or prohibited goods found on or in any craft, bulk cargo container, or pallet or a similar device after arrival in any Customs place from a point outside New Zealand, not being goods specified or referred to in the inward report or baggage belonging to the crew or passengers, and not being accounted for to the satisfaction of a Customs officer:
@@ -12514,6 +12521,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Customs and Excise (Objectionable Publications) Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/43-customs-and-excise-objectionable-publications-amendment-act-2015.md) (2015 No 43)
 
 [Customs and Excise Amendment Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/72-customs-and-excise-amendment-act-2014.md) (2014 No 72)
 
