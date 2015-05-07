@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2015-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 7 May 2015
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -4430,7 +4430,7 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 - (a) each employer must pay a Work Account levy on all earnings paid by the employer up to the specified maximum; but
 - (b) each employer may apply in writing to the Corporation for a pro rata refund of the excess levy paid, to be calculated according to the following formula:
 
-  ![Image](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2005_045_bdy_pt.1_s.32_gph.38_v1.jpg)
+  ![This graphic contains a formula](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2005_045_bdy_pt.1_s.32_gph.38_v1.jpg)
 
   where—
 
@@ -7164,7 +7164,7 @@ In making a determination under [section 296](#DLM103430), the District Court mu
 
 (3) The amount that the Corporation may recover is—
 
-![Image](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2001_049_bdy_pt.9_sg.194_s.298_ss.3_eqn.195_gph.386_v1.jpg)
+![This graphic contains a formula](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2001_049_bdy_pt.9_sg.194_s.298_ss.3_eqn.195_gph.386_v1.jpg)
 
 where—
 
@@ -10002,7 +10002,10 @@ If the Corporation is determining earnings under this Part in relation to a self
 
 (1) This subclause applies to each of the 4 weeks after the first week of incapacity. The claimant's weekly earnings for each of the 4 weeks are calculated using the following formula:
 
-![Image](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2005_045_end_sch.1_parag.7_gph.39_v1.jpg)
+|  |
+| --- |
+| a |
+| b |
 
 where—
 
@@ -10011,7 +10014,10 @@ where—
 
 (2) This subclause applies to any weekly period of incapacity after the 4 weeks described in subclause (1). The claimant's weekly earnings for any such weekly period are calculated using the following formula:
 
-![Image](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2005_045_end_sch.1_parag.7_gph.39_v1.jpg)
+|  |
+| --- |
+| a |
+| b |
 
 where—
 
@@ -10142,7 +10148,10 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 - (a) for claimants who first commenced receiving earnings as self-employed persons in the tax year in which the incapacity commenced, the amount calculated using the following formula:
 
-  ![Image](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2005_045_end_sch.1_parag.7_gph.39_v1.jpg)
+  |  |
+  | --- |
+  | a |
+  | b |
 
   where—
 
@@ -10150,7 +10159,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
   - (b) is the number of full or part weeks during which the claimant earned those earnings as an employee:
 - (b) for claimants for whom the relevant year was the first year during which they received earnings as a self-employed person, the amount calculated using the following formula:
 
-  ![Image](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2005_045_end_sch.1_parag.7_gph.40_v1.jpg)
+  ![This graphic contains a formula](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2005_045_end_sch.1_parag.7_gph.40_v1.jpg)
 
   where—
 
@@ -10159,7 +10168,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
   - (c) is the combined number of full or part weeks during which the claimant earned those earnings as an employee and the number of weeks that the Corporation considers fairly and reasonably represents the number of weeks or part weeks during which the claimant earned those earnings as a self-employed person in the relevant year, up to a combined maximum of 52 weeks or the total number of weeks in the claimant's relevant year if the relevant year is more than 52 weeks:
 - (c) for all other claimants, the amount calculated using the following formula:
 
-  ![Image](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2005_045_end_sch.1_parag.7_gph.41_v1.jpg)
+  ![This graphic contains a formula](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2005_045_end_sch.1_parag.7_gph.41_v1.jpg)
 
   where—
 
@@ -10227,7 +10236,10 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 - (a) for claimants who first commenced receiving earnings as a shareholder-employee in the tax year in which the incapacity commenced, the amount calculated using the following formula:
 
-  ![Image](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2005_045_end_sch.1_parag.7_gph.42_v1.jpg)
+  |  |
+  | --- |
+  | a |
+  | b |
 
   where—
 
@@ -10235,7 +10247,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
   - (b) is the number of full or part weeks during which the claimant earned those earnings as an employee:
 - (b) for claimants for whom the relevant year was the first year during which they received earnings as a shareholder-employee, the amount calculated using the following formula:
 
-  ![Image](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2005_045_end_sch.1_parag.7_gph.43_v1.jpg)
+  ![This graphic contains a formula](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2005_045_end_sch.1_parag.7_gph.43_v1.jpg)
 
   where—
 
@@ -10244,7 +10256,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
   - (c) is the combined number of full or part weeks during which the claimant earned those earnings as an employee and the number of weeks that the Corporation considers fairly and reasonably represents the number of weeks or part weeks during which the claimant earned those earnings as a shareholder-employee in the relevant year, up to a combined maximum of 52 weeks or the total number of weeks in the claimant's relevant year if the relevant year is more than 52 weeks:
 - (c) for all other claimants, the amount calculated using the following formula:
 
-  ![Image](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2005_045_end_sch.1_parag.7_gph.44_v1.jpg)
+  ![This graphic contains a formula](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2005_045_end_sch.1_parag.7_gph.44_v1.jpg)
 
   where—
 
@@ -11450,6 +11462,7 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 
 | **Section** |  |
 | --- | --- |
+| [124A](../1961/43-crimes-act-1961.md#DLM6469003) | Indecent communication with young person under 16 |
 | [128B(1)](../1961/43-crimes-act-1961.md#DLM329064) | Sexual violation |
 | [129(1)](../1961/43-crimes-act-1961.md#DLM329070) | Attempted sexual violation |
 | [129(2)](../1961/43-crimes-act-1961.md#DLM329070) | Assault with intent to commit sexual violation |
@@ -11459,6 +11472,7 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 | [131(1)](../1961/43-crimes-act-1961.md#DLM329085) | Sexual connection with dependent family member |
 | [131(2)](../1961/43-crimes-act-1961.md#DLM329085) | Attempted sexual connection with dependent family member |
 | [131(3)](../1961/43-crimes-act-1961.md#DLM329085) | Indecent act with dependent family member |
+| [131B](../1961/43-crimes-act-1961.md#DLM329200) | Meeting young person following sexual grooming, etc |
 | [132(1)](../1961/43-crimes-act-1961.md#DLM329203) | Sexual connection with child under 12 |
 | [132(2)](../1961/43-crimes-act-1961.md#DLM329203) | Attempted sexual connection with child under 12 |
 | [132(3)](../1961/43-crimes-act-1961.md#DLM329203) | Indecent act on child under 12 |
@@ -11477,6 +11491,8 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 7 May 2015, by [section 4(1)](../2015/45-accident-compensation-cover-for-mental-injuryindecency-offences-amendment-act.md#DLM6433507) of the Accident Compensation (Cover for Mental Injury—Indecency Offences) Amendment Act 2015 (2015 No 45).
+- Schedule 3: amended, on 7 May 2015, by [section 4(2)](../2015/45-accident-compensation-cover-for-mental-injuryindecency-offences-amendment-act.md#DLM6433507) of the Accident Compensation (Cover for Mental Injury—Indecency Offences) Amendment Act 2015 (2015 No 45).
 - Schedule 3: amended, on 20 May 2005, by [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) of the Crimes Amendment Act 2005 (2005 No 41).
 
 </details>
@@ -12553,8 +12569,6 @@ see section 2
 > - (f) defining a type or types of treatment provider for the purposes of this Act:
 > - (fa) defining a health occupational group or part of a health occupational group for the purposes of this Act:
 
-.
-
 (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) At any time before the commencement of subsection (1), the Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations for 1 or more of the following purposes:
@@ -12828,6 +12842,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Accident Compensation (Cover for Mental Injury—Indecency Offences) Amendment Act 2015](../2015/45-accident-compensation-cover-for-mental-injuryindecency-offences-amendment-act.md#DLM6433510) (2015 No 45)
 
 [Accident Compensation Amendment Act (No 2) 2013](../2013/105-accident-compensation-amendment-act-no-2-2013.md#DLM4607200) (2013 No 105)
 
