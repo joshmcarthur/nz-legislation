@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Films, Videos, and Publications Classification Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2015-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 7 May 2015
 
 **Assent:** 26 August 1993
 
@@ -2778,7 +2778,7 @@ not only in a physical form but also by means of the electronic transmission (wh
 
 (2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
-- (a) in the case of an individual, to imprisonment for a term not exceeding 10 years:
+- (a) in the case of an individual, to imprisonment for a term not exceeding 14 years:
 - (b) in the case of a body corporate, to a fine not exceeding $200,000.
 
 1963 No 22 s 22(1)(a), (2); 1987 No 85 s 52(1)(a), (2)
@@ -2787,6 +2787,7 @@ not only in a physical form but also by means of the electronic transmission (wh
 
 - Section 124(2): substituted, on 22 February 2005, by [section 27](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333712) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 124(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 124(2)(a): amended, on 7 May 2015, by [section 4](../2015/42-films-videos-and-publications-classification-objectionable-publications.md#DLM5219219) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
 
 </details>
 
@@ -2962,12 +2963,20 @@ Nothing in [section 123](#DLM314143) or [section 124](#DLM314148) applies to the
 
 #### 131 Offence to possess objectionable publication
 
-(1) Subject to subsections (4) and (5), every person commits an offence against this Act who, without lawful authority or excuse, has in that person's possession an objectionable publication.
+(1) Every person commits an offence against this Act who, without lawful authority or excuse, has in that person's possession an objectionable publication.
+
+(1A) Subsection (1) is subject to subsections (4) and (5).
 
 (2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding,—
 
 - (a) in the case of an individual, $2,000:
 - (b) in the case of a body corporate, $5,000.
+
+(2A) A person can have an electronic publication in that person's possession for the purposes of subsection (1) even though that person's actual or potential physical custody or control of the publication is not, or does not include, that person intentionally or knowingly using a computer or other electronic device to save the publication (or a copy of it).
+
+(2B) **Electronic publication**, in subsection (2A), means a thing that is a publication under paragraph (d) of the definition of publication in [section 2](#DLM313301).
+
+(2C) Subsection (2A) is for the avoidance of doubt, and does not limit subsection (1).
 
 (3) It shall be no defence to a charge under subsection (1) that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was objectionable.
 
@@ -3001,7 +3010,12 @@ Nothing in [section 123](#DLM314143) or [section 124](#DLM314148) applies to the
 
 <details><summary>Amendment history</summary>
 
+- Section 131(1): amended, on 7 May 2015, by [section 5(1)](../2015/42-films-videos-and-publications-classification-objectionable-publications.md#DLM5219220) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
+- Section 131(1A): inserted, on 7 May 2015, by [section 5(2)](../2015/42-films-videos-and-publications-classification-objectionable-publications.md#DLM5219220) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
 - Section 131(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 131(2A): inserted, on 7 May 2015, by [section 5(3)](../2015/42-films-videos-and-publications-classification-objectionable-publications.md#DLM5219220) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
+- Section 131(2B): inserted, on 7 May 2015, by [section 5(3)](../2015/42-films-videos-and-publications-classification-objectionable-publications.md#DLM5219220) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
+- Section 131(2C): inserted, on 7 May 2015, by [section 5(3)](../2015/42-films-videos-and-publications-classification-objectionable-publications.md#DLM5219220) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
 - Section 131(4)(h): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 131(4)(j): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 131(4)(k): amended, on 1 February 2011, by [section 18](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430033) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
@@ -3019,13 +3033,14 @@ Nothing in [section 123](#DLM314143) or [section 124](#DLM314148) applies to the
 
 (2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
-- (a) in the case of an individual, to imprisonment for a term not exceeding 5 years or to a fine not exceeding $50,000:
+- (a) in the case of an individual, to imprisonment for a term not exceeding 10 years or to a fine not exceeding $50,000:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 131A: inserted, on 22 February 2005, by [section 31(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333718) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 131A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 131A(2)(a): amended, on 7 May 2015, by [section 6](../2015/42-films-videos-and-publications-classification-objectionable-publications.md#DLM5219222) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
 
 </details>
 
@@ -3068,6 +3083,38 @@ A person may be convicted of exhibiting an objectionable publication if what is 
 
 </details>
 
+<a id="DLM6469210"></a>
+
+#### 132B Presumption of imprisonment for repeat offenders
+
+(1) This section applies only to an offender who—
+
+- (a) has been convicted of and is to be sentenced in respect of a specified publications offence committed after the commencement of this section (the **repeat offence**); and
+- (b) before the repeat offence was committed and the conviction for it was entered, had both committed and been convicted of 1 or more specified publications offences committed before or after that commencement.
+
+(2) An offence is a specified publications offence for the purposes of subsection (1) only if—
+
+- (a) the offence is one against a provision specified in [section 132A(1)(a) to (e)](#DLM314174); and
+- (b) the publication that was the subject of the offence does (to any extent) any or all of the things specified in [section 132A(2)(a) to (c)](#DLM314174).
+
+(3) In deciding for the purposes of subsection (2)(b) whether a publication is objectionable because it does (to any extent) any or all of the things specified in [section 132A(2)(a) to (c)](#DLM314174), the court must have regard,—
+
+- (a) if there is a subsisting decision of the Classification Office, or of the Board, to the reasons for the decision given by the Classification Office, under [section 38](#DLM313479), or by the Board, under [section 55](#DLM313812); and
+- (b) if the publication has been referred to the Classification Office under [section 29(1)](#DLM313463) or [section 41(3)](#DLM313484), to the report provided by the Classification Office to the court under [section 30](#DLM313464).
+
+(4) The offender must be sentenced for the repeat offence to a sentence of imprisonment (within the meaning of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341)) unless the court considers that the offender should not be so sentenced, having regard to—
+
+- (a) the particular circumstances of the repeat offence; and
+- (b) the particular circumstances of the offender (including, without limitation, his or her age if he or she is under 20 years of age).
+
+(5) This section overrides, as they apply to the repeat offence, all inconsistent provisions in the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341).
+
+<details><summary>Amendment history</summary>
+
+- Section 132B: inserted, on 7 May 2015, by [section 7](../2015/42-films-videos-and-publications-classification-objectionable-publications.md#DLM5219223) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
+
+</details>
+
 ### Miscellaneous offences
 
 <a id="DLM314177"></a>
@@ -3076,7 +3123,7 @@ A person may be convicted of exhibiting an objectionable publication if what is 
 
 Every person commits an offence and is liable on conviction to a fine not exceeding,—
 
-- (a) in the case of a individual, $3,000; or
+- (a) in the case of an individual, $3,000; or
 - (b) in the case of a body corporate, $10,000,—
 
 who acts in contravention of, or fails to comply with, [section 37(5)](#DLM313477) or section 37(6) or [section 49(3)](#DLM313805) or [section 67(3)](#DLM313828).
@@ -3232,23 +3279,18 @@ Notwithstanding anything in any contract, whether entered into before or after t
 
 <a id="DLM314193"></a>
 
-#### 144 Leave of Attorney-General to prosecute
+#### 144 Attorney-General's consent required for private prosecutions of certain publications offences
 
-(1) No prosecution for an offence against any of [sections 123 to 129](#DLM314143) or against [section 131](#DLM314163) or [section 131A](#DLM314171) or [section 133](#DLM314177) shall be commenced except with the leave of the Attorney-General.
+No private prosecution (as defined in [section 5](../2011/81-criminal-procedure-act-2011.md#DLM3359970) of the Criminal Procedure Act 2011) for an offence against all or any of the provisions of the following sections can be commenced without the Attorney-General's consent:
 
-(2) The Attorney-General may delegate the powers of the Attorney-General under subsection (1) to the Commissioner of Police in respect of offences concerning any particular class of publications.
-
-(3) The Commissioner of Police, in purporting to act under any delegation under subsection (2), shall, in the absence of proof to the contrary, be presumed to be acting within the terms of the delegation.
-
-(4) Any such delegation may be at any time revoked by the Attorney-General, in whole or in part, but that revocation shall not affect in any way anything done under the delegated authority.
-
-(5) No such delegation shall prevent the exercise by the Attorney-General of any power under subsection (1).
-
-1963 No 22 s 29; 1987 No 85 s 62
+- (a) [sections 123 to 129](#DLM314143) (offences involving objectionable or restricted publications):
+- (b) [section 131](#DLM314163) (offence to possess objectionable publication):
+- (c) [section 131A](#DLM314171) (offences relating to possession of objectionable publications and involving knowledge):
+- (d) [section 133](#DLM314177) (contravention of serial publication order or interim restriction order).
 
 <details><summary>Amendment history</summary>
 
-- Section 144(1): amended, on 22 February 2005, by [section 31(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333718) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 144: replaced, on 7 May 2015, by [section 8](../2015/42-films-videos-and-publications-classification-objectionable-publications.md#DLM5219226) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
 
 </details>
 
@@ -3256,28 +3298,13 @@ Notwithstanding anything in any contract, whether entered into before or after t
 
 #### 145 Delegation of powers by Commissioner of Police
 
-(1) The Commissioner of Police may from time to time, by writing under the Commissioner's hand, either generally or particularly, delegate to such constable or constables, of a level of position not less than Inspector, as the Commissioner thinks fit, all or any of the powers delegated to the Commissioner under [section 144](#DLM314193).
-
-(2) Every person purporting to act pursuant to any delegation under this section shall be presumed to be acting in accordance with the terms of the delegation in the absence of proof to the contrary.
-
-(3) Subject to subsection (1), any delegation under this section may be made to a specified constable or to constables of a specified level of position or class, or may be made to the holder or holders for the time being of a specified office or class of offices.
-
-(4) Every delegation under this section shall be revocable at will, and no such delegation shall prevent the exercise of any power by the Commissioner of Police.
-
-(5) Any such delegation shall, until revoked, continue in force according to its tenor, notwithstanding the fact that the Commissioner of Police by whom it was made may have ceased to hold office, and shall continue to have effect as if made by the successor in office of that Commissioner.
-
-(6) The revocation of any such delegation shall not affect in any way anything done under the delegated authority.
-
-1963 No 22 s 30; 1987 No 85 s 63
-
 <details><summary>Amendment history</summary>
 
-- Section 145(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 145(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 145(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 145(3): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 145: repealed, on 7 May 2015, by [section 8](../2015/42-films-videos-and-publications-classification-objectionable-publications.md#DLM5219226) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM314196"></a>
 
@@ -4239,11 +4266,11 @@ The income of the Classification Office shall be exempt from income tax.
 
 <a id="DLM2514435"></a>
 
-#### Indecent Publications Amendment Act 1982 (1982 No 136) (RS Vol 16, p 205)
+#### Indecent Publications Amendment Act 1982 (1982 No 78) (RS Vol 16, p 205)
 
 <a id="DLM2514436"></a>
 
-#### Indecent Publications Amendment Act 1983 (1983 No 136) (RS Vol 16, p 205)
+#### Indecent Publications Amendment Act 1983 (1983 No 27) (RS Vol 16, p 205)
 
 <a id="DLM2514437"></a>
 
@@ -4377,6 +4404,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015](../2015/42-films-videos-and-publications-classification-objectionable-publications.md#DLM5219201) (2015 No 42)
+
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
@@ -4391,7 +4420,7 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 
 National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132): [section 18](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430033)
 
-Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
 [Films, Videos, and Publications Classification Amendment Act 2007](../2007/58-films-videos-and-publications-classification-amendment-act-2007.md#DLM968282) (2007 No 58)
 
