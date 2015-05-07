@@ -9,15 +9,15 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2015-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 7 May 2015
 
 **Assent:** 16 November 2009
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -89,6 +89,8 @@ In this Act, unless the context otherwise requires,—
 
 **absolute discretion** has the meaning given to it in [section 11](#DLM1440590)
 
+**address for service** has the meaning given to it by [section 387](#DLM1441209)
+
 **administrative error**, in relation to the granting of a visa or entry permission, has the meaning given to it in [section 8](#DLM1440586)
 
 **airport** has the meaning given to it in [section 2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966
@@ -139,7 +141,7 @@ In this Act, unless the context otherwise requires,—
 **chief executive** means—
 
 - (a) the chief executive of the Department:
-- (b) when used in relation to a relevant agency, the chief executive of that agency (including, where appropriate, the Commissioner of Police, the Director of Security, and the Director of the Government Communications Security Bureau)
+- (b) when used in relation to a relevant agency, the chief executive of that agency (including, where appropriate, the Commissioner of Police, the Director of Security, the Chief of Defence Force, the General Manager of the Aviation Security Service, and the Director of the Government Communications Security Bureau)
 
 **claim** means a claim by a person in New Zealand for recognition, as the case may be, as—
 
@@ -164,6 +166,8 @@ In this Act, unless the context otherwise requires,—
 - (b) provided to a person at any time during the period beginning on the person’s fifth birthday and ending on 1 January following the person’s 19th birthday
 
 **conditions** include conditions precedent as well as conditions subsequent (whether imposed by an immigration officer, the Minister, or the Tribunal)
+
+**contact address** has the meaning given to it by [section 387A](#DLM6471321)
 
 **Convention Against Torture** means the Convention Against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment done at New York on 10 December 1984
 
@@ -194,11 +198,12 @@ In this Act, unless the context otherwise requires,—
 
 **dependent child**, in relation to any person, means a child under 18 years of age who is not married or in a civil union and who is dependent on that person, whether or not the child is a child of that person
 
-**deportation liability notice** means a notice that states the matters referred to in [section 171](#DLM1440863)
+**deportation liability notice** means a notice that states the matters referred to in [section 171](#DLM1440863), and, for the purposes of serving a notice, includes a copy of the notice
 
 **deportation order**—
 
 - (a) means an order containing the information described in [section 176](#DLM1440871) that, when served on a person in accordance with [section 175](#DLM1440870), authorises the person's deportation to be executed; and
+- (ab) for the purposes of serving or executing an order described in paragraph (a), includes a copy of the order; and
 - (b) includes an Order in Council made under [section 163](#DLM1440851)
 
 **designated agency** means the agency designated by the Prime Minister under [section 264(1)](#DLM1441001) for the purpose of recognising lawyers as special advocates
@@ -279,10 +284,8 @@ In this Act, unless the context otherwise requires,—
 
 - (a) the internal waters of New Zealand (as defined in [section 4](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977); and
 - (b) the Ross Dependency (including any ice shelf); and
-- (c) for the purposes of [sections 21(a)](#DLM1440605), [22(1)(c)(ii)](#DLM1440613), [73(d)](#DLM1440688), [74(1)(b)(ii)](#DLM1440689), and [77(4)(a)](#DLM1440694), the territorial sea of New Zealand; and
+- (c) for the purposes of [sections 21(a)](#DLM1440605), [22(1)(c)(ii)](#DLM1440613), [73(d)](#DLM1440688), [74(1)(b)(ii)](#DLM1440689), [77(4)(a)](#DLM1440694), [277](#DLM1441018), 277A, and [382(1)](#DLM1441201), the territorial sea of New Zealand; and
 - (d) for the purposes of [section 283(2)(a)](#DLM1441026), the area of sea adjacent to New Zealand and bounded by the outer limits of the contiguous zone of New Zealand (as defined in [section 4](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977)
-
-**New Zealand address** has the meaning given to it in [section 387](#DLM1441209)
 
 **New Zealand citizen** means a person who has New Zealand citizenship as provided in the [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683) or the [Citizenship (Western Samoa) Act 1982](../1982/11-citizenship-western-samoa-act-1982.md#DLM59015)
 
@@ -439,9 +442,16 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **address for service**: inserted, on 7 May 2015, by [section 4(8)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 **chief executive** paragraph (b): amended, on 7 May 2015, by [section 4(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **compulsory education** paragraph (a): amended, on 13 June 2013, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 4 **contact address**: inserted, on 7 May 2015, by [section 4(8)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **course of study** paragraph (a)(i): amended, on 13 June 2013, by [section 45(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 4 **deportation liability notice**: amended, on 7 May 2015, by [section 4(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 **deportation order** paragraph (ab): inserted, on 7 May 2015, by [section 4(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **mass arrival group**: inserted, on 19 June 2013, by [section 4(1)](../2013/39-immigration-amendment-act-2013.md#DLM4439217) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 4 **New Zealand** paragraph (c): amended, on 7 May 2015, by [section 4(4)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 **New Zealand address**: repealed, on 7 May 2015, by [section 4(7)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **warrant of commitment**: replaced, on 19 June 2013, by [section 4(2)](../2013/39-immigration-amendment-act-2013.md#DLM4439217) of the Immigration Amendment Act 2013 (2013 No 39).
 
 </details>
@@ -454,9 +464,19 @@ In this Act, unless the context otherwise requires,—
 
 (2) Where this Act or regulations under this Act provide that any notice or other document must be served on or supplied to an immigration officer or a refugee and protection officer, it must be served or supplied in accordance with [section 386(2)](#DLM1441208).
 
-(3) Where this Act or regulations under this Act provide that any notice or other document must be served on or supplied to any other person, or the person must be notified of any decision, matter, or other thing, it must be served, supplied, or notified in accordance with [section 386(3)](#DLM1441208).
+(3) Where this Act or any regulations under this Act provide that any notice or other document must be served on a person other than the Minister or a person referred to in subsection (2), the notice or other document must be served in accordance with [section 386A(2)](#DLM6471320).
 
-(4) Subsections (1) to (3) are subject to [section 386(8)](#DLM1441208).
+(4) Where this Act or any regulations under this Act provide that any notice or other document must be supplied, notified, or in any other way given to a person other than the Minister or a person referred to in subsection (2), the notice or other document must be given or sent to the person in accordance with [section 386A(3)](#DLM6471320).
+
+(5) Subsections (1) to (4) are subject to [sections 386(8)](#DLM1441208) and [387B](#DLM6471322).
+
+<details><summary>Amendment history</summary>
+
+- Section 5(3): replaced, on 7 May 2015, by [section 5](../2015/48-immigration-amendment-act-2015.md#DLM5655040) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 5(4): replaced, on 7 May 2015, by [section 5](../2015/48-immigration-amendment-act-2015.md#DLM5655040) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 5(5): inserted, on 7 May 2015, by [section 5](../2015/48-immigration-amendment-act-2015.md#DLM5655040) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440581"></a>
 
@@ -528,7 +548,7 @@ In this Act, unless the context otherwise requires,—
 - (a) it is granted to a New Zealand citizen (unless the person is a New Zealand citizen entering New Zealand in the circumstances described in [section 13(4)(b)](#DLM1440595)); or
 - (b) it is granted to an excluded person (unless [section 17](#DLM1440600) applies); or
 - (c) the person granting it intended to grant a visa of a type other than the one that was actually granted; or
-- (d) it is granted for a period exceeding the period specified in immigration instructions for visas of that type (unless the Minister or an immigration officer deliberately and properly granted it as an exception to the immigration instructions); or
+- (d) it is granted for a period exceeding the period specified in regulations or immigration instructions for visas of that type (unless the Minister or an immigration officer deliberately and properly granted it as an exception to the immigration instructions); or
 - (e) it is granted on the basis of the person holding a visa that was granted as a result of an administrative error; or
 - (f) it is granted in contravention of—
   - (i) a special direction; or
@@ -549,6 +569,12 @@ In this Act, unless the context otherwise requires,—
 
 1987 No 74[ss 19(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [32(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 8(1)(d): amended, on 7 May 2015, by [section 6](../2015/48-immigration-amendment-act-2015.md#DLM5655041) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
 <a id="DLM1440587"></a>
 
 #### 9 Meaning of unlawfully in New Zealand (in relation to person who is not New Zealand citizen)
@@ -562,9 +588,16 @@ In this Act, unless the context otherwise requires,—
 
 - (a) as starting on the date the person arrived in New Zealand, if the person has never been lawfully in New Zealand since his or her arrival; or
 - (b) as starting on the day after the date on which the person's visa expired or was cancelled without another visa being granted; or
+- (ba) as starting on the day after the date on which a permit granted to the person under the former Act expired or was revoked without another permit being granted under that Act; or
 - (c) in accordance with [sections 373](#DLM1441187) and [374](#DLM1441188), if—
   - (i) the person was born in New Zealand on or after 1 January 2006; and
   - (ii) he or she is not a New Zealand citizen.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(2)(ba): inserted, on 7 May 2015, by [section 7](../2015/48-immigration-amendment-act-2015.md#DLM5655042) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM5296608"></a>
 
@@ -595,17 +628,23 @@ In this Act, unless the context otherwise requires,—
 (3) For the purposes of this Act, a person is deported from New Zealand if—
 
 - (a) the person leaves New Zealand (whether or not at the expense of the Government of New Zealand)—
-  - (i) on or after the date on which a deportation order may be served on the person under section 175; or
+  - (i) on or after the date on which a deportation order may be served on the person under [section 175A](#DLM6471304); or
   - (ii) after a deportation order has been served on the person; or
   - (iii) while he or she is subject to a prohibition on entry to New Zealand under [section 179](#DLM1440874) or [180](#DLM1440876); or
 - (b) the person is served with a deportation order when he or she is outside New Zealand; or
 - (c) the person was deported from New Zealand under the former Act.
 
+<details><summary>Amendment history</summary>
+
+- Section 10(3)(a)(i): amended, on 7 May 2015, by [section 8](../2015/48-immigration-amendment-act-2015.md#DLM6110605) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
 <a id="DLM1440590"></a>
 
 #### 11 Meaning of absolute discretion of the decision maker
 
-If a provision of this Act provides that a matter or decision is in the **absolute discretion** of the decision maker concerned, it means that—
+(1) If a provision of this Act provides that a matter or decision is in the **absolute discretion** of the decision maker concerned, it means that—
 
 - (a) the matter or decision may not be applied for; and
 - (b) if a person purports to apply for the matter or decision, there is no obligation on the decision maker to—
@@ -614,9 +653,19 @@ If a provision of this Act provides that a matter or decision is in the **absolu
   - (iii) make any further inquiries in respect of any information provided by, or in respect of, the person or any other person; and
 - (c) whether the purported application is considered or not,—
   - (i) the decision maker is not obliged to give reasons for any decision relating to the purported application, other than the reason that this section applies; and
+  - (ia) privacy principle 6 (which relates to access to personal information and is set out in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) does not apply to any reasons for any decision relating to the purported application; and
   - (ii) [section 27](#DLM1440622) of this Act and [section 23](../1982/156-official-information-act-1982.md#DLM65628) of the Official Information Act 1982 do not apply in respect of the purported application.
 
+(2) Subsection (1)(c)(ia) applies to any decision made in relation to a purported application, whether the decision was made before or after the commencement of that subsection.
+
 1987 No 74 [ss 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [12(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [34B(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [35A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [58(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [130(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1)(c)(ia): inserted, on 7 May 2015, by [section 9(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655043) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 11(2): inserted, on 7 May 2015, by [section 9(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655043) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440592"></a>
 
@@ -703,12 +752,18 @@ This Act binds the Crown.
 
 - (a) has been deported from New Zealand under section 158 of the Shipping and Seamen Act 1952; or
 - (b) was subject to a removal order under [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act, if the removal order has expired or been cancelled; or
-- (c) was deported under this Act, if the relevant prohibition on entry under [section 179](#DLM1440874) or [180](#DLM1440876) has expired; or
+- (c) was deported under this Act but is not, or is no longer, subject to a period of prohibition on entry under [section 179](#DLM1440874) or [180](#DLM1440876); or
 - (d) has been deported from New Zealand under section 20 of the Immigration Act 1964 on the grounds of being convicted of an offence against section 14(5) or 15(5) of that Act.
 
 (4) This section is subject to [section 17](#DLM1440600).
 
 1987 No 74 [s 7(1)(a)–(d), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 15(3)(c): replaced, on 7 May 2015, by [section 10](../2015/48-immigration-amendment-act-2015.md#DLM5655045) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440599"></a>
 
@@ -776,7 +831,7 @@ This Act binds the Crown.
 
 - (a) at offices where visas are granted, by way of notices that can be readily seen by persons to whom it is likely to be of relevance:
 - (b) on application forms for visas:
-- (c) in immigration control areas, by way of notices that can be readily seen by all arriving entrants:
+- (c) in immigration control areas, by way of notices that can be readily seen by all arriving temporary entrants:
 - (d) on informational material provided by the Department to persons who are interested in coming to New Zealand.
 
 (3) The chief executive may communicate the information in 1 or more languages as he or she thinks fit.
@@ -784,6 +839,12 @@ This Act binds the Crown.
 (4) Any temporary entry class visa granted to any person that is evidenced by an endorsement in the holder’s passport or certificate of identity must contain words to the effect that the person must leave New Zealand before expiry of the visa, or face deportation.
 
 1987 No 74 [s 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 19(2)(c): amended, on 7 May 2015, by [section 11](../2015/48-immigration-amendment-act-2015.md#DLM5655046) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440604"></a>
 
@@ -830,7 +891,7 @@ A person who is unlawfully in New Zealand may not—
 (5) The kinds of matters that may constitute immigration instructions for the purposes of this Act are as follows:
 
 - (a) any general or specific objectives of immigration policy:
-- (b) any rules or criteria for determining the eligibility of a person for the grant of a visa of any class or type, or for entry permission, being rules or criteria relating to the circumstances of that person:
+- (b) any rules or criteria for determining the eligibility of a person for the grant of a visa of any class or type, or for entry permission, being rules or criteria relating to the circumstances of that person or of any other person (a **third party**) whose circumstances are relevant to the person's eligibility, including (without limitation) rules and criteria about how any status or approval may be obtained or lost by the third party:
 - (c) any indicators, attributes, or other relevant information or matters that may or must be taken into account in assessing a person’s eligibility for a visa or entry permission:
 - (d) any statement of, or rules or criteria or process for determining, the number or categories or ranking of persons or classes of persons whose applications for visas of any class or type or entry permission may be granted at any particular time or over any particular period:
 - (e) any rules or criteria for the lapsing of applications in respect of which no decision to grant a visa has been made:
@@ -864,6 +925,7 @@ A person who is unlawfully in New Zealand may not—
 
 <details><summary>Amendment history</summary>
 
+- Section 22(5)(b): amended, on 7 May 2015, by [section 12](../2015/48-immigration-amendment-act-2015.md#DLM5655047) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 22(8)(b): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -1031,6 +1093,22 @@ A person who is unlawfully in New Zealand may not—
 #### 29 Automated decision making in advance passenger processing
 
 The chief executive may make a decision under [section 97(1)](#DLM1440731) by means of an automated electronic system that analyses the information (if any) about a person that is held by the chief executive or to which the chief executive has access using criteria predetermined by the chief executive.
+
+<a id="DLM6471301"></a>
+
+#### 29A Use of automated system to confirm New Zealand citizenship
+
+(1) An automated electronic system that applies criteria predetermined by the chief executive may be used, for the purposes of this Act, to confirm a person's status as a New Zealand citizen.
+
+(2) The automated electronic system may be used to confirm a person's status as a New Zealand citizen only if there is available at least 1 other way of confirming the person's status, and that other way involves confirmation by a person.
+
+(3) A determination made using an automated electronic system must for all purposes be treated as a determination made by a person who is authorised to make the determination under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 29A: inserted, on 7 May 2015, by [section 13](../2015/48-immigration-amendment-act-2015.md#DLM5655049) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440628"></a>
 
@@ -1392,7 +1470,8 @@ At any one time, a person may hold only 1 current visa.
 - (b) in the case of temporary entry class visas other than visas subject to restricted temporary entry instructions, specified in temporary entry instructions relating to visas of that class or a type of visa within that class, being instructions applicable at the time the visa was granted:
 - (c) in the case of temporary entry class visas subject to restricted temporary entry instructions, specified in temporary entry instructions applicable at the time the application for the visa was made:
 - (d) in the case of transit visas, specified in transit instructions applicable at the time the visa was granted:
-- (e) imposed by the Minister or an immigration officer under [section 50,](#DLM1440653) [51](#DLM1440655), [52](#DLM1440656), [53](#DLM1440657), [54](#DLM1440658), or [55](#DLM2386204):
+- (e) imposed by the Minister or an immigration officer under [section 50](#DLM1440653), [51](#DLM1440655), [52](#DLM1440656), [53](#DLM1440657), or [54](#DLM1440658):
+- (ea) imposed by [section 55](#DLM2386204):
 - (f) imposed by or under any other Act.
 
 (2) The conditions of a visa relating to travel may—
@@ -1400,6 +1479,13 @@ At any one time, a person may hold only 1 current visa.
 - (a) give permission to travel to New Zealand on a single journey, multiple journeys, or a set number of journeys; or
 - (b) give permission to travel to New Zealand for or within a specified time period; or
 - (c) expressly not authorise any further travel to New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 49(1)(e): amended, on 7 May 2015, by [section 14(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655052) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 49(1)(ea): inserted, on 7 May 2015, by [section 14(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655052) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440653"></a>
 
@@ -1523,11 +1609,22 @@ At any one time, a person may hold only 1 current visa.
 - (a) the visa holder have a sponsor for the purposes of the specified matter or matters provided for in the written undertaking; and
 - (b) the sponsor meets the obligations in relation to the specified matter or matters provided for in the undertaking.
 
+(2A) Where a condition under this section applies to a resident visa, the condition applies for the period, which may not exceed 10 years, specified—
+
+- (a) in immigration instructions, in relation to any type of resident visa; or
+- (b) by the Minister or an immigration officer, in relation to any particular visa.
+
 (3) If the sponsor fails to comply with the undertaking—
 
 - (a) the sponsor owes a debt to the Crown, recoverable by the Crown in a court of competent jurisdiction, if the Crown incurs a cost as a result of the failure; and
 - (b) the sponsor owes a debt to a third party, recoverable by the third party in a court of competent jurisdiction, if a cost has been incurred by the third party as a result of the failure; and
 - (c) the visa holder is deemed to have breached the conditions of his or her visa imposed under subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 55(2A): inserted, on 7 May 2015, by [section 15](../2015/48-immigration-amendment-act-2015.md#DLM5655053) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440661"></a>
 
@@ -1539,7 +1636,13 @@ At any one time, a person may hold only 1 current visa.
 
 (3) A visa holder must comply with conditions imposed or varied and notified to the holder by the Minister or an immigration officer under [section 50](#DLM1440653), [51](#DLM1440655), [52](#DLM1440656), [53](#DLM1440657), or [54](#DLM1440658).
 
-(4) It is presumed, in the absence of evidence to the contrary on the balance of probabilities, that a visa holder was notified of any conditions imposed or varied under [section 50](#DLM1440653), [51](#DLM1440655), [52](#DLM1440656), [53](#DLM1440657), or [54](#DLM1440658) if notice of them was given in accordance with [section 386](#DLM1441208).
+(4) It is presumed, in the absence of evidence to the contrary on the balance of probabilities, that a visa holder was notified of any conditions imposed or varied under [section 50](#DLM1440653), [51](#DLM1440655), [52](#DLM1440656), [53](#DLM1440657), or [54](#DLM1440658) if notice of them was given in accordance with [section 386A](#DLM6471320).
+
+<details><summary>Amendment history</summary>
+
+- Section 56(4): amended, on 7 May 2015, by [section 16](../2015/48-immigration-amendment-act-2015.md#DLM5655054) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 ### General rules relating to visas
 
@@ -1549,11 +1652,19 @@ At any one time, a person may hold only 1 current visa.
 
 (1) An application for a visa must be made in the manner prescribed for the class or type of visa sought.
 
-(2) The applicant must specify in the application a physical address to which any communication relating to the application, or to which advice of any visa that may be granted pursuant to the application, may be sent, or at which any notice may be served under this Act.
+(2) The applicant must provide his or her contact address and address for service.
 
-(3) An applicant for or holder of a visa may at any time, by written notice to an immigration officer, substitute a different address for that specified under subsection (2).
+(3) *\[Repealed\]*
 
-(4) An applicant for a visa may also specify in an application an electronic address to which any communication relating to the application, or to which advice of any visa that may be granted pursuant to the application, may be sent (and may substitute a different address by written notice to an immigration officer).
+(4) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 57(2): replaced, on 7 May 2015, by [section 17](../2015/48-immigration-amendment-act-2015.md#DLM5655055) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 57(3): repealed, on 7 May 2015, by [section 17](../2015/48-immigration-amendment-act-2015.md#DLM5655055) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 57(4): repealed, on 7 May 2015, by [section 17](../2015/48-immigration-amendment-act-2015.md#DLM5655055) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440667"></a>
 
@@ -1573,7 +1684,7 @@ At any one time, a person may hold only 1 current visa.
 
 (4) Without limiting the scope of the expression **material change in circumstances** in subsection (3), such a change may relate to the applicant or another person included in the application, and may relate to any matter relevant to this Act or immigration instructions.
 
-(5) Failure to comply with the obligation set out in subsection (3) amounts to **concealment of relevant information** for the purposes of [sections 157](#DLM1440844) and [158](#DLM1440846).
+(5) For the purposes of [sections 157](#DLM1440844) and [158](#DLM1440846), an applicant is treated as having concealed relevant information if he or she fails to comply with the obligation in subsection (3).
 
 (6) It is sufficient ground for the Minister or an immigration officer to decline to grant a visa to a person if the Minister or officer is satisfied that the person,—
 
@@ -1581,6 +1692,12 @@ At any one time, a person may hold only 1 current visa.
 - (b) did not ensure that an immigration officer was informed of any material change in circumstances to which subsection (3) applies between the time of making the application and the time of a decision on the application.
 
 1987 No 74 [ss 17A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [34B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [34G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 58(5): replaced, on 7 May 2015, by [section 18](../2015/48-immigration-amendment-act-2015.md#DLM5655056) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440670"></a>
 
@@ -1607,11 +1724,19 @@ Where an application for a visa is made by or for a person under 18 years of age
 (1) The Minister may at any time, of the Minister’s own volition, grant a visa of any type to a person who—
 
 - (a) is unlawfully in New Zealand; and
-- (b) is not a person in respect of whom a deportation order is in force.
+- (b) is not a person in respect of whom a deportation order is in force; and
+- (c) is not a person in respect of whom a removal order is in force.
 
 (2) A decision to grant a visa under subsection (1) is in the Minister’s absolute discretion.
 
 1987 No 74 [s 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 61(1)(b): amended, on 7 May 2015, by [section 19(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655057) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 61(1)(c): inserted, on 7 May 2015, by [section 19(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655057) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440674"></a>
 
@@ -1660,6 +1785,7 @@ Where an application for a visa is made by or for a person under 18 years of age
 (1) A visa is cancelled in the following circumstances:
 
 - (a) on the deportation of its holder from New Zealand:
+- (ab) on the day after the first date on which a deportation order may be served on the person under [section 175A](#DLM6471304), whether the visa was issued before or after this paragraph came into force:
 - (b) on the refusal of entry permission to its holder:
 - (c) on entry permission granted to its holder being revoked:
 - (d) if the holder arrived at an immigration control area,—
@@ -1673,6 +1799,15 @@ Where an application for a visa is made by or for a person under 18 years of age
 
 (2) Despite subsection (1)(f), the grant of a temporary entry class visa to the holder of a residence class visa does not cancel the residence class visa unless the grant of the temporary entry class visa was made under [section 68](#DLM1440680).
 
+(3) To avoid doubt, if a person’s visa is cancelled under subsection (1)(ab), the grant of a new visa to the person does not cancel the person’s liability for deportation.
+
+<details><summary>Amendment history</summary>
+
+- Section 64(1)(ab): inserted, on 7 May 2015, by [section 20(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655058) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 64(3): inserted, on 7 May 2015, by [section 20(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655058) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
 <a id="DLM1440677"></a>
 
 #### 65 Cancellation of resident visa before holder first arrives in New Zealand as holder of visa
@@ -1682,7 +1817,13 @@ Where an application for a visa is made by or for a person under 18 years of age
 - (a) the visa was granted when the holder was outside New Zealand; and
 - (b) the person no longer meets the rules or criteria of the immigration instructions applicable at the time the application for the visa was made.
 
-(2) The Minister or an immigration officer must notify a person, in writing, at the address supplied under [section 57(2)](#DLM1440666) if his or her visa is cancelled under this section.
+(2) The Minister or an immigration officer must notify a person in writing if his or her visa is cancelled under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 65(2): amended, on 7 May 2015, by [section 21](../2015/48-immigration-amendment-act-2015.md#DLM5655059) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440678"></a>
 
@@ -2159,11 +2300,19 @@ An immigration officer may cancel a transit visa at any time but, if he or she c
 
 (1) A person who, by virtue of immigration instructions, is of a class or category of person that may apply for a visa of a particular class or type only if invited to do so by the Minister or an immigration officer may notify his or her interest in obtaining such an invitation in the prescribed manner.
 
-(2) A person submitting an expression of interest must specify a physical address to which any communication relating to the expression of interest, or to which any invitation to apply made as a result of the expression of interest, may be sent, or at which any notice may be served under this Act.
+(2) A person submitting an expression of interest must provide a contact address and an address for service.
 
-(3) A person may at any time, by written notice to an immigration officer, substitute a different address for that specified under subsection (2).
+(3) *\[Repealed\]*
 
-(4) A person may also specify in an expression of interest an electronic address to which any communication relating to the expression of interest, or to which any invitation to apply as a result of the expression of interest, may be sent (and may substitute a different address by written notice to an immigration officer).
+(4) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 92(2): replaced, on 7 May 2015, by [section 26](../2015/48-immigration-amendment-act-2015.md#DLM5655067) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 92(3): repealed, on 7 May 2015, by [section 26](../2015/48-immigration-amendment-act-2015.md#DLM5655067) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 92(4): repealed, on 7 May 2015, by [section 26](../2015/48-immigration-amendment-act-2015.md#DLM5655067) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440720"></a>
 
@@ -2185,9 +2334,15 @@ An immigration officer may cancel a transit visa at any time but, if he or she c
 
 (5) Without limiting the scope of the expression **material change in circumstances**, such a change may relate to the person submitting an expression of interest or other person included in the expression of interest, and may relate to any matter relevant to this Act or immigration instructions.
 
-(6) Failure to comply with the obligation set out in subsection (4) amounts to **concealment of relevant information** for the purposes of [sections 157](#DLM1440844) and [158](#DLM1440846).
+(6) Failure to comply with the obligation set out in subsection (4) must be treated as concealing relevant information for the purposes of [sections 157](#DLM1440844) and [158](#DLM1440846).
 
 1987 No 74 [s 13D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 93(6): amended, on 7 May 2015, by [section 27](../2015/48-immigration-amendment-act-2015.md#DLM5655068) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440722"></a>
 
@@ -2441,6 +2596,7 @@ An immigration officer may cancel a transit visa at any time but, if he or she c
   - (ii) the person is a New Zealand citizen and holds and produces a foreign passport containing an endorsement of a type described in [section 384](#DLM1441203); or
   - (iii) the person is a New Zealand citizen and holds and produces a foreign passport containing a returning resident's visa (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act); or
   - (iv) the person is a transit passenger (within the meaning of [section 86(7)](#DLM1440709)):
+- (da) to produce, on demand by an immigration officer, the person's passport or certificate of identity and any travel tickets held by the person:
 - (e) in the case of a New Zealand citizen who is entering New Zealand as a New Zealand citizen, to comply with any requirements prescribed for the purpose of confirming the person’s status as a New Zealand citizen:
 - (f) to comply with any direction of an immigration officer to remain in the immigration control area or other prescribed place, or a specified part of the area or place:
 - (g) to comply with any other directions of an immigration officer while in an immigration control area.
@@ -2457,6 +2613,12 @@ An immigration officer may cancel a transit visa at any time but, if he or she c
 (5) To avoid doubt, a New Zealand citizen who is a national of 1 or more other countries and who wishes to enter New Zealand other than as a New Zealand citizen must apply for entry permission in the prescribed manner.
 
 1987 No 74 [s 126(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 103(1)(da): inserted, on 7 May 2015, by [section 29(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655074) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440739"></a>
 
@@ -2629,32 +2791,81 @@ An immigration officer may cancel a transit visa at any time but, if he or she c
 - (b) a decision to grant the visa holder entry permission on the basis of the existing temporary entry class visa, but to impose, vary, or cancel conditions relating to stay in New Zealand:
 - (c) a decision to refuse the visa holder entry permission.
 
-(6) Subsection (4) does not limit or affect the right of the person to bring review proceedings.
+(6) Subsection (5) does not limit or affect the right of the person to bring review proceedings.
 
 (7) Nothing in this section prevents—
 
 - (a) the Minister or an immigration officer, in his or her discretion, from granting entry permission to the holder of a temporary entry class visa (other than a holder of a temporary entry class visa of a type subject to restricted temporary entry instructions) as an exception to temporary entry instructions:
 - (b) the Minister, in his or her absolute discretion, from granting entry permission to the holder of a temporary entry class visa of a type subject to restricted temporary entry instructions, as an exception to the restricted temporary entry instructions.
 
+<details><summary>Amendment history</summary>
+
+- Section 109(6): amended, on 7 May 2015, by [section 30](../2015/48-immigration-amendment-act-2015.md#DLM5655075) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
+<a id="DLM6471302"></a>
+
+#### 109A Form of entry permission
+
+(1) Entry permission is granted by being entered and retained in the records (whether electronic or physical) of the Department in a manner determined by the chief executive.
+
+(2) Entry permission may (but need not) be evidenced by an endorsement in a passport or certificate of identity.
+
+(3) To avoid doubt, no electronic or physical record is required to be created for entry permission that is deemed to be granted by or under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 109A: inserted, on 7 May 2015, by [section 31](../2015/48-immigration-amendment-act-2015.md#DLM5655076) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
 <a id="DLM1440748"></a>
 
 #### 110 Applicant for entry permission to provide address
 
-A person who applies for entry permission—
+A person who applies for entry permission must provide a contact address and an address for service.
 
-- (a) must specify a physical address in New Zealand to which any communication may be sent, or at which any notice may be served under this Act; and
-- (b) may specify an electronic address to which any communication may be sent; and
-- (c) may at any time, by written notice to an immigration officer, substitute a different physical or electronic address to an address specified under paragraph (a) or (b).
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 110: amended, on 7 May 2015, by [section 32(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655078) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 110(a): repealed, on 7 May 2015, by [section 32(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655078) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 110(b): repealed, on 7 May 2015, by [section 32(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655078) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 110(c): repealed, on 7 May 2015, by [section 32(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655078) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440750"></a>
 
-#### 111 Applicant for entry permission to allow collection of biometric information
+#### 111 Collection of biometric information
 
-(1) A person who applies for entry permission must allow biometric information to be collected from him or her.
+(1) An immigration officer may require a person who applies for entry permission (irrespective of whether the application is still being considered, or whether entry permission has been granted or refused) to provide biometric information—
 
-(2) If he or she fails to allow the biometric information to be collected, the Minister or an immigration officer may refuse to grant the person entry permission.
+- (a) at any time before the person leaves the immigration control area, designated place, or prescribed place at which the application is made; and
+- (b) if the application is not made in New Zealand, at any time before the person leaves the immigration control area or prescribed place at which he or she arrives in New Zealand.
 
-(3) The requirement in subsection (1) does not apply if the person is exempt from providing the information in accordance with regulations made under [section 400(l)](#DLM1441233).
+(2) If a person refuses to allow the biometric information to be collected, the Minister or an immigration officer may—
+
+- (a) refuse to grant entry permission; or
+- (b) revoke any entry permission already granted.
+
+(3) Entry permission may be revoked at any time before the person leaves the immigration control area, designated place, or prescribed place.
+
+(4) A revocation under this section is made by entry on the records of the Department, and takes effect immediately.
+
+(5) This section does not apply to persons who, in accordance with regulations made under [section 400(l)](#DLM1441233), are exempt from providing biometric information.
+
+(6) In this section, **designated place** means a place designated by the chief executive under [section 383](#DLM2391801).
+
+<details><summary>Amendment history</summary>
+
+- Section 111: replaced, on 7 May 2015, by [section 33](../2015/48-immigration-amendment-act-2015.md#DLM5655079) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440754"></a>
 
@@ -2671,12 +2882,19 @@ A person who applies for entry permission—
 
 (4) Without limiting the scope of the expression **material change in circumstances** in subsection (3), such a change may relate to the applicant or another person included in the application, and may relate to any matter relevant to this Act or immigration instructions.
 
-(5) Failure to comply with the obligation set out in subsection (3) amounts to **concealment of relevant information** for the purposes of [section 157](#DLM1440844) or [158](#DLM1440846).
+(5) Failure to comply with the obligation set out in subsection (3) must be treated as concealing relevant information for the purposes of [section 157](#DLM1440844) or [158](#DLM1440846).
 
-(6) It is sufficient grounds for the Minister or an immigration officer to decline to grant entry permission to a person if the Minister or officer is satisfied that the person,—
+(6) It is sufficient grounds for the Minister or an immigration officer to refuse to grant entry permission to a person if the Minister or officer is satisfied that the person,—
 
 - (a) in applying for entry permission, whether personally or through an agent, submitted false or misleading information or withheld relevant information that was potentially prejudicial to the grant of the permission; or
 - (b) did not ensure that the Minister or an immigration officer was informed of any material change in circumstances (within the meaning of subsection (3)) between the time of being granted a visa and the time of applying for entry permission.
+
+<details><summary>Amendment history</summary>
+
+- Section 112(5): amended, on 7 May 2015, by [section 34(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655082) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 112(6): amended, on 7 May 2015, by [section 34(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655082) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440757"></a>
 
@@ -2798,7 +3016,9 @@ A constable may arrest a person, and present him or her to an immigration office
 (2) The carrier of a craft leaving New Zealand also has the following responsibilities:
 
 - (a) to provide passage from New Zealand at the cost in all respects of the carrier, or to bear the cost of passage from New Zealand by any other carrier, of any person—
-  - (i) who was on board the craft, or any other craft operated by the carrier, when it arrived in New Zealand and did not hold a visa permitting travel to New Zealand and was, on arrival in New Zealand, refused a visa and entry permission; or
+  - (i) who was on board the craft, or any other craft operated by the carrier, when it arrived in New Zealand and did not hold a visa permitting travel to New Zealand and who, on arrival in New Zealand, was—
+    - (A) refused a visa and entry permission; or
+    - (B) granted a visa and entry permission, but then had that entry permission revoked; or
   - (ii) who arrived in New Zealand as a member of the crew of the craft, or of any other craft operated by the carrier, and who remained unlawfully in New Zealand after the departure of that craft:
 - (b) to pay any costs incurred by the Crown in detaining and maintaining a person described in paragraph (a) pending the person's departure from New Zealand.
 
@@ -2811,6 +3031,12 @@ A constable may arrest a person, and present him or her to an immigration office
 - (c) in relation to a person being deported, an offer to pay the cost of passage having been received.
 
 1987 No 74 [s 125(3), (4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 118(2)(a)(i): replaced, on 7 May 2015, by [section 36](../2015/48-immigration-amendment-act-2015.md#DLM5655085) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440767"></a>
 
@@ -3009,9 +3235,15 @@ A matter under this Part must not be treated as finally determined until—
 
 (4) If a claimant is aware that any member of his or her immediate family who is in New Zealand is seeking recognition as a refugee or a protected person, the claimant must, as soon as possible after making a claim, inform a refugee and protection officer and, if possible, state whether the family member's claim is on different grounds.
 
-(5) A claimant must provide a refugee and protection officer with a current address in New Zealand to which communications relating to the claim may be sent and a current residential address, and must notify the officer in a timely manner of a change in either of those addresses. The officer may rely on the latest address to which communications may be sent for the purpose of communications under this Part.
+(5) A claimant must provide a refugee and protection officer with a contact address and an address for service.
 
 1987 No 74 [s 129G(1)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 133(5): replaced, on 7 May 2015, by [section 37](../2015/48-immigration-amendment-act-2015.md#DLM5655087) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440811"></a>
 
@@ -3291,7 +3523,7 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 - (a) require the person to supply such information, and within such times, as the officer reasonably requires:
 - (b) require the person to produce such documents in the person’s possession or within the person’s ability to obtain as the officer requires:
 - (c) inform the person that any other person may be required to produce or disclose relevant documents or information relating to the person, and require the other person to produce or disclose, as the case may be, any relevant documents or information relating to the person:
-- (d) if the officer has good cause to suspect that a person other than the person concerned has in his or her possession or control any document of the person concerned (including any passport or travel document), in the prescribed manner request that other person to produce that document:
+- (d) if the officer has good cause to suspect that a person other than the person concerned has in his or her or its possession or control any document of the person concerned (including any passport or travel document), in the prescribed manner request that other person to produce that document:
 - (e) require the person to allow biometric information to be collected from him or her:
 - (f) require the person to attend an interview:
 - (g) seek information from any source:
@@ -3308,6 +3540,12 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 (4) Where a person who is required to attend an interview fails to attend at the appointed time and place, the refugee and protection officer may determine the claim or matter without conducting the interview.
 
 1987 No 74 [s 129H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 149(1)(d): amended, on 7 May 2015, by [section 38](../2015/48-immigration-amendment-act-2015.md#DLM5655088) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440834"></a>
 
@@ -3417,12 +3655,24 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 
 (2) A person unlawfully in New Zealand may, not later than 42 days after first becoming unlawfully in New Zealand, appeal on humanitarian grounds against his or her liability for deportation.
 
-(3) Subsection (2) applies except if subsection (4) applies.
+(3) Subsection (2) applies except if subsection (4) or (5) applies.
 
 (4) If the person is unlawfully in New Zealand following an unsuccessful reconsideration under [section 185](#DLM1440890) of a decision to decline his or her visa application, the person may appeal on humanitarian grounds against his or her liability for deportation not later than 42 days after the later of—
 
 - (a) the day on which the person became unlawfully in New Zealand; or
 - (b) the day on which the person received confirmation of the decision to decline his or her visa application.
+
+(5) A person is not entitled to an appeal under subsection (2) if—
+
+- (a) the person is unlawfully in New Zealand following the cancellation of the person's visa under [section 64(1)(ab)](#DLM1440676); or
+- (b) the person has already had an opportunity (whether exercised or not) to appeal against his or her liability for deportation.
+
+<details><summary>Amendment history</summary>
+
+- Section 154(3): amended, on 7 May 2015, by [section 39(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655090) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 154(5): inserted, on 7 May 2015, by [section 39(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655090) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440842"></a>
 
@@ -3445,6 +3695,14 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 
 - (a) on the facts and on humanitarian grounds, if the person holds a residence class visa; or
 - (b) on humanitarian grounds only, in the case of a person holding a temporary visa or an interim visa.
+
+(5) However, subsection (4) does not apply if the person is liable for deportation under this section because the person re-entered New Zealand while he or she was subject to a period of prohibition on entry.
+
+<details><summary>Amendment history</summary>
+
+- Section 155(5): inserted, on 7 May 2015, by [section 40](../2015/48-immigration-amendment-act-2015.md#DLM5655091) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440843"></a>
 
@@ -3490,21 +3748,34 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 - (a) breach of conditions of the person’s visa:
 - (b) criminal offending:
 - (c) other matters relating to character:
-- (d) concealment of relevant information in relation to the person’s application for a visa:
+- (d) concealing relevant information in relation to the person’s application for a visa:
 - (e) a situation where the person’s circumstances no longer meet the rules or criteria under which the visa was granted.
+
+<details><summary>Amendment history</summary>
+
+- Section 157(5)(d): amended, on 7 May 2015, by [section 41](../2015/48-immigration-amendment-act-2015.md#DLM5655092) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440846"></a>
 
-#### 158 Deportation liability of residence class visa holder if visa or citizenship obtained or held by fraud, forgery, etc
+#### 158 Deportation liability of residence class visa holder due to fraud, forgery, etc
 
 (1) A residence class visa holder is liable for deportation if—
 
 - (a) the person is convicted of an offence where it is established that—
-  - (i) the person’s residence class visa or entry permission was procured through fraud, forgery, false or misleading representation, or concealment of relevant information; or
-  - (ii) the person holds a residence class visa granted on the basis of a visa procured through fraud, forgery, false or misleading representation, or concealment of relevant information; or
+  - (i) any of the information provided in relation to the person's application, or purported application, for a residence class visa or entry permission was fraudulent, forged, false, or misleading, or any relevant information was concealed; or
+  - (ii) any of the information provided in relation to the person's, or any other person’s, application, or purported application, for a visa on the basis of which the residence class visa was granted was fraudulent, forged, false, or misleading, or any relevant information was concealed; or
 - (b) the Minister determines that—
-  - (i) the person’s residence class visa or entry permission was procured through fraud, forgery, false or misleading representation, or concealment of relevant information; or
-  - (ii) the person holds a residence class visa granted on the basis of a visa procured through fraud, forgery, false or misleading representation, or concealment of relevant information.
+  - (i) any of the information provided in relation to the person's application, or purported application, for a residence class visa or entry permission was fraudulent, forged, false, or misleading, or any relevant information was concealed; or
+  - (ii) any of the information provided in relation to the person's, or any other person’s, application, or purported application, for a visa on the basis of which the residence class visa was granted was fraudulent, forged, false, or misleading, or any relevant information was concealed.
+
+(1A) Subsection (1) applies—
+
+- (a) whether or not the person holding the residence class visa is the person who—
+  - (i) provided the information that is established or determined to be fraudulent, forged, false, or misleading; or
+  - (ii) concealed the relevant information that is established or determined to have been concealed; and
+- (b) whether the visa was granted before or after this subsection came into force.
 
 (2) A former citizen who is deemed by [section 75](#DLM1440691) to hold a resident visa is liable for deportation if—
 
@@ -3517,6 +3788,14 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 - (b) on the facts and on humanitarian grounds, if subsection (1)(b) applies.
 
 (4) If [section 156](#DLM1440843) also applies to a person to whom this section applies, the person's deportation liability must be determined under [section 156](#DLM1440843) and not this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 158 heading: amended, on 7 May 2015, by [section 42(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655093) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 158(1): replaced, on 7 May 2015, by [section 42(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655093) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 158(1A): inserted, on 7 May 2015, by [section 42(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655093) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440847"></a>
 
@@ -3557,14 +3836,15 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
   - (ii) when the person held a temporary entry class visa; or
   - (iii) not later than 2 years after the person first held a residence class visa; or
 - (b) of an offence for which the court has the power to impose imprisonment for a term of 2 years or more, if the offence was committed not later than 5 years after the person first held a residence class visa; or
-- (c) of an offence and sentenced to imprisonment for a term of 5 years or more (or for an indeterminate period capable of running for 5 years or more), if the offence was committed not later than 10 years after the person first held a residence class visa.
+- (c) of an offence and sentenced to imprisonment for a term of 5 years or more (or for an indeterminate period capable of running for 5 years or more), if the offence was committed not later than 10 years after the person first held a residence class visa; or
+- (d) of an offence against [section 350(1)(a)](#DLM1441157) or [351](#DLM1441158), if the offence was committed not later than 10 years after the person first held a residence class visa, and whether that visa was granted before or after this paragraph comes into force.
 
 (2) A person liable for deportation under this section may, not later than 28 days after being served with a deportation liability notice, appeal to the Tribunal—
 
 - (a) on humanitarian grounds against his or her liability for deportation; and
 - (b) if he or she is a refugee or a protected person, against any decision of a refugee and protection officer that he or she may be deported.
 
-(3) For the purposes of subsection (1)(a)(iii), (b), and (c), the periods of 2 years, 5 years, and 10 years after a person first held a residence class visa are to be determined exclusive of any time spent by the person in imprisonment following conviction for any offence.
+(3) For the purposes of subsection (1)(a)(iii), (b), (c), and (d), the periods of 2 years, 5 years, and 10 years after a person first held a residence class visa are to be determined exclusive of any time spent by the person in imprisonment following conviction for any offence.
 
 (4) Subsection (1)(c) applies—
 
@@ -3590,6 +3870,14 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 - (b) on the date he or she first re-entered New Zealand and was exempt from the requirement to hold a residence permit under the former [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) following a continuous period of absence from New Zealand of at least 5 years.
 
 1987 No 74 [s 91(1), (4), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 161(1)(c): amended, on 7 May 2015, by [section 43(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655094) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 161(1)(d): inserted, on 7 May 2015, by [section 43(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655094) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 161(3): amended, on 7 May 2015, by [section 43(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655094) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440850"></a>
 
@@ -3689,7 +3977,15 @@ Despite anything in this Part, no person who is for the time being entitled to a
 
 (3) While a person is liable for deportation, the processing of any application by the person for a visa of a different class or type must be suspended.
 
+(3A) However, nothing in subsection (3) prevents the processing of any application referred back to the Minister or the chief executive by the Tribunal under [section 188(1)(d) or (e)](#DLM1440896).
+
 (4) While a person is liable for deportation, the processing of any application by the person for the grant of New Zealand citizenship under [section 8](../1977/61-citizenship-act-1977.md#DLM443855) of the Citizenship Act 1977 or [section 7(1)(b)(ii)](../1982/11-citizenship-western-samoa-act-1982.md#DLM59027) of the Citizenship (Western Samoa) Act 1982 must be suspended.
+
+<details><summary>Amendment history</summary>
+
+- Section 169(3A): inserted, on 7 May 2015, by [section 44](../2015/48-immigration-amendment-act-2015.md#DLM5655095) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 ### Notification of liability for deportation
 
@@ -3704,10 +4000,13 @@ Despite anything in this Part, no person who is for the time being entitled to a
 - (a) the person is liable for deportation on the grounds of being unlawfully in New Zealand; or
 - (b) the person is named in a deportation order under [section 163](#DLM1440851).
 
-(3) A deportation liability notice may be served on a person by—
+(3) If a deportation liability notice is served by way of personal service, it may be served only by an immigration officer or by another person on behalf of an immigration officer.
 
-- (a) personal service by an immigration officer (or by another person on behalf of an immigration officer); or
-- (b) registered post addressed to the person's New Zealand address or an address supplied under [section 57(2)](#DLM1440666).
+<details><summary>Amendment history</summary>
+
+- Section 170(3): replaced, on 7 May 2015, by [section 45](../2015/48-immigration-amendment-act-2015.md#DLM5655096) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440863"></a>
 
@@ -3715,7 +4014,7 @@ Despite anything in this Part, no person who is for the time being entitled to a
 
 A deportation liability notice must be signed by the Minister or an immigration officer and state—
 
-- (a) the provision or provisions of this Act under which liability for deportation arose:
+- (a) the provision of this Act under which liability for deportation arose:
 - (b) the ground or grounds on which liability for deportation arose:
 - (c) if applicable, the right to give good reason, not later than 14 days after the date of service of the notice, as to why deportation should not proceed, and who that reason must be given to:
 - (d) whether there is a right of appeal against liability for deportation and, if so,—
@@ -3727,6 +4026,12 @@ A deportation liability notice must be signed by the Minister or an immigration 
 - (g) the requirement to repay any costs to the Crown of deportation:
 - (h) if applicable, that a refugee and protection officer has determined that deportation of the person is not prohibited under [section 164](#DLM1440853):
 - (i) if applicable, the grounds on which liability for deportation has been reactivated under [section 172(3)](#DLM1440865) or [212(3)](#DLM1440928).
+
+<details><summary>Amendment history</summary>
+
+- Section 171(a): amended, on 7 May 2015, by [section 46](../2015/48-immigration-amendment-act-2015.md#DLM6419103) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 ### Cancellation or suspension of deportation liability
 
@@ -3741,10 +4046,15 @@ A deportation liability notice must be signed by the Minister or an immigration 
 - (a) for a period not exceeding 5 years; and
 - (b) subject to the visa holder complying with any conditions stated in the notice (which take effect from the date specified in the notice, being a date not earlier than the date of notification).
 
+(2A) The Minister may exercise his or her powers under this section whether or not the person who is liable for deportation—
+
+- (a) has given good reason under [section 155(2)](#DLM1440842), [156(2)(b)](#DLM1440843), or [157(2)](#DLM1440844) why the person should not be deported; or
+- (b) has purported to apply to the Minister for any other reason.
+
 (3) Where a person fails to comply with the conditions stated in a notice under subsection (2),—
 
 - (a) the Minister may reactivate the person's liability for deportation by causing a deportation liability notice to be served on the person that sets out the grounds of the reactivation; and
-- (b) subject to [section 175(1)(e)](#DLM1440870), the person has 28 days from the date the deportation liability notice is served to leave New Zealand.
+- (b) subject to [section 175A(4)](#DLM6471304), the person has 28 days from the date the deportation liability notice is served to leave New Zealand.
 
 (4) In the case of a person who has appealed against his or her liability for deportation, the Minister must notify the Tribunal if the person’s liability for deportation is cancelled, suspended, or reactivated under subsection (1), (2), or (3)(a).
 
@@ -3753,6 +4063,13 @@ A deportation liability notice must be signed by the Minister or an immigration 
 (6) In the case of a person in imprisonment, the period referred to in subsection (2) commences on the date of the person’s release.
 
 (7) The cancellation or suspension of a person’s liability for deportation does not prevent the person from becoming liable for deportation on other grounds.
+
+<details><summary>Amendment history</summary>
+
+- Section 172(2A): inserted, on 7 May 2015, by [section 47(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655098) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 172(3)(b): amended, on 7 May 2015, by [section 47(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655098) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440866"></a>
 
@@ -3791,33 +4108,73 @@ A deportation liability notice must be signed by the Minister or an immigration 
 
 <a id="DLM1440870"></a>
 
-#### 175 When deportation order may be served
+#### 175 Service of deportation order
 
-(1) An immigration officer or a constable may serve a deportation order on a person,—
+(1) A deportation order may be served on a person who is liable for deportation on or after the date or time specified in [section 175A](#DLM6471304).
 
-- (a) where the person has been served with a deportation liability notice that does not give the person 14 days to give good reason why deportation should not proceed, and the person has no right of appeal against liability for deportation, as soon as the person has been served with the notice:
-- (b) where the person has been served with a deportation liability notice that allows the person 14 days from the date of service to give good reason why deportation should not proceed, and the person has no right of appeal against deportation, on or after the earlier of,—
-  - (i) if the person does not provide submissions as to good reason why deportation should not proceed, 15 days from the date of service; or
-  - (ii) if the person purports to give good reason, and the person to whom the reason is provided determines that deportation should continue, the day after the person is notified of that determination:
-- (c) where the person has a right to appeal under this Act against liability for deportation, on or after—
-  - (i) the expiry of the period for lodging such an appeal, where the person has not lodged such an appeal:
-  - (ii) the day after the appeal is withdrawn, if the person withdraws an appeal to the Tribunal:
-  - (iii) the day that is 28 days after the Tribunal determines an appeal against deportation, where the person lodged such an appeal and the liability for deportation was upheld (but subject to subparagraph (iv)):
-  - (iv) where the person has lodged an appeal to the High Court under [section 245](#DLM1440976),—
-    - (A) if the appeal is withdrawn, the day after the withdrawal:
-    - (B) if the liability for deportation is upheld, the day after the date on which the person was notified of the determination of the appeal:
-- (d) in the case of a person in respect of whom an order is made under [section 163](#DLM1440851), as soon as that order is made:
-- (e) in the case of a person who has breached the conditions stated in a notice or order suspending his or her liability for deportation under [section 172(2)](#DLM1440865) or [212(1)](#DLM1440928), the later of—
-  - (i) 28 days after service of a deportation liability notice on the person under [section 172(3)](#DLM1440865) or [212(3)(a)](#DLM1440928), as the case may be; and
-  - (ii) any applicable day determined under paragraph (c):
-- (f) if the person was the holder of a limited visa and paragraph (a) does not apply, as soon as the visa expires.
+(2) However, a deportation order may be served on an earlier date, if requested by the person liable for deportation.
 
-(2) A deportation order may be served on a person—
+(3) A deportation order may only be served by an immigration officer (or by another person on behalf of an immigration officer) or a constable.
 
-- (a) inside New Zealand or, if the person still holds a visa, outside New Zealand; and
-- (b) by personal service by an immigration officer (or by another person on behalf of an immigration officer) or by registered post addressed to the person's New Zealand address or an address supplied under [section 57(2)](#DLM1440666).
+(4) A deportation order may only be served on a person outside New Zealand if the person still holds a visa.
 
-(3) A person may be served with a deportation order earlier than otherwise allowed under subsection (1) if the person so requests.
+<details><summary>Amendment history</summary>
+
+- Section 175: replaced, on 7 May 2015, by [section 48](../2015/48-immigration-amendment-act-2015.md#DLM6110607) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
+<a id="DLM6471304"></a>
+
+#### 175A Time when deportation order may be served
+
+(1) Where a person has a right to give good reason why deportation should not proceed, the first day on which a deportation order may be served on the person is,—
+
+- (a) if the person does not provide submissions as to good reason why deportation should not proceed, the day that is 15 days after the date of service of a deportation liability notice on the person; or
+- (b) if the person provides submissions as to good reason why deportation should not proceed, and the person to whom the submissions are provided determines that deportation should continue, the day after the person is notified of that determination.
+
+(2) Where a person has a right to appeal under this Act against liability for deportation, the first day on which a deportation order may be served on the person is—
+
+- (a) the day after the expiry of the period for lodging an appeal, if the person has not lodged an appeal:
+- (b) where the person has lodged an appeal to the Tribunal,—
+  - (i) if the appeal is withdrawn, the day after the withdrawal:
+  - (ii) if the liability for deportation is upheld, the day that is 28 days after the Tribunal determines the appeal (but subject to paragraph (c)):
+- (c) where the person has applied under [section 245](#DLM1440976) for leave to appeal to the High Court,—
+  - (i) if the application for leave is withdrawn, the day after the withdrawal:
+  - (ii) if the High Court refuses leave to appeal, on the day after the expiry of the period for lodging an application for leave to the Court of Appeal in accordance with the rules of the Court of Appeal (but subject to subparagraph (iii)):
+  - (iii) if the person applies to the Court of Appeal for leave and leave is refused, the day after the person is notified of the Court of Appeal’s refusal:
+  - (iv) if the application for leave is granted but the appeal is withdrawn, the day after the withdrawal:
+  - (v) if the application for leave is granted and the person’s liability for deportation is upheld, the day after the person is notified of the determination of the appeal.
+
+(3) Where a person has both a right to give good reason why deportation should not proceed and a right to appeal under this Act against liability for deportation, the first day on which a deportation order may be served on the person is the later of—
+
+- (a) the first day on which the deportation order may be served under subsection (1); and
+- (b) the first day on which a deportation order may be served under subsection (2).
+
+(4) Where a person has breached the conditions stated in a notice or order suspending his or her liability for deportation under [section 172(2)](#DLM1440865) or [212(1)](#DLM1440928), the first day on which a deportation order may be served on the person is the later of—
+
+- (a) the day that is 28 days after service of a deportation liability notice on the person under [section 172(3)](#DLM1440865) or [212(3)(a)](#DLM1440928), as the case may be; and
+- (b) any applicable day determined under subsection (2).
+
+(5) A deportation order may be served immediately on a person in the following circumstances:
+
+- (a) where the person has been served with a deportation liability notice and the person does not have—
+  - (i) a right to give good reason why deportation should not proceed; or
+  - (ii) a right of appeal against liability for deportation:
+- (b) where an Order in Council under [section 163](#DLM1440851) has been made in respect of the person:
+- (c) where the person—
+  - (i) was unlawfully in New Zealand before 2 am on 29 November 2010; and
+  - (ii) continues to be unlawfully in New Zealand under this Act; and
+  - (iii) has no right of appeal under this Act against liability for deportation:
+- (d) where the person was the holder of a limited visa that has expired (unless that person has been served with a deportation liability notice under paragraph (a), in which case paragraph (a) applies).
+
+(6) In this section, a **right to give good reason why deportation should not proceed** means a right, stated in a deportation liability notice served on a person liable for deportation, to give good reason, not later than 14 days after the date of service of that notice, as to why deportation should not proceed.
+
+<details><summary>Amendment history</summary>
+
+- Section 175A: inserted, on 7 May 2015, by [section 48](../2015/48-immigration-amendment-act-2015.md#DLM6110607) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440871"></a>
 
@@ -3826,17 +4183,24 @@ A deportation liability notice must be signed by the Minister or an immigration 
 (1) A deportation order must specify—
 
 - (a) that the person named in the order is ordered to be deported from New Zealand; and
-- (b) that any visa held by the person will be cancelled when the person is deported; and
+- (b) that any visa held by the person has been, or will be, cancelled in accordance with [section 64(1)(ab)](#DLM1440676); and
 - (c) the provision of this Act under which the person became liable for deportation; and
 - (d) the ground or grounds for deportation; and
 - (e) the period of any prohibition on entry to New Zealand that the person named in the order is subject to; and
 - (f) the consequences of attempting to return to New Zealand during the period of prohibition; and
-- (g) any costs or estimate of costs to the Crown of the deportation, and the requirement to repay those costs.
+- (g) that the person is required to repay the actual or (if an estimate of costs is specified in the deportation order) the estimated costs of deportation.
 
 (2) A deportation order must be signed by—
 
 - (a) the Governor-General, if the order is made under [section 163](#DLM1440851); or
 - (b) an immigration officer, in any other case.
+
+<details><summary>Amendment history</summary>
+
+- Section 176(1)(b): replaced, on 7 May 2015, by [section 49(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655101) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 176(1)(g): replaced, on 7 May 2015, by [section 49(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655101) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM2388701"></a>
 
@@ -3856,12 +4220,19 @@ A deportation liability notice must be signed by the Minister or an immigration 
 (4) Whether or not an immigration officer considers cancelling a deportation order,—
 
 - (a) he or she is not obliged to give reasons for any decision, other than the reason that this subsection applies; and
+- (ab) privacy principle 6 (which relates to access to personal information and is set out in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) does not apply to any reasons for any decision relating to the purported application; and
 - (b) [section 23](../1982/156-official-information-act-1982.md#DLM65628) of the Official Information Act 1982 does not apply in respect of the decision.
 
 (5) However, to the extent that an immigration officer does have regard to any international obligations, the officer is obliged to record—
 
 - (a) a description of the international obligations; and
 - (b) the facts about the person's personal circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 177(4)(ab): inserted, on 7 May 2015, by [section 50](../2015/48-immigration-amendment-act-2015.md#DLM6110611) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440872"></a>
 
@@ -3892,13 +4263,29 @@ A deportation liability notice must be signed by the Minister or an immigration 
 | [Section 157](#DLM1440844) applies (sufficient reasons for temporary entry class visa holder to be deported) | 5 years |
 | [Section 159](#DLM1440847) applies (breached resident visa conditions) | 5 years |
 | [Section 156](#DLM1440843) applies (visa granted on basis of false identity) | permanent prohibition |
-| [Section 158](#DLM1440846) applies (convicted of gaining residence class visa by fraud, forgery, etc) | permanent prohibition |
+| [Section 158](#DLM1440846) applies (fraud, forgery, etc, in relation to an application) | permanent prohibition |
 | [Section 160](#DLM1440848) applies (new information as to character becomes available) | permanent prohibition |
 | [Section 162](#DLM1440850) applies (refugee or protection status cancelled for fraud, forgery, etc) | permanent prohibition |
 | [Section 161](#DLM1440849) applies (residence class visa holder convicted of specified offence) | permanent prohibition |
 | [Section 163](#DLM1440851) applies (certified as person constituting threat or risk to security) | permanent prohibition |
 
-(2) A person who is unlawfully in New Zealand but leaves New Zealand voluntarily before he or she is served with a deportation order is not subject to any period of prohibition on entry.
+(2) A person who is liable for deportation is not subject to any period of prohibition on entry if the person—
+
+- (a) is liable for deportation only on the grounds that the person is unlawfully in New Zealand; and
+- (b) leaves New Zealand voluntarily before he or she is served with a deportation order.
+
+(3) For the purposes of subsection (1), the relevant provision for determining why the person was deported is—
+
+- (a) the provision under which the person became liable for deportation, as stated in the last deportation order served on the person; or
+- (b) if no deportation order was served on the person, the provision under which liability for deportation arose, as stated in the last deportation liability notice served on the person.
+
+<details><summary>Amendment history</summary>
+
+- Section 179(1) table: amended, on 7 May 2015, by [section 51(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655102) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 179(2): replaced, on 7 May 2015, by [section 51(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655102) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 179(3): inserted, on 7 May 2015, by [section 51(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655102) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440876"></a>
 
@@ -4064,12 +4451,9 @@ The purpose of this Part is—
 
 (5) An appeal under this section must be brought not later than 42 days after the date the appellant is notified of the decision appealed against.
 
-(6) For the purposes of subsection (5), a written notice that is sent by post to an address supplied by the appellant under [section 57(2)](#DLM1440666) is treated as having been notified to him or her—
+(6) *\[Repealed\]*
 
-- (a) 7 days after the date on which the notice was posted, if the address is in New Zealand; or
-- (b) 14 days after the date on which the notice was posted, if the address is outside New Zealand.
-
-(7) Subsection (6) applies unless the appellant proves that he or she was not notified of the decision and the lack of notification did not result from any fault on his or her behalf.
+(7) *\[Repealed\]*
 
 (8) A person may bring review proceedings in a court in respect of a decision in relation to a residence class visa except if the decision is in relation to—
 
@@ -4077,6 +4461,13 @@ The purpose of this Part is—
 - (b) the cancellation of a resident visa granted outside New Zealand before the holder of the visa first arrives in New Zealand as the holder of the visa.
 
 1987 No 74 [s 18C(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 187(6): repealed, on 7 May 2015, by [section 52](../2015/48-immigration-amendment-act-2015.md#DLM5655104) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 187(7): repealed, on 7 May 2015, by [section 52](../2015/48-immigration-amendment-act-2015.md#DLM5655104) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440896"></a>
 
@@ -4210,7 +4601,7 @@ The purpose of this Part is—
 - (b) under [section 134(3)](#DLM1440811) to decline to accept for consideration the person’s claim to be recognised as a refugee:
 - (c) to decline the person’s claim to be recognised under any of [sections 129](#DLM1440799), [130](#DLM1440802), and [131](#DLM1440804) as a refugee or a protected person (whether or not the refugee and protection officer recognised the person as a refugee or a protected person under the grounds set out in another of those sections, or both of those other sections):
 - (d) to cease to recognise the person as a refugee or a protected person under [section 143](#DLM1440823):
-- (e) to cancel recognition of a New Zealand citizen as a refugee or a protected person on a ground under [section 145(b)](#DLM1440825).
+- (e) to cancel recognition of a New Zealand citizen as a refugee or a protected person under [section 145](#DLM1440825).
 
 (2) An appeal under this section must be brought,—
 
@@ -4228,8 +4619,10 @@ The purpose of this Part is—
 
 (6) The person must lodge a humanitarian appeal at the same time as lodging an appeal under this section (and, in respect of a person to whom subsection (5)(b) applies, the humanitarian appeal must be conducted as if he or she were a person liable for deportation). If the person is—
 
-- (a) successful on the appeal under this section, the Tribunal must dispense with its consideration of the person's humanitarian appeal (however, the person may lodge a humanitarian appeal subsequently if his or her claim for recognition is declined):
+- (a) successful on the appeal under this section, the Tribunal must dispense with its consideration of the person's humanitarian appeal:
 - (b) unsuccessful on the appeal under this section, the Tribunal must consider the person's humanitarian appeal.
+
+(6A) If the Tribunal dispenses (under subsection (6)(a)) with the consideration of a person's humanitarian appeal lodged at the same time as an appeal under subsection (1)(a) or (b), the person may subsequently lodge a humanitarian appeal only if it is lodged, as required by subsection (6), at the same time as an appeal under subsection (1)(c).
 
 (7) If the person does not lodge a humanitarian appeal in accordance with subsection (6), the person is not entitled to a humanitarian appeal against his or her liability for deportation, whether the liability currently exists or may arise in the future.
 
@@ -4251,6 +4644,9 @@ The purpose of this Part is—
 
 <details><summary>Amendment history</summary>
 
+- Section 194(1)(e): amended, on 7 May 2015, by [section 53(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655105) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 194(6)(a): amended, on 7 May 2015, by [section 53(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655105) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 194(6A): inserted, on 7 May 2015, by [section 53(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655105) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 194(9)(ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
@@ -4313,14 +4709,22 @@ The purpose of this Part is—
   - (i) a claim for refugee status in another country:
   - (ii) a claim for protection in another country.
 
-(2) The Tribunal may uphold or reverse the decision of the refugee and protection officer.
+(2) The Tribunal may dismiss or allow the appeal.
 
-(3) If the Tribunal reverses the decision,—
+(3) If the Tribunal allows the appeal,—
 
 - (a) it must refer the claim back to a refugee and protection officer for consideration; and
-- (b) if the decision relates to a person to whom [section 194(5)](#DLM1440904) applies, it must dispense with its consideration of any humanitarian appeal lodged by the person in accordance with [section 194(6)(a)](#DLM1440904).
+- (b) if the appeal relates to a person to whom [section 194(5)](#DLM1440904) applies, it must dispense with its consideration of any humanitarian appeal lodged by the person in accordance with [section 194(6)(a)](#DLM1440904).
 
 (4) To avoid doubt, nothing in subsection (1) requires the Tribunal to seek any information, evidence, or submissions further to those provided by the appellant.
+
+<details><summary>Amendment history</summary>
+
+- Section 196(2): amended, on 7 May 2015, by [section 54(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655106) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 196(3): amended, on 7 May 2015, by [section 54(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655106) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 196(3)(b): amended, on 7 May 2015, by [section 54(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655106) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM2390000"></a>
 
@@ -4335,20 +4739,28 @@ The purpose of this Part is—
 
 (2) For the purposes of determining the matter in subsection (1), the Tribunal must not treat the actions of any other person in relation to the claim or the claimant as a mitigating factor.
 
-(3) The Tribunal may uphold or reverse the decision of the refugee and protection officer.
+(3) The Tribunal may dismiss or allow the appeal.
 
-(4) If the Tribunal reverses the decision,—
+(4) If the Tribunal allows the appeal,—
 
 - (a) it must refer the claim back to a refugee and protection officer for consideration; and
-- (b) if the decision relates to a person to whom [section 194(5)](#DLM1440904) applies, it must, in accordance with [section 194(6)(a)](#DLM1440904), dispense with its consideration of any humanitarian appeal lodged by the person.
+- (b) if the appeal relates to a person to whom [section 194(5)](#DLM1440904) applies, it must, in accordance with [section 194(6)(a)](#DLM1440904), dispense with its consideration of any humanitarian appeal lodged by the person.
 
 (5) To avoid doubt, nothing in subsection (1) requires the Tribunal to seek any information, evidence, or submissions further to those provided by the appellant.
+
+<details><summary>Amendment history</summary>
+
+- Section 197(3): amended, on 7 May 2015, by [section 55(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655107) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 197(4): amended, on 7 May 2015, by [section 55(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655107) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 197(4)(b): amended, on 7 May 2015, by [section 55(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655107) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440909"></a>
 
 #### 198 Determination of appeal against declining of claim for recognition, cancellation of recognition, or cessation of recognition
 
-(1) Where an appeal is brought under [section 194(1)(c) or (d)](#DLM1440904), the Tribunal must—
+(1) Where an appeal is brought under [section 194(1)(c), (d), or (e)](#DLM1440904), the Tribunal must—
 
 - (a) determine the matter de novo; and
 - (b) determine, in the following order:
@@ -4360,21 +4772,30 @@ The purpose of this Part is—
   - (ii) committed a serious non-political crime outside New Zealand before coming to New Zealand; or
   - (iii) been guilty of acts contrary to the purposes and principles of the United Nations.
 
-(2) Where an appeal is brought under [section 194(1)(e)](#DLM1440904) (being an appeal against a decision by a refugee and protection officer to cancel recognition of a New Zealand citizen as a refugee or a protected person on a ground under [section 145(b)](#DLM1440825)), the Tribunal must—
+(2) However, if the appeal is brought under [section 194(1)(e)](#DLM1440904) and relates to a decision to cancel recognition on the grounds that [section 145(b)(i) or (iii)](#DLM1440825) (or both) apply, the Tribunal must—
 
 - (a) determine the matter de novo; and
-- (b) except if the appeal relates to a ground under [section 145(b)(ii)](#DLM1440825), determine whether—
+- (b) determine whether either or both of the following apply:
   - (i) recognition of the person as a refugee or a protected person may have been procured by fraud, forgery, false or misleading representation, or concealment of relevant information:
   - (ii) the matters dealt with in Articles 1D, 1E, and 1F of the Refugee Convention may not have been able to be properly considered by a refugee and protection officer for any reason, including by reason of fraud, forgery, false or misleading representation, or concealment of relevant information; and
-- (c) determine, in relation to the person, the matters referred to in subsection (1)(b) and (c) of this section.
+- (c) if it finds that either or both of the matters under paragraph (b) do apply, determine the matters described in subsection (1)(b) and (c); and
+- (d) if it does not find that either of the matters described in paragraph (b) applies, allow the appeal.
 
-(3) The Tribunal may uphold or reverse the decision of the refugee and protection officer, but may not refer the claim back to a refugee and protection officer for reconsideration.
+(3) The Tribunal may dismiss or allow the appeal, but may not refer the claim back to a refugee and protection officer for reconsideration.
 
-(4) If the Tribunal reverses a decision in relation to a person to whom [section 194(5)](#DLM1440904) applies, the Tribunal must dispense with its consideration of any humanitarian appeal lodged by the person in accordance with [section 194(6)(a)](#DLM1440904).
+(4) If the Tribunal allows an appeal in relation to a person to whom [section 194(5)](#DLM1440904) applies, the Tribunal must dispense with its consideration of any humanitarian appeal lodged by the person in accordance with [section 194(6)(a)](#DLM1440904).
 
 (5) To avoid doubt, nothing in subsection (1) requires the Tribunal to seek any information, evidence, or submissions further to those provided by the appellant.
 
-1987 No 74 [s 129P(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+<details><summary>Amendment history</summary>
+
+- Section 198(1): amended, on 7 May 2015, by [section 56(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655108) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 198(2): replaced, on 7 May 2015, by [section 56(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655108) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 198(3): amended, on 7 May 2015, by [section 56(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655108) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 198(4): amended, on 7 May 2015, by [section 56(4)](../2015/48-immigration-amendment-act-2015.md#DLM5655108) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 198 compare note: repealed, on 7 May 2015, by [section 56(5)](../2015/48-immigration-amendment-act-2015.md#DLM5655108) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440910"></a>
 
@@ -4454,9 +4875,8 @@ The Tribunal must allow an appeal against liability for deportation on the facts
 
 - (a) in the case of an appellant liable for deportation under [section 155](#DLM1440842), the Tribunal is satisfied, on the balance of probabilities, that the resident visa or permanent resident visa was not granted as a result of an administrative error:
 - (b) in the case of an appellant liable for deportation under [section 156(1)(b)](#DLM1440843), the Tribunal is satisfied, on the balance of probabilities, that the resident visa or permanent resident visa was not granted to the person in a false identity:
-- (c) in the case of an appellant liable for deportation under [section 158(1)(b)](#DLM1440846), the Tribunal is satisfied, on the balance of probabilities, that—
-  - (i) the resident visa or permanent resident visa or entry permission concerned was not procured through fraud, forgery, false or misleading representation, or concealment of relevant information; or
-  - (ii) the resident visa or permanent resident visa had not been granted to the person on the basis of a visa procured through fraud, forgery, false or misleading representation, or concealment of relevant information:
+- (c) in the case of an appellant liable for deportation under [section 158(1)(b)(i)](#DLM1440846), the Tribunal is satisfied, on the balance of probabilities, that none of the information provided in relation to the person's application, or purported application, for a residence class visa or entry permission was fraudulent, forged, false, or misleading, and no relevant information was concealed:
+- (ca) in the case of an appellant liable for deportation under [section 158(1)(b)(ii)](#DLM1440846), the Tribunal is satisfied, on the balance of probabilities, that none of the information provided in relation to the person's, or any other person’s, application, or purported application, for a visa on the basis of which the residence class visa was granted was fraudulent, forged, false, or misleading, and no relevant information was concealed:
 - (d) in the case of an appellant liable for deportation under [section 159](#DLM1440847), the Tribunal is satisfied, on the balance of probabilities, that—
   - (i) the conditions of the resident visa were met; or
   - (ii) the resident has not materially breached the conditions of his or her visa:
@@ -4466,6 +4886,13 @@ The Tribunal must allow an appeal against liability for deportation on the facts
 - (f) in the case of an appellant liable for deportation under [section 162](#DLM1440850), the Tribunal is not satisfied that—
   - (i) the person's recognition as a refugee or a protected person may have been procured by fraud, forgery, false or misleading representation, or concealment of relevant information; or
   - (ii) the matters dealt with in Articles 1D, 1E, and 1F of the Refugee Convention may not have been able to be properly considered by a refugee and protection officer (or a refugee status officer under the former Act) for any reason, including by reason of fraud, forgery, false or misleading representation, or concealment of relevant information.
+
+<details><summary>Amendment history</summary>
+
+- Section 202(c): replaced, on 7 May 2015, by [section 57](../2015/48-immigration-amendment-act-2015.md#DLM5655109) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 202(ca): inserted, on 7 May 2015, by [section 57](../2015/48-immigration-amendment-act-2015.md#DLM5655109) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440916"></a>
 
@@ -4529,13 +4956,24 @@ The Tribunal must allow an appeal against liability for deportation on the facts
 (2) No person may appeal to the Tribunal on humanitarian grounds—
 
 - (a) against any liability for deportation arising from the expiry or cancellation of a limited visa; or
-- (b) if he or she is a person to whom [section 210(2)](#DLM1440926) or [216(2)](#DLM1440932) applies; or
-- (c) whose liability for deportation arises by way of a deportation order under [section 163](#DLM1440851).
+- (b) if he or she is a person to whom [section 115](#DLM1440760), [154(5)](#DLM1440841), [210(2)](#DLM1440926), or [216(2)](#DLM1440932) applies; or
+- (c) whose liability for deportation arises by way of a deportation order under [section 163](#DLM1440851); or
+- (d) if he or she holds a limited visa and is liable for deportation under [section 155](#DLM1440842), [156](#DLM1440843), or [157](#DLM1440844); or
+- (e) if the person is liable for deportation under [section 155](#DLM1440842) because he or she re-entered New Zealand while subject to a period of prohibition on entry.
 
 (3) No person may appeal to the Tribunal on humanitarian grounds against his or her liability for deportation if the person has—
 
 - (a) failed to lodge a humanitarian appeal at the same time as lodging an appeal in relation to a claim or a subsequent claim, where he or she is required to do so under this Act; or
 - (b) had a humanitarian appeal heard by the Tribunal in relation to a claim or a subsequent claim.
+
+<details><summary>Amendment history</summary>
+
+- Section 206(2)(b): amended, on 7 May 2015, by [section 58(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655110) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 206(2)(c): amended, on 7 May 2015, by [section 58(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655110) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 206(2)(d): inserted, on 7 May 2015, by [section 58(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655110) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 206(2)(e): inserted, on 7 May 2015, by [section 58(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655110) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440921"></a>
 
@@ -4836,6 +5274,22 @@ If the Tribunal decides that an appeal against liability for deportation should 
 
 The Tribunal may at any time dismiss an appeal that it is satisfied is frivolous or vexatious.
 
+<a id="DLM6471306"></a>
+
+#### 224A Annual report on performance of Tribunal's functions
+
+(1) The chair of the Tribunal must, in each year, provide a report to the Minister of Justice, the Minister of Immigration, and the Minister for Courts on the performance of the Tribunal's functions under this Act in respect of the financial year ending in that year.
+
+(2) The report must include details of both the number of determinations and the nature of the determinations made by the Tribunal in the period to which the report relates.
+
+(3) The Minister of Justice must present a copy of the report to the House of Representatives as soon as practicable after it is provided to that Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 224A: inserted, on 7 May 2015, by [section 59](../2015/48-immigration-amendment-act-2015.md#DLM5655111) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
 ### Procedure for appeals and matters
 
 <a id="DLM1440944"></a>
@@ -4846,14 +5300,21 @@ The Tribunal may at any time dismiss an appeal that it is satisfied is frivolous
 
 (2) The appellant or affected person must—
 
-- (a) provide the Tribunal with—
-  - (i) a current address in New Zealand to which communications relating to the appeal or matter may be sent or, in the case of an appeal under [section 187](#DLM1440895) by a person who is outside New Zealand, an address to which communications relating to the appeal may be sent; and
-  - (ii) if applicable, the appellant's or the affected person's current residential address in New Zealand (if any); and
-- (b) notify the Tribunal in a timely manner of a change in any of those addresses.
+- (a) provide the Tribunal with a contact address and an address for service; and
+- (b) notify the Tribunal in a timely manner of a change in either of those addresses.
 
-(3) An applicant must also provide to the Tribunal a current address in New Zealand to which communications relating to the matter may be sent.
+(3) *\[Repealed\]*
 
-(4) The Tribunal may rely on the latest address provided for the purpose of communications relating to an appeal or matter.
+(4) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 225(2)(a): replaced, on 7 May 2015, by [section 60(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655113) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 225(2)(b): amended, on 7 May 2015, by [section 60(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655113) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 225(3): repealed, on 7 May 2015, by [section 60(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655113) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 225(4): repealed, on 7 May 2015, by [section 60(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655113) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440945"></a>
 
@@ -5139,7 +5600,9 @@ In any oral hearing for proceedings involving classified information, the Tribun
 
 (1) Where any party to an appeal to, or matter before, the Tribunal (being either the person who appealed or applied to the Tribunal, an affected person, or the Minister, chief executive, or other person) is dissatisfied with any determination of the Tribunal in the proceedings as being erroneous in point of law, that party may, with the leave of the High Court (or, if the High Court refuses leave, with the leave of the Court of Appeal), appeal to the High Court on that question of law.
 
-(2) Every appeal under this section must be brought—
+(1A) A decision by the Court of Appeal to refuse leave to appeal to the High Court is final.
+
+(2) An application to the High Court under this section for leave to appeal must be made—
 
 - (a) not later than 28 days after the date on which the decision of the Tribunal to which the appeal relates was notified to the party appealing; or
 - (b) within such further time as the High Court may allow on application made before the expiry of that 28-day period.
@@ -5155,6 +5618,13 @@ In any oral hearing for proceedings involving classified information, the Tribun
 (5) Subject to subsection (2), every appeal under this section must be dealt with in accordance with the rules of the court, with any modifications necessary to reflect the provisions of this Act, including any ancillary general practices and procedures developed under [section 260](#DLM1440995).
 
 1987 No 74[s 115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 245(1A): inserted, on 7 May 2015, by [section 61(1)](../2015/48-immigration-amendment-act-2015.md#DLM6419104) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 245(2): amended, on 7 May 2015, by [section 61(2)](../2015/48-immigration-amendment-act-2015.md#DLM6419104) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440978"></a>
 
@@ -5174,18 +5644,25 @@ In any oral hearing for proceedings involving classified information, the Tribun
 
 #### 247 Special provisions relating to judicial review
 
-(1) Any review proceedings in respect of a statutory power of decision arising out of or under this Act must be commenced not later than 28 days after the date on which the person concerned is notified of the decision, unless the High Court decides that, by reason of special circumstances, further time should be allowed.
+(1) Any review proceedings in respect of a statutory power of decision arising out of or under this Act must be commenced not later than 28 days after the date on which the person concerned is notified of the decision, unless—
 
-(2) Where a person intends to both appeal against a decision of the Tribunal under this Act and bring review proceedings in respect of that same decision,—
+- (a) the High Court decides that, by reason of special circumstances, further time should be allowed; or
+- (b) leave is required, under [section 249(3)](#DLM1440982), before proceedings may be commenced (in which case section 249(4) applies).
 
-- (a) the person must lodge both the application for appeal and the application for judicial review together; and
-- (b) the High Court must endeavour to hear both matters together, unless it considers it impracticable in the particular circumstances of the case to do so.
+(2) *\[Repealed\]*
 
 (3) In this section, **statutory power of decision** has the same meaning as in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972.
 
 (4) Nothing in this section limits the time for bringing review proceedings challenging the vires of any regulations made under this Act.
 
 1987 No 74 [s 146A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 247(1): replaced, on 7 May 2015, by [section 62](../2015/48-immigration-amendment-act-2015.md#DLM6419105) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 247(2): repealed, on 7 May 2015, by [section 62](../2015/48-immigration-amendment-act-2015.md#DLM6419105) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440981"></a>
 
@@ -5195,27 +5672,71 @@ The Minister, the chief executive, or a refugee and protection officer, as the c
 
 <a id="DLM1440982"></a>
 
-#### 249 Restriction on review
+#### 249 Restriction on judicial review of matters within Tribunal’s jurisdiction
 
 (1) No review proceedings may be brought in any court in respect of a decision where the decision (or the effect of the decision) may be subject to an appeal to the Tribunal under this Act unless an appeal is made and the Tribunal issues final determinations on all aspects of the appeal.
 
-(1A) No review proceedings may be brought in any court in respect of any matter before the Tribunal unless the Tribunal has issued final determinations in respect of the matter.
+(2) No review proceedings may be brought in any court in respect of any matter before the Tribunal unless the Tribunal has issued final determinations in respect of the matter.
 
-(1B) Review proceedings may then only be brought in respect of a decision or matter described in subsection (1) or (1A) if the High Court has granted leave to bring the proceedings or, if the High Court has refused to do so, the Court of Appeal has granted leave.
+(3) Review proceedings may then only be brought in respect of a decision or matter described in subsection (1) or (2) if the High Court has granted leave to bring the proceedings or, if the High Court has refused to do so, the Court of Appeal has granted leave.
 
-(1C) In determining whether to grant leave for the purposes of this section, the court to which the application for leave is made must have regard to—
+(4) An application to the High Court for leave to bring review proceedings must be made—
+
+- (a) not later than 28 days after the date on which the Tribunal’s determination in respect of the decision or matter to which the review proceedings relate is notified to the person bringing the proceedings; or
+- (b) within such further time as the High Court may allow on application made before the expiry of that 28-day period.
+
+(5) A decision by the Court of Appeal to refuse leave to bring review proceedings in the High Court is final.
+
+(6) In determining whether to grant leave for the purposes of this section, the court to which the application for leave is made must have regard to—
 
 - (a) whether review proceedings would involve issues that could not be adequately dealt with in an appeal against the final determination of the Tribunal; and
 - (b) if paragraph (a) applies, whether those issues are, by reason of their general or public importance or for any other reason, issues that ought to be submitted to the High Court for review.
 
-(2) Nothing in this section limits any other provision of this Act that affects or restricts the ability to bring review proceedings.
+(7) A court that grants leave under subsection (3) to bring review proceedings must state the issue or issues to be determined in the proceedings.
+
+(8) Nothing in this section limits any other provision of this Act that affects or restricts the ability to bring review proceedings.
 
 <details><summary>Amendment history</summary>
 
-- Section 249(1): replaced, on 19 June 2013, by [section 10](../2013/39-immigration-amendment-act-2013.md#DLM4439233) of the Immigration Amendment Act 2013 (2013 No 39).
-- Section 249(1A): inserted, on 19 June 2013, by [section 10](../2013/39-immigration-amendment-act-2013.md#DLM4439233) of the Immigration Amendment Act 2013 (2013 No 39).
-- Section 249(1B): inserted, on 19 June 2013, by [section 10](../2013/39-immigration-amendment-act-2013.md#DLM4439233) of the Immigration Amendment Act 2013 (2013 No 39).
-- Section 249(1C): inserted, on 19 June 2013, by [section 10](../2013/39-immigration-amendment-act-2013.md#DLM4439233) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 249: replaced, on 7 May 2015, by [section 63](../2015/48-immigration-amendment-act-2015.md#DLM6419106) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
+<a id="DLM6471307"></a>
+
+#### 249A Applications for appeal and judicial review of Tribunal decision to be lodged together
+
+(1) This section applies if a person intends to both appeal against a determination of the Tribunal under this Act and bring review proceedings in respect of that same decision.
+
+(2) The person must—
+
+- (a) lodge the application for leave to appeal and the application for leave to bring review proceedings together; and
+- (b) if both applications for leave are granted, lodge the application for appeal and the application for judicial review together.
+
+(3) The High Court must, unless it considers it impracticable in the particular circumstances of the case to do so,—
+
+- (a) endeavour to determine both applications for leave together; and
+- (b) if both applications for leave are granted, endeavour to hear the appeal and the review proceedings together.
+
+<details><summary>Amendment history</summary>
+
+- Section 249A: inserted, on 7 May 2015, by [section 63](../2015/48-immigration-amendment-act-2015.md#DLM6419106) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
+<a id="DLM6471308"></a>
+
+#### 249B Appeal to Court of Appeal against judicial review of matters within Tribunal’s jurisdiction
+
+(1) This section applies in respect of judicial review proceedings for which leave was granted under [section 249(3)](#DLM1440982).
+
+(2) Any party to the proceedings who is dissatisfied with any determination of the High Court in the proceedings may, with the leave of the High Court (or, if the High Court refuses leave, with the leave of the Court of Appeal), appeal to the Court of Appeal. [Section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 applies to any such appeal.
+
+(3) In determining whether to grant leave to appeal under this section, the court to which the application for leave is made must have regard to whether the issue involved in the appeal is one that, by reason of its general or public importance or for any other reason, ought to be submitted to the Court of Appeal for its decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 249B: inserted, on 7 May 2015, by [section 63](../2015/48-immigration-amendment-act-2015.md#DLM6419106) of the Immigration Amendment Act 2015 (2015 No 48).
 
 </details>
 
@@ -5742,12 +6263,13 @@ The persons and bodies who may be required by certificate under [section 274](#D
 (1) An immigration officer may exercise the powers in subsection (3) in the circumstances described in subsection (2) for the following purposes:
 
 - (a) determining whether a person is complying with work-related conditions of his or her visa:
-- (b) determining whether an employer is complying with the employer's obligations under this Act:
-- (c) locating a person who is liable for deportation.
+- (b) determining whether an employer is complying with the employer's obligations (which, to avoid doubt, includes the obligation not to commit an offence) under this Act:
+- (c) locating a person who is liable for deportation:
+- (d) determining whether a person who is working for an employer in New Zealand is entitled to work in New Zealand.
 
 (2) An immigration officer may exercise the powers in subsection (3) where the officer believes on reasonable grounds that—
 
-- (a) there is kept on any business premises—
+- (a) there is kept on any premises—
   - (i) any wages and time record kept by an employer in accordance with the provisions of any Act; or
   - (ii) any other document relating to the remuneration or employment conditions of an employee; and
 - (b) there may be information in that record or other document relating to a person who is—
@@ -5763,7 +6285,18 @@ The persons and bodies who may be required by certificate under [section 274](#D
 
 (4) An immigration officer may exercise the powers in subsection (3) at any reasonable time during which work is being carried out on the premises or the premises are open for business, whether by day or by night, without a warrant or any other authority than this section.
 
+(5) In this section, **premises** includes a dwellinghouse.
+
 1987 No 74[s 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 277(1)(b): amended, on 7 May 2015, by [section 65(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655118) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 277(1)(d): inserted, on 7 May 2015, by [section 65(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655118) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 277(2)(a): amended, on 7 May 2015, by [section 65(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655118) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 277(5): inserted, on 7 May 2015, by [section 65(4)](../2015/48-immigration-amendment-act-2015.md#DLM5655118) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1441019"></a>
 
@@ -5817,6 +6350,29 @@ The persons and bodies who may be required by certificate under [section 274](#D
 
 1987 No 74 [s 136(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
+<a id="DLM6471309"></a>
+
+#### 279A Treatment of identity documents and other things
+
+(1) In this section and [sections 280 to 281B](#DLM1441022), **identity document**, in relation to a person, means all or any of the following:
+
+- (a) documentary or other evidence of the person’s identity:
+- (b) any passport or certificate of identity relating or purporting to relate to the person, whether or not it also relates to any other person:
+- (c) any passport or certificate of identity relating to a dependent child of the person (but only in circumstances where there is good cause to suspect that the child is liable for deportation or turnaround).
+
+(2) Any identity documents or things surrendered or obtained under [sections 280 to 281B](#DLM1441022) may be used by the Crown toward effecting the person's deportation or departure from New Zealand.
+
+(3) To the extent that any identity documents or things surrendered or obtained under [sections 280 to 281B](#DLM1441022) are not used or required for the person's deportation or departure from New Zealand, they must be returned to the person—
+
+- (a) on the person's departure from New Zealand or on the person being granted a visa and entry permission; or
+- (b) when the person's liability for deportation is cancelled or suspended, or ceases for any reason.
+
+<details><summary>Amendment history</summary>
+
+- Section 279A: inserted, on 7 May 2015, by [section 67](../2015/48-immigration-amendment-act-2015.md#DLM5655129) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
 <a id="DLM1441022"></a>
 
 #### 280 Power of immigration officer to request information and documents where liability for deportation or turnaround suspected
@@ -5824,11 +6380,9 @@ The persons and bodies who may be required by certificate under [section 274](#D
 (1) If an immigration officer has good cause to suspect that a person is liable for deportation or turnaround, the officer may, for the purpose of establishing whether that is the case, request the person to do 1 or more of the following things:
 
 - (a) supply the person's full name (or names, if the person is known by more than 1 name), date of birth, country of birth, nationality, and residential address:
-- (b) produce for inspection documentary or other evidence of the person’s identity:
-- (c) produce any passport or certificate of identity relating or purporting to relate to the person, whether or not it also relates to any other person:
-- (d) produce any passport or certificate of identity relating to any dependent child of the person who the immigration officer also has good cause to suspect is liable for deportation or turnaround:
-- (e) surrender any of the documents or other things produced under paragraph (b), (c), or (d):
-- (f) if the person does not currently have in his or her possession any of the documents or other things referred to in paragraph (b), (c), or (d), give the officer details of where they can be found and who is holding them.
+- (b) produce any identity documents for inspection:
+- (c) surrender any identity document produced under paragraph (b):
+- (d) if the person does not currently have in his or her possession an identity document requested by the officer, give details to the officer of where it can be found or who is holding it.
 
 (2) Before acting under subsection (1), the immigration officer must—
 
@@ -5837,21 +6391,73 @@ The persons and bodies who may be required by certificate under [section 274](#D
 
 1987 No 74[s 138A(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 280(1): replaced, on 7 May 2015, by [section 68](../2015/48-immigration-amendment-act-2015.md#DLM5655132) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
 <a id="DLM1441023"></a>
 
-#### 281 Powers on deportation or turnaround
+#### 281 Power to require information from person liable for deportation or turnaround
 
-(1) Where a person is liable for deportation or turnaround,—
+Where a person is liable for deportation or turnaround, an immigration officer may require the person to—
 
-- (a) in addition to the powers referred to in [section 280](#DLM1441022), an immigration officer may—
-  - (i) require the person to give to the officer written authority to obtain from any other person documents or other things of a kind referred to in [section 280(1)(b), (c), or (d)](#DLM1441022) held by or on behalf of the person; and
-  - (ii) require the person to produce and surrender any travel tickets or cash or security in lieu of travel tickets, held by or on behalf of the person; and
-- (b) any documents or other things surrendered or obtained may be used by the Crown towards effecting the person’s deportation or departure from New Zealand.
+- (a) do any of the things in section 280(1); and
+- (b) produce and surrender any travel tickets, or cash or security in lieu of travel tickets, held by the person.
 
-(2) To the extent that any documents or things surrendered or obtained under subsection (1) or [section 280(1)](#DLM1441022) are not used or required for the person’s deportation or departure, they must be returned to the person—
+<details><summary>Amendment history</summary>
 
-- (a) on the person’s departure from New Zealand or on the person being granted a visa and entry permission; or
-- (b) when the person’s liability for deportation is cancelled or suspended, or ceases for any reason.
+- Section 281: replaced, on 7 May 2015, by [section 69](../2015/48-immigration-amendment-act-2015.md#DLM5655133) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
+<a id="DLM6471311"></a>
+
+#### 281A Obligation of third parties to surrender identity documents
+
+(1) A person (**person A**) must surrender an identity document relating to another person (**person B**) to an immigration officer if—
+
+- (a) person B—
+  - (i) has failed to produce or surrender the identity document when required to do so under [section 280](#DLM1441022) or [281](#DLM1441023); or
+  - (ii) has told an immigration officer where the identity document may be found or who is holding it; and
+- (b) the immigration officer has good cause to suspect that person A is in possession of the identity document; and
+- (c) the immigration officer gives person A a certificate in the prescribed form that requires person A to surrender the identity document.
+
+(2) No action lies against person A in any court if, pursuant to a requirement or purported requirement under this section by an immigration officer, person A surrenders an identity document relating to person B to the immigration officer.
+
+<details><summary>Amendment history</summary>
+
+- Section 281A: inserted, on 7 May 2015, by [section 69](../2015/48-immigration-amendment-act-2015.md#DLM5655133) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
+<a id="DLM6471314"></a>
+
+#### 281B Power of entry and search for identity documents
+
+(1) An authorised immigration officer may, in order to facilitate the deportation or turnaround of a person, exercise the powers in subsection (2) if—
+
+- (a) the person is liable for deportation or turnaround; and
+- (b) the person has refused a requirement under [section 281](#DLM1441023) to produce or surrender an identity document required under that section; and
+- (c) the immigration officer has reasonable grounds to believe that the identity document is at the place to be entered and searched; and
+- (d) the place proposed to be entered and searched is—
+  - (i) the place (which may include a vehicle) where the person is currently located; or
+  - (ii) the person's abode; or
+  - (iii) any premises or vehicle owned by, or under the control of, the person.
+
+(2) An immigration officer may at any reasonable time, without a warrant or any other authority than this section, do either or both of the following:
+
+- (a) enter and search a place referred to in subsection (1)(d):
+- (b) seize any identity document that a person has been required to produce or surrender and that is found at the place.
+
+(3) However, an immigration officer must not exercise any power under this section until on or after the date on which section 285A (as inserted by the [Immigration Amendment Act 2015](../2015/48-immigration-amendment-act-2015.md#DLM5655000)) comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 281B: inserted, on 7 May 2015, by [section 69](../2015/48-immigration-amendment-act-2015.md#DLM5655133) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 ### Powers at border
 
@@ -5915,10 +6521,10 @@ An immigration officer may, at any time of day or night, without a warrant or an
 - (a) detecting an offence against this Act; or
 - (b) apprehending a person who is liable for deportation or turnaround.
 
-(2) An immigration officer may at any time for a purpose described in subsection (1), without a warrant or any other authority than this section, and by force if necessary, enter and search any border place where the officer has good cause to believe that—
+(2) An immigration officer may at any time for a purpose described in subsection (1), without a warrant or any other authority than this section, and by force if necessary, enter and search any border place where the officer—
 
-- (a) an offence against this Act is likely to be, or is being, committed; or
-- (b) a person to whom subsection (1)(b) applies is in the place.
+- (a) has good cause to suspect that an offence against this Act is likely to be, or is being, committed; or
+- (b) believes on reasonable grounds that a person to whom subsection (1)(b) applies is in the place.
 
 (3) In subsection (2), **border place** means—
 
@@ -5927,85 +6533,153 @@ An immigration officer may, at any time of day or night, without a warrant or an
 - (c) any land or premises in a port, including a containerbase, immigration control area, wharf, or transit building:
 - (d) a pier or other structure attached to and extending from any shore or bank described in paragraph (b).
 
+<details><summary>Amendment history</summary>
+
+- Section 285(2): amended, on 7 May 2015, by [section 70(1)](../2015/48-immigration-amendment-act-2015.md#DLM6110612) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 285(2)(a): replaced, on 7 May 2015, by [section 70(2)](../2015/48-immigration-amendment-act-2015.md#DLM6110612) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 285(2)(b): replaced, on 7 May 2015, by [section 70(2)](../2015/48-immigration-amendment-act-2015.md#DLM6110612) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
 ### Powers relating to deportation and turnaround
 
 <a id="DLM1441031"></a>
 
 #### 286 Powers of entry and search relating to deportation
 
-For the purpose of serving any deportation liability notice or executing a deportation order, an immigration officer may, without further authority than this section, and by force if necessary,—
+For the purpose of serving any deportation liability notice, deportation order, or removal order, or executing a deportation order or removal order, an immigration officer may, without further authority than this section, and by force if necessary,—
 
 - (a) enter and search at any reasonable time by day or night any building or premises in which the officer believes on reasonable grounds that the person named in the notice or order is present; and
-- (b) serve the notice or execute the deportation order.
+- (b) serve the notice or order, or execute the deportation order or removal order.
 
 1987 No 74 [s 137(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 286: amended, on 7 May 2015, by [section 72(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655141) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 286(b): amended, on 7 May 2015, by [section 72(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655141) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
 <a id="DLM1441032"></a>
 
-#### 287 Special powers pending deportation or turnaround
+#### 287 Special biometric information
 
-Where any person is liable for deportation or turnaround, an immigration officer has such of the following powers as are necessary to meet the entry or transit requirements of any country to which or through which the person is to travel:
+For the purposes of [sections 288 to 290A](#DLM1441033), **special biometric information** means, in relation to any person, any of the following that are or may be required in order to meet the entry or transit requirements of any country to which or through which the person is to travel:
 
-- (a) the power to photograph and measure the person:
-- (b) the power to take the person’s fingerprints, palm-prints, or footprints, or a scan of the person's irises.
+- (a) the person's palm-prints:
+- (b) the person's footprints:
+- (c) measurements of the whole person:
+- (d) photographs of the whole person.
 
-1987 No 74 [s 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+<details><summary>Amendment history</summary>
+
+- Section 287: replaced, on 7 May 2015, by [section 73](../2015/48-immigration-amendment-act-2015.md#DLM5655142) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1441033"></a>
 
-#### 288 Immigration officer may require biometric information to determine compliance with Act
+#### 288 Requirement to allow collection of biometric information and special biometric information
 
-(1) Subsection (2) applies where an immigration officer has good cause to suspect that a person—
+(1) If a person is liable for deportation or turnaround, an immigration officer may require the person to allow biometric information, special biometric information, or both to be collected from him or her.
 
-- (a) is liable for deportation or turnaround; or
-- (b) is not complying with, or is materially breaching, the conditions of the person’s visa; or
-- (c) is undertaking work or a course of study where the person is not entitled to undertake that work or study under this Act; or
-- (d) has obtained a visa under a fraudulent identity.
+(2) An immigration officer may require a person to allow biometric information to be collected from him or her if the immigration officer has good cause to suspect any of the following matters, and the immigration officer requires the biometric information in order to determine any of those matters:
 
-(2) In order to determine whether any of the matters in subsection (1) apply to the person, an immigration officer may require the person to allow biometric information to be collected from him or her.
+- (a) that the person is liable for deportation or turnaround:
+- (b) that the person is not complying with, or is materially breaching, the conditions of the person's visa:
+- (c) that the person is undertaking work or a course of study but is not entitled to undertake that work or study under this Act:
+- (d) that the person has obtained a visa under a fraudulent identity.
+
+(3) Any biometric information or special biometric information obtained from a person under subsection (1), or under a compulsion order made under [section 290](#DLM1441035) on an application under [section 289(1)](#DLM1441034) after this subsection comes into force, must be destroyed if the person's liability for deportation is cancelled or suspended, or if the person is granted a visa and entry permission.
+
+<details><summary>Amendment history</summary>
+
+- Section 288: replaced, on 7 May 2015, by [section 73](../2015/48-immigration-amendment-act-2015.md#DLM5655142) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1441034"></a>
 
 #### 289 Application for order authorising collection of biometric information
 
-(1) An application may be made in accordance with this section to a District Court Judge for a compulsion order in any case where—
+(1) An immigration officer may apply, in writing and on oath, to a District Court Judge for a compulsion order in any case where a person has refused to allow biometric information, special biometric information, or both to be collected from him or her in response to a requirement by an immigration officer under [section 288(1)](#DLM1441033), in which case the application must set out the following:
 
-- (a) there is good cause to suspect that a person—
-  - (i) is liable for deportation or turnaround; or
-  - (ii) is not complying with, or is materially breaching, the conditions of the person’s visa; or
-  - (iii) is undertaking work or a course of study where the person is not entitled to undertake that work or study under this Act; or
-  - (iv) has obtained a visa under a fraudulent identity; and
-- (b) the person has refused to allow biometric information to be collected from him or her in response to a requirement to do so by an immigration officer under [section 288(2)](#DLM1441033).
+- (a) the facts relied on to show that the person is liable for deportation or turnaround; and
+- (b) evidence that the person has refused to allow biometric information or special biometric information to be collected from him or her in accordance with a requirement under [section 288(1)](#DLM1441033); and
+- (c) if special biometric information was required, the facts relied on for believing that any of the things referred to in [section 287](#DLM1441032) are necessary in order to meet the entry or transit requirements of any country to which or through which the person is to travel.
 
-(2) Every application under subsection (1) must be made by an immigration officer, in writing and on oath, and must set out the following particulars:
+(2) An immigration officer may apply, in writing and on oath, to a District Court Judge for a compulsion order in any case where a person has refused to allow biometric information to be collected from him or her in response to a requirement by an immigration officer under [section 288(2)](#DLM1441033), in which case the application must set out the following:
 
-- (a) the facts relied on to show that there is good cause to suspect that any matter in subsection (1)(a) applies to the respondent:
-- (b) the reasons why it is considered necessary to obtain a compulsion order in relation to the respondent, including the facts relied on to show that there are reasonable grounds to believe that biometric information collected from the respondent would tend to confirm or disprove that any matter in subsection (1)(a) applies to the person.
+- (a) the facts relied on to show that there is good cause to suspect that any matter in [section 288(2)](#DLM1441033) applies to the person; and
+- (b) evidence that the person has refused to allow biometric information to be collected from him or her in accordance with a requirement under [section 288(2)](#DLM1441033); and
+- (c) the reasons why it is considered necessary to obtain a compulsion order in relation to the person, including the facts relied on to show that there are reasonable grounds to believe that biometric information collected from the person would tend to confirm whether or not any matter in [section 288(2)](#DLM1441033) applies to him or her.
 
-(3) Where an application is made under this section,—
+(3) For the purposes of subsection (1)(a), it is sufficient if (but not essential that) an immigration officer includes a copy of a deportation liability notice or deportation order with the application.
 
-- (a) the immigration officer must serve notice of the application on the respondent; and
-- (b) both the immigration officer and the respondent may appear and may adduce evidence at the hearing of the application.
+(4) If an application is made under this section,—
 
-(4) In considering an application made under this section, the Judge may take into account any oral or documentary material that the Judge considers relevant, whether or not it would be admissible in a court of law.
+- (a) an immigration officer must serve a copy of the application on the respondent; and
+- (b) both the immigration officer and the respondent may appear and may offer evidence at the hearing of the application.
+
+(5) In considering an application made under this section, the Judge may take into account any oral or documentary material that the Judge considers relevant, whether or not it would be otherwise admissible in a court of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 289: replaced, on 7 May 2015, by [section 73](../2015/48-immigration-amendment-act-2015.md#DLM5655142) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1441035"></a>
 
-#### 290 Judge may authorise biometric information to be collected
+#### 290 Judge may authorise biometric information and special biometric information to be collected
 
-(1) On the hearing of an application for a compulsion order, a District Court Judge may make a compulsion order requiring the respondent to allow specified biometric information to be collected from him or her, if the Judge is satisfied that—
+(1) On the hearing of an application for a compulsion order, a District Court Judge may make a compulsion order requiring the respondent to allow specified biometric information, special biometric information, or both to be collected from him or her if the Judge is satisfied that,—
 
-- (a) there is good cause to suspect that any matter in [section 289(1)(a)](#DLM1441034) applies to the respondent; and
-- (b) there are reasonable grounds to believe that biometric information collected from the respondent would tend to confirm or disprove that any matter in [section 289(1)(a)](#DLM1441034) applies to the person; and
-- (c) the person has refused to allow biometric information to be collected from him or her in response to a requirement to do so by an immigration officer under [section 288(2)](#DLM1441033); and
-- (d) in all the circumstances, it is reasonable to make the order.
+- (a) in the case of an application relating to a refusal of a requirement under [section 288(1)](#DLM1441033),—
+  - (i) the respondent is liable for deportation or turnaround; and
+  - (ii) the respondent has refused to allow the biometric information, special biometric information, or both to be collected from him or her following a requirement under [section 288(1)](#DLM1441033); and
+  - (iii) if special biometric information was required, there are reasonable grounds to believe that any of the things referred to in section 287 are necessary in order to meet the entry or transit requirements of any country to which or through which the respondent is to travel; and
+  - (iv) in all the circumstances, it is reasonable to make the order:
+- (b) in the case of an application relating to a refusal of a requirement under [section 288(2)](#DLM1441033),—
+  - (i) there is good cause to suspect that any matter in [section 288(2)](#DLM1441033)applies to the respondent; and
+  - (ii) there are reasonable grounds to believe that biometric information collected from the respondent would tend to confirm or disprove that any matter in [section 288(2)](#DLM1441033) applies to the respondent; and
+  - (iii) the respondent has refused to allow biometric information to be collected from him or her following a requirement under [section 288(2)](#DLM1441033); and
+  - (iv) in all the circumstances, it is reasonable to make the order.
 
 (2) In considering whether to make a compulsion order, the Judge must have regard to any matter the Judge considers relevant, including—
 
-- (a) any reasons given by the respondent for opposing the making of the order sought; and
-- (b) any evidence regarding the importance, to the investigation of the relevant matter, of obtaining biometric information from the respondent.
+- (a) any reasons given by the respondent for opposing the making of the order; and
+- (b) in relation to an application under [section 289(1)](#DLM1441034), where special biometric information is sought, any evidence regarding the necessity of obtaining from the respondent any of the things referred to in [section 287](#DLM1441032) that are required in order to meet the entry or transit requirements of any country to which or through which the person is to travel; and
+- (c) in relation to an application under [section 289(2)](#DLM1441034), any evidence regarding the importance, to the investigation of the relevant matter, of obtaining biometric information from the respondent.
 
-(3) A person served with a compulsion order must allow the biometric information specified in the order to be collected from him or her.
+(3) A person served with a compulsion order must allow the biometric information or special biometric information specified in the order to be collected from him or her.
+
+<details><summary>Amendment history</summary>
+
+- Section 290: replaced, on 7 May 2015, by [section 73](../2015/48-immigration-amendment-act-2015.md#DLM5655142) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
+<a id="DLM6471316"></a>
+
+#### 290A Obtaining biometric information by compulsion
+
+(1) If, after a compulsion order is served on a person, the person refuses to allow the biometric information or special biometric information specified in the order (the **required biometric information**) to be collected from him or her, a constable may—
+
+- (a) arrest the person; and
+- (b) remove the person to, and detain him or her in, a suitable place where the required biometric information can be collected; and
+- (c) collect, as soon as practicable, the required biometric information from the person, by force if necessary.
+
+(2) If force is used under subsection (1)(c), it must be reasonable and no more than is necessary to collect the required biometric information from the person.
+
+(3) The person must be released from detention as soon as the required biometric information has been collected, unless the person's continued detention is authorised under any other provision of this or any other Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 290A: inserted, on 7 May 2015, by [section 73](../2015/48-immigration-amendment-act-2015.md#DLM5655142) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1441037"></a>
 
@@ -6030,17 +6704,38 @@ For the purpose of performing his or her functions under this Part, an immigrati
 
 #### 293 Police to have powers of immigration officers
 
-For the purposes of this Act, a constable has all the powers of an immigration officer under [sections 276 to 292](#DLM1441016).
-
-<a id="DLM4844000"></a>
-
-#### 293A Immigration officer may apply for search warrant
-
-An immigration officer may, in carrying out the immigration officer’s functions under this Act, apply for a search warrant under [section 198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the Summary Proceedings Act 1957.
+For the purposes of this Act, a constable has all the powers of an immigration officer under [sections 276 to 292](#DLM1441016) and [293A](#DLM4844000).
 
 <details><summary>Amendment history</summary>
 
-- Section 293A: inserted, on 1 October 2012, by [section 259(2)](../2012/24-search-and-surveillance-act-2012.md#DLM4356315) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 293: amended, on 7 May 2015, by [section 74](../2015/48-immigration-amendment-act-2015.md#DLM5655150) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
+<a id="DLM4844000"></a>
+
+#### 293A Warrant to enter and search
+
+(1) An immigration officer may apply for a search warrant to search any place or thing.
+
+(2) The application must be made, in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, to an issuing officer (within the meaning of [section 3(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of that Act).
+
+(3) An issuing officer may issue a search warrant to an immigration officer if the issuing officer is satisfied that there are reasonable grounds—
+
+- (a) to suspect that any relevant offence specified in the application has been committed, is being committed, or will be committed; and
+- (b) to believe that the search will find evidential material in respect of the offence in or on the place or thing specified in the application.
+
+(4) In this section, **relevant offence** means an offence against—
+
+- (a) this Act or any regulations made under it; or
+- (b) the former Act or any regulations made under it; or
+- (c) any other enactment, if the offence relates directly to matters concerning immigration.
+
+(5) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply, except that [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815) apply only if the warrant is executed (as provided for in [section 293](#DLM1441040) of this Act) by a constable.
+
+<details><summary>Amendment history</summary>
+
+- Section 293A: replaced, on 7 May 2015, by [section 75](../2015/48-immigration-amendment-act-2015.md#DLM5655151) of the Immigration Amendment Act 2015 (2015 No 48).
 
 </details>
 
@@ -6212,7 +6907,7 @@ An immigration officer may, in carrying out the immigration officer’s function
 - (d) is a person who has made a claim for recognition, or has been recognised, as a refugee or a protected person; or
 - (e) is a person who has lodged an appeal against the decision of a refugee and protection officer to decline his or her claim for recognition as a refugee or a protected person; or
 - (f) is a person whose appeal against the decision of a refugee and protection officer to decline his or her claim for recognition as a refugee or a protected person has been determined; or
-- (g) is a person who has been deported (whether under this Act or the former Act).
+- (g) is a person who has been deported (whether under this Act or the former Act) or removed under the former Act.
 
 (5) The information referred to in subsection (3) is as follows:
 
@@ -6256,6 +6951,12 @@ An immigration officer may, in carrying out the immigration officer’s function
 - (d) the person's address.
 
 1987 No 74 [s 141A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 298(4)(g): amended, on 7 May 2015, by [section 76](../2015/48-immigration-amendment-act-2015.md#DLM5655154) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1441080"></a>
 
@@ -6970,10 +7671,16 @@ A person liable to arrest and detention under this Part may be detained by an im
   - (i) served with a deportation liability notice; or
   - (ii) arrested and detained for the purpose of deportation or turnaround; or
 - (d) the person claimed refugee or protection status only after the person was—
-  - (i) served with a deportation liability notice or deportation order; or
+  - (i) served with a deportation liability notice or deportation order or with a removal order under the former Act; or
   - (ii) arrested and detained for the purposes of deportation or turnaround.
 
 1987 No 74 [s 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 317(5)(d)(i): amended, on 7 May 2015, by [section 77](../2015/48-immigration-amendment-act-2015.md#DLM5655156) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM5296635"></a>
 
@@ -7466,19 +8173,24 @@ Where a District Court Judge determines to order the release of a person to whom
 - (c) to prevent the detained person from escaping or attempting to escape from detention; or
 - (d) to recapture the person, if the person is fleeing, having escaped from detention.
 
-(2) Where an immigration officer has detained a person under [section 312](#DLM1441103), an immigration officer may search that person if the officer has reasonable grounds to believe that—
+(2) By virtue of [section 82](../2012/24-search-and-surveillance-act-2012.md#DLM2136762) of the Search and Surveillance Act 2012, [sections 85 to 87](../2012/24-search-and-surveillance-act-2012.md#DLM2136765) of that Act (about rub-down searches) apply to this section, and by virtue of [section 89(1)(e)](../2012/24-search-and-surveillance-act-2012.md#DLM4355328) of that Act, [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of that Act (and in particular [sections 124 to 126](../2012/24-search-and-surveillance-act-2012.md#DLM4355801) (about searches of the person)) also applies.
 
-- (a) the person has an item hidden or in clear view on or about his or her person; and
-- (b) the item poses a threat to the safety of the officer, or any other person; and
-- (c) there is a need to act immediately in order to address that threat.
+(3) *\[Repealed\]*
 
-(3) An immigration officer may, when carrying out a search under subsection (2), seize any item found on or about a person that the immigration officer has reasonable cause to suspect is an item that poses a threat to the safety of the officer or any other person.
+(4) *\[Repealed\]*
 
-(4) If necessary, reasonable force may be used to search a person under subsection (2) and seize any item under subsection (3).
-
-(5) An immigration officer may detain and destroy any item that he or she seizes under subsection (4).
+(5) *\[Repealed\]*
 
 (6) An immigration officer who uses physical force or undertakes a search under this section must, not later than 3 working days after the use of the force or the search, give to the chief executive a written report of the use of the force or search, the circumstances in which it was used or conducted, and the matters that gave rise to the reasonable grounds to believe required by subsection (1) or (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 328(2): replaced, on 7 May 2015, by [section 78](../2015/48-immigration-amendment-act-2015.md#DLM5655157) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 328(3): repealed, on 7 May 2015, by [section 78](../2015/48-immigration-amendment-act-2015.md#DLM5655157) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 328(4): repealed, on 7 May 2015, by [section 78](../2015/48-immigration-amendment-act-2015.md#DLM5655157) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 328(5): repealed, on 7 May 2015, by [section 78](../2015/48-immigration-amendment-act-2015.md#DLM5655157) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1441125"></a>
 
@@ -7488,9 +8200,16 @@ Where a District Court Judge determines to order the release of a person to whom
 
 (2) Where an immigration officer is detaining any person under [section 312](#DLM1441103), the officer may call upon any person in the vicinity for assistance.
 
-(3) Every person so called upon is justified in assisting, and he or she has all the protection and privileges of an immigration officer when giving his or her assistance, unless that person knows that there is no reasonable ground for the arrest.
+(3) Every person so called upon is justified (as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961) in assisting, and he or she has all the protection and privileges of an immigration officer when giving his or her assistance, unless that person knows that there is no reasonable ground for the arrest or detention.
 
 1987 No 74 [s 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 329(3): amended, on 7 May 2015, by [section 79(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655158) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 329(3): amended, on 7 May 2015, by [section 79(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655158) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 ### Form of custody
 
@@ -7506,14 +8225,21 @@ The chief executive may approve any premises for the purpose of detention under 
 
 Every person who is placed in custody under [section 313](#DLM1441104) and is to be detained overnight must be detained,—
 
-- (a) in the case of a person under 18 years of age, in—
+- (a) in the case of a person under 18 years of age who is not married or in a civil union, in—
   - (i) a residence (within the meaning of [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989) or other premises under the control of, or approved by, the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
-  - (ii) if the person is not married or in a civil union, any other premises agreed to by an immigration officer and the person’s parent, guardian, or responsible adult; or
+  - (ii) any other premises agreed to by an immigration officer and the person’s parent, guardian, or responsible adult; or
 - (b) in any other case, in—
   - (i) premises approved by the chief executive under [section 330](#DLM1441127); or
   - (ii) a police station.
 
 1987 No 74 [s 128(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 331(a): amended, on 7 May 2015, by [section 80(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655159) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 331(a)(ii): amended, on 7 May 2015, by [section 80(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655159) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1441129"></a>
 
@@ -7521,15 +8247,22 @@ Every person who is placed in custody under [section 313](#DLM1441104) and is to
 
 Every person who is to be detained in custody under a warrant of commitment must be detained,—
 
-- (a) in the case of a person under 18 years of age, in a place approved for the purpose by the District Court Judge before whom the person is brought, being—
+- (a) in the case of a person under 18 years of age who is not married or in a civil union, in a place approved for the purpose by the District Court Judge before whom the person is brought, being—
   - (i) a residence (within the meaning of [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989) or other premises under the control of, or approved by, the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
-  - (ii) if the person is not married or in a civil union, any other premises agreed to by an immigration officer and the person's parent, guardian, or responsible adult; or
+  - (ii) any other premises agreed to by an immigration officer and the person's parent, guardian, or responsible adult; or
   - (iii) premises approved by the chief executive under [section 330](#DLM1441127); or
 - (b) in any other case,—
   - (i) in a prison; or
   - (ii) in other premises approved for the purpose by the Judge, being premises approved by the chief executive under [section 330](#DLM1441127).
 
 1987 No 74 [s 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 332(a): amended, on 7 May 2015, by [section 81(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655160) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 332(a)(ii): amended, on 7 May 2015, by [section 81(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655160) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1441130"></a>
 
@@ -7642,13 +8375,13 @@ Every person who is to be detained in custody under a warrant of commitment must
 
 <a id="DLM1441141"></a>
 
-#### 339 During epidemic certain warrants and extensions to have effect for 28 days
+#### 339 During epidemic certain warrants to have effect for 28 days
 
 (1) If a warrant of commitment issued under this Act was in force immediately before the commencement of an epidemic management notice, it has effect as if it had authorised the detention of the person named in it for a period of 28 days.
 
 (2) Subsection (1) overrides every provision of this Act to the contrary.
 
-(3) In subsection (1), **warrant of commitment** does not include a mass arrival warrant issued under [section 317B](#DLM5296637) (in respect of all or specified members of a mass arrival group) for a period of more than 28 days.
+(2A) In subsection (1), **warrant of commitment** does not include a mass arrival warrant issued under [section 317B](#DLM5296637) (in respect of all or specified members of a mass arrival group) for a period of more than 28 days.
 
 (3) If the notice applies to only stated parts of New Zealand, subsections (1) and (2) apply within those parts only.
 
@@ -7656,7 +8389,9 @@ Every person who is to be detained in custody under a warrant of commitment must
 
 <details><summary>Amendment history</summary>
 
-- Section 339 first subsection (3): inserted, on 19 June 2013, by [section 17](../2013/39-immigration-amendment-act-2013.md#DLM4439248) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 339 heading: amended, on 7 May 2015, by [section 82(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655161) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 339(2A): inserted, as section 339 first subsection (3), on 19 June 2013, by [section 17](../2013/39-immigration-amendment-act-2013.md#DLM4439248) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 339(2A) subsection number: replaced, on 7 May 2015, by [section 82(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655161) of the Immigration Amendment Act 2015 (2015 No 48).
 
 </details>
 
@@ -7728,15 +8463,13 @@ Every person who is to be detained in custody under a warrant of commitment must
 
 - (a) arrives in New Zealand in a manner that does not comply with [section 103](#DLM1440738); or
 - (b) arrives in New Zealand without holding a visa, if the person requires a visa to travel to New Zealand; or
-- (c) arrives in New Zealand as the holder of a visa but the visa was—
-  - (i) granted in a false identity; or
-  - (ii) procured through fraud, forgery, false or misleading representation, or concealment of relevant information; or
-- (d) is granted a visa on arrival in New Zealand but the visa is—
-  - (i) granted in a false identity; or
-  - (ii) procured through fraud, forgery, false or misleading representation, or concealment of relevant information; or
-- (e) is granted entry permission but the entry permission is—
-  - (i) granted on the basis of a visa granted in a false identity; or
-  - (ii) procured through fraud, forgery, false or misleading representation, or concealment of relevant information; or
+- (c) arrives in New Zealand as the holder of a visa, or is granted a visa on arrival in New Zealand, but—
+  - (i) the visa was or is granted in a false identity; or
+  - (ii) any of the information provided in relation to the person's application for the visa was fraudulent, forged, false, or misleading, or relevant information was concealed; or
+- (d) is granted entry permission but—
+  - (i) the entry permission was or is granted on the basis of a visa granted in a false identity; or
+  - (ii) any of the information provided in relation to the person's application for the entry permission was fraudulent, forged, false, or misleading, or relevant information was concealed; or
+- (e) *\[Repealed\]*
 - (f) enters New Zealand in any other manner and, in doing so, does not comply with the requirements of this Act.
 
 (4) To avoid doubt, a person unlawfully enters New Zealand within the meaning of subsection (3) whether or not any action has been taken under this Act in relation to the visa or entry permission used by the person for the purpose of entering (for example, conviction of the person for procuring a visa by fraud or revocation of the person's entry permission).
@@ -7747,6 +8480,9 @@ Every person who is to be detained in custody under a warrant of commitment must
 
 - Section 343(1)(b): amended, on 19 June 2013, by [section 15(1)](../2013/39-immigration-amendment-act-2013.md#DLM5217900) of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 343(3): inserted, on 19 June 2013, by [section 15(2)](../2013/39-immigration-amendment-act-2013.md#DLM5217900) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 343(3)(c): replaced, on 7 May 2015, by [section 83](../2015/48-immigration-amendment-act-2015.md#DLM5655163) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 343(3)(d): replaced, on 7 May 2015, by [section 83](../2015/48-immigration-amendment-act-2015.md#DLM5655163) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 343(3)(e): repealed, on 7 May 2015, by [section 83](../2015/48-immigration-amendment-act-2015.md#DLM5655163) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 343(4): inserted, on 19 June 2013, by [section 15(2)](../2013/39-immigration-amendment-act-2013.md#DLM5217900) of the Immigration Amendment Act 2013 (2013 No 39).
 
 </details>
@@ -7759,12 +8495,18 @@ Every person commits an offence against this Act who,—
 
 - (a) without reasonable excuse, refuses or fails to produce or surrender any document, or to supply any information, when required to do so by an immigration officer or a refugee and protection officer in accordance with any of the provisions of this Act; or
 - (b) after being warned in accordance with [section 279](#DLM1441021), refuses or fails without reasonable excuse to comply with any requirement of an immigration officer under that section; or
-- (c) fails to remain in an immigration control area when required to do so, or to follow an immigration officer’s instructions while in an immigration control area; or
+- (c) fails to remain in an immigration control area or other prescribed place when required to do so, or to follow an immigration officer's instructions while in an immigration control area or other prescribed place; or
 - (d) resists or intentionally obstructs any immigration officer, refugee and protection officer, or constable in the exercise of the powers of that officer or constable under this Act; or
 - (e) refuses or fails to provide biometric information under [section 104](#DLM1440739), [111](#DLM1440750), or [120](#DLM1440768); or
 - (f) refuses or fails to provide biometric information in accordance with a compulsion order.
 
 1987 No 74 [s 142(1)(b), (g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 344(c): replaced, on 7 May 2015, by [section 84](../2015/48-immigration-amendment-act-2015.md#DLM5655164) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM2391042"></a>
 
@@ -7893,15 +8635,15 @@ Every person commits an offence against this Act who, not being an immigration o
 
 <a id="DLM1441158"></a>
 
-#### 351 Exploitation of persons not legally entitled to work
+#### 351 Exploitation of unlawful employees and temporary workers
 
 (1) Every employer commits an offence against this Act who,—
 
-- (a) while allowing an unlawful employee to work in the employer’s service,—
-  - (i) is responsible for a serious failure to pay to the employee money payable under the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386); or
-  - (ii) is in serious default under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) in respect of the employee; or
-  - (iii) is responsible for a serious contravention of the [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807) in respect of the employee; or
-- (b) while allowing an unlawful employee to work in the employer’s service, takes an action with the intention of preventing or hindering the employee from—
+- (a) while allowing an unlawful employee or temporary worker to work in the employer’s service,—
+  - (i) is responsible for a serious failure to pay to the employee or worker money payable under the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386); or
+  - (ii) is in serious default under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) in respect of the employee or worker; or
+  - (iii) is responsible for a serious contravention of the [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807) in respect of the employee or worker; or
+- (b) while allowing an unlawful employee or temporary worker to work in the employer’s service, takes an action with the intention of preventing or hindering the employee or worker from—
   - (i) leaving the employer’s service; or
   - (ii) leaving New Zealand; or
   - (iii) ascertaining or seeking his or her entitlements under the law of New Zealand; or
@@ -7939,15 +8681,37 @@ Every person commits an offence against this Act who, not being an immigration o
 
 (6) A charge alleging an offence against subsection (1) may specify any day on which it is alleged the person was working for the employer, and need not state the day on which that work is alleged to have commenced.
 
-(7) For the purposes of this section, an employer is treated as knowing that an employee is not entitled under this Act to do any particular work if, at any time in the preceding 12 months (whether before or after the commencement of this section), the employer has been informed of that fact in writing by an immigration officer.
+(7) For the purposes of this section, an employer is treated as knowing—
 
-(8) In this section, **unlawful employee**, in relation to an employer, means a person who the employer knows is not entitled under this Act to work in the employer’s service.
+- (a) that an employee is not entitled under this Act to do any particular work if, at any time in the preceding 12 months (whether before or after the commencement of this subsection) the employer has been informed of that fact in writing by an immigration officer; and
+- (b) that a worker holds a temporary entry class visa if, at any time in the preceding 12 months (whether before or after the commencement of this subsection) the employer has been informed of that fact in writing by an immigration officer.
+
+(8) In this section, in relation to an employer,—
+
+**temporary worker** means a person—
+
+- (a) who the employer knows holds a temporary entry class visa; or
+- (b) who holds a temporary entry class visa and in respect of whom the employer is reckless as to whether or not the person holds a temporary entry class visa
+
+**unlawful employee** means a person who undertakes work for the employer that—
+
+- (a) the employer knows, under this Act, the person is not entitled to undertake; or
+- (b) the person is, under this Act, not entitled to undertake and in respect of which the employer is reckless as to whether or not the person is entitled to undertake the work.
 
 1987 No 74 [s 39A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 351 heading: amended, on 7 May 2015, by [section 86(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655166) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 351(1)(a): amended, on 7 May 2015, by [section 86(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655166) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 351(1)(a)(i): amended, on 7 May 2015, by [section 86(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655166) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 351(1)(a)(ii): amended, on 7 May 2015, by [section 86(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655166) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 351(1)(a)(iii): amended, on 7 May 2015, by [section 86(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655166) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 351(1)(b): amended, on 7 May 2015, by [section 86(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655166) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 351(1)(b): amended, on 7 May 2015, by [section 86(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655166) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 351(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 351(7): replaced, on 7 May 2015, by [section 86(4)](../2015/48-immigration-amendment-act-2015.md#DLM5655166) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 351(8): replaced, on 7 May 2015, by [section 86(5)](../2015/48-immigration-amendment-act-2015.md#DLM5655166) of the Immigration Amendment Act 2015 (2015 No 48).
 
 </details>
 
@@ -8030,7 +8794,7 @@ Every person commits an offence who, without reasonable excuse,—
 
 (4) A person convicted of an offence against [section 346](#DLM1441153) is liable to imprisonment for a term not exceeding 12 months, a fine not exceeding $15,000, or both.
 
-(5) A person convicted of an offence against this Act or against any regulations made under this Act for which no penalty is provided elsewhere than in this section or in [section 356](#DLM1441165), [357](#DLM1441166), or [358](#DLM1441167) is liable to a fine not exceeding $5,000.
+(5) A person convicted of an offence against this Act, or against any regulations made under this Act, for which no specific penalty is provided in the Act or regulations is liable to a fine not exceeding $5,000.
 
 (6) Where any person is convicted of an offence against [section 343(1)(d)](#DLM1441147) in respect of any person who is or was unlawfully in New Zealand, the court may, instead of or in addition to any other sentence that it may impose in respect of the offence, order that the offender pay the whole or any specified portion of the costs incurred or likely to be incurred in deporting the person in relation to whom the offence was committed.
 
@@ -8041,6 +8805,12 @@ Every person commits an offence who, without reasonable excuse,—
 - (c) external travel costs for the person.
 
 1987 No 74 [s 144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 355(5): replaced, on 7 May 2015, by [section 87](../2015/48-immigration-amendment-act-2015.md#DLM5655171) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1441165"></a>
 
@@ -8066,9 +8836,24 @@ Every person commits an offence who, without reasonable excuse,—
 
 (2) A person convicted of an offence against [section 350(1)(b)](#DLM1441157) is liable to a fine not exceeding $10,000.
 
-(3) A person convicted of an offence against [section 351(1)](#DLM1441158) is liable to imprisonment for a term not exceeding 7 years, a fine not exceeding $100,000, or both.
+(3) A person convicted of an offence against [section 351(1)](#DLM1441158) is liable to imprisonment for a term not exceeding 7 years, a fine not exceeding $100,000, or both, if the offence relates to—
+
+- (a) a temporary worker within the meaning of paragraph (a) of the definition of temporary worker in [section 351(8)](#DLM1441158); or
+- (b) an unlawful employee within the meaning of paragraph (a) of the definition of unlawful employee in [section 351(8)](#DLM1441158).
+
+(4) A person convicted of an offence against [section 351(1)](#DLM1441158) is liable to imprisonment for a term not exceeding 5 years, a fine not exceeding $100,000, or both, if the offence relates to—
+
+- (a) a temporary worker within the meaning of paragraph (b) of the definition of temporary worker in [section 351(8)](#DLM1441158); or
+- (b) an unlawful employee within the meaning of paragraph (b) of the definition of unlawful employee in [section 351(8)](#DLM1441158).
 
 1987 No 74 [ss 39(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [39A(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 357(3): replaced, on 7 May 2015, by [section 88](../2015/48-immigration-amendment-act-2015.md#DLM6419114) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 357(4): inserted, on 7 May 2015, by [section 88](../2015/48-immigration-amendment-act-2015.md#DLM6419114) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1441167"></a>
 
@@ -8114,7 +8899,16 @@ When considering whether to issue an infringement notice, an immigration officer
 - (b) the date of birth of the person in charge of the craft:
 - (c) the full residential address and, if different, the full postal address of the person in charge of the craft:
 - (d) the legal name of the carrier of the craft:
-- (e) the full postal address of the carrier of the craft.
+- (e) the full postal address of the carrier of the craft:
+- (f) an electronic address for service for the carrier:
+- (g) an electronic address for service for the person in charge of the craft.
+
+<details><summary>Amendment history</summary>
+
+- Section 361(f): inserted, on 7 May 2015, by [section 89](../2015/48-immigration-amendment-act-2015.md#DLM5655172) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 361(g): inserted, on 7 May 2015, by [section 89](../2015/48-immigration-amendment-act-2015.md#DLM5655172) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1441172"></a>
 
@@ -8133,18 +8927,16 @@ When considering whether to issue an infringement notice, an immigration officer
 - (g) a statement of the consequences if the person does not pay the infringement fee and does not request a hearing:
 - (h) any other prescribed matters.
 
-(3) An infringement notice may be served—
+(3) Every infringement notice must be served on the carrier, or person in charge, of the craft who appears to have committed the infringement offence.
 
-- (a) by personal delivery to the carrier, or person in charge, of the craft who appears to have committed the infringement offence; or
-- (b) by sending it by post to the last known place of residence or business of the carrier, or person in charge, of the craft.
-
-(4) An infringement notice sent by post is deemed to have been served on the carrier, or the person in charge, of the craft on the date it was posted.
+(4) *\[Repealed\]*
 
 (5) If an infringement notice has been issued, proceedings in respect of the infringement offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 and, in that case, the provisions of that section apply with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
-- Section 362(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 362(3): replaced, on 7 May 2015, by [section 90](../2015/48-immigration-amendment-act-2015.md#DLM5655173) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 362(4): repealed, on 7 May 2015, by [section 90](../2015/48-immigration-amendment-act-2015.md#DLM5655173) of the Immigration Amendment Act 2015 (2015 No 48).
 
 </details>
 
@@ -8169,10 +8961,43 @@ Regulations made under [section 400](#DLM1441233) may prescribe the form of remi
 
 #### 365 Revocation of infringement notices
 
-An immigration officer may, by written notice to the person to whom the notice was issued, revoke an infringement notice at any time before—
+An immigration officer may, by written notice served on the person to whom the infringement notice was issued, revoke an infringement notice at any time before—
 
 - (a) the infringement fee is paid; or
 - (b) an order for payment of a fine is made by a court under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Section 365: amended, on 7 May 2015, by [section 91](../2015/48-immigration-amendment-act-2015.md#DLM5655174) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
+<a id="DLM6471319"></a>
+
+#### 365A Service of notices
+
+(1) This section applies to the following notices:
+
+- (a) an infringement notice served under [section 362](#DLM1441172):
+- (b) a reminder notice referred to in [section 363](#DLM1441173):
+- (c) a notice served under [section 365](#DLM1441175) that revokes an infringement notice.
+
+(2) Every notice to which this section applies must be served by way of—
+
+- (a) sending it to the electronic address for service of the recipient, in which case it is deemed to be received by the recipient on the date on which it was sent; or
+- (b) personal service on the recipient; or
+- (c) sending it by registered post to the recipient's last known place of residence or business, in which case it is deemed to be received by the recipient on the date on which it was posted.
+
+(3) Subsection (2) applies despite anything in [section 24](../1957/87-summary-proceedings-act-1957.md#DLM311378) of the Summary Proceedings Act 1957, and,—
+
+- (a) if service is effected in accordance with subsection (2), the recipient is deemed to have consented to service in that way (despite [sections 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) and [20(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002); and
+- (b) in any case, for the purpose of [sections 387](../1993/105-companies-act-1993.md#DLM323270) and [389](../1993/105-companies-act-1993.md#DLM323274) of the Companies Act 1993, the service is deemed to have been service by way of leaving the notice at the recipient's address for service.
+
+<details><summary>Amendment history</summary>
+
+- Section 365A: inserted, on 7 May 2015, by [section 92](../2015/48-immigration-amendment-act-2015.md#DLM5655175) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 ### Evidence in proceedings
 
@@ -8197,6 +9022,7 @@ An immigration officer may, by written notice to the person to whom the notice w
 - (11) an automated electronic system was or was not applying criteria predetermined in accordance with immigration instructions or by the chief executive; or
 - (12) the result of the process described in paragraph (11) was or was not applied as the basis for a decision; or
 - (13) the person was served with a deportation liability notice on a specified date, or was deported from New Zealand on a specified date, or that there is or was, at any material time, a deportation order in force in respect of that person; or
+- (13A) the person was removed from New Zealand on a specified date; or
 - (14) the person was, at a specified time or for a specified period, liable for deportation; or
 - (15) for the purpose of obtaining any visa, the person while outside New Zealand made any statement or supplied any information to an immigration officer that was false or misleading in any material respect, or produced or surrendered to an immigration officer any passport or certificate of identity or other document that was forged or obtained fraudulently; or
 - (16) the person produced or surrendered to an immigration officer, while in New Zealand, any passport, certificate of identity, or other document that was forged or obtained fraudulently or that contained any evidence of a visa that was forged or so obtained, for the purpose of—
@@ -8211,7 +9037,7 @@ An immigration officer may, by written notice to the person to whom the notice w
 - (21) the person travelled to New Zealand on a certain commercial craft at a certain time; or
 - (22) the person did or did not travel to New Zealand before a decision was made by the chief executive under section 97(1); or
 - (23) the person travelled to New Zealand contrary to a decision made by the chief executive under [section 97(1)(b) or (c)](#DLM1440731); or
-- (24) the person did not provide or supply access to information requested by the chief executive under [section 102](#DLM1440735); or
+- (24) the person did not provide, or otherwise make available, to the chief executive the information prescribed for the purposes of [section 102(2)](#DLM1440735); or
 - (25) the person has or has not, at any material time,—
   - (a) claimed to be a refugee in New Zealand or elsewhere; or
   - (b) been recognised as a refugee in New Zealand or elsewhere; or
@@ -8234,6 +9060,13 @@ An immigration officer may, by written notice to the person to whom the notice w
 - (h) the person was or was not employed in a particular position (by a particular employer if appropriate) under a particular name in a particular country.
 
 1987 No 74 [s 143(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 366(2)(13A): inserted, on 7 May 2015, by [section 93(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655177) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 366(2)(24): replaced, on 7 May 2015, by [section 93(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655177) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1441178"></a>
 
@@ -8530,12 +9363,18 @@ Any decision made, or discretion exercised, under this Act by an immigration off
 
 (2) Every document purporting to be in a form approved and issued by the chief executive under and for the purposes of this Act is deemed to have been so approved and issued unless the chief executive, an immigration officer, or a refugee and protection officer otherwise certifies.
 
-(3) The chief executive referred to in [clause 5(2)](#DLM1441518) of Schedule 2 may approve and issue forms relating to appeals—
+(3) The chief executive referred to in [clause 5(2)](#DLM1441518) of Schedule 2 may approve and issue forms relating to appeals or matters (as defined in [section 183](#DLM1440880)) in the Tribunal—
 
 - (a) that he or she considers necessary for the purposes of this Act; and
 - (b) for which no forms are currently prescribed.
 
 (4) Every document purporting to be in a form approved and issued by the chief executive referred to in [clause 5(2)](#DLM1441518) of Schedule 2 under this section is deemed to have been so approved and issued unless that chief executive otherwise certifies.
+
+<details><summary>Amendment history</summary>
+
+- Section 381(3): amended, on 7 May 2015, by [section 94](../2015/48-immigration-amendment-act-2015.md#DLM5655179) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1441201"></a>
 
@@ -8613,65 +9452,150 @@ Any decision made, or discretion exercised, under this Act by an immigration off
 
 <a id="DLM1441208"></a>
 
-#### 386 Giving notice, service of notice, etc
+#### 386 Serving and giving notices, etc, to Minister and officers
 
 (1) If under this Act any notice or other document is to be served on or supplied to the Minister, it must be delivered to the Minister’s office or to an immigration officer at an office of the Department.
 
 (2) If under this Act any notice or other document is to be served on or supplied to an immigration officer or a refugee and protection officer, it must be delivered personally to an immigration officer or a refugee and protection officer or sent by registered post to an immigration officer or a refugee and protection officer at an office of the Department.
 
-(3) If under this Act any document is to be served on or supplied to any other person, or the person is to be notified of any decision, matter, or other thing, the document must be served on or supplied to the person, or the notification must be given in writing,—
+(3) *\[Repealed\]*
 
-- (a) by personal service; or
-- (b) by registered post addressed to the person at the person's New Zealand address; or
-- (c) by service on the person's lawyer or agent in accordance with subsection (4); or
-- (d) at the address supplied under [section 57(2)](#DLM1440666), if it relates to an application for a visa.
+(4) *\[Repealed\]*
 
-(4) If a lawyer or agent represents that he or she is authorised to accept service of any notice or document on behalf of any person, it is sufficient service to deliver the notice or document to the lawyer or agent if he or she signs a memorandum stating that he or she accepts service of the notice or document on behalf of the person.
+(5) *\[Repealed\]*
 
-(5) If under this Act any notice or other document is to be given to, served on, or supplied to the holder of any temporary entry class visa, or any person who is, or is believed to be, unlawfully in New Zealand, by registered post addressed to that person’s New Zealand address, the notice or other document is treated as having been given to, served on, or received by the person 7 days after the date on which it was posted.
+(6) *\[Repealed\]*
 
-(6) Except in a case to which subsection (5) applies, if under this Act any notice or other document is to be given to, served on, or supplied to any person in New Zealand by registered post, the notice or other document is treated as having been given, served on, or received by that person 7 days after the date on which it was posted unless the person proves that, otherwise than through fault on the person’s part, the notice or other document was not so given, served, or received.
-
-(7) If a notice or other document is to be given to, served on, or supplied to a person by registered post addressed to an address supplied under [section 57(2)](#DLM1440666) and that address is outside New Zealand, the notice or document must be treated as having been given to, served on, or received by the person 14 days after the date on which it was posted unless the person proves that, otherwise than through fault on the person's part, the notice or other document was not so given, served, or received.
+(7) *\[Repealed\]*
 
 (8) This section applies unless a provision in this Act expressly provides otherwise.
 
 1987 No 74 [s 146](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 386 heading: replaced, on 7 May 2015, by [section 95(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655180) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 386(3): repealed, on 7 May 2015, by [section 95(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655180) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 386(4): repealed, on 7 May 2015, by [section 95(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655180) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 386(5): repealed, on 7 May 2015, by [section 95(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655180) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 386(6): repealed, on 7 May 2015, by [section 95(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655180) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 386(7): repealed, on 7 May 2015, by [section 95(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655180) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
+<a id="DLM6471320"></a>
+
+#### 386A Serving and giving notices, etc, to other people
+
+(1) This section applies where, under this Act or any regulations made under it, a notice or other document is required to be served on, or supplied, notified, or in any other way given to, a person other than a person referred to in [section 386(1) or (2)](#DLM1441208).
+
+(2) A notice or other document that is required to be served on a person must be in writing and must be served by—
+
+- (a) personal service on the person; or
+- (b) sending it by registered post to the person's address for service; but if the address for service is the address of a lawyer or agent, service is effected only if the lawyer or agent signs a memorandum stating that he or she accepts service of the notice or document on behalf of the person.
+
+(3) If a notice or other document is required to be supplied, notified, or in any other way given to a person, the notice or other document must be in writing and must be either given to the person personally or sent to the person's contact address, in which case,—
+
+- (a) if the address is a physical address, it must be sent by registered post to that address; and
+- (b) if the address is an electronic address, it must be sent by electronic means to that address.
+
+(4) A notice or document served or sent by registered post is deemed to be received by the person to whom it is addressed,—
+
+- (a) if the address is in New Zealand, 7 days after the date on which it was sent; and
+- (b) if the address is outside New Zealand, 14 days after the date on which it was sent.
+
+(5) A notice or other document sent to an electronic address is deemed to be received by the person to whom it is addressed 3 working days after the date on which it was sent.
+
+(6) Subsection (4) applies unless the intended recipient proves that he or she did not receive the notice or document and the failure to receive it was not a result of fault on his or her part, and—
+
+- (a) he or she is—
+  - (i) the holder of a residence class visa; or
+  - (ii) a person described in [section 187(1)(a) to (c)](#DLM1440895); or
+- (b) the address to which the notice or document was sent is an address outside New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 386A: inserted, on 7 May 2015, by [section 96](../2015/48-immigration-amendment-act-2015.md#DLM5655181) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
 <a id="DLM1441209"></a>
 
-#### 387 New Zealand address
+#### 387 Address for service
 
-(1) In this Act, **New Zealand address**, in relation to a person who holds a visa and is in New Zealand, means the last known of the following addresses:
+(1) A person's address for service is, unless any of subsections (2) to (4) apply, either of the following provided by the person:
 
-- (a) the address for the time being nominated by the person under [section 57(2)](#DLM1440666), if that address is within New Zealand:
-- (b) the address for the time being nominated by the person under [section 110](#DLM1440748) (or under [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act):
-- (c) if applicable, the person's New Zealand address within the meaning of subsection (2), (3), (4), (5), or (6).
+- (a) the person's physical address (whether in or outside New Zealand):
+- (b) a physical address in New Zealand of a lawyer or other person who is acting as an agent for the person and is authorised by the person to accept service on his or her behalf.
 
-(2) In this Act, **New Zealand address**, in relation to a person who is a claimant under [Part 5](#DLM1440774), means the last known of the following addresses:
+(2) If the address provided by a person as his or her address for service is known not to be an address at which service can properly be effected, and if subsections (3) and (4) do not apply, the person's address for service is the person's contact address, if that address is a postal address.
 
-- (a) the latest address supplied by the person under [section 133(5)](#DLM1440809) (or under [section 129G(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act):
-- (b) if applicable, the person's New Zealand address within the meaning of subsection (1), (3), (4), (5), or (6).
+(3) If a person is under 18 years of age and is not married or in a civil union, the person's address for service is,—
 
-(3) In this Act, **New Zealand address**, in relation to a person who has appealed to the Tribunal under Part 7, means the last known of the following addresses:
+- (a) if, in the notice or other document that is being sent, the person is named as a dependent child of another person, the address for service of that other person; or
+- (b) if a responsible adult has been determined or nominated under [section 375](#DLM1441190) (or under [section 141B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act) to represent the person's interests, the address supplied by the responsible adult under section 375(7) (or under section 141B of the former Act).
 
-- (a) the address supplied to the Tribunal under [section 225(2)(a)(i)](#DLM1440944):
-- (b) if applicable, the person's New Zealand address within the meaning of subsection (1), (2), (4), (5), or (6).
+(4) If a person is detained in custody or is required under an enactment to reside at a particular address, and if subsection (3) does not apply, the person's address for service is the postal address of the place where the person is detained or required to reside.
 
-(4) In this Act, **New Zealand address**, in relation to a person who is subject to any residence or reporting requirement under [section 315](#DLM1441106) or [320](#DLM1441112), means the last known of the following addresses:
+(5) A person who has provided an address for service may at any time substitute a different address for service by giving written notice of the new address to an immigration officer, a refugee and protection officer, or the Tribunal, as the case requires.
 
-- (a) the address at which the person has currently agreed or been required to reside under the section concerned:
-- (b) if applicable, the person's New Zealand address within the meaning of subsection (1), (2), (3), or (6).
+(6) Subsection (7) applies if the latest address provided by a person was provided before [section 97](../2015/48-immigration-amendment-act-2015.md#DLM5655183) of the Immigration Amendment Act 2015 came into force.
 
-(5) In this Act, **New Zealand address**, in relation to a person who is in custody under [Part 9](#DLM1441096) (or pursuant to a warrant of commitment issued under the former Act), means the last known of the following addresses:
+(7) Despite subsection (1), the person's address for service is the person’s New Zealand address (within the meaning of the Act as in force before [section 97](../2015/48-immigration-amendment-act-2015.md#DLM5655183) of the Immigration Amendment Act 2015 came into force), unless any of subsections (2) to (4) applies.
 
-- (a) the place where the person is held in custody:
-- (b) if applicable, the person's New Zealand address within the meaning of subsection (6).
+<details><summary>Amendment history</summary>
 
-(6) In this Act, **New Zealand address**, in relation to a person under 18 years of age who is named in a deportation liability notice and is not married or in a civil union, means,—
+- Section 387: replaced, on 7 May 2015, by [section 97](../2015/48-immigration-amendment-act-2015.md#DLM5655183) of the Immigration Amendment Act 2015 (2015 No 48).
 
-- (a) if the person is named as a dependent child of another person named in the notice, the New Zealand address of the other person:
-- (b) if a responsible adult has been determined or nominated under [section 375](#DLM1441190) (or under [section 141B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)of the former Act), to represent the person's interests, the latest address supplied by the responsible adult under [section 375(7)](#DLM1441190) (or under [section 141B(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act).
+</details>
+
+<a id="DLM6471321"></a>
+
+#### 387A Contact address
+
+(1) A person's contact address is whichever of the following addresses the person has designated as his or her contact address, unless any of subsections (2) to (4) applies:
+
+- (a) the person's postal address:
+- (b) an electronic address for the person:
+- (c) the postal address or electronic address of a lawyer or other person who is acting as an agent for the person.
+
+(2) If a person's designated contact address is known not to be an address at which the person can be contacted, and if subsections (3) and (4) do not apply, the person's contact address is whichever of the following addresses is considered most likely to be the address at which the person can be contacted:
+
+- (a) any other address referred to in subsection (1) that has been provided by the person:
+- (b) any address for the person that is obtained, after this section comes into force, as a result of the exercise by an immigration officer or constable of any of the powers under [section 274](#DLM1441013), [276](#DLM1441016), [277](#DLM1441018), [278](#DLM1441019), or [280](#DLM1441022).
+
+(3) If a person is under 18 years of age and is not married or in a civil union, the person's contact address is,—
+
+- (a) if, in the notice or other document that is being sent, the person is named as a dependent child of another person, the contact address of that other person; or
+- (b) if a responsible adult has been determined or nominated under [section 375](#DLM1441190) (or under [section 141B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act) to represent the person's interests, the address supplied by the responsible adult under section 375(7) (or under section 141B of the former Act).
+
+(4) If a person is detained in custody or is required under an enactment to reside at a particular address, and if subsection (3) does not apply, the person's contact address is the postal address of the place where the person is detained or required to reside.
+
+(5) If a person's contact address is an electronic address, the person is deemed to have consented to receive at that address all notices or other documents required to be supplied, notified, or in any other way given to the person, but only if the person provides the address after this section comes into force.
+
+(6) A person who has designated an address as a contact address may at any time substitute a different contact address by written notice to an immigration officer, a refugee and protection officer, or the Tribunal, as the case requires.
+
+(7) Subsection (8) applies if the latest address provided by a person was provided before [section 97](../2015/48-immigration-amendment-act-2015.md#DLM5655183) of the Immigration Amendment Act 2015 came into force.
+
+(8) Despite subsection (1), the person's contact address is the person’s New Zealand address (within the meaning of the Act as in force before [section 97](../2015/48-immigration-amendment-act-2015.md#DLM5655183) of the Immigration Amendment Act 2015 came into force), unless any of subsections (2) to (4) applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 387A: inserted, on 7 May 2015, by [section 97](../2015/48-immigration-amendment-act-2015.md#DLM5655183) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
+<a id="DLM6471322"></a>
+
+#### 387B Departures from sections 386A to 387A
+
+[Sections 386A to 387A](#DLM6471320) are default rules that apply subject to any other provision of this Act, or any regulations made under it, that provide requirements for the manner of service or giving of notices and other documents in specific situations or circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 387B: inserted, on 7 May 2015, by [section 97](../2015/48-immigration-amendment-act-2015.md#DLM5655183) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 ### Immigration officers and refugee and protection officers
 
@@ -8691,11 +9615,11 @@ Any decision made, or discretion exercised, under this Act by an immigration off
 (3) An immigration officer authorised to exercise 1 or more of the following powers must be issued with a warrant of designation, signed by the chief executive, specifying which of those powers the officer may exercise:
 
 - (a) the power to deport a person under [section 178](#DLM1440872):
-- (b) the power of entry and inspection under [sections 276](#DLM1441016), [277](#DLM1441018), and [278](#DLM1441019):
-- (c) the powers under [sections 279](#DLM1441021), [280](#DLM1441022), [281](#DLM1441023), and [288](#DLM1441033) to require information or documents for the purpose of ensuring compliance with this Act:
-- (d) the powers under [sections 282](#DLM1441025), [283](#DLM1441026), [284](#DLM1441027), and [285](#DLM1441028) at a border:
+- (b) the power of entry and inspection under [sections 276](#DLM1441016), [277](#DLM1441018), 277A, and [278](#DLM1441019):
+- (c) the powers under [sections 279](#DLM1441021), [280](#DLM1441022), [281](#DLM1441023), [281A](#DLM6471311), and [281B](#DLM6471314) to require information or documents for the purpose of ensuring compliance with this Act:
+- (d) the powers under [sections 282](#DLM1441025), [283](#DLM1441026), [284](#DLM1441027), [285](#DLM1441028), and 285A at a border:
 - (e) the power of entry and search under [section 286](#DLM1441031):
-- (f) the power to obtain certain information pending a person's deportation under [section 287](#DLM1441032):
+- (f) the power to require biometric information, special biometric information, or both under [section 288](#DLM1441033):
 - (g) the power to detain a person under [section 312](#DLM1441103).
 
 (4) A warrant is sufficient evidence of the officer’s designation as an immigration officer, and the officer’s authorisation to perform the functions and exercise the powers specified in it.
@@ -8714,6 +9638,15 @@ Any decision made, or discretion exercised, under this Act by an immigration off
 (9) It is sufficient compliance with subsections (7)(a) and (8) if, in the case of a constable, he or she is in uniform or produces his or her badge or other evidence of being a constable.
 
 1987 No 74 [s 133](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 388(3)(b): amended, on 7 May 2015, by [section 98(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655187) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 388(3)(c): amended, on 7 May 2015, by [section 98(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655187) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 388(3)(d): amended, on 7 May 2015, by [section 98(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655187) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 388(3)(f): replaced, on 7 May 2015, by [section 98(4)](../2015/48-immigration-amendment-act-2015.md#DLM5655187) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1441218"></a>
 
@@ -8797,7 +9730,8 @@ Any decision made, or discretion exercised, under this Act by an immigration off
   - (iii) whether or not any other fee is payable in respect of some other aspect of the same matter:
   - (iv) whether or not it relates to a visa, special direction, waiver, or other exercise of powers under this Act:
 - (b) the regulations may prescribe any manner in which fees may or may not be payable:
-- (c) the regulations may prescribe to whom the fees or charges are payable and, in the case of any fees or charges payable to the Department, may provide for, or allow, the fee or charge to be payable to a third person on behalf of the Department.
+- (c) the regulations may prescribe to whom the fees or charges are payable and, in the case of any fees or charges payable to the Department, may provide for, or allow, the fee or charge to be payable to a third person on behalf of the Department:
+- (d) the regulations may prescribe fees payable by a third party (not being an applicant for, or a holder of, a visa or entry permission) in connection with a status or approval that, under the immigration instructions, the third party requires, or wishes to obtain or keep, where that status or approval is relevant to applicants for a visa or entry permission.
 
 (2) Fees may apply to an individual person or application, or to a group of persons or applications, or otherwise.
 
@@ -8829,9 +9763,16 @@ Any decision made, or discretion exercised, under this Act by an immigration off
 
 (9) A fee may also be required by the regulations in question to be paid in New Zealand dollars only.
 
-(10) All fees prescribed under this Act and received by the Department or any other government department must be paid into a Crown Bank Account.
+(10) All fees prescribed under this Act and received by the Department or any other government department must be paid into a Departmental Bank Account.
 
 1987 No 74 [s 148A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 393(1)(d): inserted, on 7 May 2015, by [section 99(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655188) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 393(10): amended, on 7 May 2015, by [section 99(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655188) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1441225"></a>
 
@@ -8852,7 +9793,7 @@ Any decision made, or discretion exercised, under this Act by an immigration off
 - (g) charge any person for services requested by (and provided to) that person in relation to immigration matters, other than services provided in an immigration control area:
 - (h) charge any person for the supply of forms to the person in quantity, where it is apparent that the forms are not for the person’s own personal use.
 
-(4) All such charges received by the Department must be paid into a Crown Bank Account.
+(4) All such charges received by the Department must be paid into a Departmental Bank Account.
 
 (5) Nothing in subsection (1) or (3)(g) authorises the charging of any person who operates a place that is, or contains, an immigration control area for services provided in relation to immigration or refugee or protection matters.
 
@@ -8866,9 +9807,16 @@ Any decision made, or discretion exercised, under this Act by an immigration off
 - (d) charge a person for the supply of forms to the person in quantity, if it is apparent that the forms are not for the person's own personal use:
 - (e) charge for the reasonable costs of providing any other service associated with an appeal or matter before the Tribunal.
 
-(8) All charges received by a department under subsection (7) must be paid into a Crown Bank Account.
+(8) All charges received by a department under subsection (7) must be paid into a Departmental Bank Account.
 
 1987 No 74 [s 148C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 394(4): amended, on 7 May 2015, by [section 100(1)](../2015/48-immigration-amendment-act-2015.md#DLM6419115) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 394(8): amended, on 7 May 2015, by [section 100(2)](../2015/48-immigration-amendment-act-2015.md#DLM6419115) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1441226"></a>
 
@@ -8951,24 +9899,34 @@ Any decision made, or discretion exercised, under this Act by an immigration off
 
 (3) The Minister may provide the person or the person’s spouse or partner with such assistance as the Minister thinks fit for the purpose of reuniting the spouse, partner, or dependent child with the person in the country to which the person has been or is to be deported or repatriated, and any such assistance may include the grant of a sum out of a Crown Bank Account to meet all or part of the travelling or other costs that will be incurred in any such exercise.
 
-(4) The following costs incurred by the Crown in deporting or repatriating a person are recoverable as a debt due to the Crown:
+(4) The costs incurred by the Crown in deporting or repatriating a person are recoverable as a debt due to the Crown, and those costs include (without limitation) costs incurred—
 
-- (a) the actual or estimated costs incurred in deporting the person that a deportation order specifies as requiring to be repaid:
-- (b) the actual costs incurred in repatriating a person:
-- (c) any sum fixed by a court on application under subsection (5).
+- (a) in locating, detaining, transporting, and maintaining the person pending his or her deportation or repatriation; and
+- (b) in paying for travel for the person outside New Zealand.
 
-(5) The Minister or an immigration officer may, at any time before a person is deported or repatriated from New Zealand, apply to a court of competent jurisdiction to fix a sum that in the opinion of the court represents any reasonable costs incurred or likely to be incurred by the Crown in deporting or repatriating the person, and the sum is recoverable as a debt due to the Crown by the person.
+(5) The costs recoverable by the Crown may be the actual costs (determined after the deportation or repatriation has been effected), or an estimate of those costs determined by,—
 
-(6) For the purposes of this section, the costs incurred or likely to be incurred in deporting or repatriating a person include the following costs pending the person’s deportation or repatriation from New Zealand:
+- (a) in the case of deportation costs only, an immigration officer, in which case the estimate must be noted on the deportation order along with a statement requiring those costs to be paid; or
+- (b) in the case of either deportation costs or repatriation costs, a court of competent jurisdiction, on application by the Minister or an immigration officer.
 
-- (a) the costs of locating, detaining, and maintaining the person; and
-- (b) travel costs for the person.
+(6) Where the estimated costs of deportation or repatriation are recovered from a person, if the amount recovered exceeds the actual costs of the deportation or repatriation, the excess must, on application by the person in the prescribed manner, be refunded to the person.
+
+(6A) If the person deported or repatriated is under 18 years of age and not married or in a civil union, the costs of his or her deportation or repatriation are recoverable from the person's parent or guardian.
 
 (7) Any costs recovered under this section must be paid into a Crown Bank Account.
 
 (8) Nothing in this section or in [section 55](#DLM2386204), [118](#DLM1440766), or [355](#DLM1441164) authorises the Crown to recover any particular cost more than once.
 
 1987 No 74 [s 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 398(4): replaced, on 7 May 2015, by [section 101](../2015/48-immigration-amendment-act-2015.md#DLM5655189) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 398(5): replaced, on 7 May 2015, by [section 101](../2015/48-immigration-amendment-act-2015.md#DLM5655189) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 398(6): replaced, on 7 May 2015, by [section 101](../2015/48-immigration-amendment-act-2015.md#DLM5655189) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 398(6A): inserted, on 7 May 2015, by [section 101](../2015/48-immigration-amendment-act-2015.md#DLM5655189) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1441231"></a>
 
@@ -9009,6 +9967,7 @@ Any decision made, or discretion exercised, under this Act by an immigration off
 The Governor-General may, by Order in Council, make regulations for 1 or more of the following purposes:
 
 - (a) prescribing the manner of application and any procedural matters in relation to any applications for visas or other applications under this Act:
+- (ab) providing that the chief executive may require that certain applications for visas must be made electronically, in which case the chief executive must maintain a list of such requirements and the regulations must prescribe how that list is to be publicly available:
 - (b) prescribing other matters in respect of visas or expressions of interest, including matters provided for in [section 401](#DLM1441234):
 - (c) prescribing requirements and procedures in respect of arrivals in and departures from New Zealand, including matters provided for in [section 402](#DLM1441235):
 - (d) prescribing procedures to be followed for the purposes of [Part 5](#DLM1440774), or such other matters as are contemplated by or necessary for giving full effect to the Refugee Convention, including matters provided for in [section 403](#DLM1441236):
@@ -9021,14 +9980,19 @@ The Governor-General may, by Order in Council, make regulations for 1 or more of
   - (iii) in the case of a person in charge of a craft, may not exceed $2,500; and
   - (iv) in the case of a carrier of a craft, may not exceed $5,000:
 - (i) prescribing forms for the purposes of this Act, including the form of infringement notices and infringement offence reminder notices:
-- (j) prescribing offences in respect of the contravention of, or non-compliance with, any regulations made for the purposes of this Act, and the maximum amounts of fines that may be imposed in respect of those offences (which maximum amounts may not exceed $2,000):
+- (j) prescribing offences in respect of the contravention of, or non-compliance with, any regulations made for the purposes of this Act, and the maximum amounts of fines that may be imposed in respect of those offences (which maximum amounts may not exceed $5,000):
 - (k) providing for transitional and related matters, as provided in [section 472](#DLM1441429):
-- (l) exempting classes of persons from the requirement to allow biometric data to be collected from them:
+- (ka) providing requirements, which may differ from the requirements of [sections 386A to 387A](#DLM6471320), for the manner of service or giving of notices and other documents in specific situations or circumstances:
+- (l) exempting classes of persons from the requirement to allow biometric information to be collected from them:
 - (m) providing for such other matters as are contemplated by or necessary for giving effect to the provisions of this Act and for its due administration.
 
 <details><summary>Amendment history</summary>
 
+- Section 400(ab): inserted, on 7 May 2015, by [section 103(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655191) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 400(j): amended, on 7 May 2015, by [section 103(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655191) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 400(ka): inserted, on 7 May 2015, by [section 103(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655191) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 400(l): not yet in force.
+- Section 400(l): amended, on 7 May 2015, by [section 103(4)](../2015/48-immigration-amendment-act-2015.md#DLM5655191) of the Immigration Amendment Act 2015 (2015 No 48).
 
 </details>
 
@@ -9053,7 +10017,9 @@ Without limiting [section 400](#DLM1441233), regulations made under that section
 Without limiting the generality of [section 400](#DLM1441233), regulations made under that section may—
 
 - (a) prescribe the information that must be obtained for the purposes of [section 96(2)(a)](#DLM1440730) from every person who intends to board a commercial craft for the purposes of travelling to New Zealand:
-- (b) prescribe the information that must be provided to the chief executive for the purposes of section 96(2)(b):
+- (b) prescribe the information that must be provided to the chief executive for the purposes of [section 96(2)(b)](#DLM1440730), which may include, without limitation,—
+  - (i) a description of the location of the information prescribed for the purposes of [section 102(2)](#DLM1440735); and
+  - (ii) if applicable, the electronic address for the information referred to in subparagraph (i):
 - (c) exempt carriers, and persons in charge, of craft from any of the obligations under [section 101](#DLM1440734) in relation to craft en route to or arriving in New Zealand, and specify any requirements that apply in relation to an exemption:
 - (d) prescribe the documentation that persons en route to New Zealand must have for the purposes of section 101(1)(a):
 - (e) prescribe the documents that may be required to be produced to an immigration officer under section 101(1)(b)(i):
@@ -9071,6 +10037,12 @@ Without limiting the generality of [section 400](#DLM1441233), regulations made 
 - (q) prescribe the place at which a person leaving New Zealand must present himself or herself:
 - (r) prescribe the information and documentation required from persons leaving New Zealand.
 
+<details><summary>Amendment history</summary>
+
+- Section 402(b): replaced, on 7 May 2015, by [section 105](../2015/48-immigration-amendment-act-2015.md#DLM6419116) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
 <a id="DLM1441236"></a>
 
 #### 403 Regulations in respect of refugee and protection matters
@@ -9078,7 +10050,7 @@ Without limiting the generality of [section 400](#DLM1441233), regulations made 
 (1) Without limiting the generality of [section 400](#DLM1441233), regulations made under that section may, in relation to refugee and protection matters,—
 
 - (a) specify the manner in which any claim, appeal, or application is to be made:
-- (b) provide for the manner of service of notices and documents, which may differ from the requirements of [section 386](#DLM1441208), and provide for when they will be treated as having been received:
+- (b) *\[Repealed\]*
 - (c) provide for the availability and use of interpreters:
 - (d) provide for matters relating to communications with claimants or other persons concerned:
 - (e) specify the information that must be supplied to claimants or other persons concerned, including information concerning their rights and concerning procedures under [Part 5](#DLM1440774):
@@ -9108,9 +10080,29 @@ Without limiting the generality of [section 400](#DLM1441233), regulations made 
 
 <details><summary>Amendment history</summary>
 
+- Section 403(1)(b): repealed, on 7 May 2015, by [section 106](../2015/48-immigration-amendment-act-2015.md#DLM5655193) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 403(1)(ka): inserted, on 19 June 2013, by [section 16(1)](../2013/39-immigration-amendment-act-2013.md#DLM4439246) of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 403(2): inserted, on 19 June 2013, by [section 16(2)](../2013/39-immigration-amendment-act-2013.md#DLM4439246) of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 403(3): inserted, on 19 June 2013, by [section 16(2)](../2013/39-immigration-amendment-act-2013.md#DLM4439246) of the Immigration Amendment Act 2013 (2013 No 39).
+
+</details>
+
+<a id="DLM6471323"></a>
+
+#### 403A Regulations made on recommendation of Minister
+
+(1) Regulations made under this Part may be made only on the recommendation of the Minister, except as provided in subsection (2).
+
+(2) Any regulations made under the following provisions may, if they relate to appeals or other matters in the Tribunal, be made only on the recommendation of the Minister for Courts, after consultation with the Minister:
+
+- (a) [section 400(d)](#DLM1441233):
+- (b) [section 400(e)](#DLM1441233):
+- (c) [section 400(f)](#DLM1441233):
+- (d) [section 400(i)](#DLM1441233).
+
+<details><summary>Amendment history</summary>
+
+- Section 403A: inserted, on 7 May 2015, by [section 107](../2015/48-immigration-amendment-act-2015.md#DLM5655194) of the Immigration Amendment Act 2015 (2015 No 48).
 
 </details>
 
@@ -9959,7 +10951,15 @@ For the purposes of this Act, any person who has been nominated as a responsible
 - (a) may continue to make removal orders under that section if the making of an order is necessary for the purposes of completing any matter to which this Part applies; and
 - (b) may continue to cancel removal orders under [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act if the cancelling of an order is necessary for the purposes of completing any matter to which this Part applies.
 
+(1A) Privacy principle 6 (which relates to access to personal information and is set out in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) does not apply to any reasons for any decision made by an immigration officer under [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act.
+
 (2) To avoid doubt, this section applies to an immigration officer only if his or her designation is current immediately before the commencement of [section 404](#DLM1441345) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 463(1A): inserted, on 7 May 2015, by [section 108](../2015/48-immigration-amendment-act-2015.md#DLM6110619) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1441422"></a>
 
@@ -10174,8 +11174,6 @@ The following section is inserted after [section 141A](https://github.com/joshmc
 The definition of **fine** in [section 141AD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) is amended by adding the following paragraph:
 
 > - (d) any levy payable under the Sentencing Act 2002
-
-.
 
 <a id="DLM1441433"></a>
 
@@ -11015,8 +12013,6 @@ Item relating to Department of Labour in [Schedule 1A](https://github.com/joshmc
 
 > - (a) conditions have been imposed under the Immigration Act 2009 on the person’s entitlement to reside in New Zealand indefinitely; and
 
-.
-
 [Section 8(3)(b)](../1977/61-citizenship-act-1977.md#DLM443855): omit “requirements” and substitute “conditions”.
 
 [Section 8(7)(a)(ii)](../1977/61-citizenship-act-1977.md#DLM443855): omit “Immigration Act 1987” and substitute “Immigration Act 2009”.
@@ -11032,8 +12028,6 @@ Item relating to Department of Labour in [Schedule 1A](https://github.com/joshmc
 [Section 17(2)(d)(i)](../2005/43-citizenship-amendment-act-2005.md#DLM346767): repeal and substitute:
 
 > - (i) includes time spent in New Zealand before the commencement of the Immigration Act 2009 while holding a valid immigration permit or being exempt from the requirement to hold a permit, and time spent in New Zealand after the commencement of that Act while holding a valid visa; but
-
-.
 
 [Section 17(3)(b)](../2005/43-citizenship-amendment-act-2005.md#DLM346767): repeal and substitute:
 
@@ -11091,8 +12085,6 @@ Item relating to Department of Labour in [Schedule 1A](https://github.com/joshmc
 
 > - (iv) section 342(1)(c) or 345(1) of the Immigration Act 2009:
 
-.
-
 [Section 280(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md): repeal and substitute:
 
 > (4) Nothing in subsection (3) applies in respect of persons who are exempted by regulations or a special direction made under the Immigration Act 2009 from, as the case may require, the requirement to—
@@ -11112,8 +12104,6 @@ Item relating to Department of Labour in [Schedule 1A](https://github.com/joshmc
 > - (b) the holder of a residence class visa granted under the Immigration Act 2009; or
 > - (c) a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not foreign students
 
-.
-
 <a id="DLM1441560"></a>
 
 #### Education Act 1989 (1989 No 80)
@@ -11126,8 +12116,6 @@ Item relating to Department of Labour in [Schedule 1A](https://github.com/joshmc
 > - (b) the holder of a residence class visa granted under the Immigration Act 2009 who satisfies the criteria (if any) prescribed by regulations made under subsection (4); or
 > - (c) a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not foreign students
 
-.
-
 [Section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): omit “residence permit under the Immigration Act 1987” and substitute “residence class visa granted under the Immigration Act 2009”.
 
 [Section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): repeal the definition of **foreign student** and substitute:
@@ -11138,16 +12126,12 @@ Item relating to Department of Labour in [Schedule 1A](https://github.com/joshmc
 > - (b) a person obliged by or under that Act or any other enactment to leave New Zealand immediately by or within a specified time; or
 > - (c) treated for the purposes of that Act as being unlawfully in New Zealand
 
-.
-
 [Section 103(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): repeal and substitute:
 
 > - (e) is not a New Zealand citizen, and is—
 >   - (i) a person to whom section 15 or 16 of the Immigration Act 2009 applies; or
 >   - (ii) a person obliged by or under that Act or any other enactment to leave New Zealand immediately by or within a specified time (being a time that, when specified, was less than 12 months); or
 >   - (iii) treated for the purposes of that Act as being unlawfully in New Zealand—
-
-.
 
 [Section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): repeal the definition of **domestic student** and substitute:
 
@@ -11157,11 +12141,9 @@ Item relating to Department of Labour in [Schedule 1A](https://github.com/joshmc
 > - (b) the holder of a residence class visa granted under the Immigration Act 2009 who satisfies the criteria (if any) prescribed by regulations made under subsection (4); or
 > - (c) a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not foreign students
 
-.
-
 [Section 159(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): omit “residence permit under the Immigration Act 1987” and substitute “residence class visa granted under the Immigration Act 2009”.
 
-[Section 236B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): omit “paragraph (a) of the definition of that term in section 2(1) of the Immigration Act 1987” and substitute “section 4 of the Immigration Act 2009”.
+Section 236B(1): omit “paragraph (a) of the definition of that term in section 2(1) of the Immigration Act 1987” and substitute “section 4 of the Immigration Act 2009”.
 
 <a id="DLM1441570"></a>
 
@@ -11223,8 +12205,6 @@ Item (14) in [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 > (14) the Refugee Status Appeals Authority, the Removal Review Authority, and the Residence Review Board continued by, and the Immigration and Protection Tribunal established under, the Immigration Act 2009:
 
-.
-
 <a id="DLM1441577"></a>
 
 #### Extradition Act 1999 (1999 No 55)
@@ -11257,8 +12237,6 @@ Item (14) in [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 > - (e) none of the individuals with control of the relevant overseas person are individuals of the kind referred to in section 15 or 16 of the Immigration Act 2009 (which list certain persons not eligible for visas or entry permission under that Act):
 
-.
-
 [Section 57I](../1996/88-fisheries-act-1996.md#DLM396318): omit “**Immigration Act 1987**” and substitute “**Immigration Act 2009**” in the section heading.
 
 [Section 57I(2)](../1996/88-fisheries-act-1996.md#DLM396318): repeal and substitute:
@@ -11283,8 +12261,6 @@ Item (14) in [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 > - (c) the chief executive of the department of State that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Immigration Act 2009, if the detained person is alleged to be illegally detained in custody following the exercise of powers under that Act; or
 
-.
-
 <a id="DLM1441582"></a>
 
 #### Health Act 1956 (1956 No 65)
@@ -11308,8 +12284,6 @@ Item (14) in [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 > - (e) a matter relating to an immigration obligation:
 > - (f) an appeal in relation to an immigration matter
 
-.
-
 [Section 5](../2007/15-immigration-advisers-licensing-act-2007.md#DLM406954): repeal the definition of **permit**.
 
 [Section 5](../2007/15-immigration-advisers-licensing-act-2007.md#DLM406954): insert “protected persons,” after “refugees,” in the definition of **settlement services** (twice).
@@ -11318,13 +12292,9 @@ Item (14) in [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 > **visa** means a visa granted under the Immigration Act 2009
 
-.
-
 [Section 7(b)(ii)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407307): repeal and substitute:
 
 > - (ii) directing a person to the Minister or the Department, or to an immigration officer or a refugee and protection officer (within the meaning of the Immigration Act 2009), or to a list of licensed immigration advisers; or
-
-.
 
 [Section 9(2)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407310): omit “Immigration Act 1987” and substitute “Immigration Act 2009”.
 
@@ -11334,14 +12304,10 @@ Item (14) in [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 >   - (i) immigration advice offshore; and
 >   - (ii) advice only in respect of applications for temporary entry class visas with conditions authorising study in New Zealand:
 
-.
-
 [Section 15(1)(c) and (d)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407316): repeal and substitute:
 
 > - (c) has been convicted of an offence against the Immigration Act 2009, the Immigration Act 1987, or the Immigration Act 1964; or
 > - (d) has been removed or deported from New Zealand under the Immigration Act 2009, the Immigration Act 1987, or the Immigration Act 1964; or
-
-.
 
 [Section 15(2)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407316): add:
 
@@ -11358,8 +12324,6 @@ Paragraph (d) of the definition of **non-resident crew member** in [section CW 2
 Paragraph (c) of the definition of **New Zealand resident** in [section MA 8](../2007/97-income-tax-act-2007.md#DLM1518423): repeal and substitute:
 
 > - (c) does not include being lawfully resident in New Zealand only because of holding a temporary entry class visa
-
-.
 
 <a id="DLM1441599"></a>
 
@@ -11380,8 +12344,6 @@ Paragraph (c) of the definition of **New Zealand resident** in [section MA 8](..
 
 > - (g) Immigration Act 2009:
 
-.
-
 <a id="DLM1441600"></a>
 
 #### International Crimes and International Criminal Court Act 2000 (2000 No 26)
@@ -11395,8 +12357,6 @@ Paragraph (c) of the definition of **New Zealand resident** in [section MA 8](..
 [Section 151(a)(i)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64976): omit and substitute:
 
 > - (i) the Minister of Immigration declines to grant a visa under the Immigration Act 2009; and
-
-.
 
 [Section 155](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64981): omit “**permit**” and substitute “**visa**” in the section heading.
 
@@ -11438,14 +12398,10 @@ Paragraph (c) of the definition of **New Zealand resident** in [section MA 8](..
 > - (m) any appeal or review proceedings (as defined in section 4 of the Immigration Act 2009) in respect of proceedings or matters to which paragraph (j) or (k) applies:
 > - (ma) any proceedings or application under or in relation to the Immigration Act 1987 for which legal aid could have been granted under any of paragraphs (j), (k), (l), and (m) of this subsection as in force before their repeal by the Immigration Act 2009:
 
-.
-
 [Section 7(4)(f) and (g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md): repeal and substitute:
 
 > - (f) any appeal to the Immigration and Protection Tribunal against a decision concerning a residence class visa under section 187 of the Immigration Act 2009 (or any appeal to the Residence Appeal Authority under section 18C of the Immigration Act 1987):
 > - (g) any appeal to the Immigration and Protection Tribunal on humanitarian grounds against liability for deportation by a person liable for deportation under section 154 of the Immigration Act 2009 (or any appeal to the Removal Review Authority under Part 2 of the Immigration Act 1987):
-
-.
 
 [Section 10(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md): repeal and substitute:
 
@@ -11478,8 +12434,6 @@ Paragraph (c) of the definition of **New Zealand resident** in [section MA 8](..
 > - (b) a person obliged by or under that Act or any other enactment to leave New Zealand immediately or within a specified time; or
 > - (c) treated for the purposes of that Act as being unlawfully in New Zealand
 
-.
-
 <a id="DLM1441611"></a>
 
 #### Maritime Crimes Act 1999 (1999 No 56)
@@ -11498,8 +12452,6 @@ Paragraph (c) of the definition of **New Zealand resident** in [section MA 8](..
 
 > - (D) the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the Immigration Act 2009; and
 
-.
-
 <a id="DLM1441614"></a>
 
 #### Massey University Act 1963 (1963 No 7)
@@ -11511,8 +12463,6 @@ Paragraph (c) of the definition of **New Zealand resident** in [section MA 8](..
 > - (a) a person to whom section 15 or 16 of the Immigration Act 2009 applies; or
 > - (b) a person obliged by or under that Act or any other enactment to leave New Zealand immediately or within a specified time; or
 > - (c) treated for the purposes of that Act as being unlawfully in New Zealand
-
-.
 
 <a id="DLM1441618"></a>
 
@@ -11530,8 +12480,6 @@ Paragraph (c) of the definition of **New Zealand resident** in [section MA 8](..
 
 > **permanent resident** means a person who is in New Zealand and who is the holder, or is deemed to be the holder, of a residence class visa under the Immigration Act 2009
 
-.
-
 [Section 4(1)(bc)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md): omit “Immigration Act 1987” and substitute “Immigration Act 2009”.
 
 <a id="DLM1441623"></a>
@@ -11548,8 +12496,6 @@ Paragraph (c) of the definition of **New Zealand resident** in [section MA 8](..
 >   - (ii) a person obliged by or under that Act to leave New Zealand immediately or within a specified time; or
 >   - (iii) treated for the purposes of that Act as being unlawfully in New Zealand
 
-.
-
 <a id="DLM1441627"></a>
 
 #### Overseas Investment Act 2005 (2005 No 82)
@@ -11558,13 +12504,9 @@ Paragraph (c) of the definition of **New Zealand resident** in [section MA 8](..
 
 > - (a) holds a residence class visa granted under the Immigration Act 2009; and
 
-.
-
 [Section 16(1)(d)](../2005/82-overseas-investment-act-2005.md#DLM358027): repeal and substitute:
 
 > - (d) the relevant overseas person is not, or (if that person is not an individual) each individual with control of the relevant overseas person is not, an individual of a kind referred to in section 15 or 16 of the Immigration Act 2009 (which sections list certain persons not eligible for visas or entry permission under that Act):
-
-.
 
 [Section 18(1)(d)](../2005/82-overseas-investment-act-2005.md#DLM358029): repeal and substitute:
 
@@ -11652,8 +12594,6 @@ Paragraph (c) of the definition of **New Zealand resident** in [section MA 8](..
 >   - (v) recognised, before 1 January 1991, as a refugee by the Interdepartmental Committee on Refugees; and
 > - (b) continues to be recognised as a refugee in New Zealand
 
-.
-
 <a id="DLM1441633"></a>
 
 #### Pitcairn Trials Act 2002 (2002 No 83)
@@ -11694,8 +12634,6 @@ Paragraph (c) of the definition of **New Zealand resident** in [section MA 8](..
 
 > - (b) Immigration Act 2009:
 
-.
-
 [Section 62(5)(b) and (7)](../2002/83-pitcairn-trials-act-2002.md#DLM170809): omit “Immigration Act 1987” and substitute in each case “Immigration Act 2009”.
 
 [Section 66(4) and (5)](../2002/83-pitcairn-trials-act-2002.md#DLM170815): omit “Immigration Act 1987” in each place where it appears and substitute in each case “Immigration Act 2009”.
@@ -11714,13 +12652,9 @@ Paragraph (c) of the definition of **New Zealand resident** in [section MA 8](..
 >   - (ii) a person obliged by or under that Act to leave New Zealand immediately or within a specified time; or
 >   - (iii) treated for the purposes of that Act as being unlawfully in New Zealand
 
-.
-
 [Section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): repeal paragraph (g) of the definition of **adverse action** and substitute:
 
 > - (g) to make a deportation order in relation to the individual, to serve the individual with a deportation liability notice, or to deport the individual from New Zealand
-
-.
 
 [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): omit the item relating to the Immigration Act 1987 and substitute:
 
@@ -11793,7 +12727,7 @@ Paragraph (c) of the definition of **New Zealand resident** in [section MA 8](..
 
 #### Summary Proceedings Act 1957 (1957 No 87)
 
-Schedule 1, [Part 2](../1957/87-summary-proceedings-act-1957.md#DLM314314): omit the item relating to the Immigration Act 1987 and substitute:
+Schedule 1, Part 2: omit the item relating to the Immigration Act 1987 and substitute:
 
 > | **Title of Act** | **Section of Act** | **Offence** |
 > | --- | --- | --- |
@@ -11828,8 +12762,6 @@ Schedule 1, [Part 2](../1957/87-summary-proceedings-act-1957.md#DLM314314): omit
 > - (b) a person obliged by or under that Act or any other enactment to leave New Zealand immediately or within a specified time; or
 > - (c) treated for the purposes of that Act as being unlawfully in New Zealand
 
-.
-
 <a id="DLM1441654"></a>
 
 #### University of Canterbury Act 1961 (1961 No 49)
@@ -11841,8 +12773,6 @@ Schedule 1, [Part 2](../1957/87-summary-proceedings-act-1957.md#DLM314314): omit
 > - (a) a person to whom section 15 or 16 of the Immigration Act 2009 applies; or
 > - (b) a person obliged by or under that Act or any other enactment to leave New Zealand immediately or within a specified time; or
 > - (c) treated for the purposes of that Act as being unlawfully in New Zealand
-
-.
 
 <a id="DLM1441658"></a>
 
@@ -11856,8 +12786,6 @@ Schedule 1, [Part 2](../1957/87-summary-proceedings-act-1957.md#DLM314314): omit
 > - (b) a person obliged by or under that Act or any other enactment to leave New Zealand immediately or within a specified time; or
 > - (c) treated for the purposes of that Act as being unlawfully in New Zealand
 
-.
-
 <a id="DLM1441662"></a>
 
 #### University of Waikato Act 1963 (1963 No 8)
@@ -11869,8 +12797,6 @@ Schedule 1, [Part 2](../1957/87-summary-proceedings-act-1957.md#DLM314314): omit
 > - (a) a person to whom section 15 or 16 of the Immigration Act 2009 applies; or
 > - (b) a person obliged by or under that Act or any other enactment to leave New Zealand immediately or within a specified time; or
 > - (c) treated for the purposes of that Act as being unlawfully in New Zealand
-
-.
 
 <a id="DLM1441666"></a>
 
@@ -11927,8 +12853,6 @@ Schedule 1, [Part 2](../1957/87-summary-proceedings-act-1957.md#DLM314314): omit
 > - (b) a person obliged by or under that Act or any other enactment to leave New Zealand immediately or within a specified time; or
 > - (c) treated for the purposes of that Act as being unlawfully in New Zealand
 
-.
-
 <a id="DLM1441673"></a>
 
 ## Schedule 4 Regulations, rules, and orders amended
@@ -11957,8 +12881,6 @@ Schedule 1, [Part 2](../1957/87-summary-proceedings-act-1957.md#DLM314314): omit
 
 > **certificate of identity** has the same meaning as in section 4 of the Immigration Act 2009
 
-.
-
 <a id="DLM1441679"></a>
 
 #### Diplomatic Privileges (EC) Order 2004 (SR 2004/56)
@@ -11966,8 +12888,6 @@ Schedule 1, [Part 2](../1957/87-summary-proceedings-act-1957.md#DLM314314): omit
 [Clause 3(1)](../../../secondary-legislation/pco-drafted/2004/56-diplomatic-privileges-ec-order-2004.md#DLM248664): revoke paragraph (a) of the definition of **New Zealand national** and substitute:
 
 > - (a) a New Zealand citizen or the holder of a residence class visa under the Immigration Act 2009; and
-
-.
 
 [Clause 3(1)](../../../secondary-legislation/pco-drafted/2004/56-diplomatic-privileges-ec-order-2004.md#DLM248664): revoke the definition of **permanent resident**.
 
@@ -11979,8 +12899,6 @@ Schedule 1, [Part 2](../1957/87-summary-proceedings-act-1957.md#DLM314314): omit
 
 > **permanent resident** means a person who is the holder of a residence class visa under the Immigration Act 2009
 
-.
-
 <a id="DLM1441686"></a>
 
 #### Health Entitlement Cards Regulations 1993 (SR 1993/169)
@@ -11991,8 +12909,6 @@ Schedule 1, [Part 2](../1957/87-summary-proceedings-act-1957.md#DLM314314): omit
 >
 > - (a) unlawfully resident or present in New Zealand; or
 > - (b) lawfully resident or present in New Zealand only by virtue of holding a temporary entry class visa or transit visa
-
-.
 
 <a id="DLM1441690"></a>
 
@@ -12017,25 +12933,17 @@ Definition of **Immigrant's vehicle** in Part 2: revoke and substitute:
 > - (a) imported into New Zealand by a New Zealand citizen, or a New Zealand resident, who has lived outside New Zealand for a period of not less than 21 months before the date of his or her arrival in or return to New Zealand; and
 > - (b) identified in writing and in accordance with Schedule 1 by the Director, or by an organisation appointed by the Director under 4.6(5), as being an immigrant's vehicle
 
-.
-
 Definition of **New Zealand resident** in Part 2: revoke and substitute:
 
 > **New Zealand resident** means a person who holds a residence class visa under the [Immigration Act 2009](#DLM1440300)
-
-.
 
 Clause 2(a) of Schedule 1: revoke and substitute:
 
 > - (a) be a New Zealand citizen or a New Zealand resident; and
 
-.
-
 Clause 3(a) of Schedule 1: revoke and substitute:
 
 > - (a) be a New Zealand citizen or a New Zealand resident; and
-
-.
 
 <a id="DLM1441692"></a>
 
@@ -12082,8 +12990,6 @@ Clause 3(a) of Schedule 1: revoke and substitute:
 >   - (i) is a New Zealand citizen; or
 >   - (ii) satisfies the chief executive that he or she is ordinarily resident in New Zealand, has lived in New Zealand for at least 2 years, and has been entitled under the Immigration Act 2009 to reside indefinitely in New Zealand for at least 2 years; or
 >   - (iii) satisfies the chief executive that he or she is a refugee or a protected person and is entitled under the Immigration Act 2009 to reside indefinitely in New Zealand; and
-
-.
 
 <a id="DLM2393723"></a>
 
@@ -12239,13 +13145,15 @@ This is a reprint of the Immigration Act 2009 that incorporates all the amendmen
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Immigration Amendment Act 2015](../2015/48-immigration-amendment-act-2015.md#DLM5655000) (2015 No 48)
 
 [Immigration Amendment Act 2013](../2013/39-immigration-amendment-act-2013.md#DLM4439205) (2013 No 39)
 
@@ -12256,8 +13164,6 @@ Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (20
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [Immigration Act 2009 Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/197-immigration-act-2009-commencement-order-2012.md#DLM4613920) (SR 2012/197)
-
-Search and Surveillance Act 2012 (2012 No 24): [section 259](../2012/24-search-and-surveillance-act-2012.md#DLM4356315)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
