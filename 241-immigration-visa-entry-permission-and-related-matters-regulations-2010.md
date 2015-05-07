@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2015-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2015-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 April 2015
+**Version as at:** 7 May 2015
 
 Anand Satyanand, Governor-General
 
@@ -560,7 +560,7 @@ A person must notify his or her interest in obtaining an invitation to apply for
 
 #### 16 People to whom waiver of requirement for transit visa applies
 
-The following people are not required to apply for or obtain a transit visa before travelling to and being in New Zealand as a transit passenger (as defined in [section 86(7)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440709) of the Act):
+The following people are not required to apply for or obtain a transit visa before travelling to and being in New Zealand as a transit passenger:
 
 - (a) a person who holds a current visa of another class granted under the Act:
 - (b) a person whose immediate or ultimate destination after transiting through New Zealand is Australia and he or she holds a current visa issued by the Government of Australia to enter Australia:
@@ -603,6 +603,7 @@ The following people are not required to apply for or obtain a transit visa befo
 
 <details><summary>Amendment history</summary>
 
+- Regulation 16: amended, on 7 May 2015, by [section 113(2)](../../../act/public/2015/48-immigration-amendment-act-2015.md#DLM6419119) of the Immigration Amendment Act 2015 (2015 No 48).
 - Regulation 16(d): substituted, at 2 am on 29 November 2010, by [regulation 17](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3324704) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 16(d)(va): inserted, on 30 June 2014, by [regulation 4](../2014/176-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6095707) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2014 (LI 2014/176).
 - Regulation 16(e): revoked, on 6 April 2015, by [regulation 12(1)](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233623) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
@@ -1697,6 +1698,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Immigration Amendment Act 2015 (2015 No 48): [section 113](../../../act/public/2015/48-immigration-amendment-act-2015.md#DLM6419119)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2014](../2014/391-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6322505) (LI 2014/391)
 
