@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Certificate, Warrant, and Other Forms) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/239-immigration-certificate-and-warrant-forms-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/239-immigration-certificate-and-warrant-forms-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/239-immigration-certificate-and-warrant-forms-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/239/en/2014-04-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/239-immigration-certificate-and-warrant-forms-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/239-immigration-certificate-and-warrant-forms-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/239-immigration-certificate-and-warrant-forms-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/239/en/2015-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 April 2014
+**Version as at:** 7 May 2015
 
 **Former title:** Immigration (Certificate and Warrant Forms) Regulations 2010
 
@@ -75,6 +75,18 @@ A certificate prepared by an immigration officer under [section 274(1)(a)](../..
 #### 5 Certificate requiring information about whether individual is or has occupied particular premises
 
 A certificate prepared by an immigration officer under [section 274(1)(b)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441013) of the Act must be in [form 2](#DLM3158323) of the Schedule.
+
+<a id="DLM6471100"></a>
+
+#### 5A Certificate requiring surrender of documents held by third party
+
+A certificate given by an immigration officer for the purpose in [section 281A(1)(c)](../../../act/public/2009/51-immigration-act-2009.md#DLM6471311) of the Act (for the surrender of a document by a third party) must be in [form 2A](#DLM6471101) of the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 7 May 2015, by [section 111](../../../act/public/2015/48-immigration-amendment-act-2015.md#DLM5655198) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM3158345"></a>
 
@@ -145,6 +157,60 @@ Date:<br>Signature:
 - (3) [Section 274(4)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441013) of the Immigration Act 2009 provides that your obligation to supply the information I seek applies despite any enactment or rule of law to the contrary, and that you (and, as the case may be, the department, agency, or body for whom you are an officer or employee) are not liable in any civil or criminal proceedings for complying with my request.
 
 Date:<br>Signature:
+
+<a id="DLM6471101"></a>
+
+### 2A Request for surrender of document from third party
+
+[r 5A](#DLM6471100)
+
+[Section 281A](../../../act/public/2009/51-immigration-act-2009.md#DLM6471311), Immigration Act 2009
+
+**To** \[*name of person or organisation, address*\]
+
+- (1) I, \[*name*\], an immigration officer, have good cause to suspect that you are in possession of a passport/certificate of identity/or other documentary evidence of identity\* relating to \[*full name*\], who is, or who I have good cause to suspect is, liable for deportation or turnaround under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300).
+
+  |  |
+  | --- |
+  | \*Omit as applicable. |
+
+- (2) If you are in possession of the above document(s), then, pursuant to [section 281A](../../../act/public/2009/51-immigration-act-2009.md#DLM6471311) of the Immigration Act 2009, I require you to surrender it/them\* by—
+  - giving it/them\* to me now; or
+  - delivering it/them\* personally to the address below within 7 days of the date of this certificate; or
+  - posting it/them\* by registered post to the address below within 7 days of the date of this certificate.†
+
+  |  |
+  | --- |
+  | \*Select one. |
+  | †**Note**: If you use registered post, you must keep evidence that you have posted the document(s). |
+
+  Attention of: \[*name of immigration officer*\]
+
+  at: \[*office*\]
+
+  at: \[*address*\]
+
+- (3) If you are in possession of the above document(s) and you do not surrender it/them\* to me in accordance with this certificate, you are liable to prosecution and a fine under [section 344(a)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441149) of the Immigration Act 2009.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (4) Surrendering a document in accordance with this certificate does not expose you to any legal liability. This is because, under [section 281A(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM6471311) of the Immigration Act 2009, no action lies in any court in respect of the surrender of a document that you are required by this certificate to surrender.
+
+Date:
+
+Signature:
+
+Name:
+
+(Immigration officer)
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 2A: inserted, on 7 May 2015, by [section 112](../../../act/public/2015/48-immigration-amendment-act-2015.md#DLM5655200) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM3158325"></a>
 
@@ -357,6 +423,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Immigration Amendment Act 2015 (2015 No 48): [sections 111](../../../act/public/2015/48-immigration-amendment-act-2015.md#DLM5655198), [112](../../../act/public/2015/48-immigration-amendment-act-2015.md#DLM5655200)
 
 [Immigration (Certificate, Warrant, and Other Forms) Amendment Regulations 2014](../2014/78-immigration-certificate-warrant-and-other-forms-amendment-regulations-2014.md#DLM5975516) (LI 2014/78)
 
