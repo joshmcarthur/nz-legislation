@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2014-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2015-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2014
+**Version as at:** 7 May 2015
 
 **Assent:** 1 November 1961
 
@@ -2830,7 +2830,7 @@ Every one is liable to imprisonment for a term not exceeding 5 years who—
 - (a) that he or she had no reasonable opportunity of knowing it; and
 - (b) that in the circumstances his or her ignorance was excusable.
 
-(5) No one shall be prosecuted for an offence against this section without the leave of the Attorney-General, who before giving leave may make such inquiries as he or she thinks fit.
+(5) No private prosecution (as defined in [section 5](../2011/81-criminal-procedure-act-2011.md#DLM3359970) of the Criminal Procedure Act 2011) for an offence against this section can be commenced without the Attorney-General's consent.
 
 (6) Nothing in this section shall apply to any publication within the meaning of the [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894), whether the publication is objectionable within the meaning of that Act or not.
 
@@ -2842,8 +2842,37 @@ Every one is liable to imprisonment for a term not exceeding 5 years who—
 
 - Section 124(1)(b): amended, on 1 January 1967, by section 3(2) of the Crimes Amendment Act 1966 (1966 No 98).
 - Section 124(1)(c): inserted, on 1 January 1967, by section 3(1) of the Crimes Amendment Act 1966 (1966 No 98).
+- Section 124(5): replaced, on 7 May 2015, by [section 4](../2015/44-crimes-indecency-amendment-act-2015.md#DLM6433424) of the Crimes (Indecency) Amendment Act 2015 (2015 No 44).
 - Section 124(6): replaced, on 1 October 1994, by [section 150(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314425) of the Films, Videos, and Publications Classification Act 1993 (1993 No 94).
 - Section 124(7): repealed, on 1 October 1994, by [section 150(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314425) of the Films, Videos, and Publications Classification Act 1993 (1993 No 94).
+
+</details>
+
+<a id="DLM6469003"></a>
+
+#### 124A Indecent communication with young person under 16
+
+(1) A person of or over the age of 16 years is liable to imprisonment for a term not exceeding 3 years if he or she intentionally exposes a person under the age of 16 years (the **young person**) to indecent material (whether written, spoken, visual, or otherwise, alone or in combination) in communicating in any manner, directly or indirectly, with the young person.
+
+(2) A reference in subsection (1) to a person under the age of 16 years, or to the young person, includes a reference to a constable (as defined in [section 2(1)](#DLM327394)) who pretends to be a person under the age of 16 years (the **fictitious young person**) if the person charged with an offence against subsection (1), when communicating with the fictitious young person and exposing the fictitious young person to indecent material, believed that the fictitious young person was a person under the age of 16 years.
+
+(3) It is a defence to a charge under subsection (1) if the person charged proves that,—
+
+- (a) before communicating with the young person and exposing the young person to the indecent material, the person charged had taken reasonable steps to find out whether the young person was of or over the age of 16 years; and
+- (b) at the time of communicating with the young person and exposing the young person to the indecent material, the person charged believed on reasonable grounds that the young person was of or over the age of 16 years.
+
+(4) It is no defence to a charge under subsection (1) that the person charged did not know that the material to which the charge relates was indecent, unless the person charged also proves—
+
+- (a) that the person charged had no reasonable opportunity of knowing it; and
+- (b) that in the circumstances the ignorance of the person charged was excusable.
+
+(5) No private prosecution (as defined in [section 5](../2011/81-criminal-procedure-act-2011.md#DLM3359970) of the Criminal Procedure Act 2011) for an offence against this section can be commenced without the Attorney-General's consent.
+
+Sexual Offences (Scotland) Act 2009, s 24
+
+<details><summary>Amendment history</summary>
+
+- Section 124A: inserted, on 7 May 2015, by [section 5](../2015/44-crimes-indecency-amendment-act-2015.md#DLM6433425) of the Crimes (Indecency) Amendment Act 2015 (2015 No 44).
 
 </details>
 
@@ -3409,6 +3438,48 @@ Every one is liable to imprisonment for a term not exceeding 3 years who commits
 <details><summary>Amendment history</summary>
 
 - Section 144A: replaced, on 14 June 2006, by [section 8](../2005/41-crimes-amendment-act-2005.md#DLM346408) of the Crimes Amendment Act 2005 (2005 No 41).
+
+</details>
+
+<a id="DLM6469009"></a>
+
+#### 144AB Party or accessory liability for sexual acts with children or young people outside New Zealand done by, or involving, foreigner principal parties
+
+(1) A New Zealander is a party under [section 66](#DLM328506), an accessory after the fact, or both, to a New Zealand sexual offence with a child or young person outside New Zealand if,—
+
+- (a) a sexual act with a child or young person is done or to be done, outside New Zealand, by 1 or more principal parties who are foreigners; and
+- (b) the New Zealander does, outside New Zealand, an act with, or in respect of, the act done or to be done by the 1 or more foreigners; and
+- (c) had both acts been done in New Zealand, the New Zealander would be a party under [section 66](#DLM328506), an accessory after the fact, or both, to a sexual offence with a child or young person.
+
+(2) In this section,—
+
+**accessory after the fact** means an accessory after the fact under [sections 71](#DLM328515) and [312](#DLM330796)
+
+**foreigner** means a person who—
+
+- (a) is not a New Zealand citizen; and
+- (b) is not a person ordinarily resident in New Zealand
+
+**New Zealand sexual offence with a child or young person outside New Zealand** means an offence against [section 144A(1)(a), (b), or (c)](#DLM329264)
+
+**New Zealander** means a person who—
+
+- (a) is a New Zealand citizen; or
+- (b) is a person ordinarily resident in New Zealand
+
+**party under section 66** includes a party under that section as extended by [section 70](#DLM328514)
+
+**sexual act with a child or young person** means an act to which [section 144A(2), (3), or (4)](#DLM329264) applies
+
+**sexual offence with a child or young person** means an offence against a section specified in [section 144A(2)(a), (b), or (c), (3)(a), (b), or (c), or (4)](#DLM329264).
+
+(3) This section does not limit or affect [section 69(3)](#DLM328511) or [144C](#DLM329270) (whether used with, or apart from, [section 66](#DLM328506)).
+
+Criminal Code Act 1995 Division 272 (Aust); Sexual Offences Act 2003 s 72, Schedule 2 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 144AB: inserted, on 7 May 2015, by [section 6](../2015/44-crimes-indecency-amendment-act-2015.md#DLM6433402) of the Crimes (Indecency) Amendment Act 2015 (2015 No 44).
 
 </details>
 
@@ -9810,6 +9881,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Crimes (Indecency) Amendment Act 2015](../2015/44-crimes-indecency-amendment-act-2015.md#DLM6433418) (2015 No 44)
 
 Public Safety (Public Protection Orders) Act 2014 (2014 No 68): [section 141](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM6050232)
 
