@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2015-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 7 May 2015
 
 **Assent:** 5 April 2012
 
@@ -3151,8 +3151,6 @@ OIC SR 2012/229 2012-10-01
 
 > - (ba) any trade name product or agricultural compound manufactured or imported in breach of the provisions of this Act:
 
-.
-
 (3) [Section 69(1)(c)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415149) is amended by omitting “paragraph (a) or paragraph (b)” and substituting “paragraph (a), (b), or (ba)”.
 
 (4) [Section 69](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415149) is amended by repealing subsections (2) to (4) and substituting the following subsections:
@@ -4031,8 +4029,6 @@ OIC SR 2012/229 2012-10-01
 (1) [Section 56(3)](../1996/13-dog-control-act-1996.md#DLM375408) is amended by omitting paragraph (a) and substituting the following paragraph:
 
 > - (a) he or she is authorised to enter by a warrant issued by an issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) made on application by the dog ranger or dog control officer in the manner provided for an application for a search warrant in subpart 3 of Part 4 of the Search and Surveillance Act 2012; and
-
-.
 
 (2) [Section 56](../1996/13-dog-control-act-1996.md#DLM375408) is amended by inserting the following subsection after subsection (3):
 
@@ -5465,8 +5461,6 @@ OIC SR 2012/229 2012-10-01
 
 > **issuing officer** is defined in sections 16(7) and 16C(8) for the purposes of those sections
 
-.
-
 (3) [Section 16(2)](../1994/166-tax-administration-act-1994.md#DLM350182) is amended by omitting “The occupier of land” and substituting “Despite section 103(3)(b)(ii) of the Search and Surveillance Act 2012, the occupier of land”.
 
 (4) [Section 16(4)](../1994/166-tax-administration-act-1994.md#DLM350182) is amended by omitting “A judicial officer who, on written application made on oath” and substituting “An issuing officer who, on application made in the manner provided for an application for a search warrant in subpart 3 of Part 4 of the Search and Surveillance Act 2012”.
@@ -5475,8 +5469,6 @@ OIC SR 2012/229 2012-10-01
 
 > - (c) is valid for a period not exceeding 14 days from the date of its issue or a period not exceeding 30 days from the date of its issue if the issuing officer is satisfied that a period of longer than 14 days is necessary for execution; and
 
-.
-
 (6) [Section 16](../1994/166-tax-administration-act-1994.md#DLM350182) is amended by inserting the following subsection after subsection (6):
 
 > (6A) The provisions of subparts 1, 3, 4, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 (except sections 118, 119, and 130(4)) apply.
@@ -5484,8 +5476,6 @@ OIC SR 2012/229 2012-10-01
 (7) [Section 16(7)](../1994/166-tax-administration-act-1994.md#DLM350182) is amended by omitting the definition of **judicial officer** and substituting the following definition:
 
 > **issuing officer** has the same meaning as in section 3 of the Search and Surveillance Act 2012
-
-.
 
 (8) [Section 16C(2)](../1994/166-tax-administration-act-1994.md#DLM350195) is amended by—
 
@@ -6030,8 +6020,6 @@ OIC SR 2012/229 2012-10-01
 
 > - (a) section 18 of the Misuse of Drugs Act 1975 (which confers powers of search and seizure):
 
-.
-
 (4) [Section 23(3)](../2004/50-corrections-act-2004.md#DLM295421) is amended by repealing paragraph (d) and substituting the following paragraphs:
 
 > - (d) section 23 of the Search and Surveillance Act 2012 (which confers powers in relation to internal searches):
@@ -6069,8 +6057,6 @@ OIC SR 2012/229 2012-10-01
 >     - (A) that is punishable by a period of imprisonment for a term of 7 years or more; and
 >     - (B) that involved, involves, or would involve conduct of the kind referred to in any of subparagraphs (i) to (iii)
 
-.
-
 (4) [Section 78D](../1961/43-crimes-act-1961.md#DLM328544) is repealed.
 
 (5) [Section 98A(2)](../1961/43-crimes-act-1961.md#DLM328596) is amended by omitting “(within the meaning of section 312A(1))” in each place where it appears.
@@ -6088,8 +6074,6 @@ OIC SR 2012/229 2012-10-01
 (10) [Section 216B(2)(b)](../1961/43-crimes-act-1961.md#DLM329814) is amended by repealing subparagraph (i) and substituting the following subparagraph:
 
 > - (i) the Search and Surveillance Act 2012; or
-
-.
 
 (11) [Section 216B(2)(b)](../1961/43-crimes-act-1961.md#DLM329814) is amended by repealing subparagraph (iv).
 
@@ -6249,8 +6233,6 @@ OIC SR 2012/229 2012-10-01
 > - (ba) allow the package, goods, or mail to be delivered by a person who has agreed to co-operate with Customs; or
 > - (bb) deliver the package, goods, or mail; or
 
-.
-
 (4) [Section 12(1)(c)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23443) is amended by omitting “goods or mail” and substituting “package, goods, or mail”.
 
 (5) [Section 12(2)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23443) is amended by omitting “goods or mail” in each place where it appears and substituting in each case “package, goods, or mail”.
@@ -6309,15 +6291,11 @@ OIC SR 2012/229 2012-10-01
 
 > - (ab) the powers of a constable under section 11 of the Search and Surveillance Act 2012:
 
-.
-
 (5) [Clause 4(e) of Schedule 1](../2008/72-policing-act-2008.md#DLM1102384) is amended by omitting “32, 33, and 37” and substituting “32 and 33”.
 
 (6) [Clause 4 of Schedule 1](../2008/72-policing-act-2008.md#DLM1102384) is amended by inserting the following paragraph after paragraph (e):
 
 > - (ea) the powers of a constable under section 11 of the Search and Surveillance Act 2012:
-
-.
 
 (7) [Clause 5 of Schedule 1](../2008/72-policing-act-2008.md#DLM1102384) is amended by omitting “314B of the Crimes Act 1961” and substituting “121 of the Search and Surveillance Act 2012”.
 
@@ -6401,8 +6379,6 @@ OIC SR 2012/229 2012-10-01
 > - (a) section 53 of the Search and Surveillance Act 2012:
 > - (b) section 4A(1) or (2) of the New Zealand Security Intelligence Service Act 1969:
 > - (c) section 17 of the Government Communications Security Bureau Act 2003
-
-.
 
 OIC SR 2012/229 2012-10-01
 
@@ -6742,7 +6718,9 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  | [72](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319802) | Property seized may be forfeited to Crown on conviction | [Subpart 6](#DLM2136860) |
 | [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935) | [68(1)](../2008/28-human-tissue-act-2008.md#DLM1154262) | Authorised person may enter place if he or she has reasonable grounds to believe that collection or use of human tissue at place involves contravention of [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935), or there is evidence of contraventions of Act at that place, and inspect equipment at place and exercise other powers, such as powers of inspection and search and seizure of various items | All (except [subpart 3](#DLM2136781) and [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [69(2)](../2008/28-human-tissue-act-2008.md#DLM1154263) | Authorised person may enter dwellinghouse and exercise [section 68](../2008/28-human-tissue-act-2008.md#DLM1154262) powers inside house only if he or she obtains search warrant | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
-|  | [72](../2008/28-human-tissue-act-2008.md#DLM1154266) | Property seized may be forfeited to Crown on conviction | Subpart 6 |
+|  | [72](../2008/28-human-tissue-act-2008.md#DLM1154266) | Property seized may be forfeited to Crown on conviction | [Subpart 6](#DLM2136860) |
+| [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) | 285A | Immigration officer may perform search of person coming into New Zealand from another country | [Sections 123 to 126](#DLM2136822) and [subpart 7](#DLM2136877) |
+|  | [293A](../2009/51-immigration-act-2009.md#DLM4844000) | Immigration officer may apply for and execute search warrant | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply only if warrant is executed by constable) |
 | [Immigration Advisers Licensing Act 2007](../2007/15-immigration-advisers-licensing-act-2007.md#DLM406944) | [57(1)(e)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407365) | Person authorised by Registrar who enters premises for purposes of administering licensing regime may retain certain documents if there are grounds for believing they are evidence of commission of offence | [Subparts 1](#DLM2136771), [5](#DLM2136842), [6](#DLM2136860), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 |  | [61(1)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407369) | Person may obtain entry warrant for dwellinghouse if there are reasonable grounds to believe that immigration adviser, former immigration adviser, or applicant for licence as immigration adviser has worked there, and obtaining entry warrant is only practicable way in which to obtain entry | [Subparts 1](#DLM2136771), [3](#DLM2136781), and [9](#DLM2136888) |
 |  | [61A](../2007/15-immigration-advisers-licensing-act-2007.md#DLM4844438) | Registrar may apply for a search warrant in relation to an offence under the Act | [Section 6](#DLM2136635) |
@@ -6825,6 +6803,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 7 May 2015, by [section 114(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655201) of the Immigration Amendment Act 2015 (2015 No 48).
 - Schedule: amended, on 26 March 2015, by [section 8(2)](../2015/17-land-transport-amendment-act-2015.md#DLM6402936) of the Land Transport Amendment Act 2015 (2015 No 17).
 - Schedule: amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Schedule: amended, on 1 May 2014, by [section 92(2)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
@@ -6852,6 +6831,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Immigration Amendment Act 2015 (2015 No 48): [section 114(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655201)
 
 Land Transport Amendment Act 2015 (2015 No 17): [section 8](../2015/17-land-transport-amendment-act-2015.md#DLM6402936)
 
