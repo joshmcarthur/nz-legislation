@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Animal Welfare Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2015-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 10 May 2015
 
 **Assent:** 14 October 1999
 
@@ -26,12 +26,20 @@ This Act is administered by the Ministry for Primary Industries.
 An Act—
 
 - (a) to reform the law relating to the welfare of animals and the prevention of their ill-treatment; and, in particular,—
-  - (i) to require owners of animals, and persons in charge of animals, to attend properly to the welfare of those animals:
+  - (i) **to recognise that animals are sentient:**
+  - (ia) **to require owners of animals, and persons in charge of animals, to attend properly to the welfare of those animals:**
   - (ii) to specify conduct that is or is not permissible in relation to any animal or class of animals:
   - (iii) to provide a process for approving the use of animals in research, testing, and teaching:
   - (iv) to establish a National Animal Welfare Advisory Committee and a National Animal Ethics Advisory Committee:
   - (v) to provide for the development and issue of codes of welfare and the approval of codes of ethical conduct:
 - (b) to repeal the Animals Protection Act 1960
+
+<details><summary>Amendment history</summary>
+
+- Title paragraph (a)(i): replaced, on 10 May 2015, by [section 4](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM6165701) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Title paragraph (a)(ia): inserted, on 10 May 2015, by [section 4](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM6165701) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 <a id="DLM49668"></a>
 
@@ -99,9 +107,22 @@ An Act—
 - (a) the develvetting of a deer; or
 - (b) any other surgical procedure which is performed on an animal and which is, under [section 16](#DLM50407), declared to be a controlled surgical procedure
 
+**cosmetic**—
+
+- (a) means any finished product that is used or represented for use for the primary purpose of cleansing, improving the attractiveness of, changing the appearance of, perfuming, moisturising, or deodorising the skin, hair, nails, or other external parts of the human body, human teeth, or the mucous membranes of the human mouth, whether or not the product is or contains any substance, mixture of substances, or thing; and
+- (b) includes any substance, mixture of substances, or thing declared to be a cosmetic by regulations made for that purpose under [section 183](#DLM51943); but
+- (c) does not include—
+  - (i) a medicine, as defined in [section 3](../1981/118-medicines-act-1981.md#DLM54687) of the Medicines Act 1981; or
+  - (ii) a medical device, as defined in [section 3A](../1981/118-medicines-act-1981.md#DLM6186051) of that Act; or
+  - (iii) a related product, as defined in [section 94](../1981/118-medicines-act-1981.md#DLM56098) of that Act; or
+  - (iv) an agricultural compound or a veterinary medicine, as those terms are defined in [section 2(1)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414583) of the Agricultural Compounds and Veterinary Medicines Act 1997; or
+  - (v) a food, as defined in [section 9](../2014/32-food-act-2014.md#DLM2996074) of the Food Act 2014 or a drink within the meaning of that section; or
+  - (vi) toothpaste; or
+  - (vii) any substance, mixture of substances, or thing declared not to be a cosmetic by regulations made for that purpose under [section 183](#DLM51943)
+
 **crops**, in relation to the ears of a dog, means the performance on the pinnae of the ears of the dog of a surgical procedure that is designed to make the ears of the dog stand upright
 
-**device** means any electrical or electronic thing (not being a trap) that is used for the purpose of killing, managing, entrapping, capturing, entangling, restraining, or immobilising an animal; and includes any contraption, process, or thing that is declared by the Governor-General by Order in Council, made on the recommendation of the Minister after consultation in accordance with [section 184](#DLM51946), to be a device for the purposes of this Act
+**device** means any explosive (not being a firearm as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983), incendiary device, or electrical or electronic thing (not being a trap) that is used for the purpose of killing, managing, entrapping, capturing, entangling, restraining, or immobilising an animal; and includes any contraption, process, or thing that is declared by the Governor-General by Order in Council, made on the recommendation of the Minister after consultation in accordance with [section 184](#DLM51946), to be a device for the purposes of this Act
 
 **Director-General** means the chief executive of the Ministry
 
@@ -120,10 +141,8 @@ and **hunting or killing** has a corresponding meaning
 
 **infringement offence** means—
 
-- (a) an offence against—
-  - (i) [section 36(2)](#DLM50445); or
-  - (ii) [section 157(4)](#DLM51903); and
-- (b) any offence (being an offence against regulations made under this Act) that is declared, by regulations made under this Act, to be an infringement offence for the purposes of this Act
+- (a) an offence against [section 36(3)](#DLM50445):
+- (b) any other offence created by or under this Act that is declared by regulations made under this Act to be an infringement offence for the purposes of this Act
 
 **inspector** means an inspector appointed under [section 124(1)](#DLM51254) or section 124(2); and includes every constable
 
@@ -210,6 +229,8 @@ and **hunting or killing** has a corresponding meaning
 
 **significant surgical procedure** has the meaning given to it by [section 6](#DLM50292)
 
+**substance**, in relation to any cosmetic, has the same meaning as in [section 2(1)](../1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981
+
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
 **threatened species** has the meaning given to it by [section 2(1)](../1993/95-biosecurity-act-1993.md#DLM314629) of the Biosecurity Act 1993
@@ -250,8 +271,12 @@ requires the declaration to be made.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **cosmetic**: inserted, on 10 May 2015, by [section 5(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174815) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 2(1) **device**: amended, on 10 May 2015, by [section 5(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174815) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) **device**: amended, on 19 December 2002, by [section 3(1)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167414) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 2(1) **infringement offence**: replaced, on 10 May 2015, by [section 5(4)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174815) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) **inspector**: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) **substance**: inserted, on 10 May 2015, by [section 5(7)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174815) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **trap**: substituted, on 19 December 2002, by [section 3(2)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167414) of the Animal Welfare Amendment Act 2002 (2002 No 53).
 - Section 2(1) **veterinarian**: substituted, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
@@ -300,7 +325,8 @@ and **manipulating** has a corresponding meaning.
 
 In this Act, unless the context otherwise requires, the term **physical, health, and behavioural needs**, in relation to an animal, includes—
 
-- (a) proper and sufficient food and water:
+- (a) proper and sufficient food:
+- (ab) proper and sufficient water:
 - (b) adequate shelter:
 - (c) opportunity to display normal patterns of behaviour:
 - (d) physical handling in a manner which minimises the likelihood of unreasonable or unnecessary pain or distress:
@@ -309,6 +335,13 @@ In this Act, unless the context otherwise requires, the term **physical, health,
 being a need which, in each case, is appropriate to the species, environment, and circumstances of the animal.
 
 1960 No 30 s 3(b)
+
+<details><summary>Amendment history</summary>
+
+- Section 4(a): replaced, on 10 May 2015, by [section 7](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174827) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 4(ab): inserted, on 10 May 2015, by [section 7](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174827) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 <a id="DLM50287"></a>
 
@@ -432,6 +465,18 @@ the ownership of the animal or wildlife, or the responsibility of administering 
 
 1960 No 30 s 19A(8); 1983 No 141 s 6
 
+<a id="DLM6475325"></a>
+
+#### 8A Transitional and savings provisions relating to amendments to Act
+
+The transitional and savings provisions set out in [Schedule 4](#DLM52506), which relate to amendments made to this Act by the [Animal Welfare Amendment Act (No 2) 2015](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174801), have effect for the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 10 May 2015, by [section 10](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174830) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
 <a id="DLM50295"></a>
 
 ## Part 1 Care of animals
@@ -447,11 +492,17 @@ the ownership of the animal or wildlife, or the responsibility of administering 
 - (a) requires owners of animals, and persons in charge of animals, to take all reasonable steps to ensure that the physical, health, and behavioural needs of the animals are met in accordance with both—
   - (i) good practice; and
   - (ii) scientific knowledge; and
-- (b) requires owners of ill or injured animals, and persons in charge of such animals, to ensure that the animals receive, where practicable, treatment that alleviates any unreasonable or unnecessary pain or distress from which the animals are suffering; and
+- (b) requires owners of ill or injured animals, and persons in charge of such animals, to ensure that the animals receive treatment that alleviates any unreasonable or unnecessary pain or distress from which the animals are suffering; and
 - (c) imposes restrictions on the carrying out of surgical procedures on animals; and
 - (d) provides for the classification of the types of surgical procedures that may be performed on animals; and
 - (e) specifies the persons or classes of persons who may perform each class of such surgical procedures; and
 - (f) specifies certain minimum conditions that must be observed in relation to the transportation of animals.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(2)(b): amended, on 10 May 2015, by [section 11(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174832) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 ### Obligations of owners and of persons in charge of animals
 
@@ -468,12 +519,18 @@ The owner of an animal, and every person in charge of an animal, must ensure tha
 
 #### 11 Obligation to alleviate pain or distress of ill or injured animals
 
-(1) The owner of an animal that is ill or injured, and every person in charge of such an animal, must, where practicable, ensure that the animal receives treatment that alleviates any unreasonable or unnecessary pain or distress being suffered by the animal.
+(1) The owner of an animal that is ill or injured, and every person in charge of such an animal, must ensure that the animal receives treatment that alleviates any unreasonable or unnecessary pain or distress being suffered by the animal.
 
 (2) This section does not—
 
 - (a) limit [section 10](#DLM50298); or
 - (b) require a person to keep an animal alive when it is in such a condition that it is suffering unreasonable or unnecessary pain or distress.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1): amended, on 10 May 2015, by [section 12](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174833) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 ### Offences
 
@@ -542,13 +599,20 @@ A person commits an offence who, being the owner of, or a person in charge of, a
 (1) Except as provided in [section 18(1)](#DLM50409), no person may perform any significant surgical procedure on an animal unless that person is—
 
 - (a) a veterinarian; or
-- (b) a person who is acting under the direct supervision of a veterinarian and who is being taught veterinary science at undergraduate level.
+- (b) a person who is acting under the direct supervision of a veterinarian and who is a student undergoing his or her training to become a veterinarian.
 
 (2) A veterinarian who, for the purpose of teaching veterinary science, supervises the performance of a significant surgical procedure, must be present throughout the performance of that surgical procedure.
 
-(3) Any person may, subject to subsection (4) and to [Parts 2](#DLM50426) and [6](#DLM50499), perform on an animal any surgical procedure that is not a significant surgical procedure.
+(3) Any person may, subject to subsection (4) and to [Parts 2](#DLM50426) and [6](#DLM50499) and to any regulations made under [section 183B](#DLM6476323), perform on an animal any surgical procedure that is not a significant surgical procedure.
 
 (4) No person may, in performing on an animal a surgical procedure that is not a significant surgical procedure, perform that surgical procedure in such a manner that the animal suffers unreasonable or unnecessary pain or distress.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1)(b): replaced, on 10 May 2015, by [section 13(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174834) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 15(3): amended, on 10 May 2015, by [section 13(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174834) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 <a id="DLM50407"></a>
 
@@ -908,6 +972,126 @@ A person commits an offence who—
 
 </details>
 
+### Ill-treating, hunting, or killing wild animals or animals in wild state
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 May 2015, by [section 20](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174840) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6475334"></a>
+
+#### 30A Wilful or reckless ill-treatment of wild animals or animals in wild state
+
+(1) A person commits an offence if the person wilfully ill-treats a wild animal or an animal in a wild state.
+
+(2) A person commits an offence if the person recklessly ill-treats a wild animal or an animal in a wild state.
+
+(3) A defendant has a defence to a prosecution for an offence against subsection (1) or (2) if the defendant satisfies the court that the conduct alleged to constitute an offence is or is part of a generally accepted practice in New Zealand for the hunting or killing of wild animals of that type or animals in a wild state of that type.
+
+(4) In determining whether wilful or reckless ill-treatment of an animal has occurred, a court may treat an act or omission as lawful (and not subject to subsection (1) or (2)) if satisfied that—
+
+- (a) the act or omission was done in the course of performing functions for the purposes of another Act; and
+- (b) not to treat the act or omission as lawful would be contrary to the purpose and principles of that Act.
+
+(5) Nothing in subsection (1) or (2) applies to—
+
+- (a) a wild animal in captivity (other than in captivity in a safari park); or
+- (b) the accidental or inadvertent killing or harming of an animal; or
+- (c) any act or omission necessary to protect a person's life or safety.
+
+(6) Nothing in subsection (1) or (2) affects [section 179](#DLM51936) or [181](#DLM51939).
+
+(7) A person who commits an offence against subsection (1) is liable on conviction,—
+
+- (a) in the case of an individual, to imprisonment for a term not exceeding 5 years or to a fine not exceeding $100,000, or to both:
+- (b) in the case of a body corporate, to a fine not exceeding $500,000.
+
+(8) A person who commits an offence against subsection (2) is liable on conviction,—
+
+- (a) in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $75,000, or to both:
+- (b) in the case of a body corporate, to a fine not exceeding $350,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 30A: inserted, on 10 May 2015, by [section 20](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174840) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6475335"></a>
+
+#### 30B Hunting or killing
+
+(1) Nothing in this Act makes it unlawful to hunt or kill—
+
+- (a) any animal in a wild state; or
+- (b) any wild animal or pest in accordance with the provisions of—
+  - (i) the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813); or
+  - (ii) the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622); or
+  - (iii) the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609); or
+  - (iv) the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); or
+  - (v) any other Act; or
+- (c) any other wild animal or pest; or
+- (d) any game animal in accordance with the provisions of the [Game Animal Council Act 2013](../2013/98-game-animal-council-act-2013.md#DLM4105012); or
+- (e) any fish caught from a constructed pond.
+
+(2) Subsection (1) is subject to [sections 30A](#DLM6475334) and [30C to 30E](#DLM6475336) and [Part 6](#DLM50499).
+
+1960 No 30 s 19(1)(c), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 30B: inserted, on 10 May 2015, by [section 20](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174840) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6475336"></a>
+
+#### 30C Hunting in safari parks
+
+(1) Nothing in this Act makes it unlawful to hunt a wild animal that is available for hunting in a safari park.
+
+(2) Subsection (1) is subject to subsection (3) and to [sections 30A](#DLM6475334) and [30E](#DLM6475338) and [Part 6](#DLM50499).
+
+(3) Despite subsection (1) and [section 30B](#DLM6475335), if a person has hunted and captured a wild animal in a safari park (not being an animal that has been captured for the purpose of facilitating its imminent destruction), this Act applies in relation to that person as the person in charge of that animal.
+
+<details><summary>Amendment history</summary>
+
+- Section 30C: inserted, on 10 May 2015, by [section 20](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174840) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6475337"></a>
+
+#### 30D Captured animals
+
+(1) If a person has in captivity an animal captured in a wild state (not being an animal that has been captured for the purpose of facilitating its imminent destruction), this Act applies in relation to that person as the person in charge of that animal.
+
+(2) If a person has in captivity an animal captured in a wild state (not being an animal caught by fishing) for the purpose of facilitating its imminent destruction, [section 12(c)](#DLM50401) applies in relation to the killing of that animal.
+
+(3) Nothing in subsection (1) or (2) applies in relation to a wild animal that is hunted and captured in a safari park.
+
+(4) Nothing in [section 30B](#DLM6475335) applies to any wild animal or pest that is farmed or kept as a pet (other than a pest fish that is caught from a freshwater fish farm by a recreational fisher).
+
+<details><summary>Amendment history</summary>
+
+- Section 30D: inserted, on 10 May 2015, by [section 20](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174840) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6475338"></a>
+
+#### 30E Certain provisions relating to traps and devices not excluded
+
+[Sections 30B](#DLM6475335) and [30C](#DLM6475336) do not restrict the application of [sections 34](#DLM50442) and [36](#DLM50445).
+
+<details><summary>Amendment history</summary>
+
+- Section 30E: inserted, on 10 May 2015, by [section 20](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174840) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
 ### Animal fighting ventures
 
 <a id="DLM50434"></a>
@@ -1008,20 +1192,25 @@ A person commits an offence who, without reasonable excuse and for the purpose o
 
 <a id="DLM50445"></a>
 
-#### 36 Obligation to inspect traps
+#### 36 Obligations relating to traps
 
-(1) A person who, for the purpose of capturing alive a mammal, bird, reptile, or amphibian, sets or causes to be set a trap, must,—
+(1) A person who, for the purpose of capturing alive a mammal, bird, reptile, or amphibian, sets a trap or causes a trap to be set must inspect that trap, or cause a competent person to inspect that trap, within 12 hours after sunrise on each day the trap remains set, beginning on the day immediately after the day on which the trap is set.
 
-- (a) inspect that trap, or cause a competent person to inspect that trap, within 12 hours after sunrise on each day the trap remains set, beginning on the day immediately after the day on which the trap is set; and
-- (b) remove, or cause to be removed, any live animal found in that trap or attend properly to the care of any such animal or, without delay, kill any such animal.
+(2) A person who, for the purpose of capturing alive a mammal, bird, reptile, or amphibian, sets a trap or causes a trap to be set must—
 
-(2) A person commits an offence and is liable on conviction to a fine not exceeding $1,200 who fails, without reasonable excuse, to comply with any provision of subsection (1).
+- (a) remove, or cause to be removed, any live animal found in that trap; or
+- (b) attend properly to the care of the animal or, without delay, kill the animal.
 
-1960 No 30 s 6; 1993 No 19 s 3(1)
+(3) A person who, without reasonable excuse, fails to comply with subsection (1) commits an infringement offence.
+
+(4) A person who, without reasonable excuse, fails to comply with subsection (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $5,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $25,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 36(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 36: replaced, on 10 May 2015, by [section 21](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM6165706) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
 </details>
 
@@ -1055,7 +1244,13 @@ A person who commits an offence against [section 29](#DLM50430) or [section 31(1
 
 #### 38 Purpose
 
-The purpose of this Part is to protect the welfare of animals which are being exported from New Zealand and which are being transported by ship or aircraft by ensuring that the risks faced by such animals are minimised.
+The purpose of this Part is to protect the welfare of animals being exported from New Zealand and to protect New Zealand's reputation as a responsible exporter of animals and products made from animals.
+
+<details><summary>Amendment history</summary>
+
+- Section 38: replaced, on 10 May 2015, by [section 22](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174848) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 <a id="DLM50450"></a>
 
@@ -1295,7 +1490,7 @@ Despite anything in the Conservation Act 1987 or in any Act listed in [Schedule 
 
 #### 54 Offence
 
-(1) A person commits an offence who, without reasonable excuse, refuses or fails to comply with any requirement of an inspector or authorised person under [section 53(1)(c)](#DLM50464).
+(1) A person commits an offence who, without reasonable excuse, fails to comply with any requirement of an inspector or authorised person under [section 53(1)(c)](#DLM50464).
 
 (2) A person who commits an offence against subsection (1) is liable on conviction,—
 
@@ -1304,6 +1499,7 @@ Despite anything in the Conservation Act 1987 or in any Act listed in [Schedule 
 
 <details><summary>Amendment history</summary>
 
+- Section 54(1): amended, on 10 May 2015, by [section 27](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174853) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 54(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1321,7 +1517,8 @@ Despite anything in the Conservation Act 1987 or in any Act listed in [Schedule 
 (2) The National Animal Welfare Advisory Committee will, among other things,—
 
 - (a) advise the Minister on issues relating to the welfare of animals; and
-- (b) develop, and advise the Minister on, codes of welfare.
+- (b) develop, and advise the Minister on, codes of welfare; and
+- (c) recommend to the Minister that regulations be made under [section 183A](#DLM6476321) prescribing animal welfare standards or requirements.
 
 (3) The National Animal Ethics Advisory Committee will, among other things,—
 
@@ -1329,6 +1526,13 @@ Despite anything in the Conservation Act 1987 or in any Act listed in [Schedule 
   - (i) ethical issues and animal welfare issues arising from research, testing, and teaching; and
   - (ii) codes of ethical conduct; and
 - (b) recommend, for approval by the Director-General under [section 109](#DLM51235), such persons as are, in the opinion of the Committee, suitable for appointment as accredited reviewers.
+
+<details><summary>Amendment history</summary>
+
+- Section 55(2)(b): amended, on 10 May 2015, by [section 28(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174854) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 55(2)(c): inserted, on 10 May 2015, by [section 28(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174854) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 ### National Animal Welfare Advisory Committee
 
@@ -1353,9 +1557,15 @@ The functions of the National Animal Welfare Advisory Committee are—
 - (c) to discharge its functions under [section 32](#DLM50437) in relation to the making of Orders in Council declaring traps or devices to be prohibited or restricted traps or devices:
 - (d) to discharge its functions under [section 32](#DLM50437) in relation to the conditions that should be attached to the sale or use of any restricted trap or restricted device:
 - (e) to make recommendations to the Minister concerning the issue, amendment, suspension, revocation, and review of codes of welfare:
-- (f) to promote, and to assist other persons to promote, the development of guidelines in relation to—
+- (f) to develop and promote, and to assist other persons to promote, the development of guidelines in relation to—
   - (i) the use of traps or devices or both:
   - (ii) the hunting or killing of animals in a wild state.
+
+<details><summary>Amendment history</summary>
+
+- Section 57(f): amended, on 10 May 2015, by [section 29(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174855) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 <a id="DLM50471"></a>
 
@@ -1527,13 +1737,19 @@ A code of welfare may relate to 1 or more of the following:
 
 #### 71 Public notification
 
-(1) Subject to subsection (2), the National Animal Welfare Advisory Committee must publicly notify every draft code of welfare.
+(1) The National Animal Welfare Advisory Committee must publicly notify a draft code of welfare if the Committee is satisfied that—
 
-(2) The National Animal Welfare Advisory Committee must not publicly notify a draft code of welfare unless the National Animal Welfare Advisory Committee is satisfied—
+- (a) the draft should proceed; and
+- (b) the draft complies with the purposes of this Act; and
+- (c) the draft is so clearly written as to be readily understood; and
+- (d) the draft indicates any matters that the Committee considers should be dealt with by regulations under this Act; and
+- (e) representatives of the persons likely to be affected by the draft have been consulted about it; and
+- (f) the Minister has approved the notification of the draft.
 
-- (a) that the draft code complies with the purposes of this Act; and
-- (b) that the draft code is so clearly written as to be readily understood; and
-- (c) that, in its opinion, the person who prepared the draft code has consulted with representatives of the persons likely to be affected by it.
+(2) If the Committee decides not to proceed with a draft code prepared by any person other than the Committee, it must—
+
+- (a) give the person its reasons in writing for not proceeding; and
+- (b) notify the Minister of its decision.
 
 (3) The National Animal Welfare Advisory Committee must publicly notify the draft code of welfare—
 
@@ -1552,6 +1768,13 @@ A code of welfare may relate to 1 or more of the following:
 - (d) a list of the places where the draft code may be obtained or inspected; and
 - (e) the closing date for the receipt by the National Animal Welfare Advisory Committee of submissions on the draft code, being a date no earlier than 30 working days after the date on which the notice is first published in a daily newspaper in accordance with subsection (3)(a); and
 - (f) the address of the place to which submissions on the draft code may be delivered or sent.
+
+<details><summary>Amendment history</summary>
+
+- Section 71(1): replaced, on 10 May 2015, by [section 30](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174856) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 71(2): replaced, on 10 May 2015, by [section 30](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174856) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 <a id="DLM50487"></a>
 
@@ -1577,20 +1800,20 @@ A code of welfare may relate to 1 or more of the following:
 - (c) available technology; and
 - (d) any other matters considered relevant by the National Animal Welfare Advisory Committee.
 
-(3) Despite subsection (1), the National Animal Welfare Advisory Committee may, in exceptional circumstances, recommend minimum standards and recommendations for best practice that do not fully meet—
+(3) In carrying out its functions under subsection (1), the National Animal Welfare Advisory Committee may take into account practicality and economic impact, if relevant.
 
-- (a) the obligations of [section 10](#DLM50298) or [section 11](#DLM50299); or
-- (b) the obligations that a person would need to observe in the treatment, transport, or killing of animals if that person were to avoid committing an offence against [section 12(c)](#DLM50401) or [section 21(1)(b)](#DLM50413) or [section 22(2)](#DLM50415) or [section 23(1)](#DLM50416) or section 23(2) or [section 29(a)](#DLM50430).
+(4) The National Animal Welfare Advisory Committee may recommend to the Minister that regulations be made under [section 183A(1)(a)](#DLM6476321) (which relates to standards or requirements for the purposes of giving effect to [Parts 1](#DLM50295) and [2](#DLM50426)).
 
-(4) The National Animal Welfare Advisory Committee must, in making recommendations under subsection (3), have regard to—
+(5) The National Animal Welfare Advisory Committee may recommend to the Minister the making of regulations under [section 183A(2)](#DLM6476321) (which relates to prescribing standards or requirements that do not fully meet specified obligations).
 
-- (a) the feasibility and practicality of effecting a transition from current practices to new practices and any adverse effects that may result from such a transition:
-- (b) the requirements of religious practices or cultural practices or both:
-- (c) the economic effects of any transition from current practices to new practices.
+(6) Before making a recommendation under subsection (5), the National Animal Welfare Advisory Committee must consider the relevant provisions of [section 183A](#DLM6476321).
 
 <details><summary>Amendment history</summary>
 
-- Section 73(3)(b): amended, on 27 September 2001, by [section 3](../2001/52-animal-welfare-amendment-act-2001.md#DLM110926) of the Animal Welfare Amendment Act 2001 (2001 No 52).
+- Section 73(3): replaced, on 10 May 2015, by [section 31](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174857) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 73(4): replaced, on 10 May 2015, by [section 31](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174857) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 73(5): inserted, on 10 May 2015, by [section 31](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174857) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 73(6): inserted, on 10 May 2015, by [section 31](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174857) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
 </details>
 
@@ -1604,9 +1827,17 @@ A code of welfare may relate to 1 or more of the following:
 
 - (a) the reasons for the Committee's recommendation; and
 - (b) the nature of any significant differences of opinion about the code, or any provision of it, that have been shown by the submissions; and
-- (c) the nature of any significant differences of opinion about the code, or any provision of it, that have occurred within the Committee.
+- (c) the nature of any significant differences of opinion about the code, or any provision of it, that have occurred within the Committee; and
+- (d) if applicable, those matters contained in, or related to, the code that the Committee considers should be dealt with by regulations under this Act.
 
 (3) The National Animal Welfare Advisory Committee must send to the person who prepared the draft code a copy of its decision and a copy of the report made under subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 74(2)(c): amended, on 10 May 2015, by [section 32(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174858) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 74(2)(d): inserted, on 10 May 2015, by [section 32(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174858) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 <a id="DLM50491"></a>
 
@@ -1635,10 +1866,16 @@ A code of welfare may relate to 1 or more of the following:
 
 (1) The Minister may from time to time, by notice in the *Gazette*,—
 
-- (a) revoke a code of welfare; or
+- (a) revoke a code of welfare or any part of a code of welfare; or
 - (b) make amendments of a minor nature to a code of welfare (being minor amendments that would not materially affect the purposes of the code).
 
 (2) The Minister must, before publishing a notice under subsection (1), consult with the National Animal Welfare Advisory Committee about the proposed revocation or amendments.
+
+<details><summary>Amendment history</summary>
+
+- Section 76(1)(a): amended, on 10 May 2015, by [section 33](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174859) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 <a id="DLM50493"></a>
 
@@ -1655,20 +1892,22 @@ A code of welfare may relate to 1 or more of the following:
 
 #### 78 Review of code of welfare
 
-(1) The National Animal Welfare Advisory Committee may from time to time, and must at intervals of not more than 10 years, review every code of welfare for the time being in force.
+(1) The National Animal Welfare Advisory Committee may at any time review the whole or any part of any code of welfare for the time being in force.
 
 (2) The National Animal Welfare Advisory Committee must review a code of welfare if required to do so by the Minister by notice in writing.
 
-(3) [Sections 71 to 75](#DLM50486) apply, with the necessary modifications, in relation to a review of the code of welfare as if the review were a proposal to make a recommendation to the Minister to issue the code.
+(3) [Sections 71 to 75](#DLM50486) apply, with the necessary modifications, in relation to a review of the code of welfare or part of the code as if the review were a proposal to make a recommendation to the Minister to issue the code.
 
-(4) Despite subsection (1), the Governor-General may, by Order in Council made in accordance with [section 78A](#DLM50496), extend the date at or by which any particular review must be carried out.
+(4) *\[Repealed\]*
 
-(5) Where the Governor-General does so, subsection (1) then applies to subsequent reviews on the basis of the extended date.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 78(4): added, on 19 December 2002, by [section 9](../2002/53-animal-welfare-amendment-act-2002.md#DLM167422) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 78(5): added, on 19 December 2002, by [section 9](../2002/53-animal-welfare-amendment-act-2002.md#DLM167422) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 78(1): replaced, on 10 May 2015, by [section 34(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174860) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 78(3): amended, on 10 May 2015, by [section 34(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174860) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 78(4): repealed, on 10 May 2015, by [section 34(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174860) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 78(5): repealed, on 10 May 2015, by [section 34(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174860) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
 </details>
 
@@ -1676,21 +1915,13 @@ A code of welfare may relate to 1 or more of the following:
 
 #### 78A Review date may be extended
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, extend the date at or by which any particular review under [section 78](#DLM50494) must be carried out.
-
-(2) In deciding whether to recommend the making of an order under subsection (1), the Minister must—
-
-- (a) consult in accordance with [section 184](#DLM51946); and
-- (b) have regard to—
-  - (i) the welfare of any affected animals; and
-  - (ii) the interests of persons involved in the commercial use of any affected animals; and
-  - (iii) any other relevant factor.
-
 <details><summary>Amendment history</summary>
 
-- Section 78A: inserted, on 19 December 2002, by [section 10](../2002/53-animal-welfare-amendment-act-2002.md#DLM167423) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 78A: repealed, on 10 May 2015, by [section 35(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174861) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM50498"></a>
 
@@ -1745,6 +1976,14 @@ Codes of welfare issued under section 75 and notices amending or revoking codes 
 
 (2) The limitation imposed by subsection (1) on the application of [Parts 1](#DLM50295) and [2](#DLM50426) does not apply in any case where any animal is used in research, testing, or teaching other than in accordance with this Part or other than in accordance with the conditions of any project approval.
 
+(3) To avoid doubt, nothing in this Part applies in relation to the use of animals for any purpose that does not involve research, testing, or teaching.
+
+<details><summary>Amendment history</summary>
+
+- Section 81(3): inserted, on 10 May 2015, by [section 36](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM6165709) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
 ### Restrictions
 
 <a id="DLM51203"></a>
@@ -1782,6 +2021,27 @@ Codes of welfare issued under section 75 and notices amending or revoking codes 
 - (d) the code holder, before the research, testing, or teaching is commenced, gives to the Director-General written notice of the arrangements for the research, testing, or teaching.
 
 (2) This section has effect despite anything in [sections 82](#DLM51203) and [83](#DLM51204).
+
+<a id="DLM6475801"></a>
+
+#### 84A Prohibition on use of animals in research, testing, and teaching for making cosmetic
+
+(1) A person must not use an animal in any research, testing, or teaching that is for the purpose of—
+
+- (a) developing, making, or testing a cosmetic; or
+- (b) developing, making, or testing an ingredient that is intended exclusively for use in a cosmetic.
+
+(2) Subsection (1)(b) does not apply to research, testing, or teaching in relation to an ingredient that is carried out for a purpose unrelated to the intended use of the ingredient in a cosmetic.
+
+(3) A person commits an offence who contravenes subsection (1).
+
+(4) In a prosecution for an offence against this section, it is not necessary for the prosecution to prove that the defendant intended to commit the offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 84A: inserted, on 10 May 2015, by [section 37](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM6432504) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 <a id="DLM51206"></a>
 
@@ -1835,12 +2095,22 @@ Codes of welfare issued under section 75 and notices amending or revoking codes 
 
 #### 87 Codes of ethical conduct
 
-Any person who—
+(1) Any person referred to in subsection (2) may apply to the Director-General for approval of a code of ethical conduct in relation to the use of animals.
 
-- (a) is engaged in, or wishes to be engaged in, research, testing, or teaching; and
-- (b) wishes to use animals in that research, testing, or teaching,—
+(2) The persons are—
 
-may apply to the Director-General for approval of a code of ethical conduct in relation to the use of animals.
+- (a) any person who—
+  - (i) is engaged in, or wishes to be engaged in, research, testing, or teaching; and
+  - (ii) wishes to use animals in that research, testing, or teaching:
+- (b) any person who—
+  - (i) is not directly engaged in research, testing, or teaching; but
+  - (ii) wishes to enable a teaching organisation to use animals in research, testing, or teaching.
+
+<details><summary>Amendment history</summary>
+
+- Section 87: replaced, on 10 May 2015, by [section 38](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174862) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 <a id="DLM51210"></a>
 
@@ -1874,7 +2144,7 @@ may apply to the Director-General for approval of a code of ethical conduct in r
 
 (1) Every application under [section 87](#DLM51209) must be in writing and must contain—
 
-- (a) information on the general nature and extent of the research, testing, or teaching in which the applicant is engaged or proposes to be engaged; and
+- (a) information on the general nature and extent of the research, testing, or teaching to which the application relates; and
 - (b) a statement of the period in respect of which the approval is sought; and
 - (c) particulars of any convictions against—
   - (i) this Act; or
@@ -1904,6 +2174,7 @@ may apply to the Director-General for approval of a code of ethical conduct in r
 
 <details><summary>Amendment history</summary>
 
+- Section 89(1)(a): amended, on 10 May 2015, by [section 39](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174864) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 89(1)(c)(x): amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 
 </details>
@@ -2004,7 +2275,7 @@ every such assignment or transfer has the effect of revoking the approval of the
 
 (2) The Director-General may, whether or not an application is made under [section 95](#DLM51218), suspend or revoke the approval of a code of ethical conduct if the Director-General believes, on reasonable grounds, that the code holder—
 
-- (a) is no longer carrying out research, testing, or teaching; or
+- (a) is no longer carrying out research, testing, or teaching or no longer wishes to enable research, testing, or teaching to be carried out by another person; or
 - (b) has been convicted of an offence against—
   - (i) this Act; or
   - (ii) the Animals Protection Act 1960; or
@@ -2018,7 +2289,7 @@ every such assignment or transfer has the effect of revoking the approval of the
   - (x) the [Veterinarians Act 2005](../2005/126-veterinarians-act-2005.md#DLM363858); or
   - (xi) any Act that was replaced by any of the Acts specified in subparagraphs (ii) to (x); or
   - (xii) any Act passed in substitution for any of the Acts specified in subparagraphs (iii) to (x); or
-- (c) no longer has the capability and skills necessary to carry out research, testing, or teaching; or
+- (c) no longer has the capability and skills necessary to carry out research, testing, or teaching or to enable research, testing, or teaching to be carried out by another person; or
 - (d) has failed to comply in a material respect with this Act or any regulations made under this Act or the code of ethical conduct; or
 - (e) has provided in or with the code holder's application under [section 87](#DLM51209) information that was false in a material respect.
 
@@ -2033,7 +2304,9 @@ every such assignment or transfer has the effect of revoking the approval of the
 
 <details><summary>Amendment history</summary>
 
+- Section 96(2)(a): amended, on 10 May 2015, by [section 40(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174865) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 96(2)(b)(x): amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
+- Section 96(2)(c): amended, on 10 May 2015, by [section 40(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174865) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
 </details>
 
@@ -2338,13 +2611,14 @@ The accredited reviewer must, after conducting a review,—
 
 #### 119 Penalties
 
-A person who commits an offence against [section 82(2)](#DLM51203) or [section 83(2)](#DLM51204) or [section 85(7)](#DLM51206) is liable on conviction,—
+A person who commits an offence against [section 82(2)](#DLM51203) or [section 83(2)](#DLM51204) or [section 84A(3)](#DLM6475801) or [section 85(7)](#DLM51206) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $25,000 or to both; and
 - (b) in the case of a body corporate, to a fine not exceeding $125,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 119: amended, on 10 May 2015, by [section 42](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM6432506) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 119: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -2384,7 +2658,7 @@ The purpose of this Part is to—
 
 (1) The Minister must, before declaring an organisation to be an approved organisation for the purposes of this Act, be satisfied, by the production to the Minister of suitable evidence, that—
 
-- (a) the principal purpose of the organisation is to promote the welfare of animals; and
+- (a) one of the purposes or roles of the organisation concerns the welfare of animals or a particular species of animal; and
 - (b) the accountability arrangements, financial arrangements, and management of the organisation are such that, having regard to the interests of the public, the organisation is suitable to be declared to be an approved organisation; and
 - (c) the functions and powers of the organisation are not such that the organisation could face a conflict of interest if it were to have both those functions and powers and the functions and powers of an approved organisation; and
 - (d) the employment contracts or arrangements between the organisation and the organisation's inspectors and auxiliary officers are such that, having regard to the interests of the public, the organisation is suitable to be declared to be an approved organisation; and
@@ -2394,21 +2668,131 @@ The purpose of this Part is to—
 
 (2) The Minister may, in making a declaration under [section 121](#DLM51251), impose, as conditions of the Minister's approval, conditions relating to the establishment by the organisation of performance standards and technical standards for inspectors and auxiliary officers.
 
+(3) The Minister may, in making a declaration under [section 121](#DLM51251), specify that the approval is given in respect of—
+
+- (a) only the species specified in the declaration; or
+- (b) all animals.
+
+(4) Nothing in this section obliges the Minister to make a declaration under [section 121](#DLM51251).
+
+(5) The Minister may, in making a declaration under [section 121](#DLM51251), impose, as conditions of the Minister's approval, any other conditions or requirements that relate to the organisation’s performance of its functions and powers that he or she considers necessary or desirable.
+
+<details><summary>Amendment history</summary>
+
+- Section 122(1)(a): replaced, on 10 May 2015, by [section 43(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174867) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 122(3): inserted, on 10 May 2015, by [section 43(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174867) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 122(4): inserted, on 10 May 2015, by [section 43(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174867) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 122(5): inserted, on 10 May 2015, by [section 43(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174867) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
 <a id="DLM51253"></a>
 
 #### 123 Amendment or revocation of declaration
 
-(1) The Minister may from time to time, by notice in the *Gazette*,—
+(1) The Minister may from time to time, by notice in the *Gazette*, revoke any declaration made under [section 121](#DLM51251) if the Minister is satisfied that—
 
-- (a) revoke any declaration made under [section 121](#DLM51251) if the Minister is satisfied—
-  - (i) that the organisation no longer meets any 1 or more of the criteria set out in [section 122](#DLM51252); or
-  - (ii) that the organisation has failed to comply with any condition imposed under [section 122(2)](#DLM51252).
+- (a) the organisation no longer meets any 1 or more of the criteria set out in [section 122](#DLM51252); or
+- (b) the organisation has failed to comply with any condition imposed under [section 122(2)](#DLM51252); or
+- (c) the organisation has failed to comply with any condition imposed under [section 122(5)](#DLM51252).
 
 (2) The Minister may from time to time, by notice in the *Gazette*,—
 
-- (a) revoke any condition imposed under [section 122(2)](#DLM51252):
-- (b) revoke any condition imposed under [section 122(2)](#DLM51252), and impose another condition in its place:
-- (c) amend any condition imposed under [section 122(2)](#DLM51252) or this section.
+- (a) revoke any condition imposed under [section 122(2) or (5)](#DLM51252):
+- (b) revoke any condition imposed under [section 122(2) or (5)](#DLM51252), and impose another condition in its place:
+- (c) amend any condition imposed under [section 122(2) or (5)](#DLM51252) or this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 123(1): replaced, on 10 May 2015, by [section 44(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM6165710) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 123(2)(a): amended, on 10 May 2015, by [section 44(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM6165710) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 123(2)(b): amended, on 10 May 2015, by [section 44(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM6165710) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 123(2)(c): amended, on 10 May 2015, by [section 44(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM6165710) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6476115"></a>
+
+#### 123A Appointment of auditors
+
+(1) The Director-General may appoint auditors to carry out audits of approved organisations for the purposes of this Act.
+
+(2) The Director-General may appoint as auditors only those persons who have appropriate experience, technical competence, and qualifications relevant to the audits.
+
+(3) Auditors may, but need not, be persons who are employed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 123A: inserted, on 10 May 2015, by [section 45](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174868) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6476116"></a>
+
+#### 123B Audits
+
+(1) The Director-General must set terms of reference for audits of approved organisations.
+
+(2) Audits include examinations, investigations, and reviews.
+
+(3) Auditors conduct audits as to the previous and current positions, and as to the likely future position, of—
+
+- (a) an organisation’s ability to meet the criteria set out in [section 122(1)](#DLM51252):
+- (b) compliance by an organisation and its inspectors and auxiliary officers with any relevant performance and technical standards for inspectors and auxiliary officers:
+- (c) an organisation's compliance with any memorandum of understanding established between the organisation and the Ministry:
+- (d) the exercise of any power, and the carrying out of any functions or duties, by any inspector or auxiliary officer of an organisation:
+- (e) an organisation's compliance with animal welfare law:
+- (f) compliance by an organisation and its inspectors and auxiliary officers with any direction issued by the Director-General under [section 126](#DLM51257):
+- (g) any other class or description of audit necessary to audit an organisation’s work or status as an approved organisation under this Act.
+
+(4) Any inspector, auxiliary officer, or employee of an organisation, and any other inspector or auxiliary officer, may be the subject of an audit.
+
+<details><summary>Amendment history</summary>
+
+- Section 123B: inserted, on 10 May 2015, by [section 45](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174868) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6476117"></a>
+
+#### 123C Auditors' general duties
+
+(1) An auditor must use his or her best endeavours to comply with and give effect to relevant performance or technical standards when exercising powers or carrying out functions or duties for the purposes of this Act.
+
+(2) An auditor must give the approved organisation that is to be audited a written notice of the audit and the terms of reference a reasonable time before the audit starts, unless giving notice would defeat the purpose of the audit.
+
+(3) The auditor must conduct the audit within the terms of reference.
+
+<details><summary>Amendment history</summary>
+
+- Section 123C: inserted, on 10 May 2015, by [section 45](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174868) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6476118"></a>
+
+#### 123D Auditors' powers
+
+(1) An auditor may exercise the powers in this section for the purposes of an audit.
+
+(2) The Director-General may give the approved organisation that is to be audited a written notice to appear before an auditor at a time and place specified in the notice.
+
+(3) If the Director-General acts under subsection (2), the auditor may require the approved organisation to answer all questions relating to the audit put to the organisation.
+
+(4) An auditor may examine the systems, processes, and records of the approved organisation.
+
+(5) The approved organisation must ensure that the auditor—
+
+- (a) has full access to all books and records in the possession or under the control of the organisation and to any place where any such books or records are kept; and
+- (b) is able to examine or audit any books or records, and take copies or extracts from them; and
+- (c) has full access to facilities (for example, animal shelters) that are maintained so that the organisation can fulfil its duties under this Act, and is able to take samples and records from facilities and animals kept there as provided in [section 127](#DLM51259); and
+- (d) has full access to any other thing that relates to the organisation’s performance of duties under this Act and the organisation's ability to meet the criteria set out in [section 122(1)](#DLM51252).
+
+<details><summary>Amendment history</summary>
+
+- Section 123D: inserted, on 10 May 2015, by [section 45](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174868) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 <a id="DLM51254"></a>
 
@@ -2421,7 +2805,7 @@ The purpose of this Part is to—
 (3) Every inspector appointed under subsection (2)—
 
 - (a) must be appointed either—
-  - (i) for particular purposes of this Act (which particular purposes must be specified in the inspector's instrument of appointment); or
+  - (i) for particular purposes of this Act specified in the inspector's instrument of appointment, which may include the exercise of particular powers of inspectors under this Act or relate to a particular species; or
   - (ii) for the general purposes of this Act; and
 - (b) must be appointed either—
   - (i) for a particular district or part or parts of New Zealand; or
@@ -2434,9 +2818,20 @@ The purpose of this Part is to—
 (6) Every inspector appointed under subsection (2)—
 
 - (a) is appointed for such term, not exceeding 3 years, as the Minister thinks fit, and is eligible for reappointment from time to time:
+- (aa) may at any time be suspended from office by the Minister if he or she considers it desirable to do so pending the investigation of a complaint relating to—
+  - (i) the inspector's performance of his or her functions or duties; or
+  - (ii) any suspected neglect of duty or misconduct of the inspector:
 - (b) may at any time be removed from office by the Minister for incapacity affecting performance of duty, neglect of duty, or misconduct proved to the satisfaction of the Minister:
 - (c) may resign his or her office by giving written notice to that effect to the Minister:
 - (d) must on the expiration of the term of his or her appointment, or on the sooner expiry of his or her appointment by removal from office or resignation, surrender to the Minister his or her instrument of appointment.
+
+(6A) If the Minister suspends an inspector under subsection (6)(aa), the Minister must give the inspector a written notice stating—
+
+- (a) that the inspector's appointment is suspended; and
+- (b) either—
+  - (i) the period of the suspension; or
+  - (ii) that suspension is for an indefinite period; and
+- (c) the reasons for the suspension.
 
 (7) Without limiting subsection (6)(b), it is declared that where an approved organisation informs the Minister in writing that an inspector who was appointed on the recommendation of that approved organisation is no longer acting for that approved organisation or for an incorporated society that is a branch or member of that approved organisation in that capacity or in the particular district or part or parts of New Zealand for which the inspector was appointed, the Minister may, by written notice to that inspector, invite that inspector to both resign his or her office in accordance with subsection (6)(c) and surrender his or her instrument of appointment in accordance with subsection (6)(d) by a date specified in the notice, and, if that inspector fails to do so by that date, the Minister may revoke that inspector's appointment.
 
@@ -2450,7 +2845,10 @@ The purpose of this Part is to—
 
 <details><summary>Amendment history</summary>
 
+- Section 124(3)(a): replaced, on 10 May 2015, by [section 46(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174873) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 124(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 124(6)(aa): inserted, on 10 May 2015, by [section 46(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174873) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 124(6A): inserted, on 10 May 2015, by [section 46(4)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174873) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 124(7): amended, on 27 September 2001, by [section 4](../2001/52-animal-welfare-amendment-act-2001.md#DLM110927) of the Animal Welfare Amendment Act 2001 (2001 No 52).
 
 </details>
@@ -2463,7 +2861,15 @@ The purpose of this Part is to—
 
 (2) No person appointed by the Director-General under this section to be an auxiliary officer is by virtue of that appointment employed in the Public Service for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
+(2A) The Director-General may at any time suspend a person's appointment as an auxiliary officer.
+
 (3) The Director-General may at any time revoke any appointment made under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 125(2A): inserted, on 10 May 2015, by [section 47](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174874) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 <a id="DLM51257"></a>
 
@@ -2497,10 +2903,19 @@ enter, without warrant, that land or those premises or that place or any such ve
 - (a) is in a port, harbour, roadstead, or anchorage in New Zealand; or
 - (b) is otherwise within the internal waters of New Zealand as defined by [section 4](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977.
 
+(4A) If an inspector exercises a power of entry under subsection (1), the inspector may take any photographs, sound or video recordings, drawings, or other records (whether paper-based or electronic) of anything relevant to, and observed during, an inspection.
+
+(4B) If an inspector exercises a power of entry under subsection (1), the inspector may take—
+
+- (a) the carcass of or tissue or other bodily samples (for example, blood samples) from any dead animal found during an inspection:
+- (b) tissue or other bodily samples (for example, blood samples) from any live animal found during the inspection.
+
 (5) Where an inspector who exercises a power of entry under subsection (1) has reasonable grounds to believe, in respect of any animal found on or in the land, premises, or place or in or on the vehicle, aircraft, or ship, that—
 
 - (a) the animal has been wilfully ill-treated contrary to [section 28](#DLM50429); or
-- (b) the physical, health, and behavioural needs of the animal or the need for the animal to receive treatment from a veterinarian make it necessary or desirable to remove the animal from the land, premises, or place or the vehicle, aircraft, or ship,—
+- (aa) the owner of the animal is already disqualified from owning an animal under this Act; or
+- (b) the physical, health, and behavioural needs of the animal or the need for the animal to receive treatment from a veterinarian make it necessary or desirable to remove the animal from the land, premises, or place or the vehicle, aircraft, or ship; or
+- (c) the animal is at clear risk of imminent harm,—
 
 the inspector may take and maintain possession of the animal, by force if necessary, and convey the animal to another place.
 
@@ -2516,6 +2931,11 @@ the inspector may take and maintain possession of the animal, by force if necess
 <details><summary>Amendment history</summary>
 
 - Section 127(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 127(4A): inserted, on 10 May 2015, by [section 48(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174875) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 127(4B): inserted, on 10 May 2015, by [section 48(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174875) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 127(5)(aa): inserted, on 10 May 2015, by [section 48(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174875) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 127(5)(b): amended, on 10 May 2015, by [section 48(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174875) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 127(5)(c): inserted, on 10 May 2015, by [section 48(4)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174875) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
 </details>
 
@@ -2554,7 +2974,22 @@ If the person in charge of the land, premises, or place or the vehicle, aircraft
 - (a) may take all such steps as the inspector considers are necessary or desirable to prevent or mitigate the suffering of the animal (including, if necessary, destroying or arranging for the destruction of the animal); and
 - (b) may, by notice in writing given by the inspector to the owner or the person in charge of the animal or any person appearing to be in charge of the animal, require the person to whom the notice is given to take all such steps as the inspector considers are necessary or desirable to prevent or mitigate the suffering of the animal (including, if necessary, destroying or arranging for the destruction of the animal).
 
-(2) A person commits an offence who, without reasonable excuse, refuses or fails to comply with any requirement of an inspector under subsection (1)(b).
+(1A) If an inspector proposes to destroy, or require the destruction of, an animal under subsection (1), the inspector must ensure that the process in [section 138](#DLM51273) is followed before the animal is destroyed (as if that section applied).
+
+(1B) Without limiting [section 185](#DLM51950), a notice under subsection (1)(b) may be served on a person by—
+
+- (a) delivering it personally to the person:
+- (b) delivering it to the person at the person's usual or last-known place of residence or business:
+- (c) sending it by fax or email to the person's fax number or email address:
+- (d) posting it in a letter addressed to the person at the person's usual or last-known place of residence or business.
+
+(1C) The following provisions apply to service as described in subsection (1B):
+
+- (a) service on an officer of a body, or on the body's registered office, is deemed to be service on the body:
+- (b) service on any of the partners in a partnership is deemed to be service on the partnership:
+- (c) service by post is deemed to occur at the time at which the notice would have been delivered in the ordinary course of the post.
+
+(2) A person commits an offence who, without reasonable excuse, fails to comply with any requirement of an inspector under subsection (1)(b).
 
 (3) A person who commits an offence against subsection (2) is liable on conviction,—
 
@@ -2567,6 +3002,10 @@ If the person in charge of the land, premises, or place or the vehicle, aircraft
 
 - Section 130(1)(a): amended, on 1 October 2012, by [section 195(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136917) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 130(1)(b): amended, on 1 October 2012, by [section 195(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136917) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 130(1A): inserted, on 10 May 2015, by [section 49(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174876) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 130(1B): inserted, on 10 May 2015, by [section 49(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174876) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 130(1C): inserted, on 10 May 2015, by [section 49(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174876) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 130(2): amended, on 10 May 2015, by [section 49(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174876) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 130(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -2637,6 +3076,8 @@ may issue a search warrant to authorise every constable and inspector to search 
 
 the inspector may take any steps that the inspector considers are necessary or desirable to prevent or mitigate the suffering of the animal (including, if necessary, destroying or arranging for the destruction of the animal).
 
+(4A) If an inspector proposes to destroy, or require the destruction of, an animal under subsection (4), the inspector must ensure that the process in [section 138](#DLM51273) is followed before the animal is destroyed (as if that section applied).
+
 (5) *\[Repealed\]*
 
 1960 No 30 s 10(6)
@@ -2646,6 +3087,7 @@ the inspector may take any steps that the inspector considers are necessary or d
 - Section 133(1): repealed, on 1 October 2012, by [section 195(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2136917) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 133(3): repealed, on 1 October 2012, by [section 195(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2136917) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 133(4): amended, on 1 October 2012, by [section 195(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2136917) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 133(4A): inserted, on 10 May 2015, by [section 50](#DLM51291) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 133(5): repealed, on 1 October 2012, by [section 195(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2136917) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
@@ -2683,7 +3125,7 @@ the inspector may take any steps that the inspector considers are necessary or d
 (1) Subject to subsections (2) and (3) and [section 136A](#DLM4840118), [subparts 1](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [5](../2012/24-search-and-surveillance-act-2012.md#DLM2136842), [6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860), [7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877), [9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888), and [10](../2012/24-search-and-surveillance-act-2012.md#DLM2136896) of Part 4 of the Search and Surveillance Act 2012 apply in respect of—
 
 - (a) any thing seized by a constable (including any animal seized by a constable under the authority of a search warrant issued under [section 131](#DLM51264) and any animal of which a constable takes possession under [section 137(1)](#DLM51271)); and
-- (b) with the necessary modifications, any thing seized by an inspector (including any animal seized by an inspector under the authority of a search warrant issued under [section 131](#DLM51264) and any animal of which an inspector takes possession under [section 127(5)](#DLM51259)).
+- (b) with the necessary modifications, any thing seized by an inspector (including any animal seized by an inspector under the authority of a search warrant issued under [section 131](#DLM51264) and any animal of which an inspector takes possession under [section 127](#DLM51259)).
 
 (2) Despite anything in [subpart 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) of Part 4 of the Search and Surveillance Act 2012, a constable or an inspector who has custody of an animal may place that animal in the care of any other person.
 
@@ -2698,6 +3140,7 @@ the inspector may take any steps that the inspector considers are necessary or d
 <details><summary>Amendment history</summary>
 
 - Section 136(1): replaced, on 1 October 2012, by [section 195(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2136917) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 136(1)(b): amended, on 10 May 2015, by [section 51](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM6165711) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 136(2): replaced, on 1 October 2012, by [section 195(8)](../2012/24-search-and-surveillance-act-2012.md#DLM2136917) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 136(3): amended, on 1 October 2012, by [section 195(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2136917) of the Search and Surveillance Act 2012 (2012 No 24).
 
@@ -2709,7 +3152,7 @@ the inspector may take any steps that the inspector considers are necessary or d
 
 (1) This section applies if—
 
-- (a) 1 or more animals are seized by a constable or an inspector, under the authority of a search warrant issued under [section 131](#DLM51264), or are taken into possession by an inspector under [section 127(5)](#DLM51259) or a constable under [section 137(1)](#DLM51271); and
+- (a) 1 or more animals are seized by a constable or an inspector, under the authority of a search warrant issued under [section 131](#DLM51264), or are taken into possession by an inspector under [section 127](#DLM51259) or a constable under [section 137(1)](#DLM51271); and
 - (b) either—
   - (i) proceedings for an offence involving that animal or those animals—
     - (A) have been commenced but not yet determined; or
@@ -2751,6 +3194,7 @@ the inspector may take any steps that the inspector considers are necessary or d
 <details><summary>Amendment history</summary>
 
 - Section 136A: inserted, on 1 October 2012, by [section 196](../2012/24-search-and-surveillance-act-2012.md#DLM2136918) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 136A(1)(a): amended, on 10 May 2015, by [section 52](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM6165712) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
 </details>
 
@@ -2808,7 +3252,7 @@ the inspector, or auxiliary officer, or veterinarian, as the case may be, must, 
 - (a) the inspector, auxiliary officer, or veterinarian, as the case may be, must, without delay, destroy that animal or cause it to be destroyed; or
 - (b) the owner of that animal must, without delay, destroy that animal or cause it to be destroyed.
 
-(4) If the owner obtains a second opinion under subsection (1)(b), and the other veterinarian agrees that the animal should be destroyed,—
+(4) If the owner obtains a second opinion under subsection (1)(b), and the veterinarian giving that opinion agrees that the animal should be destroyed,—
 
 - (a) the inspector, auxiliary officer, or veterinarian as the case may be, must, without delay, destroy that animal or cause it to be destroyed; or
 - (b) the owner of that animal must, without delay, destroy that animal or cause it to be destroyed.
@@ -2816,6 +3260,12 @@ the inspector, or auxiliary officer, or veterinarian, as the case may be, must, 
 (5) Where, under this section, an inspector, auxiliary officer, or veterinarian destroys an animal or causes it to be destroyed, he or she may dispose of the carcass in such manner as he or she thinks fit.
 
 1960 No 30 s 12(3); 1962 No 55 s 2(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 138(4): amended, on 10 May 2015, by [section 53](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174878) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 <a id="DLM51274"></a>
 
@@ -2849,12 +3299,31 @@ If an inspector, auxiliary officer, or veterinarian finds a severely injured or 
 - (a) must take reasonable steps to identify the owner of the animal; and
 - (b) may take such steps as it considers necessary or desirable to prevent or mitigate any suffering of the animal.
 
+(1A) Subsection (1B) applies if—
+
+- (a) an owner of an animal, or a person acting as the agent of an owner of an animal, gives the animal into the temporary custody of an approved organisation; and
+- (b) an arrangement exists for the return of the animal to the owner or the owner's agent; and
+- (c) the owner or the owner's agent does not return to reclaim custody of that animal as agreed.
+
+(1B) If this subsection applies, the approved organisation may sell, re-home, or dispose of (including destroy) the animal in any manner that an inspector or auxiliary officer acting for the organisation thinks fit if—
+
+- (a) the approved organisation has taken reasonable steps to locate and contact the owner; and
+- (b) either—
+  - (i) the approved organisation has been unable to locate or contact the owner; or
+  - (ii) the approved organisation has located and attempted to contact the owner, but the owner will not respond; and
+- (c) the approved organisation has given the owner written notice of its intention to sell, re-home, or otherwise dispose of (including destroy) the animal in accordance with the provisions of subsection (3); and
+- (d) the owner has not, within the period specified in the notice, reclaimed the animal and paid any costs incurred by the organisation and specified in the notice.
+
 (2) Where the approved organisation cannot identify the owner of the animal, an inspector or auxiliary officer acting for the approved organisation may—
 
 - (a) after the animal has been in the custody of the organisation for at least 7 days,—
   - (i) sell the animal; or
   - (ii) find a home for the animal; or
   - (iii) destroy or otherwise dispose of the animal in such manner as the inspector or auxiliary officer thinks fit:
+- (aa) at any time, sell, re-home, or otherwise dispose of (including destroy) the animal in any manner that the inspector or auxiliary officer thinks fit if—
+  - (i) the animal is wild or unsocialised; and
+  - (ii) the animal is severely distressed; and
+  - (iii) in the opinion of a veterinarian, the animal’s distress is a direct result of being contained to the extent that it would be unreasonable and unnecessary to continue to contain the animal:
 - (b) at any time, in any case where the animal is diseased or is suspected of being diseased and the inspector or auxiliary officer has reasonable grounds to believe that the welfare of other animals in the custody of the approved organisation would be compromised if the organisation were to continue to hold that animal in custody,—
   - (i) sell the animal; or
   - (ii) find a home for the animal; or
@@ -2872,12 +3341,21 @@ If an inspector, auxiliary officer, or veterinarian finds a severely injured or 
 - (b) find a home for the animal; or
 - (c) destroy or otherwise dispose of the animal in such manner as the inspector or auxiliary officer thinks fit.
 
-(5) Where an animal is sold under subsection (2) or subsection (4), the approved organisation must, after deducting any costs incurred by the approved organisation in caring for the animal or providing veterinary treatment to the animal, apply the proceeds of the sale towards the costs of the animal welfare work of the approved organisation.
+(5) Where an animal is sold under subsection (1B), (2), or (4), the approved organisation must, after deducting any costs incurred by the approved organisation in caring for the animal or providing veterinary treatment to the animal, apply the proceeds of the sale towards the costs of the animal welfare work of the approved organisation.
 
 (6) In this section, the term **animal** does not include—
 
 - (a) a native animal; or
 - (b) stock within the meaning of [section 2(1)](../1955/108-impounding-act-1955.md#DLM293869) of the Impounding Act 1955.
+
+<details><summary>Amendment history</summary>
+
+- Section 141(1A): inserted, on 10 May 2015, by [section 54(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM6165713) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 141(1B): inserted, on 10 May 2015, by [section 54(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM6165713) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 141(2)(aa): inserted, on 10 May 2015, by [section 54(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM6165713) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 141(5): amended, on 10 May 2015, by [section 54(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM6165713) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 <a id="DLM51279"></a>
 
@@ -3080,6 +3558,236 @@ In addition to all other powers conferred by the [District Courts Act 1947](http
 - (a) regulating the practice and procedure of District Courts in proceedings under this Act that relate to enforcement orders:
 - (b) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act that relate to enforcement orders.
 
+### Compliance notices
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 May 2015, by [section 55](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174879) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6476155"></a>
+
+#### 156A Scope
+
+(1) An inspector may issue a compliance notice to a person.
+
+(2) A compliance notice may—
+
+- (a) require the person to cease doing something that the inspector has good cause to suspect contravenes or is likely to contravene this Act or any regulations made under it; or
+- (b) prohibit the person from starting something that the inspector has good cause to suspect contravenes or is likely to contravene this Act or any regulations made under it; or
+- (c) prohibit the person from doing something again that the inspector has good cause to suspect contravenes or is likely to contravene this Act or any regulations made under it; or
+- (d) prohibit the person from having something done on the person's behalf that the inspector has good cause to suspect contravenes or is likely to contravene this Act or any regulations made under it; or
+- (e) prohibit the person from having something done on the person's behalf again that the inspector has good cause to suspect contravenes or is likely to contravene this Act or any regulations made under it; or
+- (f) require the person to do something that the inspector reasonably believes is necessary to ensure that the person complies with this Act or any regulations made under it.
+
+1993 No 95 [s 154](../1993/95-biosecurity-act-1993.md#DLM316713)
+
+<details><summary>Amendment history</summary>
+
+- Section 156A: inserted, on 10 May 2015, by [section 55](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174879) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6476156"></a>
+
+#### 156B Content
+
+A compliance notice must state—
+
+- (a) the name of the person to whom it is issued; and
+- (b) the reasons why the inspector issued it; and
+- (c) the requirement or prohibition in [section 156A(2)](#DLM6476155) imposed by the inspector; and
+- (d) one of the following:
+  - (i) for a requirement, the period, if any, within which the requirement must be achieved, which must start on the day on which the notice is served and end after a time that is reasonable for the achievement of the requirement; or
+  - (ii) for a prohibition, the time and date, if any, from which the prohibition is to take effect; and
+- (e) the conditions, if any, imposed by the inspector; and
+- (f) the consequences of not complying with the notice; and
+- (g) the rights of appeal in [section 156F](#DLM6476160); and
+- (h) the name and address of the agency whose inspector issued the notice.
+
+1993 No 95 [s 154A](../1993/95-biosecurity-act-1993.md#DLM4759442)
+
+<details><summary>Amendment history</summary>
+
+- Section 156B: inserted, on 10 May 2015, by [section 55](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174879) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6476157"></a>
+
+#### 156C Service
+
+(1) An inspector who issues a compliance notice must ensure that it is served on the person to whom it is issued.
+
+(2) Without limiting [section 185](#DLM51950), a compliance notice may be served by—
+
+- (a) delivering it personally to the person:
+- (b) delivering it to the person at the person's usual or last-known place of residence or business:
+- (c) sending it by fax or email to the person's fax number or email address:
+- (d) posting it in a letter addressed to the person at the person's usual or last-known place of residence or business.
+
+(3) The following provisions apply to service as described in subsection (2):
+
+- (a) service on an officer of a body, or on the body's registered office, is deemed to be service on the body:
+- (b) service on any of the partners in a partnership is deemed to be service on the partnership:
+- (c) service by post is deemed to occur at the time at which the notice would have been delivered in the ordinary course of the post.
+
+1993 No 95 [s 154B](../1993/95-biosecurity-act-1993.md#DLM4759443)
+
+<details><summary>Amendment history</summary>
+
+- Section 156C: inserted, on 10 May 2015, by [section 55](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174879) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6476158"></a>
+
+#### 156D Compliance
+
+The person to whom a compliance notice is issued must—
+
+- (a) comply with the notice; and
+- (b) do so within the period stated in the notice, if a period is stated; and
+- (c) pay all the costs and expenses of complying with the notice, unless the order states otherwise.
+
+1993 No 95 [s 154C](../1993/95-biosecurity-act-1993.md#DLM4759444)
+
+<details><summary>Amendment history</summary>
+
+- Section 156D: inserted, on 10 May 2015, by [section 55](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174879) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6476159"></a>
+
+#### 156E Change or cancellation
+
+(1) A compliance notice may be changed or cancelled under subsection (2) or cancelled under subsection (3) by the Director-General.
+
+(2) If the Director-General receives a written application from the person to whom the notice was issued to change or cancel the notice, the Director-General—
+
+- (a) must consider the application as soon as practicable and in any event within 10 working days after the date on which the application is received, having regard to—
+  - (i) the purpose for which the notice was issued; and
+  - (ii) the effect of a change or cancellation on the purpose; and
+  - (iii) any other matter he or she thinks fit:
+- (b) may confirm, change, or cancel the notice:
+- (c) must give the person to whom the notice was issued written notice of the confirmation, change, or cancellation.
+
+(3) The Director-General—
+
+- (a) may cancel the notice if he or she considers that the notice is no longer required; and
+- (b) must give the person to whom the notice was issued written notice of the cancellation.
+
+(4) An application to change or cancel a compliance notice does not operate as a stay of the notice.
+
+1993 No 95 [s 154D](../1993/95-biosecurity-act-1993.md#DLM4759445)
+
+<details><summary>Amendment history</summary>
+
+- Section 156E: inserted, on 10 May 2015, by [section 55](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174879) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6476160"></a>
+
+#### 156F Appeal to District Court
+
+(1) The following persons may appeal to a District Court:
+
+- (a) the person to whom a compliance notice was issued under [section 156A](#DLM6476155):
+- (b) a person whose application under [section 156E(2)](#DLM6476159) did not succeed.
+
+(2) The appeal does not operate as a stay of the compliance notice.
+
+(3) The person may apply to the court for a stay of the compliance notice pending the court's decision on the appeal.
+
+(4) The court must consider the application for a stay as soon as practicable after the application for it is lodged.
+
+(5) The court must consider—
+
+- (a) whether to hear—
+  - (i) the person:
+  - (ii) the Director-General; and
+- (b) the likely effect on animal welfare of granting a stay; and
+- (c) whether it is unreasonable for the person to comply with the compliance notice pending the decision on the appeal; and
+- (d) any other matters that the court thinks fit.
+
+(6) The court may grant or refuse a stay and may impose any terms or conditions that the court thinks fit.
+
+(7) The stay has legal effect once a copy of it is served on the Director-General.
+
+(8) The stay remains in force until the District Court orders it lifted.
+
+(9) The rules of procedure under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) apply to the making of an appeal and an application for a stay.
+
+(10) The District Court may confirm, change, or cancel the compliance notice appealed against.
+
+1993 No 95 [s 154E](../1993/95-biosecurity-act-1993.md#DLM4759446)
+
+<details><summary>Amendment history</summary>
+
+- Section 156F: inserted, on 10 May 2015, by [section 55](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174879) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6476161"></a>
+
+#### 156G Appeal to High Court, Court of Appeal, or Supreme Court
+
+(1) A party to an appeal under [section 156F](#DLM6476160) may appeal to the High Court on a question of law.
+
+(2) The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 apply to an appeal under subsection (1)—
+
+- (a) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947; and
+- (b) with all necessary modifications.
+
+(3) A party to an appeal under subsection (1) may appeal to the Court of Appeal or the Supreme Court against a determination of the High Court on a question of law, with the leave of the court appealed to, and subject to [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003.
+
+(4) The Court of Appeal or the Supreme Court hearing an appeal under this section has the same power to adjudicate on the appeal as the High Court had.
+
+1993 No 95 [s 154F](../1993/95-biosecurity-act-1993.md#DLM4759447)
+
+<details><summary>Amendment history</summary>
+
+- Section 156G: inserted, on 10 May 2015, by [section 55](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174879) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6476162"></a>
+
+#### 156H Effect of appeal
+
+An appeal under [section 156F](#DLM6476160) or [156G](#DLM6476161) has the following effects:
+
+- (a) the Director-General whose compliance notice is appealed against must not cancel the notice while the notice is the subject of an appeal or while the time for the person's appeal rights is running; and
+- (b) the person who appeals must comply with the notice if compliance is required as the result of the person exercising the person's appeal rights.
+
+1993 No 95 [s 154G](../1993/95-biosecurity-act-1993.md#DLM4759448)
+
+<details><summary>Amendment history</summary>
+
+- Section 156H: inserted, on 10 May 2015, by [section 55](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174879) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6476163"></a>
+
+#### 156I Penalties for non-compliance with compliance notice
+
+(1) A person commits an offence who, without reasonable excuse, fails to comply with any requirement made or prohibition imposed under [section 156A](#DLM6476155).
+
+(2) A person who commits an offence against this section is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $5,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $25,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 156I: inserted, on 10 May 2015, by [section 55](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174879) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
 ### Miscellaneous provisions
 
 <a id="DLM51903"></a>
@@ -3095,17 +3803,23 @@ In addition to all other powers conferred by the [District Courts Act 1947](http
 
 (3) If any person, without reasonable excuse, refuses or fails to comply with a request made under subsection (1) or subsection (2) and persists in the refusal or failure after being warned by the inspector of the provisions of this subsection, any inspector who is a constable may arrest that person without warrant.
 
-(4) Every person commits an offence and is liable on conviction to a fine not exceeding $900 who, without reasonable excuse,—
+(4) A person commits an offence who, without reasonable excuse,—
 
-- (a) refuses or fails to comply with a request made under subsection (1) or subsection (2); or
-- (b) gives to an inspector, in response to a request made under subsection (1) or subsection (2), particulars that are false in a material respect.
+- (a) fails to comply with a request made under subsection (1) or (2); or
+- (b) gives to an inspector, in response to a request made under subsection (1) or (2), particulars that are false in a material respect.
+
+(5) A person who commits an offence against subsection (4) is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $5,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $25,000.
 
 1960 No 30 s 17(1)
 
 <details><summary>Amendment history</summary>
 
 - Section 157(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 157(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 157(4): replaced, on 10 May 2015, by [section 57](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174891) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 157(5): inserted, on 10 May 2015, by [section 57](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174891) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
 </details>
 
@@ -3174,14 +3888,17 @@ In addition to all other powers conferred by the [District Courts Act 1947](http
 
 #### 161 Infringement offences
 
-If a person is alleged to have committed an infringement offence, that person may either—
+(1) If a person is alleged to have committed an infringement offence, that person may either—
 
 - (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice as provided in [section 162](#DLM51911).
 
+(2) Despite [section 21(1)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, leave under that provision is not required in order to file a charging document in respect of an infringement offence under this Act.
+
 <details><summary>Amendment history</summary>
 
-- Section 161(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 161(1)(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 161(2): inserted, on 10 May 2015, by [section 58](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174892) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
 </details>
 
@@ -3201,10 +3918,7 @@ If a person is alleged to have committed an infringement offence, that person ma
 (4) An infringement notice must be in the prescribed form and must contain the following particulars:
 
 - (a) such details of the alleged infringement offence as are sufficient fairly to inform a person of the time, place, and nature of the alleged offence; and
-- (b) the amount of the infringement fee, which amount is,—
-  - (i) in the case of an offence against [section 36(2)](#DLM50445), $400; and
-  - (ii) in the case of an offence against [section 157(4)](#DLM51903), $300; and
-  - (iii) in the case of an offence against any regulations made under this Act, such amount (not exceeding $200) as is specified in those regulations in relation to that offence; and
+- (b) the amount of the infringement fee (being an amount not exceeding $1,000 prescribed by regulations made under this Act); and
 - (c) the address or addresses at which the infringement fee may be paid; and
 - (d) the time within which the infringement fee may be paid; and
 - (e) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
@@ -3217,6 +3931,7 @@ If a person is alleged to have committed an infringement offence, that person ma
 <details><summary>Amendment history</summary>
 
 - Section 162(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 162(4)(b): replaced, on 10 May 2015, by [section 59](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174893) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
 </details>
 
@@ -3330,23 +4045,33 @@ In proceedings for an offence against any of [sections 14](#DLM50404), [21](#DLM
 
 #### 169 Court may disqualify person from owning or exercising authority in respect of animals
 
-(1) A court may (in addition to or in substitution for any other penalty) disqualify a person for any period that it thinks fit from being the owner of, or exercising authority in respect of, an animal or animals of a particular kind or description where the court convicts that person of an offence against—
+(1) This section applies if a person is convicted of an offence against—
 
-- (a) [section 28](#DLM50429) or [28A](#DLM3094404); or
-- (b) any section in [Part 1](#DLM50295) or [2](#DLM50426) and the person has previously been convicted of an offence against—
-  - (i) any section in [Part 1](#DLM50295) or [2](#DLM50426); or
-  - (ii) any of sections 3, 4, and 16(3) of the Animals Protection Act 1960; or
-- (c) any section in [Part 1](#DLM50295) or [2](#DLM50426) and the court considers that by reason of the serious nature of the offence the person should be disqualified under this section; or
-- (d) [section 152(1)](#DLM51293); or
-- (e) [section 169B(1)](#DLM3094414).
+- (a) any section in [Part 1](#DLM50295) or [2](#DLM50426); or
+- (b) [section 152(1)](#DLM51293); or
+- (c) [section 169B(1)](#DLM3094414).
 
-(2) In making an order under subsection (1), the court may also specify a minimum disqualification period.
+(2) This section also applies if a person is charged with an offence against any enactment specified in subsection (1) and is found unfit to stand trial (under the [Criminal Procedure (Mentally Impaired Persons) Act 2003](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223817)).
 
-1960 No 30 s 16; 1993 No 19 ss 2, 3(1)
+(3) If this section applies in relation to a person, the court may (in addition to or in substitution for any other penalty or order) make an order disqualifying that person for any period that it thinks fit from being the owner of, or exercising authority over, or being the person in charge of,—
+
+- (a) an animal or animals of a particular kind or description; or
+- (b) animals generally.
+
+(4) In considering whether to make an order under subsection (3), the court must have regard to—
+
+- (a) the purposes of [Parts 1](#DLM50295) and [2](#DLM50426); and
+- (b) the maximum penalty specified for the charge from which the conviction arose; and
+- (c) the seriousness of the offending, including (without limitation) the nature and gravity of the harm, the number of animals involved, and the frequency of the offending; and
+- (d) the character of the person; and
+- (e) the previous offending history (if any) of the person; and
+- (f) any other circumstances of the case.
+
+(5) In making an order under subsection (3), the court may also specify a minimum disqualification period.
 
 <details><summary>Amendment history</summary>
 
-- Section 169: substituted, on 7 July 2010, by [section 7](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747715) of the Animal Welfare Amendment Act 2010 (2010 No 93).
+- Section 169: replaced, on 10 May 2015, by [section 60](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174894) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
 </details>
 
@@ -3365,16 +4090,15 @@ In proceedings for an offence against any of [sections 14](#DLM50404), [21](#DLM
 
 (4) In deciding an application under this section, the court may have regard to—
 
-- (a) the character of the applicant; and
-- (b) the applicant's conduct since the disqualification order was made; and
-- (c) the nature of the offence of which the applicant was convicted; and
-- (d) any other circumstance of the case.
+- (a) the matters specified in [section 169(4)](#DLM51920); and
+- (b) the applicant's conduct since the disqualification order was made.
 
 (5) If the court varies the disqualification or refuses the application, the person who is disqualified may not re-apply under subsection (1) before the expiry of 12 months after the date of the order of variation or the refusal.
 
 <details><summary>Amendment history</summary>
 
 - Section 169A: inserted, on 7 July 2010, by [section 7](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747715) of the Animal Welfare Amendment Act 2010 (2010 No 93).
+- Section 169A(4): replaced, on 10 May 2015, by [section 61](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174896) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
 </details>
 
@@ -3382,7 +4106,7 @@ In proceedings for an offence against any of [sections 14](#DLM50404), [21](#DLM
 
 #### 169B Offence of contravening disqualification order
 
-(1) A person commits an offence who, in contravention of an order made under [section 169(1)](#DLM51920), becomes the owner of, or exercises authority in respect of, an animal or animals of a particular kind or description to which the order relates.
+(1) A person commits an offence if the person contravenes a disqualification order made under [section 169(3)](#DLM51920) (under which provision a court can make an order relating to an animal or animals of a particular kind or description or to animals generally).
 
 (2) A person who commits an offence against subsection (1) is liable on conviction,—
 
@@ -3394,6 +4118,7 @@ In proceedings for an offence against any of [sections 14](#DLM50404), [21](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 169B: inserted, on 7 July 2010, by [section 7](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747715) of the Animal Welfare Amendment Act 2010 (2010 No 93).
+- Section 169B(1): replaced, on 10 May 2015, by [section 62](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174897) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 169B(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -3431,7 +4156,12 @@ Where proceedings for an offence against any provision of this Act are institute
 
 (1A) *\[Repealed\]*
 
-(2) An animal forfeited under this section may be sold or otherwise disposed of as the Minister or the approved organisation, as the case may be, thinks fit.
+(2) If a court finds that a person is unfit to stand trial for an offence against this Act in respect of an animal or animals, the court may make any order provided for in subsection (1) as if it had convicted the person of the offence.
+
+(3) If an animal is forfeited to the Crown or an approved organisation under this section,—
+
+- (a) in the case of a person found unfit to stand trial, the proceeds of sale (if any) must be held by the Ministry or an approved organisation (after deducting (in order) the costs of sale, any sums required to be paid to a security holder or any other person under a condition of the order for sale, and any costs incurred by the Crown or approved organisation in caring for the animal or animals or providing veterinary treatment to that animal or those animals), and the Ministry or approved organisation, as the case may be, must pay the proceeds of sale to the owner as soon as practicable:
+- (b) in any other case, the animal may be sold or otherwise disposed of as the Minister or the approved organisation, as the case may be, thinks fit.
 
 1960 No 20 s 16A; 1978 No 63 s 2(1)
 
@@ -3440,6 +4170,8 @@ Where proceedings for an offence against any provision of this Act are institute
 - Section 172 heading: amended, on 7 July 2010, by [section 9(1)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747721) of the Animal Welfare Amendment Act 2010 (2010 No 93).
 - Section 172(1): replaced, on 1 October 2012, by [section 198](../2012/24-search-and-surveillance-act-2012.md#DLM4355902) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 172(1A): repealed, on 1 October 2012, by [section 198](../2012/24-search-and-surveillance-act-2012.md#DLM4355902) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 172(2): replaced, on 10 May 2015, by [section 63](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174898) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 172(3): inserted, on 10 May 2015, by [section 63](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174898) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
 </details>
 
@@ -3469,60 +4201,59 @@ For the purposes of this Part, and [sections 169](#DLM51920), [170](#DLM51924), 
 
 ### Exceptions in relation to hunting or killing
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 10 May 2015, by [section 64](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174899) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
 <a id="DLM51931"></a>
 
 #### 175 Hunting or killing
 
-Subject to [sections 176 to 178](#DLM51932) and [Part 6](#DLM50499), nothing in this Act makes it unlawful to hunt or kill—
-
-- (a) any animal in a wild state; or
-- (b) any wild animal or pest in accordance with the provisions of—
-  - (i) the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813); or
-  - (ii) the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622); or
-  - (iii) the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609); or
-  - (iv) the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); or
-  - (v) any other Act; or
-- (c) any wild animal or pest; or
-- (ca) any game animal in accordance with the provisions of the [Game Animal Council Act 2013](../2013/98-game-animal-council-act-2013.md#DLM4105012); or
-- (d) any fish caught from a constructed pond.
-
-1960 No 30 s 19(1)(c), (2)
-
 <details><summary>Amendment history</summary>
 
-- Section 175(ca): inserted, on 28 November 2013, by [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502) of the Game Animal Council Act 2013 (2013 No 98).
+- Section 175: repealed, on 10 May 2015, by [section 64](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174899) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM51932"></a>
 
 #### 176 Hunting in safari parks
 
-(1) Subject to [section 178](#DLM51934) and [Part 6](#DLM50499), nothing in this Act makes it unlawful to hunt a wild animal that is available for hunting in a safari park.
+<details><summary>Amendment history</summary>
 
-(2) Notwithstanding subsection (1) and [section 175](#DLM51931), where a person has hunted and captured a wild animal in a safari park (not being an animal that has been captured for the purpose of facilitating its imminent destruction), this Act applies in relation to that person as the person in charge of that animal.
+- Section 176: repealed, on 10 May 2015, by [section 64](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174899) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM51933"></a>
 
 #### 177 Captured animals
 
-(1) Notwithstanding [section 175](#DLM51931), but subject to subsection (2),—
+<details><summary>Amendment history</summary>
 
-- (a) where a person has in captivity an animal captured in a wild state (not being an animal that has been captured for the purpose of facilitating its imminent destruction), this Act applies in relation to that person as the person in charge of that animal; and
-- (b) where a person has in captivity an animal captured in a wild state (not being an animal caught by fishing) for the purpose of facilitating its imminent destruction, [section 12(c)](#DLM50401) applies in relation to the killing of that animal.
+- Section 177: repealed, on 10 May 2015, by [section 64](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174899) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
-(2) Nothing in subsection (1) applies in relation to a wild animal that is hunted and captured in a safari park.
+</details>
 
-(3) Nothing in [section 175](#DLM51931) limits the application of any of the provisions of this Act in relation to—
-
-- (a) deer kept in captivity for the purposes of farming (not being deer available for hunting on a safari park); or
-- (b) mustelids kept in captivity as pets.
+*\[Repealed\]*
 
 <a id="DLM51934"></a>
 
 #### 178 Certain provisions relating to traps and devices not excluded
 
-[Sections 175](#DLM51931) and [176](#DLM51932) do not restrict the application of [sections 34](#DLM50442) and [36](#DLM50445).
+<details><summary>Amendment history</summary>
+
+- Section 178: repealed, on 10 May 2015, by [section 64](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174899) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+*\[Repealed\]*
 
 ### Exceptions in relation to use of animals to protect human health or safety
 
@@ -3591,6 +4322,14 @@ exceeds any over-recovery of costs in respect of the preceding 2-year period.
 
 1993 No 95 [s 135](../1993/95-biosecurity-act-1993.md#DLM316371)
 
+<details><summary>Amendment history</summary>
+
+- Section 182(1): amended, on 10 May 2015, by [section 65](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174900) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 182(3): amended, on 10 May 2015, by [section 65](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174900) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 182(4): amended, on 10 May 2015, by [section 65](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174900) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
 ### Regulations
 
 <a id="DLM51943"></a>
@@ -3605,12 +4344,14 @@ exceeds any over-recovery of costs in respect of the preceding 2-year period.
   - (i) the numbers and types of projects undertaken by the code holder:
   - (ii) the numbers and species of animals used:
   - (iii) the severity of the manipulation of the animals:
+  - (iiia) the killing of animals that were bred, but not used, for the purposes of research, testing, and teaching:
   - (iv) such other matters in relation to the research, testing, or teaching carried out under the code of ethical conduct as are specified in the regulations:
 - (d) prescribing matters to which animal ethics committees must have regard in considering, under [section 100](#DLM51225), applications for approval of projects:
+- (da) declaring any substance, mixture of substances, or thing to be, or not to be, a cosmetic for the purpose of the definition of cosmetic in [section 2(1)](#DLM49669):
 - (e) prescribing matters in respect of which costs are recoverable under this Act and the regulations made under this Act, the amounts of those costs or the method by which they are to be assessed, the persons liable for payment of the costs, and the circumstances in which the recovery of costs may be remitted or waived (in whole or in part):
 - (f) prescribing, for the purposes of proceedings in relation to enforcement orders, the matters in respect of which fees are payable under this Act:
 - (g) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act:
-- (h) prescribing the offences against regulations made under this Act that constitute infringement offences against this Act, and the amount of the infringement fee (not exceeding $200) payable in respect of each such infringement offence:
+- (h) prescribing the offences created by or under this Act that constitute infringement offences for the purposes of this Act, and prescribing infringement fees not exceeding $1,000 for each infringement offence, which may be different fees for different offences (including different fees for a first or second or third offence):
 - (i) prescribing penalties for offences against regulations made under this Act, not exceeding,—
   - (i) in the case of an individual, a fine not exceeding $5,000; or
   - (ii) in the case of a body corporate, a fine not exceeding $25,000:
@@ -3620,22 +4361,169 @@ exceeds any over-recovery of costs in respect of the preceding 2-year period.
 
 1960 No 30 ss 19A, 19B, 20; 1971 No 48 s 5; 1983 No 141 ss 6, 7; 1987 No 20 s 3(2); 1993 No 19 s 3(1)
 
+<details><summary>Amendment history</summary>
+
+- Section 183(1)(c)(iiia): inserted, on 10 May 2015, by [section 66(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174901) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 183(1)(da): inserted, on 10 May 2015, by [section 66(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174901) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 183(1)(h): inserted, on 10 May 2015, by [section 66(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174901) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6476321"></a>
+
+#### 183A Regulations relating to standards of care
+
+(1) The Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations for all or any of the following purposes:
+
+- (a) prescribing standards or requirements for the purposes of giving effect to [Parts 1](#DLM50295) and [2](#DLM50426) (other than [sections 30A to 30E](#DLM6475334)), including—
+  - (i) animal welfare standards or requirements relating to the care of animals by owners or persons in charge of animals:
+  - (ii) animal welfare standards or requirements relating to the conduct of those persons towards animals owned by them or in their charge:
+  - (iii) the prohibition of specified things or activities:
+- (b) establishing any minimum standard that could be established under [Part 5](#DLM50482), or amending, revoking, or replacing any minimum standard or any part of a minimum standard established under Part 5.
+
+(2) Without limiting the generality of subsection (1), regulations made under this section may prescribe standards or requirements that do not fully meet—
+
+- (a) the obligations of [section 10](#DLM50298) or [11](#DLM50299); or
+- (b) the obligations that a person would need to observe in the treatment, transport, or killing of animals if that person were to avoid committing an offence against [section 12(c)](#DLM50401), [21(b)](#DLM50413), [22(2)](#DLM50415), [23(1)](#DLM50416), 23(2), or [29(a)](#DLM50430).
+
+(3) The Minister must not recommend the making of regulations in reliance on subsection (2) unless he or she is satisfied that either or both of the following apply:
+
+- (a) any adverse effects of a change from current practices to new practices have been considered and there are no feasible or practical alternatives currently available:
+- (b) not to do so would result in an unreasonable impact on a particular industry sector within New Zealand, a sector of the public, or New Zealand’s wider economy.
+
+(4) In deciding whether any impact is unreasonable under subsection (3)(b), the Minister must have regard to the welfare of any affected animals.
+
+(5) Any regulations made in reliance on subsection (2) in accordance with the considerations in subsection (3) must provide for the regulations to be in force for a period of time specified in the regulations (the **specified period**) that—
+
+- (a) is reasonably necessary to enable a transition from current practice to a practice that fully meets the obligations specified in subsection (2)(a) and (b); and
+- (b) does not exceed 10 years (which period may, however, be extended once under subsection (6)).
+
+(6) The specified period may be extended once only by up to 5 years by regulations made under this subsection on the recommendation of the Minister if he or she is satisfied that the majority of participants in the sector concerned—
+
+- (a) have made significant progress towards implementing compliant practice; and
+- (b) cannot reasonably be expected to become compliant before the close of the specified period, taking into account the steps that still need to be completed for implementation of compliant practice; and
+- (c) will become compliant within the extended period.
+
+(7) Despite subsections (3) to (6), if the Minister considers that requiring a practice to fully meet the obligations specified in subsection (2)(a) and (b) would impose an unjustifiable limitation on the requirements of a religious or cultural practice, the Minister may recommend the making of regulations in reliance on subsection (2) for an indefinite period subject to review at 10-yearly intervals or shorter intervals specified in the regulations.
+
+(8) In reaching a decision not to recommend the making of regulations in reliance on subsection (2), the Minister may consider any factors that the Minister thinks would make such regulations contrary to New Zealand's overall interests (including, without limitation, health, social, economic, international, or environmental interests).
+
+(9) Nothing in this section obliges the Minister to recommend the making of regulations in reliance on subsection (2).
+
+(10) The Minister must consult the National Animal Welfare Advisory Committee before recommending the making of any regulations under this section (other than regulations already proposed by the Committee), but nothing in [sections 71 to 75](#DLM50486) applies in relation to the making of regulations under subsection (1)(b).
+
+(11) If a person does or omits to do anything in reliance on regulations made under subsection (2) that would otherwise be a contravention of, or failure to comply with, any provision of [Part 1](#DLM50295) or [2](#DLM50426), the person has a defence to a prosecution for an offence under this Act in respect of the act or omission if the court is satisfied that the act or omission was authorised by the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 183A: inserted, on 10 May 2015, by [section 67](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174902) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6476323"></a>
+
+#### 183B Regulations relating to surgical and painful procedures
+
+(1) The Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations for all or any of the following purposes:
+
+- (a) prohibiting specified surgical procedures or painful procedures from being performed on animals:
+- (b) prescribing requirements in relation to the performance of specified surgical or painful procedures on animals, including (without limitation) regulations that prescribe—
+  - (i) the classes of persons who may carry out a specified procedure:
+  - (ii) any skills, qualifications, approval, or experience that must be held by a person before he or she is authorised to carry out specified procedures:
+  - (iii) the types of pain relief or medication to be used for specified procedures:
+  - (iv) the forms of restraint and equipment to be used for specified procedures:
+  - (v) the procedures that may be performed only if in the best interests of the animal:
+  - (vi) any other standards or restrictions necessary to ensure the welfare of animals during the procedures:
+- (c) declaring that any specified surgical procedure is not a significant surgical procedure for the purposes of this Act.
+
+(2) Before recommending the making of regulations under this section, the Minister must have regard to—
+
+- (a) whether the procedure has the potential to—
+  - (i) cause significant pain or distress; or
+  - (ii) cause serious or lasting harm, or loss of function, if not carried out by a veterinarian in accordance with recognised professional standards; and
+- (b) the nature of the procedure, including whether this involves—
+  - (i) a surgical or operative procedure below the surface of the skin, mucous membranes, or teeth or below the gingival margin; or
+  - (ii) physical interference with sensitive soft tissue or bone structure; or
+  - (iii) significant loss of tissue or loss of significant tissue; and
+- (c) the purpose of the procedure; and
+- (d) the extent (if any) to which the procedure is established in New Zealand; and
+- (e) good practice in relation to the use of the procedure for animal management purposes or in relation to the production of animal products or commercial products; and
+- (f) the likelihood of the procedure being managed adequately by codes of welfare or other instruments under this Act; and
+- (g) any other matter the Minister considers relevant.
+
+(3) The Minister must consult the National Animal Welfare Advisory Committee before recommending the making of regulations under this section (other than regulations proposed by the Committee).
+
+(4) In the absence of evidence to the contrary, a particular procedure is presumed to be a surgical procedure or a painful procedure if regulations are made in respect of the procedure under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 183B: inserted, on 10 May 2015, by [section 67](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174902) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6476324"></a>
+
+#### 183C Regulations relating to exporting animals
+
+(1) The Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations prescribing requirements and other matters relating to the exportation of animals, including (without limitation) requirements or matters relating to—
+
+- (a) the species, age, number, and fitness of animals:
+- (b) the duration and date of journeys:
+- (c) the transport vehicles and associated facilities (such as loading and unloading equipment):
+- (d) the purpose of the exportation:
+- (e) pre-conditions required to be satisfied before travel:
+- (f) the people accompanying the animals:
+- (g) pre-loading facilities:
+- (h) reporting and independent monitoring.
+
+(2) Any regulations made under subsection (1) may prohibit, either absolutely or conditionally, any specified type of exportation of animals.
+
+(3) Any regulations imposing any conditional prohibition on a specified type of exportation of animals may—
+
+- (a) require that the prior approval of the Director-General be obtained before exportation:
+- (b) authorise him or her to impose conditions on any exportation:
+- (c) set out criteria applying to the granting of approval and describe the types of conditions that may be imposed.
+
+<details><summary>Amendment history</summary>
+
+- Section 183C: inserted, on 10 May 2015, by [section 67](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174902) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
 ### Consultation
 
 <a id="DLM51946"></a>
 
 #### 184 Consultation
 
-(1) The Minister must, before deciding whether or not to recommend the making of an Order in Council under [section 2(1)](#DLM49669) (in relation to the definitions of the terms **animal**, **device**, or **trap**) or [section 6](#DLM50292) or [section 16(1)](#DLM50407) or section 16(2) or [section 32(1)](#DLM50437) or section 32(6) or [section 78A](#DLM50496) or [section 191(4)](#DLM51959) or [section 200(4)](#DLM51974) or [section 202(5)](#DLM51978) or the making of any regulations under [section 183(1)(b)](#DLM51943) or section 183(1)(d) or section 183(1)(e), consult, to the extent that it is reasonably practicable, having regard to the circumstances of the particular case, such persons as the Minister has reason to believe are representative of interests likely to be substantially affected by the Order in Council or regulations.
+(1) The Minister must consult, to the extent that is reasonably practicable, having regard to the circumstances of the particular case, the persons the Minister has reason to believe are representative of interests likely to be substantially affected by a proposed Order in Council or proposed regulations before deciding whether to recommend—
 
-(2) Subsection (1) does not apply in respect of any Order in Council or regulations if the Minister considers it desirable in the public interest that the Order in Council or regulations be made urgently.
+- (a) the making of an Order in Council under—
+  - (i) [section 2(1)](#DLM49669) (in relation to the definitions of **animal**, **device**, or **trap**); or
+  - (ii) [section 6](#DLM50292); or
+  - (iii) [section 16(1) or (2)](#DLM50407); or
+  - (iv) [section 32(1) or (6)](#DLM50437); or
+  - (v) [section 200(4)](#DLM51974); or
+  - (vi) [section 202(5)](#DLM51978); or
+- (b) the making of regulations under—
+  - (i) [section 183(1)(b), (d), or (e)](#DLM51943); or
+  - (ii) [section 183A](#DLM6476321); or
+  - (iii) [section 183B](#DLM6476323); or
+  - (iv) [section 183C](#DLM6476324).
+
+(2) Subsection (1) does not apply in respect of an Order in Council or regulations if—
+
+- (a) the Minister considers it desirable in the public interest that the Order in Council or regulations be made urgently; or
+- (b) in the case of regulations recommended by the National Animal Welfare Advisory Committee under [section 74(2)(d)](#DLM50490),—
+  - (i) the Committee has consulted on the subject matter of the proposed regulations under [section 71(1)](#DLM50486); and
+  - (ii) the Minister has not yet issued the relevant draft code of welfare.
 
 (3) A failure to comply with subsection (1) does not affect the validity of any Order in Council or regulations made under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 184(1): amended, on 19 December 2002, by [section 13(a)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167427) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 184(1): amended, on 19 December 2002, by [section 13(b)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167427) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 184(1): replaced, on 10 May 2015, by [section 68(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174906) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 184(2): replaced, on 10 May 2015, by [section 68(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174906) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
 </details>
 
@@ -3745,38 +4633,13 @@ to be an approved organisation for the purposes of [sections 53(2)(a)](#DLM50464
 
 #### 191 Deemed codes of welfare
 
-(1) The codes specified in [Schedule 4](#DLM52506) (being codes approved by the Animal Welfare Advisory Committee referred to in [section 186(1)](#DLM51952) and in force immediately before the commencement of this Act), unless sooner revoked under [section 76(1)](#DLM50492), continue in force, and have effect, for the period of 4 years (or such longer period as may be specified by the Governor-General by Order in Council under subsection (4)) beginning with the date of the commencement of this Act as if those codes were codes of welfare issued under [section 75](#DLM50491).
-
-(2) [Section 76](#DLM50492) and all the other provisions of this Act (including the terms defined by [section 2(1)](#DLM49669)) have effect, with all necessary modifications, in relation to a code continued in force by subsection (1) as if it were a code of welfare issued under section 75.
-
-(3) Despite subsection (1), where a code continued in force by that subsection contains a provision that would be outside the scope of a code of welfare issued under [section 75](#DLM50491), no such provision has effect by virtue of that subsection.
-
-(4) The Governor-General may, by Order in Council made on the recommendation of the Minister, extend the period of 4 years specified in subsection (1) by a period not exceeding 2 years.
-
-(5) In deciding whether to recommend the making of an order under subsection (4), the Minister must—
-
-- (a) consult in accordance with [section 184](#DLM51946); and
-- (b) have regard, to the extent relevant, to—
-  - (i) the welfare of any affected animals; and
-  - (ii) the interests of persons involved in the commercial use of any affected animals; and
-  - (iii) any other relevant factor.
-
-(6) An Order in Council made under subsection (4),—
-
-- (a) if made on or before 30 June in any year, expires on the close of 31 December of that year, except so far as it is expressly confirmed by Act of Parliament passed during that year; and
-- (b) if made on or after 1 July in any year, expires on the close of 31 December in the following year, except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
-
-(7) The expiry of an Order in Council under subsection (6) does not affect the validity of any act done pursuant to or in accordance with the provisions of that Order in Council before the date on which the Order in Council expires in accordance with that subsection.
-
 <details><summary>Amendment history</summary>
 
-- Section 191(1): amended, on 19 December 2002, by [section 14(1)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167429) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 191(4): added, on 19 December 2002, by [section 14(2)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167429) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 191(5): added, on 19 December 2002, by [section 14(2)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167429) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 191(6): added, on 19 December 2002, by [section 14(2)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167429) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 191(7): added, on 19 December 2002, by [section 14(2)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167429) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 191: repealed, on 10 May 2015, by [section 69](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174907) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM51962"></a>
 
@@ -4050,7 +4913,13 @@ In this schedule, **advisory committee** means the National Animal Welfare Advis
 
 #### 6 Assent to resolution without a meeting
 
-A resolution in writing signed, or assented to by letter, facsimile, electronic mail, telegram, cable, or telex message, by all the members of an advisory committee who are for the time being in New Zealand is as valid and effectual as if it had been passed at a meeting of the advisory committee duly called and constituted.
+A resolution in writing signed, or assented to by letter, facsimile, electronic mail, telegram, cable, or telex message, by at least 6 members is as valid and effectual as if it had been passed at a meeting of the advisory committee duly called and constituted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: amended, on 10 May 2015, by [section 70](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174908) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 <a id="DLM51990"></a>
 
@@ -4234,14 +5103,50 @@ New Zealand Police.
 
 ## Schedule 4 Codes continued in force as codes of welfare issued under this Act
 
-[s 191](#DLM51959)
+[s 8A](#DLM6475325)
 
-- (1) Code of Recommendations for the Welfare of Circus Animals and Information for Circus Operators.
-- (2) Code of Recommendations and Minimum Standards for the Welfare of Animals Used in Rodeo Events.
-- (3) Code of Recommendations for the Welfare of Exhibit Animals and Information for Animal Exhibit Operators.
-- (4) Code of Recommendations and Minimum Standards for the Welfare of Pigs.
-- (5) Code of Recommendations and Minimum Standards for the Welfare of Layer Hens.
-- (6) Code of Recommendations and Minimum Standards for the Welfare of Broiler Chickens.
+<details><summary>Amendment history</summary>
+
+- Schedule 4: replaced, on 10 May 2015, by [section 71](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174909) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
+<a id="DLM6476364"></a>
+
+#### 1 Interpretation
+
+In this schedule, **amendment Act** means the [Animal Welfare Amendment Act (No 2) 2015](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174801).
+
+<a id="DLM6476366"></a>
+
+#### 2 Codes of welfare
+
+(1) Every code of welfare in force at the commencement of this schedule continues in force and, after that commencement, may be amended, reviewed, revoked, or replaced under this Act.
+
+(2) If the National Animal Welfare Advisory Committee has publicly notified a draft code of welfare under [section 71](#DLM50486) before the commencement of this schedule and the code has not been issued before that commencement, the Committee need not include in the draft any recommendation for the making of regulations under this Act.
+
+<a id="DLM6476367"></a>
+
+#### 3 Certain research, testing, and teaching projects
+
+(1) Subclause (2) applies to research, testing, and teaching projects approved by an animal ethics committee before the commencement of this schedule that relate to—
+
+- (a) the killing of animals for the purpose of carrying out research, testing, and teaching on their bodies or tissues; or
+- (b) the breeding of animals with characteristics making them susceptible to increased pain and suffering during their life.
+
+(2) Approvals of projects to which this subclause applies that are in force on the commencement of this schedule continue in force according to their terms and do not require re-approval because of the operation of any provisions of the amendment Act (such as [section 6](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174826) of that Act).
+
+(3) Any projects being carried out lawfully without the approval of an animal ethics committee before the commencement of this schedule do not require approval because of the operation of any provisions of the amendment Act.
+
+<a id="DLM6476368"></a>
+
+#### 4 Power of inspector to issue infringement notice for breach of compliance notice
+
+(1) This clause applies to persons who, immediately before the commencement of [section 56](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174890) of the Animal Welfare Amendment Act (No 2) 2015, hold an appointment under this Act as an inspector.
+
+(2) The terms of appointment of inspectors to whom this clause applies may be amended to specifically authorise them to issue any person with an infringement notice under this Act for breach of a compliance notice.
+
+(3) An inspector to whom this clause applies may not issue an infringement notice for breach of a compliance notice unless the terms of his or her appointment have been amended to authorise him or her to issue such infringement notices.
 
 <a id="DLM52513"></a>
 
@@ -4385,24 +5290,6 @@ New Zealand Police.
 
 #### Animals Protection (Docking of Tails) Regulations 1972, Amendment No 1 (SR 1976/10)
 
-**Animal Welfare Amendment Act 2010**
-
-2010-07-06
-
-see section 2
-
-#### 1 Title
-
-This Act is the [Animal Welfare Amendment Act 2010](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747700).
-
-#### 2 Commencement
-
-This Act comes into force on the day after the date on which it receives the Royal assent.
-
-#### 8 Transitional provision in respect of section 169 of principal Act
-
-Section 169 before amendment by this Act (**old section 169**) continues in force as if it had not been amended in respect of any person who, on the commencement of this Act, is subject to a disqualification order made under old section 169(1) or under section 16(1) of the Animals Protection Act 1960.
-
 **Reprints notes**
 
 ### 1 General
@@ -4419,9 +5306,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Animal Welfare Amendment Act 2015 (2015 No 6)](../2015/6-animal-welfare-amendment-act-2015.md#DLM5940100)
+[Animal Welfare Amendment Act (No 2) 2015](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174801) (2015 No 49)
 
-Game Animal Council Act 2013 (2013 No 98): [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502)
+[Animal Welfare Amendment Act 2015](../2015/6-animal-welfare-amendment-act-2015.md#DLM5940100) (2015 No 6)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
