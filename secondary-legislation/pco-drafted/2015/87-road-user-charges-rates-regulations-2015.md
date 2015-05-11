@@ -1,0 +1,356 @@
+---
+title: "Road User Charges (Rates) Regulations 2015"
+work: "secondary-legislation/pco-drafted/2015/87"
+number: "LI 2015/87"
+made: "2015-05-11"
+gazetted: "2015-05-14"
+---
+
+<a id="DLM6465720"></a>
+
+# Road User Charges (Rates) Regulations 2015
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/87/en/2015-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 11th day of May 2015
+
+Present:<br>The Right Hon John Key presiding in Council
+
+Pursuant to [section 85](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3395071) of the Road User Charges Act 2012, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM6465724"></a>
+
+#### 1 Title
+
+These regulations are the Road User Charges (Rates) Regulations 2015.
+
+<a id="DLM6465725"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 July 2015.
+
+<a id="DLM6465726"></a>
+
+#### 3 Interpretation
+
+(1) In these regulations,—
+
+**Act** means the [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3394800)
+
+**additional weight** means,—
+
+- (a) for a single heavy RUC vehicle, the difference between the RUC weight for the vehicle and the permit weight for the vehicle:
+- (b) for a combination vehicle, the difference between the maximum allowable mass for the combination vehicle as determined by section 4.5(1) of the VDAM Rule 2002 and the permit weight for the combination vehicle
+
+**single large-tyred axle** has the same meaning as in Part 2 of the VDAM Rule 2002
+
+**twin-tyred axle** has the same meaning as in Part 2 of the VDAM Rule 2002.
+
+(2) In these regulations, the following terms have the same meaning as in [regulation 3(1)](../2012/143-road-user-charges-regulations-2012.md#DLM4506432) of the Road User Charges Regulations 2012:
+
+- (a) all-terrain crane:
+- (b) axle:
+- (c) close:
+- (d) combination vehicle:
+- (e) leading trailer:
+- (f) motor caravan:
+- (g) permit weight:
+- (h) spaced:
+- (i) towing vehicle:
+- (j) type H vehicle:
+- (k) vintage powered vehicle.
+
+(3) A reference in any of [Schedules 1 to 7](#DLM6465738) to a type in respect of a RUC vehicle is a reference to the RUC vehicle type number for that vehicle.
+
+(4) Other terms or expressions used and not defined in these regulations but defined in the Act have, in these regulations, the same meaning as in the Act.
+
+<a id="DLM6465735"></a>
+
+#### 4 Rates of road user charges
+
+(1) The rates of road user charges for a distance licence for powered RUC vehicles (except a type H vehicle or an all-terrain crane) are the rates specified in [Schedule 1](#DLM6465738).
+
+(2) The rates of road user charges for a distance licence for all-terrain cranes are the rates specified in [Schedule 2](#DLM6465739).
+
+(3) The rates of road user charges for a distance licence for unpowered RUC vehicles are the rates specified in [Schedule 3](#DLM6465741).
+
+(4) The rates of road user charges for a distance licence for type H vehicles are the rates specified in [Schedule 4](#DLM6465742).
+
+(5) The rates of road user charges for each 1 000 kg of additional weight carried by a powered RUC vehicle (except an all-terrain crane) operating under an additional licence are the rates specified in [Schedule 5](#DLM6465743).
+
+(6) The rates of road user charges for each 1 000 kg of additional weight carried by an all-terrain crane operating under an additional licence are the rates specified in [Schedule 6](#DLM6465744).
+
+(7) The rates of road user charges for each 1 000 kg of additional weight carried by a combination vehicle (except an all-terrain crane) operating under an additional licence are the relevant rates specified in [Schedule 7](#DLM6465745).
+
+<a id="DLM6465736"></a>
+
+#### 5 Rates inclusive of GST
+
+The rates of road user charges specified in [Schedules 1 to 7](#DLM6465738) are inclusive of goods and services tax.
+
+<a id="DLM6465737"></a>
+
+#### 6 Revocation
+
+The [Road User Charges (Rates) Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/146-road-user-charges-rates-regulations-2014.md) (LI 2014/146) are revoked.
+
+2015-07-01
+
+[Road User Charges (Rates) Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/146-road-user-charges-rates-regulations-2014.md)
+
+<a id="DLM6465738"></a>
+
+## Schedule 1 Rates of road user charges for distance licence for powered RUC vehicles (except type H vehicles and all-terrain cranes)
+
+[r 4(1)](#DLM6465735)
+
+| **RUC vehicle type number** | **Description of RUC vehicle** |  | **RUC weight band** |  | **Rates**<br> **($ per**<br> **1 000 km, including GST)** |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Powered vehicle with 2 axles (except type 2 or type 299 RUC vehicles) |  | RUC weight of not more than 3 500 kg |  | 62 |
+|  |  | RUC weight of more than 3 500 kg but not more than 6 000 kg |  | 68 |  |
+|  |  | RUC weight of more than 6 000 kg but not more than 9 000 kg |  | 138 |  |
+|  |  | RUC weight of more than 9 000 kg |  | 291 |  |
+| 2 | Powered vehicle with 1 single-tyred spaced axle and 1 twin-tyred spaced axle |  | RUC weight of not more than 6 000 kg |  | 66 |
+|  |  | RUC weight of more than 6 000 kg but not more than 9 000 kg |  | 104 |  |
+|  |  | RUC weight of more than 9 000 kg but not more than 12 000 kg |  | 142 |  |
+|  |  | RUC weight of more than 12 000 kg |  | 278 |  |
+| 311 (Bus) | Powered passenger service vehicle with 3 axles |  | RUC weight of not more than 18 000 kg |  | 278 |
+|  | RUC weight of more than 18 000 kg |  | 372 |  |  |
+| 6 | Powered vehicle with 3 axles (except type 308, 309, 311, 399, or 413 RUC vehicles) |  | RUC weight of not more than 12 000 kg |  | 90 |
+|  | RUC weight of more than 12 000 kg but not more than 18 000 kg |  | 292 |  |  |
+|  | RUC weight of more than 18 000 kg |  | 391 |  |  |
+| 14 | Powered vehicle with 4 axles (except type 408, 414, or 499 RUC vehicles) |  | Any RUC weight |  | 361 |
+| 19 | Powered vehicle with 5 or more axles (except type 599 RUC vehicles) |  | Any RUC weight |  | 321 |
+|  | *Vintage powered vehicles* |  |  |  |  |
+| 402 | Vintage powered vehicle with 2 axles |  | RUC weight of more than 12 tonnes |  | 182 |
+| 403 | Vintage powered vehicle with 3 axles |  | Any RUC weight |  | 160 |
+| 404 | Vintage powered vehicle with 4 or more axles |  | Any RUC weight |  | 164 |
+|  | *3-axle and 4-axle motor caravans* |  |  |  |  |
+| 413 | Motor caravan with 3 axles |  | RUC weight of more than 18 000 kg |  | 283 |
+| 414 | Motor caravan with 4 axles |  | Any RUC weight |  | 246 |
+|  | *Towing vehicle part of 8 or 9 axle combination* |  |  |  |  |
+| 308 | Towing vehicle with 3 axles that is part of a combination vehicle with a total of at least 8 axles |  | Any RUC weight |  | 359 |
+| 309 | Towing vehicle with 3 axles that is part of a combination vehicle with a total of at least 9 axles |  | Any RUC weight |  | 284 |
+| 408 | Towing vehicle with 4 axles that is part of a combination vehicle with a total of at least 8 axles |  | Any RUC weight |  | 333 |
+
+<a id="DLM6465739"></a>
+
+## Schedule 2 Rates of road user charges for distance licence for all-terrain cranes
+
+[r 4(2)](#DLM6465735)
+
+| **RUC vehicle type number** | **Description of RUC vehicle** | **RUC weight band** | **Rates**<br>**($ per**<br> **1 000 km, including GST)** |
+| --- | --- | --- | --- |
+| 299 | Self-powered all-terrain crane with 2 axles | Any RUC weight | 251.00 |
+| 399 | Self-powered all-terrain crane with 3 axles | Any RUC weight | 353.00 |
+| 499 | Self-powered all-terrain crane with 4 axles | Any RUC weight | 328.00 |
+| 599 | Self-powered all-terrain crane with 5 axles | Any RUC weight | 288.00 |
+| 699 | Self-powered all-terrain crane with 6 axles | Any RUC weight | 288.00 |
+| 799 | Self-powered all-terrain crane with 7 axles | Any RUC weight | 288.00 |
+
+<a id="DLM6465741"></a>
+
+## Schedule 3 Rates of road user charges for distance licence for unpowered RUC vehicles
+
+[r 4(3)](#DLM6465735)
+
+| **RUC vehicle type number** | **Description of RUC vehicle** |  | **RUC weight band** |  | **Rates**<br> **($ per**<br> **1 000 km, including GST)** |
+| --- | --- | --- | --- | --- | --- |
+| 24 | Unpowered vehicle with 1 axle |  | Any RUC weight |  | 114 |
+| 29 | Unpowered vehicle with 2 twin-tyred, or single large-tyred, close axles (except type 929 RUC vehicle) |  | RUC weight of not more than 10 000 kg |  | 37 |
+|  |  | RUC weight of more than 10 000 kg |  | 125 |  |
+| 30 | Unpowered vehicle with 2 twin-tyred spaced axles |  | RUC weight of not more than 10 000 kg |  | 37 |
+|  |  | RUC weight of more than 10 000 kg |  | 211 |  |
+| 28 | Unpowered vehicle with 2 axles (except type 29, 30, or 929 RUC vehicle) |  | RUC weight of not more than 10 000 kg |  | 40 |
+|  |  | RUC weight of more than 10 000 kg |  | 257 |  |
+| 33 | Unpowered vehicle with 3 twin-tyred, or single large-tyred, close axles (except type 939 RUC vehicle) |  | Any RUC weight |  | 168 |
+| 37 | Unpowered vehicle with 3 axles (except type 33 or type 939 RUC vehicle) |  | RUC weight of not more than 10 000 kg |  | 37 |
+|  |  | RUC weight of more than 10 000 kg |  | 287 |  |
+| 43 | Unpowered vehicle with 4 axles |  | Any RUC weight |  | 215 |
+| 951 | Unpowered vehicle with 5 or more axles |  | Any RUC weight |  | 161 |
+| 929 | Leading trailer with 2 twin-tyred, or single large-tyred, close axles |  | Any RUC weight |  | 91 |
+| 939 | Leading trailer with 3 twin-tyred, or single large-tyred, close axles |  | Any RUC weight |  | 61 |
+
+<a id="DLM6465742"></a>
+
+## Schedule 4 Rates of road user charges for distance licence for type H vehicles
+
+[r 4(4)](#DLM6465735)
+
+| **Type H vehicle number** | **Description of RUC vehicle** | **Rates**<br> **($ per**<br> **1 000 km, including GST)** |
+| --- | --- | --- |
+| H01 | Overweight powered passenger service vehicle with 3 axles, with a permit weight of not more than 25 tonnes | 488.00 |
+| H61 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 33 RUC vehicle with a permit weight of not more than 42 000 kg | 598.00 |
+| H62 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 33 RUC vehicle with a permit weight of not more than 44 000 kg | 723.00 |
+| H71 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 43 RUC vehicle with a permit weight of not more than 48 000 kg | 594.00 |
+| H73 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 43 RUC vehicle with a permit weight of not more than 50 000 kg | 641.00 |
+| H74 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 43 RUC vehicle with a permit weight of not more than 53 000 kg | 845.00 |
+| H77 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 33 RUC vehicle with a permit weight of more than 44 000 kg but not more than 48 000 kg | 641.00 |
+| H81 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 43 RUC vehicle with a permit weight of not more than 48 000 kg | 410.00 |
+| H82 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 43 RUC vehicle with a permit weight of more than 48 000 kg but not more than 53 000 kg | 593.00 |
+| H83 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 43 RUC vehicle with a permit weight of more than 53 000 kg but not more than 58 000 kg | 850.00 |
+| H84 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 939 RUC vehicle and a type 29 RUC vehicle with a permit weight of not more than 48 000 kg | 425.00 |
+| H85 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 939 RUC vehicle and a type 29 RUC vehicle with a permit weight of more than 48 000 kg but not more than 53 000 kg | 597.00 |
+| H75 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 951 RUC vehicle with a permit weight of not more than 48 000 kg | 451.00 |
+| H76 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 951 RUC vehicle with a permit weight of more than 48 000 kg but not more than 53 000 kg | 623.00 |
+| H91 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 19 RUC vehicle towing a type 43 RUC vehicle with a permit weight of not more than 50 000 kg | 321.00 |
+| H92 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 19 RUC vehicle towing a type 43 RUC vehicle with a permit weight of more than 50 000 kg but not more than 54 000 kg | 424.00 |
+| H93 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 19 RUC vehicle towing a type 43 RUC vehicle with a permit weight of more than 54 000 kg but not more than 58 000 kg | 570.00 |
+| H94 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 951 RUC vehicle with a permit weight of not more than 50 000 kg | 361.00 |
+| H95 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 951 RUC vehicle with a permit weight of more than 50 000 kg but not more than 54 000 kg | 474.00 |
+| H96 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 951 RUC vehicle with a permit weight of more than 54 000 kg but not more than 58 000 kg | 620.00 |
+| H97 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 33 RUC vehicle and a type 939 RUC vehicle with a permit weight of not more than 50 000 kg | 284.00 |
+| H98 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 33 RUC vehicle and a type 939 RUC vehicle with a permit weight of more than 50 000 kg but not more than 54 000 kg | 408.00 |
+| H99 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 33 RUC vehicle and a type 939 RUC vehicle with a permit weight of more than 54 000 kg but not more than 58 000 kg | 554.00 |
+| H30 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 929 RUC vehicle and a type 33 RUC vehicle with a permit weight of not more than 50 000 kg | 259.00 |
+| H31 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 929 RUC vehicle and a type 33 RUC vehicle with a permit weight of more than 50 000 kg but not more than 54 000 kg | 383.00 |
+| H32 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 929 RUC vehicle and a type 33 RUC vehicle with a permit weight of more than 54 000 kg but not more than 58 000 kg | 529.00 |
+| H33 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 939 RUC vehicle and a type 29 RUC vehicle with a permit weight of not more than 50 000 kg | 324.00 |
+| H34 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 939 RUC vehicle and a type 29 RUC vehicle with a permit weight of more than 50 000 kg but not more than 54 000 kg | 448.00 |
+| H35 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 939 RUC vehicle and a type 29 RUC vehicle with a permit weight of more than 54 000 kg but not more than 58 000 kg | 594.00 |
+| H11 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 939 RUC vehicle and a type 33 RUC vehicle with a permit weight of not more than 55 000 kg | 321.00 |
+| H12 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 939 RUC vehicle and a type 33 RUC vehicle with a permit weight of more than 55 000 kg but not more than 60 000 kg | 474.00 |
+| H14 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 43 RUC vehicle and a type 33 RUC vehicle with a permit weight of not more than 55 000 kg | 179.00 |
+| H15 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 43 RUC vehicle and a type 33 RUC vehicle with a permit weight of more than 55 000 kg but not more than 60 000 kg | 332.00 |
+| H36 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 19 RUC vehicle towing a type 951 RUC vehicle with a permit weight of not more than 55 000 kg | 387.00 |
+| H37 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 19 RUC vehicle towing a type 951 RUC vehicle with a permit weight of more than 55 000 kg but not more than 60 000 kg | 540.00 |
+| H38 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 19 RUC vehicle towing a type 951 RUC vehicle with a permit weight of more than 60 000 kg but not more than 63 000 kg | 653.00 |
+| H17 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 43 RUC vehicle and a type 33 RUC vehicle with a permit weight of not more than 55 000 kg | 105.00 |
+| H18 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 43 RUC vehicle and a type 33 RUC vehicle with a permit weight of more than 55 000 kg but not more than 60 000 kg | 211.00 |
+| H19 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 43 RUC vehicle and a type 33 RUC vehicle with a permit weight of more than 60 000 kg but not more than 63 000 kg | 286.00 |
+
+<a id="DLM6465743"></a>
+
+## Schedule 5 Rates of road user charges for additional licence for powered RUC vehicles (except all-terrain cranes)
+
+[r 4(5)](#DLM6465735)
+
+| **Additional weight to be carried (kg)**<br>**Type 1** | **Rates of road user charges ($ per km, including GST)**<br>**Type 2** | **Type 6** | **Type 14** | **Type 19** |  |
+| --- | --- | --- | --- | --- | --- |
+| 1 000 | 0.50 | 0.75 | 0.46 | 0.66 | 0.43 |
+| 2 000 | 0.75 | 1.00 | 0.61 | 0.81 | 0.51 |
+| 3 000 | 1.05 | 1.30 | 0.78 | 0.97 | 0.62 |
+| 4 000 | 1.41 | 1.66 | 0.96 | 1.14 | 0.72 |
+| 5 000 | 1.85 | 2.08 | 1.18 | 1.34 | 0.84 |
+| 6 000 | 2.37 | 2.56 | 1.41 | 1.55 | 0.97 |
+| 7 000 | 2.99 | 3.12 | 1.67 | 1.80 | 1.11 |
+| 8 000 | 3.72 | 3.76 | 1.96 | 2.05 | 1.26 |
+| 9 000 | 4.56 | 4.49 | 2.30 | 2.33 | 1.43 |
+| 10 000 | 5.52 | 5.32 | 2.66 | 2.65 | 1.61 |
+| 11 000 | 6.64 | 6.26 | 3.06 | 2.97 | 1.80 |
+| 12 000 | 7.90 | 7.30 | 3.49 | 3.34 | 2.01 |
+| 13 000 | 9.32 | 8.47 | 3.97 | 3.73 | 2.23 |
+| 14 000 | 10.94 | 9.78 | 4.48 | 4.15 | 2.47 |
+| 15 000 | 12.76 | 11.21 | 5.05 | 4.61 | 2.72 |
+| 16 000 | 14.77 | 12.81 | 5.67 | 5.09 | 2.99 |
+| 17 000 | 17.03 | 14.56 | 6.34 | 5.63 | 3.29 |
+| 18 000 | 19.53 | 16.50 | 7.07 | 6.18 | 3.59 |
+| 19 000 | 22.29 | 18.61 | 7.84 | 6.79 | 3.93 |
+| 20 000 | 25.34 | 20.92 | 8.68 | 7.43 | 4.28 |
+| Each 1 000 kg more than 20 000 kg | 3.34 | 2.51 | 0.91 | 0.69 | 0.37 |
+
+<a id="DLM6465744"></a>
+
+## Schedule 6 Rates of road user charges for additional licence for all-terrain cranes
+
+[r 4(6)](#DLM6465735)
+
+| **Additional weight** <br>**to be carried (kg)**<br>**Type 299** | **Rates of road user charges ($ per km, including GST)**<br>**Type 399** | **Type 499** | **Type 599** | **Type 699** | **Type 799** |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 000 | 0.17 | 0.20 | 0.36 | 0.54 | 0.76 | 0.89 |
+| 2 000 | 0.27 | 0.28 | 0.45 | 0.62 | 0.84 | 0.98 |
+| 3 000 | 0.39 | 0.39 | 0.55 | 0.71 | 0.93 | 1.07 |
+| 4 000 | 0.54 | 0.50 | 0.64 | 0.81 | 1.04 | 1.17 |
+| 5 000 | 0.70 | 0.64 | 0.76 | 0.91 | 1.14 | 1.26 |
+| 6 000 | 0.89 | 0.79 | 0.88 | 1.03 | 1.26 | 1.38 |
+| 7 000 | 1.12 | 0.95 | 1.02 | 1.16 | 1.38 | 1.48 |
+| 8 000 | 1.39 | 1.13 | 1.17 | 1.28 | 1.50 | 1.60 |
+| 9 000 | 1.69 | 1.33 | 1.33 | 1.42 | 1.64 | 1.72 |
+| 10 000 | 2.03 | 1.55 | 1.50 | 1.58 | 1.77 | 1.86 |
+| 11 000 | 2.42 | 1.80 | 1.69 | 1.73 | 1.93 | 2.00 |
+| 12 000 | 2.86 | 2.07 | 1.90 | 1.90 | 2.09 | 2.14 |
+| 13 000 | 3.34 | 2.36 | 2.12 | 2.08 | 2.26 | 2.29 |
+| 14 000 | 3.90 | 2.68 | 2.35 | 2.28 | 2.44 | 2.45 |
+| 15 000 | 4.50 | 3.03 | 2.60 | 2.48 | 2.61 | 2.61 |
+| 16 000 | 5.18 | 3.41 | 2.88 | 2.70 | 2.81 | 2.78 |
+| 17 000 | 5.92 | 3.82 | 3.17 | 2.93 | 3.02 | 2.97 |
+| 18 000 | 6.74 | 4.26 | 3.48 | 3.17 | 3.23 | 3.16 |
+| 19 000 | 7.64 | 4.75 | 3.81 | 3.43 | 3.47 | 3.36 |
+| 20 000 | 8.63 | 5.26 | 4.17 | 3.71 | 3.71 | 3.56 |
+| Each 1 000 kg more than 20 000 kg | 1.08 | 0.57 | 0.37 | 0.28 | 0.25 | 0.22 |
+
+<a id="DLM6465745"></a>
+
+## Schedule 7 Rates of road user charges for additional weight carried by combination vehicles (except all-terrain cranes) operating under additional licence
+
+[r 4(7)](#DLM6465735)
+
+| **Additional weight** <br>**to be carried (kg)**<br>**5 axle combination** | **Rates of road user charges ($ per km, including GST)** | **6 axle combination** |  | **7 axle combination** |  | **8 axle combination** |  | **9 axle combination** |  | **10 axle combination** |  | **11 axle combination** |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 000 | 1.06 |  | 0.59 |  | 0.39 |  | 0.33 |  | 0.02 |  | 0.03 |  | 0.04 |
+| 2 000 | 1.06 |  | 0.59 |  | 0.39 |  | 0.33 |  | 0.02 |  | 0.03 |  | 0.04 |
+| 3 000 | 1.06 |  | 0.59 |  | 0.39 |  | 0.33 |  | 0.02 |  | 0.03 |  | 0.04 |
+| 4 000 | 1.58 |  | 0.80 |  | 0.64 |  | 0.33 |  | 0.02 |  | 0.03 |  | 0.04 |
+| 5 000 | 1.58 |  | 0.80 |  | 0.64 |  | 0.71 |  | 0.02 |  | 0.03 |  | 0.04 |
+| 6 000 | 1.58 |  | 1.17 |  | 0.64 |  | 0.71 |  | 0.02 |  | 0.03 |  | 0.04 |
+| 7 000 | 1.97 |  | 1.17 |  | 0.64 |  | 0.71 |  | 0.20 |  | 0.03 |  | 0.04 |
+| 8 000 | 1.97 |  | 1.17 |  | 0.96 |  | 0.71 |  | 0.20 |  | 0.03 |  | 0.04 |
+| 9 000 | 2.45 |  | 1.17 |  | 0.96 |  | 0.71 |  | 0.20 |  | 0.03 |  | 0.04 |
+| 10 000 | 2.70 |  | 1.62 |  | 1.33 |  | 1.22 |  | 0.20 |  | 0.03 |  | 0.04 |
+| 11 000 | 2.98 |  | 1.79 |  | 1.33 |  | 1.22 |  | 0.43 |  | 0.03 |  | 0.04 |
+| 12 000 | 3.27 |  | 1.97 |  | 1.33 |  | 1.22 |  | 0.43 |  | 0.29 |  | 0.04 |
+| 13 000 | 3.58 |  | 2.16 |  | 1.62 |  | 1.22 |  | 0.43 |  | 0.29 |  | 0.04 |
+| 14 000 | 3.91 |  | 2.36 |  | 1.78 |  | 1.22 |  | 0.43 |  | 0.29 |  | 0.04 |
+| 15 000 | 4.27 |  | 2.58 |  | 1.94 |  | 1.60 |  | 0.63 |  | 0.29 |  | 0.04 |
+| 16 000 | 4.64 |  | 2.81 |  | 2.11 |  | 1.73 |  | 0.71 |  | 0.29 |  | 0.04 |
+| 17 000 | 5.04 |  | 3.04 |  | 2.30 |  | 1.88 |  | 0.79 |  | 0.49 |  | 0.17 |
+| 18 000 | 5.45 |  | 3.30 |  | 2.49 |  | 2.03 |  | 0.87 |  | 0.49 |  | 0.17 |
+| 19 000 | 5.89 |  | 3.56 |  | 2.69 |  | 2.19 |  | 0.96 |  | 0.49 |  | 0.17 |
+| 20 000 | 6.36 |  | 3.84 |  | 2.91 |  | 2.36 |  | 1.05 |  | 0.57 |  | 0.21 |
+| Each 1 000 kg more than 20 000 kg | 0.49 |  | 0.29 |  | 0.22 |  | 0.18 |  | 0.10 |  | 0.07 |  | 0.05 |
+
+Michael Webster,<br>Clerk of the Executive Council.
+
+<a id="DLM6465747"></a>
+
+## Explanatory note
+
+*This note is not part of the regulations, but is intended to indicate their general effect.*
+
+These regulations, which come into force on 1 July 2015, prescribe the rates of road user charges payable under the [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3394800) (the **Act**) for—
+
+- distance licences for RUC vehicles; and
+- additional weight carried by combination vehicles operating under an additional licence.
+
+These regulations revoke and replace the [Road User Charges (Rates) Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/146-road-user-charges-rates-regulations-2014.md). The rates prescribed in these regulations have the following effect:
+
+- the RUC rates for standard distance licences are variously increased by between 4% and 10%:
+- the RUC rates for distance licences for towing vehicles in specified combinations are variously increased by 4% to 6%:
+- the RUC rates for type H vehicles are unchanged, except in the case of types H91 and H94 for which the rates are increased by 4%:
+- the RUC rates for additional licences are increased by 5%.
+
+In addition, RUC rates are specified for 2 new type H vehicles (H77 and H01), and rates are no longer specified for 5 type H vehicles that are no longer needed (H72, H86, H87, H88, and H89).
+
+Under [section 85(4)(a)](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3395071) of the Act, the regulations will expire on the close of 31 December 2015 unless they are expressly confirmed by an Act of Parliament passed before that date.
+
+**Regulatory impact statement**
+
+The Ministry of Transport produced 2 regulatory impact statements on 30 April 2013 (entitled “Increases to petrol excise duty”) and on 23 April 2015 to help inform the decisions taken by the Government relating to the contents of this instrument.
+
+A copy of these regulatory impact statements can be found at—
+
+- http://www.transport.govt.nz/about/regulatory-impact-statementsbusiness-compliance-cost-statements-risbccs/
+- http://www.treasury.govt.nz/publications/informationreleases/ris
+
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+
+Date of notification in *Gazette*: 14 May 2015.
+
+These regulations are administered by the Ministry of Transport.
