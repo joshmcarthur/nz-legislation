@@ -1,0 +1,84 @@
+---
+title: "Dairy Industry (Fonterra Levy) Regulations 2015"
+work: "secondary-legislation/pco-drafted/2015/92"
+number: "LI 2015/92"
+made: "2015-05-11"
+gazetted: "2015-05-14"
+---
+
+<a id="DLM6465700"></a>
+
+# Dairy Industry (Fonterra Levy) Regulations 2015
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/92-dairy-industry-fonterra-levy-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/92-dairy-industry-fonterra-levy-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/92-dairy-industry-fonterra-levy-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/92/en/2015-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 11th day of May 2015
+
+Present:<br>The Right Hon John Key presiding in Council
+
+Pursuant to [section 134](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109541) of the Dairy Industry Restructuring Act 2001, His Excellency the Governor-General makes the following regulations, acting—
+
+- (a) on the advice and with the consent of the Executive Council; and
+- (b) on the recommendation of the Minister for Primary Industries made in accordance with [section 134](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109541) of that Act.
+
+**Regulations**
+
+<a id="DLM6465704"></a>
+
+#### 1 Title
+
+These regulations are the Dairy Industry (Fonterra Levy) Regulations 2015.
+
+<a id="DLM6465705"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 11 June 2015.
+
+<a id="DLM6465706"></a>
+
+#### 3 Levy
+
+The Fonterra Co-operative Group Limited must pay a levy of $815,259 to the Minister for the financial year beginning on 1 July 2014 and ending on 30 June 2015.
+
+<a id="DLM6465707"></a>
+
+#### 4 Levy exclusive of GST
+
+The amount of the levy in [regulation 3](#DLM6465706) is exclusive of goods and services tax.
+
+<a id="DLM6465708"></a>
+
+#### 5 Revocation
+
+The [Dairy Industry (Fonterra Levy) Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/155-dairy-industry-fonterra-levy-regulations-2014.md) (LI 2014/155) are revoked.
+
+2015-06-11
+
+[Dairy Industry (Fonterra Levy) Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/155-dairy-industry-fonterra-levy-regulations-2014.md)
+
+Michael Webster,<br>Clerk of the Executive Council.
+
+<a id="DLM6465710"></a>
+
+## Explanatory note
+
+*This note is not part of the regulations, but is intended to indicate their general effect.*
+
+These regulations, which come into force on 11 June 2015, require the Fonterra Co-operative Group Limited to pay a levy of $815,259 for the 2014/15 financial year.
+
+The levy has been calculated by deducting an over-recovery of $84,690 in the 2013/14 financial year from the estimated costs of $899,949 for the 2014/15 financial year.
+
+The purpose of the levy is to pay the Commerce Commission’s costs of making and enforcing determinations under the [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM106750), enforcing certain parts of that Act, and conducting reviews under [subpart 5A](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM4640149) of Part 2 of that Act.
+
+These regulations also revoke the [Dairy Industry (Fonterra Levy) Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/155-dairy-industry-fonterra-levy-regulations-2014.md), which are now spent.
+
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+
+Date of notification in *Gazette*: 14 May 2015.
+
+These regulations are administered by the Ministry for Primary Industries.
