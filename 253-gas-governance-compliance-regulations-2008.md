@@ -10,9 +10,9 @@ gazetted: "2008-08-14"
 
 # Gas Governance (Compliance) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/253/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/253/en/2015-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 14 May 2015
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -80,7 +80,7 @@ These regulations provide for the monitoring and enforcement of the following ga
 - (b) any day that Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, Christmas Day, Boxing Day, New Year's Day, the day after New Year's Day, and Waitangi Day are observed for statutory holiday purposes; and
 - (c) any other day which the industry body has determined not to be a business day as published by the industry body
 
-**Commission** means the Energy Commission to be established under [section 43ZZH](../../../act/public/1992/124-gas-act-1992.md#DLM286288) of the Act
+**Commission** means the Energy Commission to be established under [section 43ZZH](../../../act/public/1992/124-gas-act-1992.md#DLM3601804) of the Act
 
 **critical contingency operator** means the service provider appointed by the industry body under [regulation 6](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1681824) of the Gas Governance (Critical Contingency Management) Regulations 2008
 
@@ -296,9 +296,23 @@ These regulations are subject to [section 43Y](../../../act/public/1992/124-gas-
   - (i) the name of the notifying participant or other person that gave the breach notice; and
   - (ii) the rule allegedly breached; and
   - (iii) the alleged circumstances relating to the alleged breach; and
-  - (iv) the estimated date and time on which the alleged breach occurred.
+  - (iv) the estimated date and time on which the alleged breach occurred; and
+  - (v) the information specified in subclause (1A), if the rule allegedly breached is [regulation 55(1)](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683412) or [57](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683820) of the Gas Governance (Critical Contingency Management) Regulations 2008 and if the participant allegedly in breach is a consumer.
+
+(1A) If this subclause applies, the market administrator must also notify the participant that, if the Rulings Panel is to determine the alleged breach, the Rulings Panel may decide to take no action if it is satisfied that—
+
+- (a) the alleged breach was necessary to prevent or lessen a serious and imminent threat to the health and safety of any person; and
+- (b) the threat could not reasonably have been foreseen and mitigated by the participant so that the conduct that constituted the alleged breach could have been avoided.
 
 (2) The market administrator must use reasonable endeavours to give the acknowledgement and notice within 5 business days of receiving the breach notice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1)(b)(iv): amended, on 14 May 2015, by [regulation 4(1)](../2015/72-gas-governance-compliance-amendment-regulations-2015.md#DLM6410726) of the Gas Governance (Compliance) Amendment Regulations 2015 (LI 2015/72).
+- Regulation 12(1)(b)(v): inserted, on 14 May 2015, by [regulation 4(2)](../2015/72-gas-governance-compliance-amendment-regulations-2015.md#DLM6410726) of the Gas Governance (Compliance) Amendment Regulations 2015 (LI 2015/72).
+- Regulation 12(1A): inserted, on 14 May 2015, by [regulation 4(3)](../2015/72-gas-governance-compliance-amendment-regulations-2015.md#DLM6410726) of the Gas Governance (Compliance) Amendment Regulations 2015 (LI 2015/72).
+
+</details>
 
 <a id="DLM1452953"></a>
 
@@ -458,12 +472,15 @@ In the absence of proof to the contrary, notices are taken to be given,—
 - (n) whether the complexity of the facts warrant investigation:
 - (o) any other factors that the market administrator considers relevant.
 
+(1A) However, the market administrator must not take into account any claim by the participant allegedly in breach that the alleged breach was necessary to prevent or lessen a serious and imminent threat to the health and safety of any person.
+
 (2) The market administrator may publish guidelines to illustrate how it is weighting and applying these factors.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 19(1)(ha): inserted, on 4 December 2008, by [regulation 8](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706417) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
 - Regulation 19(1)(k): amended, on 1 March 2014, by [regulation 11](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795776) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 19(1A): inserted, on 14 May 2015, by [regulation 5](../2015/72-gas-governance-compliance-amendment-regulations-2015.md#DLM6410727) of the Gas Governance (Compliance) Amendment Regulations 2015 (LI 2015/72).
 
 </details>
 
@@ -789,12 +806,20 @@ If the Rulings Panel rejects a settlement under [regulation 34(3)](#DLM1452979),
 - (b) the participant allegedly in breach; and
 - (c) the estimated date and time the breach allegedly occurred; and
 - (d) the relevant issues raised by the participant allegedly in breach in response to the allegations of breach; and
+- (da) the information specified in subclause (3A), if the rule allegedly breached is [regulation 55(1)](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683412) or [57](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683820) of the Gas Governance (Critical Contingency Management) Regulations 2008 and if the participant allegedly in breach is a consumer; and
 - (e) the comments made to the investigator by any other person in response to the relevant issues raised by the participant allegedly in breach; and
 - (f) any additional information that the investigator considers relevant to the decision of the Panel as to how the matter may be dealt with by the Panel; and
 - (g) the investigator's assessment of the impact on the other participants of the conduct alleged to constitute the breach; and
 - (h) the investigator's assessment of the likelihood of the alleged breach recurring; and
 - (i) details of any similar situations previously dealt with by the Panel, including any settlement approved by the Panel under [regulation 34(3)](#DLM1452979) in response to those situations (if known by the investigator); and
 - (j) a copy of all correspondence with the investigator or market administrator relating to the alleged breach.
+
+(3A) If this subclause applies, the report must also include the following information:
+
+- (a) the details of any claim by the participant that the alleged breach was necessary to prevent or lessen a serious and imminent threat to the health and safety of any person; and
+- (b) if the participant makes a claim described in paragraph (a), the investigator’s assessment of—
+  - (i) whether the alleged breach was necessary to prevent or lessen a serious and imminent threat to the health and safety of any person; and
+  - (ii) whether the threat could reasonably have been foreseen and mitigated by the participant so that the conduct that constituted the alleged breach could have been avoided.
 
 (4) The investigator must use reasonable endeavours to give the report to the Panel within 5 business days of—
 
@@ -810,6 +835,8 @@ If the Rulings Panel rejects a settlement under [regulation 34(3)](#DLM1452979),
 
 <details><summary>Amendment history</summary>
 
+- Regulation 38(3)(da): inserted, on 14 May 2015, by [regulation 6(1)](../2015/72-gas-governance-compliance-amendment-regulations-2015.md#DLM6410728) of the Gas Governance (Compliance) Amendment Regulations 2015 (LI 2015/72).
+- Regulation 38(3A): inserted, on 14 May 2015, by [regulation 6(2)](../2015/72-gas-governance-compliance-amendment-regulations-2015.md#DLM6410728) of the Gas Governance (Compliance) Amendment Regulations 2015 (LI 2015/72).
 - Regulation 38(5)(c): replaced, on 1 March 2014, by [regulation 21](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795789) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
 - Regulation 38(5)(d): inserted, on 1 March 2014, by [regulation 21](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795789) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
 
@@ -1023,7 +1050,21 @@ If the Rulings Panel considers that the subject matter of a hearing involves a s
 
 #### 50 Rulings Panel may make certain orders
 
-[Section 43X(1)](../../../act/public/1992/124-gas-act-1992.md#DLM285998) of the Act provides for requirements and orders that can be made by the Rulings Panel.
+(1) [Section 43X(1)](../../../act/public/1992/124-gas-act-1992.md#DLM285998) of the Act provides for requirements and orders that can be made by the Rulings Panel.
+
+(2) If the Rulings Panel is determining an alleged breach of [regulation 55(1)](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683412) or [57](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683820) of the Gas Governance (Critical Contingency Management) Regulations 2008 by a participant that is a consumer, the Rulings Panel may decide to take no action if the Rulings Panel is satisfied that—
+
+- (a) the alleged breach was necessary to prevent or lessen a serious and imminent threat to the health and safety of any person; and
+- (b) the threat could not reasonably have been foreseen and mitigated by the participant so that the conduct that constituted the alleged breach could have been avoided.
+
+(3) Subclause (2) does not limit the general discretion of the Rulings Panel under [section 43X(1)](../../../act/public/1992/124-gas-act-1992.md#DLM285998) of the Act to decide whether to take action, or what action to take, in respect of any alleged breach.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 50(2): inserted, on 14 May 2015, by [regulation 7](../2015/72-gas-governance-compliance-amendment-regulations-2015.md#DLM6410729) of the Gas Governance (Compliance) Amendment Regulations 2015 (LI 2015/72).
+- Regulation 50(3): inserted, on 14 May 2015, by [regulation 7](../2015/72-gas-governance-compliance-amendment-regulations-2015.md#DLM6410729) of the Gas Governance (Compliance) Amendment Regulations 2015 (LI 2015/72).
+
+</details>
 
 <a id="DLM1452999"></a>
 
@@ -1547,6 +1588,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Gas Governance (Compliance) Amendment Regulations 2015](../2015/72-gas-governance-compliance-amendment-regulations-2015.md#DLM6410718) (LI 2015/72)
 
 [Gas Governance (Compliance) Amendment Regulations 2013](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795752) (SR 2013/495)
 
