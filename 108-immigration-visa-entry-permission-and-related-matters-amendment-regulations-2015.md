@@ -10,7 +10,7 @@ gazetted: "2015-05-28"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/108/en/2015-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/108/en/2015-05-25B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -34,7 +34,7 @@ These regulations are the Immigration (Visa, Entry Permission, and Related Matte
 
 #### 2 Commencement
 
-(1) [Regulation 5(2) and (3)](#DLM6480501) comes into force on 12 June 2015.
+(1) [Regulation 5(1), (2), and (3)](#DLM6480501) come into force on 12 June 2015.
 
 (2) The rest of these regulations come into force on 1 July 2015.
 
@@ -48,7 +48,7 @@ These regulations amend the [Immigration (Visa, Entry Permission, and Related Ma
 
 [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md#DLM3148100)
 
-Regulation 5(2) and (3) only come into force on 12 June 2015
+Regulation 5(1),(2), and (3) only come into force on 12 June 2015
 
 2015-07-01
 
@@ -105,7 +105,7 @@ Michael Webster,<br>Clerk of the Executive Council.
 
 *This note is not part of the regulations, but is intended to indicate their general effect.*
 
-These regulations, which come into force on 1 July 2015 (apart from [regulation 5(2) and (3)](#DLM6480501), which comes into force on 12 June 2015), amend the [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md#DLM3148100) (the **principal regulations**). The amendments allow labour hire companies to apply for accreditation ($1,700 for an initial application and $480 for each subsequent renewal application) and reconsideration of an application for accreditation ($185). The amendments also adjust several work visa items in [Schedule 4](../2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md#DLM3463818) of the principal regulations to account for the introduction of electronic applications for those work visas (the fees are the same as for paper applications).
+These regulations, which come into force on 1 July 2015 (apart from [regulation 5(1), (2), and (3)](#DLM6480501), which come into force on 12 June 2015), amend the [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md#DLM3148100) (the **principal regulations**). The amendments allow labour hire companies to apply for accreditation ($1,700 for an initial application and $480 for each subsequent renewal application) and reconsideration of an application for accreditation ($185). The amendments also adjust several work visa items in [Schedule 4](../2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md#DLM3463818) of the principal regulations to account for the introduction of electronic applications for those work visas (the fees are the same as for paper applications).
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
