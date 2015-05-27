@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2015-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2015
+**Version as at:** 27 May 2015
 
 **Assent:** 6 September 2006
 
@@ -261,7 +261,7 @@ This Act is the KiwiSaver Act 2006.
 
 **register of managed investment schemes** means the register of managed investment schemes kept under [Schedule 2](../2013/69-financial-markets-conduct-act-2013.md#DLM4092497) of the Financial Markets Conduct Act 2013
 
-**remittance certificate**means a PAYE payment form as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+**remittance certificate** means a PAYE payment form as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **restricted scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
@@ -1627,7 +1627,7 @@ This subpart applies when, because of a mistake,—
 (5) When the Commissioner has paid the refund amount, the amount of member’s accumulation for the person previously paid to the Commissioner (the **accumulation money**), and the contributions held by the Commissioner in respect of the person in the holding account described in [section 72](#DLM379049) including interest under [section 84](#DLM379063) (the **holding account money**) are treated in the following ways:
 
 - (a) the accumulation money and the holding account money are public money, and are not trust money for the purposes of [sections 66 to 68](../1989/44-public-finance-act-1989.md#DLM162982) of the Public Finance Act 1989:
-- (b) [subpart 2](#DLM379047)of Part 3 does not apply to the accumulation money and holding account money, and the Commissioner must pay the money into the Crown Bank account.
+- (b) [subpart 2](#DLM379047) of Part 3 does not apply to the accumulation money and holding account money, and the Commissioner must pay the money into the Crown Bank account.
 
 <details><summary>Amendment history</summary>
 
@@ -5452,37 +5452,39 @@ Despite anything in any other Act, nothing prevents the Commissioner or any offi
 
 #### 226 Crown contribution: kick-start contributions
 
-(1) The Crown must pay 1 contribution to the first KiwiSaver scheme of which a person (**A**) is a member before they reach the New Zealand superannuation qualification age.
+(1) *\[Repealed\]*
 
 (1A) The contribution must be paid as soon as practicable after the date provided by subsection (1B) or (1C).
 
-(1B) Unless subsection (1C) applies, the date for the purposes of subsection (1A) is the last day of the 3-month period that starts on the earliest of the following dates:
+(1B) Unless subsection (1C) applies, the date for the purposes of subsection (1A) is the last day of the 3-month period that starts on either the date under paragraph (a) or the date under paragraph (b)—
 
-- (a) the date on which the Commissioner receives the first contribution in respect of a person, if the person is one to whom [subpart 1](#DLM379030) of Part 3 applies:
-- (b) the date that the Commissioner is given notice or otherwise knows that the person is a member of the KiwiSaver scheme:
+- (a) the date under this paragraph is the earlier of––
+  - (i) the date, decided by the Commissioner, when the Commissioner receives the first contribution in respect of A, if A is a person to whom [subpart 1](#DLM379030) of Part 3 applies:
+  - (ii) the date that the Commissioner is given notice or otherwise knows that A is a member of the KiwiSaver scheme:
+- (b) the date under this paragraph is the date, decided by the Commissioner, when A is first a member or must first become a member as provided by [section 15(1)(b)](#DLM378846) or [36(1)(b)](#DLM378875).
 
-(1C) If A has transferred to their first KiwiSaver scheme from a complying superannuation fund, and A was a member of the complying superannuation fund for more than 3 months before transferring, the date for the purposes of subsection (1A) is the day on which the Commissioner is given notice that the person has transferred.
+(1C) If A has transferred to their first KiwiSaver scheme from a complying superannuation fund, and A was a member of the complying superannuation fund for more than 3 months before transferring, the date for the purposes of subsection (1A) is the day on which the Commissioner is given notice that A has transferred or the day, decided by the Commissioner, that A has transferred.
 
 (2) The provider must use the contribution allocation for A to credit the contribution across the investment products of the KiwiSaver scheme to which A has subscribed or been allocated.
 
 (2B) The contribution must vest in A immediately after it is paid to the provider, despite any provision to the contrary.
 
-(3) The amount of the contribution that must be paid by the Crown is $1,000 or such other amount as may be prescribed by the Governor-General by Order in Council.
+(3) *\[Repealed\]*
 
-(4) If A ceases being a member of the first KiwiSaver scheme of which they are a member because the Commissioner accepts an opt-out notice outside the time limit in [section 16](#DLM378847) or because A's enrolment is invalid, and the amount of the contribution under this section was never paid, then the next KiwiSaver scheme of which A is a member is treated as their first one, for the purposes of this section and entitlement to the contribution.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 226 heading: amended, on 2 November 2012, by [section 236](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986039) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 226(1): substituted (with effect on 1 July 2007), on 19 December 2007, by [section 98(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 226(1): amended, on 21 December 2010, by [section 179](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353330) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 226(1): amended (with effect on 1 July 2007), on 6 October 2009, by [section 731(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401736) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 226(1): repealed (with effect at 2 pm on 21 May 2015), on 27 May 2015, by [section 5](../2015/55-kiwisaver-budget-measures-act-2015.md#DLM6481411) of the KiwiSaver Budget Measures Act 2015 (2015 No 55).
 - Section 226(1A): inserted (with effect on 1 July 2007), on 19 December 2007, by [section 98(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 226(1B): inserted (with effect on 1 July 2007), on 19 December 2007, by [section 98(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(1B): replaced (with effect on 1 May 2015), on 27 May 2015, by [section 4(2)](../2015/55-kiwisaver-budget-measures-act-2015.md#DLM6481410) of the KiwiSaver Budget Measures Act 2015 (2015 No 55).
 - Section 226(1C): inserted, on 19 December 2007, by [section 98(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(1C): amended (with effect on 1 May 2015), on 27 May 2015, by [section 4(3)](../2015/55-kiwisaver-budget-measures-act-2015.md#DLM6481410) of the KiwiSaver Budget Measures Act 2015 (2015 No 55).
 - Section 226(2): amended (with effect on 1 July 2007), on 19 December 2007, by [section 98(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 226(2B): inserted, on 19 December 2007, by [section 98(4)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 226(4): substituted (with effect on 1 July 2007), on 6 October 2009, by [section 731(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401736) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 226(3): repealed (with effect at 2 pm on 21 May 2015), on 27 May 2015, by [section 5](../2015/55-kiwisaver-budget-measures-act-2015.md#DLM6481411) of the KiwiSaver Budget Measures Act 2015 (2015 No 55).
+- Section 226(4): repealed (with effect at 2 pm on 21 May 2015), on 27 May 2015, by [section 5](../2015/55-kiwisaver-budget-measures-act-2015.md#DLM6481411) of the KiwiSaver Budget Measures Act 2015 (2015 No 55).
 
 </details>
 
@@ -5769,6 +5771,26 @@ Non-compliance with an enactment related to securities is ignored if the non-com
 <details><summary>Amendment history</summary>
 
 - Section 239: inserted, on 1 April 2015, by [section 7](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6407901) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+
+</details>
+
+<a id="DLM6490430"></a>
+
+#### 240 Protection from non-compliance: KiwiSaver Budget Measures Act 2015
+
+Non-compliance with either **financial markets legislation**, as defined in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013, or the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) is ignored if the non-compliance results from the enactment of the [KiwiSaver Budget Measures Act 2015](../2015/55-kiwisaver-budget-measures-act-2015.md#DLM6481402) and either the non-compliance does not continue on or after 22 July 2015 or the non-compliance––
+
+- (a) relates to a prospectus that is registered under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and,—
+  - (i) the prospectus is registered on or before 21 May 2015; and
+  - (ii) the issuer takes reasonable steps to ensure that copies of the prospectus that are distributed on or after 22 July 2015 by or on behalf of the issuer include or are accompanied by written notice of the effect of the enactment of the [KiwiSaver Budget Measures Act 2015](../2015/55-kiwisaver-budget-measures-act-2015.md#DLM6481402); or
+- (b) relates to an investment statement under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and,—
+  - (i) the investment statement is dated on or before 21 May 2015; and
+  - (ii) the issuer takes reasonable steps to ensure that copies of the investment statement that are distributed on or after 22 July 2015 by or on behalf of the issuer include or are accompanied by written notice of the effect of the enactment of the [KiwiSaver Budget Measures Act 2015](../2015/55-kiwisaver-budget-measures-act-2015.md#DLM6481402); or
+- (c) relates to a product disclosure statement under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) and the period of the non-compliance ends before 22 July 2015.
+
+<details><summary>Amendment history</summary>
+
+- Section 240: inserted (with effect at 2 pm on 21 May 2015), on 27 May 2015, by [section 6](../2015/55-kiwisaver-budget-measures-act-2015.md#DLM6481412) of the KiwiSaver Budget Measures Act 2015 (2015 No 55).
 
 </details>
 
@@ -6066,8 +6088,8 @@ A manager may reasonably require a member who applies to make a permitted withdr
 (1) This clause applies to a member if the member has not made a withdrawal under this clause before (whether or not from the member's current KiwiSaver scheme or from a KiwiSaver scheme to which the person previously belonged) and,––
 
 - (a) at least 3 years have expired after the Commissioner received the first contribution in respect of the person (whether or not a contribution in relation to the scheme of which the member is currently a member); or
-- (ab) the person has been a member of a complying superannuation fund for a period of 3 years or more; or
-- (b) the person has been a member of 1 or more KiwiSaver schemes for a period of 3 years or more.
+- (ab) *\[Repealed\]*
+- (b) the person has been a member of 1 or more KiwiSaver schemes or complying superannuation funds for a combined total period of 3 years or more.
 
 (2) Every amount of contribution that is deducted from salary or wages under this Act is treated, for the purpose of subclause (1)(a), as received by the Commissioner on the 15th day of the month in which the deduction is made.
 
@@ -6093,7 +6115,7 @@ A manager may reasonably require a member who applies to make a permitted withdr
 
 (4) A member may not make a withdrawal under this clause of more than an amount equal to the member's accumulation, at the time of the withdrawal, less the total of the following 2 amounts:
 
-- (a) the amount of the contribution made by the Crown under [section 226](#DLM379476) (disregarding any positive or negative returns for the purpose of calculating the amount of that contribution):
+- (a) $1,000:
 - (b) the amount that was transferred from an Australian complying superannuation scheme (disregarding any positive or negative returns for the purpose of calculating that amount).
 
 (5) If a person holds an estate in land in any of the following circumstances, that estate must be disregarded for the purposes of subclauses (3)(b)(ii) and (3B)(b)(ii):
@@ -6117,7 +6139,7 @@ A manager may reasonably require a member who applies to make a permitted withdr
 
 - (a) any withdrawal made under the relevant provision must be paid—
   - (i) first, from the member’s accumulation excluding the Crown contribution (disregarding any positive or negative returns for the purpose of calculating the amount of that contribution) paid in respect of the member; and
-  - (ii) second, from the Crown contribution excluding the amount described in subclause (4)(a); and
+  - (ii) second, from the Crown contribution (including any positive or negative returns for the purpose of calculating the amount of that contribution), less the amount paid under [section 226](#DLM379476); and
 - (b) any withdrawal made under the relevant provision must be paid to a practitioner (within the meaning of [section 6](1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006) acting on behalf of the member; and
 - (c) the manager may require from that practitioner, before payment of the withdrawal,—
   - (i) a copy of an agreement for the sale and purchase (the **agreement**) of the estate in land or of the interest in a dwellinghouse on Maori land, showing the member as purchaser; and
@@ -6130,17 +6152,19 @@ A manager may reasonably require a member who applies to make a permitted withdr
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 8(1): substituted, on 6 October 2009, by [section 733(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178980) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Schedule 1 clause 8(1)(ab): inserted, on 1 April 2015, by [section 8(1)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Schedule 1 clause 8(1)(ab): repealed (with effect on 1 April 2015), on 27 May 2015, by [section 4](../2015/53-kiwisaver-homestart-amendment-act-2015.md#DLM6485538) of the KiwiSaver (HomeStart) Amendment Act 2015 (2015 No 53).
+- Schedule 1 clause 8(1)(b): replaced (with effect on 1 April 2015), on 27 May 2015, by [section 4](../2015/53-kiwisaver-homestart-amendment-act-2015.md#DLM6485538) of the KiwiSaver (HomeStart) Amendment Act 2015 (2015 No 53).
 - Schedule 1 clause 8(3): amended, on 1 April 2015, by [section 8(2)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Schedule 1 clause 8(3B): inserted, on 1 April 2015, by [section 8(3)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Schedule 1 clause 8(4): replaced, on 1 July 2013, by [section 189(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546443) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Schedule 1 clause 8(4)(a): replaced, on 1 April 2015, by [section 8(4)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Schedule 1 clause 8(4)(a): replaced (with effect at 2 pm on 21 May 2015), on 27 May 2015, by [section 7(1)](../2015/55-kiwisaver-budget-measures-act-2015.md#DLM6481414) of the KiwiSaver Budget Measures Act 2015 (2015 No 55).
 - Schedule 1 clause 8(5): amended, on 1 April 2015, by [section 8(5)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Schedule 1 clause 8(5): amended (with effect on 1 July 2010), on 21 December 2010, by [section 180(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353331) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Schedule 1 clause 8(5)(ab): inserted (with effect on 1 July 2010), on 21 December 2010, by [section 180(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353331) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Schedule 1 clause 8(5)(ac): inserted, on 1 April 2015, by [section 8(6)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Schedule 1 clause 8(6): replaced, on 1 April 2015, by [section 8(7)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Schedule 1 clause 8(7): replaced, on 1 April 2015, by [section 8(7)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Schedule 1 clause 8(7)(a)(ii): replaced (with effect at 2 pm on 21 May 2015), on 27 May 2015, by [section 7(2)](../2015/55-kiwisaver-budget-measures-act-2015.md#DLM6481414) of the KiwiSaver Budget Measures Act 2015 (2015 No 55).
 - Schedule 1 clause 8(8): amended, on 1 April 2008, by [section 102(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -6599,6 +6623,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[KiwiSaver Budget Measures Act 2015](../2015/55-kiwisaver-budget-measures-act-2015.md#DLM6481402) (2015 No 55)
+
+[KiwiSaver (HomeStart) Amendment Act 2015](../2015/53-kiwisaver-homestart-amendment-act-2015.md#DLM6485530) (2015 No 53)
 
 Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40): [sections 4–9](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320710)
 
