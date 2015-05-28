@@ -9,9 +9,9 @@ assent: "2001-12-19"
 
 # Telecommunications Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2014-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2015-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 May 2014
+**Version as at:** 28 May 2015
 
 **Assent:** 19 December 2001
 
@@ -3175,17 +3175,17 @@ The purpose of this subpart is to ensure that––
 
 (4) For the purposes of subsection (3)(b), the amount paid for the acquisition is calculated using the following formula:
 
-|  |  |  |
-| --- | --- | --- |
-| pre-calculation amount paid | × | Chorus mv |
-| combined mv |  |  |
+|  |  |
+| --- | --- |
+| pre-calculation amount paid | × Chorus mv |
+| combined mv |  |
 
 (5) For the purposes of subsection (3)(c), the amount paid for the acquisition is calculated using the following formula:
 
-|  |  |  |
-| --- | --- | --- |
-| pre-calculation amount paid | × | Telecom mv |
-| combined mv |  |  |
+|  |  |
+| --- | --- |
+| pre-calculation amount paid | × Telecom mv |
+| combined mv |  |
 
 (6) In the formulas in subsections (4) and (5),––
 
@@ -3947,10 +3947,10 @@ Not later than 60 working days before the end of each financial year (**financia
 - (a) the amount of each liable person's qualified revenue; and
 - (b) the amount of the telecommunications development levy payable by each liable person for the financial year, calculated in accordance with the following formula:
 
-  |  |  |  |  |
-  | --- | --- | --- | --- |
-  |  | a | × | c |
-  | b |  |  |  |
+  |  |  |
+  | --- | --- |
+  | a | × c |
+  | b |  |
 
   where—
 
@@ -4792,10 +4792,10 @@ For a determination made under this Part, the Commission—
 
 (4) In this section, **maximum telecommunications revenue threshold** means the amount calculated in accordance with the following formula:
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-|  | a | × | c |
-| b |  |  |  |
+|  |  |
+| --- | --- |
+| a | × c |
+| b |  |
 
 where—
 
@@ -7755,11 +7755,7 @@ The following standard access principles apply to designated access services and
 | *Access seeker:* | A service provider who seeks access to the service |
 | *Access principles:* | The standard access principles set out in [clause 5](#DLM127768) |
 | *Limits on access principles:* | The limits set out in [clause 6](#DLM127770) |
-| *Initial pricing principle:* | The wholesale price for the retail service is—<br>- (a) in the case of Telecom's price-capped residential access and calling service, the amount calculated using the following formula:<br>|  |
-  | --- |
-  | ![Image](103-telecommunications-act-2001/telecommunicationssch1pt2.jpg) |<br>where—<br>- (a) is the imputed retail price for the service. The imputed retail price must—<br>- (i) be based on the observed discount of the bundle relative to the total price of the services offered separately; and<br>- (ii) take into account any price difference that arises from the lower cost of providing the services as a bundle, the lower cost of quantity supply, any difference in the cost of providing the services between different markets, and from any other difference in cost<br>- (b) is a 2% discount<br>- (c) is the wholesale price<br>- (b) in the case of any other telecommunications service offered by Telecom in a bundle of retail services by means of its fixed telecommunications network, the amount calculated using the following formula:<br>|  |
-  | --- |
-  | ![Image](103-telecommunications-act-2001/telecommunicationssch1pt2.jpg) |<br>where—<br>- (a) is the imputed retail price for the service. The imputed retail price must—<br>- (i) be based on the observed discount of the bundle relative to the total price of the services offered separately; and<br>- (ii) take into account any price difference that arises from the lower cost of providing the services as a bundle, the lower cost of quantity supply, any difference in the cost of providing the services between different markets, and from any other difference in cost<br>- (b) is the discount (as a percentage) off the imputed retail price for the service. The discount must be benchmarked against discounts applied to comparable retail services in comparable countries that apply retail price minus avoided costs saved or equivalent pricing<br>- (c) is the wholesale price |
+| *Initial pricing principle:* | The wholesale price for the retail service is—<br>- (a) in the case of Telecom's price-capped residential access and calling service, the amount calculated using the following formula:<br>![formula](103-telecommunications-act-2001/telecommunicationssch1pt2.jpg)<br>where—<br>- (a) is the imputed retail price for the service. The imputed retail price must—<br>- (i) be based on the observed discount of the bundle relative to the total price of the services offered separately; and<br>- (ii) take into account any price difference that arises from the lower cost of providing the services as a bundle, the lower cost of quantity supply, any difference in the cost of providing the services between different markets, and from any other difference in cost<br>- (b) is a 2% discount<br>- (c) is the wholesale price<br>- (b) in the case of any other telecommunications service offered by Telecom in a bundle of retail services by means of its fixed telecommunications network, the amount calculated using the following formula:<br>![formula](103-telecommunications-act-2001/telecommunicationssch1pt2.jpg)<br>where—<br>- (a) is the imputed retail price for the service. The imputed retail price must—<br>- (i) be based on the observed discount of the bundle relative to the total price of the services offered separately; and<br>- (ii) take into account any price difference that arises from the lower cost of providing the services as a bundle, the lower cost of quantity supply, any difference in the cost of providing the services between different markets, and from any other difference in cost<br>- (b) is the discount (as a percentage) off the imputed retail price for the service. The discount must be benchmarked against discounts applied to comparable retail services in comparable countries that apply retail price minus avoided costs saved or equivalent pricing<br>- (c) is the wholesale price |
 | *Final pricing principle:* | The wholesale price for the retail service is the amount calculated using the following formula:<br>a − b = c<br>where—<br>*a* is the imputed retail price for the service. The imputed retail price must—<br>- (a) be based on the observed discount of the bundle relative to the total price of the services offered separately; and<br>- (b) take into account any price difference that arises from the lower cost of providing the services as a bundle, the lower cost of quantity supply, any difference in the cost of providing the services between different markets, and from any other difference in cost<br>*b* is the discount off the imputed retail price for the service. The discount must be determined by using,—<br>- (a) in the case of a non price-capped service offered by Telecom in markets in which Telecom faces limited, or is likely to face lessened, competition for that service, avoided costs saved pricing; or<br>- (b) in the case of Telecom's price-capped residential access and calling service in which Telecom faces limited, or is likely to face lessened, competition for that service, actual costs saved pricing<br>*c* is the wholesale price |
 | *Requirement referred to in [section 45](#DLM126411) for final pricing principle:* | Nil |
 | *Additional matters that must be considered regarding application of [section 18](#DLM125775):* | Nil |
@@ -7854,14 +7850,6 @@ The following standard access principles apply to designated access services and
 | *Requirement referred to in [section 45](#DLM126411) for final pricing principle:* | Nil |
 | *Additional matters that must be considered regarding the application of [section 18](#DLM125775):* | Nil |
 
-|  |
-| --- |
-| ![Image](103-telecommunications-act-2001/telecommunicationssch1pt2.jpg) |
-
-|  |
-| --- |
-| ![Image](103-telecommunications-act-2001/telecommunicationssch1pt2.jpg) |
-
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 2 subpart 1: amended, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 68](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629656) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
@@ -7886,23 +7874,17 @@ The following standard access principles apply to designated access services and
 | *Conditions:* | Nil |
 | *Access provider:* | Every person who operates—<br>- (a) a PSTN to which numbers have been allocated; and<br>- (b) a telephone service that relates to that number portability service |
 | *Access seeker:* | Any person who—<br>- (a) operates a PSTN to which numbers have been allocated; and<br>- (b) operates a telephone service that relates to that number portability service; and<br>- (c) seeks access to that number portability service |
-| **National toll-free telephone number portability service** |  |
-| *Description of service:* | A service that enables an end-user of a national toll-free telephone service to change providers of that service but to retain the same telephone number (including the same national toll-free access code) |
-| *Conditions:* | Nil |
-| *Access provider:* | Every person who operates—<br>- (a) a PSTN to which numbers have been allocated; and<br>- (b) a telephone service that relates to that number portability service |
-| *Access seeker:* | Any person who—<br>- (a) operates a PSTN to which numbers have been allocated; and<br>- (b) operates a telephone service that relates to that number portability service; and<br>- (c) seeks access to that number portability service |
-| **Telecom's fixed PSTN to mobile carrier pre-selection service** |  |
-| *Description of service:* | A service that enables an end-user who makes a telephone call originating on Telecom's fixed PSTN to an end-user on a cellular telephone network to use a service provider other than Telecom for a part of the fixed network segment of the telephone call without having to enter an additional number or prefix |
-| *Conditions:* | Nil |
-| *Access provider:* | Telecom |
-| *Access seeker:* | A service provider who seeks access to the service |
+| **National toll-free telephone number portability service**<br>*\[Expired\]* |  |
+| **Telecom's fixed PSTN to mobile carrier pre-selection service**<br>*\[Expired\]* |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 **Access to, and interconnection with, Telecom's fixed PDN**: repealed, on 22 December 2006, by [section 56](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403332) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Schedule 1 **Bundle of retail services offered by means of Telecom's fixed telecommunications network**: substituted, on 8 January 2004, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/357-telecommunications-initial-pricing-principle-order-2003.md) of the Telecommunications (Initial Pricing Principle) Order 2003 (SR 2003/357).
 - Schedule 1 **Interconnection with fixed PSTN other than Telecom's**: amended, on 22 December 2006, by [section 56](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403332) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Schedule 1 **National toll-free telephone number portability service**: expired, on 21 December 2006, by [section 65(1)(a)](#DLM126450).
 - Schedule 1 **Telecom's fixed PDN backhaul**: repealed, on 22 December 2006, by [section 56](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403332) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Schedule 1 **Telecom's fixed PSTN to mobile carrier pre-selection service**: expired, on 21 December 2006, by [section 65(1)(a)](#DLM126450).
 - Schedule 1 **Telecom's unbundled bitstream access**: inserted, on 22 December 2006, by [section 56](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403332) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Schedule 1 **Telecom's unbundled bitstream access backhaul**: inserted, on 22 December 2006, by [section 56](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403332) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Schedule 1 **Telecom's unbundled copper local loop network**: inserted, on 22 December 2006, by [section 56](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403332) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
@@ -7934,17 +7916,11 @@ The following standard access principles apply to designated access services and
 | *Access principles:* | The standard access principles set out in [clause 5](#DLM127768) |
 | *Limits on access principles:* | The limits set out in [clause 6](#DLM127770) and additional limits, which must be set by taking the following matters into account:<br>- (a) the access provider's current and reasonable forecast requirements for capacity on the relevant facilities:<br>- (b) the management of existing or potential radio spectrum interference arising from use of the relevant facilities:<br>- (c) all relevant requirements under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):<br>- (d) all relevant health and safety requirements under any enactment:<br>- (e) all existing contractual obligations to third parties, including lessors of land on which relevant facilities are located:<br>- (f) the interests of third parties who use the relevant facilities |
 | *Additional matters that must be considered regarding application of [section 18](#DLM125775):* | Nil |
-| **Co-location of equipment for fixed telecommunications services at sites used by Broadcast Communications Limited** |  |
-| *Description of service:* | A service that enables a telecommunications network operator to co-locate transmission and reception equipment (including any necessary supporting equipment), used to provide fixed telecommunications links directly to several end-users of fixed telecommunications services, on or with the following facilities (**relevant facilities**):<br>- (a) any towers, poles, masts, or other similar structures—<br>- (i) that are used for the transmission or reception of radiocommunications (as defined in [section 2(1)](../1989/148-radiocommunications-act-1989.md#DLM195581) of the Radiocommunications Act 1989); and<br>- (ii) that are owned, managed, or leased by the access provider:<br>- (b) all sites, buildings, or utility services that are associated with the kinds of structures referred to in paragraph (a) |
-| *Conditions:* | Nil |
-| *Access provider:* | Broadcast Communications Limited or any of its subsidiaries |
-| *Access seeker:* | Any person who—<br>- (a) operates, or is likely to operate, a radio based fixed telecommunications network that offers data transmission capability in excess of voice band capacity to serval end-users of fixed telecommunications services; and<br>- (b) seeks access to the service |
-| *Access principles:* | The standard access principles set out in [clause 5](#DLM127768) |
-| *Limits on access principles:* | The limits set out in [clause 6](#DLM127770) and additional limits, which are to be set by taking the following matters into account:<br>- (a) the access provider's current and reasonable forecast requirements for capacity on the relevant facilities:<br>- (b) the management of existing or potential radio spectrum interference arising from use of the relevant facilities:<br>- (c) all relevant requirements under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):<br>- (d) all relevant health and safety requirements under any enactment:<br>- (e) all existing contractual obligations to third parties, including lessors of land on which relevant facilities are located:<br>- (f) the interests of third parties who use the relevant facilities |
-| *Additional matters that must be considered regarding application of [section 18](#DLM125775):* | Nil |
+| **Co-location of equipment for fixed telecommunications services at sites used by Broadcast Communications Limited**<br>*\[Expired\]* |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 **Co-location of equipment for fixed telecommunications services at sites used by Broadcast Communications Limited**: expired, on 21 December 2006, by [section 65(1)(a)](#DLM126450).
 - Schedule 1 **National Roaming**: substituted, on 11 September 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/251-telecommunications-national-roaming-order-2008.md#DLM1450506) of the Telecommunications (National Roaming) Order 2008 (SR 2008/251).
 
 </details>
@@ -8908,24 +8884,26 @@ An application under [clause 13](#DLM128627) must—
 
 </details>
 
-| **Financial year** | **Telecommunications development levy** |
+| **Financial year** | **Telecommunications development levy**<br>**($)** |
 | --- | --- |
-|  | **($)** |
 | 2010/11 | 50 million |
 | 2011/12 | 50 million |
 | 2012/13 | 50 million |
 | 2013/14 | 50 million |
 | 2014/15 | 50 million |
 | 2015/16 | 50 million |
-| 2016/17 | 10 million |
-| 2017/18 and each subsequent financial year | the inflation-adjusted specified telecommunications development levy |
+| 2016/17 | 50 million |
+| 2017/18 | 50 million |
+| 2018/19 | 50 million |
+| 2019/20 | 10 million |
+| 2020/21 and each subsequent financial year | the inflation-adjusted specified telecommunications development levy |
 
 The inflation-adjusted specified telecommunications development levy must be calculated in accordance with the following formula:
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-|  | a | × | c |
-| b |  |  |  |
+|  |  |
+| --- | --- |
+| a | × c |
+| b |  |
 
 where—
 
@@ -8934,6 +8912,12 @@ where—
 *b* is the CPI index number for the last quarter of the financial year that is 1 year before the financial year preceding the relevant financial year
 
 *c* is the telecommunications development levy for the financial year preceding the relevant financial year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3B table: amended, on 28 May 2015, by [section 4](../2015/54-telecommunications-development-levy-amendment-act-2015.md#DLM6480311) of the Telecommunications (Development Levy) Amendment Act 2015 (2015 No 54).
+
+</details>
 
 <a id="DLM128631"></a>
 
@@ -9467,6 +9451,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Telecommunications (Development Levy) Amendment Act 2015](../2015/54-telecommunications-development-levy-amendment-act-2015.md#DLM6480302) (2015 No 54)
+
 [Telecommunications Amendment Act 2013](../2013/136-telecommunications-amendment-act-2013.md#DLM5628000) (2013 No 136)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
@@ -9508,3 +9494,5 @@ Supreme Court Act 2003 (2003 No 53): [section 48(2)](https://github.com/joshmcar
 Crimes Amendment Act 2003 (2003 No 39): [section 35](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402917)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Telecommunications Act 2001 (2001 No 103): [section 65(1)(a)](#DLM126450)
