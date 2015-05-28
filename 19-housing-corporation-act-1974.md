@@ -9,9 +9,9 @@ assent: "1974-06-29"
 
 # Housing Corporation Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2015-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 28 May 2015
 
 **Assent:** 29 June 1974
 
@@ -213,14 +213,15 @@ The Corporation's objectives are—
 - (a) to give effect to the Crown's social objectives by providing housing, and services related to housing, in a businesslike manner, and to that end to be an organisation that—
   - (i) exhibits a sense of social responsibility by having regard to the interests of the community in which it operates; and
   - (ii) exhibits a sense of environmental responsibility by having regard to the environmental implications of its operations; and
-  - (iii) operates with good financial oversight and stewardship, and efficiently and effectively manages its assets and liabilities and the Crown's investment; and
-- (b) to ensure that the Minister of Housing receives appropriate policy advice, other advice, and information, on housing and services related to housing.
+  - (iii) operates with good financial oversight and stewardship, and efficiently and effectively manages its assets and liabilities and the Crown's investment.
+- (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 3B: inserted, on 1 July 2001, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 3B(b): amended, on 6 August 2010, by [section 6(2)(a)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925110) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
+- Section 3B(a)(iii): amended, on 28 May 2015, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/52-housing-corporation-social-housing-reform-amendment-act-2015.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2015 (2015 No 52).
+- Section 3B(b): repealed, on 28 May 2015, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/52-housing-corporation-social-housing-reform-amendment-act-2015.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2015 (2015 No 52).
 - Section 3B(c): repealed, on 6 August 2010, by [section 6(2)(b)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925110) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 
 </details>
@@ -457,8 +458,8 @@ The Corporation's objectives are—
   - (i) the Corporation's current statement of intent; or
   - (ii) a notice or agreement under [section 20](#DLM412089); or
   - (iii) a plan under [section 20A](#DLM412096):
-- (j) conducting research into, and monitoring trends in, housing and services related to housing:
-- (k) advising the Minister of Housing on housing and services related to housing:
+- (j) conducting research into, and monitoring trends in, housing and services related to housing (but not for the purpose of advising the Minister of Housing on those matters):
+- (k) *\[Repealed\]*
 - (l) any other functions conferred on it by this Act or any other enactment.
 
 (3) In performing any of its functions, the Corporation may consult any person or organisation whose views or knowledge it believes will enhance its performance of the function.
@@ -468,6 +469,8 @@ The Corporation's objectives are—
 <details><summary>Amendment history</summary>
 
 - Section 18: replaced, on 1 July 2001, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 18(2)(j): amended, on 28 May 2015, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/52-housing-corporation-social-housing-reform-amendment-act-2015.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2015 (2015 No 52).
+- Section 18(2)(k): repealed, on 28 May 2015, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/52-housing-corporation-social-housing-reform-amendment-act-2015.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2015 (2015 No 52).
 
 </details>
 
@@ -615,19 +618,22 @@ The Corporation's objectives are—
 (1) If under [section 20](#DLM412089) the Minister requires the Corporation to provide housing or services related to housing (or both) to any persons in return for the payment by the Crown of all or part of the price to the Corporation of doing so (as stated in the notice or agreement concerned),—
 
 - (a) the Crown must pay to the Corporation all or part of that price (as the case requires); and
-- (b) if the policy is for the Corporation to provide housing and related services to persons who are to be required to pay income-related rents rather than market rents for the housing, the agreement or notice concerned must state that the services are to be provided in return for the payment by the Crown to the Corporation of the difference between the amounts of market rents for the housing and the income-related rents charged.
+- (b) if the policy is for the Corporation to provide housing and related services to persons who are to be required to pay income-related rents rather than market rents for the housing, the notice or agreement concerned must state that the housing and related services are to be provided in return for the payment by the Crown to the Corporation of either—
+  - (i) the difference between the amounts of market rents for the housing and the income-related rents charged; or
+  - (ii) an alternative price, set out in that notice or agreement, that has been agreed to by the Corporation.
 
 (2) If, because its statement of intent requires it to do so, the Corporation provides services that it cannot provide on normal business terms, the Crown may wholly or partly recompense it for doing so.
 
 (3) In subsection (1)(b), **income-related rents** and **market rents** have the meanings given to those terms by [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992.
 
-(4) After the vesting day in relation to HNZ, every agreement between the Crown and HNZ entered into by virtue of a requirement under [section 7](../1992/76-housing-restructuring-act-1992.md#DLM269488) of the Housing Restructuring and Tenancy Matters Act 1992 (or under that section as applied by section 85 of that Act) has effect as if it were an agreement entered into under a direction under [section 20(1)(b)](#DLM412089).
+(4) After the vesting day in relation to HNZ, every agreement between the Crown and HNZ entered into by virtue of a requirement under [section 7](../1992/76-housing-restructuring-act-1992.md#DLM269488) of the Housing Restructuring and Tenancy Matters Act 1992 (or under that section as applied by [section 85](../1992/76-housing-restructuring-act-1992.md#DLM6089267) of that Act) has effect as if it were an agreement entered into under a direction under [section 20(1)(b)](#DLM412089).
 
 (5) Nothing in this section limits or affects the generality of [section 20](#DLM412089).
 
 <details><summary>Amendment history</summary>
 
 - Section 20B: inserted, on 1 July 2001, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 20B(1)(b): replaced, on 28 May 2015, by [section 15(2)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481240) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 - Section 20B(3): amended, on 14 April 2014, by [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 20B(3): amended, on 1 July 2006, by [section 5(2)(b)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 20B(4): amended, on 14 April 2014, by [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
@@ -2588,6 +2594,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Housing Corporation (Social Housing Reform) Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/52-housing-corporation-social-housing-reform-amendment-act-2015.md) (2015 No 52)
+
+Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50): [section 15](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481240)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
