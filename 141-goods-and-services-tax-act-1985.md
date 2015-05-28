@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2015-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2015
+**Version as at:** 28 May 2015
 
 **Assent:** 3 December 1985
 
@@ -308,7 +308,7 @@ provided that, notwithstanding anything in those sections,—
 
 **tax fraction** means the fraction calculated in accordance with the following formula:
 
-![Equation](141-goods-and-services-tax-act-1985/act_nzl_pub.1985_141_bdy_pt.i_s.2_ss.1_dfp.94_eqn.95_gph.96_v1.jpg)
+a ÷ (100 + a)
 
 where—
 
@@ -816,6 +816,8 @@ that payment shall be deemed to be consideration for a supply of goods and servi
   - (ii) subject to paragraph (a)(ii), any other payment made to a person where the payment is for the personal use and benefit of the person or, as the case may be, a relative (as defined in paragraphs (c) and (d) of the definition of that term in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) of the person; or
   - (iii) any payment of a kind that is declared by the Governor-General by Order in Council not to be a taxable grant or subsidy for the purposes of subsection (6D).
 
+(6F) For the purposes of this Act, the amount payable by the Crown or the agency under the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) under a reimbursement agreement or a tailored agreement under that Act for the provision of accommodation in social housing is treated as consideration for the supply of accommodation in a dwelling by way of hire.
+
 (7) For the purposes of this Act—
 
 - (a) every local authority is deemed to supply goods and services to any person where any amount of rates is payable by that person to that local authority:
@@ -975,6 +977,7 @@ will, for the avoidance of doubt but subject to subsections (17), (18), and (19)
 - Section 5(6E)(b)(i): amended, on 1 October 1998, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 5(6E)(b)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 5(6E)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 5(6F): inserted, on 28 May 2015, by [section 4](../2015/51-taxation-social-housing-reform-act-2015.md#DLM6485427) of the Taxation (Social Housing Reform) Act 2015 (2015 No 51).
 - Section 5(7)(a): substituted (with effect on 3 December 1985), on 8 August 1986, by section 5(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 5(7)(a) proviso: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5(7)(b): substituted, on 10 October 2000 (applying on and after 1 November 1995), by [section 86(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -2641,7 +2644,7 @@ provided that a registered person who is entitled to deduct an amount from the o
 
 (3H) The extent to which a deduction for input tax is allowed is calculated using the formula—
 
-full input tax deduction × percentage intended use
+full input tax deduction × percentage intended use.
 
 (3I) In the formula in subsection (3H),—
 
@@ -2875,7 +2878,7 @@ shall be deemed to be goods and services acquired by the registered person for m
 
 Subject to this section, a registered person who has made an election under [section 20F](#DLM83894) and who in respect of a taxable period supplies financial services to another supplier of financial services (called in this section a **direct supplier**) may make for each direct supplier a deduction under [section 20(3)(h)](#DLM83479) of an amount given by the following formula:
 
-![Equation](141-goods-and-services-tax-act-1985/act_nzl_pub.2003_122_bdy_pt.3_sg.1_s.155_gph.13_v1.jpg)
+a × (b ÷ c) × (d ÷ e)
 
 where—
 
@@ -2954,10 +2957,7 @@ If a person makes a return that includes a figure for the value of supplies char
 
 (1) A registered person who uses an asset described in [section DG 3](../2007/97-income-tax-act-2007.md#DLM5494506) of the Income Tax Act 2007 for making taxable supplies has a deduction under [section 20(3)(hb)](#DLM83479) of an amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| input tax for asset | × | total income-earning days |
-|  | total income-earning days + total private days. |  |
+input tax for asset × total income-earning days ÷ (total income-earning days + total private days).
 
 (2) In the formula,—
 
@@ -3120,7 +3120,7 @@ For the purposes of [section 21A(b)](#DLM83924),—
 
 (1) If a percentage difference arises for an adjustment period, a registered person must make a positive or negative adjustment for the period of an amount calculated using the formula—
 
-full input tax deduction × percentage difference
+full input tax deduction × percentage difference.
 
 (2) In the formula,—
 
@@ -3150,10 +3150,7 @@ full input tax deduction × percentage difference
 
 (3) The extent to which the land is used for making taxable supplies is calculated as a percentage using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-|  | consideration for taxable supply | × 100 |
-| total consideration for supply |  |  |
+(consideration for taxable supply ÷ total consideration for supply) × 100.
 
 (4) In the formula in subsection (3),—
 
@@ -3170,10 +3167,7 @@ full input tax deduction × percentage difference
 
 (7) If a person is required to estimate the extent of taxable use of the land under this section and the land has at any time been used in a month solely for making non-taxable supplies, the person must calculate the percentage use for the adjustment period on a month by month basis, calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-|  | months | × result under subsection (3) |
-| total months |  |  |
+(months ÷ total months) × result under subsection (3).
 
 (8) In the formula in subsection (7),—
 
@@ -3198,10 +3192,7 @@ full input tax deduction × percentage difference
 
 (2) The person must make a final adjustment of an amount calculated using the formula—
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| tax fraction × consideration × | \[ | 1 − | actual deduction | \] |
-| full input tax deduction |  |  |  |  |
+tax fraction × consideration × (1 − (actual deduction ÷ full input tax deduction)).
 
 (3) For the purposes of the formula in subsection (2),—
 
@@ -3212,7 +3203,7 @@ full input tax deduction × percentage difference
 
 (4) Despite subsection (2), if the acquisition referred to in subsection (1)(a) relates to a supply that is charged at the rate of 0% under [section 11(1)(mb)](#DLM82734), on a disposal referred to in subsection (1)(b), the person must make a final adjustment of an amount calculated using the formula—
 
-tax fraction × consideration × (1 − previous use)
+tax fraction × consideration × (1 − previous use).
 
 (5) For the purposes of the formula in subsection (4),—
 
@@ -3250,9 +3241,7 @@ tax fraction × consideration × (1 − previous use)
 
 (2) If the use changes to total taxable use, the person's adjustment for the adjustment period referred to in subsection (1)(c)(ii) is an amount of input tax calculated using the formula—
 
-|  |
-| --- |
-| full input tax deduction − actual deduction. |
+full input tax deduction − actual deduction.
 
 (3) In the formula,—
 
@@ -3744,7 +3733,7 @@ the Commissioner may determine in respect of any recipient, or class or classes 
 
 (4) Where any recipient, being a registered person, has been issued with a credit note pursuant to subsection (3)(a), or has written or other notice or otherwise knows that any tax invoice which that registered person holds is incorrect as a result of any 1 or more of the events specified in any of paragraphs (a), (aa), (ab), (b), and (c) of subsection (1), and has made a deduction of any amount of input tax in any taxable period in respect of that supply of goods and services to which the credit note or that notice or other knowledge, as the case may be, relates, the amount of the excess referred to in subsection (3)(a) shall be deemed to be tax charged in relation to a taxable supply made by the recipient attributable to the taxable period in which the credit note was issued, or that notice or, as the case may be, other knowledge was received, to the extent that the input tax deducted exceeds the output tax properly charged.
 
-(5) Where any recipient, being a registered person, has been issued with a debit note pursuant to subsection (3)(b), and has made a deduction of any amount of input tax in any taxable period in respect of that supply of goods and services to which that debit note relates, the recipient shall make a deduction under[section 20(3)](#DLM83479) of the amount of the excess referred to in subsection (3)(b) in the taxable period in which the debit note is issued, to the extent that the output tax properly charged exceeds the input tax deducted.
+(5) Where any recipient, being a registered person, has been issued with a debit note pursuant to subsection (3)(b), and has made a deduction of any amount of input tax in any taxable period in respect of that supply of goods and services to which that debit note relates, the recipient shall make a deduction under [section 20(3)](#DLM83479) of the amount of the excess referred to in subsection (3)(b) in the taxable period in which the debit note is issued, to the extent that the output tax properly charged exceeds the input tax deducted.
 
 (6) Where any amount of tax charged is required to be shown on any credit note or debit note, and that amount consists of any number of dollars and cents together with any fraction or part of a cent, that fraction or part of that cent,—
 
@@ -4740,7 +4729,7 @@ the Commissioner shall, by notice in writing given to that member or that repres
 (7) Subject to subsection (7B), where any companies are a group of companies for the purposes of this section,—
 
 - (a) any taxable activity carried on by a member of the group shall be deemed to be carried on by the representative member and not to be carried on by any other member of the group; and
-- (b) all members of the group shall have the same taxable period pursuant to [sections 15 to 15E](#DLM83096) and the same accounting basis pursuant to [section 19](#DLM83446)or [section 19A](#DLM83449); and
+- (b) all members of the group shall have the same taxable period pursuant to [sections 15 to 15E](#DLM83096) and the same accounting basis pursuant to [section 19](#DLM83446) or [section 19A](#DLM83449); and
 - (c) subject to paragraphs (db) and (dc), any taxable supply of goods and services by a member of the group to another member of the group may be disregarded; and
 - (d) any other taxable supply of goods and services by a member of the group shall be deemed to be a taxable supply by the representative member; and
 - (da) any supply of goods and services, other than a taxable supply, made by a member of the group, shall be deemed to be made by the representative member; and
@@ -5303,7 +5292,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 - (a) a record of all goods and services supplied by or to that registered person showing the goods and services, and the suppliers or their agents, in sufficient detail to enable the goods and services, the suppliers, or the agents to be readily identified by the Commissioner, and all invoices, tax invoices, credit notes, and debit notes relating thereto; and
 - (b) the charts and codes of account, the accounting instruction manuals, and the system and programme documentation which describes the accounting system used in each taxable period in the supply of goods and services; and
-- (c) any list required to be prepared in accordance with [section 19B(3)](#DLM83458)or [section 78B(7)](#DLM85512).
+- (c) any list required to be prepared in accordance with [section 19B(3)](#DLM83458) or [section 78B(7)](#DLM85512).
 
 (3) Subject to subsections (4) to (7), every registered person must keep, for a period of at least 7 years after the end of the taxable period to which they relate, the records listed in subsection (2) and records that are sufficient to enable ready ascertainment by the Commissioner or an officer authorised by the Commissioner of the registered person's liability to tax.
 
@@ -5702,14 +5691,14 @@ to the extent that—
 
 (6A) Where—
 
-- (a) at any time after the new rate of tax comes into force, a registered person has been directed by the Commissioner pursuant to [section 19](#DLM83446)or [section 19A](#DLM83449) to change from an invoice basis or a hybrid basis to a payments basis of accounting; and
+- (a) at any time after the new rate of tax comes into force, a registered person has been directed by the Commissioner pursuant to [section 19](#DLM83446) or [section 19A](#DLM83449) to change from an invoice basis or a hybrid basis to a payments basis of accounting; and
 - (b) that registered person subsequently writes off as a bad debt any amount that would have been consideration for a qualifying supply if that registered person had in fact been on the payments basis of accounting as at the date on which the new rate of tax came into force,—
 
 that registered person shall, for the purposes of subsection (6), be deemed, in respect of such amounts written off as a bad debt, to have made an adjustment pursuant to subsection (1).
 
 (6B) Where—
 
-- (a) at any time after the new rate of tax comes into force, any registered person has been directed by the Commissioner pursuant to [section 19](#DLM83446)or [section 19A](#DLM83449) to change from a payments basis to an invoice basis or a hybrid basis of accounting; and
+- (a) at any time after the new rate of tax comes into force, any registered person has been directed by the Commissioner pursuant to [section 19](#DLM83446) or [section 19A](#DLM83449) to change from a payments basis to an invoice basis or a hybrid basis of accounting; and
 - (b) that registered person subsequently writes off as a bad debt any amount that was consideration for a qualifying supply,—
 
 that registered person shall, for the purposes of subsection (6), be deemed, in respect of such amounts written off as a bad debt, to have not made an adjustment pursuant to subsection (1).
@@ -5811,7 +5800,7 @@ that registered person shall, in the taxable period in which the debit note or c
 
 the provisions of [sections 19 to 19C](#DLM83446) (except [section 19B(2)](#DLM83458)) shall have effect in respect of that registered person as if each of the periods for which a Part 1 return or a Part 2 return is required to be made were a separate taxable period, and the Commissioner's direction shall have effect from the commencement of the period for which a Part 2 return is required to be furnished.
 
-(2) Where the Commissioner directs a change in accounting basis for any registered person pursuant to [section 19](#DLM83446)or [section 19A](#DLM83449) at any time after a new rate of tax comes into force,—
+(2) Where the Commissioner directs a change in accounting basis for any registered person pursuant to [section 19](#DLM83446) or [section 19A](#DLM83449) at any time after a new rate of tax comes into force,—
 
 - (a) for the purpose of determining under [section 19C](#DLM83461) the amount of any input tax deducted and output tax accounted for, and any input tax that would have been deducted and output tax that would have been accounted for if the person had been accounting for tax payable on a different basis,—
   - (i) the amount of any such input tax in respect of any taxable supply, or any supply of secondhand goods to which [section 3A(1)(c)](#DLM81865) of the input tax definition applies, shall be deemed to be an amount equal to the new tax fraction (being the tax fraction as calculated in accordance with [section 2](#DLM81045) immediately after the coming into force of the new rate of tax) of the consideration in money for the supply or for the secondhand goods; and
@@ -6916,6 +6905,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Taxation (Social Housing Reform) Act 2015](../2015/51-taxation-social-housing-reform-act-2015.md#DLM6485419) (2015 No 51)
 
 Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39): [sections 185–195](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736287)
 
