@@ -9,9 +9,9 @@ assent: "1992-08-18"
 
 # Housing Restructuring and Tenancy Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2015-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2014
+**Version as at:** 28 May 2015
 
 **Former title:** Housing Restructuring Act 1992
 
@@ -187,6 +187,8 @@ An Act to—
 
 **registered community housing provider** means a community housing provider that is registered by the authority under [Part 10](#DLM5772897) as a community housing provider
 
+**reimbursement agreement** means an agreement referred to in [section 85(1)](#DLM6089267) or an agreement under [section 98(1)](#DLM6089288)
+
 **rent period**, in relation to any social housing, means a period in respect of which the tenant is required by the tenancy agreement to pay rent for the housing
 
 **rights** includes powers, privileges, interests, licences, approvals, consents, benefits, and equities of any kind, whether actual, contingent, or prospective
@@ -212,6 +214,8 @@ An Act to—
 **statement of corporate intent** means the current statement of corporate intent for the company prepared pursuant to [section 15](#DLM269609)
 
 **study grant** means a basic grant or independent circumstances grant under regulations under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (or an allowance, award, bursary, grant, or scholarship that the agency considers to have been established under that section in place of a basic grant or independent circumstances grant)
+
+**tailored agreement** means an agreement under [section 137A](#DLM6491326)
 
 **tenant**,—
 
@@ -255,6 +259,7 @@ An Act to—
 - Section 2(1) **partner**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **prospective tenant**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **registered community housing provider**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) **reimbursement agreement**: inserted, on 28 May 2015, by [section 4](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481222) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 - Section 2(1) **rent period**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **responsible Minister**: repealed, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2(1) **rules**: repealed, on 28 November 2013, by [section 4(2)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200616) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
@@ -264,6 +269,7 @@ An Act to—
 - Section 2(1) **standard tax**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **study grant**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **subsidiary**: repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(1) **tailored agreement**: inserted, on 28 May 2015, by [section 4](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481222) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 - Section 2(1) **tenant**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(4): inserted, on 28 November 2013, by [section 4(3)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200616) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
@@ -693,7 +699,7 @@ made between the owner for the time being of the land and the holder for the tim
 
 (3) Where a memorial of an easement is entered upon the relevant certificate of title under subsection (2), the easement shall be treated for all purposes including all subsequent dealings as if it had been created under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
 
-1986 No 124[s 26A](../1986/124-state-owned-enterprises-act-1986.md#DLM98092); 1992 No 27[s 6](27-state-owned-enterprises-amendment-act-1992.md#DLM261070)
+1986 No 124 [s 26A](../1986/124-state-owned-enterprises-act-1986.md#DLM98092); 1992 No 27 [s 6](27-state-owned-enterprises-amendment-act-1992.md#DLM261070)
 
 <details><summary>Amendment history</summary>
 
@@ -713,7 +719,7 @@ For the purpose of facilitating the vesting of State housing assets or liabiliti
 - (d) declare that any Order in Council made under this section shall be deemed to be notice to all persons, and that specific notice need not be given to any authority or other person:
 - (e) direct any authority or other person to register or record any such vesting or declaration.
 
-1986 No 124[s 28](../1986/124-state-owned-enterprises-act-1986.md#DLM98409); 1991 No 69[s 362](../1991/69-resource-management-act-1991.md#DLM239393)
+1986 No 124 [s 28](../1986/124-state-owned-enterprises-act-1986.md#DLM98409); 1991 No 69 [s 362](../1991/69-resource-management-act-1991.md#DLM239393)
 
 <a id="DLM269641"></a>
 
@@ -1678,6 +1684,7 @@ Examples of the information and details referred to in [section 68(1)(a) and (b)
 - (a) enable the assessment of need and eligibility for social housing, and eligibility for an income-related rent, and associated functions (such as providing advice, managing applications for social housing, carrying out investigations, and referring and allocating prospective tenants and tenants to social housing providers), to be performed by 1 or more government agencies that are independent of the agency that provides state housing:
 - (b) align Housing New Zealand Corporation's role to the provision of social housing in a multiple-provider environment:
 - (c) facilitate the growth of the community housing sector by enabling the extension, on terms and conditions set by the joint Ministers, of an income-related rent subsidy to registered community housing providers and an income-related rent to their tenants:
+- (ca) provide flexibility for the social housing agency and social housing providers to enter into tailored agreements for the provision of social housing and any related services, subject to ministerial direction:
 - (d) enable the appointment of a government agency as a regulatory authority for registered community housing providers, with associated objectives, functions, and powers to monitor and enforce compliance with regulatory standards:
 - (e) enable the making of regulations that prescribe eligibility criteria and performance standards to be met by registered community housing providers:
 - (f) create certain offences for failure to comply with information requirements issued to tenants and associated parties by relevant government agencies.
@@ -1687,6 +1694,7 @@ Examples of the information and details referred to in [section 68(1)(a) and (b)
 <details><summary>Amendment history</summary>
 
 - Section 70: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 70(2)(ca): inserted, on 28 May 2015, by [section 5](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481227) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 
 </details>
 
@@ -1909,7 +1917,7 @@ HNZ may investigate the circumstances of—
 
 #### 79 HNZ may seek information
 
-(1) For the purposes of a review under[section 75](#DLM6089248) or an investigation under [section 77](#DLM6089251), HNZ may request any person to—
+(1) For the purposes of a review under [section 75](#DLM6089248) or an investigation under [section 77](#DLM6089251), HNZ may request any person to—
 
 - (a) answer questions; or
 - (b) allow HNZ to inspect any document or other written information; or
@@ -2121,16 +2129,20 @@ HNZ may investigate the circumstances of—
 
 <a id="DLM6089267"></a>
 
-#### 85 Reimbursement of HNZ
+#### 85 Reimbursement agreements with HNZ
 
-Section 7 has effect as if—
+(1) [Section 7](#DLM269488) has effect as if—
 
 - (a) this Part, the calculation mechanism, and [Schedule 3](#DLM270335) were a requirement by the Crown for HNZ to enter into agreements (as the circumstances from time to time require) for the provision by HNZ of housing and related services to persons who pay income-related rents rather than market rents for the housing, in return for the payment by the Crown of the price to HNZ of doing so; and
 - (b) that price were the difference between the amounts of market rents for the housing and the income-related rents charged.
 
+(2) However, subsection (1) does not apply to the extent (if any) that a tailored agreement covers the provision by HNZ of housing and related services to persons who pay income-related rents rather than market rents for the housing. (*See* [section 137A](#DLM6491326).)
+
 <details><summary>Amendment history</summary>
 
 - Section 85: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 85 heading: amended, on 28 May 2015, by [section 6(1)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481228) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 85(2): inserted, on 28 May 2015, by [section 6(2)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481228) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 
 </details>
 
@@ -2453,13 +2465,17 @@ Nothing in this Act requires a registered community housing provider to provide 
 
 <a id="DLM6089288"></a>
 
-#### 98 Reimbursement of registered community housing providers
+#### 98 Reimbursement agreements with registered community housing providers
 
-The Crown may require a registered community housing provider to enter into 1 or more agreements for the provision, by that provider, of social housing and related services to any persons paying income-related rents in return for the payment by the Crown of the price to the provider of doing so (being the difference between the amount of market rents for the housing and the income-related rents notified to the provider by the agency).
+(1) The Crown may require a registered community housing provider to enter into 1 or more agreements for the provision, by that provider, of social housing and related services to any persons paying income-related rents in return for the payment by the Crown of the price to the provider of doing so (being the difference between the amount of market rents for the housing and the income-related rents notified to the provider by the agency).
+
+(2) However, subsection (1) does not apply to the extent (if any) that a tailored agreement covers the provision by the registered community housing provider of social housing and related services to any persons paying income-related rents. (*See* [section 137A](#DLM6491326).)
 
 <details><summary>Amendment history</summary>
 
 - Section 98: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 98 heading: amended, on 28 May 2015, by [section 7(1)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481229) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 98(2): inserted, on 28 May 2015, by [section 7(2)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481229) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 
 </details>
 
@@ -2548,11 +2564,21 @@ The functions of the agency include the following:
 
 #### 102 Ministerial directions to agency
 
-(1) The joint Ministers and, if applicable, any other Minister responsible for the agency may give to the agency directions setting out the terms and conditions on which the income-related rent subsidy must be made available to registered community housing providers and HNZ, including—
+(1) The joint Ministers and, if applicable, any other Minister responsible for the agency may give to the agency directions setting out the terms and conditions on which the funding by way of payments under reimbursement agreements and tailored agreements must be made available to registered community housing providers and HNZ, including—
 
-- (a) the type of housing units that may be funded using the subsidy during any specified period of time; or
-- (b) the number of housing units that may be funded using the subsidy during any specified period of time; or
-- (c) the location of housing units that may be funded using the subsidy during any specified period of time.
+- (a) the type of housing units that may be funded during any specified period of time; or
+- (b) the number of housing units that may be funded during any specified period of time; or
+- (c) the location of housing units that may be funded during any specified period of time.
+
+(1A) The Minister responsible for the agency may, in consultation with the joint Ministers and for the following purposes, give to the agency directions in accordance with which the agency may enter into a tailored agreement under [section 137A](#DLM6491326).
+
+(1B) The purposes of a direction under subsection (1A) are to enable flexible purchasing approaches by the agency and to promote social housing outcomes that reflect the diverse needs of tenants and the diverse range of existing social housing providers and potential providers.
+
+(1C) Without limiting the generality of subsection (1A), a direction under that subsection may—
+
+- (a) relate to any 1 or more social housing providers or to any particular social housing provider or providers:
+- (b) relate to all social housing and related services, or state the social housing and related services to which it relates (for example, by type or number or location):
+- (c) relate to the provision of social housing now and into the future whether or not the social housing services sought relate to existing or anticipated premises or to premises currently owned by the social housing provider.
 
 (2) The joint Ministers, and if applicable, any other Minister responsible for the agency must give to the agency directions stating the criteria by which the agency must assess—
 
@@ -2564,14 +2590,14 @@ The functions of the agency include the following:
 - (a) the timing of reviews by the agency under [section 117](#DLM6091004); and
 - (b) the class or classes of people which the agency may or may not review under that section.
 
-(4) Before making any direction under this section, the joint Ministers and, if applicable, any other Minister responsible for the agency must consult—
+(4) Before making any direction under subsection (1), (2), or (3), the joint Ministers and, if applicable, any other Minister responsible for the agency must consult—
 
 - (a) the agency and the authority; and
 - (b) any social housing provider that, in the Minister's opinion, will be materially affected by the direction.
 
 (5) The requirement in subsection (4)(b) does not apply to the first directions to be made under subsection (2) or (3).
 
-(6) The agency must, in carrying out functions under this Act, give effect to any directions that are given to it under this section and that are signed by the joint Ministers and, if applicable, any other Minister responsible for the agency.
+(6) The agency must, in carrying out functions under this Act, give effect to any directions that are given to it under this section and that are signed by the Minister or Ministers who may give the directions.
 
 (7) If the agency is a Crown entity, subsections (1) to (6) do not limit [Part 3](../2004/115-crown-entities-act-2004.md#DLM330348) of the Crown Entities Act 2004.
 
@@ -2584,6 +2610,15 @@ The functions of the agency include the following:
 <details><summary>Amendment history</summary>
 
 - Section 102: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 102(1): amended, on 28 May 2015, by [section 8(1)(a)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481230) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 102(1)(a): amended, on 28 May 2015, by [section 8(1)(b)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481230) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 102(1)(b): amended, on 28 May 2015, by [section 8(1)(b)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481230) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 102(1)(c): amended, on 28 May 2015, by [section 8(1)(b)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481230) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 102(1A): inserted, on 28 May 2015, by [section 8(2)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481230) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 102(1B): inserted, on 28 May 2015, by [section 8(2)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481230) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 102(1C): inserted, on 28 May 2015, by [section 8(2)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481230) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 102(4): amended, on 28 May 2015, by [section 8(3)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481230) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 102(6): replaced, on 28 May 2015, by [section 8(4)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481230) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 
 </details>
 
@@ -3520,6 +3555,26 @@ If the agency is not the Ministry and regulations under [section 136(1)(a)](#DLM
 
 </details>
 
+### Flexible purchasing
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 May 2015, by [section 9](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481231) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+
+</details>
+
+<a id="DLM6491326"></a>
+
+#### 137A Tailored agreements with social housing providers
+
+The agency may, for the purposes of and in accordance with a direction under [section 102(1A)](#DLM6090023), enter into 1 or more agreements with a social housing provider for the provision, by that provider, of social housing and any related services, for the price and on the terms and conditions agreed between the agency and the provider.
+
+<details><summary>Amendment history</summary>
+
+- Section 137A: inserted, on 28 May 2015, by [section 9](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481231) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+
+</details>
+
 ### Code of conduct
 
 <details><summary>Amendment history</summary>
@@ -4103,10 +4158,10 @@ The functions of the authority are to—
 
 (1) The joint Ministers and, if applicable, any other Minister responsible for the authority may give to the authority—
 
-- (a) directions specifying how registered community housing providers may be eligible for the income-related rent subsidy, including,—
-  - (i) the type of housing units that may be funded through the subsidy during any specified period of time; and
-  - (ii) the number of housing units that may be funded through the subsidy during any specified period of time; and
-  - (iii) the location of housing units that may be funded through the subsidy during any specified period of time:
+- (a) directions specifying how registered community housing providers may be eligible for the funding by way of payments under reimbursement agreements and tailored agreements, including,—
+  - (i) the type of housing units that may be funded during any specified period of time; and
+  - (ii) the number of housing units that may be funded during any specified period of time; and
+  - (iii) the location of housing units that may be funded during any specified period of time:
 - (b) directions stating the terms and conditions on which Crown grants are to be made available to registered community housing providers:
 - (c) directions stating the terms and conditions on which assets of the Crown or of a Crown entity are to be made available to registered community housing providers.
 
@@ -4131,6 +4186,10 @@ The functions of the authority are to—
 <details><summary>Amendment history</summary>
 
 - Section 162: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 162(1)(a): amended, on 28 May 2015, by [section 10(a)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481234) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 162(1)(a)(i): amended, on 28 May 2015, by [section 10(b)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481234) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 162(1)(a)(ii): amended, on 28 May 2015, by [section 10(b)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481234) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 162(1)(a)(iii): amended, on 28 May 2015, by [section 10(b)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481234) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 
 </details>
 
@@ -4208,13 +4267,14 @@ The authority must, as soon as practicable after receiving an application for re
 
 (4) The effect of registration is that the community housing provider is, depending on the class or classes of registration it has obtained, eligible to receive any 1 or more of the following, on terms and conditions set by the joint Ministers:
 
-- (a) income-related rent subsidies from the Crown:
+- (a) funding by way of payments under reimbursement agreements and tailored agreements:
 - (b) Crown grants:
 - (c) assets of the Crown, or of a Crown entity.
 
 <details><summary>Amendment history</summary>
 
 - Section 166: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 166(4)(a): replaced, on 28 May 2015, by [section 11](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481235) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 
 </details>
 
@@ -4260,7 +4320,7 @@ The authority must, as soon as practicable after receiving an application for re
 (3) During the period for which the provider’s registration is suspended,—
 
 - (a) the provider may not take on any new tenants paying an income-related rent:
-- (b) the provider may be paid an income-related rent subsidy:
+- (b) the provider may be paid under a reimbursement agreement or a tailored agreement, subject to the terms of the agreement:
 - (c) the provider may not apply for any further Crown grants:
 - (d) the provider may not apply for any further assets of the Crown or of a Crown entity.
 
@@ -4269,6 +4329,7 @@ The authority must, as soon as practicable after receiving an application for re
 <details><summary>Amendment history</summary>
 
 - Section 169: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 169(3)(b): replaced, on 28 May 2015, by [section 12](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481236) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 
 </details>
 
@@ -4310,11 +4371,12 @@ The authority must, as soon as practicable after receiving an application for re
 - (a) give the provider at least 14 days' written notice and the opportunity to be heard before revoking the registration; and
 - (b) give the provider a written notice of reasons for the decision.
 
-(3) The effect of revocation is that the provider is no longer eligible to receive any benefits associated with any specified class or classes of registration that the provider has obtained, and those benefits may, without limitation, include income-related rent subsidies, Crown grants, or assets of the Crown or of a Crown entity.
+(3) The effect of revocation is that the provider is no longer eligible to receive any benefits associated with any specified class or classes of registration that the provider has obtained, and those benefits may, without limitation, include payments under reimbursement agreements or tailored agreements, Crown grants, or assets of the Crown or of a Crown entity.
 
 <details><summary>Amendment history</summary>
 
 - Section 171: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 171(3): amended, on 28 May 2015, by [section 13](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481237) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 
 </details>
 
@@ -4774,7 +4836,7 @@ If regulations under [section 187(1)(a)](#DLM5772945) establish a body to dispos
 
 - (a) providing for the way in which applications for registration as a community housing provider must be made or the information that those applications must contain:
 - (b) in relation to the registration of community housing providers, specify different classes of registration for different purposes, including for the purposes of receiving—
-  - (i) income-related rent subsidies from the Crown:
+  - (i) funding by way of payments under reimbursement agreements and tailored agreements:
   - (ii) Crown grants:
   - (iii) assets of the Crown or of a Crown entity:
 - (c) specifying any relevant fee that applies to applications or the method by which it may be calculated:
@@ -4800,7 +4862,7 @@ If regulations under [section 187(1)(a)](#DLM5772945) establish a body to dispos
 - (h) specifying the date on which (in accordance with this Part, the calculation mechanism, and the terms of the contracts between the authority and registered community housing providers)—
   - (i) the income-related rent subsidy will become available to some or all registered community housing providers; and
   - (ii) an income-related rent will be available to some or all tenants of registered community housing providers:
-- (i) specifying the type or types of registered community housing providers to whom the income-related subsidy may or may not be made available:
+- (i) specifying the type or types of registered community housing providers to whom funding by way of payments under reimbursement agreements and tailored agreements may or may not be made available:
 - (j) providing for any other matters contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
 
 (2) Any fee prescribed under subsection (1)(c) must be reasonable, having regard to the need to recover the costs incurred by the authority in performing its functions under this Part.
@@ -4808,6 +4870,8 @@ If regulations under [section 187(1)(a)](#DLM5772945) establish a body to dispos
 <details><summary>Amendment history</summary>
 
 - Section 190: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 190(1)(b)(i): replaced, on 28 May 2015, by [section 14(1)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481238) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 190(1)(i): amended, on 28 May 2015, by [section 14(2)](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481238) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 
 </details>
 
@@ -5599,6 +5663,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481202) (2015 No 50)
 
 Veterans' Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
