@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2015-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 28 May 2015
 
 **Assent:** 26 August 1993
 
@@ -795,7 +795,7 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 - (ce) recommend to the Governor-General the approval of the revocation and replacement of the national policy direction under [section 58(3)](#DLM315382):
 - (cf) publish notices about industry organisations under [section 100ZA(2)](#DLM4758147):
 - (cg) recommend to the Governor-General under [section 100ZB(1)](#DLM4758148) the making of Orders in Council imposing readiness and response levies:
-- (d) recommend to the Governor-General under [section 137(1)](#DLM316373) the making of Orders in Council imposing levies, and perform other functions in relation to levies:
+- (d) recommend to the Governor-General under [section 137(1)](#DLM316373) or [section 140AA(3)](#DLM6490902) the making of Orders in Council imposing levies, and perform other functions in relation to levies:
 - (e) recommend to the Governor-General under [section 165](#DLM316753) the making of regulations.
 
 (2) The responsible Minister must not delegate to any person the exercise of any of the powers specified in subsection (1).
@@ -811,6 +811,7 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 - Section 9(1)(ce): inserted, on 18 September 2012, by [section 10(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388192) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 9(1)(cf): inserted, on 18 September 2012, by [section 10(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388192) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 9(1)(cg): inserted, on 18 September 2012, by [section 10(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388192) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 9(1)(d): amended, on 28 May 2015, by [section 4](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477613) of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
 - Section 9(2): amended, on 18 September 2012, by [section 10(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388192) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -2936,17 +2937,11 @@ The purpose of [sections 41C to 41E](#DLM4417028) is to support certain interim 
 
 [Sections 41B to 41E](#DLM4417027) and any agreement made under [section 41E](#DLM4417030) expire, or must be taken to have expired, on the date of expiry of [sections 282E to 282H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (as provided for in [section 282I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act).
 
-OIC
+OIC LI 2015/112 2016-08-01
 
 [Biosecurity Act 1993](#DLM314622)
 
-applies to sections 41B to 41E only \| This is overriden by s 41GAA(3) that will repeal on the same date the same sections and the cross heading above 41B and section 41F. Discussed with Doreen (MF 2/7/2014)
-
-2015-07-01
-
-[Biosecurity Act 1993](#DLM314622)
-
-or on a later date by OIC (applies to sections 41B to 41E only) \| This is overriden by s 41GAA(3) that will repeal on the same date the same sections and the cross heading above 41B and section 41F. Discussed with Doreen (MF 2/7/2014)
+or on a later date by OIC (applies to sections 41B to 41E only) \| This is overriden by s 41GAA(3) that will repeal on the same date the same sections and the cross heading above 41B and section 41F. Discussed with Doreen (MF 2/7/2014). A later date has been appointed by the Customs and Excise (Expiry Date for Interim Arrangements for Information Sharing for Joint Border Management) Order 2015 LI 2015/112 (MF 1/6/2015)
 
 <details><summary>Amendment history</summary>
 
@@ -6237,12 +6232,6 @@ The purpose of this Part is to provide a framework that enables the government a
 
 (4) The order is deemed to have been revoked at the close of 31 December in the year after the year in which it was made unless it has been confirmed by an Act of Parliament passed before or on that day.
 
-2016-07-01
-
-[Biosecurity (Readiness and Response—Kiwifruit Levy) Order 2015](../../../secondary-legislation/pco-drafted/2015/12-biosecurity-readiness-and-responsekiwifruit-levy-order-2015.md#DLM6375236)
-
-Unless confirmed, order is revoked on close of 30 June 2016. See s 100ZH(2).
-
 <details><summary>Amendment history</summary>
 
 - Section 100ZH: inserted, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -7260,7 +7249,7 @@ An inspector may by notice in writing direct that any risk goods specified in th
 
 #### 126 Inspection of and intervention in transitional facilities and containment facilities
 
-(1) An inspector authorised in writing by the Director-General may at any reasonable time enter a transitional facility or a containment facility for the purpose of confirming that the facility complies with the standards set in accordance with [section 39](#DLM315329)or [section 11(1)(fc)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383104) of the Hazardous Substances and New Organisms Act 1996 or that the operator is approved as the facility operator for that facility, and the provisions of [section 112](#DLM316304) apply to any such entry.
+(1) An inspector authorised in writing by the Director-General may at any reasonable time enter a transitional facility or a containment facility for the purpose of confirming that the facility complies with the standards set in accordance with [section 39](#DLM315329) or [section 11(1)(fc)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383104) of the Hazardous Substances and New Organisms Act 1996 or that the operator is approved as the facility operator for that facility, and the provisions of [section 112](#DLM316304) apply to any such entry.
 
 (2) An inspector may exercise a power described in subsection (3) if (and only if) the inspector has reasonable grounds to suspect that—
 
@@ -7646,12 +7635,6 @@ it shall be deemed to have been revoked with the close of 30 June in that next y
 
 it shall be deemed to have been revoked with the close of 31 December in the year after the year in which it was made, unless it has been confirmed by an Act of Parliament passed on or before that day.
 
-2016-07-01
-
-[Biosecurity (System Entry Levy) Amendment Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md)
-
-This order deemed revoked on the close of 30 June 2016 unless confirmed prior to that date
-
 <details><summary>Amendment history</summary>
 
 - Section 138(1)(b): amended, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
@@ -7706,11 +7689,66 @@ The Minister shall not recommend the making of an order under [section 137](#DLM
 
 </details>
 
+<a id="DLM6490902"></a>
+
+#### 140AA Levies for recovering border processing costs
+
+(1) In this section, **traveller** means any person who arrives in New Zealand from any place outside New Zealand.
+
+(2) Every traveller who arrives in New Zealand on or after 1 January 2016 is liable, while there is a levy order in force under subsection (3), to pay a levy to the Director-General in relation to the costs incurred by the Ministry in, or for the purpose of, exercising its powers or performing its functions under this Act in relation to travellers and the goods in their possession or under their control (including as part of their personal effects or baggage).
+
+(3) The Governor-General may, by Order in Council, on the recommendation of the responsible Minister, make a levy order prescribing—
+
+- (a) the rate of levy or the basis on which the rate is to be calculated or ascertained; and
+- (b) insofar as the order does not set an actual rate, how the actual rate of the levy is to be set; and
+- (c) when and how the levy is to be paid; and
+- (d) how the rate of levy, and any variation of the rate, is to be notified.
+
+(4) The responsible Minister must, before recommending that a levy order be made under this section, consult with persons who the Minister believes are representative of interests likely to be affected substantially by the order.
+
+(5) A levy order must not be made in respect of the costs that are otherwise recovered or otherwise to be recovered under this Act or the [Airports (Cost Recovery for Processing of International Travellers) Act 2014](../2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186502).
+
+(6) A levy order made under this section—
+
+- (a) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
+- (b) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+(7) To avoid doubt, this section does not limit [section 135](#DLM316371) or [137](#DLM316373).
+
+<details><summary>Amendment history</summary>
+
+- Section 140AA: inserted, on 28 May 2015, by [section 5](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477614) of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
+
+</details>
+
+<a id="DLM6490904"></a>
+
+#### 140AB Contents of border processing levy order
+
+A levy order under [section 140AA](#DLM6490902) may—
+
+- (a) prescribe different rates of levy, on any differential basis, for different persons or different classes of persons:
+- (b) prescribe a maximum rate or maximum rates of levy:
+- (c) exempt certain persons or classes of persons from the requirement to pay the levy:
+- (d) prescribe persons responsible for collecting the levy from those primarily responsible for paying it:
+- (e) allow persons collecting the levy to recover the costs of collecting the levy and, if so, prescribe the basis on which those costs are to be calculated or ascertained:
+- (f) require that returns be made to the Director-General or some other person or body to enable amounts of levy payable to be calculated, determined, or verified:
+- (g) provide, subject to such conditions as may be prescribed, for extensions of time for the payment of levy:
+- (h) provide for the payment of additional or increased levy in the event of late payment or non-payment:
+- (i) provide for circumstances in which levy paid may be refunded:
+- (j) require that levy funds payable be held on trust in separate accounts.
+
+<details><summary>Amendment history</summary>
+
+- Section 140AB: inserted, on 28 May 2015, by [section 5](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477614) of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
+
+</details>
+
 <a id="DLM316379"></a>
 
 #### 140A Trust accounts for levy money payable to Director-General
 
-(1) Where an order under [section 137](#DLM316373) provides that funds from which payments of levy are made are to be held on trust in separate accounts, the persons responsible for collecting the levy must each keep a bank account (in this section referred to as a trust account) at a registered bank within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363); and—
+(1) Where an order under [section 137](#DLM316373) or [140AA](#DLM6490902) provides that funds from which payments of levy are made are to be held on trust in separate accounts, the persons responsible for collecting the levy must each keep a bank account (in this section referred to as a trust account) at a registered bank within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363); and—
 
 - (a) ensure that the account is so named as to identify that it is a trust account kept by the person responsible for collecting the levy for the purposes of the order; and
 - (b) take all practicable steps to ensure that—
@@ -7719,14 +7757,14 @@ The Minister shall not recommend the making of an order under [section 137](#DLM
 
 (2) For the purpose of this section, the amount outstanding to the Director-General by a person responsible for collecting the levy on any day is the remainder obtained by subtracting—
 
-- (a) the total of all amounts of levy paid by that person to the Director-General before that day calculated on the basis specified in the order under [section 137](#DLM316373); from
+- (a) the total of all amounts of levy paid by that person to the Director-General before that day calculated on the basis specified in the order under [section 137](#DLM316373) or [140AA](#DLM6490902); from
 - (b) the total of all amounts required by subsection (3) to be deposited in the trust account by the person responsible for collecting the levy not later than a day before that day.
 
-(3) Where a person is responsible for collecting a levy, that person must deposit an amount equal to the levy calculated on the basis provided for in the order under [section 137](#DLM316373) in the trust account on the day or days specified in that order or on a day or days calculated in accordance with that order.
+(3) Where a person is responsible for collecting a levy, that person must deposit an amount equal to the levy calculated on the basis provided for in the order under [section 137](#DLM316373) or [140AA](#DLM6490902) in the trust account on the day or days specified in that order or on a day or days calculated in accordance with that order.
 
 (4) There is deemed to be held on trust for the Director-General as levy money—
 
-- (a) the amount outstanding to the Director-General by the person responsible for collecting the levy held in the trust account specified in the order under [section 137](#DLM316373); or
+- (a) the amount outstanding to the Director-General by the person responsible for collecting the levy held in the trust account specified in the order under [section 137](#DLM316373) or [140AA](#DLM6490902); or
 - (b) where the amount held in the account is less than the amount outstanding, all the money in the account.
 
 (5) Money deemed by subsection (4) to be held on trust—
@@ -7743,6 +7781,10 @@ any creditor of the person responsible for collecting the levy (other than the D
 <details><summary>Amendment history</summary>
 
 - Section 140A: inserted, on 26 November 1997, by [section 94](../1997/89-biosecurity-amendment-act-1997.md#DLM416587) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 140A(1): amended, on 28 May 2015, by [section 6](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477618) of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
+- Section 140A(2)(a): amended, on 28 May 2015, by [section 6](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477618) of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
+- Section 140A(3): amended, on 28 May 2015, by [section 6](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477618) of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
+- Section 140A(4)(a): amended, on 28 May 2015, by [section 6](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477618) of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
 
 </details>
 
@@ -7750,16 +7792,24 @@ any creditor of the person responsible for collecting the levy (other than the D
 
 #### 141 Effect of levy order
 
-Where an order is made under [section 137](#DLM316373), the following provisions apply:
+Where an order is made under [section 137](#DLM316373) or [140AA](#DLM6490902), the following provisions apply:
 
-- (a) every person responsible for paying the levy to the Director-General shall do so; and
-- (b) the Director-General may recover the levy from any person responsible for paying it as a debt due in a court of competent jurisdiction.
+- (a) every person responsible for paying or collecting the levy shall do so; and
+- (b) the Director-General may recover the levy from any person responsible for paying or collecting it as a debt due in a court of competent jurisdiction.
+
+<details><summary>Amendment history</summary>
+
+- Section 141: amended, on 28 May 2015, by [section 7(1)](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477619) of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
+- Section 141(a): amended, on 28 May 2015, by [section 7(2)](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477619) of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
+- Section 141(b): amended, on 28 May 2015, by [section 7(3)](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477619) of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
+
+</details>
 
 <a id="DLM316382"></a>
 
 #### 141A Orders to provide for records to be kept for Director-General's levy
 
-For the purpose of ascertaining whether or not an order under [section 137](#DLM316373) is being complied with, the order must provide for—
+For the purpose of ascertaining whether or not an order under [section 137](#DLM316373) or [140AA](#DLM6490902) is being complied with, the order must provide for—
 
 - (a) the keeping of statements, accounts, and records of specified classes or descriptions by the Director-General, persons responsible for collecting the levy, and persons responsible for paying the levy concerned, or any of them; and
 - (b) any such statements, accounts, or records to be retained for a specified period.
@@ -7767,6 +7817,7 @@ For the purpose of ascertaining whether or not an order under [section 137](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 141A: inserted, on 26 November 1997, by [section 95](../1997/89-biosecurity-amendment-act-1997.md#DLM416589) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 141A: amended, on 28 May 2015, by [section 8](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477620) of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
 
 </details>
 
@@ -7774,12 +7825,12 @@ For the purpose of ascertaining whether or not an order under [section 137](#DLM
 
 #### 141B Compliance audits for Director-General's levy
 
-(1) While an order under [section 137](#DLM316373) is in force, the Minister may, at the request of the Director-General, appoint 1 or more auditors to conduct an audit of the affairs of all or any of the following:
+(1) While an order under [section 137](#DLM316373) or [140AA](#DLM6490902) is in force, the Minister may, at the request of the Director-General, appoint 1 or more auditors to conduct an audit of the affairs of all or any of the following:
 
 - (a) some or all of the persons responsible for collecting the levy:
 - (b) some or all of the persons responsible for paying the levy.
 
-(2) While an order under [section 137](#DLM316373) is in force, the Minister may, if an arbitrator has been appointed to resolve a dispute, appoint an auditor to conduct an audit of all or any of the persons involved in the dispute.
+(2) While an order under [section 137](#DLM316373) or [140AA](#DLM6490902) is in force, the Minister may, if an arbitrator has been appointed to resolve a dispute, appoint an auditor to conduct an audit of all or any of the persons involved in the dispute.
 
 (3) No person is qualified for appointment as an auditor unless the person is a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013).
 
@@ -7796,6 +7847,8 @@ For the purpose of ascertaining whether or not an order under [section 137](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 141B: inserted, on 26 November 1997, by [section 95](../1997/89-biosecurity-amendment-act-1997.md#DLM416589) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 141B(1): amended, on 28 May 2015, by [section 9](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477621) of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
+- Section 141B(2): amended, on 28 May 2015, by [section 9](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477621) of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
 - Section 141B(3): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
@@ -9265,9 +9318,9 @@ In proceedings under [section 154H](#DLM4759450), the court may, instead of or i
 - (a) fails to make the declaration required by [section 24J(b)](#DLM4757525) or [24K(8)(b)](#DLM4757526), if an inspector requires the person to make the declaration:
 - (b) makes a false declaration under [section 24J](#DLM4757525) or [24K](#DLM4757526), if an inspector requires the person to make the declaration.
 
-(15) A person commits an offence against this Act who fails to keep statements, accounts, or records of leviable activity carried on by the person sufficient to satisfy the requirements of an order made under any of [sections 100L](#DLM4758114), [100ZB](#DLM4758148), and [137](#DLM316373).
+(15) A person commits an offence against this Act who fails to keep statements, accounts, or records of leviable activity carried on by the person sufficient to satisfy the requirements of an order made under any of [sections 100L](#DLM4758114), [100ZB](#DLM4758148), [137](#DLM316373), and [140AA](#DLM6490902).
 
-(16) A person commits an offence against this Act who fails to maintain statements, accounts, or records of leviable activity carried on by the person to a sufficient standard to satisfy the requirements of an order made under any of [sections 100L](#DLM4758114), [100ZB](#DLM4758148), and [137](#DLM316373).
+(16) A person commits an offence against this Act who fails to maintain statements, accounts, or records of leviable activity carried on by the person to a sufficient standard to satisfy the requirements of an order made under any of [sections 100L](#DLM4758114), [100ZB](#DLM4758148), [137](#DLM316373), and [140AA](#DLM6490902).
 
 (17) A person commits an offence against this Act in the following circumstances:
 
@@ -9299,6 +9352,8 @@ In proceedings under [section 154H](#DLM4759450), the court may, instead of or i
 
 - Section 154N: inserted, on 18 September 2012, by [section 66](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388458) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 154N(12)(a): amended, on 24 June 2014, by [section 11](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965833) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 154N(15): amended, on 28 May 2015, by [section 10](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477622) of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
+- Section 154N(16): amended, on 28 May 2015, by [section 10](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477622) of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
 
 </details>
 
@@ -11642,6 +11697,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Biosecurity Amendment Act (No 2) 2015](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477601) (2015 No 56)
 
 [Biosecurity Amendment Act 2015](../2015/8-biosecurity-amendment-act-2015.md#DLM6403202) (2015 No 8)
 
