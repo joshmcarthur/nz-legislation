@@ -10,9 +10,9 @@ gazetted: "2014-04-10"
 
 # Housing Restructuring and Tenancy Matters (Community Housing Provider) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/116/en/2015-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/116/en/2015-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2015
+**Version as at:** 28 May 2015
 
 Jerry Mateparae, Governor-General
 
@@ -74,9 +74,15 @@ In these regulations, unless the context otherwise requires,—
 
 #### 4 Application for registration
 
-(1) An application may be made to the authority for registration in *class 1: social landlord* for the purpose of being eligible for income-related rent subsidies.
+(1) An application may be made to the authority for registration in *class 1: social landlord* for the purpose of being eligible for funding by way of payments under reimbursement agreements and tailored agreements.
 
 (2) The application must be made in electronic form to the authority unless the authority considers it appropriate in the circumstances that the application be made in writing.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1): amended, on 28 May 2015, by [section 16(2)](../../../act/public/2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481241) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+
+</details>
 
 ### Eligibility criteria
 
@@ -113,12 +119,13 @@ The eligibility criteria for registration in *class 1: social landlord* are as f
 
 - (a) a written declaration from the applicant's governing body that it supports the application; and
 - (b) a written undertaking by the applicant that it will comply with all of the obligations of a registered community housing provider under the Act and these regulations; and
-- (c) a written declaration by the applicant as to whether the applicant or any of its personnel has or is likely to have any material conflict of interest that could affect the applicant's suitability for registration or eligibility for the income-related rent subsidy; and
+- (c) a written declaration by the applicant as to whether the applicant or any of its personnel has or is likely to have any material conflict of interest that could affect the applicant's suitability for registration or eligibility for funding by way of payments under reimbursement agreements and tailored agreements; and
 - (d) evidence that the applicant has the capacity to meet the performance standards.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6(1)(d): replaced, on 14 April 2015, by [regulation 4](../2015/42-housing-restructuring-and-tenancy-matters-community-housing-provider-amendment.md#DLM6389908) of the Housing Restructuring and Tenancy Matters (Community Housing Provider) Amendment Regulations 2015 (LI 2015/42).
+- Regulation 6(2)(c): amended, on 28 May 2015, by [section 16(3)](../../../act/public/2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481241) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 
 </details>
 
@@ -350,5 +357,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50): [section 16](../../../act/public/2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481241)
 
 [Housing Restructuring and Tenancy Matters (Community Housing Provider) Amendment Regulations 2015](../2015/42-housing-restructuring-and-tenancy-matters-community-housing-provider-amendment.md#DLM6389900) (LI 2015/42)
