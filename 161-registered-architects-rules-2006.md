@@ -10,11 +10,11 @@ gazetted: "2006-06-29"
 
 # Registered Architects Rules 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/161/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/161/en/2015-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 29 May 2015
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -59,10 +59,6 @@ These rules come into force on 1 July 2006.
 
 **competency assessment reviewer** means a competency assessment reviewer appointed under [Part 5](#DLM388975)
 
-**complaints officer** means a complaints officer appointed under [Part 5](#DLM388975)
-
-**disciplinary committee** means a disciplinary committee appointed under [Part 5](#DLM388975)
-
 **evaluation panel** means an evaluation panel appointed under [Part 5](#DLM388975)
 
 **evaluator** means an evaluator appointed under [Part 5](#DLM388975)
@@ -98,7 +94,21 @@ These rules come into force on 1 July 2006.
 
 <details><summary>Amendment history</summary>
 
+- Rule 3(1) **complaints officer**: revoked, on 29 May 2015, by [rule 4(1)](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481853) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 3(1) **disciplinary committee**: revoked, on 29 May 2015, by [rule 4(1)](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481853) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
 - Rule 3(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+
+</details>
+
+<a id="DLM6496414"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM6496457) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3A: inserted, on 29 May 2015, by [rule 5](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481971) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
 
 </details>
 
@@ -469,6 +479,8 @@ The applicable charge or charges for assessment for continued registration set o
 - Rule 25AAA: revoked, on 22 May 2013, by [rule 4](../2013/150-registered-architects-amendment-rules-2013.md#DLM5201516) of the Registered Architects Amendment Rules 2013 (SR 2013/150).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM388903"></a>
 
@@ -867,7 +879,19 @@ A registered architect must, when appointed to give an opinion on the work of an
 
 ## Part 4 Disciplining of registered architects
 
+<details><summary>Amendment history</summary>
+
+- Part 4: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
+
 ### Complaints and inquiries
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388952"></a>
 
@@ -882,6 +906,12 @@ A registered architect must, when appointed to give an opinion on the work of an
 - (c) an outline of the nature of the complaint; and
 - (d) the provision in [section 25(1)(a) to (d)](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344022) of the Act, and if applicable the provision of the code of ethical conduct, that the complainant believes has been breached.
 
+<details><summary>Amendment history</summary>
+
+- Rule 59: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
+
 <a id="DLM388953"></a>
 
 #### 60 Board may inquire into matters on own motion
@@ -890,21 +920,39 @@ A registered architect must, when appointed to give an opinion on the work of an
 
 (2) If subclause (1) applies, the Board may—
 
-- (a) carry out an initial investigation of the matter in accordance with [rules 63](#DLM388957) and [64](#DLM388958) (other than notifying the complainant under rule 64(a)) as if it were a complaint; or
-- (b) if a complaint on that matter has already been made, continue to inquire into the matter even if the complaint is subsequently withdrawn.
+- (a) decide whether or not to refer the matter to an investigating committee in accordance with [rules 61 to 64](#DLM388955) (other than notifying the complainant under [rule 64(1)(a) and (c))](#DLM388958) as if it were a complaint; or
+- (b) if a complaint on the matter has already been made, continue to inquire into the matter even if the complaint is subsequently withdrawn.
 
-### Initial investigation of complaint
+(3) A reference in these rules to the person complained about must be read, in the case of an inquiry, as a reference to the person who is the subject of the inquiry.
+
+<details><summary>Amendment history</summary>
+
+- Rule 60: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
+
+### Board must consider complaint
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388955"></a>
 
-#### 61 Board must consider complaint
+#### 61 Board must decide whether to refer complaint to investigating committee
 
-(1) The Board must, as soon as practicable after receiving a complaint, carry out an initial investigation of the complaint in accordance with [rule 63](#DLM388957) and—
+The Board must, as soon as practicable after receiving a complaint,—
 
 - (a) refer the complaint to an investigating committee; or
 - (b) dismiss the complaint on a ground in [rule 62](#DLM388956).
 
-(2) The Board must notify the complainant and the person complained about of the decision under subclause (1) and the reasons for the decision.
+<details><summary>Amendment history</summary>
+
+- Rule 61: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388956"></a>
 
@@ -912,179 +960,319 @@ A registered architect must, when appointed to give an opinion on the work of an
 
 The Board may dismiss a complaint without referring it to an investigating committee if—
 
-- (a) there is no applicable ground of discipline under [section 25(1)(a) to (d)](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344022) of the Act; or
-- (b) the subject matter of the complaint is trivial; or
-- (c) the alleged complaint is insufficiently grave to warrant further investigation; or
-- (d) the complaint is frivolous or vexatious or is not made in good faith; or
-- (e) the complainant does not wish action to be taken or continued; or
-- (f) the complainant does not have a sufficient personal interest in the subject matter of the complaint; or
-- (g) an investigation of the complaint is no longer practicable or desirable given the time elapsed since the matter giving rise to the complaint arose.
+- (a) the Board has received a prior complaint on the same subject matter and has already dealt with, or is dealing with, that prior complaint under these rules; or
+- (b) the Board considers that it does not have jurisdiction to determine the complaint under the Act or these rules.
+
+<details><summary>Amendment history</summary>
+
+- Rule 62: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388957"></a>
 
-#### 63 Way in which decision on whether or not to refer complaint to investigating committee must be made
+#### 63 Way in which decision on whether to refer complaint to investigating committee must be made
 
-The Board must carry out an initial investigation of a complaint against the grounds in [rule 62](#DLM388956) in the following way:
+The Board’s decision under [rule 61](#DLM388955) must be made in the following way:
 
-- (a) the Board must notify the person complained about of the general nature of the complaint before commencing the investigation; and
-- (b) a complaints officer must carry out the initial investigation of the complaint and recommend to the chairperson of investigating committees that the complaint proceed or be dismissed on a ground in [rule 62](#DLM388956); and
-- (c) the complaints officer, or chairperson of investigating committees, may seek to verify the information provided in the complaint by a statutory declaration from the complainant; and
-- (d) after considering the complaints officer's recommendation, the chairperson must decide whether the complaint should proceed or should be dismissed on a ground in [rule 62](#DLM388956).
+- (a) the Board must make its decision as soon as practicable after receiving a complaint; and
+- (b) the Board may seek clarification from the complainant for the purpose of establishing whether either of the grounds in [rule 62](#DLM388956) for dismissing the complaint exists; and
+- (c) the Board may notify the person complained about prior to making its decision (for example, if the Board is not in a position to make its decision under [rule 61](#DLM388955) promptly).
+
+<details><summary>Amendment history</summary>
+
+- Rule 63: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388958"></a>
 
 #### 64 Board must notify and implement decision
 
-The Board must—
+(1) The Board must—
 
-- (a) notify the complainant and the person complained about of the decision under [rule 63](#DLM388957) and the reasons for the decision; and
-- (b) unless the chairperson of investigating committees decides that the complaint should be dismissed, appoint an investigating committee under [rule 90](#DLM388990) and refer the complaint to that committee.
+- (a) notify the complainant and the person complained about of the decision under [rule 61](#DLM388955) and the reasons for that decision; and
+- (b) if that decision is to refer the complaint to an investigating committee,—
+  - (i) appoint that committee under [rule 90](#DLM388990) and refer the complaint to that committee; and
+  - (ii) give the person complained about an opportunity to respond to that committee (*see* [rule 65](#DLM388960)); and
+- (c) if that decision is to dismiss the complaint, notify the person complained about of the general nature of the complaint.
 
-### Investigation of complaint or inquiry by investigating committee
+(2) Subclause (1) does not require the Board to notify the person complained about if the Board considers that it has no jurisdiction to determine the complaint.
+
+<details><summary>Amendment history</summary>
+
+- Rule 64: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388960"></a>
 
-#### 65 Investigating committee must determine whether or not to refer complaint or inquiry to disciplinary committee
+#### 65 Board must give person complained about opportunity to respond
 
-An investigating committee must, as soon as practicable after receiving a complaint or inquiry, investigate the matter and make a recommendation to the Board under [rule 68](#DLM388963).
+As soon as practicable after deciding to refer a complaint or an inquiry to an investigating committee, the Board must—
+
+- (a) send details of the complaint or inquiry to the person complained about; and
+- (b) invite him or her to make a written submission on the matter to the investigating committee within a specified period (which must be at least 20 working days); and
+- (c) advise him or her that this may be the only opportunity to respond on the matter before (and if the matter proceeds to) a disciplinary hearing.
+
+<details><summary>Amendment history</summary>
+
+- Rule 65: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
+
+### Investigating committee
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388961"></a>
 
-#### 66 Powers of investigating committee
+#### 66 Investigating committee must investigate and report on complaint or inquiry
+
+(1) An investigating committee must, as soon as practicable after receiving a complaint or an inquiry,—
+
+- (a) investigate and prepare a written report on the matter; and
+- (b) provide that report to the Board.
+
+(2) An investigating committee may include in its report on a complaint or an inquiry a recommendation to the Board to refer the matter to a disciplinary hearing or to dismiss the matter on a ground in [rule 69](#DLM388964).
+
+<details><summary>Amendment history</summary>
+
+- Rule 66: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
+
+<a id="DLM388962"></a>
+
+#### 67 Powers of investigating committee
 
 An investigating committee may—
 
 - (a) make, or appoint a person to make, any preliminary inquiries it considers necessary:
 - (b) engage counsel to advise the committee on matters of law, procedure, and evidence:
-- (c) request the person complained about or the complainant to provide to the committee, within a specified period of at least 20 working days that the committee thinks fit, any documents, things, or information that are in the possession or control of the person and that, in the opinion of the committee, are relevant to the investigation:
+- (c) request the person complained about or the complainant to provide to the committee, within a specified period of at least 20 working days that the committee thinks fit, any document, thing, or information that is in the possession or control of the person and that, in the opinion of the committee, is relevant to the investigation:
 - (d) take copies of any documents provided to it:
-- (e) receive any evidence that the committee thinks fit.
+- (e) receive any evidence that the committee thinks fit:
+- (f) if satisfied it is in a position to do so, prepare its report on the papers:
+- (g) on the application of the person complained about, extend the period of time under [rule 65(b)](#DLM388960) for making a written submission (at the committee’s sole discretion, to be exercised reasonably).
 
-<a id="DLM388962"></a>
+<details><summary>Amendment history</summary>
 
-#### 67 Investigating committee may explore alternative dispute resolution for complaints
+- Rule 67: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
 
-(1) Before making the recommendation under [rule 68](#DLM388963) on a complaint, the investigating committee may explore, with the complainant and the person complained about, the possibility of the complaint being referred to conciliation, mediation, arbitration, or another dispute resolution process.
+</details>
 
-(2) If a complaint is referred to a dispute resolution process under subclause (1) and the complainant and person complained about fail to resolve the dispute within 60 working days of the reference, or within any other time period that the investigating committee thinks fit, the investigating committee must make the recommendation under [rule 68](#DLM388963) on the complaint.
+### Determination of complaint or inquiry
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388963"></a>
 
-#### 68 Investigating committee must make recommendation to the Board
+#### 68 Board must consider report and decide whether to refer complaint or inquiry to disciplinary hearing
 
-An investigating committee must, as soon as practicable after completing an initial investigation of a complaint or inquiry, make a recommendation to the Board to—
+The Board must, as soon as practicable after receiving an investigating committee’s report on a complaint or an inquiry, consider the report and—
 
-- (a) refer the matter to a disciplinary committee; or
-- (b) dismiss the matter on a ground in paragraphs (a) to (g) of [rule 62](#DLM388956).
+- (a) refer the matter to a disciplinary hearing; or
+- (b) dismiss the matter on a ground in [rule 69](#DLM388964).
+
+<details><summary>Amendment history</summary>
+
+- Rule 68: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388964"></a>
 
-#### 69 Board must give person complained about opportunity to respond
+#### 69 Grounds for not referring complaint or inquiry to disciplinary hearing
 
-If the Board proposes to refer a complaint or inquiry to a disciplinary committee, the Board must—
+The Board may dismiss a complaint or an inquiry without referring it to a disciplinary hearing if—
 
-- (a) notify the person complained about of the reasons for the proposed decision; and
-- (b) give the person complained about a reasonable opportunity to make submissions on the matter.
+- (a) there is no applicable ground of discipline under [section 25(1)(a) to (d)](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344022) of the Act; or
+- (b) the subject matter is trivial; or
+- (c) the matter is insufficiently grave to warrant further investigation; or
+- (d) the complaint is frivolous or vexatious or is not made in good faith; or
+- (e) the complainant does not wish action to be taken or continued; or
+- (f) the complainant does not have a sufficient personal interest in the subject matter of the complaint; or
+- (g) a disciplinary hearing is no longer practicable or desirable given the time that has elapsed since the matter giving rise to the complaint or inquiry arose.
+
+<details><summary>Amendment history</summary>
+
+- Rule 69: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388965"></a>
 
-#### 70 Way in which Board's decision must be made
+#### 70 Way in which decision on whether to refer complaint or inquiry to disciplinary hearing must be made
 
-The Board's decision on a complaint or inquiry must be made in the following way:
+The Board must make its decision under [rule 68](#DLM388963) as soon as practicable, but may delay making its decision until the outcome is known of any other legal proceedings that may affect its decision.
 
-- (a) the Board must make its decision as soon as practicable, but may delay making the decision until the outcome is known of any other legal proceedings that may affect its findings; and
-- (b) if the Board is not unanimous, the decision of the majority of the Board is the decision of the Board.
+<details><summary>Amendment history</summary>
+
+- Rule 70: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388966"></a>
 
 #### 71 Board must notify and implement decision
 
-The Board must—
+(1) The Board must—
 
-- (a) notify the complainant and the person complained about of the decision under [rule 70](#DLM388965) and the reasons for the decision; and
-- (b) if the decision is to refer the complaint to a disciplinary committee, appoint a disciplinary committee under [rule 91](#DLM388991) and refer the matter to that committee.
+- (a) notify the complainant and the person complained about of the decision under [rule 68](#DLM388963) and the reasons for the decision; and
+- (b) send a copy of the investigating committee’s report to the complainant and the person complained about.
 
-### Disciplinary committee
+(2) If the decision under [rule 68](#DLM388963) is to refer the matter to a disciplinary hearing, the Board must, as soon as practicable after that decision is made, set the date, time, and place for that hearing.
+
+<details><summary>Amendment history</summary>
+
+- Rule 71: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
+
+### Disciplinary hearing
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388968"></a>
 
-#### 72 Disciplinary committee must determine complaint or inquiry
+#### 72 Board must determine complaint or inquiry referred to disciplinary hearing
 
-A disciplinary committee must, as soon as practicable after receiving a complaint or inquiry, hear the matter and decide—
+The Board must, as soon as practicable after a complaint or an inquiry is referred to a disciplinary hearing, hold that hearing and decide—
 
 - (a) whether or not there are grounds for disciplining the person complained about under [section 25](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344022) of the Act; and
-- (b) if so, what recommendation to make to the Board about any penalty to be imposed by the Board under [section 26](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344023) of the Act.
+- (b) if so, what penalty (if any) to impose under [section 26](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344023) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 72: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388969"></a>
 
-#### 73 Powers of disciplinary committee
+#### 73 Disciplinary hearing is meeting of Board
 
-A disciplinary committee may—
+(1) A disciplinary hearing is a meeting of the Board for the purposes of the Act.
 
-- (a) make, or appoint a person to make, any preliminary inquiries it considers necessary:
-- (b) engage counsel, who may be present at a hearing of the committee, to advise the committee on matters of law, procedure, and evidence:
-- (c) request the person complained about or the complainant to provide to the committee, within a specified period of at least 20 working days that the committee thinks fit, any documents, things, or information that are in the possession or control of the person and that in the opinion of the committee are relevant to the investigation:
-- (d) take copies of any documents provided to it:
-- (e) request the person complained about or the complainant to attend before the committee, at that person's own cost, on at least 20 working days' notice:
-- (f) receive any evidence that the committee thinks fit:
-- (g) receive evidence on oath or otherwise in accordance with [section 30](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344029) of the Act:
-- (h) use the power to summon witnesses under [section 31](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344030) of the Act:
-- (i) provide information to assist the complainant and the person complained about in obtaining counsel or other advocacy assistance.
+(2) Subclause (1) applies whether or not the disciplinary hearing is attended by the complainant, the person complained about, or any person alleged to be aggrieved, either personally or through a representative.
+
+<details><summary>Amendment history</summary>
+
+- Rule 73: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388970"></a>
 
-#### 74 Way in which disciplinary committee must consider disciplinary matter
+#### 74 Way in which disciplinary hearing must be conducted
 
-(1) Before making the decision under [rule 72](#DLM388968) on a complaint or inquiry, the disciplinary committee must—
+(1) Before holding a disciplinary hearing, the Board must—
 
-- (a) send details of the complaint or inquiry to the person complained about; and
-- (b) invite him or her to respond in writing to the complaint or inquiry within a specified period (which must be at least 20 working days); and
-- (c) give the complainant, the person complained about, and any person alleged to be aggrieved (if not the complainant) at least 30 working days' notification of—
-  - (i) the time and place of the hearing; and
-  - (ii) the right of those persons to be heard and represented at the hearing; and
-- (d) advise each of the persons in paragraph (c) that the person must notify the committee within a specified period (which must be at least 20 working days) if the person wishes to be heard by the committee on the complaint or inquiry.
+- (a) send details of the complaint or inquiry to the person complained about (at least 30 working days before the disciplinary hearing); and
+- (b) invite the person complained about to respond in writing to the complaint or inquiry within a specified period (which must be at least 20 working days); and
+- (c) give the complainant, the person complained about, and any person alleged to be aggrieved (if not the complainant) at least 30 working days’ notification of—
+  - (i) the date, time, and place of the disciplinary hearing; and
+  - (ii) the right of those persons to be heard and represented at the disciplinary hearing; and
+- (d) advise each of the persons referred to in paragraph (c) that the person must notify the Board within a specified period (which must be at least 20 working days) if the person wishes to be heard at the disciplinary hearing on the complaint or inquiry.
 
-(2) The complainant, the person complained about, and any person alleged to be aggrieved have the right to be heard and represented at the hearing.
+(2) The complainant, the person complained about, and any person alleged to be aggrieved have the right to be heard and represented at the disciplinary hearing.
+
+<details><summary>Amendment history</summary>
+
+- Rule 74: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388971"></a>
 
-#### 75 Way in which disciplinary committee's decision must be made
+#### 75 Powers when complaint or inquiry referred to disciplinary hearing
 
-The disciplinary committee's decision on a complaint or inquiry must be made in the following way:
+(1) The Board may, for the purposes of a disciplinary hearing on a complaint or an inquiry,—
 
-- (a) the committee must make its decision as soon as practicable, but may delay making the decision until the outcome is known of any other legal proceedings that may affect its findings; and
-- (b) the decision of a majority of the members of the committee, or if the members are equally divided in opinion the decision of the chairperson or alternate chairperson, is the decision of the committee; and
-- (c) the committee must detail its decision to the Board in a recommendation including the recommendation with respect to any penalty under [section 26](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344023) of the Act.
+- (a) make, or appoint a person to make, any preliminary inquiries it considers necessary:
+- (b) engage counsel, who may be present at the disciplinary hearing, to advise the Board on matters of law, procedure, and evidence:
+- (c) request the person complained about or the complainant to provide to the Board, within a specified period of at least 20 working days that the Board thinks fit, any document, thing, or information that is in the possession or control of the person and that in the opinion of the Board is relevant to the investigation:
+- (d) take copies of any documents provided to it:
+- (e) request the person complained about or the complainant to attend the hearing, at that person’s own cost, on at least 20 working days’ notice:
+- (f) receive any evidence that the Board thinks fit:
+- (g) receive evidence on oath or otherwise in accordance with [section 30](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344029) of the Act:
+- (h) use the power to summon witnesses under [section 31](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344030) of the Act:
+- (i) provide information to assist the complainant and the person complained about in obtaining counsel or other advocacy assistance:
+- (j) postpone the hearing (with reasonable notice to the complainant, the person complained about, and any person alleged to be aggrieved) until the outcome is known of any other legal proceedings that may affect the hearing.
+
+(2) This rule does not limit any powers or obligations of the Board under the Act or these rules.
+
+<details><summary>Amendment history</summary>
+
+- Rule 75: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388972"></a>
 
-#### 76 Board must make decision on disciplinary committee's recommendations
+#### 76 Way in which Board’s determination of complaint or inquiry referred to disciplinary hearing must be made
 
-The Board must, after considering the disciplinary committee's recommendations and the relevant facts presented,—
+(1) The Board’s decision under [rule 72(a)](#DLM388968) must be made in the following way:
 
-- (a) decide to confirm the recommendations; or
-- (b) decide to vary a recommendation of the committee after complying with [rule 77](#DLM388973).
+- (a) the Board must first consider the investigating committee’s report and the relevant facts and evidence presented at or to the disciplinary hearing; and
+- (b) the Board must make its decision as soon as practicable, but may delay making the decision until the outcome is known of any other legal proceedings that may affect that decision.
+
+(2) If the Board’s decision under [rule 72(a)](#DLM388968) is to be resolved at a meeting of the Board,—
+
+- (a) the Board must vote on the question of whether there are grounds for disciplining the person complained about under [section 25](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344022) of the Act; and
+- (b) if the resolution is not passed under [clause 31](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344344) of the Schedule of the Act (because a majority of the votes cast are not in favour), the complaint or inquiry must be dismissed.
+
+<details><summary>Amendment history</summary>
+
+- Rule 76: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388973"></a>
 
-#### 77 Board must meet additional requirements if varying recommendation
+#### 77 Board must invite submission on penalty
 
-The Board may only vary a recommendation of the disciplinary committee if first—
+The Board must, before making a decision under [rule 72(b)](#DLM388968), invite the person complained about and the complainant to make a written submission to the Board, within a specified period (which must be at least 20 working days), setting out his or her opinion on—
 
-- (a) the Board requires the disciplinary committee to reconsider the recommendation for the reasons given by the Board; and
-- (b) the disciplinary committee reconsiders the recommendation, carries out any further steps considered necessary under [rule 74](#DLM388970), and reports back on whether or not the recommendation should be amended; and
-- (c) the Board considers the reconsidered recommendation.
+- (a) any penalty under [section 26](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344023) of the Act that the Board should or should not impose, and the reasons why; and
+- (b) the use of the Board’s power under [section 26(4)](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344023) of the Act to order that the person complained about must pay costs and expenses of, and incidental to, the inquiry by the Board; and
+- (c) the use of the Board’s power under [section 26(5)(b)](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344023) of the Act to publicly notify any action taken.
+
+<details><summary>Amendment history</summary>
+
+- Rule 77: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388974"></a>
 
-#### 78 Board must notify and implement decision
+#### 78 Board must notify and implement decisions
 
-(1) The Board must—
+(1) The Board must, as soon as practicable after making a decision under [rule 72(a) or (b)](#DLM388968),—
 
-- (a) notify the complainant and the person complained about of the disciplinary committee's recommendation under [rule 75](#DLM388971) and the Board's decision under [rule 76](#DLM388972), the reasons for the recommendation and decision, and their rights of appeal under the Act; and
-- (b) implement any part of the Board's decision that requires actions by it.
+- (a) notify the complainant and the person complained about of the Board’s decision, the reasons for the decision, and any rights of appeal under the Act; and
+- (b) implement any part of a decision that requires actions by the Board.
 
-(2) However, the Board must not implement an action taken under [section 25](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344022) of the Act until the expiry of a period of at least 20 working days after notifying the complainant of the Board's decision.
+(2) However, the Board must not implement an action taken under [section 25](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344022) of the Act until the expiry of a period of at least 20 working days after notifying the person complained about of the Board’s decision under [rule 72(b)](#DLM388968).
+
+<details><summary>Amendment history</summary>
+
+- Rule 78: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388975"></a>
 
@@ -1101,12 +1289,20 @@ The Board may only vary a recommendation of the disciplinary committee if first�
 - (a) assessors and assessment panels appointed under [rule 83](#DLM388982):
 - (b) evaluation panels and evaluators appointed under [rule 85](#DLM388984):
 - (c) competency assessment reviewers appointed under [rule 86](#DLM388985):
-- (d) complaints officers appointed under [rule 87](#DLM388987):
-- (e) the chairperson and alternate chairpersons of the investigation and disciplinary committees appointed under [rule 89](#DLM388989):
-- (f) investigating committees appointed under [rule 90](#DLM388990):
-- (g) disciplinary committees appointed under [rule 91](#DLM388991).
+- (d) *\[Revoked\]*
+- (e) *\[Revoked\]*
+- (f) investigating committees appointed under [rule 90](#DLM388990).
+- (g) *\[Revoked\]*
 
 (2) This rule does not limit [clause 33](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344347) of Schedule 1 of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 79(1)(d): revoked, on 29 May 2015, by [rule 10](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481950) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 79(1)(e): revoked, on 29 May 2015, by [rule 10](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481950) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 79(1)(g): revoked, on 29 May 2015, by [rule 10](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481950) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388978"></a>
 
@@ -1181,92 +1377,107 @@ The fact that the rules give a function, duty, or power to a person does not pre
 
 ### Persons with delegated functions relating to disciplinary matters
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 29 May 2015, by [rule 11](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481999) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
+
 <a id="DLM388987"></a>
 
 #### 87 Complaints officers
 
-(1) The Board may appoint, for a particular case or class of cases, a complaints officer.
+<details><summary>Amendment history</summary>
 
-(2) The Board must appoint complaints officers who—
+- Rule 87: revoked, on 29 May 2015, by [rule 11](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481999) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
 
-- (a) are registered architects; or
-- (b) have other qualifications or experience that the Board considers relevant to the subject matter of the case.
+</details>
 
-(3) In appointing a complaints officer for a case or class of cases, the Board must select a person who does not have a conflict of interest on the case or class of cases.
+*\[Revoked\]*
 
 <a id="DLM388988"></a>
 
 #### 88 Board must keep list of persons who may be members of investigating committees and disciplinary committees
 
-(1) The Board must keep a list of persons who may be members of investigating committees and disciplinary committees.
+<details><summary>Amendment history</summary>
 
-(2) The Board must select persons for the list who are registered architects and, in selecting persons, must have regard to—
+- Rule 88: revoked, on 29 May 2015, by [rule 11](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481999) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
 
-- (a) the extent of their experience in, and knowledge of, architecture and the building industry; and
-- (b) their experience in competency assessments; and
-- (c) their experience in hearing complaints relating to architecture or other professions.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM388989"></a>
 
 #### 89 Chairpersons and alternate chairpersons of investigating committees and disciplinary committees
 
-(1) The Board must appoint persons from the list kept under [rule 88](#DLM388988) to be—
+<details><summary>Amendment history</summary>
 
-- (a) the chairperson of investigating committees, and the alternate chairperson of investigating committees; and
-- (b) the chairperson of disciplinary committees, and the alternate chairperson of disciplinary committees.
+- Rule 89: revoked, on 29 May 2015, by [rule 11](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481999) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
 
-(2) The Board may appoint more than 1—
+</details>
 
-- (a) alternate chairperson of investigating committees; and
-- (b) alternate chairperson of disciplinary committees.
+*\[Revoked\]*
 
-(3) An appointment—
+### Investigating committees
 
-- (a) is for the term specified by the Board on making the appointment, up to a maximum term of 2 years; and
-- (b) may be renewed, but no person may be appointed for more than 3 consecutive terms.
+<details><summary>Amendment history</summary>
 
-(4) An alternate chairperson has all the functions, duties, and powers of the chairperson under these rules if—
+- Heading: inserted, on 29 May 2015, by [rule 12](../2015/124-registered-architects-amendment-rules-2015.md#DLM6482000) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
 
-- (a) there is no chairperson or, for any reason, the chairperson is unable to perform and exercise his or her functions, duties, and powers as chairperson; or
-- (b) in relation to a particular matter,—
-  - (i) the Board refers the matter to the alternate chairperson instead of the chairperson; or
-  - (ii) the chairperson considers it not proper or desirable to participate personally in relation to the matter.
+</details>
 
 <a id="DLM388990"></a>
 
-#### 90 Investigating committee
+#### 90 Appointment of investigating committee
 
-(1) The Board may appoint, for a particular case or class of cases, an investigating committee consisting of—
+(1) The Board may appoint, for a particular case or class of cases, an investigating committee consisting of 3 or more persons, of whom at least—
 
-- (a) the chairperson or an alternate chairperson of investigating committees; and
-- (b) 1 other person from the list kept under [rule 88](#DLM388988); and
-- (c) 1 person who is not an architect and who is acting as a representative of consumer interests.
+- (a) 1 person is a registered architect; and
+- (b) 1 person is not a registered architect (and is acting as a representative of consumer interests); and
+- (c) 2 persons are Board members; and
+- (d) 1 person is not a Board member.
 
-(2) Two members of an investigating committee appointed under subclause (1) must be Board members.
+(2) The Board, in appointing a person to an investigating committee for a case or class of cases, must have regard to—
 
-(3) In appointing a member to an investigating committee for a case or class of cases, the Board must endeavour to select a person who does not have a conflict of interest on the case or class of cases.
+- (a) the extent of the person’s experience in, and knowledge of, architecture and the building industry; and
+- (b) the extent of the person’s experience in competency assessments; and
+- (c) the extent of the person’s experience in hearing complaints relating to architecture or other professions; and
+- (d) any other qualifications or experience that the Board considers relevant to the case or class of cases.
+
+(3) In appointing a person to an investigating committee for a case or class of cases, the Board must endeavour to select a person who does not have a conflict of interest in relation to the case or class of cases.
+
+<details><summary>Amendment history</summary>
+
+- Rule 90: replaced, on 29 May 2015, by [rule 13](../2015/124-registered-architects-amendment-rules-2015.md#DLM6482002) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
+
+<a id="DLM6496375"></a>
+
+#### 90A Procedures of investigating committee
+
+(1) A decision of an investigating committee is made if it is agreed to by a majority of the members of the committee.
+
+(2) However, if the members of an investigating committee are equally divided in opinion on whether to include a recommendation, under [rule 66(2)](#DLM388961), that the Board dismiss the matter on a ground in [rule 69](#DLM388964), the decision of those members agreeing to include that recommendation is the decision of the committee.
+
+<details><summary>Amendment history</summary>
+
+- Rule 90A: inserted, on 29 May 2015, by [rule 14](../2015/124-registered-architects-amendment-rules-2015.md#DLM6482004) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388991"></a>
 
 #### 91 Disciplinary committee
 
-(1) The Board may appoint, for a particular case or class of cases, a disciplinary committee consisting of—
+<details><summary>Amendment history</summary>
 
-- (a) a chairperson or alternate chairperson; and
-- (b) 1 other person from the list kept under [rule 88](#DLM388988); and
-- (c) 1 person who is not a registered architect and who is acting as a representative of consumer interests; and
-- (d) 1 person nominated by the Building Practitioners Board.
+- Rule 91: revoked, on 29 May 2015, by [rule 15](../2015/124-registered-architects-amendment-rules-2015.md#DLM6482006) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
 
-(2) The Board may appoint, for a particular case or class of cases, a further 2 persons to a disciplinary committee if the Board considers it appropriate or necessary in the circumstances.
+</details>
 
-(3) Appointments to a disciplinary committee under subclause (2) must consist of—
-
-- (a) 1 other person from the list kept under [rule 88](#DLM388988); and
-- (b) 1 other person who is not a registered architect.
-
-(4) Whether a disciplinary committee consists of the persons described in subclause (1), or the persons described in subclause (1) together with persons appointed under subclause (2), 2 members of the disciplinary committee must also be Board members.
-
-(5) In appointing a member to a disciplinary committee for a case or class of cases, the Board must endeavour to select a person who does not have a conflict of interest on the case or class of cases.
+*\[Revoked\]*
 
 <a id="DLM388992"></a>
 
@@ -1310,7 +1521,7 @@ For the purposes of [rule 93](#DLM388996),—
 
 <details><summary>Amendment history</summary>
 
-- Part 7: inserted, on 22 May 2013, by [rule 7](../2013/150-registered-architects-amendment-rules-2013.md#DLM5201518) of the Registered Architects Amendment Rules 2013 (SR 2013/150).
+- Part 7: revoked, on 29 May 2015, by [rule 16](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481952) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
 
 </details>
 
@@ -1318,7 +1529,7 @@ For the purposes of [rule 93](#DLM388996),—
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 22 May 2013, by [rule 7](../2013/150-registered-architects-amendment-rules-2013.md#DLM5201518) of the Registered Architects Amendment Rules 2013 (SR 2013/150).
+- Heading: revoked, on 29 May 2015, by [rule 16](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481952) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
 
 </details>
 
@@ -1326,15 +1537,55 @@ For the purposes of [rule 93](#DLM388996),—
 
 #### 95 Savings provisions relating to Registered Architects Amendment Rules 2013
 
-(1) The charges set out in [Schedule 2](#DLM388999) that applied to certificates of registration immediately before the commencement of the [Registered Architects Amendment Rules 2013](../2013/150-registered-architects-amendment-rules-2013.md#DLM5201525) continue to apply in respect of the registration year that ends on 30 June 2013 as if those charges had not been replaced.
+<details><summary>Amendment history</summary>
 
-(2) This rule does not limit the application of [section 78(3)](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM85298) of the Goods and Services Tax Act 1985 in the registration year that ends on 30 June 2013.
+- Rule 95: revoked, on 29 May 2015, by [rule 16](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481952) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM6496457"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 3A](#DLM6496414)
 
 <details><summary>Amendment history</summary>
 
-- Rule 95: inserted, on 22 May 2013, by [rule 7](../2013/150-registered-architects-amendment-rules-2013.md#DLM5201518) of the Registered Architects Amendment Rules 2013 (SR 2013/150).
+- Schedule 1AA: inserted, on 29 May 2015, by [rule 17](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481933) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
 
 </details>
+
+<a id="DLM6496376"></a>
+
+#### 1 Provisions relating to Registered Architects Amendment Rules 2013
+
+(1) The charges set out in [Schedule 2](../2013/150-registered-architects-amendment-rules-2013.md#DLM5201537) that applied to certificates of registration immediately before the commencement of the Registered Architects Amendment Rules 2013 continue to apply in respect of the registration year that ends on 30 June 2013 as if those charges had not been replaced.
+
+(2) This rule does not limit the application of [section 78(3)](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM85298) of the Goods and Services Tax Act 1985 in the registration year that ends on 30 June 2013.
+
+SR 2013/150 [r 7](../2013/150-registered-architects-amendment-rules-2013.md#DLM5201518)
+
+<a id="DLM6496377"></a>
+
+#### 2 Provisions relating to Registered Architects Amendment Rules 2015
+
+**Interpretation**
+
+(1) In this clause, **2015 amendment rules** means the [Registered Architects Amendment Rules 2015](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481957).
+
+**Minimum standards for registration and continued registration**
+
+(2) Every application for registration, application for continued registration, and application for reinstatement of a suspended registration received by the Board before 1 July 2015, and not decided before that date, must be assessed, evaluated, and decided as if the 2015 amendment rules had not been made.
+
+(3) These rules, as amended by the 2015 amendment rules, apply to every application for registration, application for continued registration, and application for reinstatement of a suspended registration received by the Board on or after 1 July 2015.
+
+**Complaints and inquiries**
+
+(4) These rules, as in force immediately before the commencement of [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the 2015 amendment rules, continue to apply, and the rules as amended by the 2015 amendment rules do not apply, to every complaint received and inquiry commenced by the Board before the commencement of rule 9 of the 2015 amendment rules, and not considered or determined before that commencement.
+
+(5) These rules, as amended by the 2015 amendment rules, apply to every complaint received and inquiry commenced on or after the commencement of [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the 2015 amendment rules, regardless of whether the matter that is the subject of the complaint or inquiry occurred before, on, or after that commencement.
 
 <a id="DLM388998"></a>
 
@@ -1419,13 +1670,15 @@ This is a reprint of the Registered Architects Rules 2006 that incorporates all 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Registered Architects Amendment Rules 2015](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481957) (LI 2015/124)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
