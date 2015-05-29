@@ -9,9 +9,9 @@ assent: "2008-03-13"
 
 # Limited Partnerships Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2014-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2015-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2014
+**Version as at:** 29 May 2015
 
 **Assent:** 13 March 2008
 
@@ -354,9 +354,9 @@ A person is not affected by, or deemed to have notice or knowledge of the conten
 - (a) a person who is under 18 years of age:
 - (b) a person who is an undischarged bankrupt:
 - (c) a person who is subject to an order made under the Companies Act 1955 that continues to have effect prohibiting him or her from being a director or promoter of, or being concerned or taking part in the management of, a company within the meaning of that Act:
-- (d) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company under [section 382](../1993/105-companies-act-1993.md#DLM323249), [383](../1993/105-companies-act-1993.md#DLM323252), [385](../1993/105-companies-act-1993.md#DLM323259), or 385AA of the Companies Act 1993:
+- (d) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company under [section 382](../1993/105-companies-act-1993.md#DLM323249), [383](../1993/105-companies-act-1993.md#DLM323252), [385](../1993/105-companies-act-1993.md#DLM323259), or [385AA](../1993/105-companies-act-1993.md#DLM6463614) of the Companies Act 1993:
 - (e) a person who is prohibited from being a general partner or promoter of, or being concerned or taking part in the management of, a limited partnership under [section 103A](#DLM6252154), [103B](#DLM6252156), [103D](#DLM6252159), or [103E](#DLM6252161) of this Act:
-- (f) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
+- (f) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
 - (g) a person who is prohibited from 1 or more of the following under an order made, or a notice given, under a law of a prescribed country, State, or territory outside New Zealand:
   - (i) being a director of an overseas company:
   - (ii) being a promoter of an overseas company:
@@ -370,6 +370,7 @@ A person is not affected by, or deemed to have notice or knowledge of the conten
 <details><summary>Amendment history</summary>
 
 - Section 19A: inserted, on 1 September 2014, by [section 7](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156119) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 19A(2)(f): amended, on 29 May 2015, by [section 8](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156123) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 
 </details>
 
@@ -2217,7 +2218,7 @@ On notification of the completion of the liquidation of a limited partnership, t
 - (a) a person who has been convicted of an offence in connection with the promotion, formation, or management of a company (being an offence that is punishable by a term of imprisonment of not less than 3 months), or has been convicted of a crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961; or
 - (b) a person who has committed an offence for which the person is liable (whether convicted or not) under [Part 21](../1993/105-companies-act-1993.md#DLM323230) of the Companies Act 1993; or
 - (c) a person who has, while a director of a company and whether convicted or not,—
-  - (i) persistently failed to comply with the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or the Companies Act 1955, the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508), or the takeovers code in force under that Act or, if the company has failed to so comply, persistently failed to take reasonable steps to obtain compliance with those Acts or the code; or
+  - (i) persistently failed to comply with the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508), or the takeovers code in force under that Act or, if the company has failed to so comply, persistently failed to take reasonable steps to obtain compliance with those Acts or the code; or
   - (ii) been guilty of fraud in relation to the company or of a breach of duty to the company or a shareholder; or
   - (iii) acted in a reckless or incompetent manner in the performance of his or her duties as director; or
 - (d) a person who has, while a general partner of a limited partnership and whether convicted or not,—
@@ -2243,7 +2244,7 @@ On notification of the completion of the liquidation of a limited partnership, t
 
 (8) An order may be made under this section even though the person concerned may be criminally liable in respect of the matters on the ground of which the order is to be made.
 
-(9) If conduct by a person constitutes grounds for making an order under any 1 or more of this section, [section 43F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, [section 44F](../1993/107-takeovers-act-1993.md#DLM326702) of the Takeovers Act 1993, and [section 60A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, proceedings may be brought against that person under any 1 or more of those provisions, but no person is liable to more than 1 order under those provisions for the same conduct.
+(9) If conduct by a person constitutes grounds for making an order under any 1 or more of this section, [section 44F](../1993/107-takeovers-act-1993.md#DLM326702) of the Takeovers Act 1993, and [subpart 6](../2013/69-financial-markets-conduct-act-2013.md#DLM4091747) of Part 8 of the Financial Markets Conduct Act 2013, proceedings may be brought against that person under any 1 or more of those provisions, but no person is liable to more than 1 order under those provisions for the same conduct.
 
 (10) The Registrar of the court must, as soon as practicable after the making of an order under this section, give notice to the Registrar that the order has been made and the Registrar must give notice in the *Gazette* of the name of the person against whom the order is made.
 
@@ -2256,6 +2257,8 @@ On notification of the completion of the liquidation of a limited partnership, t
 <details><summary>Amendment history</summary>
 
 - Section 103B: inserted, on 1 September 2014, by [section 30](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156189) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 103B(3)(c)(i): amended, on 29 May 2015, by [section 31(1)](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156201) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 103B(9): amended, on 29 May 2015, by [section 31(2)](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156201) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 
 </details>
 
@@ -2827,8 +2830,19 @@ The information is—
 - (j) the full name, address, and date and place of birth of every limited partner who is a natural person:
 - (k) the name and address of every limited partner who is not a natural person:
 - (l) the full name, address, and date and place of birth of every limited partner who is a natural person and who has ceased to be a limited partner since the last annual return:
+- (la) a statement as to whether the limited partnership at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products under a regulated offer (as defined in [section 41](../2013/69-financial-markets-conduct-act-2013.md#DLM4090971) of the Financial Markets Conduct Act 2013):
+- (lb) a statement as to whether the limited partnership at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products for which a disclosure document was required to be provided under [clause 26](../2013/69-financial-markets-conduct-act-2013.md#DLM4702406) of Schedule 1 of the Financial Markets Conduct Act 2013, and, if so, the exclusion under that schedule that the offeror relied on:
+- (lc) a statement as to whether the limited partnership at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products and has knowingly relied on an exclusion under [clause 3(2)(b) or (3)](../2013/69-financial-markets-conduct-act-2013.md#DLM4092455), [4(3)](../2013/69-financial-markets-conduct-act-2013.md#DLM4092374), [8](../2013/69-financial-markets-conduct-act-2013.md#DLM4092389), [10](../2013/69-financial-markets-conduct-act-2013.md#DLM4092398), [11](../2013/69-financial-markets-conduct-act-2013.md#DLM4092405), [12](../2013/69-financial-markets-conduct-act-2013.md#DLM4092407), [15](../2013/69-financial-markets-conduct-act-2013.md#DLM4092415), [16](../2013/69-financial-markets-conduct-act-2013.md#DLM4092417), or [19](../2013/69-financial-markets-conduct-act-2013.md#DLM4702326) of Schedule 1 of the Financial Markets Conduct Act 2013, and, if so, which of those exclusions the offeror relied on:
 - (m) the name and address of every limited partner who is not a natural person and who has ceased to be a limited partner since the last annual return:
 - (n) any other prescribed information.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause (la): inserted, on 29 May 2015, by [section 17](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156134) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Schedule 2 clause (lb): inserted, on 29 May 2015, by [section 17](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156134) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Schedule 2 clause (lc): inserted, on 29 May 2015, by [section 17](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156134) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+
+</details>
 
 **Limited Partnerships Amendment Act 2014**
 
@@ -2854,6 +2868,7 @@ This Act is the [Limited Partnerships Amendment Act 2014](../2014/47-limited-par
 <details><summary>Amendment history</summary>
 
 - Section 2(1): this Act (except for sections 8, 17, and 31) brought into force, on 1 September 2014, by the [Limited Partnerships Amendment Act 2014 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/251-limited-partnerships-amendment-act-2014-commencement-order-2014.md#DLM6204200) (LI 2014/251).
+- Section 2(2): sections 8, 17, and 31 brought into force, on 29 May 2015, by the [Limited Partnerships Amendment Act 2014 Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/118-limited-partnerships-amendment-act-2014-commencement-order-2015.md#DLM6465609) (LI 2015/118).
 
 </details>
 
