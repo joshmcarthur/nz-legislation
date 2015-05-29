@@ -9,9 +9,9 @@ assent: "2014-07-02"
 
 # Limited Partnerships Amendment Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/47-limited-partnerships-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/47-limited-partnerships-amendment-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/47-limited-partnerships-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/47/en/2014-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/47-limited-partnerships-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/47-limited-partnerships-amendment-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/47-limited-partnerships-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/47/en/2015-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2014
+**Version as at:** 29 May 2015
 
 **Assent:** 2 July 2014
 
@@ -46,7 +46,8 @@ This Act is the Limited Partnerships Amendment Act 2014.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): this Act (except for sections 8, 17, and 31) brought into force, on 1 September 2014, by the [Limited Partnerships Amendment Act 2014 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/251-limited-partnerships-amendment-act-2014-commencement-order-2014.md#DLM6204200) (LI 2014/251).
+- Section 2(1): this Act (except sections 8, 17, and 31) brought into force, on 1 September 2014, by the [Limited Partnerships Amendment Act 2014 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/251-limited-partnerships-amendment-act-2014-commencement-order-2014.md#DLM6204200) (LI 2014/251).
+- Section 2(2): sections 8, 17, and 31 brought into force, on 29 May 2015, by the [Limited Partnerships Amendment Act 2014 Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/118-limited-partnerships-amendment-act-2014-commencement-order-2015.md#DLM6465609) (LI 2015/118).
 
 </details>
 
@@ -85,8 +86,6 @@ See section 2(2) & (3). Sections 8, 17 & 31 come into force by OIC.
 > **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 >
 > **overseas company** has the meaning set out in section 2(1) of the Companies Act 1993
-
-.
 
 <a id="DLM6156117"></a>
 
@@ -178,14 +177,10 @@ Section 19A(2)(f) (as inserted by [section 7](#DLM6156119) of this Act) is amend
 >   - (iii) if the residential address is in an enforcement country, whether the natural person is a director of a company that is registered (except as the equivalent of an overseas company) in that enforcement country and, if so, the prescribed information; and
 > - (da) in relation to every proposed general partner who is not a natural person, state the general partner's name and address; and
 
-.
-
 (2) [Section 52(1)](../2008/1-limited-partnerships-act-2008.md#DLM1139206) is amended by repealing paragraph (e) and substituting the following paragraphs:
 
 > - (e) contain a list of the full names, residential addresses, and dates and places of birth of the proposed limited partners who are natural persons; and
 > - (ea) contain a list of the names and addresses of the proposed limited partners who are not natural persons; and
-
-.
 
 <a id="DLM6156125"></a>
 
@@ -198,22 +193,16 @@ Section 19A(2)(f) (as inserted by [section 7](#DLM6156119) of this Act) is amend
 >   - (ii) every general partner's director, partner, or general partner who is a natural person:
 > - (ea) the name and address of every general partner who is not a natural person:
 
-.
-
 (2) [Section 57(1)](../2008/1-limited-partnerships-act-2008.md#DLM1139212) is amended by repealing paragraph (f) and substituting the following paragraph:
 
 > - (f) the date and place of birth of—
 >   - (i) every general partner who is a natural person; and
 >   - (ii) every general partner's director, partner, or general partner who is a natural person:
 
-.
-
 (3) [Section 57(1)](../2008/1-limited-partnerships-act-2008.md#DLM1139212) is amended by repealing paragraph (g) and substituting the following paragraphs:
 
 > - (g) the full name, residential address, and date and place of birth of every limited partner who is a natural person:
 > - (ga) the name and address of every limited partner who is not a natural person:
-
-.
 
 (4) [Section 57(2)](../2008/1-limited-partnerships-act-2008.md#DLM1139212) is amended by omitting “and (g)” and substituting “, (g), and (ga)”.
 
@@ -227,8 +216,6 @@ Section 19A(2)(f) (as inserted by [section 7](#DLM6156119) of this Act) is amend
 >   - (i) a general partner who is a natural person; and
 >   - (ii) a general partner's director, partner, or general partner who is a natural person:
 > - (ga) the name and address of a general partner who is not a natural person:
-
-.
 
 (2) [Section 64(3)(c)](../2008/1-limited-partnerships-act-2008.md#DLM1139220) is amended by inserting “and place” after “date”.
 
@@ -249,8 +236,6 @@ Section 19A(2)(f) (as inserted by [section 7](#DLM6156119) of this Act) is amend
 >   - (ii) each current partner's director, partner, or general partner who is a natural person:
 > - (ca) the name and address of each current partner who is not a natural person:
 > - (cb) the last known names and addresses required by paragraphs (c) and (ca) in respect of each person who has ceased to be a partner within the last 7 years:
-
-.
 
 <a id="DLM6156129"></a>
 
@@ -276,8 +261,6 @@ Section 19A(2)(f) (as inserted by [section 7](#DLM6156119) of this Act) is amend
 > - (gb) prescribing countries, States, or territories outside New Zealand for the purposes of section 19A(2)(g):
 > - (gc) prescribing countries, States, or territories outside New Zealand for the purposes of section 19A(2)(h):
 > - (gd) prescribing information required for the purposes of section 52(1)(d)(iii) and paragraphs (h) and (n) of Schedule 2:
-
-.
 
 ### New Schedule 2 added
 
@@ -308,7 +291,7 @@ Schedule 2 of the principal Act (as inserted by [Schedule 1](#DLM6156206) and [s
   - (i) that a general partner complies with the requirements in [section 8(4)](../2008/1-limited-partnerships-act-2008.md#DLM1139140) of the principal Act; and
   - (ii) the information required under [section 52(1)(d)(i) to (iii)](../2008/1-limited-partnerships-act-2008.md#DLM1139206) of the principal Act in relation to that general partner.
 
-(3) If a limited partnership fails to comply with subsection (2), the limited partnership does not comply with [section 8(4)](../2008/1-limited-partnerships-act-2008.md#DLM1139140) of the principal Act (*see* section 98A(1)(a) of the principal Act).
+(3) If a limited partnership fails to comply with subsection (2), the limited partnership does not comply with [section 8(4)](../2008/1-limited-partnerships-act-2008.md#DLM1139140) of the principal Act (*see* [section 98A(1)(a)](../2008/1-limited-partnerships-act-2008.md#DLM6252143) of the principal Act).
 
 ### Transitional provision relating to general and limited partners' place of birth information
 
@@ -334,8 +317,6 @@ Schedule 2 of the principal Act (as inserted by [Schedule 1](#DLM6156206) and [s
 [Section 4](../2008/1-limited-partnerships-act-2008.md#DLM1139110) is amended by inserting the following definition in its appropriate alphabetical order:
 
 > **control interest** has the meaning set out in sections 78B to 78E
-
-.
 
 <a id="DLM6156143"></a>
 
@@ -376,8 +357,6 @@ The following section is inserted after [section 63](../2008/1-limited-partnersh
 
 > - (aaa) ascertaining whether information provided to the Registrar is correct; or
 
-.
-
 (2) [Section 78(1)](../2008/1-limited-partnerships-act-2008.md#DLM1139239) is amended by adding “; or” and also by adding the following paragraph:
 
 > - (c) detecting offences against this Act.
@@ -387,8 +366,6 @@ The following section is inserted after [section 63](../2008/1-limited-partnersh
 > - (aaa) requiring a person, in relation to information provided to the Registrar, to—
 >   - (i) confirm that the information is correct; or
 >   - (ii) correct the information:
-
-.
 
 (4) [Section 78](../2008/1-limited-partnerships-act-2008.md#DLM1139239) is amended by inserting the following subsection after subsection (2):
 
@@ -557,8 +534,6 @@ The following sections and headings are inserted after [section 78](../2008/1-li
 > - (c) whether the information must be verified by the production of original documents or certified copies of original documents or by a statutory declaration.
 >
 > ### Other matters relating to Registrar's powers
-
-.
 
 <a id="DLM6156180"></a>
 
@@ -835,8 +810,6 @@ The following heading and sections are inserted after [section 103](../2008/1-li
 >
 > 1993 No 105 s 386
 
-.
-
 <a id="DLM6156201"></a>
 
 #### 31 Court may disqualify general partners
@@ -896,8 +869,6 @@ Insert after paragraph (l):
 > - (lb) a statement as to whether the limited partnership at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products for which a disclosure document was required to be provided under clause 26 of Schedule 1 of the Financial Markets Conduct Act 2013, and, if so, the exclusion under that schedule that the offeror relied on:
 > - (lc) a statement as to whether the limited partnership at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products and has knowingly relied on an exclusion under clause 3(2)(b) or (3), 4(3), 8, 10, 11, 12, 15, 16, or 19 of Schedule 1 of the Financial Markets Conduct Act 2013, and, if so, which of those exclusions the offeror relied on:
 
-.
-
 <a id="DLM6156209"></a>
 
 ## Schedule 3 Consequential amendments to Limited Partnerships Act 2008
@@ -911,8 +882,6 @@ Insert after paragraph (l):
 Insert after paragraph (d):
 
 > - (da) by any person for the purpose of determining whether the Registrar has inserted a note of warning in relation to a limited partnership:
-
-.
 
 <a id="DLM6156211"></a>
 
@@ -938,5 +907,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Limited Partnerships Amendment Act 2014 Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/118-limited-partnerships-amendment-act-2014-commencement-order-2015.md#DLM6465609) (LI 2015/118)
 
 [Limited Partnerships Amendment Act 2014 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/251-limited-partnerships-amendment-act-2014-commencement-order-2014.md#DLM6204200) (LI 2014/251)
