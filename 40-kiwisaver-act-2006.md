@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2015-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2015-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 May 2015
+**Version as at:** 1 June 2015
 
 **Assent:** 6 September 2006
 
@@ -2151,10 +2151,7 @@ where—
 
 The amount of interest payable by the Commissioner in respect of a person is calculated in accordance with the following formula:
 
-|  |  |
-| --- | --- |
-| (interest rate × contribution) × | interest period |
-| 365 |  |
+interest rate × contribution × interest period ÷ 365
 
 where—
 
@@ -2364,10 +2361,7 @@ For the purposes of the Income Tax Act 2007 and the [Tax Administration Act 1994
 
 (2) For the purposes of this subpart, the amount of employer contribution (gross of any ESCT) that the Commissioner is treated as receiving for any one employee is given by the following formula:
 
-|  |
-| --- |
-| a × b |
-| c |
+a × b ÷ c
 
 where—
 
@@ -2507,7 +2501,7 @@ For the purposes of [section 101A(1)](#DLM1233469), the requirements are that th
 
 (1) The amount of a compulsory employer contribution is a positive amount calculated using the following formula:
 
-(payment of gross salary or wages × CEC rate) − other contributions − hybrid schemes amount.
+(payment of gross salary or wages × CEC rate) − other contributions<br> − hybrid schemes amount.
 
 (2) The items in the formula are defined in subsections (3) to (6).
 
@@ -6141,11 +6135,16 @@ A manager may reasonably require a member who applies to make a permitted withdr
   - (i) first, from the member’s accumulation excluding the Crown contribution (disregarding any positive or negative returns for the purpose of calculating the amount of that contribution) paid in respect of the member; and
   - (ii) second, from the Crown contribution (including any positive or negative returns for the purpose of calculating the amount of that contribution), less the amount paid under [section 226](#DLM379476); and
 - (b) any withdrawal made under the relevant provision must be paid to a practitioner (within the meaning of [section 6](1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006) acting on behalf of the member; and
-- (c) the manager may require from that practitioner, before payment of the withdrawal,—
+- (c) the manager must require from that practitioner, before payment of the withdrawal,—
   - (i) a copy of an agreement for the sale and purchase (the **agreement**) of the estate in land or of the interest in a dwellinghouse on Maori land, showing the member as purchaser; and
   - (ii) for an interest in a dwellinghouse on Maori land, evidence of the member’s right to occupy the Maori land; and
-  - (iii) an undertaking that the agreement is unconditional at the time the manager makes the request; and
-  - (iv) an undertaking that the funds will be paid to the vendors as part of the purchase price or will be repaid to the manager on account of the member if settlement of the agreement is not completed by the due date or any extended date.
+  - (iii) an undertaking that the agreement is unconditional at the time the manager makes the request or, if the agreement is conditional, an undertaking that—
+    - (A) payment of any amount of the withdrawal will be held by a stakeholder; and
+    - (B) the stakeholder is obliged to hold the amount while the agreement is conditional; and
+  - (iv) if the agreement is unconditional at the time the manager makes the request, an undertaking that the amount will be paid to the vendors as part of the purchase price or will be repaid to the manager on account of the member if settlement of the agreement is not completed in accordance with the agreement by the due date or any extended date; and
+  - (v) if the agreement is conditional at the time the manager makes the request, an undertaking that—
+    - (A) the stakeholder is obliged to repay the amount to the practitioner if settlement of the agreement is not completed in accordance with the agreement by the due date or any extended date (**non-completion**), but excepting non-completion due to the purchaser’s default; and
+    - (B) the practitioner will repay the amount that the practitioner receives from the stakeholder to the manager on account of the member.
 
 (8) This clause is subject to the terms of any participation agreement that restricts or prevents the withdrawal of employer vested contributions that are not compulsory employer contributions in relation to the member.
 
@@ -6165,6 +6164,7 @@ A manager may reasonably require a member who applies to make a permitted withdr
 - Schedule 1 clause 8(6): replaced, on 1 April 2015, by [section 8(7)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Schedule 1 clause 8(7): replaced, on 1 April 2015, by [section 8(7)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419301) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Schedule 1 clause 8(7)(a)(ii): replaced (with effect at 2 pm on 21 May 2015), on 27 May 2015, by [section 7(2)](../2015/55-kiwisaver-budget-measures-act-2015.md#DLM6481414) of the KiwiSaver Budget Measures Act 2015 (2015 No 55).
+- Schedule 1 clause 8(7)(c): replaced, on 1 June 2015, by [section 9](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419308) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Schedule 1 clause 8(8): amended, on 1 April 2008, by [section 102(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
