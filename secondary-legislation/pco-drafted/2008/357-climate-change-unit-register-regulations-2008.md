@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Unit Register) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2015-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2015-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2015
+**Version as at:** 1 June 2015
 
 Anand Satyanand, Governor-General
 
@@ -371,6 +371,52 @@ An account holder may not transfer temporary certified emission reduction units 
 #### 11 New Zealand units may only be transferred to certain overseas registries
 
 New Zealand units may not be transferred from the unit register to an overseas registry unless the overseas registry is a registry prescribed in regulations made under the Act.
+
+### Carry-over of units
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2015, by [regulation 6](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6282807) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
+
+</details>
+
+<a id="DLM6497106"></a>
+
+#### 11A Certified emission reduction units or emission reduction units not to be carried-over
+
+(1) On or after 1 June 2015, certified emission reduction units or emission reduction units from the first commitment period in a holding account may not be carried-over.
+
+(2) However, the limitation in subclause (1) does not apply to certified emission reduction units or emission reduction units from the first commitment period in a Crown holding account.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11A: inserted, on 1 June 2015, by [regulation 6](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6282807) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
+
+</details>
+
+<a id="DLM6497108"></a>
+
+#### 11B Certified emission reduction units, emission reduction units, or removal units not to be transferred to surrender account or Crown holding account
+
+An account holder may not, on or after 1 June 2015, transfer certified emission reduction units, emission reduction units, or removal units from the first commitment period to a surrender account or a Crown holding account.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11B: inserted, on 1 June 2015, by [regulation 6](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6282807) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
+
+</details>
+
+<a id="DLM6497110"></a>
+
+#### 11C Certified emission reduction units, emission reduction units, or removal units not to be repaid to the Crown
+
+An account holder may not, on or after 1 June 2015, repay certified emission reduction units, emission reduction units, or removal units from the first commitment period to a Crown holding account or other account held by the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11C: inserted, on 1 June 2015, by [regulation 6](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6282807) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
+
+</details>
 
 ### Closing holding accounts
 
