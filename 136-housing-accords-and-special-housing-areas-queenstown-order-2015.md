@@ -1,0 +1,113 @@
+---
+title: "Housing Accords and Special Housing Areas (Queenstown) Order 2015"
+work: "secondary-legislation/pco-drafted/2015/136"
+number: "LI 2015/136"
+made: "2015-06-02"
+gazetted: "2015-06-04"
+---
+
+<a id="DLM6482500"></a>
+
+# Housing Accords and Special Housing Areas (Queenstown) Order 2015
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/136-housing-accords-and-special-housing-areas-queenstown-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/136-housing-accords-and-special-housing-areas-queenstown-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/136-housing-accords-and-special-housing-areas-queenstown-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/136/en/2015-06-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 2nd day of June 2015
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [sections 15 to 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) of the Housing Accords and Special Housing Areas Act 2013, His Excellency the Governor-General makes the following order, acting—
+
+- (a) on the advice and with the consent of the Executive Council; and
+- (b) on the recommendation of the Minister for Building and Housing made in accordance with [sections 15(2) and (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) and [16(2), (3), and (4)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) of that Act.
+
+**Order**
+
+<a id="DLM6482504"></a>
+
+#### 1 Title
+
+This order is the Housing Accords and Special Housing Areas (Queenstown) Order 2015.
+
+<a id="DLM6482505"></a>
+
+#### 2 Commencement
+
+This order comes into force on 9 June 2015.
+
+<a id="DLM6482506"></a>
+
+#### 3 Interpretation
+
+In this order, **Act** means the [Housing Accords and Special Housing Areas Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md).
+
+<a id="DLM6482508"></a>
+
+#### 4 Declaration of special housing area
+
+(1) The area comprising all the land identified in the [Schedule](#DLM6482510) of this order is declared to be a special housing area for the purposes of the Act.
+
+(2) If there is any inconsistency between the description of the land comprising the special housing area and the map of that land, the description prevails.
+
+<a id="DLM6482509"></a>
+
+#### 5 Criteria for qualifying developments in special housing area
+
+The following criteria apply for qualifying developments in the special housing area declared by [clause 4](#DLM6482508):
+
+- (a) the maximum number of storeys that buildings may have is 2:
+- (b) the maximum calculated height that buildings must not exceed is 27 metres (as provided for in [section 14(1)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) of the Act):
+- (c) the minimum number of dwellings that must be built is 4.
+
+<a id="DLM6482510"></a>
+
+## Schedule Bridesdale Farm special housing area
+
+[cl 4](#DLM6482508)
+
+<a id="DLM6482511"></a>
+
+##### Map of special housing area
+
+![Bridesdale Farm special housing area](136-housing-accords-and-special-housing-areas-queenstown-order-2015/schbridesdaleg1v2.jpg) Bridesdale Farm special housing area
+
+<a id="DLM6482513"></a>
+
+##### Description of area declared to be Bridesdale Farm special housing area
+
+|  |  |  |
+| --- | --- | --- |
+| **Land identification** | **CT number** | **Area (ha)** |
+| Lot 3 DP 337268 | 152862 | 0.4013 |
+| Lot 1 DP 26719 | OT18D/353 | 3.8393 |
+| Lot 4 DP 447906 | Part 566248 | 27.3981 |
+| Lot 3 DP 392823 | 373464 | 0.6483 |
+
+Michael Webster,<br>Clerk of the Executive Council.
+
+<a id="DLM6482516"></a>
+
+## Explanatory note
+
+*This note is not part of the order, but is intended to indicate its general effect.*
+
+This order, which comes into force on 9 June 2015, declares an area in Queenstown to be a special housing area for the purposes of the [Housing Accords and Special Housing Areas Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) (the **Act**). The land comprising the special housing area is described and shown on a map in the *[Schedule](#DLM6482510)* of the order.
+
+The order also specifies the criteria that a development in the special housing area must meet in order to be a qualifying development for the purposes of the Act. Those criteria, which are additional to the requirement under the Act that the development will be predominantly residential, relate to—
+
+- the minimum number of dwellings that must be built:
+- the maximum number of storeys that buildings in the development may have and the maximum height that buildings may be.
+
+This order does not prescribe affordability criteria for the special housing area.
+
+The overall effect of the order is that if a proposed development in the special housing area will be predominantly residential and meets the criteria specified for qualifying developments, applications for resource consents relating to the development can (but do not have to) be made under the Act instead of under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264). Also, because Queenstown-Lakes District Council is a party to a housing accord under the Act, an applicant for a resource consent can request a variation to the Queenstown-Lakes District Plan in certain circumstances where that is associated with the resource consent application.
+
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+
+Date of notification in *Gazette*: 4 June 2015.
+
+This order is administered by the Ministry of Business, Innovation, and Employment.
