@@ -10,9 +10,9 @@ gazetted: "2002-12-06"
 
 # Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/373/en/2014-10-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/373/en/2015-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 October 2014
+**Version as at:** 4 June 2015
 
 Silvia Cartwright, Governor-General
 
@@ -306,7 +306,7 @@ Neither LIC nor the manager of the core database may enter into exclusive arrang
 
 (2) The Panel is a body corporate with perpetual succession.
 
-(3) The Panel is not a Crown entity for the purposes of the [section 7](../../../act/public/2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+(3) The Panel is not a Crown entity for the purposes of [section 7](../../../act/public/2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
 <details><summary>Amendment history</summary>
 
@@ -486,17 +486,17 @@ LIC and the manager of the core database must comply with every decision of the 
 - (b) the fact that an application has been made:
 - (c) the fact that any data in the core database has been made available as a result of an application.
 
-(2) In subclause (1), **any other person** includes—
+(2) In subclause (1), **any other person** includes any person who is both—
 
-- (a) any director, employee, or contractor of LIC or of the manager of the core database; and
-- (b) any associated person of LIC or of the manager who is involved in any activity of LIC’s or the manager’s other than the operation of the database of which the core database forms a part.
+- (a) a director, employee, contractor, or associated person of LIC or of the manager; and
+- (b) a person involved in any activity of LIC’s or of the manager’s, other than the operation of the database of which the core database forms a part.
 
 (3) Subclause (1) applies subject to any agreement that an applicant may reach with LIC or the manager of the core database in relation to their application.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 25(1): amended, on 2 October 2014, by [regulation 21(1)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249634) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
-- Regulation 25(2): replaced, on 2 October 2014, by [regulation 21(2)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249634) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
+- Regulation 25(2): replaced, on 4 June 2015, by [regulation 4](../2015/80-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6456308) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2015 (LI 2015/80).
 - Regulation 25(3): amended, on 2 October 2014, by [regulation 21(3)](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249634) of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 (LI 2014/295).
 
 </details>
@@ -1317,7 +1317,7 @@ Date of notification in *Gazette*: 6 December 2001.
 
 ### 1 General
 
-This is a reprint of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a reprint of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
 ### 2 Legal status
 
@@ -1328,6 +1328,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2015](../2015/80-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6456300) (LI 2015/80)
 
 [Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014](../2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM6249600) (LI 2014/295)
 
