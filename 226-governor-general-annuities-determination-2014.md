@@ -10,9 +10,9 @@ gazetted: "2014-07-03"
 
 # Governor-General (Annuities) Determination 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/226-governor-general-annuities-determination-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/226-governor-general-annuities-determination-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/226-governor-general-annuities-determination-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/226/en/2015-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/226-governor-general-annuities-determination-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/226-governor-general-annuities-determination-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/226-governor-general-annuities-determination-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/226/en/2015-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2015
+**Version as at:** 4 June 2015
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 <details><summary>Amendment history</summary>
 
-- Governor-General (Annuities) Determination 2014: expired, on 31 March 2015, by [clause 3](#DLM6169706).
+- Governor-General (Annuities) Determination 2014: revoked (with effect on 1 April 2015 and after expiring on 31 March 2015), on 4 June 2015, by [clause 5](#DLM6169708) of the Governor-General (Annuities) Determination 2015 (LI 2015/144).
 
 </details>
 
@@ -113,5 +113,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Governor-General (Annuities) Determination 2015 (LI 2015/144): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/144-governor-general-annuities-determination-2015.md)
 
 Governor-General (Annuities) Determination 2014 (LI 2014/226): [clause 3](#DLM6169706)
