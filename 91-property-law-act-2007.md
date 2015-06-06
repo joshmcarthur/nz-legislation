@@ -9,9 +9,9 @@ assent: "2007-10-04"
 
 # Property Law Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2015-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 6 June 2015
 
 **Assent:** 4 October 2007
 
@@ -1545,7 +1545,13 @@ The tort of permissive waste is abolished.
 
 #### 77 Non-application of Part to security interests in consumer goods
 
-Nothing in [subparts 3 to 8](#DLM969263) applies to security interests in consumer goods to which the [Credit (Repossession) Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) applies.
+Nothing in [subparts 3 to 8](#DLM969263) applies to security interests in consumer goods to which Part 3A of the Credit Contracts and Consumer Finance Act 2003 applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 77: amended, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
 
 <a id="DLM969236"></a>
 
@@ -7846,8 +7852,6 @@ Definition of land in [section 2(1)](../1965/22-building-societies-act-1965.md#D
 >   - (i) a licence to occupy (within the meaning of section 121A of the Land Transfer Act 1952); or
 >   - (ii) a deferred payment licence (within the meaning of section 2 of the Land Act 1948)
 
-.
-
 [Section 56G](../1965/22-building-societies-act-1965.md#DLM371776): omit “section 79 of the Property Law Act 1952” and substitute “section 83 of the Property Law Act 2007, and without affecting section 9 of that Act”.
 
 <a id="DLM1435106"></a>
@@ -7912,8 +7916,6 @@ Insert after [section 95](../1993/105-companies-act-1993.md#DLM320457):
 >
 > 1952 No 51 s 151D
 
-.
-
 [Section 181(3)](../1993/105-companies-act-1993.md#DLM320848): repeal and substitute:
 
 > (3) Sections 19 to 21 of the Property Law Act 2007 apply, with all necessary modifications, in relation to a power of attorney executed by a company, to the same extent as if the company was a natural person and as if the commencement of the liquidation or, if there is no liquidation, the removal from the register kept for the purposes of this Act of the company was an event revoking the power of attorney within the meaning of those sections.
@@ -7964,8 +7966,6 @@ Insert after [section 95](../1993/105-companies-act-1993.md#DLM320457):
 [Section 15(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md): repeal and substitute:
 
 > - (g) sections 253 to 260 of the Property Law Act 2007 (which relate to relief against cancellation of leases for breach of covenant or condition):
-
-.
 
 <a id="DLM1435111"></a>
 
@@ -8063,8 +8063,6 @@ Heading to [section 67ZC](../1949/19-forests-act-1949.md#DLM257124): omit “**S
 
 > - (d) a disposition of property to which subpart 6 of Part 6 (setting aside of dispositions that prejudice creditors) of the Property Law Act 2007 applies:
 
-.
-
 [Section 206(1)(d)](../2006/55-insolvency-act-2006.md#DLM386967): repeal and substitute:
 
 > - (d) a disposition of property to which subpart 6 of Part 6 (setting aside of dispositions that prejudice creditors) of the Property Law Act 2007 applies.
@@ -8094,8 +8092,6 @@ Item relating to the Property Law Act 1952 in Part 1 of [Schedule 2](https://git
 [Section 13(2)(a)](../1985/117-insurance-law-reform-act-1985.md#DLM76609): repeal and substitute:
 
 > - (a) a claim by a purchaser against an insurer under this section, that the vendor otherwise would not be entitled to be indemnified by the insurer or to require reinstatement because the vendor has suffered no loss or has suffered diminished loss because the vendor is or was entitled to be paid all, or the balance of, the purchase price, by the purchaser; or
-
-.
 
 <a id="DLM1435126"></a>
 
@@ -8281,8 +8277,6 @@ New section 110A: insert after [section 110](../1999/126-personal-property-secur
 >
 > 1952 No 51 s 103B
 
-.
-
 [Section 114(2)(b)](../1999/126-personal-property-securities-act-1999.md#DLM47109): omit “after default”.
 
 [Section 114(2)(e)](../1999/126-personal-property-securities-act-1999.md#DLM47109): repeal and substitute:
@@ -8379,8 +8373,6 @@ Paragraph (c) of the definition of **receiver** in [section 2(1)](../1993/122-re
 > - (c) a mortgagee who, whether personally or through an agent, exercises a power to—
 >   - (i) enter into possession of mortgaged property in a manner referred to in section 137 of the Property Law Act 2007; or
 >   - (ii) sell or otherwise alienate mortgaged property; or
-
-.
 
 [Section 9](../1993/122-receiverships-act-1993.md#DLM327715): repeal.
 
@@ -8564,6 +8556,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Te Urewera Act 2014 (2014 No 51): [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949)
+
+Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630)
 
 Auctioneers Act 2013 (2013 No 148): [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558)
 
