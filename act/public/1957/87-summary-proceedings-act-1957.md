@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2015-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 6 June 2015
 
 **Assent:** 24 October 1957
 
@@ -104,6 +104,7 @@ Title
 - (fb) [section 40D](../1986/121-fair-trading-act-1986.md#DLM6156683) of the Fair Trading Act 1986; or
 - (g) [section 139](../1998/110-land-transport-act-1998.md#DLM435155) of the Land Transport Act 1998; or
 - (h) [section 260A](../1996/88-fisheries-act-1996.md#DLM399320) of the Fisheries Act 1996; or
+- (ha) [section 105C](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6503532) of the Credit Contracts and Consumer Finance Act 2003; or
 - (i) [section 162](../1999/142-animal-welfare-act-1999.md#DLM51911) of the Animal Welfare Act 1999; or
 - (j) [section 357](../2003/51-gambling-act-2003.md#DLM210713) of the Gambling Act 2003; or
 - (ja) [section 74](../2013/53-psychoactive-substances-act-2013.md#DLM5043105) of the Psychoactive Substances Act 2013; or
@@ -144,6 +145,7 @@ Title
 - Section 2(1) **infringement notice** paragraph (fb): replaced, on 17 June 2014, by [section 30](../2013/143-fair-trading-amendment-act-2013.md#DLM4777839) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 2(1) **infringement notice** paragraph (g): replaced, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) **infringement notice** paragraph (h): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 2(1) **infringement notice** paragraph (ha): inserted, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 2(1) **infringement notice** paragraph (i): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) **infringement notice** paragraph (j): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) **infringement notice** paragraph (ja): inserted, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
@@ -7571,6 +7573,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Summary Proceedings Amendment Act 2015](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6403896) (2015 No 35)
+
+Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630)
 
 Fair Trading Amendment Act 2013 (2013 No 143): [section 30](../2013/143-fair-trading-amendment-act-2013.md#DLM4777839)
 
