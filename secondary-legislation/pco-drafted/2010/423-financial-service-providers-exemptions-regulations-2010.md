@@ -10,9 +10,9 @@ gazetted: "2010-11-25"
 
 # Financial Service Providers (Exemptions) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/423/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/423/en/2015-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 6 June 2015
 
 Anand Satyanand, Governor-General
 
@@ -226,6 +226,86 @@ The New Zealand Police is exempt from the application of the Act.
 
 </details>
 
+<a id="DLM6502102"></a>
+
+#### 14B Exemption for creditors involved in securitisation, etc, where transfer of rights under consumer credit contract on or after 6 June 2015
+
+(1) A person (the **new creditor**) is exempt from the application of the Act in respect of providing a financial service of being a creditor under a credit contract in cases where—
+
+- (a) the new creditor becomes a creditor under the contract by reason only of a transfer of the kind referred to in [section 26A(1)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6502038) of the Credit Contracts and Consumer Finance Act 2003 (the **2003 Act**) that takes effect on or after 6 June 2015; and
+- (b) [section 26A](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6502038) of the 2003 Act does not apply in the case of the transfer by virtue of [regulation 19](../2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#DLM6504357) of the Credit Contracts and Consumer Finance Regulations 2004 (the **2004 Regulations**); and
+- (c) [regulation 20](../2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#DLM6504319) of the 2004 Regulations applies.
+
+(2) If the new creditor is exempt under subclause (1) in respect of a credit contract (the **relevant contract**) but a disqualifying event occurs after the transfer, the exemption in respect of the relevant contract ends at the close of the tenth working day after the day on which the new creditor becomes aware, or ought reasonably to have become aware, of the disqualifying event.
+
+(3) For the purposes of subclause (2), each of the following is a **disqualifying event**:
+
+- (a) a right of the new creditor in respect of a debtor or guarantor is exercised or enforced, or a debtor or guarantor is contacted by or on behalf of the new creditor in relation to the exercise or enforcement of such a right, otherwise than by or through the contract manager acting under the management contract:
+- (b) a duty of the new creditor in respect of a debtor or guarantor is performed, or a debtor or guarantor is contacted by or on behalf of the new creditor in relation to the performance of such a duty, otherwise than by or through the contract manager acting under the management contract:
+- (c) the term of the management contract ends or that contract ends in some other way:
+- (d) condition D in [regulation 20(5)](../2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#DLM6504319) of the 2004 Regulations ceases to be met (reading references in that regulation to the disclosure deadline as references to all times after the disclosure deadline):
+- (e) a complaint is made to an approved dispute resolution scheme of which the contract manager is a member and the contract manager fails to comply with—
+  - (i) the rules of the scheme as they apply to the complaint (including as referred to in [regulation 20(5)(b)(ii)](../2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#DLM6504319) of the 2004 Regulations); or
+  - (ii) any resolution of the complaint binding on the contract manager (including as referred to in that regulation):
+- (f) a person has a complaint that no approved dispute resolution scheme can resolve (despite condition D in [regulation 20(5)](../2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#DLM6504319) of the 2004 Regulations) where that is the case solely because the new creditor is not a member of any such scheme in respect of being a creditor under the relevant contract.
+
+(4) Subclause (3)(a) and (b) applies (without limitation) in relation to rights and duties under the relevant contract, a guarantee, a security interest, or an enactment.
+
+(5) Subclause (3)(b) does not apply if an enactment prevents the performance of the duty being done, or the contact being made, by or through the contract manager acting under the management contract.
+
+(6) In subclause (3)(e) and (f), **complaint** means a complaint in relation to the providing of any financial service connected with the relevant contract.
+
+(7) If the new creditor transfers (whether by assignment or operation of law) all of the new creditor’s rights under the relevant contract to another person,—
+
+- (a) subclause (3) applies, for the purpose of determining whether a disqualifying event occurs at or after the time that the transfer by the new creditor takes effect, as if paragraphs (a) to (e) of that subclause were deleted; but
+- (b) the exemption in respect of the relevant contract ends if, after the time that the transfer by the new creditor takes effect, there is a transfer (whether by assignment or operation of law) to the new creditor of any rights under the relevant contract.
+
+(8) In subclauses (3) to (7), terms that are defined in [regulation 19](../2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#DLM6504357) or [20](../2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#DLM6504319) of the 2004 Regulations have the meaning given in that regulation and, in subclause (4), **security interest** has the meaning given in [section 5](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of the 2003 Act.
+
+(9) If an exemption (including an exemption under this subclause or [regulation 14C(2)](#DLM6502111)) ends under subclause (7)(b) or regulation 14C(7),—
+
+- (a) a new exemption is given to the new creditor in respect of the financial service of being a creditor under the relevant contract if—
+  - (i) [section 26A](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6502038) of the 2003 Act does not apply in the case of the transfer to the new creditor referred to in subclause (7)(b) or [regulation 14C(7)](#DLM6502111) by virtue of [regulation 19](../2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#DLM6504357) of the 2004 Regulations; and
+  - (ii) [regulation 20](../2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#DLM6504319) of the 2004 Regulations applies; and
+- (b) subclauses (2) to (8) and this subclause apply to the new exemption as they apply to an exemption under subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14B: inserted, on 6 June 2015, by [regulation 4](../2015/84-financial-service-providers-exemptions-amendment-regulations-2015.md#DLM6457167) of the Financial Service Providers (Exemptions) Amendment Regulations 2015 (LI 2015/84).
+
+</details>
+
+<a id="DLM6502111"></a>
+
+#### 14C Exemption for creditors involved in securitisation, etc, where transfer of rights under consumer credit contract before 6 June 2015
+
+(1) This regulation applies if a person (the **new creditor**) becomes a creditor under a credit contract (the **relevant contract**) by reason only of a transfer (the **relevant transfer**) of the kind referred to in [section 26A(1)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6502038) of the Credit Contracts and Consumer Finance Act 2003 that takes effect before 6 June 2015.
+
+(2) The new creditor is exempt from the application of the Act in respect of the financial service of being a creditor under the relevant contract if [regulation 14B(1)](#DLM6502102) would have exempted the new creditor in that respect had—
+
+- (a) the relevant transfer taken effect immediately after the beginning of 6 June 2015; and
+- (b) references in [regulation 20](../2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#DLM6504319) of the Credit Contracts and Consumer Finance Regulations 2004 to the disclosure deadline been references to the time immediately after the beginning of 6 June 2015.
+
+(3) If a disqualifying event occurs, the exemption under subclause (2) ends at the close of the tenth working day after the day on which the new creditor becomes aware, or ought reasonably to have become aware, of the disqualifying event.
+
+(4) [Regulation 14B(3) to (8)](#DLM6502102) applies for the purposes of the exemption.
+
+(5) For the purposes of subclause (4), in [regulation 14B(3)(d)](#DLM6502102), the reference to all times after the disclosure deadline is to be read as a reference to all times after the beginning of 6 June 2015.
+
+(6) The new creditor is exempt from the application of the Act in respect of the financial service of being a creditor under the relevant contract if—
+
+- (a) the relevant transfer is made for the purposes of securitisation or covered bond arrangements or similar arrangements; and
+- (b) before 6 June 2015, the new creditor transfers (whether by assignment or operation of law) all of the new creditor’s rights under the relevant contract to another person; and
+- (c) because of the transfer referred to in paragraph (b), the new creditor has no rights under the relevant contract at the beginning of 6 June 2015.
+
+(7) If there is a transfer (whether by assignment or operation of law) to the new creditor of any rights under the relevant contract that takes effect after the beginning of 6 June 2015, the exemption under subclause (6) ends at the close of the tenth working day after the day on which the transfer takes effect.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14C: inserted, on 6 June 2015, by [regulation 4](../2015/84-financial-service-providers-exemptions-amendment-regulations-2015.md#DLM6457167) of the Financial Service Providers (Exemptions) Amendment Regulations 2015 (LI 2015/84).
+
+</details>
+
 <a id="DLM3362961"></a>
 
 ## Part 2 Exemption from obligation to be member of dispute resolution scheme
@@ -266,5 +346,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Service Providers (Exemptions) Amendment Regulations 2015](../2015/84-financial-service-providers-exemptions-amendment-regulations-2015.md#DLM6457159) (LI 2015/84)
 
 [Financial Service Providers (Exemptions) Amendment Regulations 2014](../2014/336-financial-service-providers-exemptions-amendment-regulations-2014.md#DLM6286517) (LI 2014/336)
