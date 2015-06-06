@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2015-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2015-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2015
+**Version as at:** 6 June 2015
 
 **Assent:** 16 November 2009
 
@@ -2552,33 +2552,25 @@ An immigration officer may cancel a transit visa at any time but, if he or she c
 - (b) the prevention, detection, investigation, prosecution, and punishment of immigration offences:
 - (c) the protection of border security.
 
-(2) If the circumstances in subsection (3) exist, a person to whom [section 96](#DLM1440730) applies must—
+(2) A person (being a carrier, or a person in charge, of a craft) to whom [section 96](#DLM1440730) applies must provide the chief executive with the information prescribed for the purposes of this subsection about every person who intended to board the craft for the purpose of travelling to New Zealand, including persons who did not in fact board the craft for any reason (including because of a decision made by the chief executive under [section 97](#DLM1440731)).
 
-- (a) provide the chief executive with information of the prescribed kind about a person who intended to board a craft for the purpose of travelling to New Zealand, whether or not he or she did in fact board the craft (including, but not limited to, if he or she did not board the craft as a result of a decision made by the chief executive under [section 97](#DLM1440731)); and
-- (b) ensure that the chief executive has access to the information described in paragraph (a).
+(3) The chief executive may, in writing, exempt a person to whom [section 96](#DLM1440730) applies from providing some or all of the information required under subsection (2) in all or any specified circumstances.
 
-(3) The circumstances are that the chief executive has made the request for the information not more than 14 days before or after the arrival in New Zealand of the craft on which the person to whom the information relates intended to, or did, travel to New Zealand.
+(4) A person granted an exemption under subsection (3) must, despite that exemption, comply with any request made by the chief executive, not more than 14 days before or after the arrival of a craft in New Zealand, for some or all of the information prescribed for the purposes of subsection (2).
 
-(4) A person to whom subsection (2) applies must ensure that the chief executive has access to the information—
+(5) Information required under subsection (2) or (4) must be provided, or otherwise made available,—
 
-- (a) in an approved form and manner and on the date specified by the chief executive; and
-- (b) for the period from the date specified by the chief executive until 14 days after the arrival in New Zealand of the craft on which the person to whom the information relates intended to, or did, travel to New Zealand.
+- (a) in a form and manner approved by the chief executive; and
+- (b) on the date, or at the time, specified by the chief executive; and
+- (c) for the period, if any, specified by the chief executive.
 
-(5) Information collected or accessed by the chief executive under subsections (2) and (4) may be retained by the chief executive only if any of the following circumstances apply:
+(6) Information provided or otherwise made available to the chief executive under this section may be retained by the chief executive for any of the purposes listed in subsection (1).
 
-- (a) the chief executive decided under [section 97(1)(b)](#DLM1440731) that the person may not board a craft for the purpose of travelling to New Zealand:
-- (b) the person has been refused a visa and entry permission—
-  - (i) on arrival; or
-  - (ii) in a place designated by the chief executive under [section 383](#DLM2391801):
-- (c) the information needs to be retained as part of a record of a particular action having been taken in relation to the person to whom it relates (for example, a record that a person was interviewed on arrival):
-- (d) the information gives the chief executive good cause to suspect that an offence against this Act is being, or may have been, committed:
-- (e) the information gives the chief executive good cause to suspect that a risk to border security exists.
+<details><summary>Amendment history</summary>
 
-(6) In this section, **approved form and manner** means a form and manner (for example, an electronic form and manner) approved by the chief executive for the purpose of providing him or her with access to information under subsection (2).
+- Section 102: replaced, on 6 June 2015, by [section 28](../2015/48-immigration-amendment-act-2015.md#DLM5655072) of the Immigration Amendment Act 2015 (2015 No 48).
 
-(7) To avoid doubt, information retained under subsection (5) may be further dealt with as permitted under the Privacy Act 1993.
-
-1987 No 74 [s 125AD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+</details>
 
 ### Obligations on persons arriving in New Zealand
 
@@ -8581,14 +8573,14 @@ Every person commits an offence against this Act who, not being an immigration o
 - (a) fails without reasonable excuse to comply with any of the carrier's or the person's responsibilities under [section 96(2)](#DLM1440730); or
 - (b) allows a person to travel to New Zealand before a decision has been made by the chief executive under [section 97(1)](#DLM1440731); or
 - (c) having been notified under [section 97(2)](#DLM1440731) of a decision made by the chief executive under [section 97(1)(b) or (c)](#DLM1440731), without reasonable excuse fails to ensure that the person to whom the decision relates complies with it; or
-- (d) fails without reasonable excuse to provide the chief executive with information under [section 102(2)(a)](#DLM1440735); or
-- (e) fails without reasonable excuse to ensure the chief executive has access to information under [section 102(2)(b)](#DLM1440735).
+- (d) fails without reasonable excuse to comply with any of the carrier’s or the person’s obligations under [section 102(2), (4), or (5)](#DLM1440735).
+- (e) *\[Repealed\]*
 
 (2) Every carrier, or person in charge, of a craft commits an offence who fails without reasonable excuse to comply with any of the requirements of—
 
 - (a) [section 101(1)(a)](#DLM1440734); or
 - (b) [section 118(1)(a)](#DLM1440766); or
-- (c) [sections 101(1)(b)](#DLM1440734), (c), and (d),[101(2)](#DLM1440734), and [118(1)(b) and (c)](#DLM1440766).
+- (c) [sections 101(1)(b), (c), and (d)](#DLM1440734), [101(2)](#DLM1440734), and [118(1)(b) and (c)](#DLM1440766).
 
 (3) Every person in charge of a craft commits an offence who fails without reasonable excuse to comply with [section 101(3)](#DLM1440734).
 
@@ -8600,6 +8592,13 @@ Every person commits an offence against this Act who, not being an immigration o
 - (b) whether the offence occurred in or outside New Zealand.
 
 1987 No 74 [ss 125AA(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [125AC(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [125AE(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [125(6)–(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 349(1)(d): replaced, on 6 June 2015, by [section 85](../2015/48-immigration-amendment-act-2015.md#DLM5655165) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 349(1)(e): repealed, on 6 June 2015, by [section 85](../2015/48-immigration-amendment-act-2015.md#DLM5655165) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1441157"></a>
 
