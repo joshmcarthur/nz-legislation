@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2005-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2015-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2005
+**Version as at:** 6 June 2015
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the Ministry of Consumer Affairs.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 138](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213530) of the Credit Contracts and Consumer Finance Act 2003, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -71,6 +71,140 @@ These regulations come into force on 1 April 2005.
 (2) An example used in these regulations is only illustrative of the provision to which it relates. It does not limit the provision.
 
 (3) If an example and the provision to which it relates are inconsistent, the provision prevails.
+
+### Publication of costs of borrowing information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 June 2015, by [regulation 4](../2015/57-credit-contracts-and-consumer-finance-amendment-regulations-2015.md#DLM6409508) of the Credit Contracts and Consumer Finance Amendment Regulations 2015 (LI 2015/57).
+
+</details>
+
+<a id="DLM6504332"></a>
+
+#### 4A Publication of costs of borrowing information
+
+(1) This regulation applies for the purpose of [section 9K](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501329) of the Act.
+
+**General rules**
+
+(2) The information required to be made publicly available (**costs of borrowing information**) must contain, for every class of credit contract offered by the creditor, the information prescribed by [regulations 4B to 4D](#DLM6503003).
+
+**Rules about publication on Internet sites**
+
+(3) To meet the requirements under [section 9K(3)(a)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501329) of the Act,—
+
+- (a) each part of the costs of borrowing information for a class of credit contracts must be presented with the other parts of the costs of borrowing information for that class of credit contracts in a form that enables a borrower to ascertain readily the total costs of borrowing (for example, interest rates and fees for a class of credit contracts may be presented together on the same webpage or with prominent links provided between them); and
+- (b) the costs of borrowing information must be accessible at all reasonable times.
+
+**Rule when information supplied on request**
+
+(4) Costs of borrowing information that is supplied to a requestor under [section 9K(4)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501329) of the Act must include the date from which the information applies (for example, fees current as at \[*date*\]) or the date on which the information is supplied.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4A: inserted, on 6 June 2015, by [regulation 4](../2015/57-credit-contracts-and-consumer-finance-amendment-regulations-2015.md#DLM6409508) of the Credit Contracts and Consumer Finance Amendment Regulations 2015 (LI 2015/57).
+
+</details>
+
+<a id="DLM6503003"></a>
+
+#### 4B Information about interest rates
+
+(1) The costs of borrowing information must include—
+
+- (a) the annual interest rate or rates (with the rate or rates being expressed in terms of a percentage); and
+- (b) if there is more than 1 rate, how or when each rate applies; and
+- (c) if an annual interest rate is fixed for a period, the period during which the annual interest rate is fixed; and
+- (d) if an annual interest rate is variable or adjustable, a statement to that effect.
+
+(2) The rate or rates made publicly available in the costs of borrowing information—
+
+- (a) must be the rate or rates that are ordinarily available to borrowers who meet the lender’s borrowing requirements for that class of credit contracts; and
+- (b) must be the current annual interest rate or rates, if the rate is variable or adjustable; and
+- (c) must, if expressed by reference to a range, be accompanied by a brief description of the factors that the lender may consider to determine the specific interest rate for particular classes of borrower.
+
+(3) If a higher interest rate than the rate or rates made publicly available under subclauses (1) and (2) may apply to a specific borrower (or class of borrowers) or in specific situations, the costs of borrowing information must include—
+
+- (a) a statement to that effect; and
+- (b) a brief description of the factors that the lender may consider to determine the specific interest rate for that borrower or those borrowers or situations (if applicable); and
+- (c) the margin (or maximum margin) that may be added or the interest rate (or maximum interest rate) that may apply (if known).
+
+(4) If a higher interest rate may be imposed under the contract in the event of a default in payment or the credit limit being exceeded, this regulation applies as follows:
+
+- (a) references to **annual interest rate** include the default interest charge rate; and
+- (b) the creditor must make the costs of borrowing information for the default interest charge rate publicly available in accordance with this regulation separately from the information on the annual interest rates.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4B: inserted, on 6 June 2015, by [regulation 4](../2015/57-credit-contracts-and-consumer-finance-amendment-regulations-2015.md#DLM6409508) of the Credit Contracts and Consumer Finance Amendment Regulations 2015 (LI 2015/57).
+
+</details>
+
+<a id="DLM6504335"></a>
+
+#### 4C Information about charging interest
+
+(1) The costs of borrowing information must include a brief description of the frequency with which interest charges may be debited under the contract.
+
+(2) However, the costs of borrowing information need not include that description if interest charges will always be debited as frequently as, or less frequently than, payments become due under the contract.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4C: inserted, on 6 June 2015, by [regulation 4](../2015/57-credit-contracts-and-consumer-finance-amendment-regulations-2015.md#DLM6409508) of the Credit Contracts and Consumer Finance Amendment Regulations 2015 (LI 2015/57).
+
+</details>
+
+<a id="DLM6504337"></a>
+
+#### 4D Information about credit fees and default fees
+
+The costs of borrowing information must contain a description of the credit fees and default fees that are, or may become, payable, including—
+
+- (a) when each fee is, or will become, payable; and
+- (b) the amount (or maximum amount) of each fee if ascertainable, or, if not, the method of calculation of the fee.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4D: inserted, on 6 June 2015, by [regulation 4](../2015/57-credit-contracts-and-consumer-finance-amendment-regulations-2015.md#DLM6409508) of the Credit Contracts and Consumer Finance Amendment Regulations 2015 (LI 2015/57).
+
+</details>
+
+### Minimum repayment warning
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 June 2015, by [regulation 5](../2015/57-credit-contracts-and-consumer-finance-amendment-regulations-2015.md#DLM6409515) of the Credit Contracts and Consumer Finance Amendment Regulations 2015 (LI 2015/57).
+
+</details>
+
+<a id="DLM6504341"></a>
+
+#### 4E Minimum repayment warning
+
+(1) For the purposes of [section 19(i)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212760) of the Act, the prescribed minimum repayment warning required in the case of a credit card contract is as follows:
+
+If you make only the minimum payment each month\*, you will pay more interest and it will take you longer to pay off your balance. Visit www.sorted.org.nz/creditcards to calculate how you can pay off your credit card balance faster and pay less in interest.
+
+\**Replace with other payment period, if applicable.*
+
+(2) The format, font, and font size of the minimum repayment warning must be easily readable.
+
+(3) The minimum repayment warning must be presented reasonably close to the amount stated as the minimum payment for each payment period.
+
+(4) No minimum repayment warning is required to be included in a continuing disclosure statement in the case of a credit card contract if—
+
+- (a) the closing unpaid balance is below $100; or
+- (b) a payment arrangement between the creditor and debtor replaces the minimum payment that would otherwise be required under the contract to be paid in each payment period; or
+- (c) an interest-free period applies to the closing unpaid balance.
+
+National Consumer Credit Protection Regulations 2010 r 79B (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4E: inserted, on 6 June 2015, by [regulation 5](../2015/57-credit-contracts-and-consumer-finance-amendment-regulations-2015.md#DLM6409515) of the Credit Contracts and Consumer Finance Amendment Regulations 2015 (LI 2015/57).
+
+</details>
 
 ### Alternative publication requirements
 
@@ -133,6 +267,70 @@ A consumer credit insurance contract is financed under a consumer credit contrac
 ![formula](240-credit-contracts-and-consumer-finance-regulations-2004/creditr7exp.jpg)
 
 The amount of the rebate of the premium is $114.86.
+
+### Rebate of repayment waiver
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 June 2015, by [regulation 6](../2015/57-credit-contracts-and-consumer-finance-amendment-regulations-2015.md#DLM6409518) of the Credit Contracts and Consumer Finance Amendment Regulations 2015 (LI 2015/57).
+
+</details>
+
+<a id="DLM6504345"></a>
+
+#### 7A Rebate of repayment waiver
+
+For the purposes of [section 52A](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6502084) of the Act, the rebate for the repayment waiver must be calculated in accordance with the following formula:
+
+y = (p × s × (s + 1)) ÷ (t × ( t + 1))
+
+where—
+
+*y* is the amount of the rebate of the consideration paid for the repayment waiver
+
+*p* is the amount of the consideration paid for the repayment waiver
+
+*s* is the number of whole months in the unexpired portion of the period for which the repayment waiver applied
+
+*t* is the number of whole months for which the repayment waiver applied.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 6 June 2015, by [regulation 6](../2015/57-credit-contracts-and-consumer-finance-amendment-regulations-2015.md#DLM6409518) of the Credit Contracts and Consumer Finance Amendment Regulations 2015 (LI 2015/57).
+
+</details>
+
+### Rebate of extended warranty
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 June 2015, by [regulation 6](../2015/57-credit-contracts-and-consumer-finance-amendment-regulations-2015.md#DLM6409518) of the Credit Contracts and Consumer Finance Amendment Regulations 2015 (LI 2015/57).
+
+</details>
+
+<a id="DLM6504349"></a>
+
+#### 7B Rebate of extended warranty
+
+For the purposes of [section 52B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6502085) of the Act, the rebate for the extended warranty must be calculated in accordance with the following formula:
+
+y = p × s ÷ t
+
+where—
+
+*y* is the amount of the rebate of the consideration paid for the extended warranty
+
+*p* is the amount of the consideration paid for the extended warranty
+
+*s* is the number of whole months in the unexpired portion of the period for which the extended warranty applied
+
+*t* is the number of whole months for which the extended warranty applied.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7B: inserted, on 6 June 2015, by [regulation 6](../2015/57-credit-contracts-and-consumer-finance-amendment-regulations-2015.md#DLM6409518) of the Credit Contracts and Consumer Finance Amendment Regulations 2015 (LI 2015/57).
+
+</details>
 
 ### Creditor's loss arising from full prepayment
 
@@ -456,6 +654,187 @@ If a model disclosure statement is included as part of 1 or more documents, the 
 
 </details>
 
+### Exemptions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 June 2015, by [regulation 7](../2015/57-credit-contracts-and-consumer-finance-amendment-regulations-2015.md#DLM6409525) of the Credit Contracts and Consumer Finance Amendment Regulations 2015 (LI 2015/57).
+
+</details>
+
+<a id="DLM6504353"></a>
+
+#### 18 Exemptions from provisions relating to consumer credit contracts where local authority to provide credit
+
+(1) A credit contract is exempt from the application of the provisions of the Act that are listed in subclause (2) if—
+
+- (a) the contract provides for a local authority to provide credit in connection with the funding of an activity on a rating unit; and
+- (b) the contract provides that the creditor is to collect the amounts payable under the contract to the creditor by means of a targeted rate on the rating unit.
+
+(2) The provisions of the Act referred to in subclause (1) are as follows:
+
+- (a) [section 18](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212759) (continuing disclosure):
+- (b) [section 38](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212784) (early debit or payment of interest charges prohibited):
+- (c) [section 41](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212789) (unreasonable credit fee or default fee) as it applies in relation to default fees:
+- (d) [section 51](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213103) (amount required for full prepayment):
+- (e) [subpart 8](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213107) of Part 2 (changes on grounds of unforeseen hardship).
+
+(3) The exemptions given by subclause (1) do not apply if—
+
+- (a) a person other than a local authority is a creditor under the contract; or
+- (b) credit is provided under the contract otherwise than in connection with the funding of the activity on the rating unit; or
+- (c) the contract is a revolving credit contract.
+
+(4) The exemption given by subclause (1) from the application of [section 18](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212759) of the Act is subject to the condition that the creditor complies with section 18(1) of the Act as if the maximum period for a continuing disclosure statement were 12 months.
+
+(5) The exemption given by subclause (1) from the application of [subpart 8](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213107) of Part 2 of the Act applies only if—
+
+- (a) the local authority that sets (or is to set) the targeted rate has a rates remission policy adopted under [section 109](../../../act/public/2002/84-local-government-act-2002.md#DLM172372) of the Local Government Act 2002 or a rates postponement policy adopted under [section 110](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213195) of that Act; and
+- (b) the objectives stated in the adopted policy in accordance with [section 109(1)(a)](../../../act/public/2002/84-local-government-act-2002.md#DLM172372) or [110(1)(a)](../../../act/public/2002/84-local-government-act-2002.md#DLM172374) of the Local Government Act 2002 include—
+  - (i) an objective of assisting ratepayers whose ability to pay their rates is impaired because they are in financial difficulty; or
+  - (ii) an objective that is substantially the same as the objective referred to in subparagraph (i).
+
+(6) In this regulation,—
+
+**local authority** has the meaning given by [section 5](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132004) of the Local Government (Rating) Act 2002
+
+**rate** has the meaning given by [section 5](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132004) of the Local Government (Rating) Act 2002
+
+**ratepayers** is to be read in accordance with [section 10](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132212) of the Local Government (Rating) Act 2002
+
+**rating unit** means a rating unit for the purposes of the [Rating Valuations Act 1998](../../../act/public/1998/69-rating-valuations-act-1998.md#DLM427296)
+
+**targeted rate** means a rate set under [section 16](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132224) of the Local Government (Rating) Act 2002.
+
+(7) This regulation applies only to credit contracts entered into on or after 6 June 2015.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18: inserted, on 6 June 2015, by [regulation 7](../2015/57-credit-contracts-and-consumer-finance-amendment-regulations-2015.md#DLM6409525) of the Credit Contracts and Consumer Finance Amendment Regulations 2015 (LI 2015/57).
+
+</details>
+
+### Circumstances in which section 26A of Act (disclosure of transfer of rights of creditor) not to apply
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 June 2015, by [regulation 4](../2015/82-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2015.md#DLM6457107) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2015 (LI 2015/82).
+
+</details>
+
+<a id="DLM6504357"></a>
+
+#### 19 Section 26A of Act not to apply if transfer made for purposes of securitisation or covered bond arrangements or similar arrangements
+
+(1) For the purposes of [section 26A(3)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6502038) of the Act, section 26A of the Act does not apply in the case of a transfer of the kind referred to in section 26A(1) of the Act if—
+
+- (a) the transfer is made for the purposes of securitisation or covered bond arrangements or similar arrangements; and
+- (b) [regulation 20](#DLM6504319) or [21](#DLM6504321) applies.
+
+(2) In this regulation and [regulations 20](#DLM6504319) and [21](#DLM6504321),—
+
+**debtor** means a debtor under the relevant contract
+
+**disclosure deadline** means the end of the period of 10 working days referred to in [section 26A(2)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6502038) of the Act
+
+**guarantee** means a guarantee in relation to the relevant contract
+
+**guarantor** means a guarantor in relation to the relevant contract
+
+**new creditor** means the person to whom the transfer is made
+
+**payment** means a payment—
+
+- (a) under the relevant contract by a debtor; or
+- (b) under a guarantee by a guarantor
+
+**relevant contract** means the consumer credit contract to which the transfer relates.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19: inserted, on 6 June 2015, by [regulation 4](../2015/82-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2015.md#DLM6457107) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2015 (LI 2015/82).
+
+</details>
+
+<a id="DLM6504319"></a>
+
+#### 20 Contract manager appointed by new creditor
+
+(1) This regulation applies if—
+
+- (a) conditions A to D are met; and
+- (b) condition E is met, subject to subclause (7).
+
+(2) Condition A is that, at the disclosure deadline, there is a contract (the **management contract**) between the new creditor and another person (the **contract manager**) that provides for the contract manager, during the period after the disclosure deadline until the end of the term of the management contract or until that contract ends in some other way,—
+
+- (a) to collect all payments from every debtor and guarantor; and
+- (b) otherwise to manage the relevant contract and every guarantee; and
+- (c) to deal with every debtor and guarantor for those purposes accordingly.
+
+(3) Condition B is that, no later than the disclosure deadline, the contract manager’s name, address, and other contact details are disclosed to every debtor and guarantor.
+
+(4) Condition C is that,—
+
+- (a) immediately before the transfer takes effect, the contract manager is already performing the role referred to in subclause (2)(a) to (c) (as a creditor under the relevant contract or under a contract with such a creditor); or
+- (b) no later than the disclosure deadline, every debtor and guarantor is advised of the contract manager’s role as referred to in subclause (2)(a) to (c).
+
+(5) Condition D is that,—
+
+- (a) at the disclosure deadline, the contract manager—
+  - (i) is registered under the register of financial service providers; and
+  - (ii) is a member of a dispute resolution scheme; and
+- (b) at the disclosure deadline,—
+  - (i) the contract manager is a creditor under the relevant contract; or
+  - (ii) the rules of the scheme referred to in paragraph (a)(ii) relating to complaints about its members apply in relation to the contract manager (whether by virtue of a provision of the rules themselves or by virtue of other arrangements)—
+    - (A) as if the contract manager were the creditor under the relevant contract; and
+    - (B) so that the scheme must accept for resolution, and the contract manager is bound by the resolution of, complaints on that basis accordingly.
+
+(6) Condition E is that, no later than the disclosure deadline, the following information is disclosed to every debtor and guarantor:
+
+- (a) the contract manager’s registration number under the register of financial service providers and the name under which the contract manager is registered under that register:
+- (b) the name and contact details of the dispute resolution scheme of which the contract manager is a member.
+
+(7) Condition E does not have to be met if—
+
+- (a) the relevant contract is entered into before 6 June 2015; and
+- (b) subclause (4)(a) applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20: inserted, on 6 June 2015, by [regulation 4](../2015/82-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2015.md#DLM6457107) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2015 (LI 2015/82).
+
+</details>
+
+<a id="DLM6504321"></a>
+
+#### 21 New creditor was contract manager before transfer
+
+(1) This regulation applies if—
+
+- (a) conditions A and B are met; and
+- (b) condition C is met, subject to subclause (5).
+
+(2) Condition A is that, immediately before the transfer takes effect, the new creditor (under a contract with a person who is a creditor under the relevant contract)—
+
+- (a) is collecting all payments from every debtor and guarantor; and
+- (b) is otherwise managing the relevant contract and every guarantee; and
+- (c) is dealing with every debtor and guarantor for those purposes accordingly.
+
+(3) Condition B is that, no later than the disclosure deadline, the new creditor’s name, address, and other contact details are disclosed to every debtor and guarantor.
+
+(4) Condition C is that, no later than the disclosure deadline, the following information is disclosed to every debtor and guarantor:
+
+- (a) the new creditor’s registration number under the register of financial service providers and the name under which the new creditor is registered under that register:
+- (b) the name and contact details of the dispute resolution scheme of which the new creditor is a member.
+
+(5) Condition C does not have to be met if the relevant contract is entered into before 6 June 2015.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21: inserted, on 6 June 2015, by [regulation 4](../2015/82-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2015.md#DLM6457107) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2015 (LI 2015/82).
+
+</details>
+
 <a id="DLM278407"></a>
 
 ## Schedule 1 Assumptions that may be used or applied when disclosing information under Act
@@ -507,7 +886,7 @@ If disclosure involves an advance being made under the credit contract on a cert
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: added, on 1 April 2005, by [regulation 6](359-credit-contracts-and-consumer-finance-amendment-regulations-2004.md#DLM293475) of the Credit Contracts and Consumer Finance Amendment Regulations 2004 (SR 2004/359).
+- Schedule 2: replaced, on 6 June 2015, by [regulation 8](../2015/57-credit-contracts-and-consumer-finance-amendment-regulations-2015.md#DLM6409538) of the Credit Contracts and Consumer Finance Amendment Regulations 2015 (LI 2015/57).
 
 </details>
 
@@ -515,19 +894,27 @@ If disclosure involves an advance being made under the credit contract on a cert
 
 ### 1
 
-![Disclosure statement for consumer credit contracts (other than revolving credit contracts) – page 1](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g1.jpg)
+![Disclosure Statement for Consumer Credit Contracts (other than revolving credit contracts) Page 1 of 5](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g1v2.jpg)
 
-![Disclosure statement for consumer credit contracts (other than revolving credit contracts) – page 2](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g2.jpg)
+![Disclosure Statement for Consumer Credit Contracts (other than revolving credit contracts) Page 2 of 5](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g2v2.jpg)
 
-![Disclosure statement for consumer credit contracts (other than revolving credit contracts) – page 3](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g3.jpg)
+![Disclosure Statement for Consumer Credit Contracts (other than revolving credit contracts) Page 3 of 5](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g3v2.jpg)
+
+![Disclosure Statement for Consumer Credit Contracts (other than revolving credit contracts) Page 4 of 5](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g4v2.jpg)
+
+![Disclosure Statement for Consumer Credit Contracts (other than revolving credit contracts) Page 5 of 5](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g5v2.jpg)
 
 <a id="DLM278420"></a>
 
 ### 2
 
-![Disclosure statement for revolving credit contracts – page 1](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form2g1.jpg)
+![Disclosure Statement for Revolving Credit Contracts Page 1 of 4](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form2g1v2.jpg)
 
-![Disclosure statement for revolving credit contracts – page 2](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form2g2.jpg)
+![Disclosure Statement for Revolving Credit Contracts Page 2 of 4](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form2g2v2.jpg)
+
+![Disclosure Statement for Revolving Credit Contracts Page 3 of 4](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form2g3v2.jpg)
+
+![Disclosure Statement for Revolving Credit Contracts Page 4 of 4](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form2g4v2.jpg)
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -550,5 +937,9 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2015](../2015/82-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2015.md#DLM6457112) (LI 2015/82)
+
+[Credit Contracts and Consumer Finance Amendment Regulations 2015](../2015/57-credit-contracts-and-consumer-finance-amendment-regulations-2015.md#DLM6409500) (LI 2015/57)
 
 [Credit Contracts and Consumer Finance Amendment Regulations 2004](359-credit-contracts-and-consumer-finance-amendment-regulations-2004.md#DLM293449) (SR 2004/359)
