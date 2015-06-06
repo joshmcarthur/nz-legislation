@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Electronic Transactions Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/35/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/35/en/2015-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2014
+**Version as at:** 6 June 2015
 
 **Assent:** 17 October 2002
 
@@ -590,9 +590,9 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 <a id="DLM2409704"></a>
 
-###### Credit (Repossession) Act 1997 (1997 No 85)
+###### Credit Contracts and Consumer Finance Act 2003 (2003 No 52)
 
-[Sections 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md), [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md), [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md), [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md), [29(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md), [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md), and [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md)
+[Section 83O](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501364)
 
 <a id="DLM2409705"></a>
 
@@ -629,6 +629,8 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - Schedule Part 2 Citizenship Regulations 1978: repealed, on 21 November 2003, by [clause 3(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/290-electronic-transactions-exclusion-of-enactments-and-provisions-order-2003.md) of the Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
 - Schedule Part 2 Citizenship Regulations 2002: inserted, on 21 November 2003, by [clause 3(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/290-electronic-transactions-exclusion-of-enactments-and-provisions-order-2003.md) of the Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
 - Schedule Part 2 Corrections Regulations 2005: inserted, on 6 June 2008, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 2 Credit Contracts and Consumer Finance Act 2003: inserted, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Schedule Part 2 Credit (Repossession) Act 1997: repealed, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Schedule Part 2 Criminal Justice Regulations 1985: repealed, on 21 November 2003, by [clause 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/290-electronic-transactions-exclusion-of-enactments-and-provisions-order-2003.md) of the Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
 - Schedule Part 2 Dental Act 1988: repealed, on 6 June 2008, by [clause 4(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 - Schedule Part 2 Dieticians Act 1950: repealed, on 6 June 2008, by [clause 4(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
@@ -753,6 +755,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630)
 
 [Electronic Transactions (Contract Formation) Amendment Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/25-electronic-transactions-contract-formation-amendment-act-2014.md) (2014 No 25)
 
