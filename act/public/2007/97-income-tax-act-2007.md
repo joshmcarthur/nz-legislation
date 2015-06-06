@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2015-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2015
+**Version as at:** 6 June 2015
 
 **Assent:** 1 November 2007
 
@@ -118,7 +118,7 @@ This Act binds the Crown.
 | --- |
 | *Flowchart B1: Outline of Part \_\_\_\_* |
 
-![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_fig.flowchart_b1_gph.82_v1.jpg)
+![Flowchart B1: Outline of Part](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_fig.flowchart_b1_gph.82_v1.jpg)
 
 <a id="DLM1512316"></a>
 
@@ -209,11 +209,11 @@ Commissioner, double tax agreement, income tax, tax, tax avoidance arrangement
 
 |  |
 | --- |
-| *Flowchart B2: Calculating and satisfying income tax*<br>*liabilities* |
+| *Flowchart B2: Calculating and satisfying income tax liabilities* |
 
-![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_spt.bc_fig.flowchart_b2_gph.83_v1.jpg)
+![Flowchart B2: Calculating and satisfying income tax liabilities - top](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_spt.bc_fig.flowchart_b2_gph.83_v1.jpg)
 
-![Image](97-income-tax-act-2007/incomefb2.jpg)
+![Flowchart B2: Calculating and satisfying income tax liabilities - bottom](97-income-tax-act-2007/incomefb2.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -303,7 +303,7 @@ available tax loss, net income, tax loss, taxable income, tax year
 | --- |
 | *Flowchart B3: Calculating income tax liability* |
 
-![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_spt.bc_s.bc_6_fig.flowchart_b3_gph.85_v1.jpg)
+![Flowchart B3: Calculating income tax liability](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_spt.bc_s.bc_6_fig.flowchart_b3_gph.85_v1.jpg)
 
 <a id="DLM1512347"></a>
 
@@ -352,7 +352,7 @@ amount, income, income tax liability, multi-rate PIE, schedular income, schedula
 | --- |
 | *Flowchart B4: Satisfying income tax liability* |
 
-![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_spt.bc_s.bc_8_fig.flowchart_b4_gph.86_v1.jpg)
+![Flowchart B4: Satisfying income tax liability](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_spt.bc_s.bc_8_fig.flowchart_b4_gph.86_v1.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -1331,7 +1331,7 @@ business, dispose, land
 
 #### CB 23 Investment exclusion from sections CB 12 and CB 13
 
-[Sections CB 12](#DLM1512433) and [CB 13](#DLM1512435) do does not apply if—
+[Sections CB 12](#DLM1512433) and [CB 13](#DLM1512435) do not apply if—
 
 - (a) the work involved in the undertaking or scheme is to create or effect a development, division, or improvement; and
 - (b) the development, division, or improvement is for use in, and for the purposes of, the person’s deriving from the land income of the kind described in [section CC 1](#DLM1512507) (Land).
@@ -1503,19 +1503,13 @@ adverse event income equalisation scheme, income, main income equalisation schem
 
 (1) A person who receives a refund for a tax year under [section EK 12](#DLM1515190) (Refund if request or excess balance) derives for the person’s corresponding income year an amount of income calculated using the formula—
 
-|  |
-| --- |
-| refund |
-| tax rate. |
+refund ÷ tax rate.
 
 **Income from transfer from environmental restoration account**
 
 (2) If there is a transfer from a person’s environmental restoration account under [section EK 15](#DLM1515200), [EK 16](#DLM1515202), or [EK 19](#DLM1515208) (which relate to environmental restoration accounts), the person derives for the corresponding income year an amount of income calculated using the formula—
 
-|  |
-| --- |
-| transfer |
-| tax rate. |
+transfer ÷ tax rate.
 
 **Definitions of items in formulas**
 
@@ -1691,10 +1685,7 @@ untaxed reserves × effective interest.
 
 (5) For the purposes of subsections (3) and (4), the amount of untaxed reserves is calculated using the following formula:
 
-|  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| dividends | + | balances | − | assessable income | − | balances | − | exit exemption. |
-|  |  |  | tax rate |  |  |  |  |  |
+dividends + balances − assessable income − (balances ÷ tax rate)<br>− exit exemption.
 
 **Definition of items in formula**
 
@@ -3033,10 +3024,7 @@ amount, associated person, available subscribed capital, cancellation, Commissio
 
 (1) Under the **ordering rule**, the available subscribed capital per share is calculated for a share using the formula—
 
-|  |
-| --- |
-| available subscribed capital of class |
-| shares being cancelled of class. |
+available subscribed capital of class ÷ shares being cancelled of class.
 
 **Definition of items in formula**
 
@@ -3049,10 +3037,7 @@ amount, associated person, available subscribed capital, cancellation, Commissio
 
 (3) Under the **slice rule**, the available subscribed capital per share is calculated for a share using the formula—
 
-|  |
-| --- |
-| available subscribed capital of class |
-| shares of class. |
+available subscribed capital of class ÷ shares of class.
 
 **Definition of items in formula**
 
@@ -3840,7 +3825,7 @@ amount, company, dividend, pay
 
 (1) For a share (the **share**) in a company at any relevant time (the **calculation time**), the amount of **available subscribed capital** is calculated using the formula—
 
-1 July 1994 balance + subscriptions − returns <br>− look-through company returns.
+1 July 1994 balance + subscriptions − returns − look-through company returns.
 
 **Definition of items in formula**
 
@@ -3857,10 +3842,7 @@ amount, company, dividend, pay
 
 (3) The 1 July 1994 balance is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| paid-up capital + premiums | × | 30 June 1994 shares. |
-| all shares issued |  |  |
+((paid-up capital + premiums) ÷ all shares issued) × 30 June 1994 shares.
 
 **Definition of items in formula**
 
@@ -4006,10 +3988,7 @@ cancelled shares × asc per share.
 
 (26) In this section, the part of a dividend that is **fully credited** is the part that is calculated using the formula—
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| dividend excluding credits |  | × | actual ratio |
-|  | maximum ratio. |  |  |
+dividend excluding credits × actual ratio ÷ maximum ratio.
 
 **Definition of items in formula**
 
@@ -4058,10 +4037,7 @@ amalgamated company, amalgamating company, amalgamation, amount, associated pers
 
 (1) For a share (the **share**) on the liquidation of the company, the **available capital distribution amount** is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| (receipt − asc per share) | × | capital gains +<br>(capital property distributed<br>− cost) − capital losses |
-|  | total receipts − total asc. |  |
+(receipt − asc per share) × (capital gains +<br>(capital property distributed − cost) − capital losses) <br>÷ (total receipts − total asc).
 
 **Definition of items in formula**
 
@@ -4338,7 +4314,7 @@ amalgamated company, amalgamating company, amalgamation, amount, assessable inco
 
 **Non-taxable dividends**
 
-(3) Subsection (2) does not apply to the extent to which the dividend is exempt income of the person under [sections CW 9](#DLM1513146)and [CW 10](#DLM1513148) (which relate to income from equity).
+(3) Subsection (2) does not apply to the extent to which the dividend is exempt income of the person under [sections CW 9](#DLM1513146) and [CW 10](#DLM1513148) (which relate to income from equity).
 
 **Subsection (3)(b): formula**
 
@@ -4589,9 +4565,7 @@ accommodation, amount, Commissioner, pay
 
 (2) The amount of income for an income year is calculated using the formula—
 
-|  |
-| --- |
-| remuneration × (1 − adjustment) + excess rental. |
+remuneration × (1 − adjustment) + excess rental.
 
 **Definition of items in formula**
 
@@ -4675,10 +4649,7 @@ accommodation, amount, business, income year, minister of religion
 - (a) if, when the employee acquires the shares under the share purchase agreement or disposes of the rights under the share purchase agreement, the employee is a transitional resident; and
 - (b) by an amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| value before reduction | × | period employed as non-resident |
-|  |  | period employed. |
+value before reduction × period employed as non-resident ÷ period employed.
 
 amount, associated person, employee, employer, income year, non-resident, pay, share, share purchase agreement, share purchase scheme, transitional resident
 
@@ -5142,9 +5113,7 @@ amount, business, income, income year, public authority
 
 (10) The assessable withdrawal amount under the schedule method is calculated using the formula—
 
-|  |
-| --- |
-| (super withdrawal − contributions left) × schedule year fraction. |
+(super withdrawal − contributions left) × schedule year fraction.
 
 **Definition of items in formula in subsection (10)**
 
@@ -5162,9 +5131,7 @@ amount, business, income, income year, public authority
 
 (12) Under the formula method, the part (the **distributed gain**) of a foreign superannuation withdrawal that is treated as consisting of gains made by the scheme during the assessable period is calculated using the formula—
 
-|  |
-| --- |
-| (super withdrawal × calculated gains fraction) − other gains. |
+(super withdrawal × calculated gains fraction) − other gains.
 
 **Definition of items in formula in subsection (12)**
 
@@ -5177,10 +5144,7 @@ amount, business, income, income year, public authority
 
 (14) In the formula in subsection (12), **calculated gains fraction** is the greater of zero and the amount calculated using the formula—
 
-|  |
-| --- |
-| predistribution + withdrawals − value − contributions |
-| predistribution. |
+(predistribution + withdrawals − value − contributions) ÷ predistribution.
 
 **Definition of items in formula in subsection (14)**
 
@@ -5195,15 +5159,13 @@ amount, business, income, income year, public authority
 
 (16) The assessable withdrawal amount under the formula method is the amount calculated using the formula—
 
-|  |
-| --- |
-| gain × (grow rate − 1) × tax rate × (assessable years − 1) + gain. |
+gain × (grow rate − 1) × tax rate × (assessable years − 1) + gain.
 
 **Formula method: grow rate**
 
 (17) In the formula in subsection (16), **grow rate** is the amount calculated using the formula—
 
-![formula](97-income-tax-act-2007/incomecf3formula.jpg)
+(accrued total ÷ value) <sup>(1 ÷ assessable years)</sup>.
 
 **Definition of other items in formulas in subsections (16) and (17)**
 
@@ -5333,9 +5295,7 @@ amount, deduction, dividend, income, income year, New Zealand, pay
   - (i) the amount of the person's loss balance at the end of the tax year corresponding to the income year immediately before the income year in which the discharge occurs (the **preceding tax year loss balance**), if the Commissioner has not claimed a provable debt referred to in [section 231(1)](../2006/55-insolvency-act-2006.md#DLM387207) of the Insolvency Act 2006 in relation to the person; or
   - (ii) the amount calculated using the following formula, if the Commissioner has claimed a provable debt referred to in [section 231(1)](../2006/55-insolvency-act-2006.md#DLM387207) of the Insolvency Act 2006 in relation to the person:
 
-    |  |
-    | --- |
-    | loss balance − debt adjustment. |
+    loss balance − debt adjustment.
 
 **Definition of items in formula**
 
@@ -5714,10 +5674,7 @@ deduction, dispose, income, plant variety rights
 
 (2) For an income year, the amount given by the following formula is income of the person derived in that income year:
 
-|  |
-| --- |
-| capital contribution |
-| 10. |
+capital contribution ÷ 10.
 
 **Definition of item in formula**
 
@@ -6343,7 +6300,7 @@ amount, business, fixed establishment, general insurance, gross, income, insuran
 
 (2) For an income year (the **current year**), an insurer has income of the amount by which zero is less than the amount calculated using the formula—
 
-opening outstanding claims reserve <br>− closing outstanding claims reserve.
+opening outstanding claims reserve − closing outstanding claims reserve.
 
 **Definition of items in formula**
 
@@ -13005,10 +12962,7 @@ accommodation, amount, employment
 
 (2) Despite [section CT 1(2)](#DLM1512956) (Disposal of exploratory material or petroleum mining asset), the miner has an amount of income from the disposal of the storage facility for the income year calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| past expenditure | × | amount on disposal. |
-| total expenditure |  |  |
+(past expenditure ÷ total expenditure) × amount on disposal.
 
 **Definition of items in formula**
 
@@ -14327,9 +14281,7 @@ amount, capital limitation, deduction, dispose, general limitation, general perm
 
 (4D) If subsection (4C) applies for a debt (the **debt**), then the person is allowed a deduction, at the time that the person performs a base price adjustment for the relevant limited-recourse arrangement, equal to the positive amount calculated using the following formula:
 
-|  |
-| --- |
-| consideration paid to person − consideration paid by person. |
+consideration paid to person − consideration paid by person.
 
 **Definition of items in formula**
 
@@ -14674,10 +14626,7 @@ amount, capital limitation, deduction, general limitation, general permission, i
 
 (3) The amount is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| unexpired term of the<br>patent rights at the date of sale | × | cost. |
-| unexpired term of the patent rights<br>at the date of acquisition |  |  |
+(unexpired term of the patent rights at the date of sale<br>÷ unexpired term of the patent rights at the date of acquisition) × cost
 
 **Link with subpart DA**
 
@@ -15028,10 +14977,7 @@ amount, benefit, bribe, business, deduction, foreign country, foreign public off
 
 (7) The formula for the straight-line rate for a kind of expenditure to which subsection (4)(b) applies is—
 
-|  |
-| --- |
-| 100% |
-| assumed life. |
+100% ÷ assumed life.
 
 **Definition of item in formula**
 
@@ -15723,10 +15669,7 @@ adjusted tax value, amount, capital contribution, capital contribution property,
 
 (2) Except as provided by subsection (6), the person is treated as having a loss for the income year equal to the amount calculated using the formula—
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| starting pool | × |  | 0.02 | × | whole months |
-|  |  | 12. |  |  |  |
+starting pool × 0.02 × whole months ÷ 12.
 
 **Definition of items in formula**
 
@@ -16707,10 +16650,7 @@ standard calculation × business proportion.
 
 (8) The formula referred to in subsection (4)(b) is—
 
-|  |  |  |
-| --- | --- | --- |
-| disposal depreciation loss | × | all deductions |
-|  | (base value − <br>adjusted tax value). |  |
+disposal depreciation loss × all deductions ÷ (base value − adjusted tax value).
 
 **Definition of items in formula**
 
@@ -17074,10 +17014,7 @@ grant-related suspensory loan, pay
 
 (2) The person is allowed a deduction for an amount calculated using the formula—
 
-|  |
-| --- |
-| amount paid |
-| 1 − tax rate. |
+amount paid ÷ (1 − tax rate).
 
 **Definition of items in formula**
 
@@ -17486,10 +17423,7 @@ amount, asset, capital limitation, deduction, depreciation loss, depreciation re
 
 (2) The apportionment formula is—
 
-|  |  |  |
-| --- | --- | --- |
-| expenditure × |  | income-earning days |
-|  | (income-earning days + counted days). |  |
+expenditure × income-earning days ÷ (income-earning days + counted days).
 
 **Definition of items in formula**
 
@@ -17607,10 +17541,7 @@ amount, asset, associated person, company, deduction, group of companies, income
 
 (4) If the debt value for the income year is more than the asset value for the income year, the company must calculate a reduced amount of interest expenditure for the income year using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| interest expenditure × |  | company's asset value |
-|  | company's debt value. |  |
+interest expenditure × company’s asset value ÷ company’s debt value.
 
 **Definition of items in formula**
 
@@ -17711,10 +17642,7 @@ adjusted tax value, amount, asset, asset value, associated person, close company
 
 (5) If company B's debt value for the income year is more than the net asset balance for the income year, company B must calculate a reduced amount of interest expenditure for the income year using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| interest expenditure × |  | net asset balance |
-|  | company B's debt value. |  |
+interest expenditure × net asset balance ÷ company B’s debt value.
 
 **Definition of items in formula**
 
@@ -17783,9 +17711,7 @@ amount, asset value, close company, company, debt value, deduction, group of com
 
 (3) The deduction that the company is allowed for interest expenditure incurred for the income year is limited by its share of the net asset balance. The share of the asset balance is calculated using the formula—
 
-|  |
-| --- |
-| net asset balance × company's interest. |
+net asset balance × company’s interest.
 
 **Definition of items in formula**
 
@@ -17809,10 +17735,7 @@ amount, asset value, close company, company, debt value, deduction, group of com
 
 (7) If the debt value for the company for the income year is more than its share of the net asset balance, the company must calculate a reduced amount of interest expenditure incurred for the income year using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| interest expenditure | × | company's share of net asset balance |
-|  | company's debt value. |  |
+interest expenditure × company’s share of net asset balance<br>÷ company’s debt value.
 
 **Definition of items in formula**
 
@@ -18254,10 +18177,7 @@ amount, asset, exempt income, income, income year, interest expenditure
 
 (2) For the purposes of [section DG 3(1)(b)](#DLM5494506), the number of days is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| days | × 62. |
-| 365 |  |
+(days ÷ 365) × 62.
 
 **When assets acquired during year: debt value**
 
@@ -18279,10 +18199,7 @@ amount, asset, exempt income, income, income year, interest expenditure
 
 (7) For the purposes of [section DG 16(1)(b)](#DLM5494565), the threshold is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| days | × 2%. |
-| 365 |  |
+(days ÷ 365) × 2%.
 
 **Definition of item in formulas**
 
@@ -18818,9 +18735,7 @@ amount, business, capital limitation, deduction, diminished value, general limit
 
 (4) For expenditure to which subsections (6) and (7) do not apply for the income year, the amount of the deduction under subsection (2) is calculated using the formula—
 
-|  |
-| --- |
-| rate × diminished value. |
+rate × diminished value.
 
 **Definition of items in formula**
 
@@ -18883,10 +18798,7 @@ assessable income, business, capital limitation, deduction, diminished value, ge
 
 (3) If the person is denied a deduction under this section for 1 or both of the 2 income years preceding the current income year, the amount of the deduction under subsection (2) is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| replacement expenditure | × | 7.5% |
-|  | fraction. |  |
+replacement expenditure × 7.5% ÷ fraction.
 
 **Definition of items in formula**
 
@@ -18906,10 +18818,7 @@ assessable income, business, capital limitation, deduction, diminished value, ge
 
 (6) The first amount is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| replacement expenditure | × | 7.5% |
-|  | fraction. |  |
+replacement expenditure × 7.5% ÷ fraction.
 
 **Definition of items in formula**
 
@@ -18922,10 +18831,7 @@ assessable income, business, capital limitation, deduction, diminished value, ge
 
 (8) The second amount is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| replacement expenditure | × | 15% − earlier fraction − later fraction |
-|  |  | replaced area fraction. |
+replacement expenditure × (15% − earlier fraction − later fraction)<br>÷ replaced area fraction.
 
 **Definition of items in formula**
 
@@ -18994,10 +18900,7 @@ income year, listed horticultural plant, planting
 
 (1) In [section DO 6](#DLM1513931), **replaced area fraction**, for a planting and an income year, means the amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| replacement area | × | 100%. |
-| plot area |  |  |
+(replacement area ÷ plot area) × 100%.
 
 **Definition of items in formula**
 
@@ -21788,9 +21691,7 @@ amount, deduction, partner, partnership
 
 (4) For the purposes of subsection (3), the amount is calculated using the formula—
 
-|  |
-| --- |
-| (loss balance extinguished − subsequent deductions) × partnership share. |
+(loss balance extinguished − subsequent deductions) × partnership share.
 
 **Definition of items in formula**
 
@@ -21860,9 +21761,7 @@ deduction, effective look-through interest, look-through company
 
 (3) For the purposes of subsection (2), the amount is calculated using the formula—
 
-|  |
-| --- |
-| (loss balance extinguished − subsequent deductions) × effective interest. |
+(loss balance extinguished − subsequent deductions) × effective interest.
 
 **Definition of items in formula**
 
@@ -22090,7 +21989,7 @@ amount, deduction, depreciation loss, film, general permission, income, insurer,
 
 (3) For an income year (the **current year**), an insurer is allowed a deduction for the amount by which zero is greater than the amount calculated using the formula—
 
-opening outstanding claims reserve <br>− closing outstanding claims reserve.
+opening outstanding claims reserve − closing outstanding claims reserve.
 
 **Definition of items in formula**
 
@@ -22105,9 +22004,7 @@ opening outstanding claims reserve <br>− closing outstanding claims reserve.
 
 (4B) If a person (the **transferor**) transfers a general insurance contract (the **contract**) to the insurer by a transfer to which [section ED 3(1B)](#DLM4884503) (Part-year tax calculations for transfers: general insurance OCR) applies, the amount of the item opening outstanding claims reserve for the contract under subsection (4) for the insurer is the amount calculated using the formula—
 
-|  |
-| --- |
-| unreported claim events + reported claims unpaid + risk margin. |
+unreported claim events + reported claims unpaid + risk margin.
 
 **Definition of items in formula in subsection (4B)**
 
@@ -22625,10 +22522,7 @@ amount, deduction, depreciation loss, general permission, income year, initial p
 
 (2) The person is allowed, in the income year in which the patent is granted, a deduction for expenditure on the patent application in any income year, calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| months of ownership | × | cost. |
-| 240 |  |  |
+(months of ownership ÷ 240) × cost.
 
 **Definition of items in formula**
 
@@ -24055,9 +23949,7 @@ Commissioner, cost price, herd scheme, income year, national standard cost schem
 
 (4) **Class closing animal balance** means the number of animals of a class calculated using the formula—
 
-|  |
-| --- |
-| last year's class amount + associated class transfers. |
+last year’s class amount + associated class transfers.
 
 **Definition of items in formula**
 
@@ -24365,10 +24257,7 @@ herd livestock, herd scheme, herd value, herd value ratio, income year
 
 (6) The formula is—
 
-|  |
-| --- |
-| Σ(average value × number) |
-| Σ(herd value × number). |
+Σ(average value × number) ÷ Σ(herd value × number).
 
 **Definition of items in formula**
 
@@ -24601,10 +24490,7 @@ class, income year, lease, pay, specified livestock
 
 (3) For the purposes of determining the value of the specified livestock at the end of an income year for the purposes of [section EC 2](#DLM1514344), the entering partner must add to the existing cost base, described in subsection (2), the amount for the income year (the **current year**) calculated using the following formula:
 
-|  |
-| --- |
-| livestock cost base difference × current year count |
-| allowed years. |
+livestock cost base difference × current year count ÷ allowed years.
 
 **Definition of items in formula**
 
@@ -24969,10 +24855,7 @@ bloodstock, cost price, income year
 
 (4) For the purposes of [sections EC 39](#DLM1514450) and [EC 40](#DLM1514452), the reduction applying to the value of a broodmare to which [section EC 39(2)](#DLM1514450) applies is calculated using the formula—
 
-|  |
-| --- |
-| 1.25 × cost price of broodmare |
-| 9 − age of broodmare. |
+1.25 × cost price of broodmare ÷ (9 − age of broodmare).
 
 **Definition of item in formula**
 
@@ -25010,10 +24893,7 @@ bloodstock, broodmare, Commissioner, company, cost price, income year, matrimoni
 
 (2) For the purposes of [sections EC 39](#DLM1514450) and [EC 40](#DLM1514452), the reduction applying to the value of a broodmare to which [section EC 39(2)](#DLM1514450) applies and [section EC 41](#DLM1514454) does not apply is calculated using the formula—
 
-|  |
-| --- |
-| cost price of broodmare |
-| 9 − age of broodmare. |
+cost price of broodmare ÷ (9 − age of broodmare).
 
 **Definition of item in formula**
 
@@ -25990,10 +25870,7 @@ adjusted tax value, amount, deduction, depreciation loss, income year
 
 (1) For the purposes of the comparison of amounts required by [section EE 14(1)](#DLM1514532), the amount dealt with in this section is calculated using the formula—
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| annual rate | × |  | value or cost | × | months |
-|  |  | 12. |  |  |  |
+annual rate × value or cost × months ÷ 12.
 
 **Definition of items in formula**
 
@@ -26045,10 +25922,7 @@ adjusted tax value, amount, annual rate, deduction, depreciable property, deprec
 
 (1) For the purposes of the comparison of amounts required by [section EE 14(2)](#DLM1514532), the amount dealt with in this section is calculated using the formula—
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| annual rate | × |  | value or cost | × | days |
-|  |  | 365. |  |  |  |
+annual rate × value or cost × days ÷ 365.
 
 **Definition of items in formula**
 
@@ -26142,10 +26016,7 @@ amount, depreciation loss, pool method
 
 (2) The amount of depreciation loss is calculated using the formula—
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| rate | × | starting adjusted tax value +<br>ending adjusted tax value |  | × | months |
-|  | 2 |  | 12. |  |  |
+rate × ((starting adjusted tax value + ending adjusted tax value) ÷ 2)<br>× months ÷ 12.
 
 **Definition of items in formula**
 
@@ -26301,10 +26172,7 @@ acquire, dispose, pool, property
 
 (2) For the income year in which the plant variety rights are granted, the person is allowed a deduction for expenditure on the plant variety rights application of an amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| cost | × | months of ownership |
-|  | depreciation months. |  |
+cost × months of ownership ÷ depreciation months.
 
 **Definition of items in formula**
 
@@ -26400,10 +26268,7 @@ building, depreciable property, economic rate, estimated residual market value, 
 
 (5) The formula is—
 
-|  |
-| --- |
-| 2 |
-| estimated useful life. |
+2 ÷ estimated useful life.
 
 **Definition of item in formula**
 
@@ -26448,10 +26313,7 @@ building, Commissioner, depreciable property, diminishing value rate, economic r
 
 (4) The formula is—
 
-|  |
-| --- |
-| 1 |
-| estimated useful life. |
+1 ÷ estimated useful life.
 
 **Definition of item in formula**
 
@@ -26537,7 +26399,7 @@ diminishing value rate, economic rate, international aircraft, minibus, straight
 
 (4) The formula is—
 
-![formula](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.e_spt.ee_sg.460_s.ee_30_ssg.490_ss.4_eqn.491_gph.492_v1.jpg)
+1 − ((residual value ÷ cost) <sup>(1 ÷ estimated useful life)</sup>).
 
 **Definition of items in formula**
 
@@ -26693,10 +26555,7 @@ building, depreciable property, depreciation loss, economic depreciation rate, i
 
 (2) The rate is the rate calculated using the formula—
 
-|  |
-| --- |
-| 1 |
-| legal life. |
+1 ÷ legal life.
 
 **Definition of item in formula**
 
@@ -26725,10 +26584,7 @@ acquire, annual rate, excluded depreciable property, fixed life intangible prope
 
 (2) The rate is the rate calculated using the formula—
 
-|  |
-| --- |
-| 1 |
-| legal life. |
+1 ÷ legal life.
 
 **Definition of item in formula**
 
@@ -27394,7 +27250,7 @@ amount, assessable income, business, deduction, depreciation loss, geothermal en
 
 (1B) The amount for the purposes of subsection (1)(b) is given by the following formula:
 
-item depreciation loss + CZ 11 item amount <br>+ DB 64 item amount.
+item depreciation loss + CZ 11 item amount + DB 64 item amount.
 
 **Definition of items in formula**
 
@@ -27468,10 +27324,7 @@ acquire, adjusted tax value, amount, building, capital contribution, considerati
 
 (3) The formula is—
 
-|  |  |  |
-| --- | --- | --- |
-| all deductions | × | amount of depreciation <br>recovery income. |
-| (base value − adjusted tax value) |  |  |
+(all deductions ÷ (base value − adjusted tax value))<br>× amount of depreciation recovery income.
 
 **Definition of items in formula**
 
@@ -27516,10 +27369,7 @@ adjusted tax value, amount, business, deduction, depreciation loss, depreciation
 
 (2) The deduction the person is allowed for the amount of depreciation loss must not be more than the amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| depreciation loss | × | qualifying use days |
-|  | all days. |  |
+depreciation loss × qualifying use days ÷ all days.
 
 **Definition of items in formula**
 
@@ -27547,10 +27397,7 @@ adjusted tax value, amount, business, deduction, depreciation loss, depreciation
 
 (6) The deduction the person is allowed for the amount of depreciation loss is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| disposal depreciation loss | × | all deductions |
-|  | (base value − adjusted tax value at date). |  |
+disposal depreciation loss × all deductions<br>÷ (base value − adjusted tax value at date).
 
 **Definition of items in formula**
 
@@ -27576,10 +27423,7 @@ adjusted tax value, amount, business, deduction, depreciation loss, depreciation
 
 (9) The deduction the person is allowed for the amount of depreciation loss is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| disposal depreciation loss | × | qualifying use days |
-|  | all days. |  |
+disposal depreciation loss × qualifying use days ÷ all days.
 
 **Definition of items in formula**
 
@@ -29929,10 +29773,7 @@ adverse event income equalisation account, amount, deduction, deposit, interest,
 
 (5) This subsection applies when subsection (4) does not. Under this subsection, the cost of livestock sold is calculated using the formula—
 
-|  |
-| --- |
-| number at start × value + number bought × price |
-| number at start + number bought. |
+((number at start × value) + (number bought × price))<br>÷ (number at start + number bought).
 
 **Definition of items in formula**
 
@@ -30936,10 +30777,7 @@ business, Commissioner, deduction, income year, New Zealand, notice, return of i
 
 (3) The apportioned amount is calculated for the income year using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| completed months | × | deduction. |
-| non-completed months |  |  |
+(completed months ÷ non-completed months) × deduction.
 
 **Definition of items in formula**
 
@@ -31174,10 +31012,7 @@ deduction, film production expenditure, film right, pay
 
 (3) The expenditure that the lessee incurs is allocated to income years using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| part of term | × | total of payments. |
-| term of the lease |  |  |
+(part of term ÷ term of the lease) × total of payments.
 
 **Definition of items in formula**
 
@@ -31267,10 +31102,7 @@ amount, deduction, income year, permit area, petroleum development expenditure, 
 
 (3) For the purposes of [section DT 5(2)(b)](#DLM1514054) (Petroleum development expenditure), the deduction allocated to an income year for the petroleum development expenditure that relates to a petroleum mining development in the relevant permit area is the amount calculated using the following formula, if the amount is positive:
 
-|  |  |  |
-| --- | --- | --- |
-| (reserve expenditure − previous expenditure) | × | reserve depletion <br>for the year |
-|  |  | probable reserves. |
+(reserve expenditure − previous expenditure)<br>× reserve depletion for the year ÷ probable reserves.
 
 **Definition of items in formula**
 
@@ -31562,9 +31394,7 @@ permit area, petroleum, removal or restoration operations
 
 (2) The mineral miner is allowed a deduction for an income year that falls within the spreading period referred to in [section EJ 20C](#DLM6036012) calculated using the formula—
 
-|  |
-| --- |
-| rate × value. |
+rate × value.
 
 **Definition of items in formula**
 
@@ -31636,10 +31466,7 @@ commercial production, income year, listed industrial mineral, mineral miner, pe
 
 (2) The formula for the straight-line rate is—
 
-|  |
-| --- |
-| 100% |
-| assumed life. |
+100% ÷ assumed life.
 
 **Definition of item in formula**
 
@@ -31689,10 +31516,7 @@ commercial production, deduction, income year, listed industrial mineral, minera
 
 (3) The deduction for the expenditure incurred by the mineral miner and allocated to an income year is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| (reserve expenditure − previous expenditure) | × | reserve depletion for the year |
-| proven and probable reserves. |  |  |
+(reserve expenditure − previous expenditure)<br>× reserve depletion for the year ÷ proven and probable reserves.
 
 **Definition of items in formula**
 
@@ -31993,10 +31817,7 @@ Commissioner, environmental restoration account, interest, pay, year
 
 (2) The amount of the deduction is calculated using the formula—
 
-|  |
-| --- |
-| payment |
-| tax rate. |
+payment ÷ tax rate.
 
 **Definition of items in formula**
 
@@ -32042,10 +31863,7 @@ Commissioner, deduction, environmental restoration account, income tax, income y
 
 (2) The amount of the deduction is calculated using the formula—
 
-|  |
-| --- |
-| transfer |
-| tax rate. |
+transfer ÷ tax rate.
 
 **Definition of items in formula**
 
@@ -32161,10 +31979,7 @@ Commissioner, environmental restoration account, income year
 
 (3) The amount of expenditure incurred that corresponds to the amount of a refund is calculated using the formula—
 
-|  |
-| --- |
-| amount |
-| tax rate. |
+amount ÷ tax rate.
 
 **Definition of items in formula**
 
@@ -32618,10 +32433,7 @@ eligible hedge, fair dividend rate hedge portion, income
 
 (4) The maximum fair dividend rate hedge portion for a person's eligible hedge (the **calculation hedge**) is the lesser of 100% and the amount, expressed as a percentage, calculated, using the formula in this subsection, when the hedge is first entered into. Subsection (8) overrides this subsection. The formula is—
 
-|  |
-| --- |
-| 1.05 × (eligible currency assets + proxied currency assets) − FDR hedges amount |
-| calculation hedge amount. |
+(1.05 × (eligible currency assets + proxied currency assets) <br>− FDR hedges amount) ÷ calculation hedge amount.
 
 **Definition of items in formula**
 
@@ -32639,10 +32451,7 @@ eligible hedge, fair dividend rate hedge portion, income
 
 (6) The maximum fair dividend rate hedge portion for a person's eligible hedge (the **calculation hedge**) is the lesser of the amounts, expressed as percentages, calculated using the formula in this subsection and the formula in subsection (9), when the hedge is first entered into. Subsection (8) overrides this subsection. The formula is—
 
-|  |  |  |
-| --- | --- | --- |
-| 1 − |  | non-eligible currency assets |
-|  | hedges amount. |  |
+1 − (non-eligible currency assets ÷ hedges amount).
 
 **Definition of items in formula**
 
@@ -32661,10 +32470,7 @@ eligible hedge, fair dividend rate hedge portion, income
 
 (9) The formula for the purposes of subsection (6) is:
 
-|  |
-| --- |
-| 1.05 × eligible currency assets − FDR hedges amount |
-| current hedge amount. |
+(1.05 × eligible currency assets − FDR hedges amount)<br>÷ calculation hedge amount.
 
 **Definition of items in formula**
 
@@ -32698,10 +32504,7 @@ eligible hedge, fair dividend rate hedge portion, hedge, income
 
 (2) The formula for determining a person's income and expenditure for their fair dividend rate hedge portions is—
 
-|  |  |  |
-| --- | --- | --- |
-| FDR portions' value × 0.05 × |  | valuation period |
-|  | days in the year. |  |
+FDR portions’ value × 0.05 × valuation period ÷ days in the year.
 
 **Definition of items in formula**
 
@@ -32733,10 +32536,7 @@ amount, fair dividend rate hedge portion, income, income year
 
 (2) The formula for calculating the person's quarterly FDR hedging ratio is—
 
-|  |
-| --- |
-| FDR hedges amount |
-| eligible currency assets. |
+FDR hedges amount ÷ eligible currency assets.
 
 **Definition of items in formula**
 
@@ -32749,10 +32549,7 @@ amount, fair dividend rate hedge portion, income, income year
 
 (4) If a person's quarterly FDR hedging ratio for a quarter is greater than 1.05 and subsection (6) does not apply, then, despite [section EM 5](#DLM5502532), the fair dividend rate hedge portion of each eligible hedge, from 5 working days after the last day of the quarter, is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| 0.85 | × FDR hedge portion. |
-| quarterly FDR hedging ratio |  |
+(0.85 ÷ quarterly FDR hedging ratio) × FDR hedge portion.
 
 **Definition of items in second formula**
 
@@ -35442,7 +35239,7 @@ cash basis person, financial arrangement, spreading method
 
 (4) The formula is—
 
-(accrual income − cash basis income) <br>+ (cash basis expenditure <br>− accrual expenditure).
+(accrual income − cash basis income) <br>+ (cash basis expenditure − accrual expenditure).
 
 **Definition of items in formula**
 
@@ -36069,7 +35866,7 @@ CFC, control interest category, direct control interest, direct income interest,
 - (b) the person’s entitlement is unchanged during the period; and
 - (c) a payment of interest on a debenture subject to [section FA 2](#DLM1516258) (Recharacterisation of certain debentures), [FA 2B](#DLM2546227) (Stapled debt securities), or [FZ 1](#DLM1516838) (Treatment of interest payable under debentures issued before certain date) is a distribution of income.
 
-accounting period , available subscribed capital , CFC debentures direct income interest , foreign company , income , interest , pay , share , shareholder decision-making right , slice rule
+accounting period, available subscribed capital, CFC, debentures, direct income interest, foreign company, income, interest, pay, share, shareholder decision-making right, slice rule
 
 2004 No 35 s [EX 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -36154,10 +35951,7 @@ accounting period, associated person, CFC, income, income interest, indirect inc
 
 (2) Each person’s income interest for the period is reduced to the amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| income interest before reduction | × | 100 |
-|  | total income interests <br>before reduction. |  |
+income interest before reduction × 100 <br>÷ total income interests before reduction.
 
 accounting period, amount, CFC, income interest, shareholder
 
@@ -36267,10 +36061,7 @@ accounting period, attributed CFC income, attributed repatriation, CFC, dividend
 
 (3) The formula is—
 
-|  |
-| --- |
-| income interest for day |
-| days in period. |
+income interest for day ÷ days in period.
 
 **Definition of items in formula**
 
@@ -36332,7 +36123,7 @@ accounting period, attributable CFC amount, attributed CFC income, attributed CF
 
 If a person has attributed CFC income under [section CQ 2](#DLM1512878) (When attributed CFC income arises) or an attributed CFC loss under [section DN 2](#DLM1513896) (When attributed CFC loss arises), the amount of a person’s attributed CFC income or loss from a CFC for an accounting period is calculated using the formula—
 
-person’s income interest for accounting period <br>× net attributable CFC income or loss of CFC <br>for accounting period.
+person’s income interest for accounting period<br>× net attributable CFC income or loss of CFC for accounting period.
 
 accounting period, amount, attributed CFC income, attributed CFC loss, CFC, income interest, loss, net attributable CFC income
 
@@ -36365,7 +36156,7 @@ accounting period, amount, attributed CFC income, attributed CFC loss, CFC, inco
 
 (3) The amount of the additional attributed CFC income is calculated using the formula—
 
-person’s income interest in CFC for accounting period <br>× taxable distribution.
+person’s income interest in CFC for accounting period × taxable distribution.
 
 **Non-complying trust tax rate**
 
@@ -36435,9 +36226,7 @@ amount, attributed CFC loss, income interest
 
 (1) **Attributable CFC amount**, for an accounting period and a CFC, means the amount calculated under the rules in [section EX 21](#DLM1515470) using the formula—
 
-|  |
-| --- |
-| gross + arrangement − apportioned funding income. |
+gross + arrangement − apportioned funding income.
 
 **Definition of items in formula**
 
@@ -36472,7 +36261,7 @@ amount, attributed CFC loss, income interest
   - (ii) owned by the CFC or by a FIF that is associated with the CFC; and
   - (iii) not a mobile telephone handset or a radio receiver and transmitter for a ship or aircraft:
 - (n) income from a telecommunications service to the extent to which the service is physically performed in New Zealand and is not described in subsection (11):
-- (o) attributed PIE income that, for a CFC, is not excluded income under [section CX 56](#DLM1513477) (Attributed income of certain investors in multi-rate PIEs).
+- (o) attributed PIE income that, for a CFC, is not excluded income under [section CX 56](#DLM1513477) (Attributed income of certain investors in multi-rate PIEs):
 - (p) a dividend that is excluded by [section CD 36(2)](#DLM1512656) (Foreign investment fund income) from the effect of [section CD 36(1)](#DLM1512656).
 
 **Arrangement**
@@ -36495,9 +36284,7 @@ amount, attributed CFC loss, income interest
 - (a) if the CFC is an entity carrying on a business of banking or insurance or is directly or indirectly controlled by such an entity, zero:
 - (b) if paragraph (a) does not apply, the amount calculated using the formula—
 
-  |  |
-  | --- |
-  | funding income × funding fraction × (1 − asset fraction). |
+  funding income × funding fraction × (1 − asset fraction).
 
 **Definition of items in formula**
 
@@ -36711,9 +36498,7 @@ accounting period, agreement for the sale or purchase of property or services, a
 
 (2) The amount of a CFC's net attributable CFC income or loss for an accounting period is calculated using the rules in [section EX 21](#DLM1515470) and the formula—
 
-|  |
-| --- |
-| attributable CFC − apportioned funding costs − other deductions. |
+attributable CFC − apportioned funding costs − other deductions.
 
 **Definition of items in formula**
 
@@ -36723,9 +36508,7 @@ accounting period, agreement for the sale or purchase of property or services, a
 - (b) *\[Repealed\]*
 - (c) **apportioned funding costs** is the amount calculated using the formula—
 
-  |  |
-  | --- |
-  | funding costs × funding fraction × cost fraction: |
+  funding costs × funding fraction × cost fraction:
 
 - (d) **other deductions** is the amount of expenditure and loss incurred in the accounting period by the CFC to the extent to which the expenditure and loss meets the requirements of subsection (13).
 
@@ -36745,10 +36528,7 @@ accounting period, agreement for the sale or purchase of property or services, a
 - (b) if the item is being used to calculate the item **apportioned funding costs** and the interest holder chooses to rely on this paragraph, 1; or
 - (c) if neither of paragraphs (a) and (b) apply, the amount calculated using the formula—
 
-  |  |
-  | --- |
-  | funding − group funding |
-  | funding. |
+  (funding − group funding) ÷ funding.
 
 **Definition of items in formula**
 
@@ -36765,10 +36545,7 @@ accounting period, agreement for the sale or purchase of property or services, a
 
 (8) **Asset fraction** is the amount calculated using the formula—
 
-|  |
-| --- |
-| attributable CFC's assets − group funding |
-| total CFC's assets − group funding. |
+(attributable CFC’s assets − group funding)<br>÷ (total CFC’s assets − group funding).
 
 **Definition of items in formula**
 
@@ -36878,10 +36655,7 @@ accounting period, attributable CFC amount, CFC, deductible foreign equity distr
 
 (4) The formula for the CFC's debt-asset ratio referred to in subsection (2)(a) is—
 
-|  |
-| --- |
-| total CFC's debts − group funding |
-| total CFC's assets − group funding. |
+(total CFC’s debts − group funding) ÷ (total CFC’s assets − group funding).
 
 **Definition of items in formula**
 
@@ -36921,10 +36695,7 @@ accounting period, attributable CFC amount, CFC, deductible foreign equity distr
 
 (10) The formula for the CFC's cost fraction is—
 
-|  |
-| --- |
-| attributable foreign company assets |
-| total foreign company assets. |
+attributable foreign company assets ÷ total foreign company assets.
 
 **Definition of items in formula**
 
@@ -36989,10 +36760,7 @@ accounting period, attributable FIF income method, CFC, deductible foreign equit
 
 (3) The formula for the CFC's group debt-asset ratio is—
 
-|  |
-| --- |
-| total group debts |
-| total group assets. |
+total group debts ÷ total group assets.
 
 **Definition of items in formula**
 
@@ -37016,10 +36784,7 @@ accounting period, attributable FIF income method, CFC, deductible foreign equit
 
 (7) The formula for the CFC's relative debt-asset ratio is—
 
-|  |
-| --- |
-| CFC's debt-asset ratio |
-| group debt-asset ratio. |
+CFC’s debt-asset ratio ÷ group debt-asset ratio.
 
 **Definition of items in formula**
 
@@ -37126,7 +36891,7 @@ accounting period, attributable FIF income method, CFC, deductible foreign equit
 - (a) the market value of the financial arrangement; or
 - (b) the absolute value calculated using the formula—
 
-  consideration paid to the CFC + expenditure <br>− consideration paid by the CFC − income.
+  consideration paid to the CFC + expenditure<br>− consideration paid by the CFC − income.
 
 **Definition of items in formula**
 
@@ -37507,10 +37272,7 @@ accounting period, annual gross income, associated, attributable CFC amount, CFC
 
 (4) The amount that determines whether the CFC is a non-attributing active CFC is calculated using the formula—
 
-|  |
-| --- |
-| attributable − attributable adjustments |
-| gross − gross adjustments. |
+(attributable − attributable adjustments) ÷ (gross − gross adjustments).
 
 **Definition of items in formula**
 
@@ -37622,10 +37384,7 @@ accounting period, annual gross income, associated non-attributing active CFC, a
 
 (5) The amount that determines whether the CFC is a non-attributing active CFC is calculated using the formula—
 
-|  |
-| --- |
-| reported passive + added passive − removed passive |
-| reported revenue + added revenue − removed revenue. |
+(reported passive + added passive − removed passive)<br>÷ (reported revenue + added revenue − removed revenue)
 
 **Definition of items in formula**
 
@@ -37858,10 +37617,7 @@ accounting period, attributed CFC income, attributed CFC loss, CFC, double tax a
 
 (4) The formula for calculating branch equivalent income or loss under subsection (3)(b) is—
 
-|  |  |  |
-| --- | --- | --- |
-| unshortened period <br>branch equivalent <br>income or loss | × | days in shortened period |
-|  | days in unshortened period. |  |
+unshortened period branch equivalent income or loss<br>× days in shortened period ÷ days in unshortened period.
 
 accounting period, attributed CFC income, branch equivalent income, CFC, company, foreign company, loss, New Zealand
 
@@ -38185,9 +37941,7 @@ total profitable shares − total cost.
 
 (8) The amount of total distributable gains is calculated using the formula—
 
-|  |
-| --- |
-| closing equity + distributions − opening equity − contributions. |
+closing equity + distributions − opening equity − contributions.
 
 **Definition of items in formula**
 
@@ -38507,7 +38261,7 @@ attributing interest, FIF superannuation interest, foreign superannuation scheme
 - (a) the rights were acquired before the 1996–97 income year; and
 - (b) the person chose to treat the rights as an interest in a foreign investment fund for the 1996–97 income year and later income years by complying with the requirements of section CG 15(4) of the Income Tax Act 1994.
 
-attributing interest , FIF , foreign investment fund , income year matrimonial agreement New Zealand resident , non-resident , relationship agreement , resident in New Zealand , superannuation fund , year
+attributing interest, FIF, foreign investment fund, income year, matrimonial agreement, New Zealand resident, non-resident, relationship agreement, resident in New Zealand, superannuation fund, year
 
 2004 No 35 s [EX 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -38519,7 +38273,7 @@ attributing interest , FIF , foreign investment fund , income year matrimonial a
 
 **Use of 1 method**
 
-(1) If the tests in [section CQ 5](#DLM1512887) (When FIF income arises) or DN 6 (When FIF loss arises) are met, the amount of a person’s FIF income or loss is calculated under—
+(1) If the tests in [section CQ 5](#DLM1512887) (When FIF income arises) or [DN 6](#DLM1513906) (When FIF loss arises) are met, the amount of a person’s FIF income or loss is calculated under—
 
 - (a) *\[Repealed\]*
 - (b) the attributable FIF income method; or
@@ -39147,7 +38901,7 @@ gain − (interest × average cost).
 
 amount, attributing interest, direct income interest, fair dividend rate method, FIF, FIF income, foreign PIE equivalent, income year, investor, life insurance, market value, original share, portfolio investment entity, returning share transfer, share, shareholding, share reorganisation, share supplier
 
-2004 No 35 ss [EX 44B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), EX 44C
+2004 No 35 ss [EX 44B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [EX 44C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
@@ -39217,10 +38971,7 @@ amount, attributing interest, direct income interest, fair dividend rate method,
 
 (3) The formula is—
 
-|  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| (0.05 | × | opening value | × | period | ) | + | quick sale adjustment. |
-|  |  | year |  |  |  |  |  |
+(0.05 × opening value × period ÷ year) + quick sale adjustment.
 
 **Definition of items in formula**
 
@@ -39320,7 +39071,7 @@ gain − (interest × average cost).
 
 (17) In this section, **shareholding** means the number of shares or units in an attributing interest.
 
-amount , attributing interest , direct income interest , fair dividend rate method , FIF , FIF income , foreign PIE equivalent , income year , investor , life insurance , market value , New Zealand , original share , portfolio investment entity , returning share transfer , share , share reorganisation , share supplier unit valuation period
+amount, attributing interest, direct income interest, fair dividend rate method, FIF, FIF income, foreign PIE equivalent, income year, investor, life insurance, market value, New Zealand, original share, portfolio investment entity, returning share transfer, share, share reorganisation, share supplier, unit valuation period
 
 2004 No 35 ss [EX 44B(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [EX 44D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -39410,7 +39161,7 @@ amount , attributing interest , direct income interest , fair dividend rate meth
 
 (6) The item **increase**, for a person and an affected period, is the difference between the equivalent shareholding at the start of the affected period and the equivalent shareholding at the start of the period before the affected period.
 
-amount , attributing interest , FIF , income year , share reorganisation unit valuation period
+amount, attributing interest, FIF, income year, share reorganisation, unit valuation period
 
 2004 No 35 s [EX 44E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -39455,10 +39206,7 @@ opening book value × deemed rate.
 
 (5) The part-year formula is—
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| (opening book value + costs) | × | (deemed rate | × | days | ) |
-|  | 365. |  |  |  |  |
+(opening book value + costs) × deemed rate × days ÷ 365.
 
 **Definition of items in part-year formula**
 
@@ -39475,7 +39223,7 @@ opening book value × deemed rate.
 
 (7) The book value, at the end of an income year or, in a case in which subsection (5) applies, a part of an income year, of an attributing interest of a person in a FIF under the deemed rate of return method is, unless subsection (9) applies, calculated using the formula (the **closing book value formula**)—
 
-(opening book value + costs <br>+ deemed income + top-up amounts) − gains.
+opening book value + costs + deemed income + top-up amounts − gains.
 
 **Definition of items in closing book value formula**
 
@@ -39586,10 +39334,7 @@ amount, attributing interest, calculation method, deemed rate of return method, 
 
 (6) The formula referred to in subsection (3)(e) is—
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| opening shareholding | × | 1.05 | × | preceding opening. |
-| preceding shareholding |  |  |  |  |
+(opening shareholding ÷ preceding shareholding) × 1.05 × preceding opening.
 
 **Definition of items in formulas**
 
@@ -39659,7 +39404,7 @@ amount, attributing interest, calculation method, deemed rate of return method, 
 
 (19) In this section, **shareholding** means the number of shares or units in an attributing interest.
 
-amount , attributing interest , cost method , FIF , FIF income , FIF loss , income year , market value , New Zealand , share reorganisation unit valuation period
+amount, attributing interest, cost method, FIF, FIF income, FIF loss, income year, market value, New Zealand, share reorganisation, unit valuation period
 
 2004 No 35 s [EX 45B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -40205,10 +39950,7 @@ accounting period, amount, attributable FIF income method, attributing interest,
 
 (3) If the change occurs during an accounting period of the FIF and the person uses the attributable FIF income method to calculate FIF income or loss from the rights for that period, the FIF income or loss is reduced by subtracting the amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| FIF income or loss | × | days before change |
-|  | days in period. |  |
+FIF income or loss × days before change ÷ days in period.
 
 **Definition of items in formula**
 
@@ -40239,10 +39981,7 @@ accounting period, amount, attributable FIF income method, attributing interest,
 
 (7) If the change occurs during an accounting period of the FIF and the person uses the attributable FIF income method to calculate FIF income or loss from the interest for that period, the FIF income or loss is reduced by subtracting the amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| FIF income or loss | × | days after change |
-|  | days in period. |  |
+FIF income or loss × days after change ÷ days in period.
 
 **Definition of items in formula**
 
@@ -40288,10 +40027,7 @@ accounting period, amount, attributable FIF income method, attributing interest,
 
 (3) If the change occurs during an accounting period of the FIF and the person uses the attributable FIF income method to calculate FIF income or loss from the rights for that period, [section EX 24](#DLM1515485) does not apply and the FIF income or loss is reduced by subtracting the amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| FIF income or loss | × | days before change |
-|  | days in period. |  |
+FIF income or loss × days before change ÷ days in period.
 
 **Definition of items in formula**
 
@@ -40334,10 +40070,7 @@ accounting period, amount, attributable FIF income method, attributing interest,
 
 (3) If the change occurs during an accounting period of the FIF and the person uses the attributable FIF income method to calculate FIF income or FIF loss from the rights for that period, [section EX 24](#DLM1515485) does not apply and the FIF income or FIF loss is reduced by subtracting the amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| FIF income or loss | × | days after change |
-|  | days in period. |  |
+FIF income or loss × days after change ÷ days in period.
 
 **Definition of items in formula**
 
@@ -41399,10 +41132,7 @@ life insurance, life insurer, life reinsurance, life reinsurer
 
 (2) If an amount of income meets the requirements of subsection (1)(a) to (c), the amount of the income that is policyholder base income is calculated using the formula—
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| investment | × | average surrender value | + | de minimis amounts. |
-|  | average savings assets |  |  |  |
+(investment × average surrender value ÷ average savings assets)<br>+ de minimis amounts.
 
 **Definition of items in formula**
 
@@ -41767,7 +41497,7 @@ actuarially determined, amount, class of policies, deduction, income year, life 
 
 (1) For an income year (the **current year**), a life insurer has an outstanding claims reserving amount for a class of policies calculated using the formula—
 
-opening outstanding claims reserve <br>− closing outstanding claims reserve.
+opening outstanding claims reserve − closing outstanding claims reserve.
 
 **Definition of items in formula**
 
@@ -41782,7 +41512,7 @@ opening outstanding claims reserve <br>− closing outstanding claims reserve.
 
 (3) A life insurer’s outstanding claims reserve is calculated for the relevant policies using the formula—
 
-life risk claims incurred + life risk claims reported <br>+ risk margin.
+life risk claims incurred + life risk claims reported + risk margin.
 
 **Definition of items in formula**
 
@@ -41810,7 +41540,7 @@ amount, best estimate assumptions, claim, class of policies, income year, life i
 
 (1) For an income year (the **current year**), a life insurer has a premium smoothing reserving amount for a class of policies, during the policies' PSR periods, calculated using the formula—
 
-opening premium smoothing reserve <br>− closing premium smoothing reserve.
+opening premium smoothing reserve − closing premium smoothing reserve.
 
 **Definition of items in formula**
 
@@ -41863,7 +41593,7 @@ amount, actuarially determined, best estimate assumptions, class of policies, ex
 
 (1) For an income year (the **current year**), a life insurer has an unearned premium reserving amount for a class of policies calculated using the formula—
 
-opening unearned premium reserve <br>− closing unearned premium reserve.
+opening unearned premium reserve − closing unearned premium reserve.
 
 **Definition of items in formula**
 
@@ -41895,7 +41625,7 @@ amount, class of policies, income year, life insurer, life reinsurance, life ris
 
 (1) For an income year (the **current year**), a life insurer has a reserving amount for a class of policies calculated using the formula—
 
-opening capital guarantee reserve <br>− closing capital guarantee reserve.
+opening capital guarantee reserve − closing capital guarantee reserve.
 
 **Definition of items in formula**
 
@@ -41943,10 +41673,7 @@ amount, class of policies, income year, life insurer, pay, policyholder base, po
 
 (1) For an income year, a life insurer has an amount, for profit participation policies that are existing business, that is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| other profit | × | gate |
-|  | (1 + gate). |  |
+other profit × gate ÷ (1 + gate).
 
 **Definition of items in formula**
 
@@ -41963,9 +41690,7 @@ amount, class of policies, income year, life insurer, pay, policyholder base, po
 
 (4) For the purposes of the item **other profit** in subsection (2), an amount is calculated, for the income year (the **current year**) for profit participation policies that are existing business, using the following formula:
 
-|  |
-| --- |
-| (premiums − premiums estimate) − (claims − claims estimate) <br>− (closing policy liabilities − estimated closing policy liabilities). |
+(premiums − premiums estimate) − (claims − claims estimate) <br>− (closing policy liabilities − estimated closing policy liabilities).
 
 **Definition of items in formula**
 
@@ -42017,10 +41742,7 @@ actuarially determined, amount, best estimate assumptions, claim, existing busin
 
 (1) For an income year, a life insurer has an amount, for profit participation policies that are new business, that is calculated using the formula—
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| other profit | × | gate | − | previous negative amount. |
-|  | (1 + gate) |  |  |  |
+(other profit × gate ÷ (1 + gate)) − previous negative amount.
 
 **Definition of items in formula**
 
@@ -42042,9 +41764,7 @@ actuarially determined, amount, best estimate assumptions, claim, existing busin
 
 (5) For the purposes of the item **other profit** in subsection (2), an amount is calculated, for the income year (the **current year**) for profit participation policies that are new business, using the following formula:
 
-|  |
-| --- |
-| (premiums − premiums estimate) − (claims − claims estimate) <br>− (closing policy liabilities − estimated closing policy liabilities). |
+(premiums − premiums estimate) − (claims − claims estimate)<br>− (closing policy liabilities − estimated closing policy liabilities).
 
 **Definition of items in formula**
 
@@ -42169,7 +41889,7 @@ actuarially determined, amount, best estimate assumptions, claim, existing busin
 
 (7) A life insurer has an amount of shareholder base allowable deduction for a policy calculated using the following formula, to the extent to which this section applies for the relevant income year for the policy—
 
-premiums − total net reserving amounts <br>− (1.2 × expected death strain).
+premiums − total net reserving amounts − (1.2 × expected death strain).
 
 **Definition of items in formula**
 
@@ -42627,10 +42347,7 @@ agent, amount, Commissioner, company, income year, life insurer, New Zealand bus
 
 (2) The amount of the deduction is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| specific liability | × | property sum. |
-| total liability |  |  |
+(specific liability ÷ total liability) × property sum.
 
 **Definition of items in formula**
 
@@ -42802,10 +42519,7 @@ class, income year, lease, national average market value, rolling average value,
 
 (4) For the purposes of [sections EC 39](#DLM1514450) and [EC 40](#DLM1514452), the reduction applying to the value of a broodmare is calculated using the formula—
 
-|  |
-| --- |
-| 1.25 × cost price of broodmare |
-| 15 − age of broodmare. |
+1.25 × cost price of broodmare ÷ (15 − age of broodmare).
 
 **Definition of item in formula**
 
@@ -42818,10 +42532,7 @@ class, income year, lease, national average market value, rolling average value,
 
 (6) For the purposes of [sections EC 39](#DLM1514450) and [EC 40](#DLM1514452), the reduction applying to the value of a broodmare to which section EC 39(2) applies is calculated using the formula—
 
-|  |
-| --- |
-| 1.25 × cost price of broodmare |
-| 11 − age of broodmare. |
+1.25 × cost price of broodmare ÷ (11 − age of broodmare).
 
 **Definition of item in formula**
 
@@ -42849,10 +42560,7 @@ bloodstock, broodmare, Commissioner, company, cost price, income year, matrimoni
 
 (2) For the purposes of [sections EC 39](#DLM1514450) and [EC 40](#DLM1514452) (which relate to bloodstock), the reduction applying to the value of a broodmare to which [section EC 39(1)](#DLM1514450) applies and [sections EC 41](#DLM1514454) (Reduction: bloodstock not previously used for breeding in New Zealand) and [EZ 5](#DLM1515990) do not apply is calculated using the formula—
 
-|  |
-| --- |
-| cost price of broodmare |
-| 15 − age of broodmare. |
+cost price of broodmare ÷ (15 − age of broodmare).
 
 **Definition of item in formula**
 
@@ -42865,10 +42573,7 @@ bloodstock, broodmare, Commissioner, company, cost price, income year, matrimoni
 
 (4) For the purposes of [sections EC 39](#DLM1514450) and [EC 40](#DLM1514452), the reduction applying to the value of a broodmare to which [section EC 39(2)](#DLM1514450) applies and [sections EC 41](#DLM1514454) and [EZ 5](#DLM1515990) do not apply is calculated using the formula—
 
-|  |
-| --- |
-| cost price of broodmare |
-| 11 − age of broodmare. |
+cost price of broodmare ÷ (11 − age of broodmare).
 
 **Definition of item in formula**
 
@@ -43387,7 +43092,7 @@ amount, income year
 
 (4) The formula is—
 
-![formula](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.e_spt.ez_sg.2477_s.ez_23_ssg.2546_ss.4_eqn.2547_gph.2548_v1.jpg)
+1 − ((residual value ÷ cost) <sup>(1 ÷ estimated useful life)</sup>).
 
 **Definition of items in formula**
 
@@ -43414,10 +43119,10 @@ Commissioner, depreciable property, diminishing value rate, economic rate, estim
 - (a) in or before the current year, receives insurance or compensation (the **earthquake compensation**) for items of depreciable property (the **affected property**), each of which is—
   - (i) not depreciable intangible property; and
   - (ii) included in 1 of the categories (an **affected class**) of the person's depreciable property referred to in subsection (10)(b); and
-  - (iii) included in an affected class that is not linked with a replacement interest under section EZ 23BB; and
+  - (iii) included in an affected class that is not linked with a replacement interest under [section EZ 23BB](#DLM5988923); and
 - (b) is entitled to the earthquake compensation because each item of the affected property, as a result of a Canterbury earthquake as that term is defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011, is affected by—
   - (i) damage meeting the requirements of [section EE 47(4)](#DLM1514658) (Events for purposes of [section EE 44](#DLM1514649)); or
-  - (ii) a disposal and reacquisition under section EZ 23C or EZ 70; and
+  - (ii) a disposal and reacquisition under [section EZ 23C](#DLM4886620) or EZ 70; and
 - (c) would have, in the absence of this section, from the earthquake compensation for the affected property in the affected class, depreciation recovery income under [section EE 48](#DLM1514660) (Effect of disposal or event) in or before the current year; and
 - (d) has a total amount of depreciation loss under [section EE 48](#DLM1514660) for the affected property in the affected class that, treated as a positive amount, is less than the total amount of depreciation recovery income referred to in paragraph (c) by an amount (the **excess recovery**); and
 - (e) plans in the current year to acquire depreciable property (the **replacement property**) meeting the requirements of subsection (7); and
@@ -43452,10 +43157,7 @@ Commissioner, depreciable property, diminishing value rate, economic rate, estim
 - (a) zero, if the cost of the affected class equals or is less than the person's total expenditure in acquiring, before the replacement item, other replacement property linked with the affected class; or
 - (b) the amount calculated using the formula—
 
-  |  |
-  | --- |
-  | limited replacement cost × excess |
-  | affected cost. |
+  limited replacement cost × excess ÷ affected cost.
 
 **Definition of items in formula**
 
@@ -43525,7 +43227,7 @@ Commissioner, depreciable property, diminishing value rate, economic rate, estim
 
 (11B) If a person in the current year has an amount of suspended recovery income for an affected class of buildings or grandparented structures and has made an election under this section to link replacement property (the **linked property**) to the affected class and has not incurred expenditure in acquiring the linked property,—
 
-- (a) the person may choose to make an election under section EZ 23BB linking the affected class with replacement property, which may include linked property:
+- (a) the person may choose to make an election under [section EZ 23BB](#DLM5988923) linking the affected class with replacement property, which may include linked property:
 - (b) a consequence of an election referred to in paragraph (a) is that the affected class and the linked property are treated as not being linked under this section for the current year.
 
 **Order of acquisition for items acquired at same time**
@@ -43581,11 +43283,11 @@ adjusted tax value, amount, assessable income, building, commercial building, co
   - (i) not depreciable intangible property; and
   - (ii) not property for which the person uses the pool method; and
   - (iii) included in 1 of the categories (an **affected class**) of the person's depreciable property referred to in subsection (11)(b); and
-  - (iv) not linked with replacement property under section EZ 23B or has a link with replacement property that may be removed under section EZ 23B(11B); and
+  - (iv) not linked with replacement property under [section EZ 23B](#DLM4002466) or has a link with replacement property that may be removed under section EZ 23B(11B); and
 - (b) is entitled to the earthquake compensation because each item of the affected property, as a result of a Canterbury earthquake as that term is defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011, is affected by—
   - (i) damage meeting the requirements of [section EE 47(4)](#DLM1514658) (Events for purposes of [section EE 44](#DLM1514649)); or
-  - (ii) a disposal and reacquisition under section EZ 23C or EZ 70; and
-- (c) would have, in the absence of this section, from the earthquake compensation for the affected class, depreciation recovery income under section EE 48 (Effect of disposal or event) in or before the current year; and
+  - (ii) a disposal and reacquisition under [section EZ 23C](#DLM4886620) or EZ 70; and
+- (c) would have, in the absence of this section, from the earthquake compensation for the affected class, depreciation recovery income under [section EE 48](#DLM1514660) (Effect of disposal or event) in or before the current year; and
 - (d) has a total amount of depreciation loss under [section EE 48](#DLM1514660) for the affected class that, treated as a positive amount, is less than the total amount of depreciation recovery income referred to in paragraph (c) by an amount (the **excess recovery**); and
 - (e) has in the current year an interest (a **replacement interest**) in a voting interest in a company (the **owning company**) having the purpose of acquiring depreciable property (the **replacement property**) meeting the requirements of subsection (6); and
 - (f) holds the voting interest in the owning company or is the settlor of a trust of which the trustee holds the voting interest; and
@@ -43612,10 +43314,7 @@ adjusted tax value, amount, assessable income, building, commercial building, co
 - (a) zero, if the cost of the affected property in the affected class equals or is less than the total of the fractional interest values for other replacement interests acquired by the person before the replacement interest; or
 - (b) the amount calculated using the formula—
 
-  |  |
-  | --- |
-  | limited replacement cost × excess |
-  | affected cost. |
+  limited replacement cost × excess ÷ affected cost.
 
 **Definition of items in formula**
 
@@ -43658,7 +43357,7 @@ adjusted tax value, amount, assessable income, building, commercial building, co
 
 **Notice of election for affected property**
 
-(10) A person choosing to rely on this section to suspend in a current year the recognition of suspended recovery income from earthquake compensation must give written notice under this section, or under section EZ 23B for years before the current year, to the Commissioner—
+(10) A person choosing to rely on this section to suspend in a current year the recognition of suspended recovery income from earthquake compensation must give written notice under this section, or under [section EZ 23B](#DLM4002466) for years before the current year, to the Commissioner—
 
 - (a) for the earliest income year (the **estimate year**) in which the amount of the earthquake compensation for the affected property can be reasonably estimated, by the later of 31 January 2012 and the date on which the return of income is filed for the estimate year; and
 - (b) if the current year is after the estimate year,—
@@ -43674,7 +43373,7 @@ adjusted tax value, amount, assessable income, building, commercial building, co
   - (i) a building or grandparented structure:
   - (ii) commercial fit-out:
   - (iii) depreciable property not referred to in subparagraphs (i) and (ii); and
-- (c) indicate which items of affected property were linked with replacement property under section EZ 23B before the current year; and
+- (c) indicate which items of affected property were linked with replacement property under [section EZ 23B](#DLM4002466) before the current year; and
 - (d) give details of each item of replacement property in which a replacement interest is held in the current year, and the affected class to which the person is linking the replacement interest; and
 - (e) for each replacement interest held in the current year, give the amount of the expenditure by the owning company on the replacement property, the shareholding of the person's holding entity in the owning company, and the shareholding of the person in, or the fraction of the trust corpus that has been settled by the person on, the person's holding entity; and
 - (f) for each category of replacement property, give the amount of the suspended recovery income at the end of the current year; and
@@ -43684,9 +43383,7 @@ adjusted tax value, amount, assessable income, building, commercial building, co
 
 (12) For a person with a replacement interest in replacement property, the fractional interest value of the replacement interest for the purposes of this section is the value calculated using the formula—
 
-|  |
-| --- |
-| person's fractional interest × replacement expenditure. |
+person’s fractional interest × replacement expenditure.
 
 **Definition of items in formula**
 
@@ -43703,7 +43400,7 @@ adjusted tax value, amount, assessable income, building, commercial building, co
 
 **Relationship to subpart EE**
 
-(15) This section overrides subpart EE (Depreciation).
+(15) This section overrides [subpart EE](#DLM1514489) (Depreciation).
 
 adjusted tax value, amount, assessable income, building, commercial building, commercial fit-out, depreciable property, depreciation loss, depreciation recovery income, grandparented structure, income year, liquidation, notice, return of income
 
@@ -43993,7 +43690,7 @@ acquire, new asset, New Zealand, New Zealand-new asset, trading stock
 
 (2) The formula referred to in subsection (1)(a) is—
 
-(acquisition cost + improvement cost) <br>− item's depreciation.
+(acquisition cost + improvement cost) − item's depreciation.
 
 **Definition of items in formula**
 
@@ -44140,11 +43837,11 @@ actuary, amount, Commissioner, deduction, general limitation, general permission
 
 **Monthly instalment plan**
 
-(2) Interest payable on a base premium for the 1998–99 premium year under a monthly instalment plan is treated as being payable on the date that the interest is applied under regulation 8 of the Accident Insurance (Payment of Base Premiums) Regulations 1999.
+(2) Interest payable on a base premium for the 1998–99 premium year under a monthly instalment plan is treated as being payable on the date that the interest is applied under [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/197-accident-insurance-payment-of-base-premiums-regulations-1999.md) of the Accident Insurance (Payment of Base Premiums) Regulations 1999.
 
 **Some definitions**
 
-(3) In this section, **base premium for the 1998–99 premium year, discount payment date**, and **monthly instalment plan** have the meanings given to them in the Accident Insurance (Payment of Base Premiums) Regulations 1999.
+(3) In this section, **base premium for the 1998–99 premium year, discount payment date**, and **monthly instalment plan** have the meanings given to them in the [Accident Insurance (Payment of Base Premiums) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/197-accident-insurance-payment-of-base-premiums-regulations-1999.md).
 
 amount, base premium for the 1998–99 premium year, discount payment date, interest, monthly instalment plan, pay, tax year
 
@@ -45175,7 +44872,7 @@ and that acquisition or that disposal is deemed to have been made for a consider
 
 (6) The transitional adjustment is calculated using the formula—
 
-income (financial arrangements rules) <br>− expenditure (financial arrangements rules) <br>− income (old financial arrangements rules) <br>+ expenditure (old financial arrangements rules)
+income (financial arrangements rules)<br>− expenditure (financial arrangements rules) <br>− income (old financial arrangements rules)<br>+ expenditure (old financial arrangements rules)
 
 where—
 
@@ -45384,7 +45081,7 @@ business, income year, life insurance, life insurance policy, life insured, life
 
 (1) The expected death strain formula (life) is—
 
-claim probability × (opening sum assured <br>− opening actuarial reserves).
+claim probability × (opening sum assured − opening actuarial reserves).
 
 **Expected death strain formula (active annuities)**
 
@@ -46180,10 +45877,7 @@ amount, dividend, income year, pay, revenue account property, share
 
 (4) The formula referred to in subsection (3)(a) is—
 
-|  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| share cost | − | (cost pre-cancellation | × |  | amount from cancellation | ) |
-|  |  |  |  | market value. |  |  |
+share cost − (cost pre-cancellation × amount from cancellation ÷ market value).
 
 **Definition of items in formula**
 
@@ -46400,7 +46094,7 @@ amount, finance lease, guaranteed residual value, income, lease, lessee, lessor,
 
 (3) The amount of the adjustment is calculated for the relevant person in relation to the period described in subsection (5) using the formula—
 
-finance income − finance expenditure <br>− unadjusted income + unadjusted expenditure.
+finance income − finance expenditure − unadjusted income<br>+ unadjusted expenditure.
 
 **Definition of items in formula**
 
@@ -46454,10 +46148,7 @@ amount, estimated useful life, finance lease, income, income year, lease, lessee
 
 (3) The amount of the adjustment is calculated using the formula—
 
-|  |
-| --- |
-| total depreciation losses |
-| 6. |
+total depreciation losses ÷ 6.
 
 **Definition of item in formula**
 
@@ -46561,13 +46252,13 @@ amount, deduction, hire purchase agreement, income year, net income, trading sto
 
 (3) The outstanding balance is the amount calculated using the formula—
 
-net balance due on termination <br>− buyer’s termination payment <br>+ seller’s termination payment.
+net balance due on termination − buyer’s termination payment <br>+ seller’s termination payment.
 
 **Definition of items in formula**
 
 (4) In the formula,—
 
-- (a) **net balance due on termination** is the net balance due under the hire purchase agreement on the date the agreement ends less any costs and expenses referred to in section 31(2)(c) and (d) of the Credit (Repossession) Act 1997:
+- (a) **net balance due on termination** is the net balance due under the hire purchase agreement on the date the agreement ends less any costs referred to in [section 83ZE(2)(a) and (b)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501396) of the Credit Contracts and Consumer Finance Act 2003:
 - (b) **buyer’s termination payment** is the sum of the following amounts, as applicable:
   - (i) an amount paid by the buyer, or an associated person, to the seller, or an associated person, under the agreement; and
   - (ii) an amount paid as a consequence of the ending of the agreement; and
@@ -46584,6 +46275,12 @@ net balance due on termination <br>− buyer’s termination payment <br>+ selle
 amount, associated person, hire purchase agreement, outstanding balance
 
 2004 No 35 ss [FC 10(2), (5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “lessee’s outstanding balance”, “lessor’s outstanding balance”, “net balance due”
+
+<details><summary>Amendment history</summary>
+
+- Section FA 15(4)(a): amended, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
 
 <a id="DLM1516315"></a>
 
@@ -47700,9 +47397,7 @@ control interest, excess debt entity, income year, natural person, New Zealand, 
 
 (1BC) The adjusted net profit for a group is the amount calculated using the formula—
 
-|  |
-| --- |
-| net − attributed + net interest + depreciation + amortisation. |
+net − attributed + net interest + depreciation + amortisation.
 
 **Definition of items in formula**
 
@@ -47737,10 +47432,7 @@ control interest, excess debt entity, income year, natural person, New Zealand, 
 
 (1E) The interest-income ratio for a group is calculated using the formula—
 
-|  |
-| --- |
-| net interest |
-| adjusted net profit. |
+net interest ÷ adjusted net profit.
 
 **Definition of items in formula**
 
@@ -47825,10 +47517,7 @@ attributable FIF income method, CFC, company, excess debt entity, excess debt ou
 
 (2) The excess debt entity is treated under [section CH 9](#DLM1512867) (Interest apportionment: excess debt entity) as deriving in the income year an amount of income calculated for the income year using the formula—
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| (total deduction <br>+ FRD − adjust) | × | total debt − concession |  | × | group debt percentage <br>− threshold amount |
-|  | total debt |  | group debt percentage. |  |  |
+(total deduction + FRD − adjust) × (total debt − concession) ÷ total debt<br>× (group debt percentage − threshold amount) ÷ group debt percentage.
 
 **Items in formula**
 
@@ -47902,10 +47591,7 @@ amount, company, deduction, excess debt entity, excess debt outbound company, fi
 
 (2) The company or person is treated under [section CH 9](#DLM1512867) (Interest apportionment: excess debt entity) as deriving from New Zealand in the income year an amount of income calculated for the income year using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| net interest × |  | NZ group ratio − threshold ratio |
-|  | NZ group ratio. |  |
+net interest × (NZ group ratio − threshold ratio) ÷ NZ group ratio.
 
 **Definition of items in formula**
 
@@ -47941,10 +47627,7 @@ company, deduction, income, income year, interest, New Zealand
 
 (2) The reporting bank is treated as deriving an amount of income under [section CH 10](#DLM1512869) (Interest apportionment: reporting bank) calculated using the formula—
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| amount of threshold | × | interest expenditure |  | × | days in period |
-|  | group funding debt |  | days in year. |  |  |
+amount below threshold × (interest expenditure ÷ group funding debt)<br>× (days in period ÷ days in year).
 
 **Definition of items in formula**
 
@@ -48535,9 +48218,7 @@ amount, associated person, Commissioner, deduction, excess debt entity, excess d
 
 (1) A reporting bank must calculate the equity threshold of its New Zealand banking group for a tax year using the formula—
 
-|  |
-| --- |
-| 0.06 × (risk-weighted exposures <br>− deductions from equity value). |
+0.06 × (risk-weighted exposures − deductions from equity value).
 
 **Definition of items in formula**
 
@@ -48738,10 +48419,7 @@ amount, associated person, business, company, comparative value method, cost met
 
 (2) The amount of notional offshore investment is calculated using the formula—
 
-|  |
-| --- |
-| (foreign tax credits − threshold) × 12 |
-| tax rate × interest rate of return × months. |
+(foreign tax credits − threshold) × 12<br>÷ (tax rate × interest rate of return × months).
 
 **Definition of items in formula**
 
@@ -48778,10 +48456,7 @@ amount, attributed CFC income, corresponding income year, FIF income, income, in
 
 (1) A reporting bank must calculate the funding debt of its New Zealand banking group for a tax year using the formula—
 
-|  |
-| --- |
-| total interest + interest deductions − shares |
-| days in quarter. |
+(total interest + interest deductions − shares) ÷ days in quarter.
 
 **Definition of items in formula**
 
@@ -50636,10 +50311,7 @@ amount, Commissioner, company, consolidated group, FDP, FDP account, foreign div
 
 (3) The amount of the tax loss component is reduced by an amount calculated using the formula—
 
-|  |
-| --- |
-| amount of refund |
-| tax rate. |
+amount of refund ÷ tax rate.
 
 **Definition of items in formula**
 
@@ -51884,7 +51556,7 @@ amalgamated company, amalgamating company, amalgamation, amount, company, consid
 
 (1) In [section FO 18(2)(a)](#DLM1516818), the outstanding accrued balance is calculated using the formula—
 
-consideration + prior expenditure <br>+ expenditure accrued in year <br>− income accrued in year − consideration paid.
+consideration + prior expenditure + expenditure accrued in year <br>− income accrued in year − consideration paid.
 
 **Definition of items in formula**
 
@@ -52012,7 +51684,7 @@ company, debenture, dividend, interest, pay, profit-related debenture
 
 (9) In this section, and in [section FZ 3](#DLM1516848), **outstanding balance** means the amount calculated using the formula—
 
-(loans advanced + interest payable) − instalments.
+loans advanced + interest payable − instalments.
 
 **Definition of items in formula**
 
@@ -53928,10 +53600,7 @@ acceptable property, affected associate, arrangement, arrangement property, asse
 
 (2) The participant is treated as deriving in the income year an amount of assessable income calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| participant's excess deductions | × | total ineligible amount. |
-| total individual excess deductions |  |  |
+(participant's excess deductions ÷ total individual excess deductions)<br>× total ineligible amount.
 
 **Definition of items in formula**
 
@@ -54353,7 +54022,7 @@ attributing interest, comparative value method, cost method, deemed rate of retu
 
 **lease** means a tenancy of any duration, including a sublease or bailment
 
-**related company**means a company that is associated with—
+**related company** means a company that is associated with—
 
 - (a) in the case of a single lessor, the lessor, 1 or more relatives of the lessor, or a combination of them:
 - (b) in the case of multiple lessors, including a partnership, any of the lessors, 1 or more relatives of any of the lessors, or a combination of them
@@ -55180,10 +54849,7 @@ dividend, exempt income, fully imputed, non-standard balance date, pay, qualifyi
 
 (2) The amount of a fully imputed distribution is calculated using the formula—
 
-|  |
-| --- |
-| attached imputation credit + attached FDP credit |
-| tax rate. |
+(attached imputation credit + attached FDP credit) ÷ tax rate.
 
 **Definition of items in formula**
 
@@ -55211,10 +54877,7 @@ dividend, exempt income, fully imputed, non-standard balance date, pay, qualifyi
 
 (6) The formula referred to in subsections (4) and (5) is—
 
-|  |
-| --- |
-| attached credits × amount of dividend |
-| amount paid before credits attached. |
+attached credits × amount of dividend ÷ amount paid before credits attached.
 
 **Definition of items in formula**
 
@@ -55800,10 +55463,7 @@ amalgamated company, amalgamation, amount, company, pay, qualifying company, qua
 
 (1) The amount of qualifying company election tax that a company must pay under [section HA 40](#DLM1517230) is calculated using the formula—
 
-|  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ( | dividends | + | balances | − | assessable income | − | balances | ) | × | tax rate. |
-| tax rate |  |  |  |  |  |  |  |  |  |  |
+(dividends + balances − assessable income − (balances ÷ tax rate)) × tax rate.
 
 **Definition of items in formula**
 
@@ -56074,7 +55734,7 @@ associated person, dispose, look-through company, owner's interests, pay, return
 
 (1) This section applies when a person (the **exiting owner**) disposes of some or all of their owner's interests (the **current interests**) for a look-through company, if the amount calculated using the formula is less than zero—
 
-disposal payment + previous payments <br>− (gross tax value − liabilities) − $50,000.
+disposal payment + previous payments<br>− (gross tax value − liabilities) − $50,000.
 
 **Definition of items in formula**
 
@@ -56302,7 +55962,7 @@ amount, cost price, dispose, entering owner, entering partner, income year, look
 
 (3) For the purposes of subsection (2), the amount that is the owner’s basis is calculated using the following formula:
 
-investments − distributions + income <br>− deductions − disallowed amount.
+investments − distributions + income − deductions − disallowed amount.
 
 **Definition of items in formula**
 
@@ -56333,9 +55993,7 @@ investments − distributions + income <br>− deductions − disallowed amount.
 
 (7B) The amount described in subsection (7)(ab) is given by the following formula, but if the calculation returns a negative number, the amount is zero:
 
-|  |  |
-| --- | --- |
-| dividend − | FIF amount. |
+dividend − FIF amount.
 
 **Definition of items in formula**
 
@@ -57102,10 +56760,7 @@ amount, beneficiary income, charitable purpose, community trust, company, corpus
 
 (2) The person may reduce the amount of the taxable distribution by an amount calculated using the formula—
 
-|  |
-| --- |
-| tax loss × tax rate |
-| distribution rate. |
+tax loss × tax rate ÷ distribution rate.
 
 **Definition of items in formula**
 
@@ -57500,10 +57155,7 @@ agent, amount, charitable trust, Commissioner, complying trust, financial arrang
 - (a) the amount actually derived in the part year; or
 - (b) an amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| amount derived in <br>income year of election | × | days before election date <br>or election expiry date |
-|  | 365. |  |
+amount derived in income year of election<br>× days before election date or election expiry date ÷ 365.
 
 amount, complying trust, distribution, election expiry date, foreign trust, income tax liability, income year, non-complying trust, resident in New Zealand, settlor, taxable distribution, transitional resident, trustee
 
@@ -59010,10 +58662,7 @@ amount, associated person, dispose, partner, partner’s interests, partnership,
 
 (1) This section applies when a person (the **exiting partner**) disposes of some or all of their partner’s interests (the **current interests**) in a partnership, if the amount calculated using the following formula is less than zero:
 
-|  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| disposal <br>payment | + | previous <br>payments | − | (gross tax value − liabilities) | − | $50,000. |
-|  |  |  |  |  |  |  |
+disposal payment + previous payments<br>− (gross tax value − liabilities) − $50,000.
 
 **Definition of items in formula**
 
@@ -59180,7 +58829,7 @@ deduction, depreciable intangible property, depreciable property, dispose, enter
 
 (7) [Section HG 4](#DLM1185062) overrides this section.
 
-deduction disposal entering partner , excepted financial arrangement , excluded income , financial arrangement , income tax liability , partner , partner’s interests , partnership , small partnership
+deduction, disposal, entering partner, excepted financial arrangement, excluded income, financial arrangement, income tax liability, partner, partner’s interests, partnership, small partnership
 
 <details><summary>Amendment history</summary>
 
@@ -59221,7 +58870,7 @@ deduction disposal entering partner , excepted financial arrangement , excluded 
 
 (7) [Section HG 4](#DLM1185062) overrides this section.
 
-deduction disposal entering partner , excluded income , income tax liability , partner , partner’s interests , partnership , short-term agreement for sale and purchase , small partnership
+deduction, disposal, entering partner, excluded income, income tax liability, partner, partner’s interests, partnership, short-term agreement for sale and purchase, small partnership
 
 <details><summary>Amendment history</summary>
 
@@ -59267,7 +58916,7 @@ amount, cost price, dispose, income year, national standard cost scheme, partner
 
 **When this section applies**
 
-(1) This section applies for a limited partnership and an income year when, but for this section, a deduction by virtue of [section HG 2 or HG 12](#DLM1185059) is allowed to—
+(1) This section applies for a limited partnership and an income year when, but for this section, a deduction by virtue of [section HG 2](#DLM1185059) or [HG 12](#DLM1185110) is allowed to—
 
 - (a) a limited partner of the limited partnership:
 - (b) a general partner of the partnership who—
@@ -59282,7 +58931,7 @@ amount, cost price, dispose, income year, national standard cost scheme, partner
 
 (3) For the purposes of subsection (2), the amount that is the partner’s basis is calculated using the following formula:
 
-investments − distributions + income <br>− deductions − disallowed amount.
+investments − distributions + income − deductions − disallowed amount.
 
 **Definition of items in formula**
 
@@ -59316,9 +58965,7 @@ investments − distributions + income <br>− deductions − disallowed amount.
 
 (7B) The amount described in subsection (7)(ab) is given by the following formula, but if the calculation returns a negative number, the amount is zero:
 
-|  |  |
-| --- | --- |
-| dividend − | FIF amount. |
+dividend − FIF amount.
 
 **Definition of items in formula**
 
@@ -61413,10 +61060,7 @@ amount, assessable income, attributed PIE income, attribution period, foreign in
 
 (2) The formula is—
 
-|  |  |  |
-| --- | --- | --- |
-| percentage × (income − loss) | − | (expenses − credits for fees). |
-| days in period |  |  |
+percentage × (income − loss) ÷ days in period − (expenses − credits for fees).
 
 **Definition of items in formula**
 
@@ -61469,10 +61113,7 @@ amount, attributed PIE income, attributed PIE loss, attribution period, income, 
 
 (3) In the application, under subsection (2), of [section HM 36](#DLM2888787) to a foreign investment PIE, the item deductions in the formula in [section HM 35(2)](#DLM2888783) for the investor class consisting of the PIE is treated as being the amount calculated using the formula—
 
-|  |  |
-| --- | --- |
-| other than notified interests | × unadjusted item. |
-| total interests |  |
+(other than notified interests ÷ total interests) × unadjusted item.
 
 **Definition of items in formula**
 
@@ -62052,10 +61693,7 @@ income tax, income tax liability, investor, multi-rate PIE, provisional tax, tax
 
 (3) The formula is—
 
-|  |
-| --- |
-| credit × class's percentage × investor's percentage |
-| days in period. |
+credit × class's percentage × investor's percentage ÷ days in period.
 
 **Definition of items in formula**
 
@@ -62974,7 +62612,7 @@ amount, formation loss, multi-rate PIE, pay, PIE, quarter
 
 If the total amount of formation loss carried forward under [section HM 67](#DLM2888863) is less than 5% of the total market value of the PIE’s investments at the time it becomes a PIE, it may allocate to an attribution period the amount not already allocated, when calculating under [section HM 35(5)](#DLM2888783) the taxable amount of an investor class for the attribution period.
 
-amount , attribution period , formation loss , investor class , market value , PIE taxable amount
+amount, attribution period, formation loss, investor class, market value, PIE, taxable amount
 
 2007 No 97 s HL 30(3)
 
@@ -62996,10 +62634,7 @@ amount , attribution period , formation loss , investor class , market value , P
 
 (2) The maximum amount of formation loss that the PIE may allocate to an attribution period, when calculating under [section HM 35(5)](#DLM2888783) the taxable amount of an investor class for the attribution period, is the amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| initial loss | × | days |
-|  | 1095. |  |
+initial loss × days ÷ 1095.
 
 **Definition of items in formula**
 
@@ -63016,7 +62651,7 @@ amount , attribution period , formation loss , investor class , market value , P
 
 (5) After the end of the period of 3 years referred to in subsection (1), any residual formation loss may be allocated to an attribution period when a calculation is made under [section HM 35(5)](#DLM2888783) of the taxable amount for an investor class.
 
-amount , attribution period , formation loss , investor class , market value , PIE , tax year taxable amount
+amount, attribution period, formation loss, investor class, market value, PIE, tax year, taxable amount
 
 2007 No 97 s HL 30(4), (5)
 
@@ -63035,10 +62670,7 @@ amount , attribution period , formation loss , investor class , market value , P
 
 (1) Despite [sections HM 68](#DLM2888865) and [HM 69](#DLM2888867), the maximum amount of formation loss that may be allocated, when calculating under [section HM 35(5)](#DLM2888783) the taxable amount of an investor class for an attribution period, is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| class net income | − | credits |
-|  | rate. |  |
+class net income − (credits ÷ rate).
 
 **Definition of items in formula**
 
@@ -63346,10 +62978,7 @@ amount, category A income, category B income, designated group investment fund, 
 
 (1) **Category A income**, for a group investment fund other than a designated group investment fund in an income year, means the amount of income derived from the investments and funds of the group investment fund that is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| last day value − designated source investments<br>− pre-1983 investments | × | income. |
-| last day value |  |  |
+((last day value − designated source investments − pre-1983 investments)<br>÷ last day value) × income.
 
 **Definitions for items in formula**
 
@@ -63796,9 +63425,7 @@ arrangement, company, consideration, dispose, financial institution, financial i
 
 (3) For the purposes of this Act, the consideration for a financial arrangement of the person is the value calculated using the following formula:
 
-|  |
-| --- |
-| consideration paid to person + expenditure<br>− consideration paid by person − income. |
+consideration paid to person + expenditure<br>− consideration paid by person − income.
 
 **Definition of items in formula**
 
@@ -66502,8 +66129,6 @@ amount, Commissioner, company, income tax liability, notify, pay, shortfall pena
 
 > not including crops for which the preparation of the land, the planting and cultivation of the tree or plant, and the harvesting of the crop are accomplished within 12 months
 
-.
-
 **When subsections (10) and (11) apply**
 
 (9) Subsections (10) and (11) apply for the purposes of the definition of **established activity** in subsection (12) when—
@@ -66853,7 +66478,7 @@ Commissioner, foreign attributed income, foreign income tax, imputation credit, 
 - (d) [subpart LF](#DLM1518065) (Tax credits for foreign dividend payment (FDP) credits):
 - (db) [subpart LH](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172666) (Tax credits for expenditure on research and development), although modified by [section LH 2(6)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669) (Tax credits relating to expenditure on research and development):
 - (e) [subpart LO](#DLM1518260) (Tax credits for Maori authority credits):
-- (f) [section LS 1](#DLM1518352)(Tax credits for multi-rate PIEs):
+- (f) [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs):
 - (g) [section LS 2](#DLM1518354) (Tax credits for investors in multi-rate PIEs), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
 - (h) [section LS 3](#DLM1518356) (Tax credits for zero-rated investors), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
 - (i) [section LS 4](#DLM1518358) (Tax credits for certain exiting investors), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
@@ -67035,7 +66660,7 @@ amount, tax credit
 
 (4) The person's credit is extinguished if the Commissioner does not receive an employer monthly schedule for the relevant amount of tax, or when the relevant particulars of the schedule are incorrect. However, the credit is restored to the person if the relevant matter is corrected and, for the purposes of this section, it is as if the error had not been made.
 
-amount, amount of tax, associated person,  close company, Commissioner, employee, employer, employer monthly schedule, pay, PAYE income payment, tax credit
+amount, amount of tax, associated person, close company, Commissioner, employee, employer, employer monthly schedule, pay, PAYE income payment, tax credit
 
 <details><summary>Amendment history</summary>
 
@@ -67200,10 +66825,7 @@ amount, excluded income, income, income year, non-resident, NRWT, pay, resident 
 
 (3) The amount of the tax credit is calculated using the formula—
 
-|  |
-| --- |
-| amount paid × tax rate |
-| 1 − tax rate. |
+amount paid × tax rate ÷ (1 − tax rate).
 
 **Definition of items in formula**
 
@@ -67242,10 +66864,7 @@ amount, amount of tax, income year, pay, personal service rehabilitation payment
 
 (2) The person has a tax credit for the tax year corresponding to the income year in which the period falls to the extent of the amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| total tax withheld | − | amount paid × tax rate |
-|  | 1 − tax rate. |  |
+total tax withheld − (amount paid × tax rate ÷ (1 − tax rate)).
 
 **Definition of items in formula**
 
@@ -67498,9 +67117,7 @@ amount, amount of tax, income year, pay, personal service rehabilitation payment
 
 (2) For the credit period, the person has a tax credit equal to the positive amount calculated using the formula—
 
-|  |
-| --- |
-| (person's credit − full year abatement) × credit period months / 12. |
+(person's credit − full year abatement) × credit period months ÷ 12.
 
 **Definition of items in formula**
 
@@ -67907,10 +67524,7 @@ amount, assessable income, attributing interest, credit transfer notice, dividen
 
 (3) The person or the life insurer, as applicable, has a tax loss component for the corresponding income year equal to an amount calculated using the formula—
 
-|  |
-| --- |
-| person's remaining credit |
-| tax rate. |
+person's remaining credit ÷ tax rate.
 
 **Definition of items in formula**
 
@@ -67949,10 +67563,7 @@ amount, company, corresponding income year, income tax, life insurer, Maori auth
 
 (2) The life insurer has a deduction included as their policyholder base allowable deduction, for the income year corresponding to the tax year after the surplus credit year equal to an amount calculated using the formula—
 
-|  |
-| --- |
-| policyholder remaining credit |
-| policyholder rate. |
+policyholder remaining credit ÷ policyholder rate.
 
 **Definition of items in formula**
 
@@ -68024,10 +67635,7 @@ beneficiary income, minor, tax credit, trustee
 
 (2) The person’s credit is limited to an amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| person's distributions | × | total beneficiary credits − <br>person's supplementary dividend. |
-| trust distributions |  |  |
+(person's distributions ÷ trust distributions)<br>× (total beneficiary credits − person's supplementary dividend).
 
 **Definition of items in formula**
 
@@ -68054,10 +67662,7 @@ amount, distribution, dividend, imputation credit, pay, supplementary dividend, 
 
 (2) The person’s credit is limited to an amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| partner's income | × | partnership imputation credits − <br>partner's supplementary dividend. |
-| partnership income |  |  |
+(partner's income ÷ partnership income)<br>× (partnership imputation credits − partner's supplementary dividend).
 
 **Definition of items in formula**
 
@@ -68315,10 +67920,7 @@ beneficiary income, minor, tax credit, trustee
 
 (2) The person’s tax credit is limited to an amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| person's distributions | × | total beneficiary credits − <br>person's supplementary dividend. |
-| trust distributions |  |  |
+(person's distributions ÷ trust distributions)<br>× (total beneficiary credits − person's supplementary dividend).
 
 **Definition of items in formula**
 
@@ -68345,10 +67947,7 @@ amount, distribution, dividend, FDP credit, supplementary dividend, tax credit, 
 
 (2) The person’s credit is limited to an amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| partner's income | × | partnership FDP credits − <br>partner's supplementary dividend. |
-| partnership income |  |  |
+(partner's income ÷ partnership income)<br>× (partnership FDP credits − partner's supplementary dividend).
 
 **Definition of items in formula**
 
@@ -68954,10 +68553,7 @@ amount, assessable income
 
 (2) If the person has a notional income tax liability of more than zero, the amount of New Zealand tax for the income year relating to the allocated segment is calculated using the following formula, the result of which can not be less than zero:
 
-|  |  |  |
-| --- | --- | --- |
-| (segment − person's deductions) | × | notional liability. |
-| person's net income |  |  |
+((segment − person's deductions) ÷ person's net income) × notional liability.
 
 **Definition of items in formula**
 
@@ -68976,10 +68572,7 @@ amount, assessable income
 
 (4B) Each amount of New Zealand tax calculated under subsection (2) in relation to each segment of foreign-sourced income is adjusted by multiplying the amount by the following ratio:
 
-|  |
-| --- |
-| person's notional income tax liability |
-| NZ tax. |
+person's notional income tax liability ÷ NZ tax.
 
 **Definition of item in formula**
 
@@ -69042,10 +68635,7 @@ amount, deduction, income tax, income tax liability, loss balance, net income, N
 
 (3) The person’s tax credit is equal to an amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| person's taxable distribution | × | foreign tax paid. |
-| total distribution |  |  |
+(person's taxable distribution ÷ total distribution) × foreign tax paid.
 
 **Definition of items in formula**
 
@@ -69268,7 +68858,7 @@ accounting period, amount, amount of tax, assessable income, assessment, associa
 
 (1) For the purposes of [section LK 1(1)](#DLM1518135), the amount of a tax credit for a tax year for a person is equal to an amount calculated using the formula—
 
-section EX 18 income interest <br>× (tax paid − excluded foreign tax).
+section EX 18 income interest × (tax paid − excluded foreign tax).
 
 **Definition of items in formula**
 
@@ -69465,10 +69055,7 @@ accounting period, amount, assessable income, attributed CFC income, CFC, compan
 
 (3) The amount of tax that gives rise to the credit must not be more than an amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| person's taxable distribution | × | foreign tax paid. |
-| total distribution |  |  |
+(person's taxable distribution ÷ total distribution) × foreign tax paid.
 
 **Definition of items in formula**
 
@@ -69578,7 +69165,7 @@ amount, company, consolidated group, income tax liability, tax year
 
 (3) The amount referred to in subsection (2)(b) is calculated using the formula—
 
-amount carried forward <br>− (part-year credits + pre-consolidation credits).
+amount carried forward − (part-year credits + pre-consolidation credits).
 
 **Definition of items in formula**
 
@@ -69821,10 +69408,7 @@ amount, Maori authority credit, tax credit, tax year, taxable Maori authority di
 
 (2) The person’s credit is limited to an amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| person's distributions | × | total beneficiary credits − <br>person's supplementary dividend. |
-| trust distributions |  |  |
+(person's distributions ÷ trust distributions)<br>× (total beneficiary credits − person's supplementary dividend).
 
 **Definition of items in formula**
 
@@ -69969,10 +69553,7 @@ amount, company, dividend, imputation credit, non-resident, pay, supplementary d
 
 (2) For the tax year corresponding to the income year in which the company pays the dividend, the company has a tax credit equal to an amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| attached imputation credit | × | 54 |
-|  | 119. |  |
+attached imputation credit × 54 ÷ 119.
 
 **Definition of item in formula**
 
@@ -70681,10 +70262,7 @@ absentee, amount, company, distribution, home vendor mortgage, income tax, inter
 
 (2) When 2 or more persons have provided the loan secured by a home vendor mortgage, for each person who has provided the loan, the maximum amount of tax credit under [section LZ 6](#DLM1518379) in a tax year is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| loan provided | × | 500. |
-| loan secured |  |  |
+(loan provided ÷ loan secured) × $500.
 
 **Definition of items in formula**
 
@@ -71106,10 +70684,7 @@ amount, assessable income, business, Commissioner, deduction, depreciation loss,
 
 (1) If a person’s income is calculated for a period that is less or more than a year, their family scheme income must be adjusted by an amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| person's family scheme income | × | 365 |
-|  | days. |  |
+person's family scheme income × 365 ÷ days.
 
 **Definition of items in formula**
 
@@ -71170,9 +70745,7 @@ business, deduction, family scheme income, income, income year, investment activ
 
 (3) For the purposes of subsection (2), the relevant amount is calculated using the formula—
 
-|  |
-| --- |
-| (person's interest + attributed interest) × (income − dividends). |
+(person’s interest + attributed interest) × (income − dividends).
 
 **Definition of items in formula in subsection (3)**
 
@@ -71187,10 +70760,7 @@ business, deduction, family scheme income, income, income year, investment activ
 
 (5) For the purposes of the item attributed interest in subsection (4)(b), the relevant amount is calculated using the formula—
 
-|  |
-| --- |
-| dependent child interest |
-| relevant major shareholders. |
+dependent child interest ÷ relevant major shareholders.
 
 **Definition of items in formula in subsection (5)**
 
@@ -71299,10 +70869,7 @@ assessable income, family scheme income, income year, New Zealand superannuation
 
 (3) The person's family scheme income for the income year includes the amount calculated using the formula—
 
-|  |
-| --- |
-| trustee income + companies income |
-| settlor number. |
+(trustee income + companies income) ÷ settlor number.
 
 **Definition of items in formula in subsection (3)**
 
@@ -71316,9 +70883,7 @@ assessable income, family scheme income, income year, New Zealand superannuation
 
 (5) For the purposes of the item **companies income** in subsection (4)(b), an amount to be totalled is, for each relevant company, calculated using the formula—
 
-|  |
-| --- |
-| trustee's interest × (income − dividends). |
+trustee’s interest × (income − dividends).
 
 **Definition of items in formula in subsection (5)**
 
@@ -71471,10 +71036,7 @@ amount, excluded income, exempt income, family scheme income, income year
 
 (2) If the total of amounts derived by the dependent child in the income year and referred to in subsection (1) is more than $500, the family scheme income of the person for the income year includes an amount calculated using the formula—
 
-|  |
-| --- |
-| child's amounts − $500 |
-| principal caregivers. |
+(child's amounts − $500) ÷ principal caregivers.
 
 **Definitions of items in formula**
 
@@ -72016,10 +71578,7 @@ abating WFF tax credit, amount, child tax credit, entitlement period, family cre
 
 (3) For the purposes of [sections MD 1](#DLM1518504) and [MD 16](#DLM1641670), and subsection (2)(c)(iii) of this section, the amount of family credit abatement corresponding to the period applied to reduce the amount of parental tax credit corresponding to the period is calculated using the formula:
 
-|  |  |  |
-| --- | --- | --- |
-| (period abatement amount − amount used) × |  | 365 |
-|  | entitlement<br>days. |  |
+(period abatement amount − amount used) × 365 ÷ entitlement days.
 
 **Definition of items in formula**
 
@@ -72071,10 +71630,7 @@ amount, child tax credit, Commissioner, family credit abatement, family tax cred
 
 (2) The formula is—
 
-|  |  |  |
-| --- | --- | --- |
-| prescribed amount | × | days |
-|  | 365. |  |
+prescribed amount × days ÷ 365.
 
 **Definition of items in formula**
 
@@ -72370,10 +71926,7 @@ amount, business, child, child tax credit, civil union partner, close company, c
 
 (2) The formula is—
 
-|  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| (amount A | + | (amount B | × | (children − 3))) | × | weekly periods |
-|  |  | 52. |  |  |  |  |
+(amount A + amount B × (children − 3)) × weekly periods ÷ 52.
 
 **Definition of items in formula**
 
@@ -72480,10 +72033,7 @@ assessment, civil union partner, de facto partner, dependent child, income-teste
 
 (2) The formula is—
 
-|  |  |  |
-| --- | --- | --- |
-| prescribed amount | × | days |
-|  | 70. |  |
+prescribed amount × days ÷ 70.
 
 **Definition of items in formula**
 
@@ -72535,10 +72085,7 @@ amount, dependent child, parental entitlement period, parental tax credit
 
 (2) The formula is—
 
-|  |  |  |
-| --- | --- | --- |
-| full-year abatement | × | days |
-|  | 365. |  |
+full-year abatement × days ÷ 365.
 
 **Definition of items in formula**
 
@@ -72640,9 +72187,7 @@ assessable income, business, deduction, family scheme income, income, income fro
 
 (2) An additional amount of abatement for the parental tax credit is calculated for the tax year of the birth using the formula:
 
-|  |
-| --- |
-| daily parental tax credit abatement × extra entitlement days. |
+daily parental tax credit abatement × extra entitlement days.
 
 **Definition of items in formula**
 
@@ -72696,10 +72241,7 @@ s KD 2B does not exist in ITA 04 (SH)
 
 (2) The formula is—
 
-|  |  |  |
-| --- | --- | --- |
-| (prescribed amount − <br>net family scheme income) | × | weekly periods |
-|  | 52. |  |
+(prescribed amount − net family scheme income) × weekly periods ÷ 52.
 
 **Definition of items in formula**
 
@@ -72798,7 +72340,7 @@ business, civil union partner, close company, Commissioner, contract activity or
 
 (2) **Net family scheme income**, for a person and a relationship period, means the amount calculated using the formula—
 
-adjusted income − adjusted liability <br>+ amount received − amount paid.
+adjusted income − adjusted liability + amount received − amount paid.
 
 **Definition of items in formula**
 
@@ -72916,10 +72458,7 @@ abating WFF tax credit, chief executive, Commissioner, income-tested benefit, no
 
 (3) The formula is—
 
-|  |  |  |
-| --- | --- | --- |
-| attributed net income | × | 365 |
-|  | days. |  |
+attributed net income × 365 ÷ days.
 
 **Definition of items in formula**
 
@@ -73009,10 +72548,7 @@ amount, child tax credit, Commissioner, family credit abatement, family scheme i
 
 (2) The instalments for the relevant tax credit are calculated using, for the calculation of the **family tax credit**, the following formula:
 
-|  |  |  |
-| --- | --- | --- |
-| prescribed amount | × | days |
-|  | 365. |  |
+prescribed amount × days ÷ 365.
 
 **Definition of items in formula in subsection (2)**
 
@@ -73045,10 +72581,7 @@ amount, child tax credit, Commissioner, family credit abatement, family scheme i
 
 (7) The instalments for the relevant tax credit are calculated using, for the calculation of the **family credit abatement**, the following formula:
 
-|  |  |  |
-| --- | --- | --- |
-| full-year abatement | × | days |
-|  | 365. |  |
+full-year abatement × days ÷ 365.
 
 **Definition of items in formula in subsection (7)**
 
@@ -73074,10 +72607,7 @@ amount, child tax credit, Commissioner, family credit abatement, family scheme i
 
 (11) The instalments for the relevant tax credit are calculated using, for the calculation of the **minimum family tax credit**, the following formula:
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| prescribed amount | − | net family scheme income | × | weekly periods |
-|  |  | 52. |  |  |
+prescribed amount − (net family scheme income × weekly periods ÷ 52).
 
 **Definition of items in formula in subsection (11)**
 
@@ -73114,10 +72644,7 @@ amount, child, civil union partner, de facto partner, dependent child, entitleme
 
 (2) The instalments for the relevant tax credit are calculated using, for the calculation of the **family tax credit**, the following formula:
 
-|  |  |  |
-| --- | --- | --- |
-| prescribed amount | × | days |
-|  | 365. |  |
+prescribed amount × days ÷ 365.
 
 **Definition of items in formula in subsection (2)**
 
@@ -73150,10 +72677,7 @@ amount, child, civil union partner, de facto partner, dependent child, entitleme
 
 (7) The instalments for the relevant tax credit are calculated using, for the calculation of the **family credit abatement**, the following formula:
 
-|  |  |  |
-| --- | --- | --- |
-| full-year abatement | × | days |
-|  | 365. |  |
+full-year abatement × days ÷ 365.
 
 **Definition of items in formula in subsection (7)**
 
@@ -73179,10 +72703,7 @@ amount, child, civil union partner, de facto partner, dependent child, entitleme
 
 (11) The instalments for the relevant tax credit are calculated using, for the calculation of the **minimum family tax credit**, the following formula:
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| prescribed amount | − | net family scheme income | × | weekly periods |
-|  |  | 52. |  |  |
+prescribed amount − (net family scheme income × weekly periods ÷ 52).
 
 **Definition of items in formula in subsection (11)**
 
@@ -73516,10 +73037,7 @@ amount, Commissioner, complying superannuation fund, employer contribution, empl
 
 (4) The part-year maximum amount referred to in subsection (3) is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| $521.43 | × | days |
-|  | 365. |  |
+$521.43 × days ÷ 365.
 
 **Definition of item in formula**
 
@@ -73825,10 +73343,7 @@ amount, child, child tax credit, entitlement period, in-work tax credit
 
 (2) The formula is—
 
-|  |  |  |
-| --- | --- | --- |
-| $780 × dependent children | × | days in entitlement period |
-|  | 365. |  |
+$780 × dependent children × days in entitlement period ÷ 365.
 
 **Definition of items in formula**
 
@@ -74532,10 +74047,7 @@ amalgamated company, amalgamating company, consolidated group, imputation credit
 
 (2) A dividend or distribution with a credit attached must not have a ratio for the amount of the credit to the amount of the dividend or distribution that is more than the maximum permitted ratio calculated using the formula—
 
-|  |
-| --- |
-| tax rate |
-| 1 − tax rate. |
+tax rate ÷ (1 − tax rate).
 
 **Definition of item in formula**
 
@@ -75534,10 +75046,7 @@ amount, Commissioner, company, ICA company, imputation debit, notify, provisiona
 
 (4) The amount of the debit that arises if the company is an ICA company for only part of a tax year is an amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| ICA days | × | refund. |
-| 365 |  |  |
+(ICA days ÷ 365) × refund.
 
 **Definition of items in formula**
 
@@ -75905,10 +75414,7 @@ amount, ICA company, imputation credit, imputation credit account, imputation de
 
 (1) When an ICA company acquires its shares in an on-market cancellation, it has an imputation debit for an amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| ASC per share excess | × | tax rate |
-|  | 1 − tax rate. |  |
+ASC per share excess × tax rate ÷ (1 − tax rate).
 
 **Definitions of items in formula**
 
@@ -76040,10 +75546,7 @@ credits attached − imputation debits.
 
 (6) The second amount is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| total dividends | × | (tax liability − debits). |
-| taxable income |  |  |
+(total dividends ÷ taxable income) × (tax liability − debits).
 
 **Definition of items in formula**
 
@@ -76419,10 +75922,7 @@ amount, Australian ICA company, imputation credit, imputation debit, pay
 
 (3) A dividend with an imputation credit attached has an imputation ratio calculated using the formula—
 
-|  |
-| --- |
-| credit attached |
-| net dividend paid. |
+credit attached ÷ net dividend paid.
 
 **Definition of items in formula**
 
@@ -76791,10 +76291,7 @@ Commissioner, further income tax, ICA company, income tax, income year, pay, tax
 
 (7) For the purposes of subsection (5), the amount of the tax loss for the payment of further income tax is calculated using the formula—
 
-|  |
-| --- |
-| further income tax paid |
-| tax rate. |
+further income tax paid ÷ tax rate.
 
 **Definition of items in formula**
 
@@ -77096,10 +76593,7 @@ Commissioner, common voting interest, company, dividend, ICA company, imputation
 
 (4) The total amount of imputation credit attached to the distribution is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| total net dividend | × | tax rate |
-|  | 1 − tax rate. |  |
+total net dividend × tax rate ÷ (1 − tax rate).
 
 **Definition of items in formula**
 
@@ -77112,10 +76606,7 @@ Commissioner, common voting interest, company, dividend, ICA company, imputation
 
 (6) The amount of a member’s share of an imputation credit attached under subsection (4) is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| member's distribution | × | total imputation credit attached. |
-| total distribution |  |  |
+(member's distribution ÷ total distribution) × total imputation credit attached.
 
 **Definition of items in formula**
 
@@ -77170,10 +76661,7 @@ amount, association rebate, basic rate, Commissioner, deduction, dividend, ICA c
 
 (4) The amount of an imputation credit attached to a member’s distribution that is based on produce transactions is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| member's payment | × | credit attached. |
-| total payments |  |  |
+(member's payment ÷ total payments) × credit attached.
 
 **Definition of items in formula**
 
@@ -77187,10 +76675,7 @@ amount, association rebate, basic rate, Commissioner, deduction, dividend, ICA c
 
 (6) An imputation credit attached to a member’s distribution that is based on members’ levies is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| member's levies | × | credit attached. |
-| total levies |  |  |
+(member's levies ÷ total levies) × credit attached.
 
 **Definition of items in formula**
 
@@ -77224,10 +76709,7 @@ amount, Commissioner, dividend, ICA company, imputation credit, income year, lev
 
 (2) The amount of the dividend is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| credit attached | − | credit attached. |
-| tax rate |  |  |
+(credit attached ÷ tax rate) − credit attached.
 
 **Definitions of items in formula**
 
@@ -77323,10 +76805,7 @@ Commissioner, dividend, income year, return of income, statutory producer board,
 
 (3) The total amount of imputation credit attached to the distribution is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| total net dividend | × | tax rate |
-|  | 1 − tax rate. |  |
+total net dividend × tax rate ÷ (1 − tax rate).
 
 **Definition of items in formula**
 
@@ -77339,10 +76818,7 @@ Commissioner, dividend, income year, return of income, statutory producer board,
 
 (5) The amount of a shareholder’s share of the imputation credit attached as described in subsection (3) is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| shareholder's distribution | × | total imputation credit attached. |
-| total distribution |  |  |
+(shareholder's distribution ÷ total distribution)<br>× total imputation credit attached.
 
 **Definition of items in formula**
 
@@ -77392,10 +76868,7 @@ amount, association rebate, basic rate, Commissioner, co-operative company, dedu
 
 (3) The amount of a shareholder’s share of an imputation credit attached to a notional distribution is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| produce payments | × | credit attached. |
-| total payments |  |  |
+(produce payments ÷ total payments) × credit attached.
 
 **Definition of items in formula**
 
@@ -77421,10 +76894,7 @@ amount, co-operative company, dividend, ICA company, imputation credit, income y
 
 (2) The amount of a shareholder’s dividend is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| credit attached | − | credit attached. |
-| tax rate |  |  |
+(credit attached ÷ tax rate) − credit attached.
 
 **Definition of items in formula**
 
@@ -78085,7 +77555,7 @@ amount, consolidated imputation group, FDP, FDP account, FDP debit, FDPA company
 
 (3) The debit date is the last day of the tax year.
 
-FDP company FDP credit , FDP debit , life insurer , policyholder base , tax year
+FDP company, FDP credit, FDP debit, life insurer, policyholder base, tax year
 
 <details><summary>Amendment history</summary>
 
@@ -78257,10 +77727,7 @@ FDP account, FDP debit, FDPA company
 
 (3) A dividend with an FDP credit attached has an FDP ratio calculated using the formula—
 
-|  |
-| --- |
-| credit attached |
-| net dividends. |
+credit attached ÷ net dividends.
 
 **Definition of items in formula**
 
@@ -78350,10 +77817,7 @@ amount, arrangement, benchmark dividend, Commissioner, company, consolidated gro
 
 (2) A dividend with combined credits attached has a combined imputation and FDP ratio calculated using the formula—
 
-|  |
-| --- |
-| combined credits attached |
-| net dividends. |
+combined credits attached ÷ net dividends.
 
 **Definition of items in formula**
 
@@ -79170,7 +78634,7 @@ For the purposes of applying this subpart to a person, other than a company, wit
 - (b) the FIF is treated as a CFC; and
 - (c) the interest in the FIF is treated as an income interest.
 
-attributable FIF income method, attributing interest, CFC,  company, FIF, FIF income, foreign investment fund, income interest
+attributable FIF income method, attributing interest, CFC, company, FIF, FIF income, foreign investment fund, income interest
 
 <details><summary>Amendment history</summary>
 
@@ -79430,10 +78894,7 @@ annual branch equivalent tax account return, BETA person, branch equivalent tax 
 
 (1) A BETA person has a branch equivalent tax credit for an income year for an amount calculated using the formula—
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| tax liability | × | (CFC or taxable income) | − | foreign tax credits. |
-|  | (taxable income) |  |  |  |
+(tax liability × CFC or taxable income ÷ taxable income) − foreign tax credits.
 
 **Definition of items in formula**
 
@@ -80414,10 +79875,7 @@ amount, Commissioner, company, Maori authority, Maori authority debit, notify, p
 
 (4) If a Maori authority maintains a Maori authority credit account for only part of a tax year, the amount of the debit is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| account days | × | refund. |
-| 365 |  |  |
+(account days ÷ 365) × refund.
 
 **Definition of items in formula**
 
@@ -80576,7 +80034,7 @@ amount, company, Maori authority, Maori authority credit, Maori authority credit
 
 (1) A Maori authority has a Maori authority debit for a breach in a tax year of the Maori authority credit ratio under [section OK 20(3)](#DLM1519393) for an amount calculated using the formula—
 
-(net distributions × Maori authority credit ratio) <br>− credits attached.
+(net distributions × Maori authority credit ratio) − credits attached.
 
 **Definition of items in formula**
 
@@ -80656,10 +80114,7 @@ Maori authority, Maori authority credit account, Maori authority debit
 
 (2) A distribution referred to in subsection (1) must have a Maori authority credit ratio calculated using the formula—
 
-|  |
-| --- |
-| credit attached |
-| net distribution. |
+credit attached ÷ net distribution.
 
 **Definition of items in formula**
 
@@ -82182,10 +81637,7 @@ credits attached − imputation debits.
 
 (6) The second amount is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| total dividends | × | (tax liability − continuity debits). |
-| taxable income |  |  |
+(total dividends ÷ taxable income) × (tax liability − continuity debits).
 
 **Definition of items in formula**
 
@@ -85509,10 +84961,7 @@ amount, corresponding income year, final instalment, GST, GST ratio, initial pro
 
 (2) The amount of an instalment of provisional tax is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| residual income tax × instalment number | − provisional tax. |
-| total instalments |  |
+(residual income tax × instalment number ÷ total instalments)<br>− provisional tax.
 
 **Definition of items in formula**
 
@@ -85878,10 +85327,7 @@ amount, base amount, business, Commissioner, GST, GST ratio, income year, pay, p
 
 (3) The amount of residual income tax is calculated using the formula—
 
-|  |
-| --- |
-| residual income tax × days in current tax year |
-| days in transitional year. |
+residual income tax × days in current tax year ÷ days in transitional year.
 
 **Definition of items in formula**
 
@@ -85966,10 +85412,7 @@ balance date, final instalment, first business day, GST, initial provisional tax
 
 (2) For an instalment date other than the date of the final instalment, the person must pay an amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| person's provisional tax <br>× instalments payable | − | tax previously payable. |
-| total instalments |  |  |
+(person's provisional tax × instalments payable<br>÷ total instalments) − tax previously payable.
 
 **Definition of items in formula**
 
@@ -85986,10 +85429,7 @@ balance date, final instalment, first business day, GST, initial provisional tax
 
 (4) For the final instalment, the person must pay an amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| person's provisional tax <br>× transitional year days | − | tax previously payable. |
-| preceding year days |  |  |
+(person's provisional tax × transitional year days<br>÷ preceding year days) − tax previously payable.
 
 **Definition of items in formula**
 
@@ -86016,10 +85456,7 @@ amount, instalment date, final instalment, pay, provisional tax, tax year, trans
 
 (2) For an instalment date other than the date of the final instalment, the person must pay an amount calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| tax estimate <br>× instalments payable | − | tax previously payable. |
-| transitional months |  |  |
+(tax estimate × instalments payable<br>÷ transitional months) − tax previously payable.
 
 **Definition of items in formula**
 
@@ -87530,7 +86967,7 @@ amount, amount of tax, Commissioner, contract activity or service, contract paym
 
 employee, employer, employment, FBT, FBT rules, fringe benefit
 
-2004 No 35 s [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)“FBT rules”
+2004 No 35 s [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “FBT rules”
 
 <a id="DLM1520000"></a>
 
@@ -87643,10 +87080,7 @@ arrangement, associated person, employee, employer, lease, motor vehicle, privat
 
 (2) If FBT is paid quarterly, the value of the benefit is calculated using the formula—
 
-|  |
-| --- |
-| days × schedule 5 amount |
-| 90. |
+days × schedule 5 amount ÷ 90.
 
 **Annual payment**
 
@@ -87656,10 +87090,7 @@ arrangement, associated person, employee, employer, lease, motor vehicle, privat
 
 (4) If FBT is paid on an income year basis, the value of the benefit is calculated using the formula—
 
-|  |
-| --- |
-| days × schedule 5 amount |
-| 365. |
+days × schedule 5 amount ÷ 365.
 
 **Definition of items in formulas**
 
@@ -87832,7 +87263,7 @@ amount, arrangement, company, employee, employer, fringe benefit, group of compa
 
 amount, employee, employer, employment-related loan, financial arrangement, income, interest, non-concessionary rate of interest, prescribed interest, quarter, tax year
 
-2004 No 35 ss [ND 1D,](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) [ND 1G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+2004 No 35 ss [ND 1D,](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)[ND 1G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <a id="DLM1520031"></a>
 
@@ -88193,37 +87624,25 @@ associated person, balance date, business, Commissioner, employee, employer, FBT
 
 (2) If the amalgamating company pays FBT quarterly, an adjustment must be made in the quarter in which the amalgamation occurs reducing the figure of $22,500 referred to in [section RD 45(2)(b)](#DLM1520066) by an amount calculated using the formula—
 
-|  |
-| --- |
-| $22,500 × number of days in the quarter after amalgamation |
-| days in the quarter. |
+$22,500 × number of days in the quarter after amalgamation<br>÷ days in the quarter.
 
 **Adjustment in quarter of amalgamation**
 
 (3) If the amalgamated company pays FBT quarterly, and the amalgamated company is a new company established on amalgamation, an adjustment must be made in the quarter in which the amalgamation occurs reducing the figure of $22,500 referred to in [section RD 45(2)(b)](#DLM1520066) by an amount calculated using the formula—
 
-|  |
-| --- |
-| $22,500 × number of days in the quarter before amalgamation |
-| days in the quarter. |
+$22,500 × number of days in the quarter before amalgamation<br>÷ days in the quarter.
 
 **Annual payment**
 
 (4) If the amalgamating company pays FBT annually, an adjustment must be made for the year in which the amalgamation occurs reducing the figure of $22,500 referred to in [section RD 45(2)(b)](#DLM1520066) by an amount calculated using the formula—
 
-|  |
-| --- |
-| $22,500 × number of days in the year after amalgamation |
-| 365. |
+$22,500 × number of days in the year after amalgamation ÷ 365.
 
 **Adjustment in year of amalgamation**
 
 (5) If the amalgamated company pays FBT annually, and the amalgamated company is a new company established on amalgamation, an adjustment must be made for the year in which the amalgamation occurs reducing the figure of $22,500 referred to in [section RD 45(2)(b)](#DLM1520066) by an amount calculated using the formula—
 
-|  |
-| --- |
-| $22,500 × number of days in the year before amalgamation |
-| 365. |
+$22,500 × number of days in the year before amalgamation ÷ 365.
 
 amount, amalgamated company, amalgamating company, amalgamation, company, employer, FBT, pay, quarter, unclassified benefit, year
 
@@ -88363,7 +87782,7 @@ amount, employee, employer, FBT, fringe benefit, pay, tax year
 
 (2) The amount of an employee’s all-inclusive pay is calculated using the formula—
 
-cash pay − tax on cash pay <br>+ taxable value of all fringe benefits.
+cash pay − tax on cash pay + taxable value of all fringe benefits.
 
 **Definition of items in formula for major shareholder**
 
@@ -88570,10 +87989,7 @@ associated person, employee, fringe benefit, motor vehicle, private use
 
 (3) In subsection (2)(c) and [section RD 57(2)(c) and (3)](#DLM1520118), if the period for which the employer accounts for FBT differs from a normal income year for the reasons described in subsection (4), the amount by which the taxable value of the fringe benefit is reduced is a percentage of the cost (determined including GST under schedule 5, [clause 8(a)](#DLM1523329)) of the motor vehicle to the employer or the associated person equal to the amount calculated using the formula—
 
-|  |
-| --- |
-| 10% × number of days in period |
-| 365. |
+10% × number of days in period ÷ 365.
 
 **Reasons for difference**
 
@@ -89096,10 +88512,7 @@ employee, employer, employer's superannuation cash contribution, PAYE rules, sal
 
 (2) The amount of tax is calculated using the formula—
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| tax rate | × | contribution to fund | − | tax already paid. |
-| 1 − tax rate |  |  |  |  |
+(tax rate ÷ (1 − tax rate) × contribution to fund) − tax already paid.
 
 **Definition of items in formula**
 
@@ -89650,7 +89063,7 @@ company, Maori authority, notify, pay, replacement payment, resident passive inc
 
 (2) The amount of tax for the payment that the person must withhold and pay to the Commissioner is calculated using the formula—
 
-(tax rate × (interest paid + foreign withholding tax)) <br>− foreign withholding tax.
+(tax rate × (interest paid + foreign withholding tax)) − foreign withholding tax.
 
 **Definition of items in formula**
 
@@ -89711,7 +89124,7 @@ amount of tax, Commissioner, company, foreign withholding tax, income year, inte
 
 (2) The amount of tax for the payment that the person must withhold and pay to the Commissioner is calculated using the formula—
 
-(tax rate × (dividend paid + tax paid or credit attached)) <br>− tax paid or credit attached.
+(tax rate × (dividend paid + tax paid or credit attached))<br>− tax paid or credit attached.
 
 **Definition of items in formula**
 
@@ -89750,10 +89163,7 @@ amount, amount of tax, Commissioner, company, dividend, FDP credit, foreign with
 
 (2) The amount of tax for the payment that the person must pay under subsection (4) to the Commissioner is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| tax rate × dividend paid | − | tax paid or credit attached. |
-| (1 − tax rate) |  |  |
+(tax rate × dividend paid ÷ (1 − tax rate)) − tax paid or credit attached.
 
 **Definition of items in formula**
 
@@ -89842,16 +89252,13 @@ amount, amount of tax, bonus issue in lieu, Commissioner, company, dividend, FDP
 
 (2) The amount of tax for the payment that the Maori authority must withhold and pay to the Commissioner is calculated using the formula—
 
-(tax rate × (distribution amount + credit attached)) <br>− credit attached.
+(tax rate × (distribution amount + credit attached)) − credit attached.
 
 **Non-cash amounts**
 
 (3) Despite subsection (2), if the resident passive income is not paid in cash, the amount of tax for the payment that the Maori authority must pay to the Commissioner is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| (tax rate × distribution amount) | − | credit attached. |
-| 1 − tax rate |  |  |
+(tax rate × distribution amount ÷ (1 − tax rate)) − credit attached.
 
 **Definition of items in formulas**
 
@@ -89883,10 +89290,7 @@ amount, amount of tax, Commissioner, Maori authority, Maori authority credit, pa
 
 (2) The amount of tax for the payment is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| tax rate × payment | − | credit attached − credit transferred <br>− FDP credit transferred. |
-| 1 − tax rate |  |  |
+(tax rate × payment ÷ (1 − tax rate)) − credit attached<br>− credit transferred − FDP credit transferred.
 
 **Definition of items in formula**
 
@@ -89916,10 +89320,7 @@ amount, amount of tax, credit transfer notice, FDP credit, imputation credit, pa
 
 (1) A person who is an RWT proxy for a person paying resident passive income that consists of a dividend must withhold an amount of tax for the payment calculated using the formula—
 
-|  |
-| --- |
-| tax rate × amount paid |
-| 1 − rate. |
+tax rate × amount paid ÷ (1 − tax rate).
 
 **Definition of items in formula**
 
@@ -89952,9 +89353,7 @@ amount, amount of tax, dividend, pay, resident passive income, RWT proxy
 
 (2) The formula for the purposes of subsection (1)(b) is:
 
-|  |
-| --- |
-| CV increase × tax rate. |
+CV increase × tax rate.
 
 **Definition of items in formula in subsection (2)**
 
@@ -89967,9 +89366,7 @@ amount, amount of tax, dividend, pay, resident passive income, RWT proxy
 
 (4) The formula for the purposes of subsection (3)(a) is:
 
-|  |
-| --- |
-| CV current coupon payment<br>− CV previous coupon payment. |
+CV current coupon payment − CV previous coupon payment.
 
 **Definition of items in formula in subsection (4)**
 
@@ -90615,10 +90012,7 @@ amount of tax, dividend, FDP, foreign investment PIE, fully imputed, investment 
 
 (2) The extent to which a dividend is fully imputed is calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| (imputation credit amount <br>+ supplementary dividend amount) | × | 1 − tax rate |
-|  | tax rate. |  |
+(imputation credit amount + supplementary dividend amount)<br>× (1 − tax rate) ÷ tax rate.
 
 **Definition of items in formula**
 
@@ -90632,10 +90026,7 @@ amount of tax, dividend, FDP, foreign investment PIE, fully imputed, investment 
 
 (4) The extent to which a dividend is fully credited for FDP is calculated using the formula—
 
-|  |
-| --- |
-| FDP credit amount |
-| tax rate. |
+FDP credit amount ÷ tax rate.
 
 **Definition of items in formula**
 
@@ -90682,10 +90073,7 @@ amount, dividend, FDP, FDP credit, imputation credit, income tax, pay, supplemen
 
 (2) The amount of tax, when the payment is not a taxable bonus issue, is calculated using the formula—
 
-|  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| (rate A | × | dividend payment) | + | (rate B | × | amount paid). |
-| (1 − rate A |  |  |  |  |  |  |
+(rate A ÷ (1 − rate A) × dividend payment) + (rate B × amount paid).
 
 **Definition of items in formula**
 
@@ -90847,7 +90235,7 @@ amount, approved issuer, associated person, business, company, fixed establishme
 
 (1) If a person makes a payment of non-resident passive income that consists of interest derived by 2 or more persons jointly and at least 1 person deriving the interest is a New Zealand resident, the amount of tax for the payment is calculated using the formula—
 
-(tax rate × (interest paid + foreign withholding tax)) <br>− foreign withholding tax.
+(tax rate × (interest paid + foreign withholding tax)) − foreign withholding tax.
 
 **Definition of items in formula**
 
@@ -91287,10 +90675,7 @@ amount of tax, retirement scheme contribution
 
 (2) The amount is calculated using the formula—
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| tax rate | × | contribution to scheme | − | tax already paid. |
-| 1 − tax rate |  |  |  |  |
+(tax rate ÷ (1 − tax rate) × contribution to scheme) − tax already paid.
 
 **Definition of items in formula**
 
@@ -91873,10 +91258,7 @@ amount, Commissioner, company, foreign dividend, FDP, income tax liability, inst
 
 (5) When a refund is paid under this section, the amount of tax loss is reduced by an amount calculated using the formula—
 
-|  |
-| --- |
-| refund |
-| tax rate. |
+refund ÷ tax rate.
 
 **Definition of items in formula**
 
@@ -96861,7 +96243,7 @@ In this Act, unless the context requires otherwise,—
   - (ii) [section CB 26](#DLM1512473) (Disposal of certain shares by portfolio investment entities):
   - (iii) [section CP 1](#DLM1512872) (Attributed income of investors in multi-rate PIEs):
   - (iv) [sections CX 55 to CX 57](#DLM1513475) (which relate to excluded income of investors in PIEs):
-  - (v) [sections DB 53](#DLM1513736)to [DB 54B](#DLM3996903) (which relate to losses of certain investors in PIEs):
+  - (v) [sections DB 53](#DLM1513736) to [DB 54B](#DLM3996903) (which relate to losses of certain investors in PIEs):
   - (vb) [section EX 20B(3)(o)](#DLM2547211) (Attributable CFC amount):
   - (vi) [subpart HM](#DLM2918505) (Portfolio investment entities):
   - (vii) [section IA 7(10)](#DLM1517705) (Restrictions relating to ring-fenced tax losses):
@@ -101720,10 +101102,7 @@ commencement of this Act
 
 To the extent to which a person does not have a basic rate under clauses 2 to 10, the basic rate of income tax for the person on each dollar of the person's taxable income is calculated using the formula—
 
-|  |
-| --- |
-| tax under table 1 |
-| taxable income: |
+tax under table 1 ÷ taxable income:
 
 - (a) **tax under table 1** means the total tax, calculated for each dollar in the person’s taxable income, using table 1:
 - (b) **taxable income** means the number of dollars in the person’s taxable income.
@@ -101957,7 +101336,6 @@ If [clause 4](#DLM1523224) does not apply, the payment rate for a payment of res
 | **Row** | **Conditions** |  | **Payment rate** |
 | --- | --- | --- | --- |
 | 1 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. |  | 0.330 |
-|  |  |  |  |
 | 2 | The payer of the interest— |  |  |
 |  | - (a) has been supplied with the tax file number of a person who opens a new account after 31 March 2010 and who is paid the interest; and |  |  |
 |  | - (b) has not received a payment rate election from the recipient of the interest: |  |  |
@@ -102019,7 +101397,6 @@ The payment rate for a payment of resident passive income that consists of inter
 | --- | --- | --- | --- |
 | 1 | The payer of the interest— |  |  |
 |  | - (a) has been supplied with the tax file number of a person who is paid interest; and |  |  |
-|  |  |  |  |
 |  | - (b) has not received a payment rate election from the recipient of the interest, ignoring the receipt of an election for the 0.33 payment rate before 1 October 2010 (if any). |  | 0.28 |
 | 2 | The payer of the interest— |  |  |
 |  | - (a) has been supplied with the tax file number of a person who is paid interest; and |  |  |
@@ -102075,7 +101452,6 @@ The payment rate for a payment of resident passive income that consists of a tax
 | **Row** | **Conditions** | **Payment rate** |
 | --- | --- | --- |
 | 1 | The Maori authority makes a taxable Maori authority distribution and does not meet the condition for the 0.33 payment rate in row 2. | 0.175 |
-|  |  |  |
 | 2 | The Maori authority: |  |
 |  | - (a) makes a taxable Maori authority distribution that is more than $200; and |  |
 |  | - (b) does not have a record of the tax file number of the member to whom the distribution is made. | 0.33 |
@@ -102186,10 +101562,7 @@ The basic tax rate amount for a payment of salary or wages is set by applying th
 
 If an employee has notified their employer that the employee’s tax code is “M” or “ME” under [section 24B(3)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994, and the payment of salary or wages is for a pay period longer than a week, then the basic tax rate amount for the payment is calculated using the formula—
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| ( | total payment | ) | × | weekly PAYE table amount. |
-| weekly portion of payment |  |  |  |  |
+(total payment ÷ weekly portion of payment) × weekly PAYE table amount.
 
 - (a) **total payment** means the payment of salary or wages to which this clause applies:
 - (b) **weekly portion of the payment** means the portion of the payment that is attributable to the part of the pay period that is for a week if it is assumed that the payment accrued at a uniform daily rate throughout the pay period:
@@ -102883,11 +102256,11 @@ The following paragraphs apply to a person who values a vehicle on the basis of 
 - (a) the terms ‘cost price’ and ‘tax value’ in clause 1 do not include an amount of GST payable:
 - (b) the references to 5% in clause 1 are treated as if they were references to a percentage calculated using the formula—
 
-  5 + (5 × rate of GST applying on last day <br>of relevant quarter):
+  5 + (5 × rate of GST applying on last day of relevant quarter):
 
 - (c) the references to 9% in clause 1 are treated as if they were references to a percentage calculated using the formula—
 
-  9 + (9 × rate of GST applying on last day <br>of relevant quarter):
+  9 + (9 × rate of GST applying on last day of relevant quarter):
 
 - (d) the references to 20% in clause 1 are treated as if they were references to a percentage calculated using the formula—
 
@@ -103282,7 +102655,7 @@ The retirement scheme prescribed rate for a person in relation to a retirement s
 
 [ss EC 15](#DLM1514376), [YA 1](#DLM1520575)
 
-| *Column 1*<br>**Types of livestock** | *Column 2*<br>**Classes of livestock** |
+| *Column 1* <br>**Types of livestock** | *Column 2* <br>**Classes of livestock** |
 | --- | --- |
 | Beef cattle | *Beef breeds and beef crosses*<br>Rising 1 year heifers<br>Rising 2 year heifers<br>Mixed-age cows<br>Rising 1 year steers and bulls<br>Rising 2 year steers and bulls<br>Rising 3 year and older steers and bulls<br>Breeding bulls |
 | Dairy cattle | *Friesian and related breeds, Jersey, and other dairy breeds*<br>Rising 1 year heifers<br>Rising 2 year heifers<br>Mixed-age cows<br>Rising 1 year steers and bulls<br>Rising 2 year steers and bulls<br>Rising 3 year and older steers and bulls<br>Breeding bulls |
@@ -103777,7 +103150,7 @@ expenditure related to the acquisition of land
 
 [ss MF 3](#DLM1518582),[MF 7](#DLM1518597)
 
-| *Column 1*<br>**Annual amount, calculated in accordance with**<br>**[section MF 3(2)(a)](#DLM1518582)** | *Column 2*<br>**Annualised equivalent amount for section MF 3(2)(b)**<br>$ |
+| *Column 1*<br>**Annual amount, calculated in accordance with** <br>**[section MF 3(2)(a)](#DLM1518582)** | *Column 2*<br>**Annualised equivalent amount for section MF 3(2)(b)**<br>$ |
 | --- | --- |
 | Amount does not exceed $36,350 | $36,350 |
 | Amount exceeds $36,350 but does not exceed $38,000 | 38,000 |
@@ -104426,8 +103799,6 @@ Section 2, definition of **source deduction payment**: replace by the following:
 
 > **source deduction payment** means a PAYE income payment (as defined in section RD 3 of the Income Tax Act 2007)
 
-.
-
 Section 2, definition of **withholding income**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
 
 Section 14(1)(ea): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
@@ -104794,8 +104165,6 @@ Section 6, after the definition of **partner**: insert the following:
 
 > **PAYE income payment** has the same meaning as in section RD 3(1) of the Income Tax Act 2007
 
-.
-
 Section 6, definition of **private domestic worker**: “section NC 16 of the Income Tax Act 2004” is replaced by “section RD 4 of the Income Tax Act 2007”.
 
 Section 6, definition of **source deduction payment**: omit.
@@ -104930,8 +104299,6 @@ Section 4, definition of **employment**: replace by the following:
 >
 > **ESCT rules** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-.
-
 Section 4, definition of **pay period**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007)”.
 
 Section 4, definition of **PAYE period**: “has the same meaning as in section NC 15(8) of the Income Tax Act 2004” is replaced by “means, as the case may require, the **first payment period** or the **second payment period**, (as those terms are defined in the Income Tax Act 2007)”.
@@ -104964,8 +104331,6 @@ Section 14(1)(a) and (b): replace by the following:
 >   - (iii) section RD 5(7) (which relates to parental leave payments paid under Part 7A of the Parental Leave and Employment Protection Act 1987):
 > - (b) if the new employment is as an election day worker or a private domestic worker as those terms are defined in section YA 1 of the Income Tax Act 2007:
 
-.
-
 Section 17(5): “section NC 15 of the Income Tax Act 2004” is replaced by “sections RA 5, RA 20, RD 2(3), RD 4(1), and RD 22 of the Income Tax Act 2007 and sections 24J and 24P of the Tax Administration Act 1994”.
 
 Section 23(2): “section NC 15 of the Income Tax Act 2004” is replaced by “sections RA 5, RA 20, RD 2(3), RD 4(1), and RD 22 of the Income Tax Act 2007 and sections 24J and 24P of the Tax Administration Act 1994”.
@@ -104997,8 +104362,6 @@ Section 78: “pay the deduction to the Commissioner under section NC 15 of the 
 Section 86, definition of **lowest tax rate**: replace by the following:
 
 > **lowest tax rate** is the tax rate in schedule 1, part A, table 1, row 1, column 2 of the Income Tax Act 2007
-
-.
 
 Section 91: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
@@ -105739,8 +105102,6 @@ Regulation 2, definition of **Part KD credit** is replaced by:
 
 > **family assistance credit** means a credit of tax identified in Part M of the Income Tax Act 2007, excluding any family tax credit
 
-.
-
 Regulation 2, definition of **tax year**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 Regulation 8: “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
@@ -105984,8 +105345,6 @@ Section 3(1), definition of **combined tax and earner premium deduction** or **c
 > - (a) unless paragraph (b) applies, has the same meaning as in section YA 1 of the Income Tax Act 2007:
 > - (b) is defined in section 167(4) of this Act for the purposes of that section
 
-.
-
 Section 3(1), definition of **commercial production**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 Section 3(1), definition of **consideration**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
@@ -106000,8 +105359,6 @@ Section 3(1), after the definition of **disqualifying penalty**: insert the foll
 
 > **dividend treated as interest**, in sections 25 and 51 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-.
-
 Section 3(1), definition of **employer**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 Section 3(1), definition of **exploratory well**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
@@ -106015,8 +105372,6 @@ Section 3(1), definition of **family certificate of entitlement**: “section KD
 Section 3(1), definition of **first PAYE period**: replace by the following:
 
 > **first payment period**, in section 47 and 173 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
-
-.
 
 Section 3(1), definition of **fringe benefit**: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
@@ -106040,13 +105395,9 @@ Section 3(1), after the definition of **life insurer**: insert the following:
 
 > **Maori authority distribution penalty tax** means tax payable under section 140CB
 
-.
-
 Section 3(1), after the definition of **Minister**: insert the following:
 
 > **new provisional taxpayer** means a person who has an initial provisional tax liability as described in section YA 1 of the Income Tax Act 2007
-
-.
 
 Section 3(1), definition of **PAYE period**: “has the same meaning as in section NC 15(8) of the Income Tax Act 2004” is replaced by “means **first payment period** or **second payment period**, as applicable”.
 
@@ -106068,15 +105419,11 @@ Section 3(1), after the definition of **prescribed**: insert the following:
 > - (b) the payment is the largest payment derived by the employee in the pay period, if the employee derives payments in the period from 2 or more employers:
 > - (c) the payment is derived in the pay period and is of the same amount as another payment that the employee chooses, if the employee derives payments in the period from 2 or more employers and 2 or more of the payments are of the same amount
 
-.
-
 Section 3(1), definition of **property**: “paragraph (d) of the definition of that term in section OB 1 of the Income Tax Act 2004” is replaced by “paragraph (b) of the definition of that term in section YA 1 of the Income Tax Act 2007”.
 
 Section 3(1), definition of **provisional taxpayer**: replace by the following:
 
 > **provisional taxpayer** means a person who is liable to pay provisional tax under section RC 3 of the Income Tax Act 2007
-
-.
 
 Section 3(1), definition of **qualifying person**: “section 84(6) for the purposes of that section” is replaced by “sections 83(7), 84(6), and 85G(6) for the purposes of those sections”.
 
@@ -106088,8 +105435,6 @@ Section 3(1), before the definition of **record**: insert the following:
 
 > **reconciliation statement** means a reconciliation statement under section 49
 
-.
-
 Section 3(1), definition of **relinquishment**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 Section 3(1), definition of **resident foreign trustee**, paragraph (b): “section OE 1 or section OE 2 of the Income Tax Act 2004” is replaced by “section YD 1, YD 2, or YD 3 (excluding section YD 2(2)) of the Income Tax Act 2007”.
@@ -106099,8 +105444,6 @@ Section 3(1), definition of **residual income tax**, paragraph (b): “section O
 Section 3(1), after the definition of **return period**: insert the following:
 
 > **RWT exemption certificate** has the same meaning as in section YA 1 of the Income Tax Act 2007
-
-.
 
 Section 3(1), definition of **second PAYE period**: replace by the following:
 
@@ -106114,8 +105457,6 @@ Section 3(1), definition of **second PAYE period**: replace by the following:
 >   - (ii) a schedular payment; or
 >   - (iii) an extra pay
 
-.
-
 Section 3(1), definition of **settlement**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 Section 3(1), definition of **settlor**: “has the same meaning as in paragraphs (a) and (b) of the definition of that term in section OB 1 of the Income Tax Act 2004” is replaced by “is defined in section HC 27 of the Income Tax Act 2007”.
@@ -106125,8 +105466,6 @@ Section 3(1), definition of **special account**: repeal.
 Section 3(1), after the definition of **shortfall penalty**: insert the following:
 
 > **special tax code certificate** means a special tax code certificate under section 24F
-
-.
 
 Section 3(1), definition of **specified dividends**: repeal.
 
@@ -106142,15 +105481,11 @@ Section 3(1), definition of **tax**, after paragraph (ca): insert the following:
 
 > - (cb) for the purposes of sections 156 to 165, includes a combined tax and earner-related payment:
 
-.
-
 Section 3(1), after the definition of **tax agent**: insert the following:
 
 > **tax code certificate** means a tax code certificate under section 24I(2)
 >
 > **tax code notification** means a tax code notification under section 24I(1)
-
-.
 
 Section 3(1), definition of **tax deduction**: repeal.
 
@@ -106158,13 +105493,9 @@ Section 3(1), definition of **tax position**, paragraph (h): replace by the foll
 
 > - (h) the availability of a tax loss component or loss balance, or the use of a tax loss component or loss balance:
 
-.
-
 Section 3(1), definition of **tax position**, paragraph (j): replace by the following:
 
 > - (j) the balance of a tax account or memorandum account of any type or description, or a debit or credit to such an account:
-
-.
 
 Section 3(1), definition of **tax position**, paragraph (n): “rebate” is replaced by “tax credit”.
 
@@ -106182,23 +105513,17 @@ Section 4A(1)(b)(ii): replace by the following:
 
 > - (ii) paying, deducting, or withholding, or not paying, not deducting, or not withholding, an amount of tax; or
 
-.
-
 Section 4A(2)(a) to (bb): replace by the following:
 
 > - (a) a company is deemed to withhold FDP when a foreign dividend is paid to the company:
 > - (b) an amount of tax is deemed to be withheld when payment is made of the net amount of a PAYE income payment:
 > - (bb) a contribution deduction under the KiwiSaver Act 2006 is deemed to be made when payment is made of the net amount of a PAYE income payment:
 
-.
-
 Section 4A(2)(c) and (d): “of a deduction” is replaced by “withheld or deducted” in each place where it appears.
 
 Section 4A(3), words before paragraph (a): replace by the following:
 
 > (3) References in this Act to tax liabilities for withholding or deducting an amount of tax, or making or accounting for amounts deducted or amounts withheld, under the PAYE rules, to the extent necessary, are also to be construed as including references to liabilities for withholding, deducting, making, or accounting for,—
-
-.
 
 Section 4A(4), words before paragraph (a): “Where a taxpayer required to provide a return under any of sections NC 15, NF 4, NG 11, and NH 3 of the Income Tax Act 2004” is replaced by “When a taxpayer has an obligation under any of sections RA 5, RA 6, RA 10, RA 15 to RA 19, RD 2, RD 4, RD 22, RE 20, RE 21, RF 13, RG 3, or RG 6 of the Income Tax Act 2007”.
 
@@ -106234,15 +105559,11 @@ Section 22(2)(f): replace by the following:
 
 > - (f) is a company that is an ICA company, a FDPA company, a BETA company, a BETA person, a PCA company, or a PCA person:
 
-.
-
 Section 22(2)(j): “foreign withholding payment dividend” is replaced by “foreign dividend”.
 
 Section 22(2)(k) and (kb): replace by the following:
 
 > - (k) every credit and debit to the person’s memorandum accounts (other than a CTR account and an ASC account), and the amount of a credit attached to a dividend or distribution paid by the person:
-
-.
 
 Section 22(2)(l): “specified superannuation contribution” is replaced by “employer’s superannuation contribution” in each place where it appears.
 
@@ -106253,8 +105574,6 @@ Section 22(3) and (6)(b): “deducted” is replaced by “withheld or deducted�
 Section 22(7)(c): replace by the following:
 
 > - (c) accounts (whether contained in a manual, mechanical, or electronic format) to be maintained under the imputation rules, the FDP rules, or section OA 3 for accounts under subparts OE and OJ, and sections OP 97 to OP 108 of the Income Tax Act 2007, and any statement to be retained under section 31 or 71 of this Act:
-
-.
 
 <a id="DLM4335509"></a>
 
@@ -106497,8 +105816,6 @@ After section 24: insert the following:
 >
 > 2004 No 35 ss NC 7(3), NC 8(10), NC 15(3)
 
-.
-
 <a id="DLM4335530"></a>
 
 #### [Section 25](../1994/166-tax-administration-act-1994.md#DLM350728)
@@ -106556,8 +105873,6 @@ Section 25(7)(b): replace by the following:
 
 > - (b) the RWT withheld was from resident passive income that is interest, and the amount was required to be withheld by the person under section RE 7 or RE 8 of the Income Tax Act 2007, and the total amount of the resident passive income, being interest, paid by the person in that tax year to the recipient of the interest is no more than $50,—
 
-.
-
 Section 25(11): replace by the following:
 
 > (11) In this section, a dividend that is resident passive income paid by an RWT proxy as described in section RE 3(1)(c) of the Income Tax Act 2007 is treated as being interest.
@@ -106578,8 +105893,6 @@ Section 26(1)(a) to (d): replace by the following:
 > - (b) the amount of RWT withheld:
 > - (c) the date on which the RWT was required to be withheld:
 > - (d) the full name and last known address of the recipient of the payment or the person deriving the resident passive income, as applicable:
-
-.
 
 Section 26(2): “in accordance with the Income Tax Act 2004 to pay resident withholding tax in relation to any amount paid to or derived (in the case of a deduction of resident withholding tax made in accordance with section NF 3 of that Act)” is replaced by “under the Income Tax Act 2007 to pay RWT for an amount of resident passive income paid to or derived (as applicable)”.
 
@@ -106618,8 +105931,6 @@ Section 29(1)(d) and (e): replace by the following:
 
 > - (d) the amount of RWT withheld, if any:
 > - (e) the amount of NRWT withheld, if any:
-
-.
 
 Section 29(1)(i): “a dividend withholding payment credit” is replaced by “an FDP credit”.
 
@@ -106698,8 +106009,6 @@ Section 32B(1)(a), (c), (k), and (l): “specified superannuation contributions�
 Section 32B(1)(b): replace by the following:
 
 > - (b) the amount of employer’s superannuation contributions for which ESCT has been withheld at the rate specified in schedule 1, part D, clause 1 of the Income Tax Act 2007:
-
-.
 
 Section 32B(1)(c): “section NE 2A of the Income Tax Act 2004” is replaced by “section RD 68 of the Income Tax Act 2007”.
 
@@ -106921,8 +106230,6 @@ After section 32D: insert the following:
 >
 > 2004 No 35 ss NH 2(4), NH 3(6)
 
-.
-
 <a id="DLM4335561"></a>
 
 #### [Section 33](../1994/166-tax-administration-act-1994.md#DLM351027)
@@ -106943,8 +106250,6 @@ Section 33A(1)(b)(iv): replace by the following:
 >   - (A) schedule 1, part D, table 1, row 3 of the Income Tax Act 2007 if that person’s annual gross income is more than $38,000 but not more than $60,000; or
 >   - (B) schedule 1, part D, table 1, row 4 or 5 of the Income Tax Act 2007 if that person’s annual gross income is more than $60,000; and
 
-.
-
 Section 33A(1)(b)(v)(A): “schedule 19, clause 8(b) of the Income Tax Act 2004” is replaced by “schedule 2, part B, table 1, row 2 of the Income Tax Act 2007”.
 
 Section 33A(1)(b)(v)(B): “schedule 19, clause 8(c) of the Income Tax Act 2004” is replaced by “schedule 2, part B, table 1, row 3 of the Income Tax Act 2007”.
@@ -106957,13 +106262,9 @@ Section 33A(1)(b)(x)(B): replace by the following:
 
 > - (B) was not resident passive income to which section RE 3(1)(c) of the Income Tax Act 2007 applies; and
 
-.
-
 Section 33A(1)(c): replace by the following:
 
 > - (c) does not receive income from employment from which an amount of tax is withheld or deducted and the amount is determined in whole or in part by a special tax code certificate issued under section 24F; and
-
-.
 
 Section 33A(1)(d) and (e): “family certificate of entitlement” is replaced by “family notice of entitlement” in each place where it appears.
 
@@ -106978,8 +106279,6 @@ Section 33A(2)(cb) to (m): replace by the following:
 > - (f) has a loss balance; or
 > - (g) has carried forward to the income year a tax credit under section LE 3 of the Income Tax Act 2007; or
 > - (h) held an RWT exemption certificate under section 32E at any time in the tax year; or
-
-.
 
 <a id="DLM4335563"></a>
 
@@ -107015,10 +106314,7 @@ Section 39: add the following:
 
 > (5) For the tax year corresponding to the income year or years in which the change of balance date occurs, the basic tax rate for the purposes of the Income Tax Act 2007 and this Act is the rate that would apply if the person’s taxable income for the tax year were calculated using the formula—
 >
-> |  |
-> | --- |
-> | 365 |
-> | income year days × taxable income. |
+> 365 ÷ (income year days × taxable income).
 >
 > (6) In the formula,—
 >
@@ -107234,8 +106530,6 @@ After section 46A: insert the following:
 >
 > 2004 No 35 s ND 1(6)
 
-.
-
 <a id="DLM4335591"></a>
 
 #### [Section 47](../1994/166-tax-administration-act-1994.md#DLM351529)
@@ -107287,8 +106581,6 @@ Section 49(2)(d) to (g): replace by the following:
 > - (f) the amount of NRWT withheld and the amount of non-resident passive income to which it relates:
 > - (g) the amount of NRWT paid:
 
-.
-
 Section 49(4)(a): “make any deductions on account of non-resident withholding tax” is replaced by “withhold NRWT”.
 
 Section 49(4), words after the paragraphs, and subsection (4B)(a): “non-resident withholding tax deduction certificates” is replaced by “NRWT withholding certificates” in each place where it appears.
@@ -107330,16 +106622,12 @@ Section 51(2)(d) to (g): replace by the following:
 > - (f) the amount of resident passive income and the amount of RWT withheld; and
 > - (g) the tax rate for RWT that applied to the resident passive income; and
 
-.
-
 Section 51(2A): “If the person has paid interest or specified dividends to another person (the **recipient**) and has not deducted resident withholding tax because the recipient holds a valid certificate of exemption” is replaced by “If the person has paid interest, a dividend treated as interest, or a dividend to which section RE 9(2) of the Income Tax Act 2007 applies to another person (the **recipient**) and has not withheld RWT because the person holds an RWT exemption certificate”.
 
 Section 51(2A)(b) and (c): replace by the following:
 
 > - (b) the total interest, dividends treated as interest, or dividends to which section RE 9(2) of the Income Tax Act 2007 applies that are paid to the recipient; and
 > - (c) the recipient’s tax file number, unless the recipient is, at the time of payment, a person to whom any of section 32E(2)(a) to (c) applies; and
-
-.
 
 Section 51(4)(a) and (5): “a valid certificate of exemption” is replaced by “an RWT exemption certificate” in each place where it appears.
 
@@ -107371,8 +106659,6 @@ Section 52, heading, words before paragraph (a), and paragraphs (a) to (c): repl
 > - (b) that is allowed as a deduction for the purposes of the Income Tax Act 2007; and
 > - (c) that is paid to a person other than a person who holds an RWT exemption certificate,—
 
-.
-
 Section 52(e): “resident withholding income” is replaced by “resident passive income”.
 
 <a id="DLM4335803"></a>
@@ -107398,8 +106684,6 @@ Section 54(1): “to make a deduction of resident withholding tax in respect of 
 Section 54(1)(b): replace by the following:
 
 > - (b) the total resident passive income of the recipient in the tax year for which RWT was required to be withheld by the payer:
-
-.
 
 <a id="DLM4335805"></a>
 
@@ -107601,8 +106885,6 @@ Section 71: replace by the following:
 >
 > 2004 No 35 s NH 4(5)(b), (c)
 
-.
-
 <a id="DLM4335825"></a>
 
 #### [Section 72](../1994/166-tax-administration-act-1994.md#DLM351890)
@@ -107712,8 +106994,6 @@ After section 78: insert the following:
 > - (b) a further time that the Commissioner may allow, having regard to the time allowed for applications under section 78B.
 >
 > 2004 No 35 s LF 6(6)
-
-.
 
 <a id="DLM4335836"></a>
 
@@ -108137,10 +107417,7 @@ After section 80I: insert the following:
 >
 > (3) The person is entitled to a tax credit for the tax year of an amount calculated using the formula—
 >
-> |  |  |  |  |  |  |  |  |  |  |
-> | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-> | tax credit | + | ( | (final instalment | − | parental tax credit) | × | 13 | ) | . |
-> |  | 14 |  |  |  |  |  |  |  |  |
+> tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 >
 > (4) In the formula in subsection (3),—
 >
@@ -108157,10 +107434,7 @@ After section 80I: insert the following:
 >
 > (6) The person is entitled to a tax credit for the tax year equal to an amount calculated using the formula—
 >
-> |  |  |  |
-> | --- | --- | --- |
-> | tax credit | + | total amount of instalments |
-> |  | 53. |  |
+> tax credit + (total amount of instalments ÷ 53).
 >
 > (7) In the formula in subsection (6),—
 >
@@ -108170,8 +107444,6 @@ After section 80I: insert the following:
 > - (b) **total amount of instalments** is the total amount of the instalments received by the person in the tax year.
 >
 > 2004 No 35 s KD 7A
-
-.
 
 <a id="DLM4335884"></a>
 
@@ -108201,13 +107473,9 @@ Section 84(6), before the definition of **qualifying person**: insert the follow
 
 > **family assistance credit** means an interim instalment of a family assistance credit
 
-.
-
 Section 84(6), definition of **qualifying person**: replace by the following:
 
 > **qualifying person** means a person who meets the requirements of sections MC 3 to MC 6(a) of the Income Tax Act 2007, and includes a person entitled to a tax credit under section MD 10 or ME 1 of that Act
-
-.
 
 Section 84(6), definition of **subpart KD credit**: repeal.
 
@@ -108237,13 +107505,9 @@ Section 85G(6), before the definition of **qualifying person**: insert the follo
 
 > **family assistance credit** means an interim instalment of a family assistance credit
 
-.
-
 Section 85G(6), definition of **qualifying person**: replace by the following:
 
 > **qualifying person** means a person who meets the requirements in sections MC 3 to MC 6(a) of the Income Tax Act 2007, and includes a person entitled to a tax credit under section MD 10 or ME 1 of that Act
-
-.
 
 Section 85G(6), definitions of **specified benefit** and **subpart KD credit**: repeal.
 
@@ -108260,8 +107524,6 @@ Section 85I(3): “section KD 2AB(1) of the Income Tax Act 2004” is replaced b
 Section 89C(i): replace by the following:
 
 > - (i) the assessment is made following the failure by a taxpayer to withhold or deduct an amount required to be withheld or deducted by a tax law or to account for an amount withheld or deducted in the manner required by a tax law; or
-
-.
 
 Section 89C(m): “rebate of income tax under subpart KD of the Income Tax Act 2004” is replaced by “tax credit identified in subparts MA to MF and MZ of the Income Tax Act 2007”.
 
@@ -108457,8 +107719,6 @@ Section 91C(1)(eb): insert the following:
 >   - (v) any of sections 91AAF to 91AAM in relation to depreciation; or
 >   - (vi) section EA 3(8) of the Income Tax Act 2007 in relation to accrual expenditure; or
 
-.
-
 Section 91C(1)(f)(ii): “regulation 5(1A) of the Income Tax (Withholding Payments) Regulations 1979 (which relates to exemption certificates for non-resident contractors) or any successor to that regulation” is replaced by “section RD 24 of the Income Tax Act 2007”.
 
 <a id="DLM4335930"></a>
@@ -108509,8 +107769,6 @@ Section 92AA: replace by the following:
 >
 > 2004 No 35 s HG 8(1), (2)
 
-.
-
 <a id="DLM4335935"></a>
 
 #### [Section 93](../1994/166-tax-administration-act-1994.md#DLM354434)
@@ -108547,8 +107805,6 @@ After section 93: insert the following:
 > (2) The Commissioner must amend the assessment for the income year to reflect the amount of the credit.
 >
 > 2004 No 35 s LC 4(1C)
-
-.
 
 <a id="DLM4335939"></a>
 
@@ -108700,8 +107956,6 @@ After section 104: insert the following:
 > (8) Subsections (6) and (7) do not apply to the extent to which it is established in proceedings under a challenge that the determination is not correct.
 >
 > 2004 No 35 ss ME 20, ME 40, MF 6, MG 12, MI 12, MJ 8, MK 9
-
-.
 
 <a id="DLM4335960"></a>
 
@@ -108891,8 +108145,6 @@ After section 120OD: insert the following:
 > - (b) expenditure incurred in deriving the income of the person making the payment.
 >
 > 2004 No 35 ss MBA 5(5), (6), MBA 9
-
-.
 
 <a id="DLM4335988"></a>
 
@@ -109133,8 +108385,6 @@ Section 141FB(4)(a)(ii) to (iv): is replaced by the following:
 > - (iii) GST:
 > - (iv) RWT:
 
-.
-
 <a id="DLM4336719"></a>
 
 #### [Section 141FD](../1994/166-tax-administration-act-1994.md#DLM356602)
@@ -109279,8 +108529,6 @@ After section 165A: insert the following:
 >
 > 2004 No 35 s NG 16(5)
 
-.
-
 <a id="DLM4336738"></a>
 
 #### [Section 166](../1994/166-tax-administration-act-1994.md#DLM357448)
@@ -109305,8 +108553,6 @@ After section 166: insert the following:
 > (2) The Commissioner may require a Customs officer to withhold the clearance of the ship pending the payment of any tax assessed.
 >
 > 2004 No 35 s HK 18
-
-.
 
 <a id="DLM4336741"></a>
 
@@ -109630,8 +108876,6 @@ After section 225: insert the following:
 >
 > 2004 No 35 s OC 4
 
-.
-
 <a id="DLM4336773"></a>
 
 #### [Section 225A](../1994/166-tax-administration-act-1994.md#DLM359315)
@@ -109662,8 +108906,6 @@ After section 225A: insert the following:
 > (2) An amendment by Order in Council under subsection (1)(a) or (b) is repealed on 31 December in the tax year following the tax year in which the Order in Council is made, unless Parliament otherwise enacts.
 >
 > 2004 No 35 s LC 1A(1), (2)
-
-.
 
 <a id="DLM4336776"></a>
 
@@ -111674,7 +110916,7 @@ Notes
 | KD 2AAA(2) | MD 10 |
 | KD 2AAAB | MZ 1(2) |
 | KD 2AB | MD 11 |
-| [KD 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)“qualifying person” | [MC 3–MC 6](#DLM1518479) |
+| [KD 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “qualifying person” | [MC 3–MC 6](#DLM1518479) |
 | KD 3(1) “employment” | ME 2(1), (2) |
 | KD 3(2) | LB 4 |
 | KD 3(2)–(5) | ME 1 |
@@ -114877,7 +114119,7 @@ Notes
 | MC 3 | KD 2AA(4), KD 3(1), OB 1 “qualifying person” (a)(i) |
 | MC 4 | KD 2AA(4), KD 3(1), OB 1 “qualifying person” (a)(ii) |
 | MC 5 | KD 3(1), OB 1 “qualifying person” (a)(iii) |
-| MC 6 | [KD 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)“qualifying person” |
+| MC 6 | [KD 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “qualifying person” |
 | MC 7 | KD 3A(2)–(4) |
 | MC 8 | OB 1 “eligible period” |
 | MC 9 | KD 2AA(7)–(10), KD 3A(5)–(9) |
@@ -122389,8 +121631,6 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
 
 > **Australian complying superannuation scheme** means an entity that is a complying superannuation fund for the purposes of Part 5, Division 2 of the Superannuation Industry (Supervision) Act 1993 (Aust) and that is regulated by the Australian Prudential Regulation Authority
 
-.
-
 (4) *Amendment(s) incorporated in the Act(s).*
 
 (5) *Amendment(s) incorporated in the Act(s).*
@@ -122420,8 +121660,6 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
 (17) In the definition of **member credit contribution**, after paragraph (a)(iii), the following is added:
 
 > - (iv) a superannuation contribution that was transferred from an Australian complying superannuation scheme and contributed to a KiwiSaver scheme:
-
-.
 
 (18) *Amendment(s) incorporated in the Act(s).*
 
@@ -123161,6 +122399,8 @@ Veterans' Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-suppo
 Te Urewera Act 2014 (2014 No 51): [section 40(6)](../2014/51-te-urewera-act-2014.md#DLM6183763)
 
 Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39): [Part 2](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735812)
+
+Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630)
 
 [Taxation (Parental Tax Credit) Act 2014](../2014/28-taxation-parental-tax-credit-act-2014.md#DLM6111200) (2014 No 28)
 
