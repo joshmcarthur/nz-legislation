@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Personal Property Securities Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2015-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 6 June 2015
 
 **Assent:** 14 October 1999
 
@@ -2474,13 +2474,21 @@ Personal Property Security Act 1993 s 20(1) (Saskatchewan)
 
 #### 105 Application of this Part
 
-This Part applies only to security interests that—
+(1) Except as provided for in subsection (2), this Part applies to all security interests.
 
-- (a) are not security interests in consumer goods to which the [Credit (Repossession) Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) applies; and
-- (b) are not created or provided for by—
+(2) This Part does not apply to the following security interests:
+
+- (a) security interests created or provided for by—
   - (i) a transfer of an account receivable or chattel paper; or
   - (ii) a lease for a term of more than 1 year that does not secure payment or performance of an obligation; or
-  - (iii) a commercial consignment that does not secure payment or performance of an obligation.
+  - (iii) a commercial consignment that does not secure payment or performance of an obligation:
+- (b) security interests in consumer goods to which [Part 3A](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501334) of the Credit Contracts and Consumer Finance Act 2003 applies, other than security interests in relation to accessions (*see* [section 83I](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501348) of that Act).
+
+<details><summary>Amendment history</summary>
+
+- Section 105: replaced, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
 
 <a id="DLM46796"></a>
 
