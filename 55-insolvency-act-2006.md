@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2015-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 6 June 2015
 
 **Assent:** 7 November 2006
 
@@ -1756,13 +1756,19 @@ The Assignee loses the right to disclaim liability under shares if—
 
 In [sections 130 to 133](#DLM386452),—
 
-**cash price**, **consumer goods**, **creditor**, **debtor**, and **post-possession notice** have the same meanings as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) of the Credit (Repossession) Act 1997
+**cash price**, **consumer goods**, **creditor**, **debtor**, and **post-repossession notice** have the same meanings as in [section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of the Credit Contracts and Consumer Finance Act 2003
 
 **hire purchase agreement** has the same meaning as in [section 2(1)](../1969/52-administration-act-1969.md#DLM392635) of the Administration Act 1969 (except that an agreement made otherwise than at retail is not a hire purchase agreement for the purposes of this Act)
 
 **purchaser** means the person to whom consumer goods are disposed of under a hire purchase agreement, and, if the rights of that person are transferred by assignment or by operation of law, includes the person for the time being entitled to those rights.
 
 1967 No 54 [s 91(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 129 **cash price**, **consumer goods**, **creditor**, **debtor**, and **post-repossession notice**: replaced, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
 
 <a id="DLM386452"></a>
 
@@ -1775,11 +1781,17 @@ In [sections 130 to 133](#DLM386452),—
   - (i) took possession of the goods within 21 days before adjudication, and after adjudication still possesses them; or
   - (ii) takes possession of the goods after adjudication.
 
-(2) The creditor must not sell or dispose of the consumer goods or part with possession of them (except for storage or repair) until 1 month after the date when the creditor serves a postpossession notice on the Assignee (which in this section and [section 131](#DLM386454) is called the **1-month period**).
+(2) The creditor must not sell or dispose of the consumer goods or part with possession of them (except for storage or repair) until 1 month after the date when the creditor serves a post-repossession notice on the Assignee (which in this section and [section 131](#DLM386454) is called the **1-month period**).
 
 (3) However, subsection (2) does not apply if the Assignee consents in writing to the creditor selling or disposing of or parting with possession of the consumer goods before the expiry of the 1-month period.
 
 1967 No 54 [s 91(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 130(2): amended, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
 
 <a id="DLM386454"></a>
 
@@ -1787,12 +1799,20 @@ In [sections 130 to 133](#DLM386452),—
 
 (1) The Assignee may,—
 
-- (a) within the 1-month period, exercise the right under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) of the Credit (Repossession) Act 1997 to introduce a buyer for consumer goods; or
-- (b) at any time before the creditor sells or agrees to sell consumer goods under [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) of the Credit (Repossession) Act 1997, settle the bankrupt's obligations as debtor in accordance with [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) of that Act.
+- (a) within the 1-month period, exercise the right under [section 83ZD](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501395) of the Credit Contracts and Consumer Finance Act 2003 to introduce a buyer for consumer goods; or
+- (b) at any time before the creditor sells or agrees to sell consumer goods under [section 83Y](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501386) of the Credit Contracts and Consumer Finance Act 2003, settle the bankrupt's obligations as debtor in accordance with [section 83ZE](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501396).
 
-(2) This section applies no matter what the Credit (Repossession) Act 1997 says.
+(2) This section applies no matter what [Part 3A](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501334) of the Credit Contracts and Consumer Finance Act 2003 says.
 
 1967 No 54 [s 91(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 131(1)(a): amended, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 131(1)(b): amended, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 131(2): amended, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
 
 <a id="DLM386455"></a>
 
@@ -1803,16 +1823,25 @@ In [sections 130 to 133](#DLM386452),—
 - (a) a creditor has taken possession of consumer goods purchased under a hire purchase agreement, whether before or after the adjudication of the debtor; and
 - (b) the Assignee has not acted under [section 131](#DLM386454) in relation to the goods.
 
-(2) The creditor may prove in the bankruptcy for the amount (which is subject to the limit in [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) of the Credit (Repossession) Act 1997) that the creditor was entitled to recover from the bankrupt as debtor.
+(2) The creditor may prove in the bankruptcy for the amount (which is subject to the limit in [section 83ZM](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501406) of the Credit Contracts and Consumer Finance Act 2003) that the creditor was entitled to recover from the bankrupt as debtor.
 
 (3) If the creditor does prove in the bankruptcy under subsection (2),—
 
 - (a) the creditor must submit the following documents with the creditor's claim form:
-  - (i) the relevant post-possession notice; and
-  - (ii) the statement of account mentioned in [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) of the Credit (Repossession) Act 1997; and
-- (b) the Assignee has the rights conferred on a debtor by [sections 20 to 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) of the Credit (Repossession) Act 1997.
+  - (i) the relevant post-repossession notice; and
+  - (ii) the statement of account mentioned in [section 83ZI](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501402) of the Credit Contracts and Consumer Finance Act 2003; and
+- (b) the Assignee has the rights conferred on a debtor by [subpart 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501380) of Part 3A of the Credit Contracts and Consumer Finance Act 2003.
 
 1967 No 54 [s 91(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 132(2): amended, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 132(3)(a)(i): amended, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 132(3)(a)(ii): amended, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 132(3)(b): amended, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
 
 <a id="DLM386456"></a>
 
@@ -7106,14 +7135,10 @@ Definition of **disposition** in [section 8(3)](https://github.com/joshmcarthur/
 
 > - (e) Sections 123, 154, 165 to 168, 173, 179, 232 to 234, 236 to 238, Part 15A, and Part 16 of the Companies Act 1993:
 
-.
-
 [Section 26I(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md): insert after paragraph (h):
 
 > - (ha) the Insolvency Act 2006 (except sections 150, 166(3), 180, and 236(2)):
 > - (hb) any regulations or rules made under the Insolvency Act 2006:
-
-.
 
 Section 448(1)(g): omit “Insolvency Act 1967” and substitute “Insolvency Act 2006”.
 
@@ -7222,8 +7247,6 @@ Item relating to the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-le
 [Section 59(1)(a)](../1976/166-matrimonial-property-act-1976.md#DLM441962): repeal and substitute:
 
 > - (a) if, after the death of a spouse or partner, the family home (including a homestead) or, if section 11A applies, the proceeds of the sale of the family home vest in an appointee (within the meaning of section 378(1) of the Insolvency Act 2006) on an order being made under section 379 of that Act to administer the estate of a deceased spouse or partner under Part 6 of that Act:
-
-.
 
 [Section 88(3)(c)](../1976/166-matrimonial-property-act-1976.md#DLM442085): repeal and substitute:
 
@@ -7349,7 +7372,7 @@ Part 2 of Schedule 1: omit the item relating to the [Insolvency Act 1967](https:
 
 [Section 15](../1973/25-volunteers-employment-protection-act-1973.md#DLM410473): repeal.
 
-<a id="DLM1448351"></a>
+<a id="DLM6504600"></a>
 
 #### Weathertight Homes Resolution Services Act 2006 (2006 No 84)
 
@@ -7473,6 +7496,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630)
 
 Fair Trading Amendment Act 2013 (2013 No 143): [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107)
 
