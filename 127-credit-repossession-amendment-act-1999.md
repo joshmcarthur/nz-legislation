@@ -9,9 +9,21 @@ assent: "1999-10-14"
 
 # Credit (Repossession) Amendment Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/127-credit-repossession-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/127-credit-repossession-amendment-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/127-credit-repossession-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/127/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/127-credit-repossession-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/127-credit-repossession-amendment-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/127-credit-repossession-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/127/en/2015-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 June 2015
 
 **Assent:** 14 October 1999
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Credit (Repossession) Amendment Act 1999: repealed, on 6 June 2015, pursuant to [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
 
 An Act to amend the [Credit (Repossession) Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md)
 
@@ -331,3 +343,17 @@ Section [11](#DLM48916)
 | Section [40(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md), [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) | By inserting, before the word “goods”, the word “consumer”. |
 | Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) | By omitting from the pre-possession notice the words “credit agreement” in each place where they appear, and substituting in each case the words “security agreement”. |
 | Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) | By omitting from the post-possession notice the words “credit agreement” in each place where they appear, and substituting in each case the words “security agreement”. |
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Credit (Repossession) Amendment Act 1999 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630)
