@@ -9,9 +9,9 @@ assent: "1988-07-28"
 
 # Disputes Tribunals Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2015-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 2014
+**Version as at:** 6 June 2015
 
 **Assent:** 28 July 1988
 
@@ -1692,8 +1692,6 @@ Every reference to a Small Claims Tribunal in any enactment (other than an enact
 
 [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)
 
-[Credit (Repossession) Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md)
-
 [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438)
 
 [Fencing Act 1978](../1978/50-fencing-act-1978.md#DLM21806)
@@ -1706,6 +1704,7 @@ Motor Vehicle Securities Act 1989
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Schedule 1 Part 2: amended, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 
 </details>
@@ -1773,6 +1772,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630)
 
 [Disputes Tribunals Amendment Act 2013](../2013/113-disputes-tribunals-amendment-act-2013.md#DLM5621300) (2013 No 113)
 
