@@ -10,9 +10,9 @@ gazetted: "2007-12-20"
 
 # Building (Infringement Offences, Fees, and Forms) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/403/en/2015-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/403/en/2015-06-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2015
+**Version as at:** 8 June 2015
 
 Anand Satyanand, Governor-General
 
@@ -132,7 +132,7 @@ The fees specified in the third column of [Schedule 1](#DLM6340509) are the infr
 
 ###### Enforcement authority
 
-\[*specify relevant territorial authority orregional authority*\]
+\[*specify the relevant enforcement authority (ie, the Ministry of Business, Innovation, and Employment, a territorial authority, or a regional authority)*\]
 
 ###### To
 
@@ -164,11 +164,11 @@ The infringement fee(s) is (*or* are) payable within 28 days after \[*date this 
 
 ###### Place for payment of infringement fee(s)
 
-The infringement fee(s) is (*or* are) payable to \[*specify address of territorial authority or regional authority*\].
+The infringement fee(s) is (*or* are) payable to \[*specify address of enforcement authority*\].
 
 ###### Method for payment of infringement fee(s)
 
-Cheques or money orders must be made out to \[*specify relevant territorial authority or regional authority*\] and must be crossed and marked “not transferable” or “account payee only”.
+Cheques or money orders must be made out to \[*specify enforcement authority*\] and must be crossed and marked “not transferable” or “account payee only”.
 
 Issued by: \[*signature and full name of enforcement officer*\].
 
@@ -188,11 +188,11 @@ Please read this summary. If you do not understand it, you should consult your l
 
 ###### *Payments*
 
-- (2) If you pay the fee for the offence within 28 days after you get this notice, there will be no further enforcement action against you for the offence. You can pay to the territorial authority or regional authority at the place shown on the front page of this notice.
+- (2) If you pay the fee for the offence within 28 days after you get this notice, there will be no further enforcement action against you for the offence. You can pay to the enforcement authority at the place shown on the front page of this notice.
 
 ###### *Defences*
 
-- (3) You have a complete defence against proceedings for an offence if the fee for the offence has been paid to the territorial authority or regional authority at the place shown on the front page of this notice within 28 days after you get a reminder notice. Late payment is not a defence and neither is payment made at any other place.
+- (3) You have a complete defence against proceedings for an offence if the fee for the offence has been paid to the enforcement authority at the place shown on the front page of this notice within 28 days after you get a reminder notice. Late payment is not a defence and neither is payment made at any other place.
 - (4) This paragraph describes a defence additional to the one described in paragraph 3. You must prove either of the following to have the defence:
   - (a) that—
     - (i) the action or event to which the offence relates was necessary for the purposes of saving or protecting life or health or preventing serious damage to property; and
@@ -230,29 +230,29 @@ Please read this summary. If you do not understand it, you should consult your l
 
 ###### *Further action*
 
-- (6) You may write a letter to the territorial authority or regional authority if you want to do 1 of the following:
-  - (a) raise a matter about the circumstances of the offence for the authority to consider; or
+- (6) You may write a letter to the enforcement authority if you want to do 1 of the following:
+  - (a) raise a matter about the circumstances of the offence for the enforcement authority to consider; or
   - (b) deny liability for the offence and ask for a court hearing (refer to paragraphs 7 and 11); or
   - (c) admit liability for the offence but have a court consider written submissions (refer to paragraphs 8 and 11).
 
-  You must sign the letter yourself; direct it to the authority's address shown on the front page of this notice; and ensure it arrives within 28 days after you get this notice.
+  You must sign the letter yourself; direct it to the enforcement authority’s address shown on the front page of this notice; and ensure it arrives within 28 days after you get this notice.
 
-- (7) If you deny liability for the offence and ask for a court hearing, the territorial authority or regional authority will consider whether it will bring proceedings against you for the offence. If it decides to bring proceedings, it will serve you with a notice of hearing setting out the place and time at which you will have an oral hearing before the court.
-- (8) If you admit liability for the offence but want to have a court consider written submissions, you must do the following in your letter to the territorial authority or regional authority:
+- (7) If you deny liability for the offence and ask for a court hearing, the enforcement authority will consider whether it will bring proceedings against you for the offence. If it decides to bring proceedings, it will serve you with a notice of hearing setting out the place and time at which you will have an oral hearing before the court.
+- (8) If you admit liability for the offence but want to have a court consider written submissions, you must do the following in your letter to the enforcement authority:
   - (a) admit liability; and
   - (b) ask for a hearing; and
   - (c) set out the written submissions that you want the court to consider.
 
-  The authority will consider whether it will bring proceedings against you for the offence. If it decides to bring proceedings, it will file your letter with the court. You will not have an oral hearing before the court.
+  The enforcement authority will consider whether it will bring proceedings against you for the offence. If it decides to bring proceedings, it will file your letter with the court. You will not have an oral hearing before the court.
 
 ###### *Non-payment of fee*
 
-- (9) If you do not pay the fee and do not ask for a court hearing within 28 days after you get this notice, the territorial authority or regional authority will decide whether to serve you with a reminder notice.
-- (10) If you do not pay the fee and do not ask for a court hearing within 28 days after you get the reminder notice, the territorial authority or regional authority will consider whether it will bring proceedings against you for the offence. If it does, you are liable to pay a fine and court costs.
+- (9) If you do not pay the fee and do not ask for a court hearing within 28 days after you get this notice, the enforcement authority will decide whether to serve you with a reminder notice.
+- (10) If you do not pay the fee and do not ask for a court hearing within 28 days after you get the reminder notice, the enforcement authority will consider whether it will bring proceedings against you for the offence. If it does, you are liable to pay a fine and court costs.
 
 ###### *Queries and correspondence*
 
-- (11) When you are writing to the territorial authority or regional authority or paying a fee, please state—
+- (11) When you are writing to the enforcement authority or paying a fee, please state—
   - (a) the date of the offence; and
   - (b) the number of this infringement notice; and
   - (c) if this notice sets out more than 1 offence, whether you are paying all the fees for all the offences; and
@@ -261,7 +261,26 @@ Please read this summary. If you do not understand it, you should consult your l
 
   If it is not clear which offence a payment is for, the payment may be treated as for the offences in the order in which they are set out on the front page of this notice.
 
-  All queries and correspondence about the offence(s) must be made to the territorial authority or regional authority at the address shown on the front page of this notice.
+  All queries and correspondence about the offence(s) must be made to the enforcement authority at the address shown on the front page of this notice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 8 June 2015, by [regulation 4(1)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416837) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
+- Schedule 2: amended, on 8 June 2015, by [regulation 4(2)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416837) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
+- Schedule 2: amended, on 8 June 2015, by [regulation 4(3)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416837) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
+- Schedule 2: amended, on 8 June 2015, by [regulation 4(4)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416837) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
+- Schedule 2: amended, on 8 June 2015, by [regulation 4(5)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416837) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
+- Schedule 2: amended, on 8 June 2015, by [regulation 4(6)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416837) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
+- Schedule 2: amended, on 8 June 2015, by [regulation 4(7)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416837) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
+- Schedule 2: amended, on 8 June 2015, by [regulation 4(8)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416837) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
+- Schedule 2: amended, on 8 June 2015, by [regulation 4(9)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416837) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
+- Schedule 2: amended, on 8 June 2015, by [regulation 4(10)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416837) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
+- Schedule 2: amended, on 8 June 2015, by [regulation 4(11)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416837) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
+- Schedule 2: amended, on 8 June 2015, by [regulation 4(12)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416837) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
+- Schedule 2: amended, on 8 June 2015, by [regulation 4(13)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416837) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
+- Schedule 2: amended, on 8 June 2015, by [regulation 4(14)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416837) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
+
+</details>
 
 <a id="DLM6340516"></a>
 
@@ -281,9 +300,9 @@ Please read this summary. If you do not understand it, you should consult your l
 | --- |
 | Notice No: |
 
-###### Territorial authority
+###### Enforcement authority
 
-\[*specify relevant territorial authority or regional authority*\]
+\[*specify the relevant enforcement authority (ie, the Ministry of Business, Innovation, and Employment, a territorial authority, or a regional authority)*\]
 
 ###### To
 
@@ -315,11 +334,11 @@ The infringement fee(s) was (*or* were) payable within 28 days after \[*date inf
 
 ###### Place for payment of infringement fee(s)
 
-The infringement fee(s) remains (*or* remain) payable to \[*specify address of territorial authority or regional authority*\].
+The infringement fee(s) remains (*or* remain) payable to \[*specify address of enforcement authority*\].
 
 ###### Method for payment of infringement fee(s)
 
-Cheques or money orders must be made out to \[*specify relevant territorial authority or regional authority*\] and must be crossed and marked “not transferable” or “account payee only”.
+Cheques or money orders must be made out to \[*specify enforcement authority*\] and must be crossed and marked “not transferable” or “account payee only”.
 
 Issued by: \[*signature and full name of enforcement officer*\].
 
@@ -343,7 +362,7 @@ Please read this summary. If you do not understand it, you should consult your l
 - (2) You will become liable to pay a fine and court costs if—
   - (a) you do not pay the fee; and
   - (b) you do not ask for a hearing within 28 days after getting this reminder notice; and
-  - (c) the territorial authority or regional authority decides to bring court proceedings against you.
+  - (c) the enforcement authority decides to bring court proceedings against you.
 - (3) You have a defence if you prove either of the following:
   - (a) that—
     - (i) the action or event to which the offence relates was necessary for the purposes of saving or protecting life or health or preventing serious damage to property; and
@@ -388,7 +407,18 @@ Please read this summary. If you do not understand it, you should consult your l
   - (c) what you are doing about the offences you are not paying fees for; and
   - (d) your full address for replies.
 
-  All queries and correspondence about the offence(s) must be made to the territorial authority or regional authority at the address shown on the front page of this notice.
+  All queries and correspondence about the offence(s) must be made to the enforcement authority at the address shown on the front page of this notice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 8 June 2015, by [regulation 5(1)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416838) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
+- Schedule 3: amended, on 8 June 2015, by [regulation 5(2)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416838) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
+- Schedule 3: amended, on 8 June 2015, by [regulation 5(3)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416838) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
+- Schedule 3: amended, on 8 June 2015, by [regulation 5(4)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416838) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
+- Schedule 3: amended, on 8 June 2015, by [regulation 5(5)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416838) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
+- Schedule 3: amended, on 8 June 2015, by [regulation 5(6)](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416838) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015 (LI 2015/79).
+
+</details>
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
@@ -411,5 +441,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2015](../2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md#DLM6416829) (LI 2015/79)
 
 [Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2014](../2014/362-building-infringement-offences-fees-and-forms-amendment-regulations-2014.md#DLM6318215) (LI 2014/362)
