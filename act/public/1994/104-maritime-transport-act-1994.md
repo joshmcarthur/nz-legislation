@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2014-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2015-06-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2014
+**Version as at:** 8 June 2015
 
 **Assent:** 17 November 1994
 
@@ -13669,6 +13669,7 @@ CONSIDERING that the international publicizing and wide implementation of the Co
 <details><summary>Amendment history</summary>
 
 - Schedule 8: inserted, on 23 October 2013, by [section 84](#DLM335790) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Schedule 8: amended by [Schedule 9](#DLM5693375): Protocol of 1996 to Amend the Convention on the Limitation of Liability for Maritime Claims (1976).
 
 </details>
 
@@ -14012,6 +14013,19 @@ Article 6, paragraph 1 of the Convention is replaced by the following text:
       - for each ton from 30,001 to 70,000 tons, 300 Units of Account; and
       - for each ton in excess of 70,000 tons, 200 Units of Account.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 9 Article 3 new paragraph 1(a)(i): 2 million to be read as 3.02 million, on 8 June 2015, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2015/111-maritime-transport-limitation-of-liability-for-maritime-claims-order-2015.md#DLM6475014) of the Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015 (LI 2015/111).
+- Schedule 9 Article 3 new paragraph 1(a)(ii): 800 to be read as 1,208, on 8 June 2015, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2015/111-maritime-transport-limitation-of-liability-for-maritime-claims-order-2015.md#DLM6475014) of the Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015 (LI 2015/111).
+- Schedule 9 Article 3 new paragraph 1(a)(ii): 600 to be read as 906, on 8 June 2015, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2015/111-maritime-transport-limitation-of-liability-for-maritime-claims-order-2015.md#DLM6475014) of the Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015 (LI 2015/111).
+- Schedule 9 Article 3 new paragraph 1(a)(ii): 400 to be read as 604, on 8 June 2015, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2015/111-maritime-transport-limitation-of-liability-for-maritime-claims-order-2015.md#DLM6475014) of the Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015 (LI 2015/111).
+- Schedule 9 Article 3 new paragraph 1(b)(i): 1 million to be read as 1.51 million, on 8 June 2015, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2015/111-maritime-transport-limitation-of-liability-for-maritime-claims-order-2015.md#DLM6475014) of the Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015 (LI 2015/111).
+- Schedule 9 Article 3 new paragraph 1(b)(ii): 400 to be read as 604, on 8 June 2015, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2015/111-maritime-transport-limitation-of-liability-for-maritime-claims-order-2015.md#DLM6475014) of the Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015 (LI 2015/111).
+- Schedule 9 Article 3 new paragraph 1(b)(ii): 300 to be read as 453, on 8 June 2015, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2015/111-maritime-transport-limitation-of-liability-for-maritime-claims-order-2015.md#DLM6475014) of the Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015 (LI 2015/111).
+- Schedule 9 Article 3 new paragraph 1(b)(ii): 200 to be read as 302, on 8 June 2015, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2015/111-maritime-transport-limitation-of-liability-for-maritime-claims-order-2015.md#DLM6475014) of the Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015 (LI 2015/111).
+
+</details>
+
 <a id="DLM5693381"></a>
 
 ### Article 4
@@ -14299,6 +14313,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015](../../../secondary-legislation/pco-drafted/2015/111-maritime-transport-limitation-of-liability-for-maritime-claims-order-2015.md#DLM6475001) (LI 2015/111)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
