@@ -9,9 +9,9 @@ assent: "2012-09-03"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2015-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2014
+**Version as at:** 26 June 2015
 
 **Assent:** 3 September 2012
 
@@ -710,7 +710,7 @@ The Māori Advisory Committee may provide advice to the Environmental Protection
 
 (8) In this section, **planned petroleum activity** means an activity involved with the exploration, prospecting, or mining for petroleum if, before the new regulations come into force,—
 
-- (a) the exploration, prospecting, or mining for petroleum with which the activity is involved is authorised by a permit that is granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM5226925) of the Crown Minerals Act 1991 or authorised by an existing privilege preserved under clause 12 of [Schedule 1](../1991/70-crown-minerals-act-1991.md#DLM247367) of that Act; and
+- (a) the exploration, prospecting, or mining for petroleum with which the activity is involved is authorised by a permit that is granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM246328) of the Crown Minerals Act 1991 or authorised by an existing privilege preserved under clause 12 of [Schedule 1](../1991/70-crown-minerals-act-1991.md#DLM247367) of that Act; and
 - (b) the activity has not commenced.
 
 <details><summary>Amendment history</summary>
@@ -3375,7 +3375,7 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 (1) This section applies to an existing activity involved in prospecting, exploring, or mining for petroleum if—
 
 - (a) the activity requires a marine consent as a result of this Act coming into force; and
-- (b) the prospecting, exploration, or mining for petroleum is authorised by a permit granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM5226925) of the Crown Minerals Act 1991 before this Act comes into force or authorised by an existing privilege preserved under clause 12 of [Schedule 1](../1991/70-crown-minerals-act-1991.md#DLM247367) of that Act; and
+- (b) the prospecting, exploration, or mining for petroleum is authorised by a permit granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM246328) of the Crown Minerals Act 1991 before this Act comes into force or authorised by an existing privilege preserved under clause 12 of [Schedule 1](../1991/70-crown-minerals-act-1991.md#DLM247367) of that Act; and
 - (c) the activity was lawfully established before this Act comes into force.
 
 (2) However, this section does not apply to an existing activity to which [section 162](#DLM4670810) applies.
@@ -3413,7 +3413,7 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 (1) This section applies to an existing activity that requires a marine consent as a result of this Act coming into force if the activity—
 
 - (a) involves an existing structure or an existing submarine pipeline; and
-- (b) is associated with mining for petroleum authorised by a petroleum mining permit granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM5226925) of the Crown Minerals Act 1991 before the date on which this Act comes into force or authorised by an existing privilege preserved under clause 12 of [Schedule 1](../1991/70-crown-minerals-act-1991.md#DLM247367) of that Act.
+- (b) is associated with mining for petroleum authorised by a petroleum mining permit granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM246328) of the Crown Minerals Act 1991 before the date on which this Act comes into force or authorised by an existing privilege preserved under clause 12 of [Schedule 1](../1991/70-crown-minerals-act-1991.md#DLM247367) of that Act.
 
 (2) However, despite subsection (1), this section does not apply to any of the activities described in subsection (3) unless the Environmental Protection Authority provides a ruling to the effect that the adverse effects on the environment or existing interests of an activity are likely to be minor or less than minor.
 
@@ -3425,11 +3425,18 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 (4) The activity to which this section applies may continue without a marine consent for the term of the permit or privilege as it was on the day before this Act comes into force.
 
-(5) Subsection (4) overrides [section 20](#DLM4312100).
+(5) Despite subsection (4), if an application for a marine consent for an activity to which this section applies is lodged with and accepted as complete by the Environmental Protection Authority no less than 9 months before the end of the term of the permit or privilege as it was on the day before this Act came into force, the activity may continue without a marine consent until the application is decided under [section 62](#DLM3956214) and any appeals are determined.
+
+(6) Subsections (4) and (5) override [section 20](#DLM4312100).
+
+(7) If an application for a marine consent for an activity to which this section applies was accepted as complete by the Environmental Protection Authority in 2015 before the date of commencement of the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) (Transitional Provisions) Amendment Act 2015](../2015/62-exclusive-economic-zone-and-continental-shelf-environmental-effects.md#DLM6387502) (whether or not decided under [section 62](#DLM3956214) before that date), subsection (5) is deemed also to apply in that case.
 
 <details><summary>Amendment history</summary>
 
 - Section 162(1)(b): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 162(5): replaced, on 26 June 2015, by [section 4](../2015/62-exclusive-economic-zone-and-continental-shelf-environmental-effects.md#DLM6387512) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) (Transitional Provisions) Amendment Act 2015 (2015 No 62).
+- Section 162(6): inserted, on 26 June 2015, by [section 4](../2015/62-exclusive-economic-zone-and-continental-shelf-environmental-effects.md#DLM6387512) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) (Transitional Provisions) Amendment Act 2015 (2015 No 62).
+- Section 162(7): inserted, on 26 June 2015, by [section 4](../2015/62-exclusive-economic-zone-and-continental-shelf-environmental-effects.md#DLM6387512) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) (Transitional Provisions) Amendment Act 2015 (2015 No 62).
 
 </details>
 
@@ -3522,7 +3529,7 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 (8) In this section, **planned petroleum activity** means an activity involved with the exploration, prospecting, or mining for petroleum if,—
 
-- (a) before the Act comes into force, the exploration, prospecting, or mining for petroleum with which the activity is involved is authorised by a permit that was granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM5226925) of the Crown Minerals Act 1991 or authorised by an existing privilege preserved under clause 12 of [Schedule 1](../1991/70-crown-minerals-act-1991.md#DLM247367) of that Act; and
+- (a) before the Act comes into force, the exploration, prospecting, or mining for petroleum with which the activity is involved is authorised by a permit that was granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM246328) of the Crown Minerals Act 1991 or authorised by an existing privilege preserved under clause 12 of [Schedule 1](../1991/70-crown-minerals-act-1991.md#DLM247367) of that Act; and
 - (b) the activity had not commenced before the Act comes into force.
 
 <details><summary>Amendment history</summary>
@@ -3701,8 +3708,6 @@ Brought into force on 28 June 2013 by SR 2013/282
 
 > - (d) an offence against the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
 
-.
-
 (3) [Section 7(a)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156464) is amended by inserting “the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012,” after “the Building Act 2004,”.
 
 OIC SR 2013/282 2013-06-28
@@ -3723,8 +3728,6 @@ Brought into force on 28 June 2013 by SR 2013/282
 
 > Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
 
-.
-
 OIC SR 2013/282 2013-06-28
 
 [Environment Act 1986](../1986/127-environment-act-1986.md#DLM98974)
@@ -3742,8 +3745,6 @@ Brought into force on 28 June 2013 by SR 2013/282
 (2) The definition of **environmental Act** in [section 5](../2011/14-environmental-protection-authority-act-2011.md#DLM3366820) is amended by inserting the following paragraph after paragraph (a):
 
 > - (ab) the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012:
-
-.
 
 OIC SR 2013/282 2013-06-28
 
@@ -3763,8 +3764,6 @@ Brought into force on 28 June 2013 by SR 2013/282
 
 > - (ca) regulations made under the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; and
 
-.
-
 OIC SR 2013/282 2013-06-28
 
 [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
@@ -3783,13 +3782,9 @@ Brought into force on 28 June 2013 by SR 2013/282
 
 > - (c) the extent to which the regional policy statement needs to be consistent with regulations made under the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; and
 
-.
-
 (3) [Section 66(2)](../1991/69-resource-management-act-1991.md#DLM233620) is amended by adding “; and” and also by adding the following paragraph after paragraph (d):
 
 > - (e) to the extent to which the regional plan needs to be consistent with regulations made under the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; and
-
-.
 
 OIC SR 2013/282 2013-06-28
 
@@ -3933,6 +3928,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Exclusive Economic Zone and Continental Shelf (Environmental Effects) (Transitional Provisions) Amendment Act 2015](../2015/62-exclusive-economic-zone-and-continental-shelf-environmental-effects.md#DLM6387502) (2015 No 62)
 
 Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59): [section 30](../2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5869200)
 
