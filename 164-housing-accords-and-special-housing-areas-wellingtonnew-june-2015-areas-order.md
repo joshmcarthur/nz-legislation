@@ -10,7 +10,7 @@ gazetted: "2015-07-02"
 
 # Housing Accords and Special Housing Areas (Wellington—New June 2015 Areas) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/164-housing-accords-and-special-housing-areas-wellingtonnew-june-2015-areas-order.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/164-housing-accords-and-special-housing-areas-wellingtonnew-june-2015-areas-order.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/164-housing-accords-and-special-housing-areas-wellingtonnew-june-2015-areas-order.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/164/en/2015-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/164-housing-accords-and-special-housing-areas-wellingtonnew-june-2015-areas-order.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/164-housing-accords-and-special-housing-areas-wellingtonnew-june-2015-areas-order.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/164-housing-accords-and-special-housing-areas-wellingtonnew-june-2015-areas-order.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/164/en/2015-06-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Jerry Mateparae, Governor-General
 
@@ -274,7 +274,7 @@ cl 4
 
 <a id="DLM6511558"></a>
 
-## Schedule 10 Shelley Bay special housing area
+## Schedule 10 Shelly Bay special housing area
 
 [cl 4](#DLM6511511)
 
@@ -282,11 +282,11 @@ cl 4
 
 ##### Map of special housing area
 
-![Shelley Bay special housing area](164-housing-accords-and-special-housing-areas-wellingtonnew-june-2015-areas-order/sch10shellybayg1v1.jpg)
+![Shelly Bay special housing area](164-housing-accords-and-special-housing-areas-wellingtonnew-june-2015-areas-order/sch10shellybayg1v1.jpg)
 
 <a id="DLM6511561"></a>
 
-##### Description of Shelley Bay special housing area
+##### Description of Shelly Bay special housing area
 
 | **Land identification** | **CT number** | **Area (ha)** |
 | --- | --- | --- |
