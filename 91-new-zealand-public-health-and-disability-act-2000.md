@@ -9,9 +9,9 @@ assent: "2000-12-14"
 
 # New Zealand Public Health and Disability Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2015-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 30 June 2015
 
 **Assent:** 14 December 2000
 
@@ -505,7 +505,7 @@ to consider matters specified by the Minister and to report to the Minister or a
 
 <details><summary>Amendment history</summary>
 
-- Section 17: repealed, on 23 April 2011, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the  New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 17: repealed, on 23 April 2011, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
 </details>
 
@@ -517,7 +517,7 @@ to consider matters specified by the Minister and to report to the Minister or a
 
 <details><summary>Amendment history</summary>
 
-- Section 18: repealed, on 23 April 2011, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the  New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 18: repealed, on 23 April 2011, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
 </details>
 
@@ -2825,7 +2825,7 @@ In [section 105](#DLM81635), **final report**, in relation to a dissolved entity
 
 [s 19(1)](#DLM80802)
 
-| **Organisation** | **Representative geographical area based on territorial authority and ward boundaries** **as constituted as at 1 January 2001** |
+| **Organisation** | **Representative geographical area based on territorial authority and ward boundaries as constituted as at 1 January 2001** |
 | --- | --- |
 | Northland DHB | Far North District, Whangarei District, Kaipara District |
 | Waitemata DHB | North Shore City, Rodney District, Waitakere City |
@@ -2836,7 +2836,7 @@ In [section 105](#DLM81635), **final report**, in relation to a dissolved entity
 | Bay of Plenty DHB | Tauranga District, Western Bay of Plenty District, Whakatane District, Kawerau District, Opotiki District, Mayor Island (Tuhua), Motiti Island |
 | Tairawhiti DHB | Gisborne District |
 | Taranaki DHB | New Plymouth District, Stratford District, South Taranaki District |
-| Hawke's Bay DHB | Wairoa District, Hastings District, Napier City, Central Hawkes Bay District, Chatham Islands Territory |
+| Hawke's Bay DHB | Wairoa District, Hastings District, Napier City, Central Hawkes Bay District |
 | Whanganui DHB | Wanganui District, Rangitikei District, Ruapehu District (Waiouru and Waimarino Wards only) |
 | MidCentral DHB | Manawatu District, Palmerston North City, Tararua District, Horowhenua District, Kapiti Coast District (Otaki Ward only) |
 | Hutt DHB | Upper Hutt City, Lower Hutt City |
@@ -2844,12 +2844,14 @@ In [section 105](#DLM81635), **final report**, in relation to a dissolved entity
 | Wairarapa DHB | Masterton District, Carterton District, South Wairarapa District |
 | Nelson Marlborough DHB | Tasman District, Nelson City, Marlborough District |
 | West Coast DHB | Buller District, Grey District, Westland District |
-| Canterbury DHB | Kaikoura District, Hurunui District, Waimakariri District, Banks Peninsula District, Selwyn District, Christchurch City, Ashburton District |
+| Canterbury DHB | Kaikoura District, Hurunui District, Waimakariri District, Banks Peninsula District, Selwyn District, Christchurch City, Ashburton District, Chatham Islands Territory |
 | South Canterbury DHB | Timaru District, Mackenzie District, Waimate District |
 | Southern DHB | Waitaki District, Central Otago District, Dunedin City, Clutha District, Southland District, Gore District, Invercargill City, Queenstown-Lakes District |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 30 June 2015, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/133-health-and-disability-geographical-areas-of-dhbs-order-2015.md) of the Health and Disability (Geographical Areas of DHBs) Order 2015 (LI 2015/133).
+- Schedule 1: amended, on 30 June 2015, by [clause 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/133-health-and-disability-geographical-areas-of-dhbs-order-2015.md) of the Health and Disability (Geographical Areas of DHBs) Order 2015 (LI 2015/133).
 - Schedule 1: amended, on 1 May 2010, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/78-health-and-disability-establishment-of-southern-dhb-order-2010.md) of the Health and Disability (Establishment of Southern DHB) Order 2010 (SR 2010/78).
 - Schedule 1: amended, on 1 May 2010, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/78-health-and-disability-establishment-of-southern-dhb-order-2010.md) of the Health and Disability (Establishment of Southern DHB) Order 2010 (SR 2010/78).
 - Schedule 1: amended, on 6 August 2004, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/227-health-geographical-areas-of-district-health-boards-order-2004.md) of the Health (Geographical Areas of District Health Boards) Order 2004 (SR 2004/227).
@@ -6235,6 +6237,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Health and Disability (Geographical Areas of DHBs) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/133-health-and-disability-geographical-areas-of-dhbs-order-2015.md) (LI 2015/133)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
