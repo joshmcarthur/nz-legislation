@@ -10,7 +10,9 @@ gazetted: "2010-12-16"
 
 # Electricity Industry (Levy of Industry Participants) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/457/en/2010-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/457/en/2015-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 June 2015
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 13th day of December 2010
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 128](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634544) of the Electricity Industry Act 2010, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy and Resources, makes the following regulations.
 
@@ -133,11 +141,12 @@ These regulations come into force on 20 December 2010.
 
 **market operations** means the activities of the Authority that relate to the following parts of the Code:
 
-- (a) Part 5, regime for dealing with undesirable trading situations:
-- (b) Part 10, metering arrangements:
-- (c) Part 13, trading arrangements:
-- (d) Part 14, clearing and settlement:
-- (e) Part 15, reconciliation
+- (a) regime for dealing with undesirable trading situations:
+- (b) metering:
+- (c) trading arrangements:
+- (d) clearing and settlement:
+- (e) prudential requirements:
+- (f) reconciliation
 
 **Minister** means the Minister of Energy and Resources
 
@@ -177,6 +186,12 @@ These regulations come into force on 20 December 2010.
 **Whirinaki agreement** means the reserve generation capacity agreement entered into between the Electricity Commission and Her Majesty the Queen in right of New Zealand.
 
 (2) Any term or expression that is defined in the [Act](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634200) or the Code and used, but not defined, in these regulations has the same meaning as in the Act or the Code.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1) **market operations**: replaced, on 30 June 2015, by [regulation 4(2)](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486201) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015 (LI 2015/134).
+
+</details>
 
 <a id="DLM3420980"></a>
 
@@ -439,16 +454,24 @@ These regulations apply to the period commencing on 1 November 2010 and ending w
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3421013"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 20 December 2010, provide for the levy payable by industry participants under the [Electricity Industry Act 2010](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634200). These regulations replace the corresponding [Electricity (Levy of Industry Participants) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/72-electricity-levy-of-industry-participants-regulations-2005.md), which were made under the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857).
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 16 December 2010.
 
-These regulations are administered by the Ministry of Economic Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Electricity Industry (Levy of Industry Participants) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015 (LI 2015/134): [regulation 4(2)](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486201)
