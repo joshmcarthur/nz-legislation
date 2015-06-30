@@ -10,9 +10,9 @@ gazetted: "2014-06-26"
 
 # Public Finance (Transfers Between Outputs) Order 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/194-public-finance-transfers-between-outputs-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/194-public-finance-transfers-between-outputs-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/194-public-finance-transfers-between-outputs-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/194/en/2015-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/194-public-finance-transfers-between-outputs-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/194-public-finance-transfers-between-outputs-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/194-public-finance-transfers-between-outputs-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/194/en/2015-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2015
+**Version as at:** 30 June 2015
 
 Jerry Mateparae, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Public Finance (Transfers Between Outputs) Order 2014: revoked, on 30 June 2015, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/146-public-finance-transfers-between-outputs-order-2015.md) of the Public Finance (Transfers Between Outputs) Order 2015 (LI 2015/146).
+
+</details>
 
 Pursuant to [section 26A](../../../act/public/1989/44-public-finance-act-1989.md#DLM161651) of the Public Finance Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -252,5 +258,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Finance (Transfers Between Outputs) Order 2015 (LI 2015/146): [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/146-public-finance-transfers-between-outputs-order-2015.md)
 
 Appropriation (2013/14 Confirmation and Validation) Act 2015 (2015 No 47): [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/47-appropriation-2013-14-confirmation-and-validation-act-2015.md)
