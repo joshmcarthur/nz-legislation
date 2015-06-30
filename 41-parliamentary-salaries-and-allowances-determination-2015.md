@@ -10,13 +10,19 @@ gazetted: "2015-02-26"
 
 # Parliamentary Salaries and Allowances Determination 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/41/en/2015-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/41/en/2015-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 March 2015
+**Version as at:** 30 June 2015
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Parliamentary Salaries and Allowances Determination 2015: expired, on 30 June 2015, by [clause 3](#DLM6390006).
+
+</details>
 
 Pursuant to [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 and to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
@@ -66,6 +72,8 @@ In this determination,—
 - Clause 5: revoked and deemed not to have come into force on 1 July 2014, on 20 March 2015, by [section 3A](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM6417100) of the Remuneration Authority Act 1977 (1977 No 110).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6390013"></a>
 
@@ -205,5 +213,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Parliamentary Salaries and Allowances Determination 2015 (LI 2015/41): [clause 3](#DLM6390006)
 
 Remuneration Authority Act 1977 (1977 No 110): [section 3A](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM6417100)
