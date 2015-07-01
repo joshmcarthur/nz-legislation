@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2014
+**Version as at:** 1 July 2015
 
 **Assent:** 6 April 2001
 
@@ -499,8 +499,10 @@ For the purpose of obtaining documents, information, or other evidence relevant 
 
 (1A) The Auditor-General must, before appointing a person to act as the auditor of an FMC reporting entity under subsection (1)(a) or (b), be satisfied that the person—
 
-- (a) meets the prescribed minimum standards for the issue of a licence prescribed under [subpart 3](../2011/21-auditor-regulation-act-2011.md#DLM3231465) of Part 2 of the Auditor Regulation Act 2011; or
-- (b) has the competence, qualifications, and experience that are equivalent to, or as satisfactory as, those standards.
+- (a) is a natural person who—
+  - (i) meets the prescribed minimum standards for the issue of a licence prescribed under [subpart 3](../2011/21-auditor-regulation-act-2011.md#DLM3231465) of Part 2 of the Auditor Regulation Act 2011; or
+  - (ii) has the competence, qualifications, and experience that are equivalent to, or as satisfactory as, those standards; or
+- (b) is a body corporate that is a registered audit firm (within the meaning of the [Auditor Regulation Act 2011](../2011/21-auditor-regulation-act-2011.md#DLM3230554)).
 
 (1B) The Auditor-General must, before appointing a partnership to act as the auditor of an FMC reporting entity under subsection (1)(c), be satisfied that the partnership—
 
@@ -522,6 +524,8 @@ For the purpose of obtaining documents, information, or other evidence relevant 
 - Section 32(1)(c): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 32(1A): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
 - Section 32(1A): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 32(1A)(a): replaced, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 32(1A)(b): replaced, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 32(1B): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
 - Section 32(1B): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 32(1C): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
@@ -1918,6 +1922,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
 Veterans’ Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
