@@ -9,9 +9,9 @@ assent: "2014-11-06"
 
 # New Zealand Institute of Chartered Accountants Amendment Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/65/en/2014-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/65/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 November 2014
+**Version as at:** 1 July 2015
 
 **Assent:** 6 November 2014
 
@@ -42,6 +42,7 @@ This Act is the New Zealand Institute of Chartered Accountants Amendment Act 201
 <details><summary>Amendment history</summary>
 
 - Section 2(1): this Act, except sections 8(2), 11 and 13, brought into force, on 25 November 2014, by the [New Zealand Institute of Chartered Accountants Amendment Act 2014 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/351-new-zealand-institute-of-chartered-accountants-amendment-act-2014-commencement.md#DLM6311305) (LI 2014/351).
+- Section 2(1): the rest of this Act brought into force, on 1 July 2015, by the [New Zealand Institute of Chartered Accountants Amendment Act 2014 Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/116-new-zealand-institute-of-chartered-accountants-amendment-act-2014-commencement.md#DLM6467300) (LI 2015/116).
 
 </details>
 
@@ -73,8 +74,6 @@ In [section 2](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-
 >
 > **specified association** means the association of accountants that is declared to be the specified association under section 8A
 
-.
-
 <a id="DLM6188613"></a>
 
 #### 5 New section 2A inserted (Transitional, savings, and related provisions)
@@ -93,13 +92,9 @@ After [section 2](../1996/39-institute-of-chartered-accountants-of-new-zealand-a
 
 > - (aa) to carry out the duty imposed under section 5A:
 
-.
-
 (2) Replace [section 5(b)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391404) with:
 
 > - (b) to promote the profession of accountancy by its members in New Zealand:
-
-.
 
 <a id="DLM6188616"></a>
 
@@ -147,8 +142,6 @@ After [section 5](../1996/39-institute-of-chartered-accountants-of-new-zealand-a
 
 > - (ja) the recognition of persons for the purposes of sections 36(1)(a) and 36C of the Financial Reporting Act 2013, for keeping such recognition under review, and for the cancellation and suspension of such recognition; and
 > - (jb) the powers of a person to whom functions are delegated under section 5B(2), the effect of a delegation on the Institute, and the revocation of a delegation; and
-
-.
 
 (3) In [section 6(4)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391405), replace “Council” with “Executive Board”.
 
@@ -282,5 +275,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[New Zealand Institute of Chartered Accountants Amendment Act 2014 Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/116-new-zealand-institute-of-chartered-accountants-amendment-act-2014-commencement.md#DLM6467300) (LI 2015/116)
 
 [New Zealand Institute of Chartered Accountants Amendment Act 2014 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/351-new-zealand-institute-of-chartered-accountants-amendment-act-2014-commencement.md#DLM6311300) (LI 2014/351)
