@@ -10,9 +10,9 @@ gazetted: "2006-06-29"
 
 # Registered Architects Rules 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/161/en/2015-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/161/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 May 2015
+**Version as at:** 1 July 2015
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -55,6 +55,8 @@ These rules come into force on 1 July 2006.
 
 **Board** means the New Zealand Registered Architects' Board established by [section 47](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344048) of the Act
 
+**building code** has the meaning given by [section 7](../../../act/public/2004/72-building-act-2004.md#DLM306054) of the Building Act 2004
+
 **code of ethical conduct** means the minimum standards contained in [Part 3](#DLM388932)
 
 **competency assessment reviewer** means a competency assessment reviewer appointed under [Part 5](#DLM388975)
@@ -78,6 +80,8 @@ These rules come into force on 1 July 2006.
 
 **person** means a natural person
 
+**practice area** means an architect’s area of practice, as determined by the nature of his or her day-to-day professional architectural activities
+
 **working day** means any day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
@@ -94,8 +98,10 @@ These rules come into force on 1 July 2006.
 
 <details><summary>Amendment history</summary>
 
+- Rule 3(1) **building code**: inserted, on 1 July 2015, by [rule 4(2)](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481853) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
 - Rule 3(1) **complaints officer**: revoked, on 29 May 2015, by [rule 4(1)](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481853) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
 - Rule 3(1) **disciplinary committee**: revoked, on 29 May 2015, by [rule 4(1)](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481853) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 3(1) **practice area**: inserted, on 1 July 2015, by [rule 4(2)](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481853) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
 - Rule 3(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
@@ -145,42 +151,43 @@ A person may use a qualification or title awarded by an overseas agency that con
 
 #### 6 Definition of complex building
 
-For the purpose of [rule 7](#DLM388476), a **complex building** is a building that—
+<details><summary>Amendment history</summary>
 
-- (a) involves elements of high rise or large span, or both, requiring specialised or innovative structural solutions or of low rise requiring highly specialised knowledge; and
-- (b) exhibits 1 or more of the following characteristics:
-  - (i) is demanding in its ordering and organisation of multiple occupancy or special purpose user requirements, or both, in terms of people and vehicular circulation:
-  - (ii) is complicated in its spatial articulation:
-  - (iii) is complex in the planning and co-ordination of complex construction systems, materials, building services, and fittings:
-  - (iv) is challenging in site configuration and existing features; and
-- (c) has a significant impact on the natural and built environment and requires an informed response with respect to the urban or rural context and the physical, topographical, and climatic context.
+- Rule 6: revoked, on 1 July 2015, by [rule 6](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481855) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM388476"></a>
 
 #### 7 Minimum standard for registration as registered architect
 
-(1) To meet the minimum standard for registration, a person must demonstrate that he or she is able to practice competently to the standard of a registered architect.
+(1) To meet the minimum standard for registration, a person must demonstrate that he or she is able to practise competently to the standard of a registered architect.
 
 (2) The extent to which the person is able to do the following must be taken into account in assessing whether or not he or she meets the overall standard in subclause (1):
 
 - (a) comprehend, and apply his or her knowledge of, accepted principles underpinning—
   - (i) widely applied good practice for professional architecture; and
   - (ii) good practice for professional architecture that is specific to New Zealand; and
-- (b) to create a design for a complex building that is capable of realisation through the exercise of knowledge, imagination, judgement, and professional responsibility; and
-- (c) to formulate an initial response to a project brief for a complex building sufficient to obtain endorsement of overall objectives and concept by a client and other interested parties; and
-- (d) to develop a design proposal for a complex building from an initial concept; and
-- (e) to resolve a schematic design for a complex building sufficient to obtain agreement and authorisation to proceed to documentation for its translation into built form; and
-- (f) to continuously comply with the brief and meet contractual arrangements throughout the course of implementation of a design project for a complex building; and
-- (g) to communicate information throughout the course of determining a brief and throughout the conceptual design, design development, documentation, and construction phases of the engagement; and
-- (h) to generate documentation of a building project so that it can be costed, built, and completed in accordance with the brief, time frame, cost, and quality objectives; and
-- (i) to prepare as-built record documents before, or at, completion of a building project to provide for effective occupancy and as research input for future operational use; and
-- (j) to establish project management by confirming objectives and conditions at the inception of a project; and
-- (k) to establish an appropriate procurement method and complete contractual arrangements with all participants; and
-- (l) to provide contract administration for the construction of a project; and
-- (m) before, or at, completion of a project, to document responsibilities and assemble information for future operational use; and
-- (n) to establish and maintain an architectural practice; and
-- (o) to conduct his or her practice of architecture to an ethical standard at least equivalent to the code of ethical conduct; and
-- (p) understand and comply with the applicable New Zealand statutory and regulatory requirements.
+- (b) demonstrate an ability to apply the accepted principles referred to in paragraph (a) through the exercise of knowledge, imagination, judgement, collaboration, and professional responsibility; and
+- (c) demonstrate a sound understanding of the stages and processes of an architectural commission, including—
+  - (i) project establishment; and
+  - (ii) the design stages; and
+  - (iii) detailed design and documentation; and
+  - (iv) contractor procurement; and
+  - (v) administration and observation of contract work; and
+- (d) demonstrate an ability to realise a complex architectural project based on knowledge and appropriate professional experience; and
+- (e) understand the risks and responsibilities of establishing and maintaining an architectural practice; and
+- (f) conduct his or her practice of architecture to an ethical standard at least equivalent to the code of ethical conduct; and
+- (g) understand and comply with the applicable New Zealand statutory and regulatory requirements, including the building code.
+
+<details><summary>Amendment history</summary>
+
+- Rule 7(1): amended, on 1 July 2015, by [rule 7(1)](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481938) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 7(2): replaced, on 1 July 2015, by [rule 7(2)](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481938) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 <a id="DLM388477"></a>
 
@@ -401,10 +408,24 @@ The Board must issue a certificate of registration to a person who applies in ac
 
 #### 21 Minimum standard for continued registration as registered architect
 
-To meet the minimum standard for continued registration, a person who is currently registered must demonstrate that—
+(1) To meet the minimum standard for continued registration, a person who is currently registered must demonstrate that—
 
-- (a) he or she still meets the minimum standard for registration set out in [rule 7](#DLM388476); and
+- (a) he or she is able to practise competently in his or her practice area to the standard of a registered architect; and
 - (b) he or she has taken reasonable steps to maintain the currency of his or her architectural knowledge and skills since the last assessment.
+
+(2) The extent to which the person is able to do the following must be taken into account in assessing whether or not he or she meets the overall standard in subclause (1)(a):
+
+- (a) within his or her practice area, each of the matters in [rule 7(2)(a), (b), (f), and (g)](#DLM388476); and
+- (b) demonstrate the ability to distinguish between—
+  - (i) those aspects of the architectural process where he or she has sufficient skills, knowledge, and experience to practise; and
+  - (ii) those aspects where, in order to practise, he or she would need the input of colleagues with the required skills, knowledge, and experience or need to first gain the additional skills, knowledge, and experience required.
+
+<details><summary>Amendment history</summary>
+
+- Rule 21(1)(a): replaced, on 1 July 2015, by [rule 8(1)](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481940) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 21(2): inserted, on 1 July 2015, by [rule 8(2)](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481940) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
 
 ### Minimum frequency of assessments of continued registration
 
