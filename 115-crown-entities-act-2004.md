@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 July 2015
 
 **Assent:** 21 December 2004
 
@@ -4000,12 +4000,12 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 
 | **Name** | **Exemption from acquisition of financial products, borrowing, guarantee, and derivative rules**<br>[s 161](#DLM330566) | [s 162](#DLM330567) | [s 163](#DLM330568) | [s 164](#DLM330569) | **Exemption from [section 165](#DLM330571) (net surplus payable to Crown)** |
 | --- | --- | --- | --- | --- | --- |
-| Accident Compensation Corporation | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
-| Callaghan Innovation | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
+| Accident Compensation Corporation | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Callaghan Innovation | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Careers New Zealand |  |  |  |  |  |
-| Civil Aviation Authority of New Zealand |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
+| Civil Aviation Authority of New Zealand |  |  |  |  | ✓ |
 | District Health Boards |  |  |  |  |  |
-| Earthquake Commission | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
+| Earthquake Commission | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Education New Zealand |  |  |  |  |  |
 | Energy Efficiency and Conservation Authority |  |  |  |  |  |
 | Environmental Protection Authority |  |  |  |  |  |
@@ -4013,21 +4013,21 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | Health Quality and Safety Commission |  |  |  |  |  |
 | Health Research Council of New Zealand |  |  |  |  |  |
 | Housing New Zealand Corporation |  |  |  |  |  |
-| Maritime New Zealand |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
+| Maritime New Zealand |  |  |  |  | ✓ |
 | New Zealand Antarctic Institute |  |  |  |  |  |
 | New Zealand Blood Service |  |  |  |  |  |
-| New Zealand Fire Service Commission |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
-| New Zealand Qualifications Authority |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
+| New Zealand Fire Service Commission |  |  |  |  | ✓ |
+| New Zealand Qualifications Authority |  |  |  |  | ✓ |
 | New Zealand Tourism Board |  |  |  |  |  |
 | New Zealand Trade and Enterprise |  |  |  |  |  |
 | New Zealand Transport Agency |  |  |  |  |  |
-| New Zealand Walking Access Commission |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
+| New Zealand Walking Access Commission |  |  |  |  | ✓ |
 | Pharmaceutical Management Agency |  |  |  |  |  |
 | Real Estate Agents Authority |  |  |  |  |  |
 | Social Workers Registration Board |  |  |  |  |  |
-| Sport and Recreation New Zealand |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
+| Sport and Recreation New Zealand |  |  |  |  | ✓ |
 | Tertiary Education Commission |  |  |  |  |  |
-| WorkSafe New Zealand |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
+| WorkSafe New Zealand |  |  |  |  | ✓ |
 
 <details><summary>Amendment history</summary>
 
@@ -4061,19 +4061,18 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 
 | **Name** | **Exemption from acquisition of financial products, borrowing, guarantee, and derivative rules**<br>[s 161](#DLM330566) | [s 162](#DLM330567) | [s 163](#DLM330568) | [s 164](#DLM330569) | **Exemption from [section 165](#DLM330571) (net surplus payable to Crown)** |
 | --- | --- | --- | --- | --- | --- |
-| Arts Council of New Zealand Toi Aotearoa |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
+| Arts Council of New Zealand Toi Aotearoa |  |  |  |  | ✓ |
 | Broadcasting Commission |  |  |  |  |  |
 | Families Commission |  |  |  |  |  |
-| Government Superannuation Fund Authority | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
+| Government Superannuation Fund Authority | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Guardians of New Zealand Superannuation |  |  |  |  |  |
-| Heritage New Zealand Pouhere Taonga |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
+| Heritage New Zealand Pouhere Taonga |  |  |  |  | ✓ |
 | Museum of New Zealand Te Papa Tongarewa Board |  |  |  |  |  |
 | New Zealand Artificial Limb Service |  |  |  |  |  |
-| New Zealand Film Commission |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
-| New Zealand Lotteries Commission | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
+| New Zealand Film Commission |  |  |  |  | ✓ |
+| New Zealand Lotteries Commission | ✓ |  |  |  | ✓ |
 | New Zealand Symphony Orchestra |  |  |  |  |  |
-| New Zealand Teachers Council |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
-| Public Trust | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |  |
+| Public Trust | ✓ | ✓ | ✓ | ✓ |  |
 | Retirement Commissioner |  |  |  |  |  |
 | Standards Council |  |  |  |  |  |
 | Te Reo Whakapuaki Irirangi (Māori Broadcasting Funding Agency) |  |  |  |  |  |
@@ -4090,6 +4089,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 - Schedule 1 Part 2 Mental Health Commission: repealed, on 1 July 2012, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
 - Schedule 1 Part 2 New Zealand Artificial Limb Service: amended, on 5 December 2013, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Schedule 1 Part 2 New Zealand Historic Places Trust (Pouhere Taonga): repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Schedule 1 Part 2 New Zealand Teachers Council: repealed, on 1 July 2015, by [section 42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
 
@@ -4104,7 +4104,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | Commerce Commission |  |  |  |  |  |
 | Drug Free Sport New Zealand |  |  |  |  |  |
 | Electoral Commission |  |  |  |  |  |
-| Electricity Authority |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
+| Electricity Authority |  |  |  |  | ✓ |
 | External Reporting Board |  |  |  |  |  |
 | Financial Markets Authority |  |  |  |  |  |
 | Health and Disability Commissioner |  |  |  |  |  |
@@ -4145,11 +4145,11 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 
 | **Name** | **Exemption from acquisition of financial products, borrowing, guarantee, and derivative rules**<br>[s 161](#DLM330566) | [s 162](#DLM330567) | [s 163](#DLM330568) | [s 164](#DLM330569) | **Exemption from [section 165](#DLM330571) (net surplus payable to Crown)** |
 | --- | --- | --- | --- | --- | --- |
-| Crown Irrigation Investments Limited | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |  |  |  |  |
-| Crown Research Institutes | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |
-| New Zealand Venture Investment Fund Limited | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |  | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |
-| Radio New Zealand Limited |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |
-| Television New Zealand Limited | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |
+| Crown Irrigation Investments Limited | ✓ |  |  |  |  |
+| Crown Research Institutes | ✓ | ✓ | ✓ | ✓ | ✓ |
+| New Zealand Venture Investment Fund Limited | ✓ | ✓ | ✓ |  | ✓ |
+| Radio New Zealand Limited |  |  |  |  | ✓ |
+| Television New Zealand Limited | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 <details><summary>Amendment history</summary>
 
@@ -4895,6 +4895,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education Amendment Act 2015 (2015 No 1): [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
