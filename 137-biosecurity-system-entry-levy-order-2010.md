@@ -10,9 +10,9 @@ gazetted: "2010-06-03"
 
 # Biosecurity (System Entry Levy) Order 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/137/en/2014-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/137/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 June 2014
+**Version as at:** 1 July 2015
 
 Anand Satyanand, Governor-General
 
@@ -148,11 +148,38 @@ The chief executive must—
 
 </details>
 
-### Provisions relating to levy for levy year beginning with 1 July 2014 and subsequent years
+### Provisions relating to levy year beginning with 1 July 2015
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) of the Biosecurity (System Entry Levy) Amendment Order 2015 (LI 2015/91).
+
+</details>
+
+<a id="DLM6528718"></a>
+
+#### 6B Levy rate for year beginning with 1 July 2015
+
+(1) The rate of the levy for the levy year beginning with 1 July 2015 for each leviable importation in that year is as follows:
+
+- (a) $13.15 per importation for which an inward cargo transaction fee is payable under [regulation 13A(2)(a)](../1996/232-customs-and-excise-regulations-1996.md#DLM220076) of the Customs and Excise Regulations 1996 in respect of cargo or goods carried on a ship or boat:
+- (b) $13.15 per importation for which an inward cargo transaction fee is payable under [regulation 13A(2)(b)](../1996/232-customs-and-excise-regulations-1996.md#DLM220076) of those regulations in respect of goods or cargo carried on an aircraft:
+- (c) $17.37 per importation for which an import entry transaction fee is payable under [regulation 24A](../1996/232-customs-and-excise-regulations-1996.md#DLM220500) of those regulations.
+
+(2) The levy is exclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6B: inserted, on 1 July 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) of the Biosecurity (System Entry Levy) Amendment Order 2015 (LI 2015/91).
+
+</details>
+
+### Provisions relating to levy for levy year beginning with 1 July 2016 and subsequent years
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 21 June 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) of the Biosecurity (System Entry Levy) Amendment Order 2013 (SR 2013/273).
+- Heading: amended, on 1 July 2015, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) of the Biosecurity (System Entry Levy) Amendment Order 2015 (LI 2015/91).
 
 </details>
 
@@ -167,7 +194,7 @@ The chief executive must—
   - (i) are required to be entered under [section 39](../1996/232-customs-and-excise-regulations-1996.md#DLM220723) of the Customs and Excise Act 1996:
   - (ii) are deemed to have been entered under [regulation 23](../1996/232-customs-and-excise-regulations-1996.md#DLM220097) of the Customs and Excise Regulations 1996.
 
-(2) In calculating the levy in respect of any levy year commencing after 30 June 2011 (the **new levy year**), the Director-General must take into account—
+(2) In calculating the levy in respect of any levy year commencing after 30 June 2016 (the **new levy year**), the Director-General must take into account—
 
 - (a) any shortfall in recovery of annual costs incurred by the Ministry in the levy year immediately preceding the new levy year; or
 - (b) any over-recovery of annual costs incurred by the Ministry in the levy year immediately preceding the new levy year.
@@ -183,15 +210,21 @@ The chief executive must—
 - (g) the costs incurred by the Director-General in administering the levy:
 - (h) the costs incurred by the chief executive in collecting the levy.
 
+<details><summary>Amendment history</summary>
+
+- Clause 7(2): amended, on 1 July 2015, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) of the Biosecurity (System Entry Levy) Amendment Order 2015 (LI 2015/91).
+
+</details>
+
 <a id="DLM3000064"></a>
 
 #### 8 Maximum rate of levy
 
-The maximum rate of the levy is $18.40 (inclusive of goods and services tax) per leviable importation.
+The maximum rate of the levy is $18.00 (exclusive of goods and services tax) per leviable importation.
 
 <details><summary>Amendment history</summary>
 
-- Clause 8: amended, on 21 June 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) of the Biosecurity (System Entry Levy) Amendment Order 2013 (SR 2013/273).
+- Clause 8: amended, on 1 July 2015, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) of the Biosecurity (System Entry Levy) Amendment Order 2015 (LI 2015/91).
 
 </details>
 
@@ -199,13 +232,15 @@ The maximum rate of the levy is $18.40 (inclusive of goods and services tax) per
 
 #### 9 Director-General must fix actual rate
 
-(1) The Director-General must fix the actual rate of levy for each levy year beginning on or after 1 July 2014 after consulting, if he or she proposes to increase the rate of levy, those persons whom he or she considers to be representatives of importers likely to be substantially affected by the levy.
+(1) The Director-General must fix the actual rate of levy for each levy year beginning on or after 1 July 2016 after consulting, if he or she proposes to increase the rate of levy, those persons whom he or she considers to be representatives of importers likely to be substantially affected by the levy.
 
-(2) The levy is inclusive of goods and services tax.
+(2) The levy is exclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
 - Clause 9: replaced, on 21 June 2013, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) of the Biosecurity (System Entry Levy) Amendment Order 2013 (SR 2013/273).
+- Clause 9(1): amended, on 1 July 2015, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) of the Biosecurity (System Entry Levy) Amendment Order 2015 (LI 2015/91).
+- Clause 9(2): amended, on 1 July 2015, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) of the Biosecurity (System Entry Levy) Amendment Order 2015 (LI 2015/91).
 
 </details>
 
@@ -219,9 +254,15 @@ If the Director-General does not fix the actual rate of levy before the beginnin
 
 #### 11 Notification of rate of levy
 
-(1) No notification of the rate of levy is required for the levy year ending on 30 June 2011.
+(1) No notification of the rate of levy is required for the levy year ending on 30 June 2016.
 
 (2) For each subsequent year, the Director-General must, before the beginning of a levy year, notify the rate of levy by notice in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Clause 11(1): amended, on 1 July 2015, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) of the Biosecurity (System Entry Levy) Amendment Order 2015 (LI 2015/91).
+
+</details>
 
 ### General provisions
 
@@ -270,14 +311,21 @@ All levy money paid to the Director-General must be spent on—
 
 #### 14 Consultation on how levy spent
 
-(1) The Director-General must, before the beginning of each levy year (except the levy year ending on 30 June 2011), consult persons he or she considers to be representatives of importers likely to be substantially affected by the levy on how the levy money is to be spent.
+(1) The Director-General must, before the beginning of each levy year (except the levy year ending on 30 June 2016), consult persons he or she considers to be representatives of importers likely to be substantially affected by the levy on how the levy money is to be spent.
 
-(2) However, subclause (1) does not apply to levy years ending on or after 30 June 2012, unless the Director-General proposes to make significant changes to the way in which the levy money is to be spent during those years.
+(2) However, subclause (1) does not apply to levy years ending on or after 30 June 2017, unless the Director-General proposes to make significant changes to the way in which the levy money is to be spent during those years.
 
 (3) The Director-General must use the following process to consult the representatives of importers:
 
 - (a) he or she must send to the representatives a proposed budget for the levy year's expenditure; and
 - (b) he or she must give the representatives an opportunity to make submissions to him or her on the proposed budget.
+
+<details><summary>Amendment history</summary>
+
+- Clause 14(1): amended, on 1 July 2015, by [clause 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) of the Biosecurity (System Entry Levy) Amendment Order 2015 (LI 2015/91).
+- Clause 14(2): amended, on 1 July 2015, by [clause 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) of the Biosecurity (System Entry Levy) Amendment Order 2015 (LI 2015/91).
+
+</details>
 
 ### Miscellaneous
 
@@ -396,6 +444,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Biosecurity (System Entry Levy) Amendment Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) (LI 2015/91)
 
 [Biosecurity (System Entry Levy) (Border Processing––Trade Single Window) Amendment Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/156-biosecurity-system-entry-levy-border-processingtrade-single-window-amendment.md) (LI 2014/156)
 
