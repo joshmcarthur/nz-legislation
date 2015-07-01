@@ -10,9 +10,21 @@ gazetted: "2014-05-08"
 
 # Local Government Elected Members (2014/15) (Auckland Council and Local Boards) Determination 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/143-local-government-elected-members-2014-15-auckland-council-and-local-boards.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/143-local-government-elected-members-2014-15-auckland-council-and-local-boards.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/143-local-government-elected-members-2014-15-auckland-council-and-local-boards.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/143/en/2014-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/143-local-government-elected-members-2014-15-auckland-council-and-local-boards.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/143-local-government-elected-members-2014-15-auckland-council-and-local-boards.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/143-local-government-elected-members-2014-15-auckland-council-and-local-boards.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/143/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [clause 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) of Schedule 7 of the Local Government Act 2002 and the Remuneration Authority Act 1977, the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
+**Version as at:** 1 July 2015
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Local Government Elected Members (2014/15) (Auckland Council and Local Boards) Determination 2014: expired, on 1 July 2015, by [clause 3](#DLM6088745).
+
+</details>
+
+Pursuant to [clause 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) of Schedule 7 of the Local Government Act 2002 and the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
 **Determination**
 
@@ -162,10 +174,10 @@ The remuneration and allowances payable to the members of the Auckland Council a
 
 (5) If a member is not a member for the whole of the period of this determination, subclause (4) applies as if the reference to 5 000 kilometres were replaced by a reference to the number of kilometres calculated in accordance with the following formula:
 
-|  |  |  |
-| --- | --- | --- |
-| a | × | 5 000 |
-| b |  |  |
+|  |  |
+| --- | --- |
+| a | × 5 000 |
+| b |  |
 
 where—
 
@@ -227,10 +239,10 @@ where—
 
 (4) If the member is not a member for the whole of the period of this determination, subclause (2) applies as if the reference to an amount were replaced by a reference to an amount calculated in accordance with the following formula:
 
-|  |  |  |
-| --- | --- | --- |
-| a | × | c |
-| b |  |  |
+|  |  |
+| --- | --- |
+| a | × c |
+| b |  |
 
 where—
 
@@ -519,10 +531,28 @@ D Morcom,<br>Member.
 
 *This memorandum is not part of the determination, but is intended to indicate its general effect.*
 
-This determination, which comes into force on 1 July 2014 and expires on 30 June 2015, establishes remuneration for elected members of the governing body and local boards of the Auckland Council using the same mechanism as the [2013 determination](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/389-local-government-elected-members-2013-14-auckland-council-and-local-boards.md). The remuneration is tied to the size of the job being performed and an indicative number of hours worked. As noted in the 2013 determination, adjustments to remuneration that flowed from the Authority’s 2013 review have not been fully implemented due to significant additional costs to ratepayers that a full implementation would have entailed.
+This determination, which comes into force on 1 July 2014 and expires on 30 June 2015, establishes remuneration for elected members of the governing body and local boards of the Auckland Council using the same mechanism as the 2013 determination. The remuneration is tied to the size of the job being performed and an indicative number of hours worked. As noted in the 2013 determination, adjustments to remuneration that flowed from the Authority’s 2013 review have not been fully implemented due to significant additional costs to ratepayers that a full implementation would have entailed.
 
 Remuneration increases reflect the movement in remuneration in other public sector positions determined by the Authority, which are in turn influenced by public sector wage movements more generally. Remuneration for members of the governing body is increased in the region of 3.3% whilst remuneration for local board members is increased in the region of 2.9%. These rates reflect the larger remuneration movements at higher levels of the public sector and more generally.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 8 May 2014.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Local Government Elected Members (2014/15) (Auckland Council and Local Boards) Determination 2014 that incorporates all the amendments to that determination as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Local Government Elected Members (2014/15) (Auckland Council and Local Boards) Determination 2014 (LI 2014/143): [clause 3](#DLM6088745)
