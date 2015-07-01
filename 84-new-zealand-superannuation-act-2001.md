@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2015-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 April 2015
+**Version as at:** 1 July 2015
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -240,11 +240,17 @@ This Act binds the Crown.
 
 No person is entitled to New Zealand superannuation unless the person—
 
-- (a) is ordinarily resident in New Zealand on the date of application for New Zealand superannuation; and
+- (a) is ordinarily resident in New Zealand on the date of application for New Zealand superannuation, unless [section 31(4)](#DLM114270) of this Act or [section 191(4)](../2014/56-veterans-support-act-2014.md#DLM5537707) of the Veterans’ Support Act 2014 applies; and
 - (b) has been both resident and present in New Zealand for a period or periods aggregating not less than 10 years since attaining the age of 20 years; and
 - (c) has also been both resident and present in New Zealand for a period or periods aggregating not less than 5 years since attaining the age of 50 years.
 
 1990 No 26 [s 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 8(a): replaced, on 1 July 2015, by [section 5](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222919) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+
+</details>
 
 <a id="DLM113990"></a>
 
@@ -832,7 +838,7 @@ A person is not entitled to be paid New Zealand superannuation under section 26 
 
 #### 31 Entitlement to be paid New Zealand superannuation in specified Pacific country
 
-(1) A person entitled to receive New Zealand superannuation is entitled to be paid the benefit in a specified Pacific country at a rate calculated under [section 32](#DLM114271) if subsection (2) or subsection (3) applies to the person.
+(1) A person entitled to receive New Zealand superannuation is entitled to be paid the benefit in a specified Pacific country at a rate calculated under [section 32](#DLM114271) if subsection (2) or subsection (3) or subsection (4) applies to the person.
 
 (2) This subsection applies to a person—
 
@@ -850,7 +856,30 @@ A person is not entitled to be paid New Zealand superannuation under section 26 
   - (ii) was being paid New Zealand superannuation while resident in the Cook Islands, Niue, or Tokelau immediately before 1 October 1999 under [section 17B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 as it was immediately before that date; and
 - (b) who is resident in a specified Pacific country when each payment of New Zealand superannuation is due to be made to him or her.
 
+(4) This subsection applies to a person—
+
+- (a) who, on or after the date this subsection comes into force, makes an application to be paid New Zealand superannuation in a specified Pacific country; and
+- (b) who is resident in the Cook Islands, Niue, or Tokelau on the date of the application; and
+- (c) who, before he or she left New Zealand to reside in one of the countries or in the territory specified in paragraph (b), met the residential qualifications for New Zealand superannuation set out in [section 8(b) and (c)](#DLM113989); and
+- (d) who is resident in a specified Pacific country when each payment of New Zealand superannuation is due to be paid to him or her.
+
+(5) If subsection (4) applies, an application to be paid New Zealand superannuation in a specified Pacific country must be made in addition to an application to be paid New Zealand superannuation under [section 11D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
+
+(6) The applications referred to in subsection (5) may be made together or separately, and may be made—
+
+- (a) before an applicant meets the age qualification for New Zealand superannuation in [section 7](#DLM113987), in anticipation of becoming entitled to be paid that benefit on reaching the qualifying age; or
+- (b) when or after the applicant meets the age qualification.
+
 1990 No 26 [s 17BA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 31(1): amended, on 1 July 2015, by [section 6(1)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222920) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+- Section 31(4): inserted, on 1 July 2015, by [section 6(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222920) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+- Section 31(5): inserted, on 1 July 2015, by [section 6(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222920) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+- Section 31(6): inserted, on 1 July 2015, by [section 6(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222920) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+
+</details>
 
 <a id="DLM114271"></a>
 
@@ -895,11 +924,23 @@ A person is not entitled to be paid New Zealand superannuation under section 26 
 
 #### 33 Commencement and termination of payments
 
-(1) The commencement date of payment of a benefit under [section 31](#DLM114270) is the first pay day after the date of the person’s departure from New Zealand.
+(1) The commencement date of payment of a benefit under [section 31](#DLM114270) is the first pay day after the date of the person’s departure from New Zealand, unless subsection (1A) applies.
+
+(1A) The commencement date of payment of a benefit to a person to whom [section 31(4)](#DLM114270) applies is the later of—
+
+- (a) the date that the person meets the age qualification for New Zealand superannuation in [section 7](#DLM113987); and
+- (b) the date that the application referred to in [section 31(4)](#DLM114270) is made.
 
 (2) When a person being paid a benefit under [section 31](#DLM114270) dies, the benefit terminates on a date to be determined by the chief executive, being a date not more than 4 weeks after the date of death.
 
 1990 No 26 [s 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1): replaced, on 1 July 2015, by [section 7(1)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222921) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+- Section 33(1A): inserted, on 1 July 2015, by [section 7(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222921) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+
+</details>
 
 <a id="DLM114277"></a>
 
@@ -2985,6 +3026,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61): [Part 2 subpart 1](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222917)
 
 Social Security Amendment Act 2015 (2015 No 41): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md)
 
