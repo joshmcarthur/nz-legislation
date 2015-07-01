@@ -9,9 +9,9 @@ assent: "1987-07-10"
 
 # Parental Leave and Employment Protection Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2015
+**Version as at:** 1 July 2015
 
 **Assent:** 10 July 1987
 
@@ -874,7 +874,7 @@ shall be entitled to extended leave in accordance with this Act.
 
 (1) Subject to the provisions of this Act, where an employee and that employee's spouse or partner are both entitled to extended leave pursuant to [section 23](#DLM120639) or [section 24](#DLM120642), the combined entitlements of that employee and that employee's spouse or partner to extended leave under this Act shall be a total period or periods not exceeding 52 weeks which shall be shared between them in accordance with subsection (2).
 
-(2) Subject to the provisions of this Act, the period or periods of extended leave provided by [section 26(1)](#DLM120649)shall be shared between an employee and that employee's spouse or partner in one of the following ways:
+(2) Subject to the provisions of this Act, the period or periods of extended leave provided by [section 26(1)](#DLM120649) shall be shared between an employee and that employee's spouse or partner in one of the following ways:
 
 - (a) by either the employee or the employee's spouse or partner taking the full period of extended leave, or any lesser period, in a continuous period not exceeding 52 weeks, and by the other of them not taking any period of maternity or extended leave under this Act:
 - (b) by both the employee and the employee's spouse or partner each taking 1 period of extended leave in such a manner that the total period formed by adding together the 2 periods of extended leave does not exceed 52 weeks, and by neither the employee nor the employee's spouse or partner taking any period of maternity leave under this Act:
@@ -1237,7 +1237,7 @@ Where an employee resumes service with the same employer at the end of a period 
 
 #### 44 Contributions to superannuation schemes
 
-Nothing in [section 43(b)(ii)](#DLM121003)shall—
+Nothing in [section 43(b)(ii)](#DLM121003) shall—
 
 - (a) entitle an employee to have any period counted as service for the purposes of a superannuation scheme if the employee is required to pay contributions in respect of that period and has not done so; or
 - (b) relieve an employee from any obligation under a superannuation scheme to pay contributions in respect of any period during which the employee is on parental leave or during which the employee is entitled, following parental leave, to preference in obtaining employment with the employee's employer.
@@ -2388,7 +2388,7 @@ A parental leave payment is payable—
 - (a) if the employee takes parental leave only from fixed term employment (within the meaning of [section 66](../2000/24-employment-relations-act-2000.md#DLM59161) of the Employment Relations Act 2000), in which case the payment stops on the date on which fixed term employment ends; or
 - (b) if the employee's spouse or partner succeeds to the parental leave payment entitlement under [section 72B](#DLM121778), in which case the payment to the employee stops on the date of succession.
 
-(4) This section is subject to [section 71EA](#DLM121565)(effect of transfer of entitlement to spouse or partner).
+(4) This section is subject to [section 71EA](#DLM121565) (effect of transfer of entitlement to spouse or partner).
 
 <details><summary>Amendment history</summary>
 
@@ -2442,14 +2442,14 @@ A parental leave payment is payable—
 
 (1) The rate of parental leave payment payable to any employee is the lesser of—
 
-- (a) $325 per week (or any adjusted amount set under [section 71N](#DLM121724) or any other amount set under [section 71O](#DLM121728)); and
+- (a) $516.85 per week (or any adjusted amount set under [section 71N](#DLM121724) or any other amount set under [section 71O](#DLM121728)); and
 - (b) the greater of—
   - (i) 100% of the employee's ordinary weekly pay before the commencement of the parental leave; and
   - (ii) 100% of the employee's average weekly earnings.
 
 (1A) The rate of parental leave payment payable to any self-employed person is the lesser of—
 
-- (a) $357.30 per week (or any adjusted amount set under [section 71N](#DLM121724) or any other amount set under [section 71O](#DLM121728)); and
+- (a) $516.85 per week (or any adjusted amount set under [section 71N](#DLM121724) or any other amount set under [section 71O](#DLM121728)); and
 - (b) the greater of—
   - (i) 100% of the self-employed person's average weekly earnings; and
   - (ii) the minimum amount of parental leave payment for a self-employed person set under [section 71OA](#DLM121731).
@@ -2461,13 +2461,13 @@ A parental leave payment is payable—
 <details><summary>Amendment history</summary>
 
 - Section 71M: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 71M(1)(a): $504.10 is the adjusted amount for the purposes of section 71M(1)(a), on 1 July 2014, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/174-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2014 (LI 2014/174).
+- Section 71M(1)(a): $516.85 is the adjusted amount for the purposes of section 71M(1)(a), on 1 July 2015, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/109-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015 (LI 2015/109).
 - Section 71M(1)(a): amended, on 1 July 2006, by [section 36(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71M(1)(b)(i): amended, on 1 July 2006, by [section 36(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71M(1)(b)(i): amended, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 - Section 71M(1A): inserted, on 1 July 2006, by [section 36(3)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71M(1A)(a): $504.10 is the adjusted amount for the purposes of section 71M(1A)(a), on 1 July 2014, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/174-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2014 (LI 2014/174).
-- Section 71M(1A)(b)(ii): $142.50 is the minimum amount of parental leave payment for a self-employed person for the purposes of section 71M(1A)(b)(ii), on 1 July 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/174-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2014 (LI 2014/174).
+- Section 71M(1A)(a): $516.85 is the adjusted amount for the purposes of section 71M(1A)(a), on 1 July 2015, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/109-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015 (LI 2015/109).
+- Section 71M(1A)(b)(ii): $147.50 is the minimum amount of parental leave payment for a self-employed person for the purposes of section 71M(1A)(b)(ii), on 1 July 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/109-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015 (LI 2015/109).
 - Section 71M(1B): inserted, on 1 July 2006, by [section 36(3)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71M(2): repealed, on 1 July 2006, by [section 36(4)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
@@ -2477,7 +2477,7 @@ A parental leave payment is payable—
 
 #### 71N Annual adjustment of maximum rates of parental leave payment
 
-(1) The rate of parental leave payment that applies under [section 71M(1)(a)](#DLM121714)and section 71M(1A)(a) must be adjusted, by Order in Council, as at 1 July each year by any percentage movement upwards in average ordinary time weekly earnings.
+(1) The rate of parental leave payment that applies under [section 71M(1)(a)](#DLM121714) and section 71M(1A)(a) must be adjusted, by Order in Council, as at 1 July each year by any percentage movement upwards in average ordinary time weekly earnings.
 
 (2) In this section, **average ordinary time weekly earnings** means average ordinary time weekly earnings (employees) as determined by the Quarterly Employment Survey published by Statistics New Zealand.
 
@@ -3303,7 +3303,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2014 (LI 2014/174): [regulations 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/174-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/174-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md)
+Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015 (LI 2015/109): [regulations 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/109-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/109-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md)
 
 [Parental Leave and Employment Protection Amendment Act 2014](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107703) (2014 No 27)
 
