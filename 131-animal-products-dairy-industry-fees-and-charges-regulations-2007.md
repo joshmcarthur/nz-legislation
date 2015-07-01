@@ -10,9 +10,9 @@ gazetted: "2007-05-31"
 
 # Animal Products (Dairy Industry Fees and Charges) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/131-animal-products-dairy-industry-fees-and-charges-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/131-animal-products-dairy-industry-fees-and-charges-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/131-animal-products-dairy-industry-fees-and-charges-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/131/en/2014-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/131-animal-products-dairy-industry-fees-and-charges-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/131-animal-products-dairy-industry-fees-and-charges-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/131-animal-products-dairy-industry-fees-and-charges-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/131/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2014
+**Version as at:** 1 July 2015
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Animal Products (Dairy Industry Fees and Charges) Regulations 2007: revoked, on 1 July 2015, by [regulation 17](../2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md#DLM6444702) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Regulations 2015 (LI 2015/95).
+
+</details>
 
 Pursuant to [section 166](../../../act/public/1999/93-animal-products-act-1999.md#DLM36129) of the Animal Products Act 1999, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -242,6 +248,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Animal Products (Dairy Industry Fees, Charges, and Levies) Regulations 2015 (LI 2015/95): [regulation 17](../2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md#DLM6444702)
 
 [Animal Products (Dairy Industry Fees and Charges) Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/206-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2014.md) (LI 2014/206)
 
