@@ -10,9 +10,9 @@ gazetted: "2004-06-03"
 
 # New Zealand Teachers Council (Conduct) Rules 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/143/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/143/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 July 2015
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -448,19 +448,21 @@ When a matter is referred to the Disciplinary Tribunal,—
 
 (3) Hearings of a panel of the Tribunal must be conducted by at least 3 members of the Tribunal, of whom—
 
-- (a) at least 1 must be a member of the Teachers Council; and
+- (a) *\[Revoked\]*
 - (b) at least 1 must be the chairperson, or an alternative chairperson, of the Tribunal; and
 - (c) the majority must, as required by [section 139AQ(3C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, be registered teachers.
 
 (4) Every hearing (whether allocated to the Tribunal or to a panel of the Tribunal) must be presided over by the chairperson, or an alternative chairperson, of the Tribunal.
 
-(5) At least 1 of the members conducting a hearing must be a member of the Teachers Council.
+(5) *\[Revoked\]*
 
 (6) The temporary absence from a hearing of any member who is conducting the hearing does not affect the validity of the hearing, but all members must be present during the deliberations.
 
 <details><summary>Amendment history</summary>
 
 - Rule 24: substituted, on 1 November 2007, by [rule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
+- Rule 24(3)(a): revoked, on 1 July 2015, by rule 4(i) of the New Zealand Teachers Council (Conduct) Amendment Rules 2015 (*Gazette* 2015-gs2775).
+- Rule 24(5): revoked, on 1 July 2015, by rule 4(ii) of the New Zealand Teachers Council (Conduct) Amendment Rules 2015 (*Gazette* 2015-gs2775).
 
 </details>
 
@@ -905,6 +907,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+New Zealand Teachers Council (Conduct) Amendment Rules 2015 (*Gazette* 2015-gs2775)
 
 New Zealand Teachers Council (Conduct) Amendment Rules 2014 (*Gazette* 2014, p 977)
 
