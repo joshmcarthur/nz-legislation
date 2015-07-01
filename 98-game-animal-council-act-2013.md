@@ -9,11 +9,19 @@ assent: "2013-11-27"
 
 # Game Animal Council Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/98-game-animal-council-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/98-game-animal-council-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/98-game-animal-council-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/98/en/2013-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/98-game-animal-council-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/98-game-animal-council-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/98-game-animal-council-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/98/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2015
 
 **Assent:** 27 November 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Department of Conservation.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -603,7 +611,13 @@ Compliance with codes of practice made by regulations under this Act is a condit
 
 (1) A person commits an offence if the person exports, or attempts to export, a game trophy without paying the prescribed game trophy levy.
 
-(2) A person who commits an offence against this section is liable on summary conviction to a fine not exceeding $5,000.
+(2) A person who commits an offence against this section is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(2): amended, on 1 July 2015, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md) of the Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104).
+
+</details>
 
 <a id="DLM4105093"></a>
 
@@ -616,9 +630,16 @@ Compliance with codes of practice made by regulations under this Act is a condit
 
 (2) A person commits an offence who hunts or kills any game animal that is part of a herd of special interest without complying with a condition specified under [section 18(1)(d)](#DLM4105080).
 
-(3) A person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $5,000.
+(3) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $5,000.
 
-(4) A person who commits an offence against subsection (2) is liable on summary conviction to a fine not exceeding $2,500.
+(4) A person who commits an offence against subsection (2) is liable on conviction to a fine not exceeding $2,500.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(3): amended, on 1 July 2015, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md) of the Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104).
+- Section 30(4): amended, on 1 July 2015, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md) of the Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104).
+
+</details>
 
 <a id="DLM4105094"></a>
 
@@ -626,7 +647,13 @@ Compliance with codes of practice made by regulations under this Act is a condit
 
 (1) A person commits an offence who, without the Minister's written authority, captures, conveys, or has in his or her possession any live game animal that is part of a herd of special interest.
 
-(2) A person who commits an offence against this section is liable on summary conviction to a fine not exceeding $5,000.
+(2) A person who commits an offence against this section is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(2): amended, on 1 July 2015, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md) of the Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104).
+
+</details>
 
 <a id="DLM4105095"></a>
 
@@ -634,7 +661,13 @@ Compliance with codes of practice made by regulations under this Act is a condit
 
 (1) A person commits an offence who, without the Minister's written authority, liberates any game animal that is part of a herd of special interest or allows any game animal that is part of a herd of special interest to escape.
 
-(2) A person who commits an offence against this section is liable on summary conviction to a fine not exceeding $50,000.
+(2) A person who commits an offence against this section is liable on conviction to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(2): amended, on 1 July 2015, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md) of the Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104).
+
+</details>
 
 <a id="DLM4105096"></a>
 
@@ -645,7 +678,13 @@ Compliance with codes of practice made by regulations under this Act is a condit
 - (a) is stopped by an enforcement officer or honorary enforcement officer who observes the person hunting or killing animals in a herd of special interest; and
 - (b) fails, within 5 working days, to produce an authorisation, a licence, or a permit issued for the purpose under this Act or any other Act after being requested to do so by an enforcement officer or honorary enforcement officer.
 
-(2) A person who commits an offence against this section is liable on summary conviction to a fine not exceeding $2,500.
+(2) A person who commits an offence against this section is liable on conviction to a fine not exceeding $2,500.
+
+<details><summary>Amendment history</summary>
+
+- Section 33(2): amended, on 1 July 2015, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md) of the Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104).
+
+</details>
 
 <a id="DLM4105097"></a>
 
@@ -928,8 +967,6 @@ In exercising a power under [clause 5](#DLM4105510), [6](#DLM4105511), [7](#DLM4
 
 > - (ca) any game animal in accordance with the provisions of the Game Animal Council Act 2013; or
 
-.
-
 <a id="DLM4731901"></a>
 
 #### [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) (1993 No 95)
@@ -976,18 +1013,20 @@ Definition of **wild animal** in [section 2(1)](../1977/111-wild-animal-control-
 
 > - (d) does not include an animal that is part of a herd designated to be a herd of special interest under section 16 of the Game Animal Council Act 2013
 
-.
+**Reprints notes**
 
-**Legislative history**
+### 1 General
 
-2011-10-18 Introduction (Bill 347–1)
+This is a reprint of the Game Animal Council Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2012-03-01 First reading and referral to Local Government and Environment Committee
+### 2 Legal status
 
-2012-12-13 Reported from Local Government and Environment Committee
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2013-11-19 Second reading, committee of the whole House, third reading
+### 3 Editorial and format changes
 
-2013-11-27 Royal assent
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-This Act is administered by the Department of Conservation.
+### 4 Amendments incorporated in this reprint
+
+Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md)
