@@ -10,9 +10,9 @@ gazetted: "2012-06-07"
 
 # National Animal Identification and Tracing (Obligations and Exemptions) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/116/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/116/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 July 2015
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -22,9 +22,9 @@ At Wellington this 5th day of June 2012
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -352,7 +352,7 @@ A person who administers an animal identification system approved under [section
 - (b) is moved to a Ministry-supervised pre-export isolation facility; and
 - (c) is moved from the facility to a port for export from New Zealand.
 
-(2) The PICA for the animal is exempt from the obligations in [sections 26](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430335) and [29](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430340) to 32.
+(2) The PICA for the animal is exempt from the obligations in [sections 26](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430335) and [29 to 32](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430340).
 
 ### Sections 26 and 29 to 31
 
@@ -395,7 +395,7 @@ The PICA for a calf is exempt from the obligations in [sections 30](../../../act
 
 - (a) the PICA determine whether the animal is fitted with a former device, which means a device that—
   - (i) was fitted before the period of the exemption started; and
-  - (ii) enables section 71 to apply to the animal to which it is fitted; and
+  - (ii) enables [section 71](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430567) to apply to the animal to which it is fitted; and
 - (b) whether or not the animal is fitted with a former device, the PICA decide whether it is practicable to fit a NAIT device to the animal; and
 - (c) if it is not practicable to fit a NAIT device to the animal,—
   - (i) an owner of the animal pay any levy set under the Act on the owner of a NAIT animal that is not fitted with a NAIT device:
@@ -423,6 +423,8 @@ The PICA for a calf is exempt from the obligations in [sections 30](../../../act
 **Exemption**
 
 (2) A PICA is exempt from the obligations in [section 30](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430343) if the PICA decides that it is impracticable to fit a NAIT device to the animal.
+
+(2A) It is a condition of the exemption that, during the period of the exemption, an owner of the animal pay any levy set under the Act on the owner of a NAIT animal that is not fitted with a NAIT device.
 
 **Animal movements to which regulation applies**
 
@@ -483,6 +485,7 @@ The PICA for a calf is exempt from the obligations in [sections 30](../../../act
 
 <details><summary>Amendment history</summary>
 
+- Regulation 17(2A): inserted, on 1 July 2015, by [regulation 4](../2015/131-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM6487679) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2015 (LI 2015/131).
 - Regulation 17(3)(b): replaced, on 10 January 2013, by [regulation 7(1)](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923811) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
 - Regulation 17(5)(c): replaced, on 10 January 2013, by [regulation 7(2)](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923811) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
 - Regulation 17(8)(c): replaced, on 10 January 2013, by [regulation 7(3)](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923811) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
@@ -640,66 +643,40 @@ The point of origin PICA and the destination PICA for a NAIT animal moved betwee
 
 #### 27 Offences and penalties
 
-(1) A person or organisation commits an offence if the person or organisation contravenes or fails to comply with any of [regulations 5](#DLM4479836), [6(2) and (3)](#DLM4479837), [7](#DLM4479838), [8](#DLM4479839), [9](#DLM4479840), [10](#DLM4479841), [11](#DLM4479842), [16(3) and (4)](#DLM4479852), [17(4), (6), (7), and (9)](#DLM4479853), [18(2)](#DLM4479854), [21(3), (6), and (7)](#DLM4479858), [25(2)](#DLM4479863), and [26](#DLM4973916).
+(1) A person or organisation commits an offence if the person or organisation contravenes or fails to comply with any of [regulations 5](#DLM4479836), [6(2) and (3)](#DLM4479837), [7](#DLM4479838), [8](#DLM4479839), [9](#DLM4479840), [10](#DLM4479841), [11](#DLM4479842), [16(3) and (4)](#DLM4479852), [17(2A), (4), (6), (7), and (9)](#DLM4479853), [18(2)](#DLM4479854), [21(3), (6), and (7)](#DLM4479858), [25(2)](#DLM4479863), and [26](#DLM4973916).
 
 (2) A person or organisation that commits an offence against this regulation is liable on conviction to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 27: inserted, on 10 January 2013, by [regulation 8](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923812) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
+- Regulation 27(1): amended, on 1 July 2015, by [regulation 5](../2015/131-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM6487680) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2015 (LI 2015/131).
 
 </details>
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 7 June 2012.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the National Animal Identification and Tracing (Obligations and Exemptions) Regulations 2012. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the National Animal Identification and Tracing (Obligations and Exemptions) Regulations 2012 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2015](../2015/131-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM6487671) (LI 2015/131)
 
 [National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2013](../2013/204-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM5202605) (SR 2013/204)
 
