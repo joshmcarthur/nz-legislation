@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2015-06-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 June 2015
+**Version as at:** 1 July 2015
 
 **Assent:** 4 June 1996
 
@@ -2641,6 +2641,12 @@ This order deemed expired on close of 31 December 2015 unless confirmed prior to
 
 This order deemed expired on close of 31 December 2015 unless confirmed prior to that date.
 
+2017-01-01
+
+[Customs Import Prohibition (Trout) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/241-customs-import-prohibition-trout-order-2015.md)
+
+This order expires on the close of 31 December 2016 except so far as it is expressly confirmed by Act of Parliament passed before the end of 2016.
+
 <details><summary>Amendment history</summary>
 
 - Section 54(1)(aa): substituted, on 22 February 2005, by [section 40](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333749) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
@@ -2659,6 +2665,10 @@ This order deemed expired on close of 31 December 2015 unless confirmed prior to
 (3) Where an Order in Council made under [section 54](#DLM378460) would otherwise expire under subsection (1), the Governor-General may from time to time, by Order in Council, extend for a further period of 3 years or such lesser period as may be specified, the period for which that Order in Council shall be in force.
 
 (4) For the purposes of subsections (1) to (3), but not for any other purposes, the Orders in Council referred to in [section 54(8)](#DLM378460) shall be deemed to have been made on the date that this Act comes into force.
+
+2018-11-08
+
+[Customs Import Prohibition (Trout) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/241-customs-import-prohibition-trout-order-2015.md)
 
 <a id="DLM378465"></a>
 
@@ -3601,30 +3611,13 @@ where—
 
 #### 79AC Rates of duties on motor spirits increased by 3 cents on 1 July in 2013, 2014, and 2015
 
-(1) In accordance with [section 76G(1)](#DLM2676028), this section amends the Excise and Excise-equivalent Duties Table.
-
-(2) A rate in that Table is amended by this section only if the rate is one that is—
-
-- (a) a rate of excise duty or excise-equivalent duty on motor spirits (as defined in subsection (4)); and
-- (b) a rate of that kind expressed either as a rate “per l” or as a rate “per l ms”; and
-- (c) not a component of a rate of that kind that is a component expressed as plus a stated amount “per g of Pb”; and
-- (d) in force immediately before 1 July in 2013, 2014, or 2015.
-
-(3) The rate is on that date replaced with a new rate calculated by adding to the rate the amount of 3 cents.
-
-(4) **Motor spirits**, in this section, means any 1 or more fuels that are, or that contain, motor spirit.
-
-2015-07-01
-
-[Customs and Excise Act 1996](#DLM377336)
-
-Section 79AC is repealed on 1 July 2015 (but without affecting any amendments it makes before or on that date).
-
 <details><summary>Amendment history</summary>
 
-- Section 79AC: inserted, on 1 July 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/24-customs-and-excise-budget-measuresmotor-spirits-amendment-act-2013.md) of the Customs and Excise (Budget Measures—Motor Spirits) Amendment Act 2013 (2013 No 24).
+- Section 79AC: repealed, on 1 July 2015, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/24-customs-and-excise-budget-measuresmotor-spirits-amendment-act-2013.md) of the Customs and Excise (Budget Measures—Motor Spirits) Amendment Act 2013 (2013 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM378643"></a>
 
