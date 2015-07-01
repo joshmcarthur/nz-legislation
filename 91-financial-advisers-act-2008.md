@@ -9,9 +9,9 @@ assent: "2008-09-27"
 
 # Financial Advisers Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 July 2015
 
 **Assent:** 27 September 2008
 
@@ -204,8 +204,6 @@ In this Act, unless the context otherwise requires,—
 - (k) any other product specified by the regulations; or
 - (l) a renewal or variation of the terms or conditions of any existing category 2 product
 
-**chartered accountant** has the same meaning as in [section 2](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391369) of the New Zealand Institute of Chartered Accountants Act 1996
-
 **class of financial products** means a group of financial products with similar characteristics
 
 **class service** has the meaning set out in [section 15(3)](#DLM1584651)
@@ -375,6 +373,8 @@ In this Act, unless the context otherwise requires,—
 - (a) the partner entities that are part of a QFE and the associated entities of that QFE, if any; or
 - (b) in the case of a QFE that does not come within paragraph (a), that QFE and its associated entities
 
+**qualified statutory accountant** has the same meaning as in [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
 **real estate agent** means a person who is a licensee under the [Real Estate Agents Act 2008](66-real-estate-agents-act-2008.md#DLM1151900)
 
 **record** includes—
@@ -460,7 +460,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **category 1 product**: replaced, on 1 December 2014, by [section 12(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **category 2 product**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **category 2 product** paragraph (ja): inserted, on 1 December 2014, by [section 12(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5 **chartered accountant**: amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 5 **chartered accountant**: repealed, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 5 **class of financial products**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **class service**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **client**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
@@ -515,6 +515,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **QFE** or **qualifying financial entity**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **QFE adviser**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **QFE group**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 **qualified statutory accountant**: inserted, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 5 **registered**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **registered exchange**: repealed, on 1 December 2014, by [section 12(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **registered legal executive**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
@@ -903,7 +904,7 @@ This Act binds the Crown.
 - (a) a teacher, lecturer, journalist, or State services employee providing a relevant service in the course of that occupation:
 - (b) a Minister of the Crown providing a relevant service in the course of his or her duties as a Minister of the Crown:
 - (c) a member of Parliament providing a relevant service in the course of his or her duties as a member of Parliament:
-- (d) a lawyer, incorporated law firm, conveyancing practitioner, chartered accountant, tax agent, real estate agent, registered legal executive, registered valuer, or any other exempted class of service provider (as specified in the regulations) providing a relevant service in the ordinary course of business of that kind:
+- (d) a lawyer, incorporated law firm, conveyancing practitioner, qualified statutory accountant, tax agent, real estate agent, registered legal executive, registered valuer, or any other exempted class of service provider (as specified in the regulations) providing a relevant service in the ordinary course of business of that kind:
 
 **Crown-related organisations and other statutory officers and organisations**
 
@@ -955,6 +956,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 14: substituted, on 1 July 2010, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 14(1)(d): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 14(1)(ka): inserted, on 1 December 2014, by [section 18(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561207) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 14(1)(m): replaced, on 1 December 2014, by [section 18(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561207) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 14(1)(n): repealed, on 1 December 2014, by [section 18(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561207) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -2887,7 +2889,7 @@ Corporations Act 2001 s 766E(1) (Aust)
 
 (1) None of the following is a broking service for the purposes of this Act:
 
-- (a) a lawyer, incorporated law firm, conveyancing practitioner, chartered accountant, tax agent, real estate agent, registered legal executive, or other exempted class of service provider (as specified in the regulations) providing a relevant service in the ordinary course of business of that kind:
+- (a) a lawyer, incorporated law firm, conveyancing practitioner, qualified statutory accountant, tax agent, real estate agent, registered legal executive, or other exempted class of service provider (as specified in the regulations) providing a relevant service in the ordinary course of business of that kind:
 - (b) a statutory officer, a Crown organisation (other than Public Trust), or the Reserve Bank of New Zealand—
   - (i) discharging any duties or exercising any powers of the statutory officer, the Crown organisation, or the Reserve Bank of New Zealand under any enactment; or
   - (ii) doing anything that is incidental to the discharge of the functions of the statutory officer, the Crown organisation, or the Reserve Bank of New Zealand under any enactment:
@@ -2903,6 +2905,7 @@ Corporations Act 2001 s 766E(1) (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 77C: inserted, on 1 July 2010, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 77C(1)(a): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 77C(1)(d): replaced, on 1 December 2014, by [section 36](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561249) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
@@ -5249,8 +5252,8 @@ On an appeal under this Part, the District Court may order any party to the appe
 - (a) make copies of the proposed standard conditions available for inspection during working hours for a reasonable period, free of charge; and
 - (b) state where copies of the proposed standard conditions are available for purchase; and
 - (c) make copies of the proposed standard conditions available on an Internet site maintained by or on behalf of the FMA; and
-- (d) give notice in the *Gazette* stating—
-  - (i) how the proposed standard conditions can be inspected, purchased, or accessed on the Internet site address; and
+- (d) give notice in the *Gazette*—
+  - (i) stating how the proposed standard conditions can be inspected, purchased, or accessed on the Internet site address; and
   - (ii) specifying a period within which any person may make a written submission to the FMA on the proposed standard conditions and, if applicable, on the date on which the standard condition is to be incorporated.
 
 (2) If the FMA proposes that any standard condition should be incorporated on a specified date, the notice given under subsection (1)(d) must also state why the FMA considers that the standard condition should apply to current authorisations of financial advisers or to current grants of QFE status ahead of the renewal of those authorisations or grants.
@@ -5882,6 +5885,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
 Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34): [section 47](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109874)
 
