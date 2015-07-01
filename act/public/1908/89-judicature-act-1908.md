@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2015-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2015
+**Version as at:** 1 July 2015
 
 **Assent:** 4 August 1908
 
@@ -4075,7 +4075,8 @@ to **file**, in relation to any document, means to lodge the document in the for
 **working day** means any day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
-- (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
+- (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year; and
+- (c) if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday.
 
 (2) A word or an expression in a rule or form in these rules not defined in these rules but defined in an enactment dealing with the subject matter of that rule or form, unless the context otherwise requires, has the meaning given to it by that enactment.
 
@@ -4093,6 +4094,8 @@ to **file**, in relation to any document, means to lodge the document in the for
 
 - Schedule 2 rule 1.3(1) **address for service**: amended, on 11 October 2013, by [rule 4](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5501493) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 - Schedule 2 rule 1.3(1) **case management conference**: amended, on 4 February 2013, by [rule 4](../../../secondary-legislation/pco-drafted/2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894884) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Schedule 2 rule 1.3(1) **working day** paragraph (b): amended, on 1 July 2015, by [rule 4(1)](../../../secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md#DLM6467607) of the High Court Amendment Rules 2015 (LI 2015/102).
+- Schedule 2 rule 1.3(1) **working day** paragraph (c): inserted, on 1 July 2015, by [rule 4(2)](../../../secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md#DLM6467607) of the High Court Amendment Rules 2015 (LI 2015/102).
 
 </details>
 
@@ -7187,7 +7190,7 @@ A document may be served at an address for service by leaving the document at th
 (1) When a document is served on a party or person in accordance with [rule 6.1(1)(d)(i) or (ii)](#DLM1818814), that document must,—
 
 - (a) if posted to a post office box address, be treated as served on the earlier of—
-  - (i) the third working day after the day on which it was posted; or
+  - (i) the fifth working day after the day on which it was posted; or
   - (ii) the day on which it was received; and
 - (b) if left at a document exchange, be treated as served on the earlier of—
   - (i) the second working day after the day on which it was left; or
@@ -7218,7 +7221,7 @@ A document may be served at an address for service by leaving the document at th
 
 (7) Despite subclause (1), when a document is served in accordance with [rule 6.1(1)(d)(i) or (ii) or (e)](#DLM1818814), it is to be treated as served on the earlier of—
 
-- (a) the sixth working day after the day on which it was posted; and
+- (a) the eighth working day after the day on which it was posted; and
 - (b) the day on which it was received.
 
 (8) Subclause (9) applies to a document that is—
@@ -7237,9 +7240,11 @@ A document may be served at an address for service by leaving the document at th
 <details><summary>Amendment history</summary>
 
 - Schedule 2 rule 6.6(1): amended, on 11 November 2013, by [rule 9](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618672) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Schedule 2 rule 6.6(1)(a)(i): amended, on 1 July 2015, by [rule 5(1)](../../../secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md#DLM6467610) of the High Court Amendment Rules 2015 (LI 2015/102).
 - Schedule 2 rule 6.6(2): amended, on 11 October 2013, by [rule 13(2)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502011) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 - Schedule 2 rule 6.6(6): inserted, on 11 October 2013, by [rule 13(3)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502011) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 - Schedule 2 rule 6.6(7): inserted, on 11 October 2013, by [rule 13(3)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502011) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 6.6(7)(a): amended, on 1 July 2015, by [rule 5(2)](../../../secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md#DLM6467610) of the High Court Amendment Rules 2015 (LI 2015/102).
 - Schedule 2 rule 6.6(8): inserted, on 11 October 2013, by [rule 13(3)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502011) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 - Schedule 2 rule 6.6(9): inserted, on 11 October 2013, by [rule 13(3)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502011) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 - Schedule 2 rule 6.6(10): inserted, on 11 October 2013, by [rule 13(3)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502011) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
@@ -7891,6 +7896,8 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 (8) A separate memorandum referred to in subclause (5) may be combined with any separate memorandum filed in relation to discovery under [rule 8.11](#DLM1818965).
 
+(9) Any memorandum under this subpart may be filed by fax or email transmission.
+
 1908 No 89 Schedule 2 r 7.3 prior to 1 February 2013
 
 <details><summary>Amendment history</summary>
@@ -7899,6 +7906,7 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 - Schedule 2 rule 7.3(4): amended, on 1 July 2013, by [rule 4(1)](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192051) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
 - Schedule 2 rule 7.3(5): amended, on 1 July 2013, by [rule 4(2)](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192051) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
 - Schedule 2 rule 7.3(5): amended, on 1 July 2013, by [rule 4(3)](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192051) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+- Schedule 2 rule 7.3(9): inserted, on 1 July 2015, by [rule 6](../../../secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md#DLM6467611) of the High Court Amendment Rules 2015 (LI 2015/102).
 
 </details>
 
@@ -7914,11 +7922,14 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 - (b) will include or adapt the [Schedule 5](#DLM1817949) matters; and
 - (c) may prescribe steps to be taken in preparation for the conference.
 
+(3) The parties must either file a joint memorandum addressing the [Schedule 5](#DLM1817949) matters no later than 10 working days before the conference, or file separate memoranda addressing those matters in accordance with [rule 7.3(5)](#DLM1818860), and [rule 7.3(6) to (8)](#DLM1818860) applies accordingly, with any necessary modifications.
+
 1908 No 89 Schedule 2 r 7.3 prior to 1 February 2013
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 rule 7.4: replaced, on 4 February 2013, by [rule 10](../../../secondary-legislation/pco-drafted/2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894893) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Schedule 2 rule 7.4(3): inserted, on 1 July 2015, by [rule 7](../../../secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md#DLM6467612) of the High Court Amendment Rules 2015 (LI 2015/102).
 
 </details>
 
@@ -11273,7 +11284,7 @@ Every statement that, in accordance with [section 156](../2006/69-evidence-act-2
 
 (1A) If a document relating to the application is served on the applicant by post in accordance with subclause (1)(a), it is to be treated as having been served on the earlier of—
 
-- (a) the sixth working day after the day on which it was posted; and
+- (a) the eighth working day after the day on which it was posted; and
 - (b) the day on which it was received.
 
 (2) If a document relating to the application is served on the applicant by fax, the document must, subject to subclauses (3) and (4), be treated as having been served on the day on which it was sent.
@@ -11288,6 +11299,7 @@ Every statement that, in accordance with [section 156](../2006/69-evidence-act-2
 
 - Schedule 2 rule 9.63(1)(a): amended, on 11 October 2013, by [rule 19(1)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502049) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 - Schedule 2 rule 9.63(1A): inserted, on 11 October 2013, by [rule 19(2)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502049) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 9.63(1A)(a): amended, on 1 July 2015, by [rule 8](../../../secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md#DLM6467613) of the High Court Amendment Rules 2015 (LI 2015/102).
 
 </details>
 
@@ -13257,6 +13269,7 @@ The plaintiff may proceed against any 1 or more defendants under [rule 15.7](#DL
 (5) For the purpose of this rule and [rule 15.9](#DLM1819270), **liquidated demand** means a sum that—
 
 - (a) has been quantified in, or can be precisely calculated on the basis of, a contract relied on by the plaintiff; or
+- (ab) is quantified in, or can be precisely calculated on the basis of, or by reference to, an enactment relied on by the plaintiff; or
 - (b) has been determined by agreement, mediation, arbitration, or previous litigation between the same parties; or
 - (c) is a reasonable price for goods supplied or services rendered (when no contract quantifies the price).
 
@@ -13265,6 +13278,7 @@ The plaintiff may proceed against any 1 or more defendants under [rule 15.7](#DL
 <details><summary>Amendment history</summary>
 
 - Schedule 2 rule 15.7: replaced, on 4 February 2013, by [rule 21](../../../secondary-legislation/pco-drafted/2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895542) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Schedule 2 rule 15.7(5)(ab): inserted, on 1 July 2015, by [rule 9](../../../secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md#DLM6467614) of the High Court Amendment Rules 2015 (LI 2015/102).
 
 </details>
 
@@ -13624,9 +13638,15 @@ The court may, on the application of any party, before, at, or after the trial o
 - (b) an accountant; or
 - (c) the Registrar and an accountant.
 
-(2) Unless otherwise ordered, an accountant who takes an account must be a chartered accountant in public practice who is a member of the New Zealand Institute of Chartered Accountants.
+(2) Unless otherwise ordered, an accountant who takes an account must be a qualified statutory accountant (within the meaning of [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013).
 
 1908 No 89 Schedule 2 r 388
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 16.6(2): amended, on 1 July 2015, by [rule 10](../../../secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md#DLM6467615) of the High Court Amendment Rules 2015 (LI 2015/102).
+
+</details>
 
 <a id="DLM1819303"></a>
 
@@ -14451,13 +14471,19 @@ In this subpart, unless the context otherwise requires,—
 - (b) by leaving it at the employer’s place of residence or business; or
 - (c) by sending it by post, addressed to the employer at the employer’s place of residence or business.
 
-(2) In the absence of proof to the contrary, any order served by post is deemed to have been served on the fourth working day after the day on which it was posted.
+(2) In the absence of proof to the contrary, any order served by post is deemed to have been served on the sixth working day after the day on which it was posted.
 
 (3) To prove service it is sufficient to prove that the letter was properly addressed and posted.
 
 (4) Every attachment order takes effect when a copy of the order is served on the employer in accordance with this rule.
 
 1947 No 16 [s 84H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 17.34(2): amended, on 1 July 2015, by [rule 11](../../../secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md#DLM6467616) of the High Court Amendment Rules 2015 (LI 2015/102).
+
+</details>
 
 <a id="DLM1819395"></a>
 
@@ -15675,7 +15701,7 @@ Applications to the court under the following enactments must be made by origina
 - (w) [section 47E](../2002/34-terrorism-suppression-act-2002.md#DLM153309) of the Terrorism Suppression Act 2002:
 - (x) [section 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956:
 - (xa) [section 14](../2007/36-wills-act-2007.md#DLM413522) or [31](../2007/36-wills-act-2007.md#DLM413543) of the Wills Act 2007:
-- (y) [rule 7.81](#DLM1818951), [9.60](#DLM1819087), [24.11](#DLM1819707), [24.56](#DLM1819764), [28.4](#DLM1819965), or [32.2](#DLM1820061) of these rules:
+- (y) [rule 7.81](#DLM1818951), [9.60](#DLM1819087), [24.11](#DLM1819707), [24.35](#DLM1819735), [24.44](#DLM1819747), [24.56](#DLM1819764), [28.4](#DLM1819965), or [32.2](#DLM1820061) of these rules:
 - (z) any repealed enactment if—
   - (i) the application under that enactment could have been made by originating application immediately before the commencement of these rules; and
   - (ii) the enactment continues to apply to the applicant:
@@ -15690,6 +15716,7 @@ Applications to the court under the following enactments must be made by origina
 - Schedule 2 rule 19.2(p): amended, on 13 September 2014, by [rule 7](../../../secondary-legislation/pco-drafted/2014/127-high-court-amendment-rules-2014.md#DLM6039901) of the High Court Amendment Rules 2014 (LI 2014/127).
 - Schedule 2 rule 19.2(r): replaced, on 1 December 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/313-high-court-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md#DLM2439513) of the High Court (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009 (SR 2009/313).
 - Schedule 2 rule 19.2(xa): inserted, on 1 January 2015, by [rule 8](../../../secondary-legislation/pco-drafted/2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312320) of the High Court Amendment Rules (No 2) 2014 (LI 2014/348).
+- Schedule 2 rule 19.2(y): amended, on 1 July 2015, by [rule 12](../../../secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md#DLM6467617) of the High Court Amendment Rules 2015 (LI 2015/102).
 - Schedule 2 rule 19.2(za): inserted, on 20 June 2011, by [rule 20](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329045) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
 </details>
@@ -18055,31 +18082,49 @@ If a composition is approved by the court, the Official Assignee must account to
 
 #### 24.37 Service, etc, of notice of application for discharge
 
-At least 15 working days before the hearing date, the bankrupt must—
+At least 20 working days before the hearing date, the bankrupt must—
 
 - (a) serve on the Official Assignee, and every creditor whose debt has been proved, notice of application for discharge under [section 294](../2006/55-insolvency-act-2006.md#DLM387525) of the Act; and
 - (b) cause notice of the application and the hearing date to be advertised.
 
 1908 No 89 Schedule 2 r 855
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 24.37: amended, on 1 July 2015, by [rule 13](../../../secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md#DLM6467618) of the High Court Amendment Rules 2015 (LI 2015/102).
+
+</details>
+
 <a id="DLM1819739"></a>
 
 #### 24.38 Report of Official Assignee
 
-At least 5 working days before the hearing date, the Official Assignee must—
+At least 10 working days before the hearing date, the Official Assignee must—
 
 - (a) lodge in the court a copy of the Official Assignee’s report under [section 296](../2006/55-insolvency-act-2006.md#DLM387528) of the Act; and
 - (b) serve a copy of the report on the bankrupt and all creditors known to the Official Assignee.
 
 1908 No 89 Schedule 2 r 856
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 24.38: amended, on 1 July 2015, by [rule 14](../../../secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md#DLM6467619) of the High Court Amendment Rules 2015 (LI 2015/102).
+
+</details>
+
 <a id="DLM1819740"></a>
 
 #### 24.39 Opposition by creditor to discharge
 
-A creditor who intends to oppose the discharge of a bankrupt on grounds other than those specified in the Official Assignee’s report must file and serve on the Official Assignee and the bankrupt a notice of the creditor’s intended opposition and the grounds of opposition by 1 pm on the day before the hearing.
+A creditor who intends to oppose the discharge of a bankrupt on grounds other than those specified in the Official Assignee’s report must file and serve on the Official Assignee and the bankrupt a notice of the creditor’s intended opposition and the grounds of opposition not less than 5 working days before the hearing.
 
 1908 No 89 Schedule 2 r 857
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 24.39: amended, on 1 July 2015, by [rule 15](../../../secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md#DLM6467620) of the High Court Amendment Rules 2015 (LI 2015/102).
+
+</details>
 
 <a id="DLM1819741"></a>
 
@@ -20610,7 +20655,7 @@ An application under [rule 27.37](#DLM1819946) must be supported by an affidavit
 
 (1) This rule is subject to [rules 27.40](#DLM1819949) and [27.45](#DLM1819954).
 
-(2) The following documents, verified by an affidavit or affidavits of a solicitor or chartered accountant, must be filed in respect of an application under [rule 27.37](#DLM1819946):
+(2) The following documents, verified by an affidavit or affidavits of a solicitor or qualified statutory accountant (within the meaning of [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013), must be filed in respect of an application under [rule 27.37](#DLM1819946):
 
 - (a) a copy of the will or other instrument (if any) creating the trust:
 - (b) capital and income accounts of the trust or summarised statements of those accounts showing—
@@ -20621,17 +20666,29 @@ An application under [rule 27.37](#DLM1819946) must be supported by an affidavit
 
 1908 No 89 Schedule 2 r 669
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 27.39(2): amended, on 1 July 2015, by [rule 16](../../../secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md#DLM6467621) of the High Court Amendment Rules 2015 (LI 2015/102).
+
+</details>
+
 <a id="DLM1819949"></a>
 
 #### 27.40 Power to adopt previous accounts
 
 (1) Unless the court otherwise orders, the accounts of the trustees or summarised statements previously kept or made for the purposes of the trust may, subject to subclause (2), be adopted for the purposes of the application.
 
-(2) Any information required by [rules 27.38](#DLM1819947) and [27.39](#DLM1819948) and not contained in the accounts or summarised statements previously kept or made (including any information required in respect of administration by other trustees) must be supplied by supplementary accounts or summarised statements verified in each case by an affidavit of a chartered accountant or solicitor.
+(2) Any information required by [rules 27.38](#DLM1819947) and [27.39](#DLM1819948) and not contained in the accounts or summarised statements previously kept or made (including any information required in respect of administration by other trustees) must be supplied by supplementary accounts or summarised statements verified in each case by an affidavit of a qualified statutory accountant (within the meaning of [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 1993) or solicitor.
 
 (3) If any information and accounts or summarised statements required in support of the application have been supplied in support of any previous application to the court for a commission or percentage, [rules 27.38](#DLM1819947) and [27.39](#DLM1819948) are to be treated to that extent as having been complied with.
 
 1908 No 89 Schedule 2 r 670
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 27.40(2): amended, on 1 July 2015, by [rule 17](../../../secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md#DLM6467622) of the High Court Amendment Rules 2015 (LI 2015/102).
+
+</details>
 
 <a id="DLM1819950"></a>
 
@@ -23966,7 +24023,7 @@ Signature:
 ###### This document notifies you that—
 
 - (1) The party giving notice, \[*name of party giving notice*\], requires you to admit the facts set out in paragraph 4 of this notice. The admissions are for the purpose of this proceeding only.
-- (2) The requirement is made under [rule 8.14](#DLM4266208) of the High Court Rules.
+- (2) The requirement is made under [rule 8.47](#DLM4266215) of the High Court Rules.
 - (3) If you refuse or neglect to admit the facts within 5 working days after the day on which you are served with this notice, you will have to pay the costs of proving the facts, unless a Judge orders otherwise.
 - (4) The facts that you are required to admit are as follows: \[*specify facts party is required to admit, numbering them if more than 1.*\]
 
@@ -23979,6 +24036,12 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 36: amended, on 1 July 2015, by [rule 18](../../../secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md#DLM6467623) of the High Court Amendment Rules 2015 (LI 2015/102).
+
+</details>
 
 <a id="DLM1817647"></a>
 
@@ -24420,7 +24483,7 @@ I, \[*full name, place of residence, occupation*\], the liable party, state—
 
   |  |  |  |
   | --- | --- | --- |
-  | **Full name** | **Address** | **Amount**<br>**($)** |
+  | **Full name** | **Address** | **Amount** <br>**($)** |
 
 - (7) The persons to whom I paid mortgage payments (the amount set out in item (f) of paragraph 4) were as follows:
 
@@ -28935,17 +28998,18 @@ Deputy Registrar
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 2: replaced, on 14 June 2012, by [rule 4](../../../secondary-legislation/pco-drafted/2012/93-high-court-amendment-rules-2012.md#DLM4448207) of the High Court Amendment Rules 2012 (SR 2012/93).
+- Schedule 2 Schedule 2: replaced, on 1 July 2015, by [rule 19](../../../secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md#DLM6467624) of the High Court Amendment Rules 2015 (LI 2015/102).
 
 </details>
 
 **Note**: The following are the appropriate daily recovery rates for the categories of proceedings referred to in [rule 14.3](#DLM1819228).
 
-| **Category of proceedings (rule 14.3)** | **Appropriate daily recovery rate ($)** |
+|  |  |
 | --- | --- |
-| 1 | 1,320 |
-| 2 | 1,990 |
-| 3 | 2,940 |
+| **Category of proceedings (rule 14.3)** | **Appropriate daily recovery rate ($)** |
+| 1 | 1,480 |
+| 2 | 2,230 |
+| 3 | 3,300 |
 
 <a id="DLM1817936"></a>
 
@@ -29552,6 +29616,10 @@ In this schedule, unless the context otherwise requires,—
 
 </details>
 
+**Note:** The presiding Judge will expect the parties at the first case management conference to have—
+
+- (a) provided initial disclosure in accordance with [rule 8.4](#DLM1818958):
+- (b) carefully considered the pleadings and the principal documents disclosed with them.
 - (1) The date for filing the statement of defence.
 - (2) Any orders necessary relating to the production of the relevant records of the decision maker.
 - (3) Categorisation of the proceeding for the purposes of [rule 14.3](#DLM1819228).
@@ -29564,6 +29632,12 @@ In this schedule, unless the context otherwise requires,—
 - (10) Proposed date for filing and serving common bundle of documents.
 - (11) Proposed dates for filing and serving submissions.
 - (12) Any other matters relevant to the proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 10: amended, on 1 July 2015, by [rule 20](../../../secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md#DLM6467625) of the High Court Amendment Rules 2015 (LI 2015/102).
+
+</details>
 
 <a id="DLM160974"></a>
 
@@ -30199,6 +30273,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[High Court Amendment Rules 2015](../../../secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md#DLM6467600) (LI 2015/102)
 
 [High Court Amendment Rules (No 2) 2014](../../../secondary-legislation/pco-drafted/2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312328) (LI 2014/348)
 
