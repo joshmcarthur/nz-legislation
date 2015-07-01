@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Retirement Villages Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 July 2015
 
 **Assent:** 30 October 2003
 
@@ -371,7 +371,7 @@ Registration of a retirement village does not imply approval by the Registrar or
 
 #### 13 Annual return
 
-(1) An operator of a retirement village must ensure that there is delivered to the Registrar each year, for registration, during the month allocated to the retirement village for the purpose, an annual return for that village signed by the operator or by a solicitor or chartered accountant.
+(1) An operator of a retirement village must ensure that there is delivered to the Registrar each year, for registration, during the month allocated to the retirement village for the purpose, an annual return for that village signed by the operator or by a solicitor or qualified statutory accountant (within the meaning of [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013).
 
 (2) The annual return must be in the prescribed form and must contain the prescribed information for the prescribed period.
 
@@ -391,6 +391,7 @@ Registration of a retirement village does not imply approval by the Registrar or
 
 <details><summary>Amendment history</summary>
 
+- Section 13(1): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 13(3)(b): replaced, on 1 April 2014, by [section 114(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740627) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 13(3)(ba): inserted, on 1 April 2014, by [section 114(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740627) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 13(3)(c)(i): replaced, on 1 April 2014, by [section 114(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740627) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -1398,7 +1399,7 @@ The disputes panel may conduct the dispute resolution in any manner it thinks fi
 (4) A District Court to which a dispute is referred under subsection (3)—
 
 - (a) must hear and determine the dispute as if it were a disputes panel, and has all the powers and duties of a disputes panel under this Act:
-- (b) in respect of any matter not otherwise provided for, may hear and determine the dispute in accordance with the [District Courts Act 1948](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
+- (b) in respect of any matter not otherwise provided for, may hear and determine the dispute in accordance with the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
 
 (5) The panel at its discretion may award costs for the hearing to the point that the panel refuses to continue to hear the dispute, and must take into account the conduct of the parties.
 
@@ -1948,12 +1949,18 @@ In any application for an order against a person under [section 82](#DLM220944),
 (3) The description of the registered office must—
 
 - (a) state the address of the registered office; and
-- (b) if the registered office is at the offices of any firm of chartered accountants, barristers and solicitors, or any other person, state—
+- (b) if the registered office is at the offices of any firm of accountants, barristers and solicitors, or any other person, state—
   - (i) that the registered office of the retirement village is at the offices of that firm or person; and
   - (ii) particulars of the location in any building of those offices; or
 - (c) if the registered office is not at the offices of any such firm or person but is located in a building occupied by persons other than the retirement village, state particulars of its location in the building.
 
 1993 No 105 [s 186](../1993/105-companies-act-1993.md#DLM320858)
+
+<details><summary>Amendment history</summary>
+
+- Section 94(3)(b): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+
+</details>
 
 ### Change of registered office
 
@@ -2802,6 +2809,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 113–116](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740612)
 
