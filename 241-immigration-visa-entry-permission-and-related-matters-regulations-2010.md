@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2015-06-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 June 2015
+**Version as at:** 1 July 2015
 
 Anand Satyanand, Governor-General
 
@@ -925,6 +925,8 @@ A prescribed fee is imposed for the following matters:
 - (b) the grant of a residence class or temporary entry class visa under [section 61](../../../act/public/2009/51-immigration-act-2009.md#DLM1440673) of the Act:
 - (c) an application for variation of conditions imposed on any type of temporary entry class visa:
 - (d) a request under immigration instructions by an employer for approval in principle to recruit overseas workers under Essential Skills Category immigration instructions:
+- (daa) a labour hire company accreditation in respect of Essential Skills Category immigration instructions:
+- (dab) a reconsideration of an application from a labour hire company for accreditation in respect of Essential Skills Category immigration instructions:
 - (da) a request under immigration instructions by an employer for approval in principle to recruit overseas workers under foreign crew of fishing vessels instructions:
 - (e) a request under immigration instructions for supplementary seasonal employment approval in principle:
 - (f) a call-out fee where an office of the Department is opened outside normal working hours in order to process an immigration matter:
@@ -940,6 +942,8 @@ A prescribed fee is imposed for the following matters:
 
 - Regulation 26AA: inserted, at 2 am on 29 November 2010, by [regulation 24](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317335) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 26AA(c): replaced, on 19 February 2013, by [regulation 4](../2013/6-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2013.md#DLM5017914) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2013 (SR 2013/6).
+- Regulation 26AA(daa): inserted, on 1 July 2015, by [regulation 4](../2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md#DLM6480521) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2015 (LI 2015/108).
+- Regulation 26AA(dab): inserted, on 1 July 2015, by [regulation 4](../2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md#DLM6480521) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2015 (LI 2015/108).
 - Regulation 26AA(da): inserted, on 5 July 2012, by [regulation 4](../2012/117-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4487907) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2012 (SR 2012/117).
 - Regulation 26AA(da): amended, on 18 April 2014, by [regulation 12](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975258) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
 - Regulation 26AA(ia): inserted, on 30 April 2012, by [regulation 4](../2012/36-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2012.md#DLM4331107) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2012 (SR 2012/36).
@@ -1584,6 +1588,9 @@ Citizens of the following countries, but only if the person concerned is seeking
 | [26AA(b)](#DLM3463812) | Temporary entry class visa granted under section 61 of Act | 350 |  |  |
 | [26AA(c)](#DLM3463812) | Application for variation of conditions imposed on any type of temporary entry class visa | 165 | 165 | 165 |
 | [26AA(d)](#DLM3463812) | Request under immigration instructions by employer for approval in principle to recruit overseas workers | 250 |  |  |
+| [26AA(daa)](#DLM3463812) | Labour hire company accreditation (Essential Skills Category immigration instructions)—first year of accreditation | 1,700 |  |  |
+|  | Labour hire company accreditation (Essential Skills Category immigration instructions)—subsequent year of accreditation | 480 |  |  |
+| [26AA(dab)](#DLM3463812) | Reconsideration of application from labour hire company for accreditation (Essential Skills Category immigration instructions) | 185 |  |  |
 | [26AA(da)](#DLM3463812) | Request under immigration instructions by an employer for approval in principle to recruit overseas workers under foreign crew of fishing vessels instructions | 4,900 |  |  |
 | [26AA(e)](#DLM3463812) | Request under immigration instructions for supplementary seasonal employment approval in principle | 250 |  |  |
 | [26AA(f)](#DLM3463812) | Call-out fee where office is opened outside normal working hours in order to process immigration matter | 280 | 280 | 280 |
@@ -1602,6 +1609,7 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 1 July 2015, by [regulation 5(4)](../2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md#DLM6480501) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2015 (LI 2015/108).
 - Schedule 4: amended, on 12 June 2015, by [regulation 5(1)(a)](../2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md#DLM6480501) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2015 (LI 2015/108).
 - Schedule 4: amended, on 12 June 2015, by [regulation 5(1)(b)](../2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md#DLM6480501) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2015 (LI 2015/108).
 - Schedule 4: amended, on 12 June 2015, by [regulation 5(1)(c)](../2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md#DLM6480501) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2015 (LI 2015/108).
