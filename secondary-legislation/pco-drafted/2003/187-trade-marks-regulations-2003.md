@@ -10,9 +10,9 @@ gazetted: "2003-08-07"
 
 # Trade Marks Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/187/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/187/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 2014
+**Version as at:** 1 July 2015
 
 Silvia Cartwright, Governor-General
 
@@ -323,6 +323,8 @@ If a document is received on a day that is not a working day, or on the day that
 - Regulation 14: revoked, on 10 December 2012, by [regulation 10](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860329) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM201929"></a>
 
@@ -3342,12 +3344,13 @@ Signature:
   - (b) take extracts from the document:
   - (c) make copies of the document.
 - (3) It is an offence against [section 134ZA](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125656) of the Trade Marks Act 2002 to fail, without reasonable excuse, to comply with an order to produce documents made under [section 134Y](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124372) of that Act.
-- An individual who commits an offence against [section 134ZA](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125656) of the Trade Marks Act 2002 is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $10,000.
+- An individual who commits an offence against [section 134ZA](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125656) of the Trade Marks Act 2002 is liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $10,000.
 - A body corporate that commits an offence against [section 134ZA](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125656) of the Trade Marks Act 2002 is liable to a fine not exceeding $50,000.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1A form 3: inserted, on 7 October 2011, by [regulation 6](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046309) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+- Schedule 1A form 3: amended, on 1 July 2015, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md) of the Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104).
 
 </details>
 
@@ -3466,12 +3469,13 @@ Chief executive, New Zealand Customs Service
   - (b) for a person who is required by a notice given under [section 155C](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124764) of that Act to appear before a Customs officer and to answer questions—
     - (i) to refuse or fail, without reasonable excuse, to appear before a Customs officer in accordance with the notice; or
     - (ii) to refuse, without reasonable excuse, to answer any question.
-- An individual who commits an offence against [section 155J(4)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125683) of the Trade Marks Act 2002 is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $10,000.
+- An individual who commits an offence against [section 155J(4)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125683) of the Trade Marks Act 2002 is liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $10,000.
 - A body corporate that commits an offence against [section 155J(4)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125683) of the Trade Marks Act 2002 is liable to a fine not exceeding $50,000.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 form 1: inserted, on 7 October 2011, by [regulation 7](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046311) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+- Schedule 3 form 1: amended, on 1 July 2015, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md) of the Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104).
 
 </details>
 
@@ -3550,12 +3554,13 @@ Signature:
   - (b) take extracts from the document:
   - (c) make copies of the document.
 - (3) It is an offence against [section 155J(4)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125683) of the Trade Marks Act 2002 to fail, without reasonable excuse, to comply with an order to produce documents made under [section 155E](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124756) of that Act.
-- An individual who commits an offence against [section 155J(4)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125683) of the Trade Marks Act 2002 is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $10,000.
+- An individual who commits an offence against [section 155J(4)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125683) of the Trade Marks Act 2002 is liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $10,000.
 - A body corporate that commits an offence against [section 155J(4)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125683) of the Trade Marks Act 2002 is liable to a fine not exceeding $50,000.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 form 3: inserted, on 7 October 2011, by [regulation 7](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046311) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+- Schedule 3 form 3: amended, on 1 July 2015, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md) of the Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104).
 
 </details>
 
@@ -3673,6 +3678,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md)
 
 Patents Act 2013 (2013 No 68): [section 249](../../../act/public/2013/68-patents-act-2013.md#DLM1419624)
 
