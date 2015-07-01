@@ -10,7 +10,15 @@ gazetted: "2008-07-24"
 
 # Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/214/en/2008-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/214/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2015
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These rules are administered by the Ministry of Justice.
 
 Pursuant to [sections 94](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122) and [95](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366123) of the Lawyers and Conveyancers Act 2006, the New Zealand Law Society, with the approval of the Minister of Justice and after consultation in accordance with [section 100](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366128) of that Act, makes the following rules.
 
@@ -38,92 +46,19 @@ Every lawyer must comply with the rules of conduct and client care for lawyers s
 
 [r 3](#DLM1437803)
 
-<a id="DLM1437812"></a>
+|  |
+| --- |
+| **Preface** |
+| **Client care and service information** |
+| Whatever legal services your lawyer is providing, he or she must—<br>- *act competently, in a timely way, and in accordance with instructions received and arrangements made:*<br>- *protect and promote your interests and act for you free from compromising influences or loyalties:*<br>- *discuss with you your objectives and how they should best be achieved:*<br>- *provide you with information about the work to be done, who will do it and the way the services will be provided:*<br>- *charge you a fee that is fair and reasonable and let you know how and when you will be billed:*<br>- *give you clear information and advice:*<br>- *protect your privacy and ensure appropriate confidentiality:*<br>- *treat you fairly, respectfully, and without discrimination:*<br>- *keep you informed about the work being done and advise you when it is completed:*<br>- *let you know how to make a complaint and deal with any complaint promptly and fairly.*<br>The obligations lawyers owe to clients are described in the *Rules of conduct and client care for lawyers* (the **rules**). Those obligations are subject to other overriding duties, including duties to the courts and to the justice system.<br>If you have any questions, please visit www.lawsociety.org.nz or call 0800 261 801. |
+| **Notes about the rules** |
+| This publication includes—<br>- the *Rules of conduct and client care for lawyers* made in accordance with the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) (the **Act**):<br>- client care and service information.<br>The rules are based on the fundamental obligations of lawyers set out in [section 4](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364946) of the Act, namely—<br>- to uphold the rule of law and to facilitate the administration of justice in New Zealand:<br>- to be independent in providing regulated services to clients:<br>- to act in accordance with all fiduciary duties and duties of care owed by lawyers to their clients:<br>- to protect, subject to overriding duties as officers of the High Court and to duties under any enactment, the interests of clients.<br>The rules are not an exhaustive statement of the conduct expected of lawyers. They set the minimum standards that lawyers must observe and are a reference point for discipline. A charge of misconduct or unsatisfactory conduct may be brought and a conviction may be obtained despite the charge not being based on a breach of any specific rule, nor on a breach of some other rule or regulation made under the Act.<br>Orders of a disciplinary nature may be made by the Disciplinary Tribunal against a lawyer on the grounds set out in [section 241](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366796) of the Act, namely where there has been a finding of misconduct, unsatisfactory conduct, negligence, or incompetence, or in certain circumstances a conviction for an offence punishable by imprisonment. If a standards committee has determined that there has been unsatisfactory conduct, the standards committee can make a variety of orders as set out in [section 156](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366196) of the Act.<br>Misconduct and unsatisfactory conduct are defined in [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Act. Wilful or reckless contravention of the Act or of these rules or other practice rules or regulations made under the Act is misconduct under [section 7(1)(a)(ii)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365705). A contravention that is not wilful or reckless is unsatisfactory conduct under [section 12(c)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365712).<br>The complaints and disciplinary process that may be invoked in the event of a breach of these rules is set out in [Part 7](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366154) of the Act and in separate rules or regulations. |
+| These *Rules of conduct and client care for lawyers* have been made by the New Zealand Law Society and approved by the Minister of Justice in accordance with [Part 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366120) of the Act. In particular, these are the rules required by [sections 94(e), (j), and (o)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122) and [95](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366123) and authorised by [section 336](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367826) of the Act, which provide for or relate to—<br>- standards of conduct and client care:<br>- the requirement that lawyers provide clients in advance with information on the principal aspects of client service:<br>- the kinds of conduct for which a lawyer or former lawyer may be disciplined:<br>- conditional fee agreements. |
+| The rules are binding on all lawyers and former lawyers under [section 107(1)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366135) of the Act. Accordingly, they apply to all lawyers, whether they work in private practice as barristers and solicitors or as barristers sole or as in-house lawyers in the private or public sector. Some rules apply only to particular kinds of work.<br>To the extent appropriate, these rules define the bounds within which a lawyer may practise. Within those bounds, each lawyer needs to be guided by his or her own sense of professional responsibility. The preservation of the integrity and reputation of the profession is the responsibility of every lawyer.<br>Lawyers may seek guidance on the application or interpretation of these rules from the Law Society's Ethics Committee.<br>These rules are registered with the Registrar of Companies in accordance with [section 102(1)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366130) of the Act. |
 
-##### **Preface**
-
-<a id="DLM1437813"></a>
-
-###### Client care and service information
-
-Whatever legal services your lawyer is providing, he or she must—
-
-- *act competently, in a timely way, and in accordance with instructions received and arrangements made:*
-- *protect and promote your interests and act for you free from compromising influences or loyalties:*
-- *discuss with you your objectives and how they should best be achieved:*
-- *provide you with information about the work to be done, who will do it and the way the services will be provided:*
-- *charge you a fee that is fair and reasonable and let you know how and when you will be billed:*
-- *give you clear information and advice:*
-- *protect your privacy and ensure appropriate confidentiality:*
-- *treat you fairly, respectfully, and without discrimination:*
-- *keep you informed about the work being done and advise you when it is completed:*
-- *let you know how to make a complaint and deal with any complaint promptly and fairly.*
-
-The obligations lawyers owe to clients are described in the *Rules of conduct and client care for lawyers* (the **rules**). Those obligations are subject to other overriding duties, including duties to the courts and to the justice system.
-
-If you have any questions, please visit www.lawsociety.org.nz or call 0800 261 801.
-
-<a id="DLM1437814"></a>
-
-###### Notes about the rules
-
-This publication includes—
-
-- the *Rules of conduct and client care for lawyers* made in accordance with the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) (the **Act**):
-- client care and service information.
-
-The rules are based on the fundamental obligations of lawyers set out in [section 4](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364946) of the Act, namely—
-
-- to uphold the rule of law and to facilitate the administration of justice in New Zealand:
-- to be independent in providing regulated services to clients:
-- to act in accordance with all fiduciary duties and duties of care owed by lawyers to their clients:
-- to protect, subject to overriding duties as officers of the High Court and to duties under any enactment, the interests of clients.
-
-The rules are not an exhaustive statement of the conduct expected of lawyers. They set the minimum standards that lawyers must observe and are a reference point for discipline. A charge of misconduct or unsatisfactory conduct may be brought and a conviction may be obtained despite the charge not being based on a breach of any specific rule, nor on a breach of some other rule or regulation made under the Act.
-
-Orders of a disciplinary nature may be made by the Disciplinary Tribunal against a lawyer on the grounds set out in [section 241](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366796) of the Act, namely where there has been a finding of misconduct, unsatisfactory conduct, negligence, or incompetence, or in certain circumstances a conviction for an offence punishable by imprisonment. If a standards committee has determined that there has been unsatisfactory conduct, the standards committee can make a variety of orders as set out in [section 156](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366196) of the Act.
-
-Misconduct and unsatisfactory conduct are defined in [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Act. Wilful or reckless contravention of the Act or of these rules or other practice rules or regulations made under the Act is misconduct under [section 7(1)(a)(ii)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365705). A contravention that is not wilful or reckless is unsatisfactory conduct under [section 12(c)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365712).
-
-The complaints and disciplinary process that may be invoked in the event of a breach of these rules is set out in [Part 7](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366154) of the Act and in separate rules or regulations.
-
-These *Rules of conduct and client care for lawyers* have been made by the New Zealand Law Society and approved by the Minister of Justice in accordance with [Part 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366120) of the Act. In particular, these are the rules required by [sections 94(e)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122), (j), and (o) and [95](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366123) and authorised by [section 336](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367826) of the Act, which provide for or relate to—
-
-- standards of conduct and client care:
-- the requirement that lawyers provide clients in advance with information on the principal aspects of client service:
-- the kinds of conduct for which a lawyer or former lawyer may be disciplined:
-- conditional fee agreements.
-
-The rules are binding on all lawyers and former lawyers under [section 107(1)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366135) of the Act. Accordingly, they apply to all lawyers, whether they work in private practice as barristers and solicitors or as barristers sole or as in-house lawyers in the private or public sector. Some rules apply only to particular kinds of work.
-
-To the extent appropriate, these rules define the bounds within which a lawyer may practise. Within those bounds, each lawyer needs to be guided by his or her own sense of professional responsibility. The preservation of the integrity and reputation of the profession is the responsibility of every lawyer.
-
-Lawyers may seek guidance on the application or interpretation of these rules from the Law Society's Ethics Committee.
-
-These rules are registered with the Registrar of Companies in accordance with [section 102(1)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366130) of the Act.
-
-|  |  |
-| --- | --- |
-| **Rules of conduct and client care for lawyers** |  |
-| **Contents** | Page |
-| **Chapter 1—Introduction**<br>Title and commencement<br>Interpretation<br>General<br>- Conduct for which lawyer may be disciplined<br>- Nature of rules<br>- Provision of information<br>- Electronic provision of information | <br>9<br>9<br>9<br>10<br>10<br>11<br>11<br>11 |
-| **Chapter 2—Rule of law and administration of justice**<br>Proper purpose<br>Assisting in fraud or crime<br>Certificates<br>Threats<br>Reporting misconduct<br>Unauthorised practice of law | <br>11<br>12<br>12<br>12<br>13<br>13<br>13 |
-| **Chapter 3—Competence and client service**<br>Respect and courtesy<br>Provision of information<br>Complaints mechanisms<br>Continuing education<br>Retainers entered into prior to 1 August 2008 | <br>14<br>14<br>14<br>16<br>16<br>16 |
-| **Chapter 4—Availability of lawyers to public**<br>**and retainers**<br>Refusing instructions<br>Duty to complete retainer<br>Client terminating retainer<br>Administration of oaths and declarations | 17 |
-| <br>17<br>17<br>19<br>20 |  |
-| **Chapter 5—Independence**<br>Independent judgement and advice<br>Conflicting interests<br>Conflicting business interests<br>Third party conflicts of interest<br>Personal relationships<br>Gifts<br>Collateral rewards<br>Drafting instruments<br>Claims against lawyer | <br>21<br>21<br>21<br>22<br>23<br>23<br>24<br>24<br>24<br>25 |
-| **Chapter 6—Client interests**<br>Conflicting duties<br>Conflicting office | <br>25<br>25<br>26 |
-| **Chapter 7—Disclosure and communication of information to clients** | 27 |
-|  |  |
-| **Chapter 8—Confidential information**<br>Duration of duty of confidence<br>When disclosure is required<br>When disclosure is permitted<br>Use of confidential information prohibited<br>Other confidential information | <br>28<br>28<br>29<br>29<br>30<br>31 |
-| **Chapter 9—Fees**<br>Reasonable fee factors<br>Fee agreements<br>Fees in advance<br>Fee information and advice<br>Final account<br>Lawyers undertaking work of real estate agents<br>Conditional fee agreements<br>Conditional fee statement<br>Fee sharing | <br>32<br>32<br>33<br>33<br>33<br>33<br>34<br>34<br>35<br>35 |
-| **Chapter 10—Professional dealings**<br>Respect and courtesy<br>Communicating with another lawyer's client<br>Undertakings<br>Payments<br>Fees of other lawyers<br>Making recordings | <br>35<br>35<br>36<br>37<br>37<br>38<br>38 |
-| **Chapter 11—Proper professional practice**<br>Misleading and deceptive conduct<br>Direct solicitation<br>Supervision and management<br>Prevention of crime or fraud | <br>38<br>39<br>39<br>39<br>39 |
-| **Chapter 12—Third parties**<br>Third party fees | <br>40<br>40 |
-| **Chapter 13—Lawyers as officers of court**<br>Duty of fidelity to court<br>Protection of court processes<br>Informed instructions<br>Alternatives to litigation<br>Independence in litigation<br>Lawyer as witness<br>Reputation of other parties<br>Discovery and privilege<br>Presenting evidence and witnesses<br>Submissions on law<br>Duties of prosecution lawyer<br>Duties of defence lawyer | <br>40<br>40<br>40<br>41<br>41<br>42<br>43<br>43<br>44<br>44<br>47<br>47<br>47 |
-| **Chapter 14—Barristers**<br>Practice as barrister sole<br>Intervention rule<br>Direct instructions<br>General | <br>49<br>49<br>49<br>50<br>51 |
-| **Chapter 15—In-house lawyers**<br>Nature of engagement<br>Practice as in-house lawyer | <br>52<br>52<br>53 |
-| **Chapter 16—Real estate services**<br>Notification to Law Society<br>Fees<br>Prohibition against acting for another party | <br>54<br>54<br>54<br>55 |
+|  |
+| --- |
+| **Rules of conduct and client care for lawyers** |
 
 <a id="DLM1437816"></a>
 
@@ -184,18 +119,26 @@ For the purposes of this rule, where a person resides or has a place of business
 
 #### General
 
-(1.4) **Conduct for which lawyer may be disciplined**The kinds of conduct, including criminal offences, for which a lawyer or former lawyer may be disciplined are as follows:
+(1.4) **Conduct for which lawyer may be disciplined**
+
+The kinds of conduct, including criminal offences, for which a lawyer or former lawyer may be disciplined are as follows:
 
 - (a) misconduct as defined in [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Act:
 - (b) unsatisfactory conduct as defined in [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Act:
 - (c) negligence or incompetence in a lawyer’s professional capacity of such a degree or so frequent as to reflect on the lawyer’s fitness to practise, or as to bring the legal profession into disrepute:
 - (d) conviction of an offence punishable by imprisonment where the conviction reflects on the lawyer’s fitness to practise, or tends to bring the legal profession into disrepute.
 
-(1.5) **Nature of rules**These are the rules required by [section 94(e)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122), (j), and (o) of the Act. They also constitute the code of professional conduct and client care required by [section 95](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366123) of the Act and are the rules relating to conditional fee agreements authorised by [section 336](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367826) of the Act.
+(1.5) **Nature of rules**
 
-(1.6) **Provision of information**All information that a lawyer is required to provide to a client under these rules must be provided in a manner that is clear and not misleading given the identity and capabilities of the client and the nature of the information.
+These are the rules required by [section 94(e), (j), and (o)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122) of the Act. They also constitute the code of professional conduct and client care required by [section 95](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366123) of the Act and are the rules relating to conditional fee agreements authorised by [section 336](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367826) of the Act.
 
-(1.7) **Electronic provision of information**A requirement in these rules to provide a client with information is satisfied by providing the information—
+(1.6) **Provision of information**
+
+All information that a lawyer is required to provide to a client under these rules must be provided in a manner that is clear and not misleading given the identity and capabilities of the client and the nature of the information.
+
+(1.7) **Electronic provision of information**
+
+A requirement in these rules to provide a client with information is satisfied by providing the information—
 
 - (a) in writing; or
 - (b) in an acceptable electronic form.
@@ -218,7 +161,7 @@ Unless a client otherwise instructs, an electronic form is acceptable where the 
 
 #### Proper purpose
 
-(2.3) A lawyer must use legal processes only for proper purposes. A lawyer must not use, or knowingly assist in using, the law or legal processes for the purpose of causing unnecessary embarrassment, distress, or inconvenience to another person's reputation, interests, or occupation. (footnote: Examples of the breaches of the rule might include: issuing a statutory demand under the Companies Act 1993, knowing that (or failing to make inquiries whether) the debt is bona fide disputed; registering a caveat on a title to land knowing that (or failing to inquire whether) there is a “caveatable interest” on the part of the client to be protected; and serving documents in a way that causes unnecessary embarrassment or damage to the person's reputation, interests, or occupation.)
+(2.3) A lawyer must use legal processes only for proper purposes. A lawyer must not use, or knowingly assist in using, the law or legal processes for the purpose of causing unnecessary embarrassment, distress, or inconvenience to another person's reputation, interests, or occupation. (footnote: Examples of the breaches of the rule might include: issuing a statutory demand under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569), knowing that (or failing to make inquiries whether) the debt is bona fide disputed; registering a caveat on a title to land knowing that (or failing to inquire whether) there is a “caveatable interest” on the part of the client to be protected; and serving documents in a way that causes unnecessary embarrassment or damage to the person's reputation, interests, or occupation.)
 
 <a id="DLM1437848"></a>
 
@@ -287,22 +230,73 @@ the lawyer must immediately report the matter to the Law Society and, unless it 
 
 #### Provision of information
 
-(3.4) A lawyer must, in advance, (footnote: The expression “in advance” is contained in section 94(j) of the Act. Accordingly, lawyers are recommended to provide the information set out in rule 3.4 prior to commencing work under a retainer.) provide a client with information in writing on the principal aspects of client service including the following:
+(3.4) A lawyer other than a barrister sole must, in advance (footnote: The expression ‘in advance’ is contained in [section 94(j)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122) of the Act. Accordingly, lawyers are recommended to provide the information set out in rule 3.4 prior to commencing work under a retainer.), provide in writing to a client information on the principal aspects of client service including the following:
 
 - (a) the basis on which the fees will be charged, when payment of fees is to be made, and whether the fee may be deducted from funds held in trust on behalf of the client (subject to any requirement of [regulation 9](183-lawyers-and-conveyancers-act-trust-account-regulations-2008.md#DLM1387216) or [10](183-lawyers-and-conveyancers-act-trust-account-regulations-2008.md#DLM1387332) of the Lawyers and Conveyancers Act (Trust Account) Regulations 2008):
-- (b) the professional indemnity arrangements of the lawyer's practice. This obligation is met if it is disclosed that the practice holds indemnity insurance that meets or exceeds any minimum standards from time to time specified by the Law Society. If a lawyer or a practice is not indemnified, this must be disclosed in writing to the client:
-- (c) the coverage provided by the Lawyers' Fidelity Fund and if the client's funds are to be held or utilised for purposes not covered by the Lawyers' Fidelity Fund, the fact that this is the case:
-- (d) the procedures in the lawyer's practice for the handling of complaints by clients, and advice on the existence and availability of the Law Society's complaints service and how the Law Society may be contacted in order to make a complaint.
+- (b) the professional indemnity arrangements of the lawyer’s practice. This obligation is met if it is disclosed that the practice holds indemnity insurance that meets or exceeds any minimum standards from time to time specified by the Law Society. If a lawyer or a practice is not indemnified, this must be disclosed in writing to the client:
+- (c) the coverage provided by the Lawyers’ Fidelity Fund and if the client’s funds are to be held or utilised for purposes not covered by the Lawyers’ Fidelity Fund, the fact that this is the case:
+- (d) the procedures in the lawyer’s practice for the handling of complaints by clients, and advice on the existence and availability of the Law Society’s complaints service and how the Law Society may be contacted in order to make a complaint.
 
-(3.5) A lawyer must, prior to undertaking significant work under a retainer, provide in writing to the client the following:
+<details><summary>Amendment history</summary>
+
+- Heading above Schedule rule 3.4: replaced, on 1 July 2015, by [rule 4(1)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+- Schedule rule 3.4: replaced, on 1 July 2015, by [rule 4(1)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
+
+(3.4A) A barrister sole must, in advance (footnote: The expression ‘in advance’ is contained in [section 94(j)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122) of the Act. Accordingly, lawyers are recommended to provide the information set out in rule 3.4 prior to commencing work under a retainer.), provide in writing to a client information on the principal aspects of client service including the following:
+
+- (a) The basis on which the fees will be charged, and when payment of fees is to be made.
+- (b) The professional indemnity arrangements of the barrister sole. This obligation is met if it is disclosed that the barrister sole holds indemnity insurance that meets or exceeds any minimum standards from time to time specified by the Law Society. If a barrister sole is not indemnified, this must be disclosed in writing to the client.
+- (c) The fact that the Lawyers’ Fidelity Fund does not provide any cover in relation to a barrister sole as he or she does not hold client’s funds.
+- (d) The procedures in the barrister sole’s practice for the handling of complaints by clients, and advice on the existence and availability of the Law Society’s complaints service and how the Law Society may be contacted in order to make a complaint.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 3.4A: inserted, on 1 July 2015, by [rule 4(1)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
+
+(3.5) A lawyer other than a barrister sole must, prior to undertaking significant work under a retainer, provide in writing to the client the following:
 
 - (a) a copy of the client care and service information set out in the preface to these rules; and
 - (b) the name and status of the person or persons who will have the general carriage of, or overall responsibility for, the work; and
-- (c) any provision in the retainer that limits the extent of the lawyer's or the practice's obligation to the client or limits or excludes liability. The terms of any of those limitations must be fair and reasonable having regard to the nature of the legal services to be provided and the surrounding circumstances.
+- (c) any provision in the retainer that limits the extent of the lawyer’s or the practice’s obligation to the client or limits or excludes liability. The terms of any limitation must be fair and reasonable having regard to the nature of the legal services to be provided and the surrounding circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 3.5: replaced, on 1 July 2015, by [rule 4(1)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
+
+(3.5A) A barrister sole must, prior to undertaking significant work under a retainer, provide in writing to the client the following:
+
+- (a) a copy of the client care and service information set out in the preface to these rules; and
+- (b) any provision in the retainer that limits the extent of the barrister sole’s obligation to the client or limits or excludes liability. The terms of any limitation must be fair and reasonable having regard to the nature of the legal services to be provided and the surrounding circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 3.5A: inserted, on 1 July 2015, by [rule 4(1)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
 
 (3.6) If information provided by a lawyer in terms of rule 3.4 or 3.5 becomes inaccurate in a material respect, the lawyer must ensure that the information is updated with due expedition. Rules 3.4 and 3.5 are complied with where a lawyer has previously provided a client with the information required and the information remains accurate.
 
-(3.7) Rules 3.4 and 3.5 do not apply—
+<details><summary>Amendment history</summary>
+
+- Schedule rule 3.6: replaced, on 1 July 2015, by [rule 4(1)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
+
+(3.6A) If information provided by a barrister sole in terms of rule 3.4A or 3.5A becomes inaccurate in a material respect, the barrister sole must ensure that the information is updated with due expedition. Rules 3.4A and 3.5A are complied with where a barrister sole has previously provided a client with the information required and the information remains accurate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 3.6A: inserted, on 1 July 2015, by [rule 4(1)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
+
+(3.7) Rules 3.4, 3.4A, 3.5, and 3.5A do not apply—
 
 - (a) where the lawyer is instructed by another lawyer or by a member of the legal profession in an overseas country, unless the fee information or other advice is requested by the instructing lawyer or member of the legal profession, as the case may be; or
 - (b) if it is, in the circumstances, impracticable for the lawyer to provide the information referred to in those rules; or
@@ -311,11 +305,24 @@ the lawyer must immediately report the matter to the Law Society and, unless it 
   - (ii) is a person with a mental health issue or disability; or
 - (d) in respect of regulated services rendered by an in-house lawyer to his or her employer where the in-house lawyer is engaged under an employment agreement.
 
+<details><summary>Amendment history</summary>
+
+- Schedule rule 3.7: replaced, on 1 July 2015, by [rule 4(1)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
+
 <a id="DLM1437859"></a>
 
 #### Complaints mechanisms
 
-(3.8) Each lawyer must ensure that the lawyer's practice establishes and maintains appropriate procedures for handling complaints by clients with a view to ensuring that each complaint is dealt with promptly and fairly by the practice. When a lawyer owns a sole practice, the complaints procedure may include the reference of complaints to an independent lawyer for consideration. This rule does not bind a lawyer whose status in a practice is solely that of an employee.
+(3.8) Each lawyer must ensure that the lawyer’s practice establishes and maintains appropriate procedures for handling complaints by clients with a view to ensuring that each complaint is dealt with promptly and fairly by the practice. When a lawyer owns a sole practice, the complaints procedure may include the reference of complaints to an independent lawyer for consideration. This rule does not bind a lawyer whose status in a practice is solely that of an employee.
+
+<details><summary>Amendment history</summary>
+
+- Heading above Schedule rule 3.8: replaced, on 1 July 2015, by [rule 4(1)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+- Schedule rule 3.8: replaced, on 1 July 2015, by [rule 4(1)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
 
 <a id="DLM1437860"></a>
 
@@ -323,11 +330,33 @@ the lawyer must immediately report the matter to the Law Society and, unless it 
 
 (3.9) A lawyer must undertake the continuing education and professional development necessary to ensure an adequate level of knowledge and competence in his or her fields of practice.
 
+<details><summary>Amendment history</summary>
+
+- Heading above Schedule rule 3.9: replaced, on 1 July 2015, by [rule 4(1)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+- Schedule rule 3.9: replaced, on 1 July 2015, by [rule 4(1)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
+
 <a id="DLM1437861"></a>
 
 #### Retainers entered into prior to 1 August 2008
 
-(3.10) [Rules 3.4](#DLM1437857) and 3.5 do not apply to a retainer entered into by a lawyer before 1 August 2008.
+(3.10) Rules 3.4, 3.4A, 3.5 and 3.5A do not apply to a retainer entered into by a lawyer before 1 August 2008.
+
+<details><summary>Amendment history</summary>
+
+- Heading above Schedule rule 3.10: replaced, on 1 July 2015, by [rule 4(1)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+- Schedule rule 3.10: replaced, on 1 July 2015, by [rule 4(1)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
+
+(3.11) The foregoing rules 3.4 to 3.10 come into force on 1 July 2015. They replace the previous rules 3.4 to 3.10, which previous rules remain in force until that date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 3.11: inserted, on 1 July 2015, by [rule 4(1)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
 
 <a id="DLM1437862"></a>
 
@@ -363,7 +392,7 @@ the lawyer must immediately report the matter to the Law Society and, unless it 
   - (c) the client misleading or deceiving the lawyer in a material respect:
   - (d) the client failing to provide instructions to the lawyer in a sufficiently timely way:
   - (e) except in litigation matters, the adoption by the client against the advice of the lawyer of a course of action that the lawyer believes is highly imprudent and may be inconsistent with the lawyer's fundamental obligations.
-- (4.2.2) None of the matters set out in [rule 4.1.1](#DLM1437864) is good cause to terminate a retainer.
+- (4.2.2) None of the matters set out in rule 4.1.1 is good cause to terminate a retainer.
 - (4.2.3) A lawyer must not terminate a retainer or withdraw from proceedings on the ground that the client has failed to make arrangements satisfactory to the lawyer for payment of the lawyer's costs, unless the lawyer has—
   - (a) had due regard to his or her fiduciary duties to the client concerned; and
   - (b) given the client reasonable notice to enable the client to make alternative arrangements for representation.
@@ -379,7 +408,7 @@ the lawyer must immediately report the matter to the Law Society and, unless it 
 
 (4.4) A lawyer has no proprietary interest in a client and must not exert undue pressure on a client not to terminate a retainer or to re-engage the lawyer after termination of the retainer.
 
-- (4.4.1) Subject to any statutory provisions to the contrary, upon changing lawyers a client has the right either in person or through the new lawyer to uplift all documents, records, funds, or property held on the client's behalf. The former lawyer must act upon any written request to uplift documents without undue delay subject only to any lien (footnote: A lien is a legal claim of a person against the property of another person that secures the payment of a debt or the fulfilment of an obligation owed by the other person.) that the former lawyer may claim. (footnote: This rule does not limit any legal rights that a client may have to copies of documents, for example under the Privacy Act 1993.)
+- (4.4.1) Subject to any statutory provisions to the contrary, upon changing lawyers a client has the right either in person or through the new lawyer to uplift all documents, records, funds, or property held on the client's behalf. The former lawyer must act upon any written request to uplift documents without undue delay subject only to any lien (footnote: A lien is a legal claim of a person against the property of another person that secures the payment of a debt or the fulfilment of an obligation owed by the other person.) that the former lawyer may claim. (footnote: This rule does not limit any legal rights that a client may have to copies of documents, for example under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).)
 - (4.4.2) If the matter in issue is urgent, the former lawyer who holds a lien over documents must make the documents available to the client's new lawyer on receipt of an undertaking from the new lawyer that the former lawyer’s fee will be paid in priority to the fee of the new lawyer.
 - (4.4.3) Where a client changes lawyers, and funds, documents, or property of the former client are the subject of an undertaking given by the former lawyer to a third party, the former lawyer may decline to release the funds, documents, or property concerned to the new lawyer or client until the former lawyer is discharged from the undertaking to the third party.
 - (4.4.4) Subject to the former lawyer’s legal right to a lien, the interests of the client must be foremost in facilitating the transfer of the client’s documents and records.
@@ -475,7 +504,7 @@ the lawyer must immediately report the matter to the Law Society and, unless it 
 
 #### Collateral rewards
 
-(5.9) A lawyer must not directly or indirectly offer to, or receive from, a third party any reward or inducement in respect of any advice given, referrals made, products or services purchased, or any work done for a client. (footnote: The Secret Commissions Act 1910 will apply to referral fees that are received by lawyers and not disclosed to the client.) This rule does not apply to arrangements under which a third party has agreed to pay or contribute to normal fees payable by a client with the knowledge and consent of that client.
+(5.9) A lawyer must not directly or indirectly offer to, or receive from, a third party any reward or inducement in respect of any advice given, referrals made, products or services purchased, or any work done for a client. (footnote: The [Secret Commissions Act 1910](../../../act/public/1910/40-secret-commissions-act-1910.md#DLM177642) will apply to referral fees that are received by lawyers and not disclosed to the client.) This rule does not apply to arrangements under which a third party has agreed to pay or contribute to normal fees payable by a client with the knowledge and consent of that client.
 
 <a id="DLM1437880"></a>
 
@@ -541,7 +570,7 @@ the lawyer must immediately report the matter to the Law Society and, unless it 
 
 - (a) the client has given informed consent to the non-disclosure of particular information; or
 - (b) the disclosure would be likely to place at risk the health (including mental health) or safety of the client or any other person; or
-- (c) disclosure would be in breach of law or in breach of an order of the court; (footnote: An example of disclosure prohibited by law is when the lawyer makes a suspicious transaction report to the police under the Financial Transactions Reporting Act 1996. *See* section 20 of that Act. Disclosure is prohibited by these rules, for example, by rule 13.9.4 (which relates to the inadvertent release of privileged documents).) or
+- (c) disclosure would be in breach of law or in breach of an order of the court; (footnote: An example of disclosure prohibited by law is when the lawyer makes a suspicious transaction report to the police under the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md). *See* [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of that Act. Disclosure is prohibited by these rules, for example, by rule 13.9.4 (which relates to the inadvertent release of privileged documents).) or
 - (d) the information relates to a proposed retainer that the lawyer has declined.
 
 (7.4) A lawyer must not agree to receive information on the basis that it will not be disclosed to his or her client unless the client has given informed consent to this.
@@ -795,7 +824,7 @@ once the cheque or printed verification of the electronic transfer instructions 
 
 #### Misleading and deceptive conduct
 
-(11.1) A lawyer must not engage in conduct that is misleading or deceptive or likely to mislead or deceive (footnote: These words are identical to those used in the Fair Trading Act 1986 and lawyers are referred to texts and authorities on that legislation for further guidance.) anyone on any aspect of the lawyer’s practice.
+(11.1) A lawyer must not engage in conduct that is misleading or deceptive or likely to mislead or deceive (footnote: These words are identical to those used in the [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96438) and lawyers are referred to texts and authorities on that legislation for further guidance.) anyone on any aspect of the lawyer’s practice.
 
 <a id="DLM1437926"></a>
 
@@ -991,54 +1020,174 @@ but must not mislead the court in any way.
 
 #### Intervention rule
 
-(14.4) Subject to [rules 14.6](#DLM1437960), 14.7, and 14.8, a barrister sole must not accept instructions to act for another person other than from a person who holds a practising certificate as a barrister and solicitor.
+(14.4) Subject to rule 14.5, a barrister sole must not accept instructions to act for another person other than from an instructing lawyer.
 
-(14.5) The Law Society must review and determine whether to keep in force the intervention requirements set out in rule 14.4. In carrying out the review the Law Society must consult with the Ministry of Justice, the New Zealand Bar Association, and such other organisations, groups, or persons as the Law Society considers have an interest in the issue. The Law Society must commence the review within 18 months after the date on which these rules come into force and must proceed with the review with reasonable expedition having regard to all the circumstances.
+<details><summary>Amendment history</summary>
+
+- Heading above Schedule rule 14.4: replaced, on 1 July 2015, by [rule 4(2)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+- Schedule rule 14.4: replaced, on 1 July 2015, by [rule 4(2)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
 
 <a id="DLM1437960"></a>
 
 #### Direct instructions
 
-(14.6) A barrister sole may accept instructions from a person who does not hold a practising certificate as a barrister and solicitor if the barrister sole is—
+(14.5) A barrister sole may accept instructions from a person who is not an instructing lawyer if the barrister sole is—
 
-- (a) instructed to act in a judicial or quasi-judicial capacity or is instructed by a person or body acting in such a capacity; or
-- (b) appointed by the court; or
-- (c) instructed by the Law Society; or
-- (d) instructed by—
-  - (i) a registered patent attorney; or
-  - (ii) a member of the legal profession in an overseas country; or
-  - (iii) an Official Assignee or Official Liquidator; or
-- (e) acting as a revising barrister pursuant to any enactment; or
-- (f) acting in any of the following capacities:
-  - (i) in criminal proceedings where the client is legally aided:
-  - (ii) as a duty solicitor:
-  - (iii) providing assistance to a legal advice service operating on a non-profit basis or acting pro bono on work referred by such a service:
-  - (iv) as a specialist adviser to the Legal Services Agency:
-  - (v) under the police detention legal assistance scheme established under section 158C of the Legal Services Act 1991 and continued under the Legal Services Act 2000:
-  - (vi) in a refugee status matter pursuant to the United Nations Convention relating to the Status of Refugees, adopted on 28 July 1951:
-  - (vii) representing a client under the provisions of the [Mental Health (Compulsory Treatment and Assessment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175):
-  - (viii) representing a prisoner in an internal disciplinary hearing:
-  - (ix) moving the admission by the court of a person as a barrister and solicitor.
+- (14.5.1) instructed or appointed by:
+  - (a) a person acting in a judicial or quasi-judicial capacity; or
+  - (b) a person acting as an arbitrator, mediator, or in any similar capacity; or
+  - (c) a court (footnote: Under rule 1.2 ‘court’ means a court or tribunal.); or
+  - (d) the Law Society; or
+  - (e) a registered patent attorney; or
+  - (f) a member of the legal profession in an overseas country; or
+  - (g) an Official Assignee; or
+  - (h) a body, officer, or person approved by the Law Society under rule 14.6, which approval may be given with such restrictions and/or subject to such terms and conditions as the Law Society may determine.
+- (14.5.2) instructed to act or acting in any of the following capacities or matters:
+  - (a) in a judicial or quasi-judicial capacity or as counsel to assist any court (footnote: Under rule 1.2 ‘court’ means a court or tribunal.); or
+  - (b) as an arbitrator, mediator, or in any similar capacity; or
+  - (c) as a revising barrister pursuant to any enactment; or
+  - (d) representing a person charged with any offence other than in any prosecution by the Serious Fraud Office, the Financial Markets Authority or the Commerce Commission; or
+  - (e) for any person who has been granted or has a pending application for legal aid under the [Legal Services Act 2011](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702) or any re-enactment; or
+  - (f) in a family law matter that is capable or was initially capable of being brought within the jurisdiction of a Family Court other than in respect of any aspect of the matter which involves complex property issues (footnote: Irrespective of whether there are complex property issues, implementing the transfer or assignment of any interest in land or other property pursuant to an agreement or Court order must not be carried out by a barrister sole—*see* rule 14.2(b).); or
+  - (g) in an employment law matter that does not involve proceedings in the Employment Court in the first instance, or proceedings in or an appeal to the High Court, Court of Appeal, or Supreme Court; or
+  - (h) in any civil matter (other than a family law or employment law matter as provided for under rules 14.5.2(f) and (g)) which is not a proceeding before the Supreme Court, the Court of Appeal, the High Court or a District Court (footnote: The reference to ‘courts’ in rule 14.5.2(h), without limitation, does not extend to the Environment Court, the Māori Land Court, the Waitangi Tribunal, Coroners Courts, the Accident Compensation Appeals District Court Registry, and all other specialist courts, tribunals and authorities.); or
+  - (i) providing a legal opinion; or
+  - (j) is a duty lawyer; or
+  - (k) providing assistance to a legal advice service operating on a non-profit basis or acting pro bono on work referred by such a service; or
+  - (l) as a specialist adviser to the Ministry of Justice; or
+  - (m) in a refugee status matter pursuant to the United Nations Convention relating to the Status of Refugees, adopted on 28 July 1951; or
+  - (n) representing a client under the provisions of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
+  - (o) representing a prisoner in an internal disciplinary hearing; or
+  - (p) moving the admission by the court of a person as a barrister and solicitor (footnote: Each paragraph in rules 14.5.1 and 14.5.2 comprises a separate and discrete exemption from the Intervention Rule and is not limited by the terms of any other exemption.).
 
-(14.7) Despite [rule 14.4](#DLM1437959), the Law Society may, in consultation with the Ministry of Justice and the New Zealand Bar Association, grant a specific or general dispensation authorising barristers sole, any category of barristers sole, or any individual barrister sole to accept instructions from persons other than from a person who holds a practising certificate as a barrister and solicitor. In deciding whether to grant any dispensation, the Law Society must take into account the public interest and the interests of consumers.
+<details><summary>Amendment history</summary>
 
-(14.8) A dispensation granted by the Law Society under rule 14.7 may be subject to such terms and conditions as the Law Society considers appropriate, including any requirements in relation to the keeping of a trust account and compliance with the [Lawyers and Conveyancers Act (Trust Account) Regulations 2008](183-lawyers-and-conveyancers-act-trust-account-regulations-2008.md#DLM1387281) made under the Act.
+- Heading above Schedule rule 14.5: inserted, on 1 July 2015, by [rule 4(2)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+- Schedule rule 14.5: replaced, on 1 July 2015, by [rule 4(2)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+- Schedule rule 14.5(2)(j): replaced, on 1 July 2015, by [rule 4(1)](../2015/188-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules-no.md#DLM6550817) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules (No 2) 2015 (LI 2015/188).
+
+</details>
+
+(14.6) The Law Society may, after consultation with the New Zealand Bar Association, publish a list of approved bodies, officers, and persons for the purposes of rule 14.5.1(h), together with any restrictions, terms or conditions which may be applicable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 14.6: replaced, on 1 July 2015, by [rule 4(2)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
+
+(14.7) A barrister sole may not (except in criminal proceedings where the client is legally aided or has a pending application for legal aid) accept direct instructions under rules 14.5.2(d) to (h) unless he or she:
+
+- (14.7.1) is practising on his or her own account, in accordance with the provisions of [section 30](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365739) of the Act or is entitled to do so;
+- (14.7.2) has completed any prescribed training requirements set by the Law Society after consultation with the New Zealand Bar Association and has satisfied the Law Society that he or she is a suitable person to accept direct instructions from clients; and
+- (14.7.3) has provided in writing to the prospective client the information required by rules 3.4A and 3.5A and has informed the prospective client in writing of his or her:
+  - (a) capacity and experience in performing the requested service; and
+  - (b) advocacy experience as a barrister; and
+  - (c) any disadvantage which the barrister believes may be suffered by the prospective client if no instructing lawyer is retained.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 14.7: replaced, on 1 July 2015, by [rule 4(2)](../2015/188-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules-no.md#DLM6550817) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules (No 2) 2015 (LI 2015/188).
+
+</details>
+
+(14.8) A barrister sole must not accept direct instructions under rules 14.5.2(d) to (i) if he or she considers that, in all the circumstances, it would be in the best interests of the client or in the interests of justice for an instructing lawyer to be retained.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 14.8: replaced, on 1 July 2015, by [rule 4(2)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
+
+(14.9) Where a barrister sole has accepted direct instructions under rules 14.5.2(d) to (i), he or she must not continue to act if at any stage he or she considers that, in all the circumstances, it would be in the best interests of the client or in the interests of justice, for an instructing lawyer to be retained, but the client is not prepared to retain one. Such a situation is good cause for the purposes of rule 4.2(c).
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 14.9: replaced, on 1 July 2015, by [rule 4(2)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
+
+(14.10) Where a barrister sole accepts direct instructions under rules 14.5.2(d) to (i), all money in advance of such work must be paid into a trust account of a fund holder who must be either:
+
+- (a) a practice (footnote: Under Rule 1.2 ‘practice’ means a law practice, whether conducted by one lawyer, a partnership of lawyers, or an incorporated law firm.); or
+- (b) a person or entity approved for that purpose by the Law Society.
+
+The moneys must be held and dealt with in accordance with terms to be prescribed by the Law Society.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 14.10: replaced, on 1 July 2015, by [rule 4(2)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
+
+(14.11) Nothing in these rules requires a barrister sole to accept direct instructions from a person who is not an instructing lawyer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 14.11: replaced, on 1 July 2015, by [rule 4(2)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
+
+(14.12) The Law Society may at any time or times carry out a review of the intervention provisions set out in rules 14.4 to 14.11 and determine whether and to what extent those provisions are to remain in force. In carrying out any review, the Law Society must consult with the Ministry of Justice, the New Zealand Bar Association, and such other organisations, groups, or persons as the Law Society considers have an interest in the issue.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 14.12: replaced, on 1 July 2015, by [rule 4(2)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
 
 <a id="DLM1437961"></a>
 
 #### General
 
-(14.9) A barrister sole must not do anything to induce persons to suppose that the barrister sole retains a connection with any practice of which he or she was previously a member, or to suppose that there is any connection between the barrister sole and that practice or any other practice.
+(14.13) A barrister sole must not do anything to induce persons to suppose that the barrister sole retains a connection with any practice of which he or she was previously a member, or to suppose that there is any connection between the barrister sole and that practice or any other practice.
 
-(14.10) A barrister sole must not have an arrangement that restricts the complete freedom of a lawyer holding a practising certificate as a barrister and solicitor to instruct any counsel the lawyer or the client selects.
+<details><summary>Amendment history</summary>
 
-- (14.10.1) This rule does not affect the right of a barrister sole to accept a general retainer from a lawyer holding a practising certificate as a barrister and solicitor on behalf of a particular client.
+- Heading above Schedule rule 14.13: inserted, on 1 July 2015, by [rule 4(2)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+- Schedule rule 14.13: replaced, on 1 July 2015, by [rule 4(2)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
 
-(14.11) A barrister sole must keep his or her instructing lawyer reasonably informed of the progress of the brief. A barrister sole should normally seek the consent of the instructing lawyer before interviewing the client or witnesses.
+</details>
 
-(14.12) Correspondence between parties on matters relating to litigation should normally be carried out between the instructing barristers and solicitors.
+(14.14) A barrister sole must not have an arrangement that restricts the complete freedom of an instructing lawyer to instruct any counsel the instructing lawyer or the client selects.
 
-(14.13) A barrister sole should not normally file documents in the court, or in the course of proceedings, which show his or her rooms or chambers as the address for service. There may, however, be exceptional circumstances where it is practicable and necessary to do so. Exceptions would be where the barrister sole is not instructed by a barrister and solicitor in accordance with [rule 14.6](#DLM1437960) or the barrister sole acts under a dispensation granted under rule 14.7.
+- (14.14.1) This rule does not affect the right of a barrister sole to accept a general retainer from an instructing lawyer on behalf of a particular client.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 14.14: inserted, on 1 July 2015, by [rule 4(2)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
+
+(14.15) Except where a barrister has accepted direct instructions under rule 14.5:
+
+- (14.15.1) A barrister sole must keep his or her instructing lawyer reasonably informed of the progress of the brief. A barrister sole should normally seek the consent of the instructing lawyer before interviewing the client or any witness.
+- (14.15.2) Correspondence between parties on matters relating to litigation should normally be carried out between the instructing lawyers.
+- (14.15.3) A barrister sole’s rooms or chambers may be shown as an address for service along with the offices of the instructing lawyer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 14.15: inserted, on 1 July 2015, by [rule 4(2)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
+
+(14.16) In rules 14.4 to 14.15, the term ‘instructing lawyer’ means a person who holds a practising certificate as a barrister and solicitor.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 14.16: inserted, on 1 July 2015, by [rule 4(2)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
+
+(14.17) The foregoing rules 14.4 to 14.16 come into force on 1 July 2015. They replace the previous rules 14.4 to 14.13, which previous rules remain in force until that date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 14.17: inserted, on 1 July 2015, by [rule 4(2)](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550908) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015 (LI 2015/187).
+
+</details>
 
 <a id="DLM1437962"></a>
 
@@ -1114,7 +1263,7 @@ in the same manner as if the lawyer were engaged under an employment agreement.
 - (a) is agreed upon with the client in advance of the sale or leasing of the property involved; and
 - (b) is, in all the circumstances, fair and reasonable having regard to the interests of both the client and the lawyer.
 
-(16.6) Rules 16.3 to 16.5 are subject to any relevant provisions in the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) or any Act passed in substitution for that Act. While the prohibition against lawyers charging by way of commission contained in [section 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the Real Estate Agents Act 1976 remains in force, no part of a lawyer's fee for the provision of real estate services should be calculated as a percentage of or be based solely on the price or rental achieved. (footnote: Section 3(7) of the Real Estate Agents Act 1976, as amended by section 340 of the Lawyers and Conveyancers Act 2006, provides that where a lawyer undertakes the work of a real estate agent, then, in respect of the sale or other disposal of any land or business, the lawyer is not entitled to be remunerated for that work by commission in addition to, or instead of, the professional charges of the lawyer.)
+(16.6) Rules 16.3 to 16.5 are subject to any relevant provisions in the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) or any Act passed in substitution for that Act. While the prohibition against lawyers charging by way of commission contained in [section 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the Real Estate Agents Act 1976 remains in force, no part of a lawyer's fee for the provision of real estate services should be calculated as a percentage of or be based solely on the price or rental achieved. (footnote: [Section 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the Real Estate Agents Act 1976, as amended by [section 340](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367834) of the Lawyers and Conveyancers Act 2006, provides that where a lawyer undertakes the work of a real estate agent, then, in respect of the sale or other disposal of any land or business, the lawyer is not entitled to be remunerated for that work by commission in addition to, or instead of, the professional charges of the lawyer.)
 
 <a id="DLM1437970"></a>
 
@@ -1136,16 +1285,26 @@ John Marshall,<br>President.
 
 C Grice,<br>Executive Director.
 
-<a id="DLM1437972"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 August 2008, are the rules for lawyers relating to the conduct of lawyers and the obligations lawyers owe to their clients.
-
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 24 July 2008.
 
-These rules are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules (No 2) 2015](../2015/188-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules-no.md#DLM6550809) (LI 2015/188)
+
+[Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2015](../2015/187-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6550914) (LI 2015/187)
