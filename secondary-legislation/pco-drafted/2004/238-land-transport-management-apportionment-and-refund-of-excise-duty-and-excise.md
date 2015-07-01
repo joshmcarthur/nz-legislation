@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/238/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/238/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 July 2015
 
 Silvia Cartwright, Governor-General
 
@@ -141,13 +141,13 @@ These regulations come into force on 9 September 2004.
 
 Refunds of excise duty, excise-equivalent duty, and goods and services tax to which persons are entitled under [regulation 5](#DLM277702) are payable at the following rates:
 
-- (a) in respect of motor spirits, at the rate of 65.0026 cents per litre:
+- (a) in respect of motor spirits, at the rate of 68.4526 cents per litre:
 - (b) in respect of liquefied petroleum gas, at the rate of 11.96 cents per litre:
 - (c) in respect of compressed natural gas, at the rate of $3.65 per gigajoule.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6(a): amended, on 1 July 2014, by [regulation 6A(2)](#DLM5434902).
+- Regulation 6(a): amended, on 1 July 2015, by [regulation 6A(2)](#DLM5434902).
 - Regulation 6(b): amended, on 1 October 2010, by [regulation 4(1)](../2010/286-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM3184707) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations (No 2) 2010 (SR 2010/286).
 - Regulation 6(c): amended, on 1 October 2010, by [regulation 4(2)](../2010/286-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM3184707) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations (No 2) 2010 (SR 2010/286).
 
@@ -157,25 +157,13 @@ Refunds of excise duty, excise-equivalent duty, and goods and services tax to wh
 
 #### 6A Rates of refunds in respect of motor spirits increased by 3.45 cents on 1 July in 2013, 2014, and 2015
 
-(1) A rate is amended by this regulation only if the rate is one that is—
-
-- (a) a rate of refunds of excise duty, excise-equivalent duty, and goods and services tax to which persons are entitled under [regulation 5](#DLM277702) in respect of motor spirits; and
-- (b) a rate that is specified in [regulation 6(a)](#DLM277705), and that is expressed in cents per litre; and
-- (c) in force immediately before 1 July in 2013, 2014, or 2015.
-
-(2) The rate is on that date replaced with a new rate calculated by adding to the rate the amount of 3.45 cents.
-
-2015-07-01
-
-[Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](#DLM276771)
-
-Regulation 6A of the principal regulations (as inserted by subsection (1)) is revoked on 1 July 2015 (but without affecting any amendments it makes before or on that date).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 6A: inserted, on 1 July 2013, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/24-customs-and-excise-budget-measuresmotor-spirits-amendment-act-2013.md) of the Customs and Excise (Budget Measures—Motor Spirits) Amendment Act 2013 (2013 No 24).
+- Regulation 6A: revoked, on 1 July 2015, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/24-customs-and-excise-budget-measuresmotor-spirits-amendment-act-2013.md) of the Customs and Excise (Budget Measures—Motor Spirits) Amendment Act 2013 (2013 No 24).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM277710"></a>
 
