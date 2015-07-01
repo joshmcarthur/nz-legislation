@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2015-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 March 2015
+**Version as at:** 1 July 2015
 
 **Assent:** 17 December 1986
 
@@ -3049,11 +3049,12 @@ A management banning order must prohibit the person to whom it applies from bein
 
 #### 46E Offence to breach management banning order
 
-A person who breaches a management banning order made against him or her commits an offence and is liable on summary conviction to a fine not exceeding $60,000.
+A person who breaches a management banning order made against him or her commits an offence and is liable on conviction to a fine not exceeding $60,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 46E: inserted, on 18 December 2013, by [section 35](../2013/143-fair-trading-amendment-act-2013.md#DLM3673085) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 46E: amended, on 1 July 2015, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md) of the Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104).
 
 </details>
 
@@ -4165,6 +4166,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md)
 
 Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630)
 
