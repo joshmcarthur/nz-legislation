@@ -9,9 +9,9 @@ assent: "2014-08-07"
 
 # Veterans' Support Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2015-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 April 2015
+**Version as at:** 1 July 2015
 
 **Assent:** 7 August 2014
 
@@ -3191,7 +3191,7 @@ A person is not entitled to be paid a veteran's pension under section [182](#DLM
 
 #### 191 Entitlement to be paid veteran's pension in specified Pacific country
 
-(1) A person entitled to a veteran’s pension is entitled to be paid the pension in a specified Pacific country at a rate calculated under section [192](#DLM5537720) if subsection (2) or (3) applies to the person.
+(1) A person entitled to a veteran’s pension is entitled to be paid the pension in a specified Pacific country at a rate calculated under section [192](#DLM5537720) if subsection (2) or (3) or (4) applies to the person.
 
 (2) This subsection applies to a person—
 
@@ -3207,7 +3207,30 @@ A person is not entitled to be paid a veteran's pension under section [182](#DLM
 - (a) who was, immediately before this Part came into force, being paid a veteran’s pension while resident in a specified Pacific country under [section 74O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 as it was immediately before that date; and
 - (b) who is resident in a specified Pacific country when each payment of the veteran’s pension is due to be made to him or her.
 
+(4) This subsection applies to a person—
+
+- (a) who, on or after the date this subsection comes into force, makes an application to be paid a veteran’s pension in a specified Pacific country; and
+- (b) who is resident in the Cook Islands, Niue, or Tokelau on the date of the application; and
+- (c) who, before he or she left New Zealand to reside in one of the countries or in the territory specified in paragraph (b), met the residential qualifications for New Zealand superannuation set out in [section 8(b) and (c)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113989) of the New Zealand Superannuation and Retirement Income Act 2001; and
+- (d) who is resident in a specified Pacific country when each payment of the veteran’s pension is due to be paid to him or her.
+
+(5) If subsection (4) applies, an application to be paid a veteran’s pension in a specified Pacific country must be made in addition to an application to be paid a veteran’s pension under [section 11D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
+
+(6) The applications referred to in subsection (5) may be made together or separately, and may be made—
+
+- (a) before an applicant meets the age qualification for New Zealand superannuation in [section 7](../2001/84-new-zealand-superannuation-act-2001.md#DLM113987) of the New Zealand Superannuation and Retirement Income Act 2001, in anticipation of becoming entitled to be paid a veteran’s pension on reaching the qualifying age; or
+- (b) when or after the applicant meets the age qualification.
+
 1954 No 54 [s 74O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 191(1): amended, on 1 July 2015, by [section 9(1)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222924) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+- Section 191(4): inserted, on 1 July 2015, by [section 9(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222924) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+- Section 191(5): inserted, on 1 July 2015, by [section 9(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222924) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+- Section 191(6): inserted, on 1 July 2015, by [section 9(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222924) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+
+</details>
 
 <a id="DLM5537720"></a>
 
@@ -3246,14 +3269,24 @@ A person is not entitled to be paid a veteran's pension under section [182](#DLM
 
 #### 193 Commencement and termination of payments
 
-(1) The commencement date of payment of a pension paid under section [191](#DLM5537707) is,—
+(1) The commencement date of payment of a pension paid under [section 191](#DLM5537707) is,—
 
-- (a) in the case of a person to whom section [191](#DLM5537707)(2) applies, the first pay day after the date of the person’s departure from New Zealand; and
-- (b) in the case of a person to whom section [191](#DLM5537707)(3) applies, the first pay day after the date on which this section comes into force.
+- (a) in the case of a person to whom [section 191(2)](#DLM5537707) applies, the first pay day after the date of the person’s departure from New Zealand; and
+- (b) in the case of a person to whom [section 191(3)](#DLM5537707) applies, the first pay day after the date on which this section comes into force; and
+- (c) in the case of a person to whom [section 191(4)](#DLM5537707) applies, the later of—
+  - (i) the date that the person meets the age qualification for New Zealand superannuation in [section 7](../2001/84-new-zealand-superannuation-act-2001.md#DLM113987) of the New Zealand Superannuation and Retirement Income Act 2001; and
+  - (ii) the date that the application referred to in [section 191(4)](#DLM5537707) is made.
 
-(2) When a person being paid a pension under section [191](#DLM5537707) dies, the pension terminates on a date to be determined by VANZ, being a date not more than 4 weeks after the person's date of death.
+(2) When a person being paid a pension under [section 191](#DLM5537707) dies, the pension terminates on a date to be determined by VANZ, being a date not more than 4 weeks after the person's date of death.
 
 1954 No 54 s 74Q
+
+<details><summary>Amendment history</summary>
+
+- Section 193(1)(b): amended, on 1 July 2015, by [section 10(1)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222925) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+- Section 193(1)(c): inserted, on 1 July 2015, by [section 10(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222925) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+
+</details>
 
 <a id="DLM5538051"></a>
 
@@ -6974,5 +7007,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61): [subpart 2](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222922)
 
 Social Security Amendment Act 2015 (2015 No 41): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md)
