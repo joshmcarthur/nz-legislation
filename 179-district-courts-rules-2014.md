@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # District Courts Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2015-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2015
+**Version as at:** 1 July 2015
 
 Jerry Mateparae, Governor-General
 
@@ -3009,7 +3009,7 @@ A document may be served at an address for service by leaving the document at th
 (1) When a document is served on a party or person in accordance with [rule 6.1(1)(d)(i) or (ii)](#DLM4874294), that document must,—
 
 - (a) if posted to a post office box address, be treated as served on the earlier of—
-  - (i) the third working day after the day on which it was posted; or
+  - (i) the fifth working day after the day on which it was posted; or
   - (ii) the day on which it was received; and
 - (b) if left at a document exchange, be treated as served on the earlier of—
   - (i) the second working day after the day on which it was left; or
@@ -3040,7 +3040,7 @@ A document may be served at an address for service by leaving the document at th
 
 (7) Despite subclause (1), when a document is served in accordance with [rule 6.1(1)(d)(i) or (ii) or (e)](#DLM4874294), it is to be treated as served on the earlier of—
 
-- (a) the sixth working day after the day on which it was posted; and
+- (a) the eighth working day after the day on which it was posted; and
 - (b) the day on which it was received.
 
 (8) Subclause (9) applies to a document that is—
@@ -3055,6 +3055,13 @@ A document may be served at an address for service by leaving the document at th
 (11) Despite subclause (3), when a document is, under [rule 6.1(1)(d)(iii)](#DLM4874294) transmitted electronically to the fax number or email address of a solicitor in a State or territory of Australia at a time later than 5 pm in that State or territory, it is to be treated as having been served on the first subsequent working day.
 
 [HCR 6.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.6(1)(a)(i): amended, on 1 July 2015, by [rule 4(1)](../2015/103-district-courts-amendment-rules-2015.md#DLM6464452) of the District Courts Amendment Rules 2015 (LI 2015/103).
+- Rule 6.6(7)(a): amended, on 1 July 2015, by [rule 4(2)](../2015/103-district-courts-amendment-rules-2015.md#DLM6464452) of the District Courts Amendment Rules 2015 (LI 2015/103).
+
+</details>
 
 <a id="DLM4874302"></a>
 
@@ -3489,11 +3496,14 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 (6) Memoranda filed under subclause (4) or (5) may also address matters that fall within subclause (3)(e).
 
+(7) Any memorandum under this subpart may be filed by fax or email transmission.
+
 [HCR 7.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
 
 <details><summary>Amendment history</summary>
 
 - Rule 7.2(1): replaced, on 1 January 2015, by [rule 6](347-district-courts-amendment-rules-2014.md#DLM6312388) of the District Courts Amendment Rules 2014 (LI 2014/347).
+- Rule 7.2(7): inserted, on 1 July 2015, by [rule 5](../2015/103-district-courts-amendment-rules-2015.md#DLM6464453) of the  District Courts Amendment Rules 2015 (LI 2015/103).
 
 </details>
 
@@ -6045,7 +6055,7 @@ Every statement that, in accordance with [section 156](../../../act/public/2006/
 
 (2) If a document relating to the application is served on the applicant by post in accordance with subclause (1)(a), it is to be treated as having been served on the earlier of—
 
-- (a) the sixth working day after the date on which it was posted; and
+- (a) the eighth working day after the date on which it was posted; and
 - (b) the day on which it was received.
 
 (3) If a document relating to the application is served on the applicant by fax, the document must, subject to sublauses (4) and (5), be treated as having been served on the day on which it was sent.
@@ -6055,6 +6065,12 @@ Every statement that, in accordance with [section 156](../../../act/public/2006/
 (5) A document sent to a fax number in Australia must, unless the contrary is proved, be treated as having been received in a complete and legible condition.
 
 [HCR 9.63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.54(2)(a): amended, on 1 July 2015, by [rule 6](../2015/103-district-courts-amendment-rules-2015.md#DLM6464454) of the District Courts Amendment Rules 2015 (LI 2015/103).
+
+</details>
 
 <a id="DLM6121758"></a>
 
@@ -6341,6 +6357,7 @@ If it appears to the taker that the person making the affidavit is wholly or par
 
 **Registrar** includes—
 
+- (aa) a Registrar of the High Court:
 - (a) a Deputy Registrar of the High Court:
 - (b) a Registrar of a District Court:
 - (c) a Deputy Registrar of a District Court
@@ -6348,6 +6365,12 @@ If it appears to the taker that the person making the affidavit is wholly or par
 **solicitor** means a person enrolled as a barrister and solicitor of the High Court.
 
 [HCR 9.85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.75(4)(aa): inserted, on 1 July 2015, by [rule 7](../2015/103-district-courts-amendment-rules-2015.md#DLM6464455) of the  District Courts Amendment Rules 2015 (LI 2015/103).
+
+</details>
 
 <a id="DLM4874660"></a>
 
@@ -6474,9 +6497,8 @@ SR 2009/257 [r 2.44](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (1) The features of the short trial procedure are as follows:
 
-|  |  |  |
-| --- | --- | --- |
 | **Steps** |  | **Requirements** |
+| --- | --- | --- |
 | 1 | Affidavits of evidence | The only evidential statements allowed to be produced are the affidavits of evidence. |
 | 2 | Oral evidence | Supplementary evidence or oral evidence in reply is allowed. |
 | 3 | Production of bundles of documents for trial | Bundles are required. |
@@ -7868,10 +7890,17 @@ The plaintiff may proceed against any 1 or more defendants under [rule 15.7](#DL
 (5) For the purposes of this rule and [rule 15.9](#DLM4896115), **liquidated demand** means a sum that—
 
 - (a) has been quantified in, or can be precisely calculated on the basis of, a contract relied on by the plaintiff; or
+- (ab) is quantified in, or can be precisely calculated on the basis of, or by reference to, an enactment relied on by the plaintiff; or
 - (b) has been determined by agreement, mediation, arbitration, or previous litigation between the same parties; or
 - (c) is a reasonable price for goods supplied or services rendered (when no contract quantifies the price).
 
 [HCR 15.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.7(5)(ab): inserted, on 1 July 2015, by [rule 8](../2015/103-district-courts-amendment-rules-2015.md#DLM6464456) of the  District Courts Amendment Rules 2015 (LI 2015/103).
+
+</details>
 
 <a id="DLM4896114"></a>
 
@@ -8149,9 +8178,15 @@ The court may, on the application of any party, before, at, or after the trial o
 - (b) an accountant; or
 - (c) the Registrar and an accountant.
 
-(2) Unless otherwise ordered, an accountant who takes an account must be a chartered accountant in public practice who is a member of the New Zealand Institute of Chartered Accountants.
+(2) Unless otherwise ordered, an accountant who takes an account must be a qualified statutory accountant (within the meaning of [section 5(1)](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013).
 
 [HCR 16.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 16.6(2): amended, on 1 July 2015, by [rule 9](../2015/103-district-courts-amendment-rules-2015.md#DLM6464457) of the District Courts Amendment Rules 2015 (LI 2015/103).
+
+</details>
 
 <a id="DLM4890396"></a>
 
@@ -12505,7 +12540,7 @@ And \[*full name, place of residence, occupation*\]
 
 (defendant)
 
-###### *Include the following if there is a counterclaim against both the plaintiff and another person.*
+###### Include the following if there is a counterclaim against both the plaintiff and another person.
 
 Between \[*full name, place of residence, occupation*\]
 
@@ -13512,7 +13547,7 @@ I certify that at the time and place appointed set out in paragraph 1/at \[*time
 | --- |
 | \*Select one. |
 
-- *Select the statement that applies*.
+###### Select the statement that applies
 
 *Statement A*
 
@@ -14069,7 +14104,7 @@ On the application of \[*full name*\], and the court being satisfied that the de
 | --- |
 | \*Select one. |
 
-###### Statement B
+###### *Statement B*
 
 The defendant be discharged from custody under the order of committal issued in this proceeding on the following terms: \[*state terms, including, if so ordered, liability to rearrest if the terms are not complied with*\].
 
@@ -14105,9 +14140,8 @@ and
 
 ###### *Complete the following table.*
 
-|  |  |  |  |
-| --- | --- | --- | --- |
 | **Date of judgment (or order)** | **How payment ordered** | **Amount of debt and costs ($)** | **Amount remaining due ($)** |
+| --- | --- | --- | --- |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
@@ -14310,9 +14344,8 @@ If you have indicated that you want the court bailiff to serve the summons, you 
 
 ###### Step 6: Provide details about the enforcement action that has been considered or tried.
 
-|  |  |
-| --- | --- |
 | **List the enforcement action considered or taken in this matter** | **Explain why the enforcement action was either inappropriate or unsuccessful** |
+| --- | --- |
 |  |  |
 
 ###### Step 7: Provide the details of the judgment debt and any enforcement costs you want to claim.
@@ -15197,9 +15230,8 @@ and \[*Full name(s)*\] (judgment debtor(s))
 
 The following proceeds and expenses have been recorded from the sale of property seized under a warrant to seize property.
 
-|  |  |  |
-| --- | --- | --- |
 | **Particulars** | **Reference** | **Amount ($)** |
+| --- | --- | --- |
 | Gross proceeds of sale of seized property |  |  |
 | Less costs of seizure paid by bailiff |  |  |
 | Amount payable to judgment creditor |  |  |
@@ -15388,9 +15420,8 @@ On \[*Judgment date*\], the District Court at \[*place*\] ordered \[*Name of def
 
 The details of the chattels to be recovered are:
 
-|  |  |
-| --- | --- |
 | **Description of chattels to be recovered** | **Location of chattels** |
+| --- | --- |
 |  |  |
 
 A return must be completed for this warrant.
@@ -17336,7 +17367,7 @@ Signature:
 
 [r 20.40(1)](#DLM4890540)
 
-*Complete and insert the heading as set out in [form 19](#DLM6120617).*
+*Complete and insert the heading as set out in [form 91](#DLM6125648).*
 
 ###### **To** the Registrar
 
@@ -17370,6 +17401,12 @@ Signature:
 
 This notice is filed by \[*full name*\] whose address for service is \[*address*\].
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 96: amended, on 1 July 2015, by [rule 10(1)](../2015/103-district-courts-amendment-rules-2015.md#DLM6464458) of the District Courts Amendment Rules 2015 (LI 2015/103).
+
+</details>
+
 <a id="DLM6124970"></a>
 
 ### 97 Restraining order
@@ -17378,7 +17415,7 @@ This notice is filed by \[*full name*\] whose address for service is \[*address*
 
 [Section 16](../../../act/public/1997/92-harassment-act-1997.md#DLM417753), Harassment Act 1997
 
-*Complete and insert the heading as set out in [form 19](#DLM6120617).*
+*Complete and insert the heading as set out in [form 91](#DLM6125648).*
 
 - (1) On application, the court makes a restraining order against \[*full name*\], the respondent.
 - (2) *Omit this paragraph if it does not apply.*
@@ -17502,6 +17539,12 @@ If you need help, consult a lawyer or contact a District Court office immediatel
 ###### Registry hours
 
 The registries of the District Court are open from 9 am to 5 pm on Mondays to Fridays inclusive.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 97: amended, on 1 July 2015, by [rule 10(2)](../2015/103-district-courts-amendment-rules-2015.md#DLM6464458) of the District Courts Amendment Rules 2015 (LI 2015/103).
+
+</details>
 
 <a id="DLM6124984"></a>
 
@@ -18058,12 +18101,18 @@ You can oppose this application by—
 
 You must do this within whichever of the following periods is shorter:
 
-- (a) 15 working days after the date on which you are served with this application:
-- (b) any period fixed by the court of less than 15 working days after you have been served with the order fixing that period.
+- (a) 10 working days after the date on which you are served with this application:
+- (b) any period fixed by the court of less than 10 working days after you have been served with the order fixing that period.
 
 ###### What will happen if I do not file and serve an application seeking an order that recognition and enforcement be refused?
 
 If you do not file and serve such an application, the Registrar will proceed to enter the award as a judgment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 106: amended, on 1 July 2015, by [rule 10(3)](../2015/103-district-courts-amendment-rules-2015.md#DLM6464458) of the District Courts Amendment Rules 2015 (LI 2015/103).
+
+</details>
 
 <a id="DLM6125540"></a>
 
@@ -18599,13 +18648,13 @@ A joint memorandum or separate memoranda must be filed and served in accordance 
 | 22 | Commencement of response to appeal | 0.2 | 0.2 | 0.5 |
 | 23 | Case management (as for ordinary proceeding) | 0.1 | 0.2 | 0.4 |
 | 24 | Preparing of case on appeal | 0.5 | 0.5 | 1.0 |
-| 24A | Preparation of written submissions | 0.5 | 1.5 | 0.3 |
+| 24A | Preparation of written submissions | 0.5 | 1.5 | 3.0 |
 | 25 | Appearance at hearing as principal counsel | The time occupied by the hearing measured in quarter days |  |  |
 | 26 | Second and subsequent counsel, if allowed by court | Fifty percent of allowance for appearance by principal counsel |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4: amended, on 1 January 2015, by [rule 11](347-district-courts-amendment-rules-2014.md#DLM6312373) of the District Courts Amendment Rules 2014 (LI 2014/347).
+- Schedule 4 item 24A: replaced, on 1 July 2015, by [rule 11](../2015/103-district-courts-amendment-rules-2015.md#DLM6464459) of the  District Courts Amendment Rules 2015 (LI 2015/103).
 
 </details>
 
@@ -18615,11 +18664,19 @@ A joint memorandum or separate memoranda must be filed and served in accordance 
 
 [r 14.4](#DLM4908705)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 5: replaced, on 1 July 2015, by [rule 12](../2015/103-district-courts-amendment-rules-2015.md#DLM6464460) of the  District Courts Amendment Rules 2015 (LI 2015/103).
+
+</details>
+
+**Note**: The following are the appropriate daily recovery rates for the categories of the proceedings referred to in [rule 14.3](#DLM4908703).
+
 | **Category of proceedings referred to in rule 14.3** | **Appropriate daily recovery rate** |
 | --- | --- |
-| Category 1 proceedings | $1,030 per day |
-| Category 2 proceedings | $1,550 per day |
-| Category 3 proceedings | $2,300 per day |
+| Category 1 proceedings | $1,180 per day |
+| Category 2 proceedings | $1,780 per day |
+| Category 3 proceedings | $2,640 per day |
 
 Michael Webster,<br>Clerk of the Executive Council.
 
@@ -18642,5 +18699,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[District Courts Amendment Rules 2015](../2015/103-district-courts-amendment-rules-2015.md#DLM6464445) (LI 2015/103)
 
 [District Courts Amendment Rules 2014](347-district-courts-amendment-rules-2014.md#DLM6312377) (LI 2014/347)
