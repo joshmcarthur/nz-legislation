@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2014-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 December 2014
+**Version as at:** 1 July 2015
 
 **Assent:** 17 October 2011
 
@@ -6616,8 +6616,6 @@ The provisions specified in [section 2(1)(b)](#DLM4059601) apply to any proceedi
 >   - (ii) grants a defendant bail under section 28 of the Bail Act 2000; or
 >   - (iii) remands a defendant in custody under section 46(2) of the Summary Proceedings Act 1957; and
 
-.
-
 (4) Until the date appointed under section 2(2) or provided by section 2(3), [section 211](#DLM3865769) must be read as if the offences prescribed in that section were punishable on summary conviction.
 
 <a id="DLM3865808"></a>
@@ -6870,49 +6868,25 @@ The [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmc
 
 #### 408 Regulations providing for transitional matters
 
-(1) The Governor-General may, by Order in Council, make regulations—
+<details><summary>Amendment history</summary>
 
-- (a) providing transitional and savings provisions concerning the coming into force of this Act, which may be in addition to or in place of the transitional and savings provisions of this Part and of any of the following enactments:
-  - (i) [Bail Amendment Act 2011](82-bail-amendment-act-2011.md#DLM4057400):
-  - (ii) [Children, Young Persons and Their Families Amendment Act (No 2) 2011](33-children-young-persons-and-their-families-amendment-act-2011.md#DLM3555803):
-  - (iii) [Crimes Amendment Act (No 4) 2011](85-crimes-amendment-act-no-4-2011.md#DLM4057903):
-  - (iv) [Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011](87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058203):
-  - (v) [Summary Proceedings Amendment Act (No 2) 2011](94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059011):
-- (b) to facilitate the bringing into force of any regulations under this Act:
-- (c) providing that subject to such conditions as are specified in the regulations, during a specified transitional period,—
-  - (i) specified provisions of this Act (including definitions) do not apply:
-  - (ii) specified terms have the meanings given to them by the regulations:
-  - (iii) specified provisions repealed or amended or revoked by this Act are to continue to apply:
-- (d) providing for any other matters necessary for facilitating or ensuring an orderly transition from the provisions of any enactments replaced by this Act to the provisions of this Act.
+- Section 408: expired, on 1 July 2015, by [section 410](#DLM3865820).
 
-(2) No regulations made under this section may be made, or continue in force, later than 2 years after the commencement date as defined in [section 394](#DLM3865811).
+</details>
+
+*\[Expired\]*
 
 <a id="DLM3360631"></a>
 
 #### 409 Regulations making consequential amendments
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister of Justice, make regulations under this section that amend any enactment made or enacted before, on, or after the commencement date as defined in [section 394](#DLM3865811) for the purposes of making that enactment consistent with this Act, by omitting or modifying references to:
-
-- (a) the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742):
-- (b) “summary conviction” or “conviction on indictment” or any related terminology:
-- (c) “summary offence” or any related terminology:
-- (d) the “laying of a complaint” or any related terminology:
-- (e) “an information” or “an informant” or any related terminology:
-- (f) the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381):
-- (g) “indictable” or “indictment” or any related terminology:
-- (h) “committal” or any related terminology:
-- (i) “accused” or any related terminology.
-
 <details><summary>Amendment history</summary>
 
-- Section 409: amended, on 1 July 2013, by [section 22(1)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785533) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
-- Section 409(e): amended, on 1 July 2013, by [section 22(2)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785533) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
-- Section 409(f): inserted, on 1 July 2013, by [section 22(3)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785533) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
-- Section 409(g): inserted, on 1 July 2013, by [section 22(3)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785533) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
-- Section 409(h): inserted, on 1 July 2013, by [section 22(3)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785533) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
-- Section 409(i): inserted, on 1 July 2013, by [section 22(3)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785533) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
+- Section 409: expired, on 1 July 2015, by [section 410](#DLM3865820).
 
 </details>
+
+*\[Expired\]*
 
 <a id="DLM3865820"></a>
 
@@ -7223,13 +7197,9 @@ OIC SR 2013/162 2013-07-01
 
 > - (a) power to make orders of any kind provided under section 197 or 205 of the Criminal Procedure Act 2011, subject to section 198 of that Act:
 
-.
-
 [Section 9E(b)](../1957/87-summary-proceedings-act-1957.md#DLM311173): repeal and substitute:
 
 > - (b) power to make orders of any kind provided under section 200 or 202 of the Criminal Procedure Act 2011:
-
-.
 
 [Section 36(1B)](../1957/87-summary-proceedings-act-1957.md#DLM311631): repeal.
 
@@ -7422,8 +7392,6 @@ OIC SR 2013/162 2013-07-01
 [Section 161(a)](../1999/142-animal-welfare-act-1999.md#DLM51910): repeal and substitute:
 
 > - (a) be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
-
-.
 
 [Section 162(3)](../1999/142-animal-welfare-act-1999.md#DLM51911): omit “For the purposes of the Summary Proceedings Act 1957, an” and substitute “An”.
 
@@ -7868,8 +7836,6 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 > - (a) be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
 
-.
-
 [Section 372(3)](../2004/72-building-act-2004.md#DLM309023): omit “For the purposes of the Summary Proceedings Act 1957, an” and substitute “An”.
 
 [Section 376](../2004/72-building-act-2004.md#DLM309028): repeal.
@@ -8013,8 +7979,6 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 [Section 60(a)](../2002/12-cadastral-survey-act-2002.md#DLM142621): repeal and substitute:
 
 > - (a) be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
-
-.
 
 [Section 61(3)](../2002/12-cadastral-survey-act-2002.md#DLM142622): omit “For the purposes of the Summary Proceedings Act 1957, an” and substitute “An”.
 
@@ -8304,8 +8268,6 @@ Section 6(1): omit “on indictment”.
 
 > - (a) be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
 
-.
-
 [Section 58(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md): omit “For the purposes of the Summary Proceedings Act 1957, an” and substitute “An”.
 
 [Section 64(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md): omit “Part 4 of the Summary Proceedings Act 1957” and substitute “Part 6 of the Criminal Procedure Act 2011”.
@@ -8319,8 +8281,6 @@ Section 6(1): omit “on indictment”.
 Heading above section 65: repeal and substitute:
 
 > ### Charging documents and burden of proof
-
-.
 
 [Section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md): repeal and substitute:
 
@@ -8371,8 +8331,6 @@ Heading above section 65: repeal and substitute:
 [Section 65P(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md): omit and substitute:
 
 > - (a) the defendant may be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
-
-.
 
 [Section 65P(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md): omit “summary”.
 
@@ -8773,8 +8731,6 @@ Definition of **charged** in [section 2(1)](../1995/55-criminal-investigations-b
 
 > **charged**, in relation to a person, means that a charging document charging the person with an offence has been filed in a District Court (including in relation to proceedings in the Youth Court)
 
-.
-
 Paragraph (c) of the definition of **conviction** in [section 2(1)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913): omit “an information” and substitute “a charge”.
 
 Definition of **indictable offence** in [section 2(1)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913): repeal.
@@ -8835,8 +8791,6 @@ Paragraph (b)(iii) of the definition of **prosecutor** in [section 5](../2009/8-
 [Section 78(2)(a)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451221): repeal and substitute:
 
 > - (a) subpart 6 of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications:
-
-.
 
 [Section 78(2)(b)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451221): repeal.
 
@@ -9036,8 +8990,6 @@ Paragraph (d) of the definition of **fine** in [section 280C](https://github.com
 
 > - (a) that person has been ordered to pay a fine and costs under section 375 of the Criminal Procedure Act 2011, or is deemed to have been so ordered under section 21(5) of the Summary Proceedings Act 1957; or
 
-.
-
 [Section 23A(2)](../1996/13-dog-control-act-1996.md#DLM374846): omit “summary”.
 
 [Section 24(5)](../1996/13-dog-control-act-1996.md#DLM374850): omit “summary”.
@@ -9045,8 +8997,6 @@ Paragraph (d) of the definition of **fine** in [section 280C](https://github.com
 [Section 25(2)(a)](../1996/13-dog-control-act-1996.md#DLM374853): repeal and substitute:
 
 > - (a) that person has been ordered to pay a fine and costs under section 375 of the Criminal Procedure Act 2011, or is deemed to have been so ordered under section 21(5) of the Summary Proceedings Act 1957; or
-
-.
 
 [Section 28(5)](../1996/13-dog-control-act-1996.md#DLM374860): omit “summary”.
 
@@ -9103,8 +9053,6 @@ Paragraph (d) of the definition of **fine** in [section 280C](https://github.com
 [Section 65(2)(a)](../1996/13-dog-control-act-1996.md#DLM375431): repeal and substitute:
 
 > - (a) be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
-
-.
 
 [Section 66(3)](../1996/13-dog-control-act-1996.md#DLM375433): omit “For the purposes of the Summary Proceedings Act 1957, an” and substitute “An”.
 
@@ -9627,6 +9575,12 @@ Section 238C(1): omit “summary”.
 > (2) If this section applies, the party may appeal against the determination to the High Court on a question of law only.
 >
 > (3) To lodge an appeal the party must, within 15 days after the determination, file in the office of the court to which the appeal is being taken a notice of appeal in the prescribed form.
+>
+> <details><summary>Amendment history</summary>
+>
+> -
+>
+> </details>
 
 [Section 69](../1999/55-extradition-act-1999.md#DLM26748): repeal and substitute:
 
@@ -9885,8 +9839,6 @@ Section 238C(1): omit “summary”.
 
 > - (a) be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
 
-.
-
 [Section 41A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md): repeal and substitute:
 
 > (2) Despite section 21 of the Summary Proceedings Act 1957, leave of a District Court Judge or Registrar to file a charging document is not necessary if the Registrar commences proceedings for an infringement offence by filing a charging document under the Criminal Procedure Act 2011.
@@ -10055,8 +10007,6 @@ Section 238C(1): omit “summary”.
 > - (b) where—
 >   - (i) a person is charged with an infringement offence against this Act and proceedings in respect of that offence are commenced under the Criminal Procedure Act 2011 (not by way of an infringement notice); and
 >   - (ii) the person is found guilty of, or pleads guilty to, that offence:
-
-.
 
 [Section 260](../1996/88-fisheries-act-1996.md#DLM399317) and heading above section 260: repeal.
 
@@ -10445,8 +10395,6 @@ Paragraph (b) of the definition of **serious crime** in [section 4](https://gith
 
 > - (a) be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
 
-.
-
 [Section 112(2)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384916): omit “for the purpose of the Summary Proceedings Act 1957,”.
 
 [Section 114(1), (2), and (3)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384918): omit “summary”.
@@ -10550,8 +10498,6 @@ Paragraph (b) of the definition of **serious crime** in [section 4](https://gith
 Definition of **enforcement action** in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) paragraphs (a)(i) and (b)(i): repeal and substitute in each case:
 
 > - (i) the filing of a charging document under this Act; or
-
-.
 
 [Section 50(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md): omit “summary”.
 
@@ -11012,8 +10958,6 @@ Insert after [section 10](../1908/81-industrial-and-provident-societies-act-1908
 [Heading above section 433](../2006/55-insolvency-act-2006.md#DLM387831): omit and substitute:
 
 > ### Offences in relation to Assignee
-
-.
 
 [Heading to section 433](../2006/55-insolvency-act-2006.md#DLM387831): omit and substitute “**Offences in relation to Assignee**”.
 
@@ -11608,8 +11552,6 @@ New [section 57AA(4) and (5)](13-land-transport-road-safety-and-other-matters-am
 
 > - (k) section 10 of the Criminal Procedure Act 2011; or
 
-.
-
 [Section 110(4)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366140): omit “summary”.
 
 [Section 111(2)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366141): omit “summary”.
@@ -11738,8 +11680,6 @@ Section 16: insert “on conviction” after “liable”.
 
 > - (a) be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
 
-.
-
 [Section 14(3)](../1979/41-litter-act-1979.md#DLM33463): omit “For the purposes of the Summary Proceedings Act 1957, an” and substitute “An”.
 
 [Section 19](../1979/41-litter-act-1979.md#DLM33482): repeal.
@@ -11822,8 +11762,6 @@ Section 16: insert “on conviction” after “liable”.
 
 > - (a) be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
 
-.
-
 [Section 699C(2)](../1974/66-local-government-act-1974.md#DLM424283): omit “, for the purposes of the Summary Proceedings Act 1957,”.
 
 <a id="DLM3361244"></a>
@@ -11874,8 +11812,6 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 > ### Time for filing charging document
 
-.
-
 [Section 241](../2002/84-local-government-act-2002.md#DLM174047): repeal and substitute:
 
 > #### 241 Time for filing charging document
@@ -11885,8 +11821,6 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 [Section 244(a)](../2002/84-local-government-act-2002.md#DLM174056): repeal and substitute:
 
 > - (a) be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
-
-.
 
 [Section 244(1)(a)](../2002/84-local-government-act-2002.md#DLM174056) (as inserted by [section 7](../2012/121-local-government-alcohol-reform-amendment-act-2012.md#DLM4925735) of the Local Government (Alcohol Reform) Amendment Act 2012): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
@@ -12210,8 +12144,6 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 > - (a) be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
 
-.
-
 [Section 423(3)](../1994/104-maritime-transport-act-1994.md#DLM338386): omit “For the purposes of the Summary Proceedings Act 1957, an” and substitute “An”.
 
 [Section 460(1) and (2)](../1994/104-maritime-transport-act-1994.md#DLM338888): insert “on conviction” after “liable”.
@@ -12291,8 +12223,6 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 Paragraph (a)(ii) of the definition of **special patient** in [section 2](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181): repeal and substitute:
 
 > - (ii) section 169 of the Criminal Procedure Act 2011; or
-
-.
 
 [Section 23(4)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263041): omit “Sections 20, 38, and 39 of the Summary Proceedings Act 1957” and substitute “Sections 159 and 161 to 165 of the Criminal Procedure Act 2011”.
 
@@ -12421,8 +12351,6 @@ Insert after [section 12B](../1975/116-misuse-of-drugs-act-1975.md#DLM436285):
 >
 > 1961 No 43 s 344AA
 
-.
-
 [Section 12C(3)](../1975/116-misuse-of-drugs-act-1975.md#DLM436404): omit “on indictment”.
 
 [Section 13(3)](../1975/116-misuse-of-drugs-act-1975.md#DLM436407): insert “on conviction” after “liable”.
@@ -12527,8 +12455,6 @@ Definition of **served** in [section 31(5)](../1975/116-misuse-of-drugs-act-1975
 [Section 112(1)(a)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188901): repeal and substitute:
 
 > - (a) be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
-
-.
 
 [Section 142(5)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188939): omit “For the purposes of the Summary Proceedings Act 1957, an” and substitute “An”.
 
@@ -12710,8 +12636,6 @@ Paragraph (b) of the definition of **serious crime** in [section 4H(2)](https://
 
 > - (a) a charging document may be filed only with the consent of the Attorney-General and on his or her certificate that it is expedient that the charging document be filed:
 
-.
-
 [Section 8(2)](../1999/10-nuclear-test-ban-act-1999.md#DLM20109): omit “summary”.
 
 [Section 9(2)](../1999/10-nuclear-test-ban-act-1999.md#DLM20110): omit “summary”.
@@ -12808,8 +12732,6 @@ Paragraph (b) of the definition of **serious crime** in [section 4H(2)](https://
 > - (d) in a hospital or secure facility pursuant to an order under—
 >   - (i) section 171(2) or 184T(3) or (4) of the Summary Proceedings Act 1957; or
 >   - (ii) section 169 of the Criminal Procedure Act 2011:
-
-.
 
 [Section 92(4)](../2002/10-parole-act-2002.md#DLM139362): omit “Part 4 of the Summary Proceedings Act 1957, or (as the case may require) Part 13 of the Crimes Act 1961,” and substitute “subpart 4 of Part 6 of the Criminal Procedure Act 2011”.
 
@@ -12968,8 +12890,6 @@ Definition of **proceedings** in [section 22(1)](../1981/12-petroleum-demand-res
 [Section 128(1)(a)](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397731): repeal and substitute:
 
 > - (a) be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
-
-.
 
 [Section 128(2)](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397731): repeal and substitute:
 
@@ -13169,8 +13089,6 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 > - (ii) constitutes an imprisonable offence; or
 
-.
-
 <a id="DLM3361340"></a>
 
 #### [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944) (1976 No 166)
@@ -13342,8 +13260,6 @@ Second column of the item relating to Non-performance of bail conditions under t
 [Section 128A(a)](../1989/148-radiocommunications-act-1989.md#DLM197370): repeal and substitute:
 
 > - (a) be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
-
-.
 
 [Section 134A(2)](../1989/148-radiocommunications-act-1989.md#DLM197904): omit “summary”.
 
@@ -13615,8 +13531,6 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 > - (a) be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
 
-.
-
 [Section 343C(2)](../1991/69-resource-management-act-1991.md#DLM239075): omit “for the purposes of the Summary Proceedings Act 1957,”.
 
 [Section 352A(1)](../1991/69-resource-management-act-1991.md#DLM239303): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
@@ -13722,8 +13636,6 @@ Definition of **Registrar** in [section 352A(4)](../1991/69-resource-management-
 [Section 162B(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md): repeal and substitute:
 
 > - (a) be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
-
-.
 
 [Section 162C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md): omit “for the purposes of the Summary Proceedings Act 1957,”.
 
@@ -14231,19 +14143,13 @@ Definition of **crime involving dishonesty** in [section 2(1)](../1981/113-summa
 
 > **crime involving dishonesty** has the meaning given to it in section 2(1) of the Crimes Act 1961
 
-.
-
 Definition of **crime involving violence** in [section 2(1)](../1981/113-summary-offences-act-1981.md#DLM53353): repeal and substitute in its appropriate alphabetical order:
 
 > **offence involving violence** means an offence against any of the provisions listed in Schedule 3
 
-.
-
 Definition of **is liable** in [section 2(1)](../1981/113-summary-offences-act-1981.md#DLM53353): repeal and substitute:
 
 > **is liable** means is liable on conviction
-
-.
 
 [Section 6(2)](../1981/113-summary-offences-act-1981.md#DLM53510): repeal and substitute:
 
@@ -14264,8 +14170,6 @@ Definition of **is liable** in [section 2(1)](../1981/113-summary-offences-act-1
 [Section 38B(1)(a)](../1981/113-summary-offences-act-1981.md#DLM53721): repeal and substitute:
 
 > - (a) be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
-
-.
 
 [Section 38C(2)](../1981/113-summary-offences-act-1981.md#DLM53723): omit “for the purposes of the Summary Proceedings Act 1957,”.
 
@@ -14512,8 +14416,6 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 >   - (i) in the case of a prosecution against a trade union or branch, or its officers, in the place where the registered office of the trade union is, or where the offence was committed; or
 >   - (ii) in the case of a prosecution against any person other than a trade union or branch, or its officers, in the place where such person is resident at the time of the institution of such prosecution, or where the offence was committed:
 
-.
-
 [Section 30(b)](../1908/196-trade-unions-act-1908.md#DLM175758): omit “information or complaint” and substitute “charge”.
 
 <a id="DLM3361451"></a>
@@ -14634,8 +14536,6 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 >
 > 1994 No 104 s 411
 
-.
-
 <a id="DLM3361469"></a>
 
 #### [Unsolicited Electronic Messages Act 2007](../2007/7-unsolicited-electronic-messages-act-2007.md#DLM405133) (2007 No 7)
@@ -14755,8 +14655,6 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 > - (a) be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
 
-.
-
 [Section 74(3)](../2008/89-waste-minimisation-act-2008.md#DLM1154659): omit “For the purposes of the Summary Proceedings Act 1957, an” and substitute “An”.
 
 <a id="DLM3361483"></a>
@@ -14779,8 +14677,6 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 > - (a) that person may be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
 
-.
-
 [Section 32A(3)](../1987/15-weights-and-measures-act-1987.md#DLM102942): repeal and substitute:
 
 > (3) If an infringement notice, or a copy of an infringement notice, is—
@@ -14793,8 +14689,6 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 [Section 36(1)(a)](../1987/15-weights-and-measures-act-1987.md#DLM102959): repeal and substitute:
 
 > - (a) must be commenced by an Inspector; and
-
-.
 
 [Section 36(2)](../1987/15-weights-and-measures-act-1987.md#DLM102959): omit “lays an information” and substitute “files a charging document”.
 
@@ -15184,8 +15078,6 @@ Definition of **offence** in [section 12(4)](../../private/2009/1-eden-park-trus
 
 > **offence** means any act or omission for which anyone can be punished on conviction under the Crimes Act 1961 or any other enactment
 
-.
-
 <a id="DLM3361537"></a>
 
 #### [Waikato Show Trust Act 1965](../../private/1965/3-waikato-show-trust-act-1965.md#DLM104763) (1965 No 3)
@@ -15481,8 +15373,6 @@ Revoke.
 > *or* Justice of the Peace *or*
 >
 > Registrar of the Employment Court
-
-.
 
 [Schedule 1, form 17](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034881): omit “on oath”.
 
@@ -16466,3 +16356,5 @@ Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../2012/73-biosecurit
 Search and Surveillance Act 2012 (2012 No 24): [section 327](../2012/24-search-and-surveillance-act-2012.md#DLM4356919)
 
 [Criminal Procedure Act Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/413-criminal-procedure-act-commencement-order-2011.md#DLM4153826) (SR 2011/413)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 410](#DLM3865820)
