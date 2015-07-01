@@ -10,9 +10,9 @@ gazetted: "2012-06-14"
 
 # Road User Charges Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/143/en/2015-01-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/143/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 January 2015
+**Version as at:** 1 July 2015
 
 Jerry Mateparae, Governor-General
 
@@ -498,24 +498,21 @@ The following information must be included on an additional licence:
 
 | **Type H vehicle type number** | **Description of type H vehicle** |
 | --- | --- |
+| H01 | Overweight powered passenger service vehicle with 3 axles, with a permit weight of up to 25 tonnes |
 | *Towing vehicles part of 6 axle combinations* |  |
 | H61 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 33 RUC vehicle with a permit weight of not more than 42 000 kg |
 | H62 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 33 RUC vehicle with a permit weight of not more than 44 000 kg |
 | *Towing vehicles part of 7 axle combinations* |  |
 | H71 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 43 RUC vehicle with a permit weight of not more than 48 000 kg |
-| H72 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 929 RUC vehicle and a type 29 RUC vehicle with a permit weight of not more than 48 000 kg |
 | H73 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 43 RUC vehicle with a permit weight of not more than 50 000 kg |
 | H74 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 43 RUC vehicle with a permit weight of not more than 53 000 kg |
+| H77 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 33 RUC vehicle with a permit weight of more than 44 000 kg but not more than 48 000 kg |
 | *Towing vehicles part of 8 axle combinations* |  |
 | H81 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 43 RUC vehicle with a permit weight of not more than 48 000 kg |
 | H82 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 43 RUC vehicle with a permit weight of more than 48 000 kg but not more than 53 000 kg |
 | H83 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 43 RUC vehicle with a permit weight of more than 53 000 kg but not more than 58 000 kg |
 | H84 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 939 RUC vehicle and a type 29 RUC vehicle with a permit weight of not more than 48 000 kg |
 | H85 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 939 RUC vehicle and a type 29 RUC vehicle with a permit weight of more than 48 000 kg but not more than 53 000 kg |
-| H86 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 939 RUC vehicle and a type 29 RUC vehicle with a permit weight of more than 53 000 kg but not more than 58 000 kg |
-| H87 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 929 RUC vehicle and a type 29 RUC vehicle with a permit weight of not more than 48 000 kg |
-| H88 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 929 RUC vehicle and a type 29 RUC vehicle with a permit weight of more than 48 000 kg but not more than 53 000 kg |
-| H89 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 929 RUC vehicle and a type 29 RUC vehicle with a permit weight of more than 53 000 kg but not more than 58 000 kg |
 | H75 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 951 RUC vehicle with a permit weight of not more than 48 000 kg |
 | H76 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 951 RUC vehicle with a permit weight of more than 48 000 kg but not more than 53 000 kg |
 | *Towing vehicles part of 9 axle combinations* |  |
@@ -549,6 +546,9 @@ The following information must be included on an additional licence:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 1 July 2015, by [regulation 4(1)](../2015/86-road-user-charges-amendment-regulations-2015.md#DLM6465782) of the Road User Charges Amendment Regulations 2015 (LI 2015/86).
+- Schedule 1 Part 2: amended, on 1 July 2015, by [regulation 4(2)](../2015/86-road-user-charges-amendment-regulations-2015.md#DLM6465782) of the Road User Charges Amendment Regulations 2015 (LI 2015/86).
+- Schedule 1 Part 2: amended, on 1 July 2015, by [regulation 4(3)](../2015/86-road-user-charges-amendment-regulations-2015.md#DLM6465782) of the Road User Charges Amendment Regulations 2015 (LI 2015/86).
 - Schedule 1 Part 2: amended, on 1 July 2014, by [regulation 5(4)](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088253) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
 - Schedule 1 Part 2: amended, on 1 July 2014, by [regulation 5(5)](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088253) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
 - Schedule Part 2: amended, on 1 July 2013, by [regulation 8(2)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
@@ -596,6 +596,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Road User Charges Amendment Regulations 2015](../2015/86-road-user-charges-amendment-regulations-2015.md#DLM6465774) (LI 2015/86)
 
 [Road User Charges Amendment Regulations (No 2) 2014](../2014/376-road-user-charges-amendment-regulations-no-2-2014.md#DLM6322595) (LI 2014/376)
 
