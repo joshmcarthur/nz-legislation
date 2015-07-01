@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 1 July 2015
 
 **Assent:** 5 May 2002
 
@@ -193,7 +193,7 @@ The purposes of this Act are—
 - (a) means dealing with the offender in relation to an offence following a finding of guilt or a plea of guilty, instead of imposing a sentence; and
 - (b) to avoid doubt, does not include dealing with a person for non-payment of a sum of money, disobedience of a court order, or contempt of court.
 
-(4) For the purposes of this Act, the offender, in the case of a Crown organisation that is charged with, or convicted of, an offence against the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), is that Crown organisation and not the Crown.
+(4) For the purposes of this Act, the offender, in the case of a Crown organisation that is charged with, or convicted of, an offence against the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), the[Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or [Part 3](../2014/40-vulnerable-children-act-2014.md#DLM6157401) of the Vulnerable Children Act 2014, is that Crown organisation and not the Crown.
 
 <details><summary>Amendment history</summary>
 
@@ -235,6 +235,7 @@ The purposes of this Act are—
 - Section 4(2)(b): amended, on 1 October 2007, by [section 4(5)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(2)(ba): inserted, on 1 October 2007, by [section 4(6)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(4): inserted, on 18 October 2002, by [section 28(2)](37-crown-organisations-criminal-liability-act-2002.md#DLM157104) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 4(4): amended, on 1 July 2015, by [section 43(2)](../2014/40-vulnerable-children-act-2014.md#DLM5501731) of the Vulnerable Children Act 2014 (2014 No 40).
 - Section 4(4): amended, on 1 October 2009, by [section 166](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218819) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 4(4): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 
@@ -8095,6 +8096,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Sentencing Amendment Act 2015](../2015/34-sentencing-amendment-act-2015.md#DLM6403885) (2015 No 34)
+
+Vulnerable Children Act 2014 (2014 No 40): [section 43](../2014/40-vulnerable-children-act-2014.md#DLM5501731)
 
 [Sentencing Amendment Act 2014](../2014/38-sentencing-amendment-act-2014.md#DLM6054300) (2014 No 38)
 
