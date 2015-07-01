@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 July 2015
 
 **Assent:** 13 September 2013
 
@@ -179,8 +179,6 @@ This Act has the following additional purposes:
 **business rules** means the rules for a financial product market that deal with the matters set out in [section 328(4)(a) to (d)](#DLM4091482)
 
 **category 2 product** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008
-
-**chartered accountant** has the meaning set out in [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996
 
 **civil liability order** has the meaning set out in [section 484](#DLM4091702)
 
@@ -553,6 +551,8 @@ This Act has the following additional purposes:
 
 **qualified auditor** has the meaning set out in [section 461E](#DLM6027074)
 
+**qualified statutory accountant** has the same meaning as in [section 5(1)](101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
 **quoted**, in relation to—
 
 - (a) financial products of a listed issuer, means financial products of the issuer that are approved for trading on a licensed market (and, to avoid doubt, financial products do not cease to be quoted merely because trading in those products is suspended):
@@ -740,6 +740,7 @@ This Act has the following additional purposes:
 - Section 6(1) **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **applicable financial reporting standard**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **balance date**: replaced, on 1 April 2014, by [section 46(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **chartered accountant**: repealed, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 6(1) **financial statements**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **FMC reporting entity**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -750,6 +751,7 @@ This Act has the following additional purposes:
 - Section 6(1) **NBDT**: inserted, on 1 May 2014, by [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) **Part 7 financial reporting provision**: replaced, on 1 April 2014, by [section 46(3)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **qualified auditor**: replaced, on 1 April 2014, by [section 46(4)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **qualified statutory accountant**: inserted, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 6(1) **subsidiary**: replaced, on 1 April 2014, by [section 46(5)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
@@ -6748,12 +6750,18 @@ A licensed market operator that refuses or fails, without reasonable excuse, to 
 
 - (a) a person authorised to undertake trading activities on a licensed market:
 - (b) a lawyer in practice on his or her own account:
-- (c) a chartered accountant:
+- (c) a qualified statutory accountant:
 - (d) a trustee corporation (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956):
 - (e) a registered bank:
 - (f) a person prescribed for the purposes of this definition.
 
 1991 No 119 [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 372(3)(c): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+
+</details>
 
 <a id="DLM4091541"></a>
 
@@ -8281,13 +8289,13 @@ Every FMC reporting entity must ensure that the financial statements or group fi
 
 (2) In this section, **licensed auditor** and **registered audit firm** have the same meanings as in [section 6(1)](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011.
 
-(3) The appointment of a registered audit firm by the firm name to be the qualified auditor for the purposes of this Act is deemed to be the appointment of all the partners in the firm, from time to time, who are licensed auditors.
+(3) The appointment of a registered audit firm that is a partnership by the firm name to be the qualified auditor for the purposes of this Act is deemed to be the appointment of all the partners in the firm, from time to time, who are licensed auditors.
 
 (4) None of the following persons is qualified for appointment as the qualified auditor of an FMC reporting entity:
 
 - (a) the FMC reporting entity, or a director, an officer, or an employee of the FMC reporting entity:
 - (b) a person who is a partner, or in the employment, of a person specified in paragraph (a):
-- (c) a body corporate.
+- (c) a body corporate that is not a registered audit firm.
 
 (5) A person is not qualified for appointment as the qualified auditor of an FMC reporting entity if the person is, by virtue of subsection (4), disqualified for appointment as auditor of a related body corporate.
 
@@ -8296,6 +8304,8 @@ Every FMC reporting entity must ensure that the financial statements or group fi
 <details><summary>Amendment history</summary>
 
 - Section 461E: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 461E(3): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 461E(4)(c): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 
 </details>
 
@@ -10171,6 +10181,12 @@ This section repealed on close of 14 September 2018. See s 547(3)
 
 See s. 547(4): Any regulations made under this section that are in force on the 5-year date are revoked on the close of that day. Scott M’s advice: revoke cls 2–30 of Schedule 1
 
+2018-09-15
+
+[Financial Markets Conduct (KiwiSaver) Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/182-financial-markets-conduct-kiwisaver-amendment-regulations-2015.md)
+
+See s547(4).
+
 <details><summary>Amendment history</summary>
 
 - Section 547(1)(a): amended, on 1 April 2014, by [section 55(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740381) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -11771,7 +11787,7 @@ A **government agency** is any of the following:
   - (i) as to the matters specified in subclause (2) or (3) or (4) (as the case may be); and
   - (ii) that A understands the consequences of certifying himself, herself, or itself to be an eligible investor; and
 - (b) A states in the certificate the grounds for this certification; and
-- (c) an authorised financial adviser, a chartered accountant, or a lawyer signs a written confirmation of the certification in accordance with clause 43.
+- (c) an authorised financial adviser, a qualified statutory accountant, or a lawyer signs a written confirmation of the certification in accordance with clause 43.
 
 (2) In relation to an offer of financial products (or a class of those transactions), A must certify that A has previous experience in acquiring or disposing of financial products that allows A to assess—
 
@@ -11789,6 +11805,12 @@ A **government agency** is any of the following:
 
 (5) The certification must specify the offer of financial products, market service, or other relevant transaction or class of relevant transactions to which it applies.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 41(1)(c): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+
+</details>
+
 <a id="DLM4092482"></a>
 
 #### 42 Offeror may not rely on eligible investor certificate in certain circumstances
@@ -11797,21 +11819,35 @@ A **government agency** is any of the following:
 
 (2) [Clause 41](#DLM4092479) does not apply to an offer of financial products, the supply of a market service, or any other relevant transaction if the offeror, provider, or other relevant person knew, or had reasonable grounds to believe, that the—
 
-- (a) authorised financial adviser, chartered accountant, or lawyer referred to in [clause 41(1)(c)](#DLM4092479) was an associated person of the offeror, provider, or other relevant person; or
-- (b) authorised financial adviser or chartered accountant referred to in [clause 41(1)(c)](#DLM4092479) had, within the 2 years immediately before the relevant time, provided professional services to the offeror, provider, or other relevant person, or a related body corporate of the offeror, provider, or relevant person.
+- (a) authorised financial adviser, qualified statutory accountant, or lawyer referred to in [clause 41(1)(c)](#DLM4092479) was an associated person of the offeror, provider, or other relevant person; or
+- (b) authorised financial adviser or qualified statutory accountant referred to in [clause 41(1)(c)](#DLM4092479) had, within the 2 years immediately before the relevant time, provided professional services to the offeror, provider, or other relevant person, or a related body corporate of the offeror, provider, or relevant person.
 
 (3) [Clause 41](#DLM4092479) does not apply to an offer of financial products, the supply of a market service, or any other relevant transaction if the certificate was given more than 2 years before the relevant time.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 42(2)(a): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Schedule 1 clause 42(2)(b): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+
+</details>
 
 <a id="DLM4092483"></a>
 
 #### 43 Confirmation of certification
 
-(1) An authorised financial adviser, a chartered accountant, or a lawyer (**A**) must not confirm a certification of a person (**B**) under clause 41 unless A, having considered B's grounds for the certification,—
+(1) An authorised financial adviser, a qualified statutory accountant, or a lawyer (**A**) must not confirm a certification of a person (**B**) under clause 41 unless A, having considered B's grounds for the certification,—
 
 - (a) is satisfied that B has been sufficiently advised of the consequences of the certification; and
 - (b) has no reason to believe that the certification is incorrect or that further information or investigation is required as to whether or not the certification is correct.
 
-(2) A may be the financial adviser, chartered accountant, or lawyer of B (but does not need to be).
+(2) A may be the financial adviser, qualified statutory accountant, or lawyer of B (but does not need to be).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 43(1): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Schedule 1 clause 43(2): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+
+</details>
 
 <a id="DLM4092486"></a>
 
@@ -13182,6 +13218,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
 Financial Markets Legislation (Phase 2) Commencement Order 2014 (LI 2014/325): [clause 2](../../../secondary-legislation/pco-drafted/2014/325-financial-markets-legislation-phase-2-commencement-order-2014.md#DLM6286005)
 
