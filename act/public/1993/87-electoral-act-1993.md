@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 July 2015
 
 **Assent:** 17 August 1993
 
@@ -120,8 +120,8 @@ This Act may be cited as the Electoral Act 1993.
 
 **election expenses**,—
 
-- (a) in relation to a constituency candidate, has the meaning given to it by [section 205](#DLM1867440):
-- (b) in relation to a party that is registered under [Part 4](#DLM308569), has the meaning given to it by [section 206](#DLM1867463)
+- (a) in relation to a constituency candidate, has the meaning given to it by [section 205](#DLM310093):
+- (b) in relation to a party that is registered under [Part 4](#DLM308569), has the meaning given to it by [section 206](#DLM310096)
 
 **elector**, in relation to any district, means a person registered, or qualified to be registered, as an elector of that district
 
@@ -207,7 +207,7 @@ This Act may be cited as the Electoral Act 1993.
 
 **prison** means a prison established or deemed to be established under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848)
 
-**public inspection period** means, in relation to a return filed under [sections 205K](#DLM1867453), [206I](#DLM1867474), [206ZC](#DLM3489728), [209](#DLM1868338), [210](#DLM1868345), [210C](#DLM1868348), [214C](#DLM6013346), and [214F](#DLM6013350), the period—
+**public inspection period** means, in relation to a return filed under [sections 205K](#DLM1867453), [206I](#DLM1867474), [206ZC](#DLM3489728), [209](#DLM310302), [210](#DLM310304), [210C](#DLM1868348), [214C](#DLM310356), and [214F](#DLM310369), the period—
 
 - (a) beginning 3 working days after the date of receipt by the Electoral Commission of the duly completed return; and
 - (b) ending with the close of polling day for the second general election that takes place after the date of receipt by the Electoral Commission of the duly completed return
@@ -5242,6 +5242,8 @@ If after a petition has been presented against the return of any member represen
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM309473"></a>
 
 #### 136 Power to resolve in certain cases not to supply vacancy
@@ -5455,7 +5457,7 @@ Immediately after receiving a writ requiring an election to be held in a distric
 
 (3) The deposit of an unsuccessful candidate is forfeit and must be paid into a Crown Bank Account if the candidate receives in total less than 5% of the total number of votes received by constituency candidates in the district.
 
-(4) In every other case, the deposit of a constituency candidate must be returned to the person who paid it, but only after the Electoral Commission has received from that candidate duly completed returns under [sections 205K](#DLM1867453) and [209](#DLM1868338).
+(4) In every other case, the deposit of a constituency candidate must be returned to the person who paid it, but only after the Electoral Commission has received from that candidate duly completed returns under [sections 205K](#DLM1867453) and [209](#DLM310302).
 
 1956 No 107 s 81; 1990 No 1 s 39(1)
 
@@ -5676,7 +5678,7 @@ Immediately after receiving a writ requiring an election to be held in a distric
 
 (3) If an unsuccessful constituency candidate nominated in a bulk nomination schedule receives in total less than 5% of the total number of votes received by constituency candidates in the district for which the unsuccessful candidate was nominated, the amount of the deposit paid under subsection (1) in respect of that unsuccessful candidate is forfeit and must be paid into a Crown Bank Account.
 
-(4) After deducting any amounts forfeit under subsection (3), the Electoral Commission must return the remainder (if any) of the amount paid under subsection (1) to the party secretary, but only if the Electoral Commission has received from every constituency candidate nominated in the bulk nomination schedule duly completed returns under [sections 205K](#DLM1867453) and [209](#DLM1868338).
+(4) After deducting any amounts forfeit under subsection (3), the Electoral Commission must return the remainder (if any) of the amount paid under subsection (1) to the party secretary, but only if the Electoral Commission has received from every constituency candidate nominated in the bulk nomination schedule duly completed returns under [sections 205K](#DLM1867453) and [209](#DLM310302).
 
 <details><summary>Amendment history</summary>
 
@@ -8175,7 +8177,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 204B: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 204B(1)(d): amended, on 1 July 2014, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/152-electoral-expenditure-limit-order-2014.md) of the Electoral (Expenditure Limit) Order 2014 (LI 2014/152).
+- Section 204B(1)(d): amended, on 1 July 2015, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/101-electoral-expenditure-limit-order-2015.md) of the Electoral (Expenditure Limit) Order 2015 (LI 2015/101).
 
 </details>
 
@@ -8629,7 +8631,7 @@ A search of the register for personal information that has not been carried out 
 
 </details>
 
-<a id="DLM1867440"></a>
+<a id="DLM310093"></a>
 
 #### 205 Interpretation and application
 
@@ -8715,8 +8717,8 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 205C: substituted, on 1 January 2011, by [section 8](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926387) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 205C(1)(a): amended, on 1 July 2014, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/152-electoral-expenditure-limit-order-2014.md) of the Electoral (Expenditure Limit) Order 2014 (LI 2014/152).
-- Section 205C(1)(b): amended, on 1 July 2014, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/152-electoral-expenditure-limit-order-2014.md) of the Electoral (Expenditure Limit) Order 2014 (LI 2014/152).
+- Section 205C(1)(a): amended, on 1 July 2015, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/101-electoral-expenditure-limit-order-2015.md) of the Electoral (Expenditure Limit) Order 2015 (LI 2015/101).
+- Section 205C(1)(b): amended, on 1 July 2015, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/101-electoral-expenditure-limit-order-2015.md) of the Electoral (Expenditure Limit) Order 2015 (LI 2015/101).
 
 </details>
 
@@ -9060,7 +9062,7 @@ Nothing in this subpart validates any use of public money that would otherwise b
 
 </details>
 
-<a id="DLM1867463"></a>
+<a id="DLM310096"></a>
 
 #### 206 Interpretation
 
@@ -9135,7 +9137,7 @@ Every person is guilty of—
 
 (1) If a party is listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed—
 
-- (a) $1,108,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)); and
+- (a) $1,109,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)); and
 - (b) $26,100 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) for each electoral district contested by a candidate for the party.
 
 (2) If a party is not listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed $26,100 for each electoral district contested by a candidate for the party.
@@ -9147,9 +9149,9 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 206C: substituted, on 1 January 2011, by [section 12](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926410) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 206C(1)(a): amended, on 1 July 2014, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/152-electoral-expenditure-limit-order-2014.md) of the Electoral (Expenditure Limit) Order 2014 (LI 2014/152).
-- Section 206C(1)(b): amended, on 1 July 2014, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/152-electoral-expenditure-limit-order-2014.md) of the Electoral (Expenditure Limit) Order 2014 (LI 2014/152).
-- Section 206C(2): amended, on 1 July 2014, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/152-electoral-expenditure-limit-order-2014.md) of the Electoral (Expenditure Limit) Order 2014 (LI 2014/152).
+- Section 206C(1)(a): amended, on 1 July 2015, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/101-electoral-expenditure-limit-order-2015.md) of the Electoral (Expenditure Limit) Order 2015 (LI 2015/101).
+- Section 206C(1)(b): amended, on 1 July 2015, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/101-electoral-expenditure-limit-order-2015.md) of the Electoral (Expenditure Limit) Order 2015 (LI 2015/101).
+- Section 206C(2): amended, on 1 July 2015, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/101-electoral-expenditure-limit-order-2015.md) of the Electoral (Expenditure Limit) Order 2015 (LI 2015/101).
 
 </details>
 
@@ -9378,7 +9380,9 @@ A person is eligible to be appointed as an auditor under [section 206J](#DLM1867
 - (b) a list candidate; or
 - (c) an employee or partner of a person referred to in paragraph (a) or (b); or
 - (d) an officer or employee of a party; or
-- (e) a body corporate; or
+- (e) a body corporate that—
+  - (i) is not a registered audit firm (within the meaning of the [Auditor Regulation Act 2011](../2011/21-auditor-regulation-act-2011.md#DLM3230554)); and
+  - (ii) is not recognised as referred to in [section 36(1)(f) or (g)](../2013/101-financial-reporting-act-2013.md#DLM4632946) of the Financial Reporting Act 2013; or
 - (f) a person who, by virtue of [section 36(1)](../2013/101-financial-reporting-act-2013.md#DLM4632946) of the Financial Reporting Act 2013, may not be appointed or act as an auditor of an entity; or
 - (g) a Returning Officer.
 
@@ -9387,6 +9391,7 @@ A person is eligible to be appointed as an auditor under [section 206J](#DLM1867
 <details><summary>Amendment history</summary>
 
 - Section 206K: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 206K(e): replaced, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 206K(f): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
@@ -9618,7 +9623,7 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 206V: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 206V(1): amended, on 1 July 2014, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/152-electoral-expenditure-limit-order-2014.md) of the Electoral (Expenditure Limit) Order 2014 (LI 2014/152).
+- Section 206V(1): amended, on 1 July 2015, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/101-electoral-expenditure-limit-order-2015.md) of the Electoral (Expenditure Limit) Order 2015 (LI 2015/101).
 
 </details>
 
@@ -9884,7 +9889,7 @@ Every person is guilty of—
 
 </details>
 
-<a id="DLM1867485"></a>
+<a id="DLM310099"></a>
 
 #### 207 Interpretation
 
@@ -9940,7 +9945,7 @@ Every person is guilty of—
 - (b) excludes—
   - (i) the labour of any person that is provided to a party free of charge by that person; and
   - (ii) goods or services provided free of charge to a party, or to any person on the party's behalf, that have a reasonable market value of $1,500 or less; and
-  - (iii) any candidate donation that is included in a return made by a candidate under [section 209](#DLM1868338)
+  - (iii) any candidate donation that is included in a return made by a candidate under [section 209](#DLM310302)
 
 **receive**, in relation to a donation, means to get a donation that has been given or sent by—
 
@@ -9951,8 +9956,8 @@ Every person is guilty of—
 
 (3) For the purposes of [sections 207B](#DLM1868306), [207C](#DLM1868307), [207E](#DLM1868309), [207G](#DLM1868311), [207I](#DLM1868313), and [210C](#DLM1868348),—
 
-- (a) **donation** does not include a donation protected from disclosure (as defined in [section 208](#DLM1868323)); and
-- (b) **party donation** does not include a donation protected from disclosure (as defined in [section 208](#DLM1868323)).
+- (a) **donation** does not include a donation protected from disclosure (as defined in [section 208](#DLM310301)); and
+- (b) **party donation** does not include a donation protected from disclosure (as defined in [section 208](#DLM310301)).
 
 2007 No 111 [s 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
@@ -10024,7 +10029,7 @@ All references to an amount or value of a donation or contribution are inclusive
 
 (5) A party secretary must give back to the donor the entire amount of the donation, or its entire value, if the party secretary knows, or has reasonable grounds to believe, that the donor has failed to comply with subsection (2) in any respect.
 
-(6) For the purposes of [sections 209](#DLM1868338) and [210](#DLM1868345), any amount given back by a candidate under subsection (4), or by a party secretary under subsection (5), is taken not to have been received by the candidate or the party secretary, as the case may be.
+(6) For the purposes of [sections 209](#DLM310302) and [210](#DLM310304), any amount given back by a candidate under subsection (4), or by a party secretary under subsection (5), is taken not to have been received by the candidate or the party secretary, as the case may be.
 
 2007 No 111 [s 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
@@ -10230,9 +10235,9 @@ A person who fails to comply with [section 207G](#DLM1868311) with the intention
 
 #### 207LA Offence relating to splitting party donation or contribution to party donation
 
-(1) A person is guilty of a corrupt practice who directs or procures, or is actively involved in directing or procuring, 2 or more bodies corporate to split between the bodies corporate a party donation in order to conceal the total amount of the donation and avoid the donation's inclusion by the party secretary in the return of party donations under [section 210(1)(a)](#DLM1868345).
+(1) A person is guilty of a corrupt practice who directs or procures, or is actively involved in directing or procuring, 2 or more bodies corporate to split between the bodies corporate a party donation in order to conceal the total amount of the donation and avoid the donation's inclusion by the party secretary in the return of party donations under [section 210(1)(a)](#DLM310304).
 
-(2) A person is guilty of a corrupt practice who directs or procures, or is actively involved in directing or procuring, 2 or more bodies corporate to split between the bodies corporate a contribution to a party donation in order to conceal the total amount of the contribution and avoid the contribution's inclusion by the party secretary in the return of party donations under [section 210(1)(b)](#DLM1868345).
+(2) A person is guilty of a corrupt practice who directs or procures, or is actively involved in directing or procuring, 2 or more bodies corporate to split between the bodies corporate a contribution to a party donation in order to conceal the total amount of the contribution and avoid the contribution's inclusion by the party secretary in the return of party donations under [section 210(1)(b)](#DLM310304).
 
 <details><summary>Amendment history</summary>
 
@@ -10312,7 +10317,7 @@ A person who fails to comply with [section 207G](#DLM1868311) with the intention
 
 </details>
 
-<a id="DLM1868323"></a>
+<a id="DLM310301"></a>
 
 #### 208 Interpretation
 
@@ -10515,7 +10520,7 @@ The Electoral Commission—
 
 </details>
 
-<a id="DLM1868338"></a>
+<a id="DLM310302"></a>
 
 #### 209 Return of candidate donations
 
@@ -10592,7 +10597,7 @@ The Electoral Commission—
 
 #### 209A Nil return
 
-If a candidate considers that there is no relevant information to disclose under [section 209](#DLM1868338), the candidate must file a nil return under that section.
+If a candidate considers that there is no relevant information to disclose under [section 209](#DLM310302), the candidate must file a nil return under that section.
 
 2007 No 111 [s 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
@@ -10606,14 +10611,14 @@ If a candidate considers that there is no relevant information to disclose under
 
 #### 209B Offences relating to return of candidate donations
 
-(1) A candidate commits an offence and is liable on conviction to a fine not exceeding $40,000 who, without reasonable excuse, files a return of candidate donations under [section 209](#DLM1868338) during the period commencing on the day after the date on which the return is required to be filed and ending on the day that is 15 working days later (the **late period**).
+(1) A candidate commits an offence and is liable on conviction to a fine not exceeding $40,000 who, without reasonable excuse, files a return of candidate donations under [section 209](#DLM310302) during the period commencing on the day after the date on which the return is required to be filed and ending on the day that is 15 working days later (the **late period**).
 
 (1A) A candidate is guilty of a corrupt practice who, without reasonable excuse,—
 
-- (a) files a return of candidate donations under [section 209](#DLM1868338) after the late period; or
-- (b) fails to file a return of candidate donations under [section 209](#DLM1868338).
+- (a) files a return of candidate donations under [section 209](#DLM310302) after the late period; or
+- (b) fails to file a return of candidate donations under [section 209](#DLM310302).
 
-(2) A candidate who files a return under [section 209](#DLM1868338) that is false in any material particular is guilty of—
+(2) A candidate who files a return under [section 209](#DLM310302) that is false in any material particular is guilty of—
 
 - (a) a corrupt practice if he or she filed the return knowing it to be false in any material particular; or
 - (b) an illegal practice in any other case unless the candidate proves that—
@@ -10634,7 +10639,7 @@ If a candidate considers that there is no relevant information to disclose under
 
 #### 209C Obligation to retain records necessary to verify return of candidate donations
 
-(1) A candidate must take all reasonable steps to ensure that all records, documents, and accounts that are necessary to enable a return under [section 209](#DLM1868338) to be verified are retained until the expiry of the period within which a prosecution may be commenced under this Act in relation to the return or in relation to any matter to which the return relates.
+(1) A candidate must take all reasonable steps to ensure that all records, documents, and accounts that are necessary to enable a return under [section 209](#DLM310302) to be verified are retained until the expiry of the period within which a prosecution may be commenced under this Act in relation to the return or in relation to any matter to which the return relates.
 
 (2) A candidate who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $40,000.
 
@@ -10663,11 +10668,11 @@ If a candidate considers that there is no relevant information to disclose under
 
 #### 209E Return of candidate donations to be publicly available
 
-(1) The Electoral Commission may publish, in any manner that the Electoral Commission considers appropriate, every return filed under [section 209](#DLM1868338).
+(1) The Electoral Commission may publish, in any manner that the Electoral Commission considers appropriate, every return filed under [section 209](#DLM310302).
 
 (2) *\[Repealed\]*
 
-(3) During the public inspection period, the Electoral Commission must make available for public inspection a copy of every return filed under [section 209](#DLM1868338).
+(3) During the public inspection period, the Electoral Commission must make available for public inspection a copy of every return filed under [section 209](#DLM310302).
 
 (4) The Electoral Commission may make inspection under subsection (3) subject to the payment of any charges that may be made under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
 
@@ -10693,7 +10698,7 @@ If a candidate considers that there is no relevant information to disclose under
 
 </details>
 
-<a id="DLM1868345"></a>
+<a id="DLM310304"></a>
 
 #### 210 Annual return of party donations
 
@@ -10760,7 +10765,7 @@ If a candidate considers that there is no relevant information to disclose under
 
 - (a) be filed by 30 April of the following year; and
 - (b) be in the form required by the Electoral Commission; and
-- (c) be accompanied by an auditor's report obtained under [section 210A](#DLM1868346).
+- (c) be accompanied by an auditor's report obtained under [section 210A](#DLM310311).
 
 (8) Despite anything in subsection (1), if a party secretary is required to file under that subsection a return of party donations that relates to the year in which the party became registered, that return is to relate to the period beginning with the date of registration of the party and ending with 31 December of that year.
 
@@ -10792,11 +10797,11 @@ If a candidate considers that there is no relevant information to disclose under
 
 </details>
 
-<a id="DLM1868346"></a>
+<a id="DLM310311"></a>
 
 #### 210A Auditor's report on annual return of party donations
 
-(1) A party secretary must, before the Electoral Commission receives the return required by [section 210](#DLM1868345), obtain from the auditor appointed under [section 206J](#DLM1867475) a report on the return.
+(1) A party secretary must, before the Electoral Commission receives the return required by [section 210](#DLM310304), obtain from the auditor appointed under [section 206J](#DLM1867475) a report on the return.
 
 (2) The auditor must state in the report whether, in the auditor's opinion, the return fairly reflects the party donations received by the party secretary.
 
@@ -10825,7 +10830,7 @@ If a candidate considers that there is no relevant information to disclose under
 
 #### 210B Nil return
 
-If a party secretary considers that there is no relevant information to disclose under [section 210](#DLM1868345), the party secretary must file a nil return under that section.
+If a party secretary considers that there is no relevant information to disclose under [section 210](#DLM310304), the party secretary must file a nil return under that section.
 
 2007 No 111 [s 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
@@ -10889,17 +10894,17 @@ If a party secretary considers that there is no relevant information to disclose
 
 (1) A party secretary commits an offence and is liable on conviction to a fine not exceeding $40,000 who, without reasonable excuse,—
 
-- (a) files a return of party donations under [section 210](#DLM1868345) during the late period:
+- (a) files a return of party donations under [section 210](#DLM310304) during the late period:
 - (b) files a return of party donations under [section 210C](#DLM1868348) during the late period.
 
 (1A) A party secretary is guilty of a corrupt practice who, without reasonable excuse,—
 
-- (a) files a return of party donations under [section 210](#DLM1868345) or [210C](#DLM1868348) after the late period; or
+- (a) files a return of party donations under [section 210](#DLM310304) or [210C](#DLM1868348) after the late period; or
 - (b) fails to file a return of party donations under—
-  - (i) [section 210](#DLM1868345):
+  - (i) [section 210](#DLM310304):
   - (ii) [section 210C](#DLM1868348).
 
-(2) A party secretary who files a return under [section 210](#DLM1868345) or [210C](#DLM1868348) that is false in any material particular is guilty of—
+(2) A party secretary who files a return under [section 210](#DLM310304) or [210C](#DLM1868348) that is false in any material particular is guilty of—
 
 - (a) a corrupt practice if he or she filed the return knowing it to be false in any material particular; or
 - (b) an illegal practice in any other case unless the party secretary proves that—
@@ -10923,7 +10928,7 @@ If a party secretary considers that there is no relevant information to disclose
 
 #### 210E Obligation to retain records necessary to verify return of party donations
 
-(1) A party secretary must take all reasonable steps to ensure that all records, documents, and accounts that are necessary to enable returns under [sections 210](#DLM1868345) and [210C](#DLM1868348) to be verified are retained until the expiry of the period within which a prosecution may be commenced under this Act in relation to the returns or in relation to any matter to which the returns relate.
+(1) A party secretary must take all reasonable steps to ensure that all records, documents, and accounts that are necessary to enable returns under [sections 210](#DLM310304) and [210C](#DLM1868348) to be verified are retained until the expiry of the period within which a prosecution may be commenced under this Act in relation to the returns or in relation to any matter to which the returns relate.
 
 (2) A party secretary who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $40,000.
 
@@ -10942,8 +10947,8 @@ If a party secretary considers that there is no relevant information to disclose
 
 (1) The Electoral Commission may publish, in any manner that the Electoral Commission considers appropriate, the following returns and reports:
 
-- (a) a return filed under [section 210](#DLM1868345); and
-- (b) a report obtained under [section 210A](#DLM1868346) accompanying the return referred to in paragraph (a); and
+- (a) a return filed under [section 210](#DLM310304); and
+- (b) a report obtained under [section 210A](#DLM310311) accompanying the return referred to in paragraph (a); and
 - (c) a return filed under [section 210C](#DLM1868348).
 
 (2) During the public inspection period, the Electoral Commission must make available for public inspection a copy of every return and report referred to in subsection (1).
@@ -10968,7 +10973,7 @@ If a party secretary considers that there is no relevant information to disclose
 
 </details>
 
-<a id="DLM6013330"></a>
+<a id="DLM310313"></a>
 
 #### 211 Application of this Part
 
@@ -10990,7 +10995,7 @@ This Part applies to loans entered into on behalf of parties.
 
 </details>
 
-<a id="DLM6013332"></a>
+<a id="DLM310315"></a>
 
 #### 212 Interpretation
 
@@ -11017,7 +11022,7 @@ In this Part,—
 
 </details>
 
-<a id="DLM6013341"></a>
+<a id="DLM310318"></a>
 
 #### 213 Party secretary may enter into loan on behalf of party
 
@@ -11035,14 +11040,14 @@ In this Part,—
 
 </details>
 
-<a id="DLM6013342"></a>
+<a id="DLM310331"></a>
 
 #### 214 Offence to enter into unauthorised loan
 
 A person is guilty of—
 
-- (a) a corrupt practice who wilfully contravenes [section 213](#DLM6013341); and
-- (b) an illegal practice who contravenes [section 213](#DLM6013341) in any other case.
+- (a) a corrupt practice who wilfully contravenes [section 213](#DLM310318); and
+- (b) an illegal practice who contravenes [section 213](#DLM310318) in any other case.
 
 <details><summary>Amendment history</summary>
 
@@ -11050,11 +11055,11 @@ A person is guilty of—
 
 </details>
 
-<a id="DLM6013343"></a>
+<a id="DLM310334"></a>
 
 #### 214A Offence to enter into arrangement to circumvent section 213, 214C, or 214F
 
-A person who enters into an agreement, arrangement, or understanding with any other person for the purpose of circumventing [section 213](#DLM6013341), or for the purpose of circumventing the disclosure required by [section 214C](#DLM6013346) or [214F](#DLM6013350), is guilty of an illegal practice.
+A person who enters into an agreement, arrangement, or understanding with any other person for the purpose of circumventing [section 213](#DLM310318), or for the purpose of circumventing the disclosure required by [section 214C](#DLM310356) or [214F](#DLM310369), is guilty of an illegal practice.
 
 <details><summary>Amendment history</summary>
 
@@ -11062,7 +11067,7 @@ A person who enters into an agreement, arrangement, or understanding with any ot
 
 </details>
 
-<a id="DLM6013344"></a>
+<a id="DLM310339"></a>
 
 #### 214B Records of loans
 
@@ -11076,6 +11081,54 @@ A person who enters into an agreement, arrangement, or understanding with any ot
 
 </details>
 
+<a id="DLM310348"></a>
+
+#### 214BA Periods for claiming and paying expenses
+
+<details><summary>Amendment history</summary>
+
+- Section 214BA: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM310350"></a>
+
+#### 214BB Procedure if claim disputed
+
+<details><summary>Amendment history</summary>
+
+- Section 214BB: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM310352"></a>
+
+#### 214BC Leave to pay claim after time limited
+
+<details><summary>Amendment history</summary>
+
+- Section 214BC: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM310354"></a>
+
+#### 214BD Payments to be vouched by bill
+
+<details><summary>Amendment history</summary>
+
+- Section 214BD: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+
+</details>
+
+*\[Repealed\]*
+
 <a id="DLM6013345"></a>
 
 ### Subpart 2 Disclosure of loans
@@ -11086,7 +11139,7 @@ A person who enters into an agreement, arrangement, or understanding with any ot
 
 </details>
 
-<a id="DLM6013346"></a>
+<a id="DLM310356"></a>
 
 #### 214C Annual return of loans
 
@@ -11129,7 +11182,7 @@ A person who enters into an agreement, arrangement, or understanding with any ot
 
 - (a) be filed by 30 April of the following year; and
 - (b) be in a form required by the Electoral Commission; and
-- (c) be accompanied by an auditor's report obtained under [section 214D](#DLM6013348).
+- (c) be accompanied by an auditor's report obtained under [section 214D](#DLM310359).
 
 (6) In this section, **year** means the period of 12 months starting on 1 January and ending with the close of 31 December.
 
@@ -11141,11 +11194,11 @@ A person who enters into an agreement, arrangement, or understanding with any ot
 
 </details>
 
-<a id="DLM6013348"></a>
+<a id="DLM310359"></a>
 
 #### 214D Auditor's report on annual return of loans
 
-(1) A party secretary must, before the Electoral Commission receives the return required by [section 214C](#DLM6013346), obtain from the auditor appointed under [section 206J](#DLM1867475) a report on the return.
+(1) A party secretary must, before the Electoral Commission receives the return required by [section 214C](#DLM310356), obtain from the auditor appointed under [section 206J](#DLM1867475) a report on the return.
 
 (2) The auditor must state in the report whether, in the auditor's opinion, the return fairly reflects the loans entered into by the party.
 
@@ -11168,11 +11221,11 @@ A person who enters into an agreement, arrangement, or understanding with any ot
 
 </details>
 
-<a id="DLM6013349"></a>
+<a id="DLM310363"></a>
 
 #### 214E Nil return
 
-If a party secretary considers that there is no relevant information to disclose under [section 214C](#DLM6013346), the party secretary must file a nil return under that section.
+If a party secretary considers that there is no relevant information to disclose under [section 214C](#DLM310356), the party secretary must file a nil return under that section.
 
 <details><summary>Amendment history</summary>
 
@@ -11180,7 +11233,7 @@ If a party secretary considers that there is no relevant information to disclose
 
 </details>
 
-<a id="DLM6013350"></a>
+<a id="DLM310369"></a>
 
 #### 214F Return of loan provided by same lender exceeding $30,000
 
@@ -11221,23 +11274,23 @@ If a party secretary considers that there is no relevant information to disclose
 
 </details>
 
-<a id="DLM6013351"></a>
+<a id="DLM310377"></a>
 
 #### 214G Offences relating to return of party loans
 
 (1) A party secretary commits an offence and is liable on conviction to a fine not exceeding $40,000 who, without reasonable excuse,—
 
-- (a) files a return of party loans under [section 214C](#DLM6013346) during the late period:
-- (b) files a return of party loans under [section 214F](#DLM6013350) during the late period.
+- (a) files a return of party loans under [section 214C](#DLM310356) during the late period:
+- (b) files a return of party loans under [section 214F](#DLM310369) during the late period.
 
 (2) A party secretary is guilty of a corrupt practice who, without reasonable excuse,—
 
-- (a) files a return of party loans under [section 214C](#DLM6013346) or [214F](#DLM6013350) after the late period; or
+- (a) files a return of party loans under [section 214C](#DLM310356) or [214F](#DLM310369) after the late period; or
 - (b) fails to file a return of party loans under—
-  - (i) [section 214C](#DLM6013346):
-  - (ii) [section 214F](#DLM6013350).
+  - (i) [section 214C](#DLM310356):
+  - (ii) [section 214F](#DLM310369).
 
-(3) A party secretary who files a return under [section 214C](#DLM6013346) or [214F](#DLM6013350) that is false in any material particular is guilty of—
+(3) A party secretary who files a return under [section 214C](#DLM310356) or [214F](#DLM310369) that is false in any material particular is guilty of—
 
 - (a) a corrupt practice if he or she filed the return knowing it to be false in any material particular; or
 - (b) an illegal practice in any other case unless the party secretary proves that—
@@ -11254,7 +11307,7 @@ If a party secretary considers that there is no relevant information to disclose
 
 </details>
 
-<a id="DLM6013353"></a>
+<a id="DLM310380"></a>
 
 #### 214H Duty of Electoral Commission
 
@@ -11268,11 +11321,11 @@ If a party secretary considers that there is no relevant information to disclose
 
 </details>
 
-<a id="DLM6013354"></a>
+<a id="DLM310383"></a>
 
 #### 214I Obligation to retain records necessary to verify return of party loans
 
-(1) A party secretary must take all reasonable steps to ensure that all records, documents, and accounts that are reasonably necessary to enable returns under [sections 214C](#DLM6013346) and [214F](#DLM6013350) to be verified are retained until the expiry of the period within which a prosecution may be commenced under this Act in relation to the returns or in relation to any matter to which the returns relate.
+(1) A party secretary must take all reasonable steps to ensure that all records, documents, and accounts that are reasonably necessary to enable returns under [sections 214C](#DLM310356) and [214F](#DLM310369) to be verified are retained until the expiry of the period within which a prosecution may be commenced under this Act in relation to the returns or in relation to any matter to which the returns relate.
 
 (2) A party secretary who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $40,000.
 
@@ -11282,15 +11335,15 @@ If a party secretary considers that there is no relevant information to disclose
 
 </details>
 
-<a id="DLM6013355"></a>
+<a id="DLM310386"></a>
 
 #### 214J Return of party loans to be publicly available
 
 (1) The Electoral Commission may publish, in any manner that the Electoral Commission considers appropriate, the following returns and reports:
 
-- (a) a return filed under [section 214C](#DLM6013346); and
-- (b) a report obtained under [section 214D](#DLM6013348) accompanying a return referred to in paragraph (a); and
-- (c) a return filed under [section 214F](#DLM6013350).
+- (a) a return filed under [section 214C](#DLM310356); and
+- (b) a report obtained under [section 214D](#DLM310359) accompanying a return referred to in paragraph (a); and
+- (c) a return filed under [section 214F](#DLM310369).
 
 (2) During the public inspection period, the Electoral Commission must make available for public inspection a copy of every return and report referred to in subsection (1).
 
@@ -11301,6 +11354,30 @@ If a party secretary considers that there is no relevant information to disclose
 - Section 214J: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
+
+<a id="DLM310391"></a>
+
+#### 214K Obligation to file nil returns
+
+<details><summary>Amendment history</summary>
+
+- Section 214K: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM310394"></a>
+
+#### 214L Obligation to retain records necessary to verify returns
+
+<details><summary>Amendment history</summary>
+
+- Section 214L: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM310397"></a>
 
@@ -11578,9 +11655,9 @@ Any person charged with a corrupt practice may, if the circumstances warrant tha
 - (b) [section 206N(1)](#DLM1867479):
 - (c) [section 209B(1)](#DLM1868340):
 - (d) [section 210D(1)(a)](#DLM1868350):
-- (e) [section 214G(1)(a)](#DLM6013351).
+- (e) [section 214G(1)(a)](#DLM310377).
 
-(1A) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a prosecution under [section 206ZE(1)](#DLM3489730), [210D(1)(b)](#DLM1868350), or [214G(1)(b)](#DLM6013351) must be commenced—
+(1A) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a prosecution under [section 206ZE(1)](#DLM3489730), [210D(1)(b)](#DLM1868350), or [214G(1)(b)](#DLM310377) must be commenced—
 
 - (a) within 6 months of the date on which the prosecutor is satisfied that there is sufficient evidence to warrant the commencement of the proceedings; but
 - (b) not later than 3 years after the offence was committed.
@@ -12934,7 +13011,7 @@ at the poll in the \[*insert district*\] Electoral District, and that I will not
 
 |  |  |  |
 | --- | --- | --- |
-| Declared at \_\_\_\_ this<br>day of \_\_\_\_  20<br>before me: | ![Image](87-electoral-act-1993/electoralsch2form1v2.jpg) | AB |
+| Declared at \_\_\_\_ this<br>day of \_\_\_\_  20<br>before me: | ![curly bracket](87-electoral-act-1993/electoralsch2form1v2.jpg) | AB |
 
 |  |
 | --- |
@@ -13183,7 +13260,7 @@ Signed in the presence of—
 
 [s 150](#DLM309641)
 
-![Image](87-electoral-act-1993/electoralsch2form11.jpg)
+![voting form](87-electoral-act-1993/electoralsch2form11.jpg)
 
 |  |
 | --- |
@@ -13202,7 +13279,7 @@ Signed in the presence of—
 
 [s 150(18)](#DLM309641)
 
-![Image](87-electoral-act-1993/electoralsch2form12g1v2.jpg)
+![official mark and signature](87-electoral-act-1993/electoralsch2form12g1v2.jpg)
 
 ###### **Election of member of Parliament for the** \[*insert name*\] **Electorate**
 
@@ -13210,7 +13287,7 @@ Signed in the presence of—
 
 Vote by putting a tick in the circle immediately before the name of the candidate you choose.
 
-![Image](87-electoral-act-1993/electoralsch2form12g2.jpg)
+![voting form](87-electoral-act-1993/electoralsch2form12g2.jpg)
 
 |  |
 | --- |
@@ -13229,7 +13306,7 @@ Vote by putting a tick in the circle immediately before the name of the candidat
 
 [s 150(14)](#DLM309641)
 
-![Image](87-electoral-act-1993/electoralsch2form13.jpg)
+![form to be numbered and initialled](87-electoral-act-1993/electoralsch2form13.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -13983,7 +14060,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Electoral (Expenditure Limit) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/152-electoral-expenditure-limit-order-2014.md) (LI 2014/152)
+[Electoral (Expenditure Limit) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/101-electoral-expenditure-limit-order-2015.md) (LI 2015/101
+
+Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2013/101-financial-reporting-act-2013.md#DLM4632907)
 
 [Electoral Amendment Act 2014](../2014/8-electoral-amendment-act-2014.md#DLM5559701) (2014 No 8)
 
