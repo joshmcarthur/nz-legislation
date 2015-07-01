@@ -10,9 +10,9 @@ gazetted: "2010-12-16"
 
 # Electricity Industry (Levy of Industry Participants) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/457/en/2015-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/457/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2015
+**Version as at:** 1 July 2015
 
 Anand Satyanand, Governor-General
 
@@ -70,7 +70,7 @@ These regulations come into force on 20 December 2010.
 
 **Authority** means the Electricity Authority established by [section 12](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634336) of the Act
 
-**Code** means the Electricity Industry Participation Code administered by the Authority under the [Act](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634200)
+**Code** means the Electricity Industry Participation Code administered by the Authority under the Act
 
 **common quality operations** means the activities of the Authority that relate to the following parts of the Code:
 
@@ -82,9 +82,12 @@ These regulations come into force on 20 December 2010.
 - (a) in relation to a distributor, means the total number of ready and active ICPs for that distributor; and
 - (b) in relation to a retailer, means the total number of ready and active ICPs for that retailer
 
-**costs** means all of the costs that are to be met out of the levy under [section 128(3)](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634544) of the Act, whether incurred directly or indirectly by the Authority or the Crown
+**consumer participation operations** means—
 
-**customer switching fund** means the fund set up to meet the costs referred to in [section 128(3)(d)](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634544) of the Act, subject to the limits in that provision
+- (a) the activities of the Authority under [section 16(1)(i)](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634340) of the Act to promote to consumers the benefits of comparing and switching retailers; and
+- (b) any other activities of the Authority that seek to facilitate consumer participation in electricity markets, including programmes focusing on addressing consumer awareness, understanding, motivation, and action
+
+**costs** means all of the costs that are to be met out of the levy under [section 128(3)](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634544) of the Act, whether incurred directly or indirectly by the Authority or the Crown
 
 **distributor** means—
 
@@ -156,7 +159,7 @@ These regulations come into force on 20 December 2010.
 
 **other activities**—
 
-- (a) means the functions, powers, and duties of the Authority under the [Act](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634200) or the Code, other than the activities to which costs are separately allocated as listed in column 1 of table 1 in [regulation 7(2)](#DLM3420984):
+- (a) means the functions, powers, and duties of the Authority under the Act or the Code, other than the activities to which costs are separately allocated as listed in column 1 of table 1 in [regulation 7(2)](#DLM3420984):
 - (b) includes—
   - (i) the monitoring and enforcement of the Code by the Authority, the Rulings Panel, and any investigator appointed under the [Electricity Industry (Enforcement) Regulations 2010](362-electricity-industry-enforcement-regulations-2010.md#DLM3285300):
   - (ii) the costs of processing applications for exemptions from [Part 3](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634413) of the Act (which relates to separation of distribution from certain generation and retailing):
@@ -166,7 +169,7 @@ These regulations come into force on 20 December 2010.
 
 **quantity of electricity** means the quantity of electricity generated, purchased, or conveyed, as the case may be, as reconciled in accordance with the Code
 
-**registry and consumer operations** means the activities of the Authority that relate to Part 11, registry information management, of the Code and other consumer-related activities
+**registry and consumer operations** means the activities of the Authority that relate to Part 11, registry information management, of the Code and other consumer-related activities (other than activities within consumer participation operations)
 
 **retailer** means an industry participant that buys electricity from the clearing manager and supplies it to a customer or to another retailer
 
@@ -185,11 +188,14 @@ These regulations come into force on 20 December 2010.
 
 **Whirinaki agreement** means the reserve generation capacity agreement entered into between the Electricity Commission and Her Majesty the Queen in right of New Zealand.
 
-(2) Any term or expression that is defined in the [Act](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634200) or the Code and used, but not defined, in these regulations has the same meaning as in the Act or the Code.
+(2) Any term or expression that is defined in the Act or the Code and used, but not defined, in these regulations has the same meaning as in the Act or the Code.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4(1) **consumer participation operations**: inserted, on 1 July 2015, by [regulation 4(1)](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486201) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015 (LI 2015/134).
+- Regulation 4(1) **customer switching fund**: revoked, on 1 July 2015, by [regulation 4(1)](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486201) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015 (LI 2015/134).
 - Regulation 4(1) **market operations**: replaced, on 30 June 2015, by [regulation 4(2)](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486201) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015 (LI 2015/134).
+- Regulation 4(1) **registry and consumer operations**: amended, on 1 July 2015, by [regulation 4(3)](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486201) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015 (LI 2015/134).
 
 </details>
 
@@ -253,7 +259,7 @@ These regulations come into force on 20 December 2010.
 | Supply reliability operations | – | All to purchasers | – |
 | Transmission operations | – | – | All to Transpower |
 | Electricity efficiency operations | – | All to purchasers | – |
-| Customer switching fund | – | All to retailers | – |
+| Consumer participation operations | – | All to retailers | – |
 | Other activities | One-third | One-third to purchasers | One-third |
 | Establishment costs relating to transition of functions to Commerce Commission | – | – | All to Transpower |
 | Establishment costs relating to Energy Efficiency and Conservation Authority | – | All to purchasers | – |
@@ -274,10 +280,17 @@ These regulations come into force on 20 December 2010.
 | Registry and consumer operations |  | C | C |
 | Supply reliability operations |  | P |  |
 | Electricity efficiency operations |  | P |  |
-| Customer switching fund |  | C |  |
+| Consumer participation operations |  | C |  |
 | Other activities | G | P | D |
 | Establishment costs | G | P | D |
 | where—<br>- (C) is the estimated average total number of consumer connections during the financial year<br>- (D) is the estimated total quantity of electricity to be conveyed by distributors during the financial year<br>- (G) is the estimated total quantity of electricity to be generated by generators during the financial year<br>- (P) is the estimated total quantity of electricity to be purchased by purchasers, or sold by retailers, as the case may be, during the financial year. |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(2) table 1: amended, on 1 July 2015, by [regulation 5(1)](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486225) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015 (LI 2015/134).
+- Regulation 7(4) table 2: amended, on 1 July 2015, by [regulation 5(2)](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486225) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015 (LI 2015/134).
+
+</details>
 
 <a id="DLM3420989"></a>
 
@@ -309,7 +322,7 @@ As soon as practicable after calculating the annual levy rates under [regulation
 | Registry and consumer operations |  | – | C<sub>im</sub>/12 | C<sub>im</sub>/12 |
 | Supply reliability operations |  | – | P<sub>im</sub> | – |
 | Electricity efficiency operations |  | – | P<sub>im</sub> | – |
-| Customer switching fund |  | – | C<sub>im</sub>/12 | – |
+| Consumer participation operations |  | – | C<sub>im</sub>/12 | – |
 | Other activities |  | G<sub>im</sub> | P<sub>im</sub> | D<sub>im</sub> |
 | Establishment costs |  | G<sub>im</sub> | P<sub>im</sub> | D<sub>im</sub> |
 | where— |  |  |  |  |
@@ -321,6 +334,12 @@ As soon as practicable after calculating the annual levy rates under [regulation
 (3) *Step 2* is that the annual costs of transmission operations, and the establishment costs relating to the transition of functions to the Commerce Commission, as allocated under [regulation 7(2)](#DLM3420984) must be included in the levy payable by Transpower, in 12 monthly instalments.
 
 (4) *Step 3* is that, for each industry participant, the amounts of the levy payable in respect of each activity must be added together (this determines the total amount of the monthly instalment of the levy payable by each individual participant under [regulation 6](#DLM3420981)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(2) table 3: amended, on 1 July 2015, by [regulation 6](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486226) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015 (LI 2015/134).
+
+</details>
 
 ### Adjustments to annual levy rates during financial year
 
@@ -452,6 +471,30 @@ These regulations apply to the period commencing on 1 November 2010 and ending w
 - (a) in 1 or more monthly instalments of the levy, by setting a new rate for that activity or by adjusting an existing levy rate under [regulation 10](#DLM3420995):
 - (b) in the end-of-year reconciliation under [regulations 11](#DLM3420997) and [12](#DLM3420997).
 
+<a id="DLM6531406"></a>
+
+#### 19 Levy for year ending 30 June 2015
+
+The levy for the 2014/15 financial year is payable in accordance with these regulations as amended by [regulation 4(2)](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486201) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015, irrespective of the fact that that regulation was made after the 2014/15 financial year had commenced.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19: inserted, on 1 July 2015, by [regulation 7](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486227) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015 (LI 2015/134).
+
+</details>
+
+<a id="DLM6531407"></a>
+
+#### 20 Levy for year ending 30 June 2016
+
+The levy for the 2015/16 financial year and subsequent years is payable in accordance with these regulations as amended by the [Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486213).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20: inserted, on 1 July 2015, by [regulation 7](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486227) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015 (LI 2015/134).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -474,4 +517,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015 (LI 2015/134): [regulation 4(2)](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486201)
+[Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486213) (LI 2015/134)
