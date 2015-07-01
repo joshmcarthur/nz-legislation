@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 1 July 2015
 
 **Assent:** 26 June 1975
 
@@ -1100,6 +1100,8 @@ Drug Free Sport New Zealand
 
 Earthquake Commission
 
+Education Council of Aotearoa New Zealand
+
 Education New Zealand
 
 Electoral Commission
@@ -1227,8 +1229,6 @@ New Zealand Railways Corporation
 New Zealand Registered Architects' Board and every subsidiary of the New Zealand Registered Architects' Board
 
 New Zealand Symphony Orchestra and any subsidiary of the New Zealand Symphony Orchestra
-
-New Zealand Teachers Council
 
 New Zealand Tourism Board
 
@@ -1392,6 +1392,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Earthquake and War Damage Commission: repealed, on 1 January 1994, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Earthquake Commission Act 1993 (1993 No 84).
 - Schedule 1 Part 2 Earthquake Commission: inserted, on 1 January 1994, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Earthquake Commission Act 1993 (1993 No 84).
 - Schedule 1 Part 2 Education and Training Support Agency: repealed, on 1 August 2000, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
+- Schedule 1 Part 2 Education Council of Aotearoa New Zealand: inserted, on 1 July 2015, by [section 44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 - Schedule 1 Part 2 Education New Zealand: inserted, on 30 August 2011, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Schedule 1 Part 2 Electoral Commission: inserted, on 1 July 1994, by section 282 of the Electoral Act 1993 (1993 No 87).
 - Schedule 1 Part 2 Electricity Authority: inserted, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
@@ -1516,7 +1517,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 New Zealand Sports Drug Agency: repealed, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
 - Schedule 1 Part 2 New Zealand Symphony Orchestra and any subsidiary of the New Zealand Symphony Orchestra: inserted, on 6 April 2004, by [section 36](../2004/20-new-zealand-symphony-orchestra-act-2004.md#DLM243147) of the New Zealand Symphony Orchestra Act 2004 (2004 No 20).
 - Schedule 1 Part 2 New Zealand Symphony Orchestra Limited: repealed, on 6 April 2004, by [section 36](../2004/20-new-zealand-symphony-orchestra-act-2004.md#DLM243147) of the New Zealand Symphony Orchestra Act 2004 (2004 No 20).
-- Schedule 1 Part 2 New Zealand Teachers Council: inserted, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Schedule 1 Part 2 New Zealand Teachers Council: repealed, on 1 July 2015, by [section 44(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 - Schedule 1 Part 2 New Zealand Tourism Board: inserted, on 1 November 1991, by [section 18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395) of the New Zealand Tourism Board Act 1991 (1991 No 110).
 - Schedule 1 Part 2 New Zealand Trade and Enterprise and any subsidiary of New Zealand Trade and Enterprise: inserted, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 - Schedule 1 Part 2 New Zealand Trade Development Board: repealed, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
@@ -1924,6 +1925,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Ombudsmen Amendment Act 2015](../2015/30-ombudsmen-amendment-act-2015.md#DLM6404402) (2015 No 30)
+
+Education Amendment Act 2015 (2015 No 1): [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md)
 
 [Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2014](../../../secondary-legislation/pco-drafted/2014/373-ombudsmen-act-schedule-1canterbury-earthquake-recovery-authority-order-2014.md#DLM6326507) (LI 2014/373)
 
