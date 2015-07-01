@@ -10,7 +10,9 @@ gazetted: "2008-10-09"
 
 # Animal Products (Dairy Industry Fees and Charges) Amendment Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/377-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/377-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/377-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/377/en/2008-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/377-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/377-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/377-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/377/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2015
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,18 @@ Anand Satyanand, Governor-General
 At Wellington this 6th day of October 2008
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Animal Products (Dairy Industry Fees and Charges) Amendment Regulations 2008: revoked, on 1 July 2015, pursuant to [regulation 17](../2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md#DLM6444702) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Regulations 2015 (LI 2015/95).
+
+</details>
 
 Pursuant to sections 117 and 166 of the Animal Products Act 1999, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -120,8 +134,24 @@ The amendments create a *new Part 1* in the Schedule to cover all of the current
 
 *New Part 2* of the Schedule provides for holders of export licences for designated markets to pay a quarterly fee for certain certification and reconciliation services provided by the New Zealand Food Safety Authority.
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 9 October 2008.
 
-These regulations are administered by the New Zealand Food Safety Authority.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Animal Products (Dairy Industry Fees and Charges) Amendment Regulations 2008 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Animal Products (Dairy Industry Fees, Charges, and Levies) Regulations 2015 (LI 2015/95): [regulation 17](../2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md#DLM6444702)
