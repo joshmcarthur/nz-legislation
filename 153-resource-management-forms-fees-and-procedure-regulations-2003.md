@@ -10,9 +10,9 @@ gazetted: "2003-07-03"
 
 # Resource Management (Forms, Fees, and Procedure) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/153/en/2015-03-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/153/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 March 2015
+**Version as at:** 1 July 2015
 
 Silvia Cartwright, Governor-General
 
@@ -349,6 +349,7 @@ In the following table, the forms listed in column 1 must generally be followed 
 - Regulation 11 table: amended, on 1 November 2010, by [regulation 9(17)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134115) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 - Regulation 11 table: amended, on 1 November 2010, by [regulation 9(18)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134115) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 - Regulation 11 table: amended, on 1 November 2010, by [regulation 9(19)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134115) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Regulation 11 table: amended, on 1 November 2010, by [regulation 9(20)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134115) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 
 </details>
 
@@ -4088,7 +4089,7 @@ You must attend the hearing to give evidence at \[*place*\] on \[*date*\] from \
 
 This summons is issued on behalf of \[*name*\].
 
-You are entitled to receive from \[*name of party on whose behalf summons is issued*\] witness fees, allowances, and travelling expenses according to the scales prescribed by regulations made under the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742).
+You are entitled to receive from \[*name of party on whose behalf summons is issued*\] witness fees, allowances, and travelling expenses according to the scales prescribed by regulations made under the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
 If you fail to attend in accordance with this summons, you commit an offence under [section 338(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) of the Resource Management Act 1991 and you may be liable to a fine under [section 339(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239042) of that Act.
 
@@ -4112,6 +4113,7 @@ Sworn at \[*place*\] on \[*date*\]<br>before me
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 39: amended, on 1 July 2015, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md) of the Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104).
 - Schedule 1 form 39: amended, on 10 October 2013, by [regulation 9](../2013/385-resource-management-forms-fees-and-procedure-amendment-regulations-2013.md#DLM5569262) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2013 (SR 2013/385).
 
 </details>
@@ -4811,6 +4813,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md)
 
 [Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2014](../2014/386-resource-management-forms-fees-and-procedure-amendment-regulations-2014.md#DLM6327650) (LI 2014/386)
 
