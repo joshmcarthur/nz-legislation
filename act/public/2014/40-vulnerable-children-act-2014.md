@@ -9,9 +9,9 @@ assent: "2014-06-30"
 
 # Vulnerable Children Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2015-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2015
+**Version as at:** 1 July 2015
 
 **Assent:** 30 June 2014
 
@@ -40,6 +40,12 @@ This Act is the Vulnerable Children Act 2014.
 (2) [Section 18](#DLM5501668) and [Part 3](#DLM6157401) come into force on a date or dates to be appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made appointing different dates for different provisions.
 
 (3) Any provision not brought into force earlier comes into force 2 years after the date on which this Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 3 brought into force, on 1 July 2015, by the [Vulnerable Children Act Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/107-vulnerable-children-act-commencement-order-2015.md#DLM6481023) (LI 2015/107).
+
+</details>
 
 <a id="DLM5501624"></a>
 
@@ -901,5 +907,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Vulnerable Children Act Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/107-vulnerable-children-act-commencement-order-2015.md#DLM6481023) (LI 2015/107)
 
 [Vulnerable Children (Children’s Worker Safety Checking—Indecency Offence) Amendment Act 2015](../2015/46-vulnerable-children-childrens-worker-safety-checkingindecency-offence-amendment.md#DLM6433604) (2015 No 46)
