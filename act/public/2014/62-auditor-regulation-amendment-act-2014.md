@@ -9,11 +9,19 @@ assent: "2014-11-06"
 
 # Auditor Regulation Amendment Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/62-auditor-regulation-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/62-auditor-regulation-amendment-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/62-auditor-regulation-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/62/en/2014-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/62-auditor-regulation-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/62-auditor-regulation-amendment-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/62-auditor-regulation-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/62/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2015
 
 **Assent:** 6 November 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -30,6 +38,12 @@ This Act is the Auditor Regulation Amendment Act 2014.
 (1) This Act comes into force on a date appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
 
 (2) To the extent that it has not previously been brought into force under subsection (1), the rest of this Act comes into force on 1 April 2017.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): this Act brought into force, on 1 July 2015, by the [Auditor Regulation Amendment Act 2014 Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/115-auditor-regulation-amendment-act-2014-commencement-order-2015.md#DLM6467400) (LI 2015/115).
+
+</details>
 
 <a id="DLM5765318"></a>
 
@@ -53,8 +67,6 @@ OIC LI 2015/115 2015-07-01
 
 > - (b) an overseas limited partnership within the meaning of the Limited Partnerships Act 2008
 
-.
-
 (4) In [section 6(1)](../2011/21-auditor-regulation-act-2011.md#DLM3230581), replace the definition of **overseas audit firm** with:
 
 > **overseas audit firm** means an audit firm that is—
@@ -62,15 +74,11 @@ OIC LI 2015/115 2015-07-01
 > - (a) a partnership where a majority of the partners are ordinarily resident in a country, state, or territory outside New Zealand; or
 > - (b) an overseas company
 
-.
-
 (5) In [section 6(1)](../2011/21-auditor-regulation-act-2011.md#DLM3230581), insert in their appropriate alphabetical order:
 
 > **company** has the same meaning as in section 2(1) of the Companies Act 1993
 >
 > **overseas company** means a body corporate that is incorporated outside New Zealand
-
-.
 
 <a id="DLM5765333"></a>
 
@@ -135,8 +143,6 @@ Replace [section 26(1)(a)](../2011/21-auditor-regulation-act-2011.md#DLM3616757)
 >   - (iii) the firm is required, under the law or the regulatory requirements of the country, State, or territory in which it is incorporated, to comply with requirements for maintaining the firm's independence as an auditor, and that those requirements are equivalent to, or as satisfactory as, the requirements that apply to New Zealand auditors; and
 >   - (iv) the firm satisfies the requirements prescribed for the purposes of this subparagraph; and
 
-.
-
 <a id="DLM5765337"></a>
 
 #### 9 Section 29 amended (Cancellation of registration)
@@ -149,14 +155,10 @@ Replace [section 26(1)(a)](../2011/21-auditor-regulation-act-2011.md#DLM3616757)
 
 > - (a) no longer has at least 1 partner or director who is a licensed auditor; or
 
-.
-
 (4) After [section 29(1)(c)](../2011/21-auditor-regulation-act-2011.md#DLM3616760), insert:
 
 > - (ca) no longer satisfies the requirements prescribed for the purposes of section 25(1)(b)(iii) or 26(1)(ab)(iv); or
 > - (cb) no longer satisfies the requirements of section 26(1)(ab)(ii) or (iii) (in the case of an overseas company); or
-
-.
 
 (5) Replace [section 29(2)](../2011/21-auditor-regulation-act-2011.md#DLM3616760) with:
 
@@ -298,8 +300,6 @@ Replace [section 79(2)(a) and (b)](../2011/21-auditor-regulation-act-2011.md#DLM
 > - (a) the licensed auditor or audit firm against which the order is made; and
 > - (b) the accredited body that issued the licence to that licensed auditor or authorised the registration of that audit firm; and
 
-.
-
 <a id="DLM5765352"></a>
 
 #### 22 Section 80 amended (FMA may take over and perform regulatory functions)
@@ -309,8 +309,6 @@ Replace [section 80(a)](../2011/21-auditor-regulation-act-2011.md#DLM3231521) wi
 > - (a) the accredited body asks the FMA to act in that manner in relation to—
 >   - (i) a class of its members; or
 >   - (ii) a class of audit firms that the accredited body has authorised the registration of under section 25; and
-
-.
 
 <a id="DLM5765353"></a>
 
@@ -328,8 +326,6 @@ Replace [section 80(a)](../2011/21-auditor-regulation-act-2011.md#DLM3231521) wi
 >     - (C) otherwise promoting reasonable care, diligence, and skill in the carrying out of FMC audits:
 >   - (v) professional indemnity insurance:
 
-.
-
 (2) After [section 84(1)](../2011/21-auditor-regulation-act-2011.md#DLM3231527), insert:
 
 > (1A) Any regulations made under subsection (1)(ca) relating to professional indemnity insurance may, without limitation,—
@@ -339,12 +335,20 @@ Replace [section 80(a)](../2011/21-auditor-regulation-act-2011.md#DLM3231521) wi
 > - (c) specify circumstances in which a body corporate or any class of bodies corporate is exempt from the requirements:
 > - (d) require a body corporate to have arrangements in place that ensure that an accredited body can ascertain whether the insurance is being maintained in accordance with the regulations.
 
-**Legislative history**
+**Reprints notes**
 
-2014-10-28 Divided from Accounting Infrastructure Reform Bill (Bill 180–2) as Bill 180–3A
+### 1 General
 
-2014-10-30 Third reading
+This is a reprint of the Auditor Regulation Amendment Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2014-11-06 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Auditor Regulation Amendment Act 2014 Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/115-auditor-regulation-amendment-act-2014-commencement-order-2015.md#DLM6467400) (LI 2015/115)
