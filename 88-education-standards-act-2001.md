@@ -9,11 +9,15 @@ assent: "2001-10-24"
 
 # Education Standards Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/88-education-standards-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/88-education-standards-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/88/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/88-education-standards-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/88-education-standards-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/88/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2015
 
 **Assent:** 24 October 2001
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This Act is administered by the Ministry of Education.
 
@@ -55,8 +59,6 @@ The Parliament of New Zealand enacts as follows:
 [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after the definition of **foreign student**, the following definition:
 
 > **hostel** means a boarding establishment used mainly or solely for the accommodation of students enrolled at a registered school
-
-.
 
 ### Human Rights Act 1993 compliance
 
@@ -205,8 +207,6 @@ The principal Act is amended by inserting, after [section 11O](https://github.co
 >   - (i) statements of desirable achievements by the school system, or by an element of the school system; and
 >   - (ii) statements of government policy objectives for the school system:
 
-.
-
 (2) [Section 60A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing paragraph (c), and substituting the following paragraph:
 
 > - (c) national administration guidelines, which are guidelines relating to school administration and which may (without limitation)—
@@ -335,8 +335,6 @@ The principal Act is amended by repealing [sections 61 to 64](https://github.com
 [Section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after paragraph (da), the following paragraph:
 
 > - (db) has been declared by the Secretary to be disqualified under section 103A; or
-
-.
 
 <a id="DLM118305"></a>
 
@@ -687,8 +685,6 @@ The principal Act is consequentially amended by repealing [sections 64A](https:/
 > - (d) the Board's annual financial statements; and
 > - (e) a statement in which schools provide an analysis of any variance between the school's performance and the relevant aims, objectives, directions, priorities, or targets set out in the school charter:
 
-.
-
 (3) [Section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding the following subsections:
 
 > (3) The annual financial statements must be prepared in accordance with generally accepted accounting practice, audited as required by section 41(3) of the Public Finance Act 1989, and include all of the following:
@@ -747,8 +743,6 @@ The principal Act is amended by inserting in [Part 8A](https://github.com/joshmc
 >
 > **free kindergarten** means an early childhood centre (as defined in section 308) controlled by a free kindergarten association founded for the purpose of establishing and maintaining a kindergarten or kindergartens
 
-.
-
 (2) [Section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing the definition of **general education system**, and substituting the following definition:
 
 > **general education system** means the system of education provided in—
@@ -756,8 +750,6 @@ The principal Act is amended by inserting in [Part 8A](https://github.com/joshmc
 > - (a) registered schools (as defined in section 2); and
 > - (b) early childhood services; and
 > - (c) other educational institutions and services established or deemed to have been established, or provided, under this Act or the Education Act 1964
-
-.
 
 (3) [Section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after the definition of **practising certificate**, the following definition:
 
@@ -767,14 +759,10 @@ The principal Act is amended by inserting in [Part 8A](https://github.com/joshmc
 > - (b) in the case of an early childhood service, the professional leader of the service:
 > - (c) in the case of any other educational institution, the chief executive or person occupying an equivalent position
 
-.
-
 (4) [Section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing paragraph (b) of the definition of **teaching position**, and substituting the following paragraphs:
 
 > - (b) is the professional leader, deputy professional leader (however described), or assistant principal of a school; or
 > - (c) is the professional leader of an early childhood service or other educational institution
-
-.
 
 (5) [Section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding, after the definition of **teaching position**, the following definition:
 
@@ -1366,7 +1354,7 @@ The heading immediately above [section 131](https://github.com/joshmcarthur/nz-l
 > - (a) the person has validated the information contained in the vet; or
 > - (b) the person has been given a reasonable opportunity to validate the information, but has failed to do so within a reasonable period.
 
-(2) The principal Act is amended by repealing [Schedule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting Schedule 7 set out in Schedule 1.
+(2) The principal Act is amended by repealing [Schedule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting Schedule 7 set out in [Schedule 1](#DLM1987000).
 
 ### Data gathering
 
@@ -1471,8 +1459,6 @@ The principal Act is amended by inserting, after [section 144A](https://github.c
 
 > **single sex school** means a school maintained wholly or principally for students of one sex; and includes a school declared by notice under section 146A to be a boys' school or a girls' school
 
-.
-
 <a id="DLM118448"></a>
 
 #### 41 Single sex schools
@@ -1514,8 +1500,6 @@ The principal Act is amended by inserting, after [section 144A](https://github.c
 
 > - (b) the person is subject to a compulsory treatment order that is an inpatient order, or becomes a special patient under the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
 
-.
-
 ### Tertiary education institutions
 
 <a id="DLM118455"></a>
@@ -1531,8 +1515,6 @@ The principal Act is amended by inserting, after [section 144A](https://github.c
 [Section 181](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing paragraph (e), and substituting the following paragraph:
 
 > - (e) to ensure that the institution operates in a financially responsible manner that ensures the efficient use of resources and maintains the institution's long-term viability:
-
-.
 
 <a id="DLM118457"></a>
 
@@ -1791,8 +1773,6 @@ The principal Act is amended by repealing [section 249(5)(a)](https://github.com
 >   - (iii) accrediting providers to deliver programmes and courses of study:
 >   - (iv) assisting governments and agencies to develop and conduct examinations, and to develop and confer awards:
 
-.
-
 <a id="DLM118493"></a>
 
 #### 52 General powers of Authority
@@ -1885,8 +1865,6 @@ The principal Act is amended by inserting, after [section 264](https://github.co
 >   - (ii) college of education:
 >   - (iii) polytechnic:
 >   - (iv) institute of technology: or
-
-.
 
 (2) [Section 292(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after the word “Authority”, the words “or body subject to a delegation under section 254(5)”.
 
@@ -2000,13 +1978,9 @@ The principal Act is amended by repealing [section 315](https://github.com/joshm
 
 > **hostel** means a boarding establishment used mainly or solely for the accommodation of students enrolled at a registered school
 
-.
-
 (2) [Section 323](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after the definition of **parent**, the following definition:
 
 > **registered school** has the same meaning as it has in section 2(1)
-
-.
 
 <a id="DLM118824"></a>
 
@@ -2121,20 +2095,25 @@ The principal Act is amended by inserting in Part 28, after [section 328D](https
 
 #### 69 Delayed application of teacher registration provisions
 
-(1) [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act does not apply to, or apply in relation to, Kura Kaupapa Maori or any person employed in a teaching position at a Kura Kaupapa Maori, except in accordance with regulations made under subsection (2).
+(1) [Part 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act does not apply to, or apply in relation to, Kura Kaupapa Maori or any person employed in a teaching position at a Kura Kaupapa Maori, except in accordance with regulations made under subsection (2).
 
-(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations setting out 1 or more transition plans for bringing Kura Kaupapa Maori and early childhood services (as defined in [section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act) under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act, including regulations—
+(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations setting out 1 or more transition plans for bringing Kura Kaupapa Maori and early childhood services (as defined in [section 348](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act) under [Part 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act, including regulations—
 
-- (a) declaring specified early childhood services, or early childhood services of 1 or more specified types or descriptions, to be early childhood education and care services for the purpose of [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act:
-- (b) setting a date or dates on which, or a period or periods within which, specified provisions of [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act apply to—
+- (a) declaring specified early childhood services, or early childhood services of 1 or more specified types or descriptions, to be early childhood education and care services for the purpose of [Part 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act:
+- (b) setting a date or dates on which, or a period or periods within which, specified provisions of [Part 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act apply to—
   - (i) Kura Kaupapa Maori, or persons employed in teaching positions at Kura Kaupapa Maori:
   - (ii) early childhood services or persons employed in teaching positions at those early childhood services:
-- (c) modifying the definition of **teaching position** in [section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act for the purposes of applying it to Kura Kaupapa Maori, or early childhood services, or both.
+- (c) modifying the definition of **teaching position** in [section 348](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act for the purposes of applying it to Kura Kaupapa Maori, or early childhood services, or both.
 
 <details><summary>Amendment history</summary>
 
+- Section 69(1): amended, on 1 July 2015, by [section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 69(2): amended, on 1 July 2015, by [section 43(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 - Section 69(2): amended, on 17 May 2006, by [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 69(2)(a): amended, on 1 July 2015, by [section 43(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 69(2)(b): amended, on 1 July 2015, by [section 43(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 - Section 69(2)(b)(ii): substituted, on 17 May 2006, by [section 56(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 69(2)(c): amended, on 1 July 2015, by [section 43(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 - Section 69(2)(c): amended, on 17 May 2006, by [section 56(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
@@ -2279,7 +2258,7 @@ A transferred employee is not entitled to receive any compensation for redundanc
 >
 > Instead of preparing the statements referred to in section 41(2), a Board of Trustees constituted under Part 9 of the Education Act 1989 must prepare the financial statements referred to in section 87(3) of the Education Act 1989.
 
-(2) [Section 44B(1)](../1989/44-public-finance-act-1989.md#DLM162476) of the Public Finance Act 1989 is amended by omitting the expression “the 30th day of June”, and substituting the expression “30 September”.
+(2) Section 44B(1) of the Public Finance Act 1989 is amended by omitting the expression “the 30th day of June”, and substituting the expression “30 September”.
 
 (3) [Schedule 5](../1989/44-public-finance-act-1989.md#DLM163652) of the Public Finance Act 1989 is amended by repealing the item relating to Boards of Trustees constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
 
@@ -2303,15 +2282,15 @@ Section 32(1)(g) of the Royal New Zealand Foundation for the Blind Act 1963 is a
 
 #### 82 Consequential amendments to principal Act
 
-(1) The principal Act is consequentially amended in the manner indicated in Schedule 2.
+(1) The principal Act is consequentially amended in the manner indicated in [Schedule 2](#DLM1987014).
 
-(2) The principal Act is further consequentially amended in the manner indicated in Schedule 3.
+(2) The principal Act is further consequentially amended in the manner indicated in [Schedule 3](#DLM1995130).
 
 <a id="DLM118875"></a>
 
 #### 83 Consequential amendments to other Acts
 
-The enactments in Schedule 4 are consequentially amended in the manner indicated in that schedule.
+The enactments in [Schedule 4](#DLM1995164) are consequentially amended in the manner indicated in that schedule.
 
 ### Validation
 
@@ -2506,7 +2485,7 @@ On the effective date,—
 
 <a id="DLM1987000"></a>
 
-## Schedule New Schedule 7 of principal Act substituted
+## Schedule 1 New Schedule 7 of principal Act substituted
 
 [s 37(2)](#DLM118384)
 
@@ -2727,7 +2706,7 @@ On the effective date,—
 
 <a id="DLM1987014"></a>
 
-## Schedule Consequential amendments to principal Act
+## Schedule 2 Consequential amendments to principal Act
 
 [s 82(1)](#DLM118874)
 
@@ -2735,7 +2714,7 @@ On the effective date,—
 
 <a id="DLM1995130"></a>
 
-## Schedule Further consequential amendments to principal Act
+## Schedule 3 Further consequential amendments to principal Act
 
 [s 82(2)](#DLM118874)
 
@@ -2743,7 +2722,7 @@ On the effective date,—
 
 <a id="DLM1995164"></a>
 
-## Schedule Consequential amendments to other Acts
+## Schedule 4 Consequential amendments to other Acts
 
 [s 83](#DLM118875)
 
@@ -2777,18 +2756,16 @@ Amendment(s) incorporated in the [Act(s)](../1989/44-public-finance-act-1989.md#
 
 Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
-**Legislative history**
+**Eprint notes**
 
-12 December 2000 Introduction (Bill 96-1)
+### 1 General
 
-13 December 2000 First reading and referral to Education and Science Committee
+This is an eprint of the Education Standards Act 2001 that incorporates all the amendments to that Act at the date of the last amendment to it.
 
-24 July 2001 Reported from Education and Science Committee (Bill 96-2)
+### 2 About this eprint
 
-2 October 2001 Second reading
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-9, 10 October 2001 Committee of the whole House (Bill 96-3)
+### 3 Amendments incorporated in this eprint
 
-18 October 2001 Third reading
-
-24 October 2001 Royal assent
+Education Amendment Act 2015 (2015 No 1): [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md)
