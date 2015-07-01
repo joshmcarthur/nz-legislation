@@ -10,9 +10,9 @@ gazetted: "2006-06-15"
 
 # Wine Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/147/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/147/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 1 July 2015
 
 Dame Sian Elias, Administrator of the Government
 
@@ -22,11 +22,11 @@ At Wellington this 12th day of June 2006
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the New Zealand Food Safety Authority.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [sections 119](../../../act/public/2003/114-wine-act-2003.md#DLM223280), [129(2)](../../../act/public/2003/114-wine-act-2003.md#DLM223299), and [130(4)](../../../act/public/2003/114-wine-act-2003.md#DLM223800) of the Wine Act 2003, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -210,30 +210,56 @@ The Director-General may specify details of records and returns required to be k
 
 (3) Specifications may specify the classes of agencies to be used for particular functions or activities.
 
-### Fees and charges
+### Fees, charges, and levies
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 July 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/97-wine-amendment-regulations-2015.md) of the Wine Amendment Regulations 2015 (LI 2015/97).
+
+</details>
 
 <a id="DLM385337"></a>
 
-#### 15 Fees and charges
+#### 15 Fees, charges, and levies
 
-(1) The fees and charges set out in the [Schedule](#DLM385344) are payable in respect of the matters set out in that schedule.
+(1) The fees and charges set out in [Schedule 1](#DLM385344) and the levies set out in [Schedule 2](#DLM6530483) are payable in respect of the matters to which they relate.
 
-(2) The fees and charges are payable—
+(2) The fees, charges, and levies are exclusive of goods and services tax.
 
-- (a) on the making of the relevant application or on performance of the relevant service, as the case may require; or
-- (b) in the case of fees payable annually, within 10 days (or within such longer period as the Director-General may allow) after receipt of a demand for the appropriate amount from the Director-General.
+<details><summary>Amendment history</summary>
+
+- Regulation 15: replaced, on 1 July 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/97-wine-amendment-regulations-2015.md) of the Wine Amendment Regulations 2015 (LI 2015/97).
+
+</details>
 
 <a id="DLM385338"></a>
 
-#### 16 GST
+#### 16 When fees, charges, and levies payable
 
-The fees and charges specified in the [Schedule](#DLM385344) are inclusive of goods and services tax.
+The fees and charges set out in [Schedule 1](#DLM385344) and the levies set out in [Schedule 2](#DLM6530483) are payable—
+
+- (a) on receipt of the relevant notification, on the making of the relevant application, or on the performance of the relevant service, as the case may require; or
+- (b) in the case of fees payable annually and levies, within 1 month (or within such longer period as the Director-General may allow) after receipt of a written demand for the appropriate amount from the Director-General.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16: replaced, on 1 July 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/97-wine-amendment-regulations-2015.md) of the Wine Amendment Regulations 2015 (LI 2015/97).
+
+</details>
 
 <a id="DLM385339"></a>
 
-#### 17 Exemptions and waivers
+#### 17 Director-General may grant exemption, waiver, or refund
 
-The Director-General may grant an exemption from, or waive or refund, in whole or in part, any fee or charge specified in these regulations in any appropriate case or class of cases.
+(1) The Director-General may grant an exemption from, or may waive or refund, any fee or charge set out in [Schedule 1](#DLM385344) or levy set out in [Schedule 2](#DLM6530483), in whole or in part, in any particular case or class of case.
+
+(2) The power conferred by subclause (1) includes power to grant an exemption, waiver, or refund in any of the circumstances described in [section 82Z(1)(a) to (c)](../../../act/public/2003/114-wine-act-2003.md#DLM4725960) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17: replaced, on 1 July 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/97-wine-amendment-regulations-2015.md) of the Wine Amendment Regulations 2015 (LI 2015/97).
+
+</details>
 
 ### Offences
 
@@ -260,94 +286,126 @@ The following provisions saved under [section 129](../../../act/public/2003/114-
 
 <a id="DLM385344"></a>
 
-## Schedule Fees and charges
+## Schedule 1 Fees and charges
 
-[r 15](#DLM385337)
+[rr 15–17](#DLM385337)
 
 <details><summary>Amendment history</summary>
 
-- Schedule: substituted, on 1 July 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/133-wine-amendment-regulations-2007.md) of the Wine Amendment Regulations 2007 (SR 2007/133).
+- Schedule: replaced, on 1 July 2015, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/97-wine-amendment-regulations-2015.md) of the Wine Amendment Regulations 2015 (LI 2015/97).
 
 </details>
 
-| **Matter in respect of which fee or charge payable** | **Cost recovery method** |  | **Fee or charge** |
+<a id="DLM6530427"></a>
+
+### Part 1 Fees and charges
+
+|  |  |  |  |
 | --- | --- | --- | --- |
-| Registration of wine standards management plan based solely on template approved by Director-General | Fixed charge plus hourly rate |  | $137.25, plus $137.25 per hour (or part hour) after the first hour |
-| Registration of wine standards management plan not based solely on approved template | Fixed charge plus hourly rate |  | $137.25, plus $137.25 per hour (or part hour) after the first hour |
-| Registration as exporter under [section 49](../../../act/public/2003/114-wine-act-2003.md#DLM222991) of Act | Fixed charge plus hourly rate |  | $137.25, plus $137.25 per hour (or part hour) after the first hour |
-| Application for amendment to wine standards management plan under [section 22](../../../act/public/2003/114-wine-act-2003.md#DLM222959) of Act | Fixed charge plus hourly rate |  | $137.25, plus $137.25 per hour (or part hour) after the first hour |
-| Recognitions of agency or person under [section 69](../../../act/public/2003/114-wine-act-2003.md#DLM223217) or [70](../../../act/public/2003/114-wine-act-2003.md#DLM223219) of Act | Fixed charge plus hourly rate |  | $137.25, plus $137.25 per hour (or part hour) after the first hour |
-| Periodic recognition fee under [section 77](../../../act/public/2003/114-wine-act-2003.md#DLM223227) of Act | Fixed charge plus hourly rate |  | $137.25, plus $137.25 per hour (or part hour) after the first hour |
-| Application to determine whether wine eligible for export | Per application |  | $23.63 |
-| Statement of confirmation that wine eligible for export | Per confirmation |  | $6.75 |
-| Issue of official assurance | Per certificate |  | $10.08 |
-| Standards setting; development of guidance material, templates, codes of practice, market access standards; systems audit and compliance | Fixed annual charge, per wine business |  | $300.00 |
-| Development of market access standards and programme | Differential annual charge, per exporting winery: |  |  |
-|  | (a) | large winery (production over 2 million litres per annum) | $8,095.50 |
-|  | (b) | medium winery (production of 200 000 litres or more per annum, but less than 2 million litres) | $588.38 |
-|  | (c) | small winery (production less than 200 000 litres per annum) | $48.38 |
+|  | **Matter for which fee or charge payable** | **Fee or charge\*** | **Fee or charge payable by** |
+| 1 | Notification for an exemption under [regulation 5A](#DLM1756307) from operating under a registered wine standards management plan | $155 per notification<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6530429) | The notifying winemaker |
+| 2 | Notification of change in operator’s recognised verifying agency under [section 13(f)](../../../act/public/2003/114-wine-act-2003.md#DLM222948) of Act | $77.50 per notification<br>Plus assessment charge on hourly basis after the first 30 minutes, as specified in [Part 2](#DLM6530429) | The operator of a wine standards management plan |
+| 3 | Application based solely on template approved by Director-General for registration of wine standards management plan in accordance with [section 18](../../../act/public/2003/114-wine-act-2003.md#DLM222954) of Act | $155 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6530429) | The applicant |
+| 4 | Application not based solely on template approved by Director-General for registration of wine standards management plan in accordance with [section 18](../../../act/public/2003/114-wine-act-2003.md#DLM222954) of Act | $155 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6530429) | The applicant |
+| 5 | Application for registration of significant amendment to wine standards management plan under [section 22](../../../act/public/2003/114-wine-act-2003.md#DLM222959) of Act | $77.50 per application<br>Plus assessment charge on hourly basis after the first 30 minutes, as specified in [Part 2](#DLM6530429) | The applicant |
+| 6 | Notification for registration of a minor amendment to wine standards management plan under [section 23](../../../act/public/2003/114-wine-act-2003.md#DLM222960) of Act | $77.50 per notification<br>Plus assessment charge on hourly basis after the first 30 minutes, as specified in [Part 2](#DLM6530429) | The operator of a wine standards management plan |
+| 7 | Application under [section 48](../../../act/public/2003/114-wine-act-2003.md#DLM222990) of Act for registration as exporter | $155 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6530429) | The applicant |
+| 8 | Inspection and other individual-focused compliance activities carried out by wine officer under [Part 3](../../../act/public/2003/114-wine-act-2003.md#DLM222997) of Act | $155 per inspection or activity<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6530429) | The person who is the subject of the inspection or other compliance activities |
+| 9 | Application for recognition of agency, person, or class of persons under [section 71](../../../act/public/2003/114-wine-act-2003.md#DLM223221), [73](../../../act/public/2003/114-wine-act-2003.md#DLM223223), or [75](../../../act/public/2003/114-wine-act-2003.md#DLM223225) of Act | $155 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6530429) | The applicant |
+| 10 | Verifications and audits by the Ministry further to its recognition under [section 72(1)](../../../act/public/2003/114-wine-act-2003.md#DLM223222) of Act as a recognised agency | $155 per verification or audit<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6530429) | The person who is verified or audited |
+| 11 | Ongoing recognition fee under [section 82F](../../../act/public/2003/114-wine-act-2003.md#DLM4725932) of Act | $155, payable annually<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6530429) | The agency or person recognised |
+| 12 | Performance or exercise of a function, duty, or power that is—<br>- (a) required to be undertaken under the Act, including under any regulations or notices; and<br>- (b) not prescribed elsewhere in these regulations | $77.50<br>Plus assessment charge on hourly basis after the first 30 minutes, as specified in [Part 2](#DLM6530429) | The person whose actions resulted in the function, duty, or power being required to be performed or exercised |
+| \*Fee or charge exclusive of any applicable costs payable under [Part 3](#DLM6530431) or [4](#DLM6530435) |  |  |  |
+
+<a id="DLM6530429"></a>
+
+### Part 2 Assessment charges on hourly basis
+
+Where [Part 1](#DLM6530427) specifies an assessment charge on an hourly basis, that charge is to be determined as follows for each hour (or final part-hour) beyond the first 30 minutes or the first hour, as the case may be, spent on assessing the matter concerned:
+
+|  |  |  |
+| --- | --- | --- |
+| **Category** |  | **Fee** |
+| (a) | for each hour (excluding final part-hour) spent by a person (whether or not employed by the Ministry) | $155.00 |
+| (b) | for each 15-minute block in final part-hour spent under paragraph (a) | $38.75 |
+
+<a id="DLM6530431"></a>
+
+### Part 3 Costs incurred by Ministry
+
+<a id="DLM6530432"></a>
+
+#### 1
+
+Actual and reasonable costs, including actual and reasonable incidental and additional costs incurred by a Ministry employee, or a person engaged by the Ministry who is not an employee, may be recovered by the Ministry where those costs arise from a request by, or an act or omission of, any person under the Act or regulations or notices made under the Act.
+
+<a id="DLM6530433"></a>
+
+#### 2
+
+The costs in [clause 1](#DLM6530432) include, but are not limited to,—
+
+- (a) the costs of external review, expert review, notification, product testing, travel, and accommodation; and
+- (b) disbursements such as the costs of photocopying, printing and stationery, telephone, fax, video conferencing, postage, and couriers.
+
+<a id="DLM6530434"></a>
+
+#### 3
+
+For technical staff providing support for the delivery of specialist services in relation to functions, duties, or powers under the Act or any regulations or notices made under the Act, a fee of $155 per hour is payable, in 15-minute increments, by the person whose actions result in the function, duty, or power being required to be performed or exercised.
+
+<a id="DLM6530435"></a>
+
+### Part 4 Travel costs
+
+Where travel of a Ministry employee, or a person engaged by the Ministry who is not an employee, is required for any of the matters specified in [Parts 1](#DLM6530427), [2](#DLM6530429), and [3](#DLM6530431), an additional amount of $0.67 per kilometre travelled by the employee or person is payable in addition to the relevant fee or charge.
+
+<a id="DLM6530483"></a>
+
+## Schedule 2 Levies
+
+[rr 15–17](#DLM385337)
 
 <details><summary>Amendment history</summary>
 
-- Schedule: amended, on 1 July 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/174-wine-amendment-regulations-2010.md) of the Wine Amendment Regulations 2010 (SR 2010/174).
+- Schedule 2: inserted, on 1 July 2015, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/97-wine-amendment-regulations-2015.md) of the Wine Amendment Regulations 2015 (LI 2015/97).
 
 </details>
+
+<a id="DLM6530468"></a>
+
+###### Preliminary provisions
+
+- (1) The levies set out in this schedule are payable by each wine business that exports wine.
+- (2) However, no levy is payable on the first 200 000 litres of wine exported by a wine business in a financial year.
+
+|  |  |
+| --- | --- |
+| **Matters for which levy payable** | **Levy** |
+| For—<br>- (a) setting standards, specifications, and requirements relating to export eligibility requirements for the purposes of [subparts 2](../../../act/public/2003/114-wine-act-2003.md#DLM222968) and [3](../../../act/public/2003/114-wine-act-2003.md#DLM222975) of Part 2 of the Act; and<br>- (b) notifying or making available access requirements for overseas markets in accordance with [section 41](../../../act/public/2003/114-wine-act-2003.md#DLM222982) of the Act; and<br>- (c) wine export certification, including—<br>- (i) determining, in accordance with export eligibility requirements specified in a notice made under [sections 38](../../../act/public/2003/114-wine-act-2003.md#DLM222978) and [120](../../../act/public/2003/114-wine-act-2003.md#DLM223281) of the Act, whether wine is eligible for export:<br>- (ii) issuing, in accordance with export eligibility requirements specified in a notice made under [sections 38](../../../act/public/2003/114-wine-act-2003.md#DLM222978) and [120](../../../act/public/2003/114-wine-act-2003.md#DLM223281) of the Act, export eligibility approvals:<br>- (iii) issuing official assurance in accordance with [section 42](../../../act/public/2003/114-wine-act-2003.md#DLM222983) of the Act; and<br>- (d) compliance and systems audit activities related to export and carried out under [Part 3](../../../act/public/2003/114-wine-act-2003.md#DLM222997) of the Act | $0.01 per litre |
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 15 June 2006.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Wine Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Wine Regulations 2006 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
-
-[Wine Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/174-wine-amendment-regulations-2010.md) (SR 2010/174)
-
-[Wine Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/168-wine-amendment-regulations-2009.md) (SR 2009/168)
+[Wine Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/97-wine-amendment-regulations-2015.md) (LI 2015/97)
 
 [Wine Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/110-wine-amendment-regulations-2008.md) (SR 2008/110)
-
-Wine Amendment Regulations 2007 (SR 2007/133)
