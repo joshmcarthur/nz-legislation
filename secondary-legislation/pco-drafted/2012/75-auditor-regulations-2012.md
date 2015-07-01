@@ -10,9 +10,9 @@ gazetted: "2012-04-26"
 
 # Auditor Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/75/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/75/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 July 2015
 
 Jerry Mateparae, Governor-General
 
@@ -74,6 +74,39 @@ In addition to the relevant changes specified in [section 13(2)(a)](../../../act
 - (b) whether the overseas auditor is a partner or employee of an audit firm:
 - (c) if the overseas auditor is a partner or employee of an audit firm, the name of the firm:
 - (d) any limitations on the overseas auditor's ability to act in respect of an audit that are imposed by or in relation to any certificate, registration, licence, or other authorisation that entitles the overseas auditor to act as an auditor in the person's home jurisdiction (as defined in [section 12(2)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231442) of the Act).
+
+<a id="DLM6525300"></a>
+
+#### 5A Prescribed requirements for authorisation of registration of corporate audit firms
+
+(1) The requirements set out in subclauses (2) to (4) are prescribed for the purposes of [sections 25(1)(b)(iii)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3616756) and [26(1)(ab)(iv)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3616757) of the Act.
+
+(2) Qualified persons must control all, or the majority of, the voting rights in the company or overseas company.
+
+(3) All, or the majority of, the directors of the company or overseas company must be qualified persons.
+
+(4) The company or overseas company must hold professional indemnity insurance that can reasonably be regarded as adequate and appropriate for the scale and nature of the business of the company or overseas company.
+
+(5) In this regulation,—
+
+**approved association** means an association of accountants that is approved for the time being by the Registrar under [section 36(1)(c)](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632946) of the Financial Reporting Act 2013
+
+**control**, in relation to a voting right, means having, directly or indirectly, effective control of the voting right
+
+**qualified person** means a natural person who—
+
+- (a) is a member of a relevant body; and
+- (b) holds a practising certificate issued by that relevant body
+
+**relevant body** means the Institute, another accredited body, or an approved association
+
+**voting right** means a currently exercisable right to cast a vote at meetings of members or shareholders of a company or overseas company.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 1 July 2015, by [regulation 4](../2015/113-auditor-amendment-regulations-2015.md#DLM6480452) of the Auditor Amendment Regulations 2015 (LI 2015/113).
+
+</details>
 
 <a id="DLM4413410"></a>
 
@@ -325,6 +358,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Auditor Amendment Regulations 2015](../2015/113-auditor-amendment-regulations-2015.md#DLM6480444) (LI 2015/113)
 
 Financial Markets Conduct (Changes to Financial Markets Authority Fees) Regulations 2014 (LI 2014/111): [Part 1](../2014/111-financial-markets-conduct-changes-to-financial-markets-authority-fees.md#DLM5999745)
 
