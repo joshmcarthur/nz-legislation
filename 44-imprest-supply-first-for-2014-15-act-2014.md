@@ -9,9 +9,9 @@ assent: "2014-06-30"
 
 # Imprest Supply (First for 2014/15) Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/44-imprest-supply-first-for-2014-15-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/44-imprest-supply-first-for-2014-15-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/44-imprest-supply-first-for-2014-15-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/44/en/2014-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/44-imprest-supply-first-for-2014-15-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/44-imprest-supply-first-for-2014-15-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/44-imprest-supply-first-for-2014-15-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/44/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2014
+**Version as at:** 1 July 2015
 
 **Assent:** 30 June 2014
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Imprest Supply (First for 2014/15) Act 2014: repealed, on 1 July 2015, by [section 3(2)](#DLM6153811).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -151,4 +157,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Imprest Supply (First for 2014/15) Act 2014 (2014 No 44): [section 3(1)](#DLM6153811)
+Imprest Supply (First for 2014/15) Act 2014 (2014 No 44): [section 3](#DLM6153811)
