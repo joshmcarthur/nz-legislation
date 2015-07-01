@@ -9,9 +9,9 @@ assent: "1996-06-24"
 
 # New Zealand Institute of Chartered Accountants Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/39/en/2014-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/39/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 November 2014
+**Version as at:** 1 July 2015
 
 **Former title:** Institute of Chartered Accountants of New Zealand Act 1996
 
@@ -244,6 +244,8 @@ The functions of the Institute are—
 - (h) an Appeals Council to hear appeals from decisions of the Disciplinary Tribunal and the powers and procedure of that Council; and
 - (i) the kinds of conduct, including criminal offences, professional misconduct, and financial misconduct, for which a member or former member may be disciplined; and
 - (j) the actions that may be taken in respect of, and the penalties that may be imposed on, a member or former member by the Professional Conduct Committee or a disciplinary body for such conduct; and
+- (ja) the recognition of persons for the purposes of [sections 36(1)(a)](../2013/101-financial-reporting-act-2013.md#DLM4632946) and [36C](../2013/101-financial-reporting-act-2013.md#DLM6520469) of the Financial Reporting Act 2013, for keeping such recognition under review, and for the cancellation and suspension of such recognition; and
+- (jb) the powers of a person to whom functions are delegated under [section 5B(2)](#DLM6318003), the effect of a delegation on the Institute, and the revocation of a delegation; and
 - (k) the amendment and replacement of the rules.
 
 (2) In addition to the provisions required by subsection (1), the rules may contain any other provisions that are not inconsistent with this Act or any other Act or any rule of law.
@@ -255,6 +257,8 @@ The functions of the Institute are—
 <details><summary>Amendment history</summary>
 
 - Section 6(1)(d): repealed, on 25 November 2014, by [section 8(1)](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188620) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+- Section 6(1)(ja): inserted, on 1 July 2015, by [section 8(2)](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188620) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+- Section 6(1)(jb): inserted, on 1 July 2015, by [section 8(2)](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188620) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 - Section 6(4): amended, on 25 November 2014, by [section 8(3)](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188620) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 
 </details>
@@ -312,13 +316,14 @@ The functions of the Institute are—
 
 The following are disallowable instruments, but not legislative instruments, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md):
 
-- (a) the rules that relate to the matters referred to in [sections 5(d)](#DLM391404), [6(1)(a), (b), and (f) to (j)](#DLM391405), and [19](#DLM391422):
+- (a) the rules that relate to the matters referred to in [sections 5(d)](#DLM391404), [6(1)(a), (b), and (f) to (jb)](#DLM391405), and [19](#DLM391422):
 - (b) rules that relate to the entitlement of members to use the designation chartered accountant:
 - (c) the code of ethics required by section 7.
 
 <details><summary>Amendment history</summary>
 
 - Section 8: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 8(a): amended, on 1 July 2015, by [section 11](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188624) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 
 </details>
 
@@ -477,27 +482,13 @@ has the same privileges as witnesses have in a court.
 
 #### 15 Accountants and auditors must be qualified
 
-(1) Subject to subsection (3), every person commits an offence who describes himself or herself or holds himself or herself out publicly as an accountant or auditor unless that person is suitably qualified in accordance with subsection (2) to offer accounting or auditing services to the public.
-
-(2) For the purposes of this section, a person is suitably qualified if that person holds a certificate, degree, diploma, registration, or similar qualification, whether obtained in New Zealand or elsewhere, that is relevant to the practices of accounting and auditing.
-
-(3) Nothing in this section prevents—
-
-- (a) any person who is not offering his or her services to the public as an accountant or auditor or under any similar designation from the use of such a designation in respect of or in relation to his or her salaried employment or occupation:
-- (b) any person from practising publicly and describing himself or herself as a secretary, bookkeeper, or cost consultant, or under any other designation not associated with or conveying the impression that he or she is an accountant or auditor:
-- (c) any person or member of a club, institution, or association which is not carried on with a view to profit from acting as auditor of the club, institution, or association:
-- (d) any Minister of the Crown or officer charged with the administration of any law or the Controller and Auditor-General from appointing, or authorising or approving the appointment of, any person as auditor in respect of any undertaking.
-
-(4) Every person who commits an offence against this section is liable on conviction to a fine not exceeding $5,000.
-
-(5) Nothing in this section limits [sections 8](../2011/21-auditor-regulation-act-2011.md#DLM3231435) and [9](../2011/21-auditor-regulation-act-2011.md#DLM3616753) of the Auditor Regulation Act 2011.
-
 <details><summary>Amendment history</summary>
 
-- Section 15(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 15(5): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 15: repealed, on 1 July 2015, by [section 13](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188631) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM391417"></a>
 
@@ -885,8 +876,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-Auditor Regulation Act 2011 (2011 No 21): [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525)
 
 [New Zealand Institute of Chartered Accountants Amendment Act 2010](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043100) (2010 No 74)
 
