@@ -9,9 +9,9 @@ assent: "2011-05-19"
 
 # Auditor Regulation Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/21-auditor-regulation-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/21/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/21-auditor-regulation-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/21/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 July 2015
 
 **Assent:** 19 May 2011
 
@@ -133,6 +133,8 @@ The FMA's functions under this Act are as follows:
 
 **Auditor-General** has the same meaning as in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001
 
+**company** has the same meaning as in [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993
+
 **director** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **disciplinary body**,—
@@ -142,7 +144,7 @@ The FMA's functions under this Act are as follows:
   - (i) set up to take disciplinary action in respect of the members of the accredited body; and
   - (ii) approved by the FMA to act as the disciplinary body
 
-**engagement partner**, in respect of an FMC audit where an audit firm is acting, means the partner or other person in the firm who is responsible for the audit and the performance of the audit, and for the audit report that is issued on behalf of the firm
+**engagement partner or director**, in respect of an FMC audit where an audit firm is acting, means the partner, director, or other person in the firm who is responsible for the audit and the performance of the audit, and for the audit report that is issued on behalf of the firm
 
 **financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
 
@@ -179,17 +181,20 @@ The FMA's functions under this Act are as follows:
 **limited partnership** means—
 
 - (a) a limited partnership that is registered under [section 51](../2008/1-limited-partnerships-act-2008.md#DLM1139205) of the Limited Partnerships Act 2008; or
-- (b) a partnership formed or incorporated outside New Zealand that is—
-  - (i) an overseas limited partnership within the meaning of the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100); or
-  - (ii) a body corporate
+- (b) an overseas limited partnership within the meaning of the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100)
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **member** means, in relation to an accredited body, a person to whom the accredited body has issued a licence
 
-**overseas audit firm** means an audit firm that is a partnership where a majority of the partners are ordinarily resident in a country, state, or territory outside New Zealand
+**overseas audit firm** means an audit firm that is—
+
+- (a) a partnership where a majority of the partners are ordinarily resident in a country, state, or territory outside New Zealand; or
+- (b) an overseas company
 
 **overseas auditor** means a person who is entitled to act as an auditor in a country, state, or territory outside New Zealand that is prescribed for the purposes of this definition
+
+**overseas company** means a body corporate that is incorporated outside New Zealand
 
 **prescribed minimum standards** means the prescribed minimum standards for the issue of a licence or for the registration of an audit firm (as the case may be) prescribed under [subpart 3](#DLM3231465) of Part 2
 
@@ -226,14 +231,20 @@ The FMA's functions under this Act are as follows:
 <details><summary>Amendment history</summary>
 
 - Section 6(1) **auditing and assurance standard**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **company**: inserted, on 1 July 2015, by [section 4(5)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765320) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 6(1) **director**: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 6(1) **engagement partner**: amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **engagement partner**: repealed, on 1 July 2015, by [section 4(1)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765320) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 6(1) **engagement partner or director**: inserted, on 1 July 2015, by [section 4(1)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765320) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 6(1) **engagement partner or director**: amended, on 1 July 2015, by [section 4(2)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765320) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 6(1) **financial statements**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **FMC audit**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **FMC reporting entity**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **group financial statements**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **issuer**: repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **issuer audit**: repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **limited partnership** paragraph (b): replaced, on 1 July 2015, by [section 4(3)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765320) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 6(1) **overseas audit firm**: replaced, on 1 July 2015, by [section 4(4)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765320) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 6(1) **overseas company**: inserted, on 1 July 2015, by [section 4(5)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765320) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 6(2)(a): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
@@ -271,14 +282,17 @@ This Act binds the Crown.
 
 #### 9 Audit firms engaged or appointed to act as auditor in respect of FMC audits must be registered
 
-(1) An audit firm must not accept an engagement or appointment to act as the auditor in respect of an FMC audit unless it is a partnership that is a registered audit firm.
+(1) An audit firm must not accept an engagement or appointment to act as the auditor in respect of an FMC audit unless it is a registered audit firm.
 
-(2) If an audit firm is engaged or appointed to act as the auditor in respect of an FMC audit,—
+(2) If an audit firm is engaged or appointed to act as the auditor in respect of an FMC audit, the audit firm must ensure that each engagement partner or director is a licensed auditor whose licence authorises him or her to act as the auditor in respect of that kind of FMC audit.
 
-- (a) the partners of the audit firm, from time to time, who are licensed auditors must, for the purposes of this Act, be treated as acting as the auditor or auditors in respect of the FMC audit; and
-- (b) the audit firm must ensure that each engagement partner is a licensed auditor.
+(2A) If an audit firm that is a partnership is engaged or appointed to act as the auditor in respect of an FMC audit, each partner of the audit firm, from time to time, who is a licensed auditor and whose licence authorises him or her to act as the auditor in respect of that kind of FMC audit must, for the purposes of this Act, be treated as acting as the auditor in respect of the FMC audit.
 
-(3) If an audit firm breaches subsection (1) or (2)(b), every partner or director of the audit firm commits an offence and is liable on conviction to a fine not exceeding $50,000 if—
+(2B) If an audit firm that is a company or an overseas company is engaged or appointed to act as the auditor in respect of an FMC audit, the company or overseas company must, for the purposes of this Act, be treated as acting as the auditor in respect of the FMC audit.
+
+(2C) Nothing in this section or [section 10](#DLM3616754) limits the power of the Institute or any other accredited body to make, maintain, and enforce any rules relating to the investigation and hearing of complaints against, and disciplining of, a member or former member in connection with the carrying out of an audit (for example, if a company is treated as acting as the auditor, a director or an employee of that company may be subject to disciplinary action in respect of the audit).
+
+(3) If an audit firm breaches subsection (1) or (2), every partner or director of the audit firm commits an offence and is liable on conviction to a fine not exceeding $50,000 if—
 
 - (a) the breach took place with his or her authority, permission, or consent; or
 - (b) he or she could reasonably have known that the breach was to be or was being made and failed to take all reasonable steps to prevent or stop it.
@@ -286,16 +300,20 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 9 heading: amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 9(1): amended, on 1 July 2015, by [section 5(1)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765333) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 9(1): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 9(2): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 9(2)(a): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 9(2): replaced, on 1 July 2015, by [section 5(2)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765333) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 9(2A): inserted, on 1 July 2015, by [section 5(2)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765333) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 9(2B): inserted, on 1 July 2015, by [section 5(2)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765333) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 9(2C): inserted, on 1 July 2015, by [section 5(2)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765333) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 9(3): amended, on 1 July 2015, by [section 5(3)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765333) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 9(3): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
 <a id="DLM3616754"></a>
 
-#### 10 Partners who are responsible if FMC audit not carried out in accordance with requirements
+#### 10 Partners or directors who are responsible if FMC audit not carried out in accordance with requirements
 
 (1) Subsection (2) applies if a registered audit firm is engaged or appointed to act as the auditor in respect of an FMC audit and that FMC audit is not being, or has not been, carried out—
 
@@ -303,19 +321,26 @@ This Act binds the Crown.
 - (b) in accordance with auditing and assurance standards; or
 - (c) otherwise with reasonable care, diligence, and skill.
 
-(2) Despite [section 9(2)(a)](#DLM3616753), a partner of the registered audit firm may have his or her licence cancelled under [section 20(1)(c)](#DLM3231458) or suspended under [section 21(1)(b)](#DLM3231460), or be subject to an order under [section 78](#DLM3231518), in relation to the failure to carry out the FMC audit in accordance with the matters referred to in subsection (1)(a) or (b) or otherwise with reasonable care, diligence, and skill only if—
+(2) Despite [section 9(2A) and (2B)](#DLM3616753), a partner or director of the registered audit firm may have his or her licence cancelled under [section 20(1)(c)](#DLM3231458) or suspended under [section 21(1)(b)](#DLM3231460), or be subject to an order under [section 78](#DLM3231518), in relation to the failure to carry out the FMC audit in accordance with the matters referred to in subsection (1)(a) or (b) or otherwise with reasonable care, diligence, and skill if, and only if,—
 
-- (a) he or she was the engagement partner in respect of the FMC audit; or
+- (a) he or she was the engagement partner or director in respect of the FMC audit; or
 - (b) the failure took place with his or her authority, permission, or consent; or
 - (c) he or she could reasonably have known of the failure and failed to take all reasonable steps to prevent or stop it.
 
+(3) For the purposes of subsection (2), [sections 20(1)(c)](#DLM3231458) and [21(1)(b)](#DLM3231460) apply as if the FMC audit is carried out by the partner or director to which subsection (2)(a), (b), or (c) applies.
+
 <details><summary>Amendment history</summary>
 
+- Section 10 heading: amended, on 1 July 2015, by [section 6(1)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765334) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 10 heading: amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 10(1): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 10(1)(a): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 10(2): amended, on 1 July 2015, by [section 6(2)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765334) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 10(2): amended, on 1 July 2015, by [section 6(3)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765334) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 10(2): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 10(2)(a): amended, on 1 July 2015, by [section 6(4)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765334) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 10(2)(a): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 10(3): inserted, on 1 July 2015, by [section 6(5)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765334) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 
 </details>
 
@@ -680,14 +705,25 @@ The FMA must, in considering what conditions to impose under [section 15(1)(c)](
 
 #### 25 Accredited body may authorise registration of audit firms
 
-(1) An accredited body may, on an application made by an audit firm that is a partnership, authorise the Registrar to register the audit firm if the accredited body is satisfied that—
+(1) An accredited body may, on an application made by an audit firm that is a partnership or a company, authorise the Registrar to register the audit firm if the accredited body is satisfied that,—
 
-- (a) 1 or more of the partners of the firm are licensed auditors; and
-- (b) the firm meets the prescribed minimum standards.
+- (a) in the case of a partnership,—
+  - (i) 1 or more of the partners of the firm are licensed auditors; and
+  - (ii) the firm meets the prescribed minimum standards:
+- (b) in the case of a company,—
+  - (i) 1 or more of the directors of the firm are licensed auditors; and
+  - (ii) the firm meets the prescribed minimum standards; and
+  - (iii) the firm satisfies the requirements prescribed for the purposes of this subparagraph.
 
 (2) A limited partnership may not apply under subsection (1) (and may not be a registered audit firm).
 
 (3) The application must be accompanied by payment of the prescribed registration fee (which the accredited body must either send to the Registrar under [section 27(1)(c)](#DLM3616758) or refund to the audit firm if it is not registered).
+
+<details><summary>Amendment history</summary>
+
+- Section 25(1): replaced, on 1 July 2015, by [section 7](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765335) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+
+</details>
 
 <a id="DLM3616757"></a>
 
@@ -695,7 +731,12 @@ The FMA must, in considering what conditions to impose under [section 15(1)(c)](
 
 (1) The FMA may, on an application made by an overseas audit firm, authorise the Registrar to register the audit firm if the FMA is satisfied that—
 
-- (a) 1 or more of the partners of the firm are licensed auditors; and
+- (a) in the case of a partnership, 1 or more of the partners of the firm are licensed auditors; and
+- (ab) in the case of an overseas company,—
+  - (i) 1 or more of the directors of the firm are licensed auditors; and
+  - (ii) the firm is eligible to act as an auditor in the country, State, or territory in which it is incorporated; and
+  - (iii) the firm is required, under the law or the regulatory requirements of the country, State, or territory in which it is incorporated, to comply with requirements for maintaining the firm's independence as an auditor, and that those requirements are equivalent to, or as satisfactory as, the requirements that apply to New Zealand auditors; and
+  - (iv) the firm satisfies the requirements prescribed for the purposes of this subparagraph; and
 - (b) the firm is subject to review arrangements that are equivalent to, or as satisfactory as, the quality review arrangements under [subpart 6](#DLM3231503); and
 - (c) the systems, policies, and procedures of the firm are satisfactory in terms of—
   - (i) promoting compliance with the requirements imposed by or under this Act and other enactments that relate to the conduct of FMC audits; and
@@ -709,6 +750,8 @@ The FMA must, in considering what conditions to impose under [section 15(1)(c)](
 
 <details><summary>Amendment history</summary>
 
+- Section 26(1)(a): replaced, on 1 July 2015, by [section 8](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765336) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 26(1)(ab): inserted, on 1 July 2015, by [section 8](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765336) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 26(1)(c)(i): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 26(1)(c)(iii): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
@@ -738,21 +781,43 @@ The FMA must, in considering what conditions to impose under [section 15(1)(c)](
 
 <a id="DLM3616760"></a>
 
-#### 29 Cancellation of registration
+#### 29 Cancellation or suspension of registration
 
-(1) The relevant body may give notice to the Registrar to cancel the registration of a registered audit firm if the relevant body is satisfied on reasonable grounds that the audit firm—
+(1) The relevant body may give notice to the Registrar to cancel or suspend the registration of a registered audit firm if the relevant body is satisfied on reasonable grounds that the audit firm—
 
-- (a) no longer has at least 1 partner who is a licensed auditor; or
+- (a) no longer has at least 1 partner or director who is a licensed auditor; or
 - (b) obtained the registration by making a false or misleading representation or declaration (whether oral or written); or
 - (c) no longer meets the prescribed minimum standards; or
+- (ca) no longer satisfies the requirements prescribed for the purposes of [section 25(1)(b)(iii)](#DLM3616756) or [26(1)(ab)(iv)](#DLM3616757); or
+- (cb) no longer satisfies the requirements of [section 26(1)(ab)(ii) or (iii)](#DLM3616757) (in the case of an overseas company); or
 - (d) has failed to comply with a condition of its registration; or
 - (e) has failed to comply with a direction issued under [subpart 6](#DLM3231503); or
 - (f) has failed to comply with [section 87(6)](#DLM3616770).
 
-(2) After receiving the notification under subsection (1), the Registrar must—
+(2) A suspension under subsection (1) is for the period that the relevant body thinks fit or until the audit firm satisfies any requirements specified by the relevant body (and that period or those requirements must be specified in the notice given under subsection (1)).
 
-- (a) cancel the registration of the audit firm; and
-- (b) give written notice of the cancellation to the audit firm.
+(3) After receiving a notification under subsection (1), the Registrar must—
+
+- (a) cancel or suspend the registration of the audit firm; and
+- (b) give written notice of the cancellation or suspension to the audit firm.
+
+(4) The Registrar must, after receiving notification of an order under [subpart 7](#DLM3231513) of the cancellation or suspension of the registration of an audit firm, cancel or suspend the registration of the audit firm.
+
+(5) The registration of an audit firm may also be treated as cancelled or suspended under [section 61(6)](#DLM3231498).
+
+<details><summary>Amendment history</summary>
+
+- Section 29 heading: amended, on 1 July 2015, by [section 9(1)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765337) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 29(1): amended, on 1 July 2015, by [section 9(2)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765337) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 29(1)(a): replaced, on 1 July 2015, by [section 9(3)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765337) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 29(1)(ca): inserted, on 1 July 2015, by [section 9(4)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765337) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 29(1)(cb): inserted, on 1 July 2015, by [section 9(4)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765337) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 29(2): replaced, on 1 July 2015, by [section 9(5)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765337) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 29(3): inserted, on 1 July 2015, by [section 9(5)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765337) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 29(4): inserted, on 1 July 2015, by [section 9(5)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765337) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 29(5): inserted, on 1 July 2015, by [section 9(5)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765337) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+
+</details>
 
 <a id="DLM3616761"></a>
 
@@ -760,10 +825,16 @@ The FMA must, in considering what conditions to impose under [section 15(1)(c)](
 
 The relevant body must not exercise a power referred to in [section 28(2)](#DLM3444401) or [29](#DLM3616760) unless—
 
-- (a) the relevant body gives the audit firm (or at least 1 of the partners of the firm) at least 10 working days' written notice of the following matters before it exercises the power:
+- (a) the relevant body gives the audit firm (or at least 1 of the partners or directors of the firm) at least 10 working days' written notice of the following matters before it exercises the power:
   - (i) that the relevant body may exercise a power under [section 28(2)](#DLM3444401) or [29](#DLM3616760) (as the case may be); and
   - (ii) the reasons why it is considering exercising that power; and
 - (b) the relevant body gives the audit firm or a representative of the audit firm an opportunity to make written submissions on the matter within that notice period.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(a): amended, on 1 July 2015, by [section 10](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765338) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+
+</details>
 
 <a id="DLM3616762"></a>
 
@@ -773,12 +844,18 @@ The relevant body must not exercise a power referred to in [section 28(2)](#DLM3
 
 - (a) decline to authorise the registration of the firm; or
 - (b) include conditions under [section 28](#DLM3444401) on the firm's registration (or to act under section 28(2)); or
-- (c) give notice to the Registrar to cancel the firm's registration.
+- (c) give notice to the Registrar to cancel or suspend the firm's registration.
 
 (2) An appeal to a District Court under this section must be brought—
 
 - (a) in accordance with the rules of court; and
 - (b) within 20 working days after notice of the decision is communicated to the appellant, or within any further time a District Court Judge allows on application made before or after the period expires.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(1)(c): amended, on 1 July 2015, by [section 11](../2014/62-auditor-regulation-amendment-act-2014.md#DLM6187600) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+
+</details>
 
 <a id="DLM3231465"></a>
 
@@ -833,10 +910,13 @@ The relevant body must not exercise a power referred to in [section 28(2)](#DLM3
 
 (2) The FMA may recognise any overseas certificate, registration, licence, or other authorisation as satisfying a particular minimum standard for the registration of an audit firm (in whole or in part) if, in the opinion of the FMA, that overseas certificate, registration, licence, or authorisation is equivalent to, or as satisfactory as, the standard, or part of the standard, that is treated as being satisfied.
 
+(3) Nothing in regulations made under [section 84(1)(ca)](#DLM3231527) limits the FMA's power to prescribe minimum standards for the registration of an audit firm.
+
 <details><summary>Amendment history</summary>
 
 - Section 34(1)(a)(i): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 34(1)(b): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 34(3): inserted, on 1 July 2015, by [section 12](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765339) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 
 </details>
 
@@ -935,13 +1015,14 @@ The purpose of the register is—
 
 - (a) to enable any person to—
   - (i) determine whether a person is a licensed auditor and, if so, the status and relevant history of the person's licence; and
-  - (ii) determine whether a partnership is a registered audit firm and, if so, the status and relevant history of the firm's registration; and
+  - (ii) determine whether a partnership, a company, or an overseas company is a registered audit firm and, if so, the status and relevant history of the firm's registration; and
   - (iii) choose a suitable person or audit firm to carry out an FMC audit; and
   - (iv) know which licensed auditors have been disciplined within the last 7 years; and
 - (b) to assist any person in the exercise of the person’s powers or the performance of the person’s functions under this Act or any other enactment.
 
 <details><summary>Amendment history</summary>
 
+- Section 40(a)(ii): amended, on 1 July 2015, by [section 13](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765340) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 40(a)(iii): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
@@ -967,7 +1048,7 @@ The purpose of the register is—
 - (a) the full name and business address of the firm; and
 - (b) the name and address of the entity that authorised the registration of the firm (being either an accredited body or the FMA); and
 - (c) the date of registration; and
-- (d) the names of all of the partners and employees of the firm that are licensed auditors; and
+- (d) the names of all of the partners, directors, and employees of the firm that are licensed auditors; and
 - (e) the conditions placed on the registration that are currently in force; and
 - (f) any other prescribed information.
 
@@ -982,6 +1063,7 @@ The purpose of the register is—
 <details><summary>Amendment history</summary>
 
 - Section 41(1)(f): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 41(2)(d): amended, on 1 July 2015, by [section 14](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765341) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 
 </details>
 
@@ -1316,14 +1398,19 @@ An order made under [section 59](#DLM3231496) must—
 
 (5) Subsection (1) is subject to subsections (2) and (4).
 
-(6) If A was the relevant body under [subpart 2](#DLM3616755) in respect of a registered audit firm,—
+(6) If A was the relevant body under subpart 2 in respect of a registered audit firm,—
 
-- (a) the cancellation or suspension of A's accreditation under [section 59](#DLM3231496) does not result in the cancellation or suspension of the registration of the audit firm; but
-- (b) the FMA may order, on the terms and conditions that it thinks fit, that another accredited body may act as the relevant body under that subpart (and that other accredited body may be the FMA acting under [section 91](#DLM3616772)).
+- (a) the registration of the audit firm must be treated as cancelled if A's accreditation is cancelled under [section 59](#DLM3231496); and
+- (b) the registration of the audit firm must be treated as suspended during the period in which A's accreditation is suspended (if A's accreditation is suspended under [section 59](#DLM3231496)); but
+- (c) the FMA may order that paragraph (a) or (b) does not apply in respect of 1 or more classes of audit firm.
+
+(7) If 1 or more classes of audit firm continue to be registered as the result of an order under subsection (6)(c), the FMA may order, on the terms and conditions that it thinks fit, that another accredited body may act as the relevant body under [subpart 2](#DLM3616755) (and that other accredited body may be the FMA acting under [section 91](#DLM3616772)).
 
 <details><summary>Amendment history</summary>
 
 - Section 61(4): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 61(6): replaced, on 1 July 2015, by [section 15](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765342) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 61(7): inserted, on 1 July 2015, by [section 15](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765342) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 
 </details>
 
@@ -1348,12 +1435,21 @@ The FMA must not exercise a power referred to in [section 49(3)](#DLM3231485), [
 - (b) to include conditions under [section 49](#DLM3231485) on the person's accreditation or proposed accreditation; or
 - (c) to give a direction under [section 56](#DLM3231493) in respect of the person's accreditation; or
 - (d) to make an order under [section 59](#DLM3231496) in respect of the person's accreditation; or
-- (e) to decline to make an order under [section 61(2)](#DLM3231498) in respect of the person's licence.
+- (e) to decline to make an order under [section 61(2) or (6)(c)](#DLM3231498) in respect of the person's licence or registration.
 
 (2) An appeal must be brought—
 
 - (a) in accordance with the rules of court; and
 - (b) within 20 working days after notice of the decision is communicated to the appellant, or within any further time a High Court Judge allows on an application made before or after the period expires.
+
+(3) The High Court may make an order, or otherwise exercise a power, on an appeal under subsection (1)(e) only in respect of 1 or more of the parties to the proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 63(1)(e): replaced, on 1 July 2015, by [section 16(1)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765343) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 63(3): inserted, on 1 July 2015, by [section 16(2)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765343) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+
+</details>
 
 <a id="DLM3231502"></a>
 
@@ -1537,7 +1633,7 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 - (b) the FMA may make an order that the licence of 1 or more of those partners or directors be—
   - (i) suspended for the period that the FMA thinks fit; or
   - (ii) cancelled; and
-- (c) a notice may be given to the Registrar under [section 29](#DLM3616760) to cancel the registration of the audit firm.
+- (c) a notice may be given to the Registrar under [section 29](#DLM3616760) to cancel or suspend the registration of the audit firm.
 
 (2) If a licensed auditor fails to comply with a direction given to him or her under [section 70](#DLM3231509),—
 
@@ -1551,6 +1647,7 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 <details><summary>Amendment history</summary>
 
 - Section 71(1)(a): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 71(1)(c): amended, on 1 July 2015, by [section 17](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765344) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 71(2)(a): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1628,14 +1725,17 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
   - (ii) the matter is not being investigated promptly or otherwise in a reasonable manner by, or on behalf of, the accredited body; or
 - (b) the accredited body has asked the FMA to act under this subpart in respect of the matter.
 
-(3) In this subpart, an **investigation** is an investigation into the conduct of a licensed auditor in respect of 1 or more FMC audits (whether he or she holds a licence issued under [section 11](#DLM3231440) or [12](#DLM3231442)).
+(3) In this subpart, an **investigation** is an investigation into the conduct of either or both of the following:
+
+- (a) a licensed auditor in respect of 1 or more FMC audits (whether he or she holds a licence issued under [section 11](#DLM3231440) or [12](#DLM3231442)):
+- (b) a registered audit firm in respect of 1 or more FMC audits (whether the firm's registration is authorised under [section 25](#DLM3616756) or [26](#DLM3616757)).
 
 (4) This subpart does not limit any other powers of the FMA, under any other enactment, to investigate or inquire into any matter.
 
 <details><summary>Amendment history</summary>
 
 - Section 75(2): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 75(3): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 75(3): replaced, on 1 July 2015, by [section 18](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765345) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 
 </details>
 
@@ -1654,7 +1754,10 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 
 #### 77 Accredited body must give reasonable assistance
 
-(1) An accredited body must, in respect of an investigation by the FMA involving a member of the accredited body, give all reasonable assistance to the FMA to enable the investigation to be carried out.
+(1) An accredited body must, in respect of the following kinds of investigation, give all reasonable assistance to the FMA to enable the investigation to be carried out:
+
+- (a) an investigation by the FMA involving a member of the accredited body:
+- (b) an investigation by the FMA involving a registered audit firm that has 1 or more partners, directors, or employees who are members of the accredited body.
 
 (2) An accredited body commits an offence if the accredited body—
 
@@ -1665,6 +1768,7 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 
 <details><summary>Amendment history</summary>
 
+- Section 77(1): replaced, on 1 July 2015, by [section 19](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765347) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 77(3): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1673,37 +1777,39 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 
 #### 78 Disciplinary powers of FMA
 
-(1) The FMA may, after acting under [section 75](#DLM3231514), make 1 or more of the orders specified in subsection (2) if it is satisfied on reasonable grounds that 1 or more FMC audits carried out by the licensed auditor are not being, or have not been, carried out—
+(1) The FMA may, after acting under [section 75](#DLM3231514), make 1 or more of the orders specified in subsection (2) if it is satisfied on reasonable grounds that 1 or more FMC audits carried out by the licensed auditor (**A**) or registered audit firm (**B**) (or both) are not being, or have not been, carried out—
 
 - (a) in accordance with—
   - (i) the requirements imposed by or under this Act or any other enactments that relate to the conduct of FMC audits; or
   - (ii) auditing and assurance standards; or
-- (b) otherwise with reasonable care, diligence, and skill.
+- (b) with reasonable care, diligence, and skill.
 
 (2) The orders are—
 
-- (a) an order that the licensed auditor's licence be cancelled:
-- (b) an order that the person whose licence is cancelled may not apply to be relicensed, whether with the same or a different accredited body, before the expiry of a specified period:
-- (c) an order that the licensed auditor's licence be suspended for the period that the FMA thinks fit:
-- (d) an order prohibiting the licensed auditor from acting in respect of a specified FMC audit, or a specified class or classes of FMC audit,—
+- (a) an order that A's licence be cancelled:
+- (b) an order that B's registration be cancelled:
+- (c) an order that the person whose licence or registration is cancelled may not apply to be relicensed or reregistered, whether with the same or a different accredited body, before the expiry of a specified period:
+- (d) an order that A's licence be suspended for the period that the FMA thinks fit:
+- (e) an order that B's registration be suspended for the period that the FMA thinks fit:
+- (f) an order prohibiting A or B (or both) from acting in respect of a specified FMC audit, or a specified class or classes of FMC audit,—
   - (i) permanently; or
   - (ii) for any period that the FMA thinks fit:
-- (e) an order that the licensed auditor pay to the FMA any sum that the FMA considers just and reasonable towards the costs and expenses of, and incidental to, the FMA's investigation and the proceedings.
+- (g) an order that A or B (or both) pay to the FMA any sum that the FMA considers just and reasonable towards the costs and expenses of, and incidental to, the FMA's investigation and the proceedings.
 
-(3) The FMA must not exercise a power referred to in this section unless—
+(3) The FMA must not exercise a power referred to in this section in relation to A or B unless—
 
-- (a) the FMA gives the licensed auditor at least 10 working days' written notice of the following matters before it exercises the power:
+- (a) the FMA gives A or B at least 10 working days' written notice of the following matters before it exercises the power:
   - (i) that the FMA may exercise a power under this section; and
   - (ii) the reasons why it is considering exercising that power; and
-- (b) the FMA gives the licensed auditor or his or her representative an opportunity to make written submissions and to be heard on the matter within that notice period.
+- (b) the FMA gives A or B or his, her, or its representative an opportunity to make written submissions and to be heard on the matter within that notice period.
 
 (4) The FMA may order that an order under this section is to take effect immediately or at some later time.
 
 <details><summary>Amendment history</summary>
 
-- Section 78(1): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 78(1)(a)(i): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 78(2)(d): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 78(1): replaced, on 1 July 2015, by [section 20](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765348) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 78(2): replaced, on 1 July 2015, by [section 20](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765348) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 78(3): replaced, on 1 July 2015, by [section 20](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765348) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 
 </details>
 
@@ -1718,9 +1824,16 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 
 (2) The FMA must give a copy of the order made under [section 78](#DLM3231518) to—
 
-- (a) the licensed auditor; and
-- (b) the accredited body that issued the licence to the licensed auditor; and
+- (a) the licensed auditor or audit firm against which the order is made; and
+- (b) the accredited body that issued the licence to that licensed auditor or authorised the registration of that audit firm; and
 - (c) the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Section 79(2)(a): replaced, on 1 July 2015, by [section 21](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765351) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 79(2)(b): replaced, on 1 July 2015, by [section 21](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765351) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+
+</details>
 
 <a id="DLM3231520"></a>
 
@@ -1732,8 +1845,16 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 
 The FMA may take over and perform a regulatory function of an accredited body (in whole or in part), or perform a regulatory function of an accredited body (in whole or in part) in conjunction with the accredited body, if—
 
-- (a) the accredited body asks the FMA to act in that manner in relation to a class of its members; and
+- (a) the accredited body asks the FMA to act in that manner in relation to—
+  - (i) a class of its members; or
+  - (ii) a class of audit firms that the accredited body has authorised the registration of under [section 25](#DLM3616756); and
 - (b) the FMA is satisfied on reasonable grounds that it is necessary or desirable for the FMA to act in that manner in order to promote the recognition of the professional status of New Zealand auditors in overseas jurisdictions.
+
+<details><summary>Amendment history</summary>
+
+- Section 80(a): replaced, on 1 July 2015, by [section 22](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765352) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+
+</details>
 
 <a id="DLM3231522"></a>
 
@@ -1799,6 +1920,15 @@ Brought into force on 1 July 2012 unless brought into force by OIC before then.
 - (a) prescribing countries, states, or territories for the purposes of the definition of overseas auditor:
 - (b) prescribing changes for the purposes of [sections 13](#DLM3231444) and [42](#DLM3616764):
 - (c) prescribing information or documents for the purposes of [section 14](#DLM3231447), [27](#DLM3616758), [43](#DLM3231478), [51](#DLM3231487), [85](#DLM3231530), [86](#DLM3231531), or [87](#DLM3616770):
+- (ca) prescribing requirements for the purposes of [section 25(1)(b)(iii)](#DLM3616756) or [26(1)(ab)(iv)](#DLM3616757), including (without limitation) requirements relating to a company's or an overseas company's—
+  - (i) ownership, including requirements relating to who may be a shareholder or member and who may exercise voting rights (for example, requiring all or a majority of voting rights to be held by members of the Institute or an accredited body):
+  - (ii) governance, including requirements relating to who may be a director or senior manager (for example, requiring all or a majority of directors to be members of the Institute or an accredited body):
+  - (iii) legal structure:
+  - (iv) systems, policies, and procedures that relate to any of the following:
+    - (A) promoting compliance with the requirements imposed by or under any enactment that relates to the conduct of FMC audits:
+    - (B) promoting compliance with auditing and assurance standards:
+    - (C) otherwise promoting reasonable care, diligence, and skill in the carrying out of FMC audits:
+  - (v) professional indemnity insurance:
 - (d) prescribing conditions or matters that conditions may relate to for the purposes of [section 49(2)(c)](#DLM3231485):
 - (e) prescribing the manner in which a quality review must be carried out (including prescribing matters that must be considered, reviewed, or tested):
 - (f) prescribing powers for the purposes of [subpart 8](#DLM3231520) of Part 2:
@@ -1819,6 +1949,13 @@ Brought into force on 1 July 2012 unless brought into force by OIC before then.
   - (vi) search criteria for the register:
 - (l) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
+(1A) Any regulations made under subsection (1)(ca) relating to professional indemnity insurance may, without limitation,—
+
+- (a) specify the terms and conditions upon which insurance is to be available, and any circumstances in which insurance cover may be excluded or modified:
+- (b) specify the minimum terms and conditions that an insurance policy must satisfy:
+- (c) specify circumstances in which a body corporate or any class of bodies corporate is exempt from the requirements:
+- (d) require a body corporate to have arrangements in place that ensure that an accredited body can ascertain whether the insurance is being maintained in accordance with the regulations.
+
 (2) The Registrar or the FMA may refuse to perform a function or exercise a power until a prescribed fee, charge, or cost is paid.
 
 (3) Regulations made under subsection (1)(i) or (j) may—
@@ -1827,6 +1964,13 @@ Brought into force on 1 July 2012 unless brought into force by OIC before then.
 - (b) authorise the Registrar or the FMA to refund or waive, in whole or in part and on any prescribed conditions, payment of a fee, charge, or cost in relation to any person or class of persons.
 
 (4) Any fee, charge, cost, or other amount payable to the Registrar or the FMA by or under this Act is recoverable by the Registrar or the FMA in any court of competent jurisdiction as a debt due to the Registrar or the FMA.
+
+<details><summary>Amendment history</summary>
+
+- Section 84(1)(ca): inserted, on 1 July 2015, by [section 23(1)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765353) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 84(1A): inserted, on 1 July 2015, by [section 23(2)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765353) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+
+</details>
 
 <a id="DLM3231529"></a>
 
@@ -2055,8 +2199,6 @@ Nothing in [section 8](#DLM3231435) or [9](#DLM3616753) applies to the Auditor-G
 >
 > **registered audit firm** has the same meaning as in section 6 of the Auditor Regulation Act 2011
 
-.
-
 [Section 98(2)](../1965/22-building-societies-act-1965.md#DLM372070): omit “at the time of the appointment” and substitute “from time to time”.
 
 [Section 98](../1965/22-building-societies-act-1965.md#DLM372070): insert after subsection (2):
@@ -2101,8 +2243,6 @@ Nothing in [section 8](#DLM3231435) or [9](#DLM3616753) applies to the Auditor-G
 
 > - (ab) the person is a licensed auditor; or
 
-.
-
 [Section 199](../1993/105-companies-act-1993.md#DLM320887): insert after subsection (1):
 
 > (1A) However, if the company is an issuer, a person must not be appointed or act as an auditor of the company unless he or she is a licensed auditor.
@@ -2117,8 +2257,6 @@ Definition of **law enforcement or regulatory agency** in [section 4](5-financia
 
 > - (i) an accredited body (within the meaning of section 6(1) of the Auditor Regulation Act 2011)
 
-.
-
 [Part 1](5-financial-markets-authority-act-2011.md#DLM3232235) of Schedule 1: insert before the item relating to the Financial Advisers Act 2008 “Auditor Regulation Act 2011”.
 
 <a id="DLM3616785"></a>
@@ -2130,8 +2268,6 @@ Definition of **law enforcement or regulatory agency** in [section 4](5-financia
 > **licensed auditor** has the same meaning as in section 6 of the Auditor Regulation Act 2011
 >
 > **registered audit firm** has the same meaning as in section 6 of the Auditor Regulation Act 2011
-
-.
 
 [Section 63(1)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60211): repeal and substitute:
 
@@ -2277,8 +2413,6 @@ Definition of **auditor** in [section 2(1)](https://github.com/joshmcarthur/nz-l
 > - (a) a chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996); or
 > - (b) a licensed auditor (within the meaning of section 6 of the Auditor Regulation Act 2011)
 
-.
-
 **Reprints notes**
 
 ### 1 General
@@ -2294,6 +2428,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Auditor Regulation Amendment Act 2014](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765302) (2014 No 62)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665), [128](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668)
 
