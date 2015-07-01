@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 July 2015
 
 **Assent:** 20 March 2006
 
@@ -359,7 +359,7 @@ whether of New Zealand or any other country
 - (b) any person who practises in partnership with the practitioner; or
 - (c) any person who—
   - (i) employs the practitioner to provide regulated services to the public; or
-  - (ii) is a director or shareholder of an incorporated law firm or incorporated conveyancing firm in which the practitioner practices
+  - (ii) is a director or shareholder of an incorporated law firm or incorporated conveyancing firm in which the practitioner practises
 
 **relative**, in relation to a conveyancing practitioner or lawyer, means, for the purposes of the definitions in this section of incorporated conveyancing firm and incorporated law firm, any of the following:
 
@@ -854,7 +854,7 @@ unless the first-mentioned person or, as the case requires, that other person is
 
 #### 26 Drafting court documents
 
-(1) A person commits an offence who, for gain or reward (whether direct or indirect) and not being an authorised person within the meaning of subsection (2) drafts, settles, or revises for or on behalf of any person who is a party to proceedings before any court or tribunal or who proposes to intervene in, or become a party to, any such proceedings any document that is to be filed in those proceedings.
+(1) A person commits an offence who, for gain or reward (whether direct or indirect) and not being an authorised person within the meaning of subsection (2), drafts, settles, or revises for or on behalf of any person who is a party to proceedings before any court or tribunal or who proposes to intervene in, or become a party to, any such proceedings any document that is to be filed in those proceedings.
 
 (2) In this section,—
 
@@ -2309,7 +2309,7 @@ The rules to which [section 100](#DLM366128) applies and amendments to those rul
 (3) A person may be appointed under subsection (1) or subsection (2) only if he or she is—
 
 - (a) an officer or member of the Society by which the appointment is made; or
-- (b) a chartered accountant; or
+- (b) a qualified statutory accountant (within the meaning of [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013); or
 - (c) in the case of an appointment to be made under subsection (1), a person who holds office as an inspector appointed to the Law Society inspectorate; or
 - (d) in the case of an appointment to be made under subsection (2), a person who holds office as an inspector appointed to the Conveyancers Society inspectorate.
 
@@ -2318,6 +2318,12 @@ The rules to which [section 100](#DLM366128) applies and amendments to those rul
 (5) [Schedule 2](#DLM368142) applies in relation to investigations conducted by persons appointed under this section.
 
 1982 No 123 [s 85(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 109(3)(b): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+
+</details>
 
 ### Trust accounts
 
@@ -2882,7 +2888,7 @@ The functions of each Standards Committee are (subject to any limitations impose
 The rules governing the operation of a Standards Committee must include, but are not limited to,—
 
 - (a) rules providing details of the procedures to be followed in relation to complaints:
-- (b) rules specifying the manner in which a Standards Committees is to exercise its functions and powers:
+- (b) rules specifying the manner in which a Standards Committee is to exercise its functions and powers:
 - (c) rules providing for—
   - (i) the publication of information relating to the existence of the complaints service; and
   - (ii) the means by which a person may gain access to the complaints service; and
@@ -3198,7 +3204,7 @@ A Standards Committee that receives a report from an investigator may, in its di
 - (c) the Law Society inspectorate or the Conveyancers Society inspectorate, as the case may require:
 - (d) the auditor of the trust account of the practitioner or former practitioner to whom, or of an incorporated firm or former incorporated firm to which, the report relates:
 - (e) the Council of the New Zealand Law Society or the Council of the New Zealand Society of Conveyancers, as the case may require:
-- (f) a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996):
+- (f) a qualified statutory accountant (within the meaning of [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013):
 - (g) any Police employee or member of the Serious Fraud Office acting in the performance of his or her duty:
 - (h) the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment:
 - (i) any client of the practitioner or former practitioner to whom, or of the incorporated firm or former incorporated firm to which, the report relates.
@@ -3207,7 +3213,7 @@ A Standards Committee that receives a report from an investigator may, in its di
 
 <details><summary>Amendment history</summary>
 
-- Section 150(f): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 150(f): replaced, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the  Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 150(g): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -3506,7 +3512,7 @@ A Standards Committee may exercise any power under [section 164](#DLM366707) or 
 
 (1) A Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers, on receiving money paid to it under [section 164(2)](#DLM366707), must forthwith cause that money to be paid into a separate account at such bank as the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers appoints; and that account may be operated on by such 2 or more persons as the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers appoints in that behalf.
 
-(2) If any money which was contained in a regulated trust account and which was paid to a Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers under [section 164(2)](#DLM366707) is money that was held on behalf of any person other than the practitioner or the person or persons in whose name or names the account was held, that money must be held by the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers in trust for the person on whose behalf the money was held.
+(2) If any money that was contained in a regulated trust account and that was paid to a Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers under [section 164(2)](#DLM366707) is money that was held on behalf of any person other than the practitioner or the person or persons in whose name or names the account was held, that money must be held by the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers in trust for the person on whose behalf the money was held.
 
 1982 No 123 [s 82(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
@@ -3870,7 +3876,7 @@ Every counsel appearing before a Standards Committee has the same privileges and
   - (i) a Standards Committee; or
   - (ii) the Legal Complaints Review Officer; or
   - (iii) the Disciplinary Tribunal; or
-  - (iv) the Disciplinary Tribunal of the New Zealand Institute of Chartered Accountants; or
+  - (iv) the Disciplinary Tribunal of the New Zealand Institute of Chartered Accountants or a disciplinary tribunal, committee, or other body of any other accredited body (within the meaning of [section 6(1)](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011); or
 - (e) to a Police employee or member of the Serious Fraud Office acting in the performance of his or her duty; or
 - (f) to any person who—
   - (i) holds office under [section 109](#DLM366138) as a person appointed to examine the accounts of lawyers or firms of lawyers or incorporated law firms or as a person appointed to examine the accounts of conveyancing practitioners or firms of conveyancing practitioners or incorporated conveyancing firms; and
@@ -3882,6 +3888,7 @@ Every counsel appearing before a Standards Committee has the same privileges and
 
 <details><summary>Amendment history</summary>
 
+- Section 188(2)(d)(iv): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 188(2)(d)(iv): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Section 188(2)(e): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
@@ -5970,11 +5977,17 @@ In this Part, unless the context otherwise requires,—
 
 (1) Subject to this Part, the New Zealand Law Society must make practice rules for the establishment, maintenance, and management of a fidelity fund to be known as the Lawyers' Fidelity Fund.
 
-(2) The rules must provide for the accounts of the Lawyers' Fidelity Fund to be audited annually by a chartered accountant appointed for the purpose by the Council of the New Zealand Law Society.
+(2) The rules must provide for the accounts of the Lawyers' Fidelity Fund to be audited annually by a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013) appointed for the purpose by the Council of the New Zealand Law Society.
 
 (3) The Lawyers' Fidelity Fund is to be the property of the New Zealand Law Society and is to be held in trust for the purposes specified in this Part.
 
 1982 No 123 [ss 158(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [162(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 309(2): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+
+</details>
 
 <a id="DLM367386"></a>
 
@@ -5982,11 +5995,17 @@ In this Part, unless the context otherwise requires,—
 
 (1) Subject to this Part, the New Zealand Society of Conveyancers must make practice rules for the establishment, maintenance, and management of a fidelity fund to be known as the Conveyancing Practitioners' Fidelity Fund.
 
-(2) The rules must provide for the accounts of the Conveyancing Practitioners' Fidelity Fund to be audited annually by a chartered accountant appointed for the purpose by the Council of the New Zealand Society of Conveyancers.
+(2) The rules must provide for the accounts of the Conveyancing Practitioners' Fidelity Fund to be audited annually by a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013) appointed for the purpose by the Council of the New Zealand Society of Conveyancers.
 
 (3) The Conveyancing Practitioners' Fidelity Fund is to be the property of the New Zealand Society of Conveyancers and is to be held in trust for the purposes specified in this Part.
 
 1982 No 123 [ss 158(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [162(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 310(2): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+
+</details>
 
 <a id="DLM367387"></a>
 
@@ -6812,8 +6831,6 @@ For the purposes of [section 363](#DLM367868), [section 160](https://github.com/
 > - (aa) all sums standing to the credit of the fund on the repeal of the Law Practitioners Act 1982 by section 349 of the Lawyers and Conveyancers Act 2006:
 > - (a) all sums paid to or on account of the fund by solicitors, either as annual contributions or as levies, in accordance with this Part of this Act:
 
-.
-
 <a id="DLM367870"></a>
 
 #### 365 Claims in relation to Solicitors' Fidelity Guarantee Fund
@@ -7060,7 +7077,7 @@ Nothing effected or authorised by this Act—
 Where, under [section 373](#DLM367880), assets and liabilities of a District Law Society become assets and liabilities of an incorporated society or the New Zealand Law Society, then, despite any other provision of this Act,—
 
 - (a) as from the close of the period of 6 months beginning with the date of the commencement of [section 373](#DLM367880), each employee of the District Law Society ceases to be an employee of the District Law Society and becomes an employee of the incorporated society or the New Zealand Law Society, as the case may require, but, for the purposes of every enactment, law, determination, contract, and agreement relating to the employment of each such employee, his or her contract of employment is to be treated as unbroken and the period of his or her service with the District Law Society is to be treated as a period of service with the incorporated society or the New Zealand Law Society, as the case may require; and
-- (b) the terms and conditions of the employment of each transferred employee with the incorporated society or the New Zealand Law Society, as the case may require—
+- (b) the terms and conditions of the employment of each transferred employee with the incorporated society or the New Zealand Law Society, as the case may require,—
   - (i) are, as from the close of the period of 6 months beginning with the date of the commencement of [section 373](#DLM367880) (and thereafter until varied), to be identical with the terms and conditions of his or her employment with the District Law Society immediately before the close of that period and to be capable of variation in the same manner; and
   - (ii) are, subject to any enactment, law, or determination relating to those terms and conditions, also to be capable of variation in the same manner as the general terms and conditions of employment of other persons employed by the incorporated society or the New Zealand Law Society, as the case may require, are capable of variation; and
 - (c) a transferred employee is not entitled to receive any payment or other benefit by reason only of his or her ceasing by virtue of this Act to be an employee of the District Law Society; and
@@ -7336,7 +7353,7 @@ in accordance with, and subject to, this Act and all rules and regulations made 
 
 (2) This clause is subject to [clause 21](#DLM368136).
 
-1983 No 123 [s 70(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 70(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368125"></a>
 
@@ -7366,7 +7383,7 @@ All costs, charges, and expenses incurred by the donee of a power of attorney re
 
 #### 12 Powers of New Zealand Law Society and New Zealand Society of Conveyancers
 
-If a practitioner to whom this schedule applies fails or refuses to give a power of attorney within the time and in the manner prescribed in respect of that practitioner by [clause 2(1)](#DLM368117) or [clause 3(1)](#DLM368118) or [clause 4(1)](#DLM368119) or [clause 5(1)](#DLM368120), or if during any period specified in [clause 7](#DLM368122) or [clause 8](#DLM368123) (as the case may require) the donee of a power of attorney in force under clause 2(1) or clause 3(1) or clause 4(1) or clause 5(1) is not exercising or performing his or her powers or duties under it to the satisfaction of the Council of the appropriate society, the President of that society may, of his or her own motion or pursuant to a resolution of the Council of that society, execute on behalf of the practitioner a power of attorney in accordance with clause 2(1) or clause 3(1) or clause 4(1), or clause 5(1), as the case may require; and any such power of attorney has effect as if it had been given by the practitioner under clause 2(1) or clause 3(1) or clause 4(1) or clause 5(1), as the case may require.
+If a practitioner to whom this schedule applies fails or refuses to give a power of attorney within the time and in the manner prescribed in respect of that practitioner by [clause 2(1)](#DLM368117) or [clause 3(1)](#DLM368118) or [clause 4(1)](#DLM368119) or [clause 5(1)](#DLM368120), or if during any period specified in [clause 7](#DLM368122) or [clause 8](#DLM368123) (as the case may require) the donee of a power of attorney in force under clause 2(1) or clause 3(1) or clause 4(1) or clause 5(1) is not exercising or performing his or her powers or duties under it to the satisfaction of the Council of the appropriate society, the President of that society may, of his or her own motion or pursuant to a resolution of the Council of that society, execute on behalf of the practitioner a power of attorney in accordance with clause 2(1) or clause 3(1) or clause 4(1) or clause 5(1), as the case may require; and any such power of attorney has effect as if it had been given by the practitioner under clause 2(1) or clause 3(1) or clause 4(1) or clause 5(1), as the case may require.
 
 1982 No 123 [s 70(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
@@ -7649,7 +7666,7 @@ Where the New Zealand Law Society or the New Zealand Society of Conveyancers rec
 - (a) to any lawyer or conveyancing practitioner to whom the report relates, or any lawyer representing that lawyer or conveyancing practitioner, or, if that lawyer or conveyancing practitioner is a partner in a firm of lawyers or conveyancing practitioners, to any partner in the firm:
 - (b) to any incorporated law firm or incorporated conveyancing firm to which the report relates, or to any lawyer representing that firm or practice:
 - (c) to any auditor of the trust account of the lawyer or conveyancing practitioner or firm or practice:
-- (d) to the Council of the New Zealand Institute of Chartered Accountants:
+- (d) to the Council of the New Zealand Institute of Chartered Accountants or to the governing body of any other accredited body (which in this schedule has the same meaning as in [section 6(1)](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011):
 - (e) to a constable or member of the Serious Fraud Office acting in the performance of his or her duty:
 - (f) to the Registrar-General of Land if the society considers that the communication of the contents of the report, or of part of the contents of the report, to the Registrar-General of Land is relevant to the discharge by the Registrar-General of Land of his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment.
 
@@ -7657,6 +7674,7 @@ Where the New Zealand Law Society or the New Zealand Society of Conveyancers rec
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 6(d): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Schedule 2 clause 6(d): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Schedule 2 clause 6(e): amended, on 1 October 2008, pursuant to [section 116(a)(iii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -7672,19 +7690,15 @@ Nothing in this schedule prevents the New Zealand Law Society or the New Zealand
 
 <a id="DLM368150"></a>
 
-#### 8 Restrictions on publication by Council of New Zealand Institute of Chartered Accountants
+#### 8 Restrictions on publication by Council of New Zealand Institute of Chartered Accountants or other accredited body
 
-(1) If the contents, or any part of the contents, of any report made by a person appointed under [section 109](#DLM366138) are disclosed to the Council of the New Zealand Institute of Chartered Accountants under [clause 6](#DLM368148), that Council must consider the information given in private and not otherwise.
+(1) If any disclosure is made under [clause 6(d)](#DLM368148), the Council or governing body referred to in that paragraph must consider the information given in private and not otherwise.
 
-(2) It is not lawful for any member of the Council of the New Zealand Institute of Chartered Accountants or for any officer of the institute to publish to any person any information so disclosed except in evidence in disciplinary proceedings under the [New Zealand Institute of Chartered Accountants Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363).
-
-1982 No 123 [s 85(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+(2) It is not lawful for any member of the Council or governing body or for any officer of the New Zealand Institute of Chartered Accountants or the accredited body to publish to any person any information so disclosed except in evidence in disciplinary proceedings under the [New Zealand Institute of Chartered Accountants Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) or under the rules of the accredited body.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 8 heading: amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Schedule 2 clause 8(1): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Schedule 2 clause 8(2): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Schedule 2 clause 8: replaced, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 
 </details>
 
@@ -7852,7 +7866,7 @@ Every counsel appearing before the Legal Complaints Review Officer has the same 
   - (i) a Standards Committee; or
   - (ii) the Legal Complaints Review Officer; or
   - (iii) the Disciplinary Tribunal; or
-  - (iv) the Disciplinary Tribunal of the New Zealand Institute of Chartered Accountants; or
+  - (iv) the Disciplinary Tribunal of the New Zealand Institute of Chartered Accountants or a disciplinary tribunal, committee, or other body of any other accredited body (within the meaning of [section 6(1)](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011); or
 - (c) to a constable or member of the Serious Fraud Office acting in the performance of his or her duty; or
 - (d) to the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment; or
 - (e) in evidence in any court.
@@ -7862,6 +7876,7 @@ Every counsel appearing before the Legal Complaints Review Officer has the same 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 10(1)(a): amended, on 12 December 2012, by [section 9](../2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md#DLM4990628) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
+- Schedule 3 clause 10(2)(b)(iv): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Schedule 3 clause 10(2)(b)(iv): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Schedule 3 clause 10(2)(c): amended, on 1 October 2008, pursuant to [section 116(a)(iii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -8650,6 +8665,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
