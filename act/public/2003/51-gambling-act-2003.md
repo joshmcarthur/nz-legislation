@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2015-03-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 March 2015
+**Version as at:** 1 July 2015
 
 **Assent:** 18 September 2003
 
@@ -5404,13 +5404,13 @@ The Secretary may appoint an administrator—
 
 #### 212 Trust account must be audited
 
-A licensed promoter’s trust account must be audited by a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996) at the times and in the manner prescribed by regulations made under [section 219](#DLM209708).
+A licensed promoter’s trust account must be audited by a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013) at the times and in the manner prescribed by regulations made under [section 219](#DLM209708).
 
 1977 No 84 s 56
 
 <details><summary>Amendment history</summary>
 
-- Section 212: amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 212: amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 
 </details>
 
@@ -10024,6 +10024,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 [Gambling Amendment Act 2015](../2015/3-gambling-amendment-act-2015.md#DLM1170600) (2015 No 3)
 
+Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
+
 Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375)
 
 [Gambling Amendment Act 2013](../2013/118-gambling-amendment-act-2013.md#DLM5622300) (2013 No 118)
@@ -10043,8 +10045,6 @@ Search and Surveillance Act 2012 (2012 No 24): [section 254](../2012/24-search-a
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
-
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
